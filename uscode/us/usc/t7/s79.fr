@@ -394,7 +394,7 @@ module "/us/usc/t7/s79" {
       }
       provision "/us/usc/t7/s79/j/5" paragraph {
         num "5" "(5)"
-        content "The duties imposed by paragraph (2) on designated official agencies and State agencies described in such paragraph and the investment authority provided by paragraph (3) shall expire on September 30, 2025. After that date, the fees established by the Secretary pursuant to paragraph (1) shall not cover administrative and supervisory costs related to the official inspection of grain."
+        content "The duties imposed by paragraph (2) on designated official agencies and State agencies described in such paragraph and the investment authority provided by paragraph (3) shall expire on September 30, 2025." mark "2" 2 " After that date, the fees established by the Secretary pursuant to paragraph (1) shall not cover administrative and supervisory costs related to the official inspection of grain."
         hash "15516a6ec558e3b60de57f3d68c7680a51b3ac20fe2f87f34493e4273e038eb9"
       }
       hash "1287e9d6653708b2d5ac28ef7aa6090f79323c62bad7ae3e7ffeffe668a3f27d"
@@ -528,6 +528,16 @@ module "/us/usc/t7/s79" {
     p "For effective date of amendment by " ["Pub. L. 90–487" -> "/us/pl/90/487"] ", see " ["section 2 of Pub. L. 90–487" -> "/us/pl/90/487/s2"] ", set out as a note under " ["section 78 of this title" -> "/us/usc/t7/s78"] "."
     hash "a5df7dfa9e43418e2fe72bcba63b2264a271ac972e680b1be4d4ecd028fb92a9"
   }
+  note "/us/usc/t7/s79/note/statutoryNotes/pl.119.75/united-states-grain-standards-act-extension" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "United States Grain Standards Act Extension"
+    p ["Pub. L. 119–75, div. I, § 5001" -> "/us/pl/119/75/dI/s5001"] ", Feb. 3, 2026, " ["140 Stat. 629" -> "/us/stat/140/629"] ", provided that:"
+    quoted "/us/pl/119/75/dI/s5001" {
+      p "“Sections 7(j)(5), 7A(l)(4), and 21(e) of the United States Grain Standards Act (" ["7 U.S.C. 79(j)(5)" -> "/us/usc/t7/s79/j/5"] ", 79a(l)(4), 87j(e)) shall be applied by substituting ‘September 30, 2026’ for ‘September 30, 2025’ each place it appears.”"
+    }
+    hash "fddc14915af5d68546292e402364310f62567723915da1b8943fcf21bb92b429"
+  }
   note "/us/usc/t7/s79/note/statutoryNotes/pl.94.582/investigations-and-studies-of-grain-inspection-and-weighing" enacted {
     group statutoryNotes
     topic "miscellaneous"
@@ -538,6 +548,9 @@ module "/us/usc/t7/s79" {
   footnote 1 "1" {
     p "So in original. Probably should be “the Secretary’s”."
   }
+  footnote 2 "2" {
+    p "See United States Grain Standards Act Extension note below."
+  }
   definition "/us/usc/t7/s79/f/2/D/i" {
     term "eligible grain handling facility"
     kind means
@@ -547,7 +560,7 @@ module "/us/usc/t7/s79" {
   }
   layers {
     operative "d9e3cb5b4e7ede2a7534190583e063c3a033ca35da213e332dadc466dde6c34c"
-    enacted "6421a805639ebe35fd86708178e48bbbf2dc96783350e4d845d87a2df71ab8d8"
-    editorial "54fa8e5dad23757620f932934cfaf4ecd9368119244d68ad1ed75c3f750f90c9"
+    enacted "e41a80a6719369605cf1fb010a765b4e5a9c94f9220c28ca1c01ec77e3839cac"
+    editorial "009612e765484e22387d7096eecd55c59d3a8a92927a2908c5f03c5ecc1ebcb7"
   }
 }
