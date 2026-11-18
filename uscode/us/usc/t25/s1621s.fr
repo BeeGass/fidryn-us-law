@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t25/s1621s" {
+  within "/us/usc/t25/ch18/schII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s1621s" section {
+    num "1621s" "§ 1621s."
+    heading "Prompt action on payment of claims"
+    provision "/us/usc/t25/s1621s/a" subsection {
+      num "a" "(a)"
+      heading "Time of response"
+      content "The Service shall respond to a notification of a claim by a provider of a contract care service with either an individual purchase order or a denial of the claim within 5 working days after the receipt of such notification."
+      hash "5f03becea9eb8d3b35bd4378fd0c748c8c324463b5c97ec6ae45e2ae8cfb3081"
+    }
+    provision "/us/usc/t25/s1621s/b" subsection {
+      num "b" "(b)"
+      heading "Failure to timely respond"
+      content "If the Service fails to respond to a notification of a claim in accordance with subsection (a), the Service shall accept as valid the claim submitted by the provider of a contract care service."
+      hash "4635ec9f5ff20e9f76bb8deb709dff8b77cb40f746ef5f55eb9ed9ba8da530b6"
+    }
+    provision "/us/usc/t25/s1621s/c" subsection {
+      num "c" "(c)"
+      heading "Time of payment"
+      content "The Service shall pay a completed contract care service claim within 30 days after completion of the claim."
+      hash "bd034754838794e71f57efa3f6dd9df6af9fefd8bdaccfc867cbae9fe8c18dba"
+    }
+    hash "cad0ac1d441824c1d71975239e1c02c61be0c7711c4b73740b2335b8a148d49f"
+  }
+  credit "(" ["Pub. L. 94–437, title II, § 220" -> "/us/pl/94/437/tII/s220"] ", as added " ["Pub. L. 102–573, title II, § 215" -> "/us/pl/102/573/tII/s215"] ", Oct. 29, 1992, " ["106 Stat. 4558" -> "/us/stat/106/4558"] ".)"
+  layers {
+    operative "cad0ac1d441824c1d71975239e1c02c61be0c7711c4b73740b2335b8a148d49f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1062670fac80cf9994b84899bc1ae4222ece2bc8fb7898db3faf65fbb663a0cd"
+  }
+}

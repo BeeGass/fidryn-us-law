@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t12/s3402" {
+  within "/us/usc/t12/ch35"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3402" section {
+    num "3402" "§ 3402."
+    heading "Access to financial records by Government authorities prohibited; exceptions"
+    chapeau "Except as provided by section 3403(c) or (d), 3413, or 3414 of this title, no Government authority may have access to or obtain copies of, or the information contained in the financial records of any customer from a financial institution unless the financial records are reasonably described and—"
+    provision "/us/usc/t12/s3402/1" paragraph {
+      num "1" "(1)"
+      content "such customer has authorized such disclosure in accordance with " ["section 3404 of this title" -> "/us/usc/t12/s3404"] ";"
+      hash "8a05194e7eb4baac165ecf0ce8afd6304a303d2210562ecd96d98d12bb93ef6e"
+    }
+    provision "/us/usc/t12/s3402/2" paragraph {
+      num "2" "(2)"
+      content "such financial records are disclosed in response to an administrative subpena or summons which meets the requirements of " ["section 3405 of this title" -> "/us/usc/t12/s3405"] ";"
+      hash "12674ef6b3cb50d09f7f62d3115f4f3d79fac30062732f688178a9b0888985ce"
+    }
+    provision "/us/usc/t12/s3402/3" paragraph {
+      num "3" "(3)"
+      content "such financial records are disclosed in response to a search warrant which meets the requirements of " ["section 3406 of this title" -> "/us/usc/t12/s3406"] ";"
+      hash "3cb502eda17f16374116a5b1b8367e0dbd1dac9a44bba7ce940dd97fef0d084e"
+    }
+    provision "/us/usc/t12/s3402/4" paragraph {
+      num "4" "(4)"
+      content "such financial records are disclosed in response to a judicial subpena which meets the requirements of " ["section 3407 of this title" -> "/us/usc/t12/s3407"] "; or"
+      hash "0c78e2628d47463c833dfe7c793431a0377777329144fa2ec319d5ca9a268945"
+    }
+    provision "/us/usc/t12/s3402/5" paragraph {
+      num "5" "(5)"
+      content "such financial records are disclosed in response to a formal written request which meets the requirements of " ["section 3408 of this title" -> "/us/usc/t12/s3408"] "."
+      hash "5222a68e83efe66ef5b81cee4bfc77cc8597ac8e52e78d6b4c8c9f6e177c7cf2"
+    }
+    hash "7ecae83a2014f83e44a21c3decc1570443e1b13d21ade7cd381c8e3716456373"
+  }
+  credit "(" ["Pub. L. 95–630, title XI, § 1102" -> "/us/pl/95/630/tXI/s1102"] ", Nov. 10, 1978, " ["92 Stat. 3697" -> "/us/stat/92/3697"] ".)"
+  note "/us/usc/t12/s3402/note/statutoryNotes/pl.95.630/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective upon the expiration of 120 days after Nov. 10, 1978, see " ["section 2101 of Pub. L. 95–630" -> "/us/pl/95/630/s2101"] ", set out as a note under " ["section 375b of this title" -> "/us/usc/t12/s375b"] "."
+    hash "895df4b9841ac0d84c9bde6adfa645e186bf879be73e518200091b2e2d5ee266"
+  }
+  layers {
+    operative "7ecae83a2014f83e44a21c3decc1570443e1b13d21ade7cd381c8e3716456373"
+    enacted "e801e7d82e555ff8e5df8943d39c5cc4d0b9979e556cfbb0cd8b9ced1861203d"
+    editorial "fffb911bb8eb4850dc271023248b2d5e478599899f816052bfc3f537043e3a1f"
+  }
+}

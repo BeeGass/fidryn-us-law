@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t5/s4509" {
+  within "/us/usc/t5/ptIII/sptC/ch45/schI"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s4509" section {
+    num "4509" "§ 4509."
+    heading "Prohibition of cash award to Executive Schedule officers"
+    chapeau "No officer may receive a cash award under the provisions of this subchapter, if such officer—"
+    provision "/us/usc/t5/s4509/1" paragraph {
+      num "1" "(1)"
+      chapeau "serves in—"
+      provision "/us/usc/t5/s4509/1/A" subparagraph {
+        num "A" "(A)"
+        content "an Executive Schedule position under subchapter II of chapter 53; or"
+        hash "5e65209c6854a517153cc3605a034ab77bd5bc7f81929a6c4c6df149b1ec1cfa"
+      }
+      provision "/us/usc/t5/s4509/1/B" subparagraph {
+        num "B" "(B)"
+        content "a position for which the compensation is set in statute by reference to a section or level under subchapter II of chapter 53; and"
+        hash "3f8adf319015b05be747a0ce666777178024db3106bd31f646fe9ccffa250271"
+      }
+      hash "38d738edaf010911d6cfdc5579b4f1fd0edf9dc67c4ea9c6e2e95c4fb1640588"
+    }
+    provision "/us/usc/t5/s4509/2" paragraph {
+      num "2" "(2)"
+      content "was appointed to such position by the President, by and with the advice and consent of the Senate."
+      hash "b580af0f6529e71a8d99533924461ebb7d810b59187e2f5cb685d57d48221685"
+    }
+    hash "bf03c19cd152535a53b7e90b79b917b4ed66458521e769e1b36960b11a51595a"
+  }
+  credit "(Added " ["Pub. L. 103–425, § 2(a)" -> "/us/pl/103/425/s2/a"] ", Oct. 31, 1994, " ["108 Stat. 4370" -> "/us/stat/108/4370"] ".)"
+  layers {
+    operative "bf03c19cd152535a53b7e90b79b917b4ed66458521e769e1b36960b11a51595a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3caf5edff67ce6e6d66542f3cc5b9b241aec799d61db746a5b1da7a2669e2a61"
+  }
+}

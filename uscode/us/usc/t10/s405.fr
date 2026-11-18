@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t10/s405" {
+  within "/us/usc/t10/stA/ptI/ch20"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s405" section {
+    num "405" "§ 405."
+    heading "Use of Department of Defense funds for United States share of costs of United Nations peacekeeping activities: limitation"
+    provision "/us/usc/t10/s405/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition on Use of Funds.—"
+      chapeau "Funds available to the Department of Defense may not be used to make a financial contribution (directly or through another department or agency of the United States) to the United Nations—"
+      provision "/us/usc/t10/s405/a/1" paragraph {
+        num "1" "(1)"
+        content "for the costs of a United Nations peacekeeping activity; or"
+        hash "d2def429c6a811afcc030689fadb9958ca229518f55bb9e68dcf16b0b4093372"
+      }
+      provision "/us/usc/t10/s405/a/2" paragraph {
+        num "2" "(2)"
+        content "for any United States arrearage to the United Nations."
+        hash "50c889c19d9d259f52105e1f3a6c65c95e2017256218ae978da178c083aabe4b"
+      }
+      hash "4828b8cc6ff7be5bab6cb2f8798040140f17d1ffaeb365e2189c7c5f6e51c882"
+    }
+    provision "/us/usc/t10/s405/b" subsection {
+      num "b" "(b)"
+      heading "Application of Prohibition.—"
+      content "The prohibition in subsection (a) applies to voluntary contributions, as well as to contributions pursuant to assessment by the United Nations for the United States share of the costs of a peacekeeping activity."
+      hash "e85f849f03c6dd49eccf9b5618a4a33bdaeea5cf1df56b263dd39e0a9b21e1f9"
+    }
+    hash "1b99103dd680ec1cc29e03c50c2349e9098d4e72daed00561e933c7e0c95e8aa"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title XIII, § 1301(a)" -> "/us/pl/104/106/dA/tXIII/s1301/a"] ", Feb. 10, 1996, " ["110 Stat. 473" -> "/us/stat/110/473"] ".)"
+  note "/us/usc/t10/s405/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 405 was renumbered " ["section 401(e) of this title" -> "/us/usc/t10/s401/e"] "."
+    hash "053837bb6ce2cb20cc4cdd361b95ccaa2b99c8e2708347a2129dc68bac142f6a"
+  }
+  note "/us/usc/t10/s405/note/statutoryNotes/pl.105.261/use-of-department-of-defense-funds-for-united-nations-forces" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Use of Department of Defense Funds for United Nations Forces"
+    p ["Pub. L. 105–261, div. A, title XII, § 1231(b)" -> "/us/pl/105/261/dA/tXII/s1231/b"] ", Oct. 17, 1998, " ["112 Stat. 2155" -> "/us/stat/112/2155"] ", provided that:"
+    quoted "/us/pl/105/261/dA/tXII/s1231/b" {
+      p "“No funds available to the Department of Defense may be used—"
+      level paragraph {
+        num "1" "“(1)"
+        content "for a monetary contribution to the United Nations for the establishment of a standing international force under the United Nations; or"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "to assign or detail any member of the Armed Forces to duty with a United Nations Stand By Force.”"
+      }
+    }
+    hash "3301fe19889b8f552bf15dc68affdf75140ceed60422f350bc072ac01ed4757d"
+  }
+  layers {
+    operative "1b99103dd680ec1cc29e03c50c2349e9098d4e72daed00561e933c7e0c95e8aa"
+    enacted "3162c10e598b99c5f5fd5c38c9534bf7be0e12c94cd3b922d57b061250d8c911"
+    editorial "4fc9380a8eb192f94abf2d52926663496211cc45d370e92db6f376cc7c497497"
+  }
+}

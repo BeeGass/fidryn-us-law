@@ -1,0 +1,561 @@
+edition 2
+module "/us/usc/t26/s1563" {
+  within "/us/usc/t26/stA/ch6/schB/ptII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s1563" section {
+    num "1563" "§ 1563."
+    heading "Definitions and special rules"
+    provision "/us/usc/t26/s1563/a" subsection {
+      num "a" "(a)"
+      heading "Controlled group of corporations"
+      chapeau "For purposes of this part, the term “controlled group of corporations” means any group of—"
+      provision "/us/usc/t26/s1563/a/1" paragraph {
+        num "1" "(1)"
+        heading "Parent-subsidiary controlled group"
+        chapeau "One or more chains of corporations connected through stock ownership with a common parent corporation if—"
+        provision "/us/usc/t26/s1563/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "stock possessing at least 80 percent of the total combined voting power of all classes of stock entitled to vote or at least 80 percent of the total value of shares of all classes of stock of each of the corporations, except the common parent corporation, is owned (within the meaning of subsection (d)(1)) by one or more of the other corporations; and"
+          hash "e034229d4cc31bddab54f5f29f7512b3b71e6727265c9c912156f9fe34657845"
+        }
+        provision "/us/usc/t26/s1563/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "the common parent corporation owns (within the meaning of subsection (d)(1)) stock possessing at least 80 percent of the total combined voting power of all classes of stock entitled to vote or at least 80 percent of the total value of shares of all classes of stock of at least one of the other corporations, excluding, in computing such voting power or value, stock owned directly by such other corporations."
+          hash "164e38c6250d9d4f90fb3dc9228d76c372a413bf9b896f9821927448d4342bf9"
+        }
+        hash "065777d66985a697f11da600c2745a05c77a2f9e41f0be781e6bc64441adbbb2"
+      }
+      provision "/us/usc/t26/s1563/a/2" paragraph {
+        num "2" "(2)"
+        heading "Brother-sister controlled group"
+        content "Two or more corporations if 5 or fewer persons who are individuals, estates, or trusts own (within the meaning of subsection (d)(2)) stock possessing more than 50 percent of the total combined voting power of all classes of stock entitled to vote or more than 50 percent of the total value of shares of all classes of stock of each corporation, taking into account the stock ownership of each such person only to the extent such stock ownership is identical with respect to each such corporation."
+        hash "4220cf9c29d65d08c0172c1768233e22f2d0cdde0f4da48c540530f05d8f644a"
+      }
+      provision "/us/usc/t26/s1563/a/3" paragraph {
+        num "3" "(3)"
+        heading "Combined group"
+        chapeau "Three or more corporations each of which is a member of a group of corporations described in paragraph (1) or (2), and one of which—"
+        provision "/us/usc/t26/s1563/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "is a common parent corporation included in a group of corporations described in paragraph (1), and also"
+          hash "fafd4e2af003e8978c816eb7690099b708ed4a8c51910b635a35bca1586a6235"
+        }
+        provision "/us/usc/t26/s1563/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "is included in a group of corporations described in paragraph (2)."
+          hash "dc0d40ac98edb49ef1df837c495203fb53b102353db32f63ffa673fdd6cf0e53"
+        }
+        hash "45095d92a3be893c61dbb3d33e0bb0b69d2bc6ee1fdc19c48ff5466a70a94138"
+      }
+      provision "/us/usc/t26/s1563/a/4" paragraph {
+        num "4" "(4)"
+        heading "Certain insurance companies"
+        content "Two or more insurance companies subject to taxation under section 801 which are members of a controlled group of corporations described in paragraph (1), (2), or (3). Such insurance companies shall be treated as a controlled group of corporations separate from any other corporations which are members of the controlled group of corporations described in paragraph (1), (2), or (3)."
+        hash "e368194fb699ec31264422cd4cf8e8fce7dd795e7970b84b1c6b15a38f74ab91"
+      }
+      hash "b2ba74d61e76b2a89416b9c3e3da65c8a48b0ef86bfaf992a925b40383331dfc"
+    }
+    provision "/us/usc/t26/s1563/b" subsection {
+      num "b" "(b)"
+      heading "Component member"
+      provision "/us/usc/t26/s1563/b/1" paragraph {
+        num "1" "(1)"
+        heading "General rule"
+        chapeau "For purposes of this part, a corporation is a component member of a controlled group of corporations on a December 31 of any taxable year (and with respect to the taxable year which includes such December 31) if such corporation—"
+        provision "/us/usc/t26/s1563/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "is a member of such controlled group of corporations on the December 31 included in such year and is not treated as an excluded member under paragraph (2), or"
+          hash "026bd3c49cc872d0048e4c6bbcc858060fb09e51beb56a567564188ebe7749cd"
+        }
+        provision "/us/usc/t26/s1563/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "is not a member of such controlled group of corporations on the December 31 included in such year but is treated as an additional member under paragraph (3)."
+          hash "c2f33155fafc223b9fa2cb148f5f955d84a25aec0d34ee59454eb4e6b64e0f59"
+        }
+        hash "db2f64977e70d77f1e15a0bf6136a7f89ebfdc77a9848925e6e8044f202327d7"
+      }
+      provision "/us/usc/t26/s1563/b/2" paragraph {
+        num "2" "(2)"
+        heading "Excluded members"
+        chapeau "A corporation which is a member of a controlled group of corporations on December 31 of any taxable year shall be treated as an excluded member of such group for the taxable year including such December 31 if such corporation—"
+        provision "/us/usc/t26/s1563/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "is a member of such group for less than one-half the number of days in such taxable year which precede such December 31,"
+          hash "e1dda53323a3962001977216a23ff2729c0f387336137845e3192d7f38fcbbad"
+        }
+        provision "/us/usc/t26/s1563/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "is exempt from taxation under section 501(a) (except a corporation which is subject to tax on its unrelated business taxable income under section 511) for such taxable year,"
+          hash "3dd98b7314b295d430493b31941cfe83e9ac34a889fc2fcb7419502737e09178"
+        }
+        provision "/us/usc/t26/s1563/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "is a foreign corporation subject to tax under section 881 for such taxable year,"
+          hash "52e49400210d1fc440d54d351758775e1661395c86b3f9975f82ecc0cf771c0d"
+        }
+        provision "/us/usc/t26/s1563/b/2/D" subparagraph {
+          num "D" "(D)"
+          content "is an insurance company subject to taxation under section 801 (other than an insurance company which is a member of a controlled group described in subsection (a)(4)), or"
+          hash "6b182008f98e92c046b4c6dce527d11afe441d14c680c2bda379b3380f77a091"
+        }
+        provision "/us/usc/t26/s1563/b/2/E" subparagraph {
+          num "E" "(E)"
+          content "is a franchised corporation, as defined in subsection (f)(4)."
+          hash "ae102213021c5e36fc4e65b7ca05347c50336a259823ef2c0b62e656caf01c0d"
+        }
+        hash "27936a5fd74bc9959f0089bd873800f4451120cf245aef94c162975aae59c5c6"
+      }
+      provision "/us/usc/t26/s1563/b/3" paragraph {
+        num "3" "(3)"
+        heading "Additional members"
+        chapeau "A corporation which—"
+        provision "/us/usc/t26/s1563/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "was a member of a controlled group of corporations at any time during a calendar year,"
+          hash "fc0b6b190de401144078e130324dc229df8d6a5224674c3e5a9260311f0f595f"
+        }
+        provision "/us/usc/t26/s1563/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "is not a member of such group on December 31 of such calendar year, and"
+          hash "1c5110b53bc09a0d6ab7acae55719590d404ba1c395be616ce53f8b60174bfb4"
+        }
+        provision "/us/usc/t26/s1563/b/3/C" subparagraph {
+          num "C" "(C)"
+          content "is not described, with respect to such group, in subparagraph (B), (C), (D), or (E) of paragraph (2),"
+          hash "a6b975bf56f457e11838334d3078aabbdbf461f2e08853efae42799108c01a33"
+        }
+        continuation "shall be treated as an additional member of such group on December 31 for its taxable year including such December 31 if it was a member of such group for one-half (or more) of the number of days in such taxable year which precede such December 31."
+        hash "cce98e3aa9804473641dc94dac71d9fc7e879fe4730f518c9d5b1b85d5a8544f"
+      }
+      provision "/us/usc/t26/s1563/b/4" paragraph {
+        num "4" "(4)"
+        heading "Overlapping groups"
+        content "If a corporation is a component member of more than one controlled group of corporations with respect to any taxable year, such corporation shall be treated as a component member of only one controlled group. The determination as to the group of which such corporation is a component member shall be made under regulations prescribed by the Secretary which are consistent with the purposes of this part."
+        hash "ecb449e980e503fcb550ac0ed1520c3db0cfbd5a26ce33f3c0bb7ed003b2c385"
+      }
+      hash "d95662b38a9a5c0d673777291f2093bcaa2adda6af334f05d5fddfbde42ad497"
+    }
+    provision "/us/usc/t26/s1563/c" subsection {
+      num "c" "(c)"
+      heading "Certain stock excluded"
+      provision "/us/usc/t26/s1563/c/1" paragraph {
+        num "1" "(1)"
+        heading "General rule"
+        chapeau "For purposes of this part, the term “stock” does not include—"
+        provision "/us/usc/t26/s1563/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "nonvoting stock which is limited and preferred as to dividends,"
+          hash "dffca854ecaa13bd4596b13a2e24a856dffb157a2961c0a6758c84bb6a7cb80a"
+        }
+        provision "/us/usc/t26/s1563/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "treasury stock, and"
+          hash "642b3c4ec2f5397ec193a23e1e792d21d69fe3d3e5a5cb43e9688127632b5bef"
+        }
+        provision "/us/usc/t26/s1563/c/1/C" subparagraph {
+          num "C" "(C)"
+          content "stock which is treated as “excluded stock” under paragraph (2)."
+          hash "7a89671eb2c0191932af051bc25c4352156c25b2b2a4d8ff8f8b34d9003abb68"
+        }
+        hash "987695dfac759bc5519c914266335825c0ba04c7a3fa2724519243cf0a642521"
+      }
+      provision "/us/usc/t26/s1563/c/2" paragraph {
+        num "2" "(2)"
+        heading "Stock treated as “excluded stock”"
+        provision "/us/usc/t26/s1563/c/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Parent-subsidiary controlled group"
+          chapeau "For purposes of subsection (a)(1), if a corporation (referred to in this paragraph as “parent corporation”) owns (within the meaning of subsections (d)(1) and (e)(4)), 50 percent or more of the total combined voting power of all classes of stock entitled to vote or 50 percent or more of the total value of shares of all classes of stock in another corporation (referred to in this paragraph as “subsidiary corporation”), the following stock of the subsidiary corporation shall be treated as excluded stock—"
+          provision "/us/usc/t26/s1563/c/2/A/i" clause {
+            num "i" "(i)"
+            content "stock in the subsidiary corporation held by a trust which is part of a plan of deferred compensation for the benefit of the employees of the parent corporation or the subsidiary corporation,"
+            hash "7e498f0d7918a26dec0376f9ad69d2fb20c0ebae70c5dfece14f63fad524bc29"
+          }
+          provision "/us/usc/t26/s1563/c/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "stock in the subsidiary corporation owned by an individual (within the meaning of subsection (d)(2)) who is a principal stockholder or officer of the parent corporation. For purposes of this clause, the term “principal stockholder” of a corporation means an individual who owns (within the meaning of subsection (d)(2)) 5 percent or more of the total combined voting power of all classes of stock entitled to vote or 5 percent or more of the total value of shares of all classes of stock in such corporation,"
+            hash "e2fbd00d4d507004d649264fb7e08140533b6e6f1f99864236e1d5f52fe6ae99"
+          }
+          provision "/us/usc/t26/s1563/c/2/A/iii" clause {
+            num "iii" "(iii)"
+            content "stock in the subsidiary corporation owned (within the meaning of subsection (d)(2)) by an employee of the subsidiary corporation if such stock is subject to conditions which run in favor of such parent (or subsidiary) corporation and which substantially restrict or limit the employee’s right (or if the employee constructively owns such stock, the direct owner’s right) to dispose of such stock, or"
+            hash "c38c0e37d2e98c940b2332cf9edac1f095afa3a545002de77cd0c88df52a7f60"
+          }
+          provision "/us/usc/t26/s1563/c/2/A/iv" clause {
+            num "iv" "(iv)"
+            content "stock in the subsidiary corporation owned (within the meaning of subsection (d)(2)) by an organization (other than the parent corporation) to which section 501 (relating to certain educational and charitable organizations which are exempt from tax) applies and which is controlled directly or indirectly by the parent corporation or subsidiary corporation, by an individual, estate, or trust that is a principal stockholder (within the meaning of clause (ii)) of the parent corporation, by an officer of the parent corporation, or by any combination thereof."
+            hash "225438e3d648e8b503acff28bbc054c8cf2f16d11d04c733b3c3338afe8777d9"
+          }
+          hash "f0cfc7c956acbd5dc8ad68f1e8d81ddff89ed7d543ff73ee03d262eeffff66f2"
+        }
+        provision "/us/usc/t26/s1563/c/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Brother-sister controlled group"
+          chapeau "For purposes of subsection (a)(2), if 5 or fewer persons who are individuals, estates, or trusts (referred to in this subparagraph as “common owners”) own (within the meaning of subsection (d)(2)), 50 percent or more of the total combined voting power of all classes of stock entitled to vote or 50 percent or more of the total value of shares of all classes of stock in a corporation, the following stock of such corporation shall be treated as excluded stock—"
+          provision "/us/usc/t26/s1563/c/2/B/i" clause {
+            num "i" "(i)"
+            content "stock in such corporation held by an employees’ trust described in section 401(a) which is exempt from tax under section 501(a), if such trust is for the benefit of the employees of such corporation,"
+            hash "a7f8a9e87dc1462c0b13b2382971a7e28ceeaf96f73ece039a06e5e8755e1667"
+          }
+          provision "/us/usc/t26/s1563/c/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "stock in such corporation owned (within the meaning of subsection (d)(2)) by an employee of the corporation if such stock is subject to conditions which run in favor of any of such common owners (or such corporation) and which substantially restrict or limit the employee’s right (or if the employee constructively owns such stock, the direct owner’s right) to dispose of such stock. If a condition which limits or restricts the employee’s right (or the direct owner’s right) to dispose of such stock also applies to the stock held by any of the common owners pursuant to a bona fide reciprocal stock purchase arrangement, such condition shall not be treated as one which restricts or limits the employee’s right to dispose of such stock, or"
+            hash "4cda3209556e24df09ffb27a982c6c59041d4d054a883dd04916efa26b792cc6"
+          }
+          provision "/us/usc/t26/s1563/c/2/B/iii" clause {
+            num "iii" "(iii)"
+            content "stock in such corporation owned (within the meaning of subsection (d)(2)) by an organization to which section 501 (relating to certain educational and charitable organizations which are exempt from tax) applies and which is controlled directly or indirectly by such corporation, by an individual, estate, or trust that is a principal stockholder (within the meaning of subparagraph (A)(ii)) of such corporation, by an officer of such corporation, or by any combination thereof."
+            hash "4bb039f99117f62964be569ac164a9f14a6107cc4b224c6eb1980770687793d2"
+          }
+          hash "e786662374fd7e57b86c44de1e93e2222d989d703c6eafa16f3571683074c137"
+        }
+        hash "ab6c2c8d24f91fb2263ddca28ed37af2405b868d24fce213dbd2507d9c26e3df"
+      }
+      hash "925e2df5021351bf2ef2077496b1a12b4d2a7c6d9dd79be2068816f87fb5160a"
+    }
+    provision "/us/usc/t26/s1563/d" subsection {
+      num "d" "(d)"
+      heading "Rules for determining stock ownership"
+      provision "/us/usc/t26/s1563/d/1" paragraph {
+        num "1" "(1)"
+        heading "Parent-subsidiary controlled group"
+        chapeau "For purposes of determining whether a corporation is a member of a parent-subsidiary controlled group of corporations (within the meaning of subsection (a)(1)), stock owned by a corporation means—"
+        provision "/us/usc/t26/s1563/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "stock owned directly by such corporation, and"
+          hash "d34647eb41be2993b13835dc8f91ba79b7feb495887084c6bee9dc1a394ab812"
+        }
+        provision "/us/usc/t26/s1563/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "stock owned with the application of paragraphs (1), (2), and (3) of subsection (e)."
+          hash "70aa6d5940c090a96e00519ee108691baebbc40afb98ba0759ea96af82f73a72"
+        }
+        hash "f13246ea14e8678d32a3ea69f15b67cdd043047637396c090b1deeab0b5cd60d"
+      }
+      provision "/us/usc/t26/s1563/d/2" paragraph {
+        num "2" "(2)"
+        heading "Brother-sister controlled group"
+        chapeau "For purposes of determining whether a corporation is a member of a brother-sister controlled group of corporations (within the meaning of subsection (a)(2)), stock owned by a person who is an individual, estate, or trust means—"
+        provision "/us/usc/t26/s1563/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "stock owned directly by such person, and"
+          hash "a148e53831f7123685952089772727f3ab8f7a7eef2a097dc7be231e44faeb61"
+        }
+        provision "/us/usc/t26/s1563/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "stock owned with the application of subsection (e)."
+          hash "b69ae7d50752cf6109d2dca2811f2e99d6e989dbfea6ef61d4b2c1cb73a9210a"
+        }
+        hash "636286c781e68073edf515f969fb25b4caa32c10e32c7e1b7d9579b9a4aefcc2"
+      }
+      hash "7bb55f2807990a43cbade8306537854a62eb9b97a10f16a65858f44f64b9e411"
+    }
+    provision "/us/usc/t26/s1563/e" subsection {
+      num "e" "(e)"
+      heading "Constructive ownership"
+      provision "/us/usc/t26/s1563/e/1" paragraph {
+        num "1" "(1)"
+        heading "Options"
+        content "If any person has an option to acquire stock, such stock shall be considered as owned by such person. For purposes of this paragraph, an option to acquire such an option, and each one of a series of such options, shall be considered as an option to acquire such stock."
+        hash "6ea07053d5771531969b5a89aa4460d5a17471c6ebe094ff68c805c7c09d7d2a"
+      }
+      provision "/us/usc/t26/s1563/e/2" paragraph {
+        num "2" "(2)"
+        heading "Attribution from partnerships"
+        content "Stock owned, directly or indirectly, by or for a partnership shall be considered as owned by any partner having an interest of 5 percent or more in either the capital or profits of the partnership in proportion to his interest in capital or profits, whichever such proportion is the greater."
+        hash "8d4e8d5a77cfd15c28eb3bde4359e8acf3542df9ebf030fc8ef0d021570b3cbe"
+      }
+      provision "/us/usc/t26/s1563/e/3" paragraph {
+        num "3" "(3)"
+        heading "Attribution from estates or trusts"
+        provision "/us/usc/t26/s1563/e/3/A" subparagraph {
+          num "A" "(A)"
+          content "Stock owned, directly or indirectly, by or for an estate or trust shall be considered as owned by any beneficiary who has an actuarial interest of 5 percent or more in such stock, to the extent of such actuarial interest. For purposes of this subparagraph, the actuarial interest of each beneficiary shall be determined by assuming the maximum exercise of discretion by the fiduciary in favor of such beneficiary and the maximum use of such stock to satisfy his rights as a beneficiary."
+          hash "c8e314db7562d9a97ad5596b0b09bfd9ecc74ac3404e31c9217eceee70763818"
+        }
+        provision "/us/usc/t26/s1563/e/3/B" subparagraph {
+          num "B" "(B)"
+          content "Stock owned, directly or indirectly, by or for any portion of a trust of which a person is considered the owner under subpart E of part I of subchapter J (relating to grantors and others treated as substantial owners) shall be considered as owned by such person."
+          hash "6a89d9496820b1db85f75c0f7fd943c132c6bce2e97fb0b4f22dcb27f2e047b6"
+        }
+        provision "/us/usc/t26/s1563/e/3/C" subparagraph {
+          num "C" "(C)"
+          content "This paragraph shall not apply to stock owned by any employees’ trust described in section 401(a) which is exempt from tax under section 501(a)."
+          hash "eb5791914490d355a9d1ab596cd9d2990578da0e0622ce5fdf8aeeb390a48067"
+        }
+        hash "6bcee8f98da5b3309bfb043939d7d4edd1415a86c7f10c9b9ded5c4ff4cb385d"
+      }
+      provision "/us/usc/t26/s1563/e/4" paragraph {
+        num "4" "(4)"
+        heading "Attribution from corporations"
+        content "Stock owned, directly or indirectly, by or for a corporation shall be considered as owned by any person who owns (within the meaning of subsection (d)) 5 percent or more in value of its stock in that proportion which the value of the stock which such person so owns bears to the value of all the stock in such corporation."
+        hash "edffb20707697ef8e18eb4f3750139eed2a812b39c3f08163ae0ac3959fea65b"
+      }
+      provision "/us/usc/t26/s1563/e/5" paragraph {
+        num "5" "(5)"
+        heading "Spouse"
+        chapeau "An individual shall be considered as owning stock in a corporation owned, directly or indirectly, by or for his spouse (other than a spouse who is legally separated from the individual under a decree of divorce whether interlocutory or final, or a decree of separate maintenance), except in the case of a corporation with respect to which each of the following conditions is satisfied for its taxable year—"
+        provision "/us/usc/t26/s1563/e/5/A" subparagraph {
+          num "A" "(A)"
+          content "The individual does not, at any time during such taxable year, own directly any stock in such corporation;"
+          hash "0fbe2746148684165903442666d325e685344957da60eb8e5ea9de96790f7808"
+        }
+        provision "/us/usc/t26/s1563/e/5/B" subparagraph {
+          num "B" "(B)"
+          content "The individual is not a director or employee and does not participate in the management of such corporation at any time during such taxable year;"
+          hash "51a380d64f4e047612a25fcdf891d0d2b0639995cadd4f63c393d95319bd78ef"
+        }
+        provision "/us/usc/t26/s1563/e/5/C" subparagraph {
+          num "C" "(C)"
+          content "Not more than 50 percent of such corporation’s gross income for such taxable year was derived from royalties, rents, dividends, interest, and annuities; and"
+          hash "4da84a2fbfb80e38ec1c1b9aad04fbe1241f7743b322d4e4a444a7895c4ce344"
+        }
+        provision "/us/usc/t26/s1563/e/5/D" subparagraph {
+          num "D" "(D)"
+          content "Such stock in such corporation is not, at any time during such taxable year, subject to conditions which substantially restrict or limit the spouse’s right to dispose of such stock and which run in favor of the individual or his children who have not attained the age of 21 years."
+          hash "23f61fde4d5aaa9b6ff6b9758c3167faf90f2aebe3988297a619a217f79488c7"
+        }
+        hash "c35b5c4efcc7d9aa78286710ea5d2e131e7f8806e35ab64da3fc16e1fc0dc56d"
+      }
+      provision "/us/usc/t26/s1563/e/6" paragraph {
+        num "6" "(6)"
+        heading "Children, grandchildren, parents, and grandparents"
+        provision "/us/usc/t26/s1563/e/6/A" subparagraph {
+          num "A" "(A)"
+          heading "Minor children"
+          content "An individual shall be considered as owning stock owned, directly or indirectly, by or for his children who have not attained the age of 21 years, and, if the individual has not attained the age of 21 years, the stock owned, directly or indirectly, by or for his parents."
+          hash "9513a1b459ef5bfb1b630c979679cb98c3a69e642d5b64e167bf9a425a0b030b"
+        }
+        provision "/us/usc/t26/s1563/e/6/B" subparagraph {
+          num "B" "(B)"
+          heading "Adult children and grandchildren"
+          content "An individual who owns (within the meaning of subsection (d)(2), but without regard to this subparagraph) more than 50 percent of the total combined voting power of all classes of stock entitled to vote or more than 50 percent of the total value of shares of all classes of stock in a corporation shall be considered as owning the stock in such corporation owned, directly or indirectly, by or for his parents, grandparents, grandchildren, and children who have attained the age of 21 years."
+          hash "24dfc9e7631665295efdc2a1f831598cab17b3a154ea5aa4382a21db00b3a0a6"
+        }
+        provision "/us/usc/t26/s1563/e/6/C" subparagraph {
+          num "C" "(C)"
+          heading "Adopted child"
+          content "For purposes of this section, a legally adopted child of an individual shall be treated as a child of such individual by blood."
+          hash "ca3e872863c4df5d24819d734133eb50965619b9621fdc13d666ce5dabf5164c"
+        }
+        hash "2a14de662b48344434f776565e7fde35e4e6a57653921f98ab3f0352ef0ba420"
+      }
+      hash "c2ebb171ced2d9c2b5e9ecb2857604384a74602e91d9dd5dc75d2b2c582e9c63"
+    }
+    provision "/us/usc/t26/s1563/f" subsection {
+      num "f" "(f)"
+      heading "Other definitions and rules"
+      provision "/us/usc/t26/s1563/f/1" paragraph {
+        num "1" "(1)"
+        heading "Employee defined"
+        content "For purposes of this section the term “employee” has the same meaning such term is given by paragraphs (1) and (2) of section 3121(d)."
+        hash "dba6b138b26c6bf049f1dc71466cd6f7ca4c21294521f52e720e0712a6dfcfaa"
+      }
+      provision "/us/usc/t26/s1563/f/2" paragraph {
+        num "2" "(2)"
+        heading "Operating rules"
+        provision "/us/usc/t26/s1563/f/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Except as provided in subparagraph (B), stock constructively owned by a person by reason of the application of paragraph (1), (2), (3), (4), (5), or (6) of subsection (e) shall, for purposes of applying such paragraphs, be treated as actually owned by such person."
+          hash "8a80ed6fa6509a081cba09746a792915bf512a8596f1b3b701bfdf431833432d"
+        }
+        provision "/us/usc/t26/s1563/f/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Members of family"
+          content "Stock constructively owned by an individual by reason of the application of paragraph (5) or (6) of subsection (e) shall not be treated as owned by him for purposes of again applying such paragraphs in order to make another the constructive owner of such stock."
+          hash "1338e0c9d4e15fcde79a5ec06ffd67435673f7ec255d052cddb8045690ba072f"
+        }
+        hash "09434be1450fac88b90df315ae876422ca38be18813220cb36e457f1a21903d1"
+      }
+      provision "/us/usc/t26/s1563/f/3" paragraph {
+        num "3" "(3)"
+        heading "Special rules"
+        chapeau "For purposes of this section—"
+        provision "/us/usc/t26/s1563/f/3/A" subparagraph {
+          num "A" "(A)"
+          content "If stock may be considered as owned by a person under subsection (e)(1) and under any other paragraph of subsection (e), it shall be considered as owned by him under subsection (e)(1)."
+          hash "6ac3af60df38555ac8efff0e680f6102f32912042319701e57f2fec2dc909baa"
+        }
+        provision "/us/usc/t26/s1563/f/3/B" subparagraph {
+          num "B" "(B)"
+          content "If stock is owned (within the meaning of subsection (d)) by two or more persons, such stock shall be considered as owned by the person whose ownership of such stock results in the corporation being a component member of a controlled group. If by reason of the preceding sentence, a corporation would (but for this sentence) become a component member of two controlled groups, it shall be treated as a component member of one controlled group. The determination as to the group of which such corporation is a component member shall be made under regulations prescribed by the Secretary which are consistent with the purposes of this part."
+          hash "475727237d8e6c6c4686f6f244ca19d6405ad58d5cf4094af348238532ffe2f2"
+        }
+        provision "/us/usc/t26/s1563/f/3/C" subparagraph {
+          num "C" "(C)"
+          content "If stock is owned by a person within the meaning of subsection (d) and such ownership results in the corporation being a component member of a controlled group, such stock shall not be treated as excluded stock under subsection (c)(2), if by reason of treating such stock as excluded stock the result is that such corporation is not a component member of a controlled group of corporations."
+          hash "55677c8b39c68f38b3515452605827cd5009255bf54055552daa8276614c205d"
+        }
+        hash "44c7c2b675ecc5019276dd0394ad9d6f32945e4a57628dda4b1cc4da4d8afd71"
+      }
+      provision "/us/usc/t26/s1563/f/4" paragraph {
+        num "4" "(4)"
+        heading "Franchised corporation"
+        chapeau "If—"
+        provision "/us/usc/t26/s1563/f/4/A" subparagraph {
+          num "A" "(A)"
+          content "a parent corporation (as defined in subsection (c)(2)(A)), or a common owner (as defined in subsection (c)(2)(B)), of a corporation which is a member of a controlled group of corporations is under a duty (arising out of a written agreement) to sell stock of such corporation (referred to in this paragraph as “franchised corporation”) which is franchised to sell the products of another member, or the common owner, of such controlled group;"
+          hash "b4145e3b9e0234bfb6b6787db2a444b0193ce9c601c212e4344bdc72e7492536"
+        }
+        provision "/us/usc/t26/s1563/f/4/B" subparagraph {
+          num "B" "(B)"
+          content "such stock is to be sold to an employee (or employees) of such franchised corporation pursuant to a bona fide plan designed to eliminate the stock ownership of the parent corporation or of the common owner in the franchised corporation;"
+          hash "df315f808e4838d07b26dbb8501ddb27088edd912669994bc38d8f36acc30877"
+        }
+        provision "/us/usc/t26/s1563/f/4/C" subparagraph {
+          num "C" "(C)"
+          chapeau "such plan—"
+          provision "/us/usc/t26/s1563/f/4/C/i" clause {
+            num "i" "(i)"
+            content "provides a reasonable selling price for such stock, and"
+            hash "4018d59ad26c913c95d6c6450d872890f6bdb9e17b9fe0ee47fa058fdea8387f"
+          }
+          provision "/us/usc/t26/s1563/f/4/C/ii" clause {
+            num "ii" "(ii)"
+            content "requires that a portion of the employee’s share of the profits of such corporation (whether received as compensation or as a dividend) be applied to the purchase of such stock (or the purchase of notes, bonds, debentures or other similar evidence of indebtedness of such franchised corporation held by such parent corporation or common owner);"
+            hash "2075b7b8c5561d5000ba5128adb6d975c1dcd7a45af125ed7c80afd43adfaef1"
+          }
+          hash "7c4ec0c5831c1b626c499dd7e5ea04f4d08f978a7246b304857886ef7cca788a"
+        }
+        provision "/us/usc/t26/s1563/f/4/D" subparagraph {
+          num "D" "(D)"
+          content "such employee (or employees) owns directly more than 20 percent of the total value of shares of all classes of stock in such franchised corporation;"
+          hash "3632f95c1f9024f13bb64c4095f5125b04028b3cfadf71e31af579e828fa319f"
+        }
+        provision "/us/usc/t26/s1563/f/4/E" subparagraph {
+          num "E" "(E)"
+          content "more than 50 percent of the inventory of such franchised corporation is acquired from members of the controlled group, the common owner, or both; and"
+          hash "3d244c25ab53b3da0f8b55059d4b4d7153686bd6dbd346856987fa74f5f9f3ee"
+        }
+        provision "/us/usc/t26/s1563/f/4/F" subparagraph {
+          num "F" "(F)"
+          content "all of the conditions contained in subparagraphs (A), (B), (C), (D), and (E) have been met for one-half (or more) of the number of days preceding the December 31 included within the taxable year (or if the taxable year does not include December 31, the last day of such year) of the franchised corporation,"
+          hash "d822eb1641b33ee949936ad91d8f96831e745e37aad0f23bdf264370a273b0fc"
+        }
+        continuation "then such franchised corporation shall be treated as an excluded member of such group, under subsection (b)(2), for such taxable year."
+        hash "8d5f9c4e95b580ee1969062f51ec1f5f9cf036db19ef187c31b3f10cf0df6bb0"
+      }
+      provision "/us/usc/t26/s1563/f/5" paragraph {
+        num "5" "(5)"
+        heading "Brother-sister controlled group definition for provisions other than this part"
+        provision "/us/usc/t26/s1563/f/5/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Except as specifically provided in an applicable provision, subsection (a)(2) shall be applied to an applicable provision as if it read as follows:"
+          hash "442e08c95b4e360c008f69c180b6cd0cc17aee9f61e35880d6ae79045a45e7ae"
+        }
+        hash "2fdd457579759a30f86002feb02e50e0dbcea1c30f3b10d3b9a31296a077c606"
+      }
+      provision "/us/usc/t26/s1563/f/2~2" paragraph {
+        num "2" "“(2)"
+        heading "Brother-sister controlled group"
+        chapeau "“Two or more corporations if 5 or fewer persons who are individuals, estates, or trusts own (within the meaning of subsection (d)(2) stock possessing—"
+        provision "/us/usc/t26/s1563/f/2~2/A" subparagraph {
+          num "A" "“(A)"
+          content "at least 80 percent of the total combined voting power of all classes of stock entitled to vote, or at least 80 percent of the total value of shares of all classes of stock, of each corporation, and"
+          hash "b9e286928928d2dc0a1118842177655477a98b7c02364d1034d59d19e485ea03"
+        }
+        provision "/us/usc/t26/s1563/f/2~2/B" subparagraph {
+          num "B" "“(B)"
+          content "more than 50 percent of the total combined voting power of all classes of stock entitled to vote or more than 50 percent of the total value of shares of all classes of stock of each corporation, taking into account the stock ownership of each such person only to the extent such stock ownership is identical with respect to each such corporation.”"
+          hash "9e3a97cbb462739a289ad936e019983350283bb498f96ac1f0b453e5ab60df71"
+        }
+        provision "/us/usc/t26/s1563/f/2~2/B~2" subparagraph {
+          num "B" "(B)"
+          heading "Applicable provision"
+          content "For purposes of this paragraph, an applicable provision is any provision of law (other than this part) which incorporates the definition of controlled group of corporations under subsection (a)."
+          hash "db5b562724835c20cd8ea58447002e76cf5b840ef9172ca904f59d2eef7c1f2e"
+        }
+        hash "fe162a1f65b578fd4e7800105aaef1185d56ad67c8fbc0c9787ceb20446a4a48"
+      }
+      hash "1a2f0897b6f4b8d9fbaf8225f232822efcd78988008523a46a8f2e390727697e"
+    }
+    hash "d77ca34d72d40c6def4e604da3606b0d6ed5ca29ad0c307b5679e03859cdada7"
+  }
+  credit "(Added " ["Pub. L. 88–272, title II, § 235(a)" -> "/us/pl/88/272/tII/s235/a"] ", Feb. 26, 1964, " ["78 Stat. 120" -> "/us/stat/78/120"] "; amended " ["Pub. L. 91–172, title IV, § 401(c)" -> "/us/pl/91/172/tIV/s401/c"] ", (d), Dec. 30, 1969, " ["83 Stat. 602" -> "/us/stat/83/602"] "; " ["Pub. L. 91–373, title I, § 102(b)" -> "/us/pl/91/373/tI/s102/b"] ", Aug. 10, 1970, " ["84 Stat. 696" -> "/us/stat/84/696"] "; " ["Pub. L. 94–455, title XIX, § 1906(b)(13)(A)" -> "/us/pl/94/455/tXIX/s1906/b/13/A"] ", Oct. 4, 1976, " ["90 Stat. 1834" -> "/us/stat/90/1834"] "; " ["Pub. L. 98–369, div. A, title II, § 211(b)(22)" -> "/us/pl/98/369/dA/tII/s211/b/22"] ", July 18, 1984, " ["98 Stat. 757" -> "/us/stat/98/757"] "; " ["Pub. L. 99–514, title X, § 1024(c)(17)" -> "/us/pl/99/514/tX/s1024/c/17"] ", Oct. 22, 1986, " ["100 Stat. 2408" -> "/us/stat/100/2408"] "; " ["Pub. L. 100–647, title I, § 1018(s)(3)(A)" -> "/us/pl/100/647/tI/s1018/s/3/A"] ", Nov. 10, 1988, " ["102 Stat. 3587" -> "/us/stat/102/3587"] "; " ["Pub. L. 108–357, title VIII, § 900(a)" -> "/us/pl/108/357/tVIII/s900/a"] ", (b), Oct. 22, 2004, " ["118 Stat. 1650" -> "/us/stat/118/1650"] ".)"
+  note "/us/usc/t26/s1563/note/editorialNotes/pl.108.357/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—Subsec. (a)(2). " ["Pub. L. 108–357, § 900(a)" -> "/us/pl/108/357/s900/a"] ", substituted “possessing” for “possessing—”, struck out “(B)” before “more than 50 percent of the total combined voting power”, and struck out subpar. (A) which read as follows: “at least 80 percent of the total combined voting power of all classes of stock entitled to vote or at least 80 percent of the total value of shares of all classes of the stock of each corporation, and”."
+    p "Subsec. (f)(5). " ["Pub. L. 108–357, § 900(b)" -> "/us/pl/108/357/s900/b"] ", added par. (5)."
+    p "1988—Subsec. (d)(1)(B). " ["Pub. L. 100–647" -> "/us/pl/100/647"] " substituted “paragraphs (1), (2), and (3) of subsection (e)” for “subsection (e)(1)”."
+    p "1986—Subsec. (b)(2)(D). " ["Pub. L. 99–514" -> "/us/pl/99/514"] " struck out “or section 821” after “section 801”."
+    p "1984—Subsecs. (a)(4), (b)(2)(D). " ["Pub. L. 98–369" -> "/us/pl/98/369"] " substituted “section 801” for “section 802”."
+    p "1976—Subsecs. (b)(4), (f)(3)(B). " ["Pub. L. 94–455" -> "/us/pl/94/455"] " struck out “or his delegate” after “Secretary”."
+    p "1970—Subsec. (f)(1). " ["Pub. L. 91–373" -> "/us/pl/91/373"] " substituted “by paragraphs (1) and (2) of section 2131(d)” for “in section 3306(i)”."
+    p "1969—Subsec. (a)(2). " ["Pub. L. 91–172, § 401(c)" -> "/us/pl/91/172/s401/c"] ", redesignated existing provisions with minor changes as par. (A) and added par. (B)."
+    p "Subsec. (c)(2)(A)(iv). " ["Pub. L. 91–172, § 401(d)(1)" -> "/us/pl/91/172/s401/d/1"] ", added cl. (iv)."
+    p "Subsec. (c)(2)(B). " ["Pub. L. 91–172, § 401(d)(2)" -> "/us/pl/91/172/s401/d/2"] ", substituted “5 or fewer persons who are individuals, estates, or trusts (referred to in this subparagraph as ‘common owners’) own” for “a person who is an individual, estate, or trust (referred to in this paragraph as ‘common owner’) owns” and in cl. (ii), substituted “any of such common owners”, “any of the common owners” for “such common owner” and “the common owner”, respectively and added cl. (iii)."
+    hash "62ca8857339edc3935f90847cb719be05d40ca7be2e8479a6aedff89604505e1"
+  }
+  note "/us/usc/t26/s1563/note/statutoryNotes/pl.108.357/effective-date-of-2004-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2004 Amendment"
+    p ["Pub. L. 108–357, title VIII, § 900(c)" -> "/us/pl/108/357/tVIII/s900/c"] ", Oct. 22, 2004, " ["118 Stat. 1650" -> "/us/stat/118/1650"] ", provided that:"
+    quoted "/us/pl/108/357/tVIII/s900/c" {
+      p "“The amendments made by this section [amending this section] shall apply to taxable years beginning after the date of the enactment of this Act [Oct. 22, 2004].”"
+    }
+    hash "376653ede94cf331f7fa793bd8fa61424c1ab5c476f003d94efe1241ab4d2065"
+  }
+  note "/us/usc/t26/s1563/note/statutoryNotes/pl.100.647/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p ["Pub. L. 100–647, title I, § 1018(s)(3)(B)" -> "/us/pl/100/647/tI/s1018/s/3/B"] ", Nov. 10, 1988, " ["102 Stat. 3587" -> "/us/stat/102/3587"] ", provided that:"
+    quoted "/us/pl/100/647/tI/s1018/s/3/B" {
+      p "“The amendment made by subparagraph (A) [amending this section] shall apply to taxable years beginning after the date of the enactment of this Act [Nov. 10, 1988].”"
+    }
+    hash "c15fce5e9d57841fabf55df220713524ec03158b68a21e1c5b69f9976cfd8f46"
+  }
+  note "/us/usc/t26/s1563/note/statutoryNotes/pl.99.514/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["Pub. L. 99–514" -> "/us/pl/99/514"] " applicable to taxable years beginning after Dec. 31, 1986, see " ["section 1024(e) of Pub. L. 99–514" -> "/us/pl/99/514/s1024/e"] ", set out as a note under " ["section 831 of this title" -> "/us/usc/t26/s831"] "."
+    hash "b328f1b357b6024f7db7dd61daed53f20d9beecd051da03ac013c190e39d7e72"
+  }
+  note "/us/usc/t26/s1563/note/statutoryNotes/pl.98.369/effective-date-of-1984-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p "Amendment by " ["Pub. L. 98–369" -> "/us/pl/98/369"] " applicable to taxable years beginning after Dec. 31, 1983, see " ["section 215 of Pub. L. 98–369" -> "/us/pl/98/369/s215"] ", set out as an Effective Date note under " ["section 801 of this title" -> "/us/usc/t26/s801"] "."
+    hash "e9e34bb0611ecc0b10dd02082d67ed08cbb526a517faa537da4d9594e596a4c0"
+  }
+  note "/us/usc/t26/s1563/note/statutoryNotes/pl.91.172/effective-date-of-1969-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1969 Amendment"
+    p "Amendment by " ["Pub. L. 91–172" -> "/us/pl/91/172"] " applicable with respect to taxable years ending on or after Dec. 31, 1970, see " ["section 401(h)(3) of Pub. L. 91–172" -> "/us/pl/91/172/s401/h/3"] ", set out as a note under " ["section 1561 of this title" -> "/us/usc/t26/s1561"] "."
+    hash "31650f3d7ee2996aa099d0b1b0205f3700a763ab14742095505a6842831599a4"
+  }
+  note "/us/usc/t26/s1563/note/statutoryNotes/pl.88.272/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable with respect to taxable years ending after Dec. 31, 1963, see " ["section 235(d) of Pub. L. 88–272" -> "/us/pl/88/272/s235/d"] ", set out as an Effective Date of 1964 Amendment note under " ["section 269 of this title" -> "/us/usc/t26/s269"] "."
+    hash "569bd75a1564a44ad090263f6a6af21b8f37868db42f8a669bc7f0cb6a944682"
+  }
+  definition "/us/usc/t26/s1563/a" {
+    term "controlled group of corporations"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t26/stA/ch6/schB/ptII"
+    basis restated
+  }
+  definition "/us/usc/t26/s1563/c/1" {
+    term "stock"
+    kind does_not_include
+    words "For purposes of this part"
+    region "/us/usc/t26/stA/ch6/schB/ptII"
+    basis restated
+  }
+  layers {
+    operative "d77ca34d72d40c6def4e604da3606b0d6ed5ca29ad0c307b5679e03859cdada7"
+    enacted "d61703d41f8eca1abea8fdd4259f9cd2217df5fb5753a76e74b423991ac05a37"
+    editorial "881fcc7822b4cfebfde65ac1b41841e037cadf95f51caa6b3d5bc14a7994185f"
+  }
+}

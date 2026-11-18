@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t30/s101" {
+  within "/us/usc/t30/ch3/schIII"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s101" section {
+    num "101" "§ 101."
+    heading "Omitted"
+    status omitted
+    hash "45f7a1b33b1324c21f828c0160a0193c573d76b61562ee06f390cc4d455acd3e"
+  }
+  note "/us/usc/t30/s101/note/editorialNotes/act.1897-02-11.ch216/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section, " ["act Feb. 11, 1897, ch. 216" -> "/us/act/1897-02-11/ch216"] ", " ["29 Stat. 526" -> "/us/stat/29/526"] ", related to entry of mineral oil lands under placer mining laws. See section 181 et seq. of this title."
+    hash "d632408c7ec3b7d1629e1e2ea4292d5c2a8594ed0b1d864d83b3b29e0bb2012a"
+  }
+  note "/us/usc/t30/s101/note/statutoryNotes/nolaw/savings-provision" enacted {
+    group statutoryNotes
+    topic "savings"
+    heading "Savings Provision"
+    p ["Section 193 of this title" -> "/us/usc/t30/s193"] " contains a savings provision protecting valid claims in existence on Feb. 20, 1920."
+    hash "604391260131d873663fa54c62d49c614d94cea9d6a79918d3ca454817fb939a"
+  }
+  layers {
+    operative "45f7a1b33b1324c21f828c0160a0193c573d76b61562ee06f390cc4d455acd3e"
+    enacted "2c034c371e7ce665abb61c4810d41316908ec08db75fb4d298f65f78263a727b"
+    editorial "3aa57dc61c4ec73ed2389a40e0daacb57b6b57393f27eb26642ade4922806c89"
+  }
+}

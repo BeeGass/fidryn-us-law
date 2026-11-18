@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t10/s1091a" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1091a" section {
+    num "1091a" "§ 1091a."
+    heading "Identification in patient medical records of affiliation of certain non-Department of Defense health care providers"
+    provision "/us/usc/t10/s1091a/a" subsection {
+      num "a" "(a)"
+      heading "Requirement.—"
+      content "The Secretary of Defense shall ensure that medical records of the Department of Defense include the organizational affiliation of any independent health care contractor identified in such medical records."
+      hash "690120d95a7682083e265c8761fde69fb3470a8332b795ce9aa2a328694d318e"
+    }
+    provision "/us/usc/t10/s1091a/b" subsection {
+      num "b" "(b)"
+      heading "Independent Health Care Contractor Defined.—"
+      chapeau "In this section, the term “independent health care contractor” means a health care provider who meets the following criteria:"
+      provision "/us/usc/t10/s1091a/b/1" paragraph {
+        num "1" "(1)"
+        content "The health care provider is a nonpersonal services contractor, or an employee of such a contractor, pursuant to subpart 37.4 of the Federal Acquisition Regulation, or other applicable regulation."
+        hash "d9dfb41e73a27e959718ac9f02a9ded9068c8e83c8e51ed3f2bb84d50b46d411"
+      }
+      provision "/us/usc/t10/s1091a/b/2" paragraph {
+        num "2" "(2)"
+        content "The health care provider provides health care services under this chapter in any military medical treatment facility (as defined in " ["section 1073c(j) of this title" -> "/us/usc/t10/s1073c/j"] ") or other location under the jurisdiction of the Secretary of Defense, including an operational clinic."
+        hash "ecbe5cb10c38d1b94c710917a7edb8b6fed66aa93ae631c7c17526809de4925a"
+      }
+      hash "793b693a5e6142aeb7e6171c9aac889d505a16920109549899e32fccbe766a6a"
+    }
+    hash "3317634f48006356581f44b1ef8a817cd6eaab8d17afd34b3efceabb78be67e8"
+  }
+  credit "(Added " ["Pub. L. 118–159, div. A, title VII, § 711" -> "/us/pl/118/159/dA/tVII/s711"] ", Dec. 23, 2024, " ["138 Stat. 1947" -> "/us/stat/138/1947"] "; amended " ["Pub. L. 119–60, div. A, title VII, § 711(b)" -> "/us/pl/119/60/dA/tVII/s711/b"] ", Dec. 18, 2025, " ["139 Stat. 919" -> "/us/stat/139/919"] ".)"
+  note "/us/usc/t10/s1091a/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (b)(2). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " substituted “section 1073c(j)” for “section 1073c(i)”."
+    hash "65f209b46b55f3be1a3ffc5646a43f468b574056293378c727566fda52d54a74"
+  }
+  definition "/us/usc/t10/s1091a/b" {
+    term "independent health care contractor"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1091a"
+    basis enacted
+  }
+  layers {
+    operative "3317634f48006356581f44b1ef8a817cd6eaab8d17afd34b3efceabb78be67e8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "70a27e3a743cef14e42a47ed14b7bbb92e6b2332f6c7e902b34a2ed97ef837a1"
+  }
+}

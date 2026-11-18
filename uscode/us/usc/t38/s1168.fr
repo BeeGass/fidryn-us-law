@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t38/s1168" {
+  within "/us/usc/t38/ptII/ch11/schVI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1168" section {
+    num "1168" "§ 1168."
+    heading "Medical nexus examinations for toxic exposure risk activities"
+    provision "/us/usc/t38/s1168/a" subsection {
+      num "a" "(a)"
+      heading "Medical Examinations and Medical Opinions.—"
+      provision "/us/usc/t38/s1168/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "Except as provided in subsection (b), if a veteran submits to the Secretary a claim for compensation for a service-connected disability under " ["section 1110 of this title" -> "/us/usc/t38/s1110"] " with evidence of a disability and evidence of participation in a toxic exposure risk activity during active military, naval, air, or space service, and such evidence is not sufficient to establish a service connection for the disability, the Secretary shall—"
+        provision "/us/usc/t38/s1168/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "provide the veteran with a medical examination under " ["section 5103A(d) of this title" -> "/us/usc/t38/s5103A/d"] "; and"
+          hash "01d048c760135f50941de7987e46d2cd38c1c194380a07ea23ba2ae7b264ef3c"
+        }
+        provision "/us/usc/t38/s1168/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "obtain a medical opinion (to be requested by the Secretary in connection with the medical examination under subparagraph (A)) as to whether it is at least as likely as not that there is a nexus between the disability and the toxic exposure risk activity."
+          hash "7b1f7154030320be0ae57ef1187c44bc87487306de8c66aa06025a257d67ffde"
+        }
+        hash "e76681c11d042617d0b559a0e307ef18e15088e71845d1724d3f7929ea70c063"
+      }
+      provision "/us/usc/t38/s1168/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "When providing the Secretary with a medical opinion under paragraph (1)(B) for a veteran, the health care provider shall consider—"
+        provision "/us/usc/t38/s1168/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "the total potential exposure through all applicable military deployments of the veteran; and"
+          hash "22b877f90fdd0da1d536ef0a3a413ab4f4c226d6930943b141f42937beba10de"
+        }
+        provision "/us/usc/t38/s1168/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "the synergistic, combined effect of all toxic exposure risk activities of the veteran."
+          hash "35eb7400c4b60877e5498576ce0233423025563691ffab4dc93bbfc4ebc33077"
+        }
+        hash "3a57a4aaafefd14ca275212429259a59021e54acdbc60c4e203ea37f35c7a3d6"
+      }
+      provision "/us/usc/t38/s1168/a/3" paragraph {
+        num "3" "(3)"
+        content "The requirement under paragraph (2)(B) shall not be construed as requiring a health care provider to consider the synergistic, combined effect of each of the substances, chemicals, and airborne hazards identified in the list under " ["section 1119(b)(2) of this title" -> "/us/usc/t38/s1119/b/2"] "."
+        hash "7b232d9fa687e9260e427390cb0805a8d8f8928d7c186b0e6ac64170672ac088"
+      }
+      hash "3ac3e8901a24b042ab762b8bc915e588cff67b8d9bc3bea01fe90a7a41417fd0"
+    }
+    provision "/us/usc/t38/s1168/b" subsection {
+      num "b" "(b)"
+      heading "Exception.—"
+      content "Subsection (a) shall not apply if the Secretary determines there is no indication of an association between the disability claimed by the veteran and the toxic exposure risk activity for which the veteran submitted evidence."
+      hash "0e77395eb78b88955fc8c4fae6ca1b9be19515e6c4751959be918ae676126869"
+    }
+    provision "/us/usc/t38/s1168/c" subsection {
+      num "c" "(c)"
+      heading "Toxic Exposure Risk Activity Defined.—"
+      content "In this section, the term “toxic exposure risk activity” has the meaning given that term in " ["section 1710(e)(4) of this title" -> "/us/usc/t38/s1710/e/4"] "."
+      hash "d048858201ec76a90b704333088f1a0d2540ac0c893a623d0ed80fea45c45449"
+    }
+    hash "3b806eab9998242f0c3fc347fd771eb83d389d737189d91f4f9afe15bc3f1516"
+  }
+  credit "(Added " ["Pub. L. 117–168, title III, § 303" -> "/us/pl/117/168/tIII/s303"] ", Aug. 10, 2022, " ["136 Stat. 1779" -> "/us/stat/136/1779"] ".)"
+  definition "/us/usc/t38/s1168/c" {
+    term "toxic exposure risk activity"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s1168"
+    basis enacted
+    borrowed_from "/us/usc/t38/s1710/e/4"
+  }
+  layers {
+    operative "3b806eab9998242f0c3fc347fd771eb83d389d737189d91f4f9afe15bc3f1516"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c8c9486ade8a4da6349a06e69c5227fe26fd2815873f15f24436625f1be56cd4"
+  }
+}

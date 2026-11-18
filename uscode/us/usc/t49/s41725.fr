@@ -1,0 +1,98 @@
+edition 2
+module "/us/usc/t49/s41725" {
+  within "/us/usc/t49/stVII/ptA/sptii/ch417/schI"
+  source "usc49.xml"
+  positive_law true
+  provision "/us/usc/t49/s41725" section {
+    num "41725" "§ 41725."
+    heading "Prohibition on certain cell phone voice communications"
+    provision "/us/usc/t49/s41725/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition.—"
+      chapeau "The Secretary of Transportation shall issue regulations—"
+      provision "/us/usc/t49/s41725/a/1" paragraph {
+        num "1" "(1)"
+        content "to prohibit an individual on an aircraft from engaging in voice communications using a mobile communications device during a flight of that aircraft in scheduled passenger interstate or intrastate air transportation; and"
+        hash "53c6d9506e1061cc83f6bde39b1834fa3b97b356098b78be5985222b316d88bd"
+      }
+      provision "/us/usc/t49/s41725/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "that exempt from the prohibition described in paragraph (1) any—"
+        provision "/us/usc/t49/s41725/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "member of the flight crew on duty on an aircraft;"
+          hash "9186eaa52941ae8127823814c587dff5e4715197d6f08dbe298c3d3a59fb03b0"
+        }
+        provision "/us/usc/t49/s41725/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "flight attendant on duty on an aircraft; and"
+          hash "0cc3d25dfad21ada6403e12144b067abfa5fe4faf34afd43d86b7ad8b7de0338"
+        }
+        provision "/us/usc/t49/s41725/a/2/C" subparagraph {
+          num "C" "(C)"
+          content "Federal law enforcement officer acting in an official capacity."
+          hash "5816562909f0523f7c708b9bb3e88577ceea7e3253e9234eb1b14af335b6281e"
+        }
+        hash "3f34d6a8e330c4cc7edc8cd7b5b2a2b3d1f97fa8350f89cbac2658bf72a697e2"
+      }
+      hash "35e60ccb413ec0623846305e17d8eb57543aa98f07ea0b04c41eb47e01ec988c"
+    }
+    provision "/us/usc/t49/s41725/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section, the following definitions apply:"
+      provision "/us/usc/t49/s41725/b/1" paragraph {
+        num "1" "(1)"
+        heading "Flight.—"
+        content "The term “flight” means, with respect to an aircraft, the period beginning when the aircraft takes off and ending when the aircraft lands."
+        hash "e320b1ed40f2815735a59f9c9aeabdf87c18fa9e3930915f1abe38329fee4591"
+      }
+      provision "/us/usc/t49/s41725/b/2" paragraph {
+        num "2" "(2)"
+        heading "Mobile communications device.—"
+        provision "/us/usc/t49/s41725/b/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general.—"
+          content "The term “mobile communications device” means any portable wireless telecommunications equipment utilized for the transmission or reception of voice data."
+          hash "f5cf27f1c056e189db831fa46a24482460fa1e8acf9f226e21ad533bffe1c5e1"
+        }
+        provision "/us/usc/t49/s41725/b/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitation.—"
+          content "The term “mobile communications device” does not include a phone installed on an aircraft."
+          hash "d233dd860e5cdaf5b42abb20322de1f88bd136a6169ba7e0ef3437577e114a15"
+        }
+        hash "82e9323a0f319d7e9c84bc30fdf9e214000a3388ac34e6b26f54076908a8be2b"
+      }
+      hash "e109a9560509252df81aa5e1e71068d1f43f238101dad7d65b7b68b953456c1a"
+    }
+    hash "cc47922b9141e17ce0c68778eb8bee5834a7810ecc0cf5941cf6f0202e599601"
+  }
+  credit "(Added " ["Pub. L. 115–254, div. B, title IV, § 403(a)" -> "/us/pl/115/254/dB/tIV/s403/a"] ", Oct. 5, 2018, " ["132 Stat. 3328" -> "/us/stat/132/3328"] ".)"
+  definition "/us/usc/t49/s41725/b/1" {
+    term "flight"
+    kind means
+    words "In this section"
+    region "/us/usc/t49/s41725"
+    basis enacted
+  }
+  definition "/us/usc/t49/s41725/b/2/A" {
+    term "mobile communications device"
+    kind means
+    words "In this section"
+    region "/us/usc/t49/s41725"
+    basis enacted
+  }
+  definition "/us/usc/t49/s41725/b/2/B" {
+    term "mobile communications device"
+    kind does_not_include
+    words "In this section"
+    region "/us/usc/t49/s41725"
+    basis enacted
+  }
+  layers {
+    operative "cc47922b9141e17ce0c68778eb8bee5834a7810ecc0cf5941cf6f0202e599601"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c6183e7bc16bea0c2c1c129c498be2c6875891c1dec865a4fe6a8bc52d3aecd0"
+  }
+}

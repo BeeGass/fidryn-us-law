@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t28/s530B" {
+  within "/us/usc/t28/ptII/ch31"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s530B" section {
+    num "530B" "§ 530B."
+    heading "Ethical standards for attorneys for the Government"
+    provision "/us/usc/t28/s530B/a" subsection {
+      num "a" "(a)"
+      content "An attorney for the Government shall be subject to State laws and rules, and local Federal court rules, governing attorneys in each State where such attorney engages in that attorney’s duties, to the same extent and in the same manner as other attorneys in that State."
+      hash "92795734f3f7150bdefbfb14beb6c3cb7ea5e0bc34564c95a3032cc647b4854d"
+    }
+    provision "/us/usc/t28/s530B/b" subsection {
+      num "b" "(b)"
+      content "The Attorney General shall make and amend rules of the Department of Justice to assure compliance with this section."
+      hash "b74a6dbfa77fc562041b1e6b725f1e90f5c0dea4ea4ffd84198fbf27c8b86141"
+    }
+    provision "/us/usc/t28/s530B/c" subsection {
+      num "c" "(c)"
+      content "As used in this section, the term “attorney for the Government” includes any attorney described in section 77.2(a) of part 77 of title 28 of the Code of Federal Regulations and also includes any independent counsel, or employee of such a counsel, appointed under chapter 40."
+      hash "7ca0766ca53dd06e12e40b30921f7c70a9c4299cc44521736b6a50fc3cc7b8a8"
+    }
+    hash "b0f989dd973178bc4e8adc3017b4b262b133dad73ee86758091f58de9d0d6845"
+  }
+  credit "(Added " ["Pub. L. 105–277, div. A, § 101(b) [title VIII, § 801(a)]" -> "/us/pl/105/277/dA/s101/b/tVIII/s801/a"] ", Oct. 21, 1998, " ["112 Stat. 2681–50" -> "/us/stat/112/2681-50"] ", 2681–118.)"
+  note "/us/usc/t28/s530B/note/statutoryNotes/pl.105.277/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 105–277, div. A, § 101(b) [title VIII, § 801(c)]" -> "/us/pl/105/277/dA/s101/b/tVIII/s801/c"] ", Oct. 21, 1998, " ["112 Stat. 2681–50" -> "/us/stat/112/2681-50"] ", 2681–119, provided that:"
+    quoted "/us/pl/105/277/dA/s101/b/tVIII/s801/c" {
+      p "“The amendments made by this section [enacting this section] shall take effect 180 days after the date of the enactment of this Act [Oct. 21, 1998] and shall apply during that portion of fiscal year 1999 that follows that taking effect, and in each succeeding fiscal year.”"
+    }
+    hash "2a964860bf40d90aafe4f19386793218398bd23af05848c299c8392ae34cc291"
+  }
+  definition "/us/usc/t28/s530B/c" {
+    term "attorney for the Government"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t28/s530B"
+    basis enacted
+  }
+  layers {
+    operative "b0f989dd973178bc4e8adc3017b4b262b133dad73ee86758091f58de9d0d6845"
+    enacted "2bb183c6a94a56145bc0c139abb02a0a1745f61fd4e6cd0275787863ec7b7c6e"
+    editorial "6ef14d4f0f6dca2927db3d562e0e7206408ce464d2e5032e8c1eebb83ebfdf72"
+  }
+}

@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t18/s40A" {
+  within "/us/usc/t18/ptI/ch2"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s40A" section {
+    num "40A" "§ 40A."
+    heading "Operation of unauthorized unmanned aircraft over wildfires"
+    provision "/us/usc/t18/s40A/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Except as provided in subsection (b), an individual who operates an unmanned aircraft and knowingly or recklessly interferes with a wildfire suppression, or law enforcement or emergency response efforts" mark "1" 1 " related to a wildfire suppression, shall be fined under this title, imprisoned for not more than 2 years, or both."
+      hash "3b4155a1ff9f818567e3b058cdd42d875698916f0f9ea4578c93309ace85e1eb"
+    }
+    provision "/us/usc/t18/s40A/b" subsection {
+      num "b" "(b)"
+      heading "Exceptions.—"
+      content "This section does not apply to the operation of an unmanned aircraft conducted by a unit or agency of the United States Government or of a State, tribal, or local government (including any individual conducting such operation pursuant to a contract or other agreement entered into with the unit or agency) for the purpose of protecting the public safety and welfare, including firefighting, law enforcement, or emergency response."
+      hash "8b2340db252368c6e9c9ce366c8b901bb3bbdd88c6427235e9eeaf09c4927187"
+    }
+    provision "/us/usc/t18/s40A/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section, the following definitions apply:"
+      provision "/us/usc/t18/s40A/c/1" paragraph {
+        num "1" "(1)"
+        heading "Unmanned aircraft.—"
+        content "The term “unmanned aircraft” has the meaning given the term in " ["section 44801 of title 49" -> "/us/usc/t49/s44801"] ", United States Code."
+        hash "ced18eaf90484a6b357481c21afedc2bd501b0c7bec5ae989d91bcd5a493dc17"
+      }
+      provision "/us/usc/t18/s40A/c/2" paragraph {
+        num "2" "(2)"
+        heading "Wildfire.—"
+        content "The term “wildfire” has the meaning given that term in section 2 of the Emergency Wildfire Suppression Act (" ["42 U.S.C. 1856m" -> "/us/usc/t42/s1856m"] ")."
+        hash "72d169be41a52e915a56291a892929cc3b2e22cf335ac1ad6ac0dcaa29fb98f2"
+      }
+      provision "/us/usc/t18/s40A/c/3" paragraph {
+        num "3" "(3)"
+        heading "Wildfire suppression.—"
+        content "The term “wildfire suppression” means an effort to contain, extinguish, or suppress a wildfire."
+        hash "eb3fbbcd71c115dbe0f1e5e8f421d398ba1fc5d4ea5a993c16868d45480e08ed"
+      }
+      hash "6e5c775f128fe184da4531ce23316eca04ebc6b2e01c2c041517b309dfda0c0a"
+    }
+    hash "80273c5ac9e586e4309f2074e7eac66ccaec84a7b59c945779c3b647f3a3b0ea"
+  }
+  credit "(Added " ["Pub. L. 115–254, div. B, title III, § 382(a)" -> "/us/pl/115/254/dB/tIII/s382/a"] ", Oct. 5, 2018, " ["132 Stat. 3320" -> "/us/stat/132/3320"] ".)"
+  footnote 1 "1" {
+    p "So in original. Probably should be “effort”."
+  }
+  definition "/us/usc/t18/s40A/c/1" {
+    term "unmanned aircraft"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t18/s40A"
+    basis enacted
+    borrowed_from "/us/usc/t49/s44801"
+  }
+  definition "/us/usc/t18/s40A/c/2" {
+    term "wildfire"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t18/s40A"
+    basis enacted
+    borrowed_from "/us/usc/t42/s1856m"
+  }
+  definition "/us/usc/t18/s40A/c/3" {
+    term "wildfire suppression"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s40A"
+    basis enacted
+  }
+  layers {
+    operative "80273c5ac9e586e4309f2074e7eac66ccaec84a7b59c945779c3b647f3a3b0ea"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "75b78e8e4b0eda6c15e9341880849f874cc62a0a73e9dbd4c48f7b8870cb61fc"
+  }
+}

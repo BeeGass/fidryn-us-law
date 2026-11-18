@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t6/s217" {
+  within "/us/usc/t6/ch1/schIV/ptB"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s217" section {
+    num "217" "§ 217."
+    heading "Allocation of resources by the Secretary"
+    provision "/us/usc/t6/s217/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Secretary shall ensure that adequate staffing is provided to assure that levels of customs revenue services provided on the day before the effective date of this chapter shall continue to be provided."
+      hash "28b2606c17d0231c189cf61219814011c5e78d3843b83025d5d449695b87eecf"
+    }
+    provision "/us/usc/t6/s217/b" subsection {
+      num "b" "(b)"
+      heading "Notification of Congress"
+      chapeau "The Secretary shall notify the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate at least 90 days prior to taking any action which would—"
+      provision "/us/usc/t6/s217/b/1" paragraph {
+        num "1" "(1)"
+        content "result in any significant reduction in customs revenue services, including hours of operation, provided at any office within the Department or any port of entry;"
+        hash "f065d6fed56a52cf459d17038d695b1b2dd547e6650c1b72b47c3aa2de4d3931"
+      }
+      provision "/us/usc/t6/s217/b/2" paragraph {
+        num "2" "(2)"
+        content "eliminate or relocate any office of the Department which provides customs revenue services; or"
+        hash "6312edaaaf9b4daa5c980535d716e16b2ceff941d24bc8e9816d20a253341229"
+      }
+      provision "/us/usc/t6/s217/b/3" paragraph {
+        num "3" "(3)"
+        content "eliminate any port of entry."
+        hash "1ec4d78347a7ebd6840d1ea795a99d62e006552fd4559572fe642da10ff5da0b"
+      }
+      hash "d8410e5c6fbe3639d7068ffe717404ea6c1b31a071cbc5e103727e5ac246b923"
+    }
+    provision "/us/usc/t6/s217/c" subsection {
+      num "c" "(c)"
+      heading "Definition"
+      content "In this section, the term “customs revenue services” means those customs revenue functions described in paragraphs (1) through (6) and paragraph (8) of " ["section 215 of this title" -> "/us/usc/t6/s215"] "."
+      hash "254e2d7dbd463b4d90a6aab9f57f1f011665ab99adc58e63685d5e5b823c737d"
+    }
+    hash "409a605ef187fa1e27e77f7f9ce20bde40b0d2b3b45b082a665dd203893c3a50"
+  }
+  credit "(" ["Pub. L. 107–296, title IV, § 417" -> "/us/pl/107/296/tIV/s417"] ", Nov. 25, 2002, " ["116 Stat. 2181" -> "/us/stat/116/2181"] ".)"
+  note "/us/usc/t6/s217/note/editorialNotes/pl.107.296/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The effective date of this chapter, referred to in subsec. (a), is 60 days after Nov. 25, 2002, see " ["section 4 of Pub. L. 107–296" -> "/us/pl/107/296/s4"] ", set out as an Effective Date note under " ["section 101 of this title" -> "/us/usc/t6/s101"] "."
+    hash "6cd567c70eb0ffca9318804a940d47af1d2ee044e7300a52210dda18cccbedc0"
+  }
+  definition "/us/usc/t6/s217/c" {
+    term "customs revenue services"
+    kind means
+    words "In this section"
+    region "/us/usc/t6/s217"
+    basis restated
+  }
+  layers {
+    operative "409a605ef187fa1e27e77f7f9ce20bde40b0d2b3b45b082a665dd203893c3a50"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "db9cbe59c120c2d39eff39d20e013c126eea82f846b3051319625d9fb19ad3db"
+  }
+}

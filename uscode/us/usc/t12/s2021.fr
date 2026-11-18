@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t12/s2021" {
+  within "/us/usc/t12/ch23/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s2021" section {
+    num "2021" "§ 2021."
+    heading "Loans through associations or agents"
+    provision "/us/usc/t12/s2021/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Farm Credit Banks shall, except as otherwise herein provided, make loans of the type authorized under " ["section 2015(a) of this title" -> "/us/usc/t12/s2015/a"] " through a Federal land bank association chartered to serve the territory in which the real estate of the borrower is located."
+      hash "eda399e7d198e10f39fbcd8d56b46ef4ae2ea147fa12082dd0a31f0b1a03e68a"
+    }
+    provision "/us/usc/t12/s2021/b" subsection {
+      num "b" "(b)"
+      heading "No active association"
+      content "If there is no active association chartered to serve territory where the real estate is located, the bank may make the loan directly or through such bank or trust company or savings or other financial institution as such bank may designate."
+      hash "bf6b76b9da6a84df957584a61f71bf87dd5e8f1db520d1d0f8bc33454bf5abdb"
+    }
+    provision "/us/usc/t12/s2021/c" subsection {
+      num "c" "(c)"
+      heading "Purchase of stock required"
+      content "When the loan is not made through a Federal land bank association, the applicant shall purchase stock in the bank in accordance with the capitalization requirements provided for in the bylaws of the bank."
+      hash "c2a0b2b88e166cc18ad077ce26ee5bd6043fe6d0e7468e485119d23b2ffa33cb"
+    }
+    hash "76d33004b964a3729a65068fb2e3d007c498136e9c89ad2fadc49f34de87f49f"
+  }
+  credit "(" ["Pub. L. 92–181, title I, § 1" -> "/us/pl/92/181/tI/s1"] ".13, as added " ["Pub. L. 100–233, title IV, § 401" -> "/us/pl/100/233/tIV/s401"] ", Jan. 6, 1988, " ["101 Stat. 1628" -> "/us/stat/101/1628"] ".)"
+  note "/us/usc/t12/s2021/note/editorialNotes/pl.92.181/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1.13 of " ["Pub. L. 92–181" -> "/us/pl/92/181"] " was classified to " ["section 2031 of this title" -> "/us/usc/t12/s2031"] " prior to the general amendment of this subchapter by " ["Pub. L. 100–233, § 401" -> "/us/pl/100/233/s401"] "."
+    hash "843f9a80e500bd9565c36e8c800857d57fcd9aa5b56204eb4dd132cbb49674f1"
+  }
+  note "/us/usc/t12/s2021/note/statutoryNotes/pl.100.233/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–233, title IV, § 401" -> "/us/pl/100/233/tIV/s401"] ", Jan. 6, 1988, " ["101 Stat. 1622" -> "/us/stat/101/1622"] ", provided that this section is effective 6 months after Jan. 6, 1988."
+    hash "f1255aab92fe2f472f1a247750c650483466db240f137da13bd3ced7e48c899f"
+  }
+  layers {
+    operative "76d33004b964a3729a65068fb2e3d007c498136e9c89ad2fadc49f34de87f49f"
+    enacted "b7d8a1ee2c6346870649fd6a0490125042de3d6d222cac540f02c676ee31feef"
+    editorial "b8f8ea4a5f40fa821baae83950cefd5ef39b2228c5bc9849ea84af1998bd1422"
+  }
+}

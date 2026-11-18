@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t38/s7803" {
+  within "/us/usc/t38/ptV/ch78"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7803" section {
+    num "7803" "§ 7803."
+    heading "Operation of Service"
+    provision "/us/usc/t38/s7803/a" subsection {
+      num "a" "(a)"
+      heading "Primary Beneficiaries.—"
+      chapeau "Canteens operated by the Service shall be primarily for the use and benefit of—"
+      provision "/us/usc/t38/s7803/a/1" paragraph {
+        num "1" "(1)"
+        content "veterans hospitalized or domiciled at the facilities at which canteen services are provided; and"
+        hash "a109f0aeebc79b6bd39cfa2814de642898e67a53b892fd889b0905b8e5df95d2"
+      }
+      provision "/us/usc/t38/s7803/a/2" paragraph {
+        num "2" "(2)"
+        content "other veterans who are enrolled under " ["section 1705 of this title" -> "/us/usc/t38/s1705"] "."
+        hash "a4f493dbda10df91d237552ac93c81b942b23c445010a5d487bba12158d6b941"
+      }
+      hash "c152f409568b66d23eedec3b9b83d29c6d833454e6add0216d68290980683ca9"
+    }
+    provision "/us/usc/t38/s7803/b" subsection {
+      num "b" "(b)"
+      heading "Other Authorized Users.—"
+      chapeau "Service at such canteens may also be furnished to—"
+      provision "/us/usc/t38/s7803/b/1" paragraph {
+        num "1" "(1)"
+        content "personnel of the Department and recognized veterans’ organizations who are employed at a facility at which canteen services are provided and to other persons so employed;"
+        hash "adf110f99a5b866dd2a962e80b89ade86b924b50d2e91dc9dce57b51ac075d2c"
+      }
+      provision "/us/usc/t38/s7803/b/2" paragraph {
+        num "2" "(2)"
+        content "the families of persons referred to in paragraph (1) who reside at the facility; and"
+        hash "2062a0ede454bac5f6ba12072c711d50e0e14be2c09e4fb2fbf163d2caa49509"
+      }
+      provision "/us/usc/t38/s7803/b/3" paragraph {
+        num "3" "(3)"
+        content "relatives and other persons while visiting a person specified in this section."
+        hash "3aaad54ee63f734101dfd22dfb0e2e337a5845900fb8af202a9474d55a3dc9f5"
+      }
+      hash "a89185228ae7ebb2da72ef947a5ac3d359d9d3a23a4ac9a4a0a7b9163d16849e"
+    }
+    hash "d9d70ac358550228933144125457e195e616bf2ba90bddd76db2d34d58ce1121"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1249" -> "/us/stat/72/1249"] ", § 4203; renumbered § 7803 and amended " ["Pub. L. 102–40, title IV, § 402(a)" -> "/us/pl/102/40/tIV/s402/a"] ", (b)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; " ["Pub. L. 102–83, § 4(a)(3)" -> "/us/pl/102/83/s4/a/3"] ", (4), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] "; " ["Pub. L. 106–117, title III, § 302" -> "/us/pl/106/117/tIII/s302"] ", Nov. 30, 1999, " ["113 Stat. 1572" -> "/us/stat/113/1572"] "; " ["Pub. L. 108–422, title VI, § 603" -> "/us/pl/108/422/tVI/s603"] ", Nov. 30, 2004, " ["118 Stat. 2397" -> "/us/stat/118/2397"] ".)"
+  note "/us/usc/t38/s7803/note/editorialNotes/pl.108.422/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—" ["Pub. L. 108–422" -> "/us/pl/108/422"] " amended text of section generally. Prior to amendment, text read as follows: “The canteens at hospitals and homes of the Department shall be primarily for the use and benefit of veterans hospitalized or domiciled at such hospitals and homes. Service at such canteens may also be furnished to personnel of the Department and recognized veterans’ organizations employed at such hospitals and homes and to other persons so employed, to the families of all the foregoing persons who reside at the hospital or home concerned, and to relatives and other persons while visiting any of the persons named in this section.”"
+    p "1999—" ["Pub. L. 106–117" -> "/us/pl/106/117"] " struck out subsec. (a) designation and substituted “in this section” for “in this subsection; however, service to any person not hospitalized, domiciled, or residing at the hospital or home shall be limited to the sale of merchandise or services for consumption or use on the premises” and struck out subsec. (b) which read as follows: “Service at canteens other than those established at hospitals and homes shall be limited to sales of merchandise and services for consumption or use on the premises, to personnel employed at such establishments, their visitors, and other persons at such establishments on official business.”"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4203 of this title" -> "/us/usc/t38/s4203"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Department” for “Veterans’ Administration” in two places."
+    hash "486015623bb0de4babb6f2149baa6a108dde22e7a7c14c8a2722754a170d21fa"
+  }
+  layers {
+    operative "d9d70ac358550228933144125457e195e616bf2ba90bddd76db2d34d58ce1121"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2150cb8daeb4824aafe43ef7b9868e7cb61f4f3497fc4619ff65629f48d26278"
+  }
+}

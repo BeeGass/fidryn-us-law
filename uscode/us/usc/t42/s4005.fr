@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t42/s4005" {
+  within "/us/usc/t42/ch50"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s4005" section {
+    num "4005" "§ 4005."
+    heading "Definitions applicable to Homeowner Flood Insurance Affordability Act of 2014"
+    chapeau "For purposes of this title," mark "1" 1 " the following definitions shall apply:"
+    provision "/us/usc/t42/s4005/1" paragraph {
+      num "1" "(1)"
+      heading "Administrator"
+      content "The term “Administrator” means the Administrator of the Federal Emergency Management Agency."
+      hash "14182c9e9fb825431ae733afd649a97f6cc70fcdb1ee0935a4a9be12263c52c6"
+    }
+    provision "/us/usc/t42/s4005/2" paragraph {
+      num "2" "(2)"
+      heading "National Flood Insurance Program"
+      content "The term “National Flood Insurance Program” means the program established under the National Flood Insurance Act of 1968 (" ["42 U.S.C. 4001" -> "/us/usc/t42/s4001"] " et seq.)."
+      hash "b5a51b0d74d4c5e58aab5727384439667a589bf5dbdae9110e1315350672a209"
+    }
+    hash "fc70c43f3799425aa5638732d661ad3c5e7e8bf89200b6162a439d53bf30246b"
+  }
+  credit "(" ["Pub. L. 113–89, § 2" -> "/us/pl/113/89/s2"] ", Mar. 21, 2014, " ["128 Stat. 1020" -> "/us/stat/128/1020"] ".)"
+  note "/us/usc/t42/s4005/note/editorialNotes/pl.113.89/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This title, referred to in text, probably should read “this Act”, meaning " ["Pub. L. 113–89" -> "/us/pl/113/89"] ", Mar. 21, 2014, " ["128 Stat. 1020" -> "/us/stat/128/1020"] ", known as the Homeowner Flood Insurance Affordability Act of 2014, which does not contain titles. For complete classification of this Act to the Code, see Short Title of 2014 Amendment note set out under " ["section 4001 of this title" -> "/us/usc/t42/s4001"] " and Tables."
+    p "The National Flood Insurance Act of 1968, referred to in par. (2), is title XIII of " ["Pub. L. 90–448" -> "/us/pl/90/448"] ", Aug. 1, 1968, " ["82 Stat. 572" -> "/us/stat/82/572"] ", which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 4001 of this title" -> "/us/usc/t42/s4001"] " and Tables."
+    hash "1bf468a80fe6d0f17931c278e84f9327f933bebbd32fedaeb909f6d77f9db98f"
+  }
+  note "/us/usc/t42/s4005/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Homeowner Flood Insurance Affordability Act of 2014, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter."
+    hash "0be6a5bd1477e34ed72d2f237cb29ec0b1af98bc149fd0c8f6e184f6620b9cfb"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t42/s4005/1" {
+    term "Administrator"
+    kind means
+    words "For purposes of this title"
+    region "/us/usc/t42"
+    basis restated
+    see_note "/us/usc/t42/s4005/note/editorialNotes/pl.113.89/references-in-text"
+  }
+  definition "/us/usc/t42/s4005/2" {
+    term "National Flood Insurance Program"
+    kind means
+    words "For purposes of this title"
+    region "/us/usc/t42"
+    basis restated
+    see_note "/us/usc/t42/s4005/note/editorialNotes/pl.113.89/references-in-text"
+  }
+  layers {
+    operative "fc70c43f3799425aa5638732d661ad3c5e7e8bf89200b6162a439d53bf30246b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e5428b576f2ffaf111bd382031d3aee8a5915dc9750de4e4e21627ef0067d120"
+  }
+}

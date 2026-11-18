@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t10/s255" {
+  within "/us/usc/t10/stA/ptI/ch13"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s255" section {
+    num "255" "§ 255."
+    heading "Guam and Virgin Islands included as “State”"
+    content "For purposes of this chapter, the term “State” includes Guam and the Virgin Islands."
+    hash "45243c237cf1ca978e41ab396bcd088b2e630e80f6a84182dff9d53e4ced964a"
+  }
+  credit "(Added " ["Pub. L. 90–497, § 11" -> "/us/pl/90/497/s11"] ", Sept. 11, 1968, " ["82 Stat. 847" -> "/us/stat/82/847"] ", § 335; amended " ["Pub. L. 96–513, title V, § 511(11)(A)" -> "/us/pl/96/513/tV/s511/11/A"] ", Dec. 12, 1980, " ["94 Stat. 2920" -> "/us/stat/94/2920"] "; " ["Pub. L. 109–163, div. A, title X, § 1057(a)(8)" -> "/us/pl/109/163/dA/tX/s1057/a/8"] ", Jan. 6, 2006, " ["119 Stat. 3441" -> "/us/stat/119/3441"] "; renumbered § 255, " ["Pub. L. 114–328, div. A, title XII, § 1241(a)(2)" -> "/us/pl/114/328/dA/tXII/s1241/a/2"] ", Dec. 23, 2016, " ["130 Stat. 2497" -> "/us/stat/130/2497"] ".)"
+  note "/us/usc/t10/s255/note/editorialNotes/pl.114.328/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2016—" ["Pub. L. 114–328" -> "/us/pl/114/328"] " renumbered " ["section 335 of this title" -> "/us/usc/t10/s335"] " as this section."
+    p "2006—" ["Pub. L. 109–163" -> "/us/pl/109/163"] " struck out “the unincorporated territories of” before “Guam”."
+    p "1980—" ["Pub. L. 96–513" -> "/us/pl/96/513"] " inserted “and Virgin Islands” after “Guam” in section catchline and inserted provision respecting applicability to the Virgin Islands."
+    hash "01a266b9cbcda652da8e567ccf711c235be5a7306a4fc03cceba1fd39343112b"
+  }
+  note "/us/usc/t10/s255/note/statutoryNotes/pl.96.513/effective-date-of-1980-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1980 Amendment"
+    p "Amendment by " ["Pub. L. 96–513" -> "/us/pl/96/513"] " effective Dec. 12, 1980, see " ["section 701(b)(3) of Pub. L. 96–513" -> "/us/pl/96/513/s701/b/3"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t10/s101"] "."
+    hash "9c389dbefe9e83ffe4e8787b0228bf5be1806983c4b94070367df5f334ab5115"
+  }
+  note "/us/usc/t10/s255/note/statutoryNotes/pl.90.497/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 90–497, § 11" -> "/us/pl/90/497/s11"] ", Sept. 11, 1968, " ["82 Stat. 847" -> "/us/stat/82/847"] ", provided that this section is effective on date of enactment of " ["Pub. L. 90–497" -> "/us/pl/90/497"] ", which was approved on Sept. 11, 1968."
+    hash "f38fa6bf3a13fc1fe97be5afb9f3f62a4a970f04c0f9f41fba33345ff1bf2599"
+  }
+  definition "/us/usc/t10/s255" {
+    term "State"
+    kind includes
+    words "For purposes of this chapter"
+    region "/us/usc/t10/stA/ptI/ch13"
+    basis enacted
+  }
+  layers {
+    operative "45243c237cf1ca978e41ab396bcd088b2e630e80f6a84182dff9d53e4ced964a"
+    enacted "7e0229f049087ea392a50ad2c9db1a4e2ca88097d05665ac6da25bd5f0e73e08"
+    editorial "1e440a647a4a4e5d6b4b9d40553c096552ef24789a33fd882473d95948038f44"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s428a" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s428a" section {
+    num "428a" "§ 428a."
+    heading "Transferred"
+    status transferred
+    hash "9f6b793a53342ec4171e3a54869c11e372ce569182530ea7685ff5f91400288d"
+  }
+  note "/us/usc/t7/s428a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 428a was editorially reclassified as " ["section 2268a of this title" -> "/us/usc/t7/s2268a"] "."
+    hash "5b721f95470458bd0ab3425d692f18c8bee1632d58bcf7c1dc3c324a496084ef"
+  }
+  layers {
+    operative "9f6b793a53342ec4171e3a54869c11e372ce569182530ea7685ff5f91400288d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "958eecf2049611faa738b6575389b9b40c0e51ff97bc070cc7435053423482ce"
+  }
+}

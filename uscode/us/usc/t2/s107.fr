@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s107" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s107" section {
+    num "107" "§ 107."
+    heading "Transferred"
+    status transferred
+    hash "984913f31f8a15379544d9a0aa758dbf3028bcae751256aa35d393e29d1dfd4f"
+  }
+  note "/us/usc/t2/s107/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 107 was editorially reclassified as " ["section 6570 of this title" -> "/us/usc/t2/s6570"] "."
+    hash "910c413d5e0e201a72a42533d5bc9f9affdac4691ebcc6ce0595fd4abf2108e0"
+  }
+  layers {
+    operative "984913f31f8a15379544d9a0aa758dbf3028bcae751256aa35d393e29d1dfd4f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f66fc5c9394d1616f22c58a25fe5358ccad6762e98fea5e01cd72b78b380c564"
+  }
+}

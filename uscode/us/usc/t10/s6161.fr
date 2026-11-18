@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t10/s6161" {
+  within "/us/usc/t10/stA/ptVI/sptB/ch603"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s6161" section {
+    num "6161" "§ 6161."
+    heading "Annual Selected Acquisition Reports on certain hardware relating to defense nuclear nonproliferation"
+    provision "/us/usc/t10/s6161/a" subsection {
+      num "a" "(a)"
+      heading "Annual Selected Acquisition Reports.—"
+      provision "/us/usc/t10/s6161/a/1" paragraph {
+        num "1" "(1)"
+        content "At the end of each fiscal year, the Administrator shall submit to the congressional defense committees a report on each covered hardware project. The reports shall be known as Selected Acquisition Reports for the covered hardware project concerned."
+        hash "2204d759215c4df8e27c3332b1a5a907a60b5d904336afc82e254fbc94d8c6c2"
+      }
+      provision "/us/usc/t10/s6161/a/2" paragraph {
+        num "2" "(2)"
+        content "The information contained in the Selected Acquisition Report for a fiscal year for a covered hardware project shall be the information contained in the Selected Acquisition Report for such fiscal year for a major defense acquisition program under section 4351 or any successor system, expressed in terms of the covered hardware project."
+        hash "d6374cfae79b4a56fa30cba6fca51cb79ce9132da76f50bf929bf94eac05f1ed"
+      }
+      hash "47c69eecb40f9d52c823ffb7283325f33111b1fa9d365386a9dcd586da47f89b"
+    }
+    provision "/us/usc/t10/s6161/b" subsection {
+      num "b" "(b)"
+      heading "Covered Hardware Project Defined.—"
+      chapeau "In this section, the term “covered hardware project” means a project carried out under the defense nuclear nonproliferation research and development program that—"
+      provision "/us/usc/t10/s6161/b/1" paragraph {
+        num "1" "(1)"
+        content "is focused on the production and deployment of hardware, including with respect to the development and deployment of satellites or satellite payloads; and"
+        hash "c26eb2f6d68ecb0244b1d1228da3b3a331dd3e8265d92731eec72c92fa353190"
+      }
+      provision "/us/usc/t10/s6161/b/2" paragraph {
+        num "2" "(2)"
+        content "exceeds $500,000,000 in total program cost over the course of five years."
+        hash "a1f5a92395fe6ddf7fdbf752d127c1b5fb87cce1666753bb7b8cdd960509b10c"
+      }
+      hash "ecda21fd61eb1425ec489f86e7ea1261fb1369ee595214e3d2742d1ba5ce73b4"
+    }
+    hash "c64c172bbfb594fe3f4a297a85a215373d14b95295ba1af2e1dfc82bd7107910"
+  }
+  credit "(Added and amended " ["Pub. L. 119–60, div. C, title XXXI, § 3111(a)" -> "/us/pl/119/60/dC/tXXXI/s3111/a"] ", (d)(2), Dec. 18, 2025, " ["139 Stat. 1385" -> "/us/stat/139/1385"] ", 1462.)"
+  note "/us/usc/t10/s6161/note/editorialNotes/pl.119.60/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 6161 was renumbered " ["section 8271 of this title" -> "/us/usc/t10/s8271"] "."
+    p "Provisions similar to those in this section were contained in " ["section 2577 of Title 50" -> "/us/usc/t50/s2577"] ", War and National Defense, prior to repeal by " ["Pub. L. 119–60, § 3111(b)(1)" -> "/us/pl/119/60/s3111/b/1"] "."
+    hash "bf9341e9ba128df10c98c2f57974d26ec2188d9c7b5b8552a3aa679b32c1b909"
+  }
+  note "/us/usc/t10/s6161/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 119–60, § 3111(d)(2)(B)" -> "/us/pl/119/60/s3111/d/2/B"] ", realigned margins."
+    p "Subsec. (a). " ["Pub. L. 119–60, § 3111(d)(2)(A)" -> "/us/pl/119/60/s3111/d/2/A"] ", struck out pars. (1) and (2) headings which read as follows: “In general” and “Matters included”, respectively."
+    hash "d11d7e8e3c85931702437f97cb0704ae897d0930b895cca47081d9ba5f167076"
+  }
+  definition "/us/usc/t10/s6161/b" {
+    term "covered hardware project"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s6161"
+    basis enacted
+  }
+  layers {
+    operative "c64c172bbfb594fe3f4a297a85a215373d14b95295ba1af2e1dfc82bd7107910"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "30aac74ef7b10cfa9192d234b81c1acc175eac7f267b8cf69735a98bf03ebcae"
+  }
+}

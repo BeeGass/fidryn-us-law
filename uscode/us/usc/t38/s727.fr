@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t38/s727" {
+  within "/us/usc/t38/ptI/ch7/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s727" section {
+    num "727" "§ 727."
+    heading "Reassignment of senior executives"
+    provision "/us/usc/t38/s727/a" subsection {
+      num "a" "(a)"
+      heading "Approval of Reassignments.—"
+      content "No individual employed in a senior executive position at the Department may be reassigned to another such position at the Department unless such reassignment is approved in writing and signed by the Secretary."
+      hash "e63254f6398cdccab33729c761dfba61b4b534b5d8433999ab6ac8cbfbb55b8d"
+    }
+    provision "/us/usc/t38/s727/b" subsection {
+      num "b" "(b)"
+      heading "Semiannual Reports Required.—"
+      provision "/us/usc/t38/s727/b/1" paragraph {
+        num "1" "(1)"
+        content "Not later than June 30 and December 31 of each year, the Secretary shall submit to Congress a report on the reassignment of individuals employed in senior executive positions at the Department to other such positions at the Department during the period covered by the report."
+        hash "6b581fe4761b62bf0c648481696e653959b175771c325850215697127df4be3c"
+      }
+      provision "/us/usc/t38/s727/b/2" paragraph {
+        num "2" "(2)"
+        content "Each report submitted under paragraph (1) shall describe the purpose of each reassignment and the costs associated with such reassignment."
+        hash "5c33ee8ead5340373e693071f88b3f64f22409f54fff7988fa30f8f9790f3cad"
+      }
+      provision "/us/usc/t38/s727/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "For purposes of paragraph (2), costs associated with a reassignment may only include the following:"
+        provision "/us/usc/t38/s727/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "A salary increase."
+          hash "ead3ae661f57f07da0ae6d72e2d509da32da59eec8ce6cc5e87f20f4e82538a0"
+        }
+        provision "/us/usc/t38/s727/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "Temporary travel expenses for the individual or the family of the individual."
+          hash "5e9b62f6f4192a79adbaa680666c86dca20e7fa8d96f17ac3e7dba954c0ae084"
+        }
+        provision "/us/usc/t38/s727/b/3/C" subparagraph {
+          num "C" "(C)"
+          content "Moving expenses."
+          hash "0489a49253264062f935c9e5c68c1996a13da39db66e102c6a340ccaab9635a9"
+        }
+        provision "/us/usc/t38/s727/b/3/D" subparagraph {
+          num "D" "(D)"
+          content "A paid incentive."
+          hash "c12a8064258f75e1f0c630aae21dafeede31ba07f674016ce1a280eeafaa0591"
+        }
+        hash "ecc3728ea9610aaa09db3261abd2367de6ae4ac211bfe937f6d06802b6e5c1ab"
+      }
+      hash "1a912c3a0fdf68a47faf30c894c84ec53d63febebef6283ff863ac0b3978f12c"
+    }
+    provision "/us/usc/t38/s727/c" subsection {
+      num "c" "(c)"
+      heading "Senior Executive Position Defined.—"
+      content "In this section, the term “senior executive position” has the meaning given such term in " ["section 713(d) of this title" -> "/us/usc/t38/s713/d"] "."
+      hash "3c93793220f373aa441add6a3b08bc9a20814a436357d365421042fbaefd40a3"
+    }
+    hash "295a5ed637fb5c038bc89359dcc6c54a83766385b86f2cef47e525fa21042a94"
+  }
+  credit "(Added " ["Pub. L. 115–188, § 2(a)" -> "/us/pl/115/188/s2/a"] ", June 21, 2018, " ["132 Stat. 1490" -> "/us/stat/132/1490"] ".)"
+  definition "/us/usc/t38/s727/c" {
+    term "senior executive position"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s727"
+    basis enacted
+    borrowed_from "/us/usc/t38/s713/d"
+  }
+  layers {
+    operative "295a5ed637fb5c038bc89359dcc6c54a83766385b86f2cef47e525fa21042a94"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4dd5c6fd88a8f29738bd2f152eaee5d57aabf32467d9cb08ede3516eef3fadb9"
+  }
+}

@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t18/s474A" {
+  within "/us/usc/t18/ptI/ch25"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s474A" section {
+    num "474A" "§ 474A."
+    heading "Deterrents to counterfeiting of obligations and securities"
+    provision "/us/usc/t18/s474A/a" subsection {
+      num "a" "(a)"
+      content "Whoever has in his control or possession, after a distinctive paper has been adopted by the Secretary of the Treasury for the obligations and other securities of the United States, any similar paper adapted to the making of any such obligation or other security, except under the authority of the Secretary of the Treasury, is guilty of a class B felony."
+      hash "2ab9bf23b02816799f7b9bf497d018e2ddf076e3eac070d3616183f4596b8357"
+    }
+    provision "/us/usc/t18/s474A/b" subsection {
+      num "b" "(b)"
+      content "Whoever has in his control or possession, after a distinctive counterfeit deterrent has been adopted by the Secretary of the Treasury for the obligations and other securities of the United States by publication in the Federal Register, any essentially identical feature or device adapted to the making of any such obligation or security, except under the authority of the Secretary of the Treasury, is guilty of a class B felony."
+      hash "72a4899fbccf0c8bfbb99bb283da128acffdb08de17b697f0c119a7e4950e8ae"
+    }
+    provision "/us/usc/t18/s474A/c" subsection {
+      num "c" "(c)"
+      chapeau "As used in this section—"
+      provision "/us/usc/t18/s474A/c/1" paragraph {
+        num "1" "(1)"
+        content "the term “distinctive paper” includes any distinctive medium of which currency is made, whether of wood pulp, rag, plastic substrate, or other natural or artificial fibers or materials; and"
+        hash "5e569a0c176c896205e0ed7d0efb23e6244a19fa51fcfb3a85b0e362925002aa"
+      }
+      provision "/us/usc/t18/s474A/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "the term “distinctive counterfeit deterrent” includes any ink, watermark, seal, security thread, optically variable device, or other feature or device;"
+        provision "/us/usc/t18/s474A/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "in which the United States has an exclusive property interest; or"
+          hash "3c587fc2100a791933b35502eab5517bd353ef5a006767e21e5a71eb6386526f"
+        }
+        provision "/us/usc/t18/s474A/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "which is not otherwise in commercial use or in the public domain and which the Secretary designates as being necessary in preventing the counterfeiting of obligations or other securities of the United States."
+          hash "24a67810d8e925cd4ab374eff5f4342718404dacebcb61d7ed0dbb785c70ce26"
+        }
+        hash "20bb8659f732aa2f621661e74d5cb67187c0bd90054e316cd6536ee10096a8b6"
+      }
+      hash "4ac8885e67c5b57c73411c0a01e88b843e7b22a43b5fb07017bcac07880b90bb"
+    }
+    hash "b4cbcfc94f6c9507dcf76add41603df8bda7d08794f39a5b781fdfdc48b36d5a"
+  }
+  credit "(Added " ["Pub. L. 102–550, title XV, § 1553(a)" -> "/us/pl/102/550/tXV/s1553/a"] ", Oct. 28, 1992, " ["106 Stat. 4070" -> "/us/stat/106/4070"] "; amended " ["Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 648(a)]" -> "/us/pl/104/208/dA/tI/s101/f/tVI/s648/a"] ", title II, § 2603(a), Sept. 30, 1996, " ["110 Stat. 3009–314" -> "/us/stat/110/3009-314"] ", 3009–367, 3009–470.)"
+  note "/us/usc/t18/s474A/note/editorialNotes/pl.104.208/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—Subsecs. (a), (b). " ["Pub. L. 104–208" -> "/us/pl/104/208"] ", §§ 101(f) [title VI, § 648(a)] and 2603(a), amended section identically, substituting “class B felony” for “class C felony”."
+    hash "c8a6a0aa38db8d508654f5475471a645672c42de66d560bd53e07757f686f6f3"
+  }
+  note "/us/usc/t18/s474A/note/statutoryNotes/pl.104.208/effective-date-of-1996-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1996 Amendment"
+    p "Amendment by " ["Pub. L. 104–208" -> "/us/pl/104/208"] " effective Sept. 30, 1996, and to remain in effect for each fiscal year following Sept. 30, 1996, see section 101(f) [title VI, § 648(c)] of " ["Pub. L. 104–208" -> "/us/pl/104/208"] ", set out as a note under " ["section 474 of this title" -> "/us/usc/t18/s474"] "."
+    hash "f82723443f409189c43b0e34b2b0522cf72db3fa472ab2b8acf621a9f731609e"
+  }
+  definition "/us/usc/t18/s474A/c/1" {
+    term "distinctive paper"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t18/s474A"
+    basis enacted
+  }
+  definition "/us/usc/t18/s474A/c/2" {
+    term "distinctive counterfeit deterrent"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t18/s474A"
+    basis enacted
+  }
+  layers {
+    operative "b4cbcfc94f6c9507dcf76add41603df8bda7d08794f39a5b781fdfdc48b36d5a"
+    enacted "e0cc61bce685b505f23c449126ab9ba49383f147af06818a805576d1ae03f49e"
+    editorial "b51f0a5ced10f777d8a53def7c6f15680a999a5063eee04a79cab06a6d3b129c"
+  }
+}

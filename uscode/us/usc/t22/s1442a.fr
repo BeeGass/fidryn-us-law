@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t22/s1442a" {
+  within "/us/usc/t22/ch18/schI"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s1442a" section {
+    num "1442a" "§ 1442a."
+    heading "National security measures"
+    provision "/us/usc/t22/s1442a/a" subsection {
+      num "a" "(a)"
+      heading "Restriction"
+      chapeau "In coordination with other appropriate executive branch officials, the Secretary of State shall take all appropriate steps to—"
+      provision "/us/usc/t22/s1442a/a/1" paragraph {
+        num "1" "(1)"
+        content "prevent any agent of a foreign power from participating in educational and cultural exchange programs under this chapter;"
+        hash "a8659d8309392ca6204f4399dc2caa77607ce6a7da9845b020b2a1ebf4067626"
+      }
+      provision "/us/usc/t22/s1442a/a/2" paragraph {
+        num "2" "(2)"
+        content "ensure that no person who is involved in the research, development, design, testing, evaluation, or production of missiles or weapons of mass destruction is a participant in any program of educational or cultural exchange under this chapter if such person is employed by, or attached to, an entity within a country that has been identified by any element of the United States intelligence community (as defined by " ["section 3003(4) of title 50" -> "/us/usc/t50/s3003/4"] ") within the previous 5 years as having been involved in the proliferation of missiles or weapons of mass destruction; and"
+        hash "ce4c8e074a75248fcface51dc20961b648680a701249a60cb55a229daacc395f"
+      }
+      provision "/us/usc/t22/s1442a/a/3" paragraph {
+        num "3" "(3)"
+        content "ensure that no person who is involved in the research, development, design, testing, evaluation, or production of chemical or biological weapons for offensive purposes is a participant in any program of educational or cultural exchange under this chapter."
+        hash "5fb1334ed71289fdf59ed8715c644f3bcd57628df8ec94f97bab8471c6f5cc0f"
+      }
+      hash "10e01add24c919233614c72d4af64fd5a16f24bac7171179d751acea30ecee4a"
+    }
+    provision "/us/usc/t22/s1442a/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      provision "/us/usc/t22/s1442a/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “appropriate executive branch officials” means officials from the elements of the United States Government listed pursuant to section 101 of the Intelligence Authorization Act for Fiscal Year 1999 (" ["Public Law 105–272" -> "/us/pl/105/272"] ")."
+        hash "3337f86a3be79c8c426e4d961c2e671973e2537dfe10f3c85b1828adabd46094"
+      }
+      provision "/us/usc/t22/s1442a/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “agent of a foreign power” has the same meaning as set forth in section 1801(b)(1)(B) and (b)(2) of title 50, and does not include any person who acts in the capacity defined under " ["section 1801(b)(1)(A) of title 50" -> "/us/usc/t50/s1801/b/1/A"] "."
+        hash "35de1e1b31cbc5a2e859c770469ebe5bb255773de713e918427f5e94fcf4575c"
+      }
+      hash "35e2b3a0bc160c99ce4f0f101dc92494536f46f684d7f09b24cace4a68848f60"
+    }
+    hash "efe34e5b640c02719c4f60591f91e4c97986163101b0d2d1735582241acf3eca"
+  }
+  credit "(" ["Jan. 27, 1948, ch. 36" -> "/us/act/1948-01-27/ch36"] ", title X, § 1012, as added " ["Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title IV, § 403]" -> "/us/pl/106/113/dB/s1000/a/7/dA/tIV/s403"] ", Nov. 29, 1999, " ["113 Stat. 1536" -> "/us/stat/113/1536"] ", 1501A–446.)"
+  note "/us/usc/t22/s1442a/note/editorialNotes/pl.105.272/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 101 of the Intelligence Authorization Act for Fiscal Year 1999, referred to in subsec. (b)(1), is " ["section 101 of Pub. L. 105–272" -> "/us/pl/105/272/s101"] ", title I, Oct. 20, 1998, " ["112 Stat. 2397" -> "/us/stat/112/2397"] ", which is not classified to the Code."
+    hash "c5bb919fddda7902a72a5c179e7d9530fe49b34cebf4671ff2353b7870c9224a"
+  }
+  definition "/us/usc/t22/s1442a/b/1" {
+    term "appropriate executive branch officials"
+    kind means
+    words unstated
+    basis unresolved
+  }
+  definition "/us/usc/t22/s1442a/b/2" {
+    term "agent of a foreign power"
+    kind borrowed
+    words unstated
+    basis unresolved
+    borrowed_from "/us/usc/t50/s1801/b/1/A"
+  }
+  layers {
+    operative "efe34e5b640c02719c4f60591f91e4c97986163101b0d2d1735582241acf3eca"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d0542fbe85fdb48f49ccb29f88579450d34872426357d19c4e178febae6a1a14"
+  }
+}

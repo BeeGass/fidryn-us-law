@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t10/s2200e" {
+  within "/us/usc/t10/stA/ptIII/ch112"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2200e" section {
+    num "2200e" "§ 2200e."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t10/s2200e/1" paragraph {
+      num "1" "(1)"
+      chapeau "The term “cyber” includes the following:"
+      provision "/us/usc/t10/s2200e/1/A" subparagraph {
+        num "A" "(A)"
+        content "Offensive cyber operations."
+        hash "58bf24f3f8e459fa5e6928f3389d60efdd407c0491e0aaa404f662da3716285f"
+      }
+      provision "/us/usc/t10/s2200e/1/B" subparagraph {
+        num "B" "(B)"
+        content "Defensive cyber operations."
+        hash "b84172cc4270fd5ee405fe80e3911ca60c13be527599b4fa6c203ddaae00a17e"
+      }
+      provision "/us/usc/t10/s2200e/1/C" subparagraph {
+        num "C" "(C)"
+        content "Department of Defense information network operations and defense."
+        hash "fb19ac44357d1ad29ccaab5c3cd6f8cb9e3f0d7943ae0776c092593dd4f38e8d"
+      }
+      provision "/us/usc/t10/s2200e/1/D" subparagraph {
+        num "D" "(D)"
+        content "Any other information technology that the Secretary of Defense considers to be related to the cyber activities of the Department of Defense."
+        hash "9430a9be78e985a3a01b25cdf0f5a6259112a3e4f0f23552efec8c7dcc47205d"
+      }
+      hash "3be476da82e277767e3469e1dd62979e1b4192158a79831690af06ff5cdd6ea9"
+    }
+    provision "/us/usc/t10/s2200e/2" paragraph {
+      num "2" "(2)"
+      content "The term “institution of higher education” has the meaning given the term in section 101 of the Higher Education Act of 1965 (" ["20 U.S.C. 1001" -> "/us/usc/t20/s1001"] ")."
+      hash "0a26e48ca8fc25fbb1b97f555c2d6bcbce5c0a61b647e0c413efc41cfa44b1c1"
+    }
+    provision "/us/usc/t10/s2200e/3" paragraph {
+      num "3" "(3)"
+      content "The term “Center of Academic Excellence in Cyber Education” means an institution of higher education that is designated by the Director of the National Security Agency as a Center of Academic Excellence in Cyber Education."
+      hash "694e6d40f1ad7e89368652da5d84a2cfd869c810042f68d1eb3ae5bf49b484d3"
+    }
+    hash "cefb54309b07894c21fcc0a5cb4810570cbd3028c2c3bb1ba9797777540dd9ee"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title IX, § 922(a)(1)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–236; amended " ["Pub. L. 115–91, div. A, title XVI, § 1649(c)" -> "/us/pl/115/91/dA/tXVI/s1649/c"] ", Dec. 12, 2017, " ["131 Stat. 1752" -> "/us/stat/131/1752"] ".)"
+  note "/us/usc/t10/s2200e/note/editorialNotes/pl.115.91/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—" ["Pub. L. 115–91" -> "/us/pl/115/91"] " amended section generally. Prior to amendment, section defined “information assurance”, “institution of higher education”, and “Center of Academic Excellence in Information Assurance Education”."
+    hash "ebe337099b84425aafb26ee0da4bdf1e6f8a8f7d9b33728c266f56baaac4332c"
+  }
+  definition "/us/usc/t10/s2200e/1" {
+    term "cyber"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch112"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2200e/2" {
+    term "institution of higher education"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch112"
+    basis enacted
+    borrowed_from "/us/usc/t20/s1001"
+  }
+  definition "/us/usc/t10/s2200e/3" {
+    term "Center of Academic Excellence in Cyber Education"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch112"
+    basis enacted
+  }
+  layers {
+    operative "cefb54309b07894c21fcc0a5cb4810570cbd3028c2c3bb1ba9797777540dd9ee"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c86d8e9d01c08b2c3c659f67f58bfff8b01c53aff8d7384a6724c55cfc4a0c97"
+  }
+}

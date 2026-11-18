@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s441e" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s441e" section {
+    num "441e" "§ 441e."
+    heading "Transferred"
+    status transferred
+    hash "1dbdcdb3069ed3a5762271adf5e331f57ef46364a003cab54c8a2976970c332c"
+  }
+  note "/us/usc/t2/s441e/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 441e was editorially reclassified as " ["section 30121 of Title 52" -> "/us/usc/t52/s30121"] ", Voting and Elections."
+    hash "7d477616a48d100e064ed47968d651295ec4f8bba31a86e6a1c0f647ffb06d24"
+  }
+  layers {
+    operative "1dbdcdb3069ed3a5762271adf5e331f57ef46364a003cab54c8a2976970c332c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7d578c195eab230aa61ad37b3cc297858d1f243a5811c5f00e04a82807e2fcab"
+  }
+}

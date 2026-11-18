@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t39/s3212" {
+  within "/us/usc/t39/ptIV/ch32"
+  source "usc39.xml"
+  positive_law true
+  provision "/us/usc/t39/s3212" section {
+    num "3212" "§ 3212."
+    heading "Congressional Record under frank of Members of Congress"
+    provision "/us/usc/t39/s3212/a" subsection {
+      num "a" "(a)"
+      content "Members of Congress may send the Congressional Record as franked mail."
+      hash "6e13a87c99986c86a28a4d4f4547d6bdfc6ee4eac775721f71de9a85d7d4fc42"
+    }
+    provision "/us/usc/t39/s3212/b" subsection {
+      num "b" "(b)"
+      content "Members of Congress may send, as franked mail, any part of, or a reprint of any part of, the Congressional Record, including speeches or reports contained therein, if such matter is mailable as franked mail under " ["section 3210 of this title" -> "/us/usc/t39/s3210"] "."
+      hash "cad5c3c3a0c488dec24e43df9f4051d80bf663d7b7067b42c9ded2394fe6e264"
+    }
+    hash "b897f55851fa03ded7d6e3dde52b62edca24586900bf26a8b81e5acb0c8aa800"
+  }
+  credit "(" ["Pub. L. 91–375" -> "/us/pl/91/375"] ", Aug. 12, 1970, " ["84 Stat. 754" -> "/us/stat/84/754"] "; " ["Pub. L. 93–191, § 3" -> "/us/pl/93/191/s3"] ", Dec. 18, 1973, " ["87 Stat. 741" -> "/us/stat/87/741"] ".)"
+  note "/us/usc/t39/s3212/note/editorialNotes/pl.93.191/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1973—Subsec. (a). " ["Pub. L. 93–191" -> "/us/pl/93/191"] " incorporated existing text in provisions designated as subsec. (a)."
+    p "Subsec. (b). " ["Pub. L. 93–191" -> "/us/pl/93/191"] " incorporated existing text in provisions designated as subsec. (b), authorized sending, as franked mail, reprints of parts of Congressional Record, and authorized the mailing of Congressional Record if the listed matter is mailable as franked mail under " ["section 3210 of this title" -> "/us/usc/t39/s3210"] "."
+    hash "6913223fc1cd31f8bbec038ff261230adf7e9970fa534c9921fe198d3897a1a6"
+  }
+  note "/us/usc/t39/s3212/note/statutoryNotes/pl.93.191/effective-date-of-1973-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1973 Amendment"
+    p "Amendment by " ["Pub. L. 93–191" -> "/us/pl/93/191"] " effective Dec. 18, 1973, see " ["section 14 of Pub. L. 93–191" -> "/us/pl/93/191/s14"] ", set out as a note under " ["section 3210 of this title" -> "/us/usc/t39/s3210"] "."
+    hash "b28a2784ce35e7aefc2ee5fe4bc0b724825c138109de5eff00466a2b782a2a83"
+  }
+  note "/us/usc/t39/s3212/note/statutoryNotes/pl.91.375/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See " ["section 15(a) of Pub. L. 91–375" -> "/us/pl/91/375/s15/a"] ", set out as a note preceding " ["section 101 of this title" -> "/us/usc/t39/s101"] "."
+    hash "d52a0d4226146a1da5ae162cc047aae5dbf039173d175b56a22e74e3bfa49ccd"
+  }
+  layers {
+    operative "b897f55851fa03ded7d6e3dde52b62edca24586900bf26a8b81e5acb0c8aa800"
+    enacted "5a5e2aaf5778fb3a58fcd315f2b9ced5ab0c7689d9ca9d06cc3fefc6b28fdc80"
+    editorial "1ab4f36e8f40b717202a9f18895abd0ceb7a13cff99ce6348f9329b9ec9310aa"
+  }
+}

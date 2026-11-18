@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t31/s3811" {
+  within "/us/usc/t31/stIII/ch38"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s3811" section {
+    num "3811" "§ 3811."
+    heading "Effect on other law"
+    provision "/us/usc/t31/s3811/a" subsection {
+      num "a" "(a)"
+      content "This chapter does not diminish the responsibility of any agency to comply with the provisions of chapter 35 of title 44."
+      hash "e317426b2ef1bcc0a19698cbbc870b950288370865873fe8cf63d41441dad5f5"
+    }
+    provision "/us/usc/t31/s3811/b" subsection {
+      num "b" "(b)"
+      content "This chapter does not supersede the provisions of " ["section 3512 of title 44" -> "/us/usc/t44/s3512"] "."
+      hash "8a3679b05541695259ea2f24a0611ab43cebf3dea3b3825c919077f139c23bdc"
+    }
+    provision "/us/usc/t31/s3811/c" subsection {
+      num "c" "(c)"
+      content "For purposes of this section, the term “agency” has the same meaning as in " ["section 3502(1) of title 44" -> "/us/usc/t44/s3502/1"] "."
+      hash "5a05887b0d5e91d2bc4c1946a2a695a50d22e4c3a520d2a9d6c48694ec2cb82a"
+    }
+    hash "0b1185c12dcb0b0eedb9caccf6928c83a5d88f7429a29bf13617448784cdae65"
+  }
+  credit "(Added " ["Pub. L. 99–509, title VI, § 6103(a)" -> "/us/pl/99/509/tVI/s6103/a"] ", Oct. 21, 1986, " ["100 Stat. 1948" -> "/us/stat/100/1948"] ".)"
+  definition "/us/usc/t31/s3811/c" {
+    term "agency"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t31/s3811"
+    basis enacted
+    borrowed_from "/us/usc/t44/s3502/1"
+  }
+  layers {
+    operative "0b1185c12dcb0b0eedb9caccf6928c83a5d88f7429a29bf13617448784cdae65"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3cffc8d7ad6c3181464ceb781840f593df4b1816195bd45cacb2ad0e1b1dfd4b"
+  }
+}

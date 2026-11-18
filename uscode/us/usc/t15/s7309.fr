@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t15/s7309" {
+  within "/us/usc/t15/ch99"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7309" section {
+    num "7309" "§ 7309."
+    heading "National Institute of Standards and Technology annual report"
+    chapeau "Not later than February 15 of each year, the Director shall transmit to the Committee on Science of the House of Representatives and to the Committee on Commerce, Science, and Transportation of the Senate a report that includes—"
+    provision "/us/usc/t15/s7309/1" paragraph {
+      num "1" "(1)"
+      content "a summary of the investigations conducted by Teams during the prior fiscal year;"
+      hash "f20f7f6ddede6c2cd70741cca3351da9e9f6e18233fc371d8491bda3155124af"
+    }
+    provision "/us/usc/t15/s7309/2" paragraph {
+      num "2" "(2)"
+      content "a summary of recommendations made by the Teams in reports issued under " ["section 7307 of this title" -> "/us/usc/t15/s7307"] " during the prior fiscal year and a description of the extent to which those recommendations have been implemented; and"
+      hash "3f31c94e7130e706897894bd62cda71ea9ecb0a891f65655372f7a484386bd5e"
+    }
+    provision "/us/usc/t15/s7309/3" paragraph {
+      num "3" "(3)"
+      content "a description of the actions taken to improve building safety and structural integrity by the National Institute of Standards and Technology during the prior fiscal year in response to reports issued under " ["section 7307 of this title" -> "/us/usc/t15/s7307"] "."
+      hash "ab1461f29199e79cfa7abd925a95237ac01fae1617b06b0b734a75da47d57d70"
+    }
+    hash "0d718f31f6e3a16fd614523c51f512926502834c4e31287b1ed492ebeed5df9e"
+  }
+  credit "(" ["Pub. L. 107–231, § 10" -> "/us/pl/107/231/s10"] ", Oct. 1, 2002, " ["116 Stat. 1476" -> "/us/stat/116/1476"] ".)"
+  note "/us/usc/t15/s7309/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011."
+    hash "f65b516cd36f3f6a1e0ff467e7507cf17d6c88f83dcc2aef7a146886053948ba"
+  }
+  layers {
+    operative "0d718f31f6e3a16fd614523c51f512926502834c4e31287b1ed492ebeed5df9e"
+    enacted "6c0e2e4c12b5b4d1d7c2cee09af9356b709c5cc1333c2c6b67d83807859fb611"
+    editorial "8fba56db2582393fdfb7c0a884d5fcdd0354431c57c909076921ae98ebe42431"
+  }
+}

@@ -1,0 +1,100 @@
+edition 2
+module "/us/usc/t35/s28" {
+  within "/us/usc/t35/ptI/ch2"
+  source "usc35.xml"
+  positive_law true
+  provision "/us/usc/t35/s28" section {
+    num "28" "§ 28."
+    heading "Award of certificates to accelerate certain matters at the Patent and Trademark Office"
+    provision "/us/usc/t35/s28/a" subsection {
+      num "a" "(a)"
+      heading "Definition.—"
+      chapeau "In this section, the term “eligible entity” means an entity that—"
+      provision "/us/usc/t35/s28/a/1" paragraph {
+        num "1" "(1)"
+        content "submits an application under subsection (d) for a patent that addresses a humanitarian issue; and"
+        hash "fc363336ea5deb4a17fff6908924a127d8a967e73cfb545eae4fe74e1cd2ae36"
+      }
+      provision "/us/usc/t35/s28/a/2" paragraph {
+        num "2" "(2)"
+        content "meets the requirements specified by the Director."
+        hash "1bfe50d63a041e84288b7e071104e8e0ccf36aa70bc1b363125f585c80fdc8f5"
+      }
+      hash "6104f4f7a4c0aa438c4aba86eae487084439c11a42b9559eafb2e666df22e530"
+    }
+    provision "/us/usc/t35/s28/b" subsection {
+      num "b" "(b)"
+      heading "Establishment.—"
+      chapeau "There is established a competition, to be held not less frequently than biennially, to award eligible entities certificates that can be redeemed to accelerate one of the following matters:"
+      provision "/us/usc/t35/s28/b/1" paragraph {
+        num "1" "(1)"
+        content "An ex parte reexamination proceeding, including 1 appeal to the Patent Trial and Appeal Board from that proceeding."
+        hash "a3c776b528518c5b2dab580d2921bceaeb12c5cdf7b743dbebc25f4ac64f81b9"
+      }
+      provision "/us/usc/t35/s28/b/2" paragraph {
+        num "2" "(2)"
+        content "An application for a patent, including 1 appeal to the Patent Trial and Appeal Board from that application."
+        hash "7a627f388b35aa260831ec071f1757dbddd01f87c15cd020a5e4a80177f52954"
+      }
+      provision "/us/usc/t35/s28/b/3" paragraph {
+        num "3" "(3)"
+        content "An appeal to the Patent Trial and Appeal Board of a claim twice rejected in a patent application or reissue application or finally rejected in an ex parte reexamination, without accelerating the underlying matter that generated the appeal."
+        hash "9f28b56b35c5c347b24dc62bdd8cc6fba976610665bd6a29f8519864b8c53148"
+      }
+      provision "/us/usc/t35/s28/b/4" paragraph {
+        num "4" "(4)"
+        content "A matter identified by the Director."
+        hash "e56ecea52e6fc605cc8a8d909cfcf448f676bdcc43d7d5a1211b311529fd6a80"
+      }
+      hash "31ef70ef4ec46bc8473a713ff1a450d3da9e1a0c801e580bac264d70f37ee013"
+    }
+    provision "/us/usc/t35/s28/c" subsection {
+      num "c" "(c)"
+      heading "Administration.—"
+      content "The Director shall administer the competition established under subsection (b)."
+      hash "20a48874da52f4ce94691f9c915cc302b510a5a9a637af1d90a55116055fdcd4"
+    }
+    provision "/us/usc/t35/s28/d" subsection {
+      num "d" "(d)"
+      heading "Application.—"
+      content "An entity seeking an award under subsection (b) shall submit to the Director an application at such time, in such manner, and containing such information as the Director may require."
+      hash "e5921838f40893dded7cdf07f1caf9c2339d32959cb71cc3cc050201c367da28"
+    }
+    provision "/us/usc/t35/s28/e" subsection {
+      num "e" "(e)"
+      heading "Promotion of Competition.—"
+      content "The Director shall promote the competition established under subsection (b) through the satellite offices established pursuant to section 1."
+      hash "4ea010b7eacb87141cb00f3849edfb61f6d814f758e1a223fd299a9f548e30a3"
+    }
+    provision "/us/usc/t35/s28/f" subsection {
+      num "f" "(f)"
+      heading "Treatment as Successor.—"
+      content "The competition established under subsection (b) shall be treated as a successor to the Patents for Humanity Program (established in the notice entitled “Humanitarian Awards Pilot Program”, published at 77 Fed. Reg. 6544 (February 8, 2012))."
+      hash "1bed66d68eea2df049a4ceeb3c824ce9eeb6571519b20713c7071d6a21edb839"
+    }
+    hash "2e2983cdeeff1d37021f008399d23990296b4330f73260f26b235a9a358230a7"
+  }
+  credit "(Added " ["Pub. L. 117–245, § 2(a)" -> "/us/pl/117/245/s2/a"] ", Dec. 20, 2022, " ["136 Stat. 2343" -> "/us/stat/136/2343"] ".)"
+  note "/us/usc/t35/s28/note/statutoryNotes/pl.117.245/rule-of-construction" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rule of Construction"
+    p ["Pub. L. 117–245, § 2(b)" -> "/us/pl/117/245/s2/b"] ", Dec. 20, 2022, " ["136 Stat. 2344" -> "/us/stat/136/2344"] ", provided that:"
+    quoted "/us/pl/117/245/s2/b" {
+      p "“Nothing in this section [enacting this section], or the amendments made by this section, may be construed as affecting any action taken by the Under Secretary of Commerce for Intellectual Property and Director of the United States Patent and Trademark Office before the date of enactment of this Act [Dec. 20, 2022] with respect to the administration of the Patents for Humanity Program established in the notice entitled ‘Humanitarian Awards Pilot Program’, published at 77 Fed. Reg. 6544 (February 8, 2012).”"
+    }
+    hash "9c15941624afdc5d812f4be023fd1920b2c297369260076298fee470f71b4536"
+  }
+  definition "/us/usc/t35/s28/a" {
+    term "eligible entity"
+    kind means
+    words "In this section"
+    region "/us/usc/t35/s28"
+    basis enacted
+  }
+  layers {
+    operative "2e2983cdeeff1d37021f008399d23990296b4330f73260f26b235a9a358230a7"
+    enacted "349150f1e697586882c643d62de1ea32adeaaf3a9f2b329a31cccee1fc97eb80"
+    editorial "016ccffb93348fd8c376f18d040c8696488e53711e21987bdf55e7f786936de5"
+  }
+}

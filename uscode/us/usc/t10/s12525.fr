@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t10/s12525" {
+  within "/us/usc/t10/stE/ptII/ch1214"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12525" section {
+    num "12525" "§ 12525."
+    heading "Benefit amounts"
+    provision "/us/usc/t10/s12525/a" subsection {
+      num "a" "(a)"
+      heading "Basic Benefit.—"
+      content "The basic benefit for an insured member under the insurance program is $1,000 per month (as adjusted under subsection (d))."
+      hash "b72f81ff822c8d9163b5c7ff87edf3ac1b4268cc06b73bf5bf5e9df2241b6495"
+    }
+    provision "/us/usc/t10/s12525/b" subsection {
+      num "b" "(b)"
+      heading "Reduced and Enhanced Benefits.—"
+      chapeau "Under the regulations prescribed by the Secretary, a person enrolled for coverage under the insurance program may elect—"
+      provision "/us/usc/t10/s12525/b/1" paragraph {
+        num "1" "(1)"
+        content "a reduced coverage benefit equal to one-half the amount of the basic benefit; or"
+        hash "007298e6636e9f45dc3738dfd8b8e2294af1770b9a6f7083f0a08f01e1f1ffb6"
+      }
+      provision "/us/usc/t10/s12525/b/2" paragraph {
+        num "2" "(2)"
+        content "an enhanced benefit in the amount of $1,500, $2,000, $2,500, $3,000, $3,500, $4,000, $4,500, or $5,000 per month (as adjusted under subsection (d))."
+        hash "2836993f4bff0bac6275b54765f5e9af9b4227507396525f308904b05759cf23"
+      }
+      hash "8fa4b0cb0eac7bbbbcaf4b0d70e72cc1cf7601a01dcb1bc2d5d14c7b2d2136cf"
+    }
+    provision "/us/usc/t10/s12525/c" subsection {
+      num "c" "(c)"
+      heading "Amount for Partial Month.—"
+      content "The amount of insurance payable to an insured member for any period of covered service that is less than one month shall be determined by multiplying " sup "1" "⁄" sub "30" " of the monthly benefit rate for the member by the number of days of the covered service served by the member during such period."
+      hash "99348376931cded3e26fe030ea1a7066b7f30815b6e198ce8f0dd1aff33f4fc4"
+    }
+    provision "/us/usc/t10/s12525/d" subsection {
+      num "d" "(d)"
+      heading "Adjustment of Amounts.—"
+      provision "/us/usc/t10/s12525/d/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary shall determine annually the effect of inflation on benefits and shall adjust the amounts set forth in subsections (a) and (b)(2) to maintain the constant dollar value of the benefit."
+        hash "a8ad939cf692eed3a26b24c5d01fa10b09c013209f2a2a9ad5cae4fa5c41f79a"
+      }
+      provision "/us/usc/t10/s12525/d/2" paragraph {
+        num "2" "(2)"
+        content "If the amount of a benefit as adjusted under paragraph (1) is not evenly divisible by $10, the amount shall be rounded to the nearest multiple of $10, except that an amount evenly divisible by $5 but not by $10 shall be rounded to the next lower amount that is evenly divisible by $10."
+        hash "2b76d9e753058ff038af8030044e0d0fb97ee7f3e962600e79f3fa53662fa38e"
+      }
+      hash "cc292f63c48314d815d8cf5ab3ab1ba371357ac6114a83b22b720f4d923f38cb"
+    }
+    hash "0fd7005b75920f78df9a9731d78877cc27a742c4cca9237dba05dd608a4ade98"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title V, § 512(a)(1)" -> "/us/pl/104/106/dA/tV/s512/a/1"] ", Feb. 10, 1996, " ["110 Stat. 301" -> "/us/stat/110/301"] ".)"
+  layers {
+    operative "0fd7005b75920f78df9a9731d78877cc27a742c4cca9237dba05dd608a4ade98"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a0c42d0f45678e6d5ae573a5608121a25a0b41c9d915b210d655765b4749141c"
+  }
+}

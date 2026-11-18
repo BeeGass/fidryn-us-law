@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t12/s3202" {
+  within "/us/usc/t12/ch33"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3202" section {
+    num "3202" "§ 3202."
+    heading "Dual service of management official as management official of unaffiliated institution or holding company in same area, town, or village prohibited"
+    chapeau "A management official of a depository institution or a depository holding company may not serve as a management official of any other depository institution or depository holding company not affiliated therewith if an office of one of the institutions or any depository institution that is an affiliate of such institutions is located within either—"
+    provision "/us/usc/t12/s3202/1" paragraph {
+      num "1" "(1)"
+      content "the same primary metropolitan statistical area, the same metropolitan statistical area, or the same consolidated metropolitan statistical area that is not comprised of designated primary metropolitan statistical areas as defined by the Office of Management and Budget, except in the case of depository institutions with less than $50,000,000 in assets in which case the provision of paragraph (2) shall apply, as that in which an office of the other institution or any depository institution that is an affiliate of such other institution is located, or"
+      hash "4afd220654f6b93c97f03b6919b37fd4613c575e8bda0bd799bae521fb5b477b"
+    }
+    provision "/us/usc/t12/s3202/2" paragraph {
+      num "2" "(2)"
+      content "the same city, town, or village as that in which an office of the other institution or any depository institution that is an affiliate of such other institution is located, or in any city, town, or village contiguous or adjacent thereto."
+      hash "5d7c347a0ea816126debfeba533382412c902acd556a528d0556e6d7bcb2d72c"
+    }
+    hash "8bfb8abb69c7615e1a5827b6ab33af472339e46f0e0651b8e771593bb3452a92"
+  }
+  credit "(" ["Pub. L. 95–630, title II, § 203" -> "/us/pl/95/630/tII/s203"] ", Nov. 10, 1978, " ["92 Stat. 3673" -> "/us/stat/92/3673"] "; " ["Pub. L. 98–181, title I" -> "/us/pl/98/181/tI"] " [title VII, § 701(c)], Nov. 30, 1983, " ["97 Stat. 1267" -> "/us/stat/97/1267"] "; " ["Pub. L. 109–351, title VI, § 610" -> "/us/pl/109/351/tVI/s610"] ", Oct. 13, 2006, " ["120 Stat. 1984" -> "/us/stat/120/1984"] ".)"
+  note "/us/usc/t12/s3202/note/editorialNotes/pl.109.351/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Par. (1). " ["Pub. L. 109–351" -> "/us/pl/109/351"] " substituted “$50,000,000” for “$20,000,000”."
+    p "1983—Par. (1). " ["Pub. L. 98–181" -> "/us/pl/98/181"] " substituted “primary metropolitan statistical area, the same metropolitan statistical area, or the same consolidated metropolitan statistical area that is not comprised of designated primary metropolitan statistical areas” for “standard metropolitan statistical area”."
+    hash "1c63fcd50e35f6cdc65f5ad34e828cc7bbb968bf1839d6494c8de50612e53eb1"
+  }
+  note "/us/usc/t12/s3202/note/statutoryNotes/pl.95.630/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective upon the expiration of 120 days after Nov. 10, 1978, see " ["section 2101 of Pub. L. 95–630" -> "/us/pl/95/630/s2101"] ", set out as a note under " ["section 375b of this title" -> "/us/usc/t12/s375b"] "."
+    hash "895df4b9841ac0d84c9bde6adfa645e186bf879be73e518200091b2e2d5ee266"
+  }
+  layers {
+    operative "8bfb8abb69c7615e1a5827b6ab33af472339e46f0e0651b8e771593bb3452a92"
+    enacted "ed7b9a0ed62fd9909ba6e405dd3649202285d646a58d5b5af5254cfdfc08ac08"
+    editorial "35cfb8dd6753392f785bf6f2e249cdf5b2cfc49c39a862b6dc211b30d0dcf722"
+  }
+}

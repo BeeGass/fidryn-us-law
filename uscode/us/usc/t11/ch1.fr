@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t11/ch1" {
+  within "/us/usc/t11"
+  source "usc11.xml"
+  positive_law true
+  container "/us/usc/t11/ch1" chapter {
+    num "1" "CHAPTER 1—"
+    heading "GENERAL PROVISIONS"
+    member "/us/usc/t11/s101"
+    member "/us/usc/t11/s102"
+    member "/us/usc/t11/s103"
+    member "/us/usc/t11/s104"
+    member "/us/usc/t11/s105"
+    member "/us/usc/t11/s106"
+    member "/us/usc/t11/s107"
+    member "/us/usc/t11/s108"
+    member "/us/usc/t11/s109"
+    member "/us/usc/t11/s110"
+    member "/us/usc/t11/s111"
+    member "/us/usc/t11/s112"
+    hash "6a840f5de9d3bde8aa78a88bbf62211fdda2effd8efcb5a0f0e38e5030d52448"
+  }
+  note "/us/usc/t11/ch1/note/editorialNotes/pl.109.8/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2005—" ["Pub. L. 109–8, title I, § 106(e)(2)" -> "/us/pl/109/8/tI/s106/e/2"] ", title II, § 233(b), Apr. 20, 2005, " ["119 Stat. 41" -> "/us/stat/119/41"] ", 74, added items 111 and 112."
+    p "1994—" ["Pub. L. 103–394, title III, § 308(b)" -> "/us/pl/103/394/tIII/s308/b"] ", Oct. 22, 1994, " ["108 Stat. 4137" -> "/us/stat/108/4137"] ", added item 110."
+    hash "4ad4293e113e8bd7eb8d3d702315b9cded48bf7b1a6d6ac1ea4ab1b05efbdaf6"
+  }
+  layers {
+    operative "6a840f5de9d3bde8aa78a88bbf62211fdda2effd8efcb5a0f0e38e5030d52448"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "64718c2a8b67d4dc2600b942bb5fe3a148fb8231de9006bdace91ea039c9eddc"
+  }
+}

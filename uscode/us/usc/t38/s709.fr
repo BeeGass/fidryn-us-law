@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t38/s709" {
+  within "/us/usc/t38/ptI/ch7/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s709" section {
+    num "709" "§ 709."
+    heading "Employment restrictions"
+    provision "/us/usc/t38/s709/a" subsection {
+      num "a" "(a)"
+      provision "/us/usc/t38/s709/a/1" paragraph {
+        num "1" "(1)"
+        content "Notwithstanding " ["section 3134(d) of title 5" -> "/us/usc/t5/s3134/d"] ", the number of Senior Executive Service positions in the Department which are filled by noncareer appointees in any fiscal year may not at any time exceed 5 percent of the average number of senior executives employed in Senior Executive Service positions in the Department during the preceding fiscal year."
+        hash "5e201f0d71a92450a2cdcc4e7f2e5a48b1bc5e143fa038226f7355ecbe08d8e0"
+      }
+      provision "/us/usc/t38/s709/a/2" paragraph {
+        num "2" "(2)"
+        content "For purposes of this subsection, the average number of senior executives employed in Senior Executive Service positions in the Department during a fiscal year shall be equal to 25 percent of the sum of the total number of senior executives employed in Senior Executive Service positions in the Department on the last day of each quarter of such fiscal year."
+        hash "3e28e2354631a77d2cab88e996a61565a6ab4f76afcc78f99e38ec5ad396a5e2"
+      }
+      hash "c7d8709d0a194a2d614505c34408d64873b044b982d2f75ec878e542fec9505b"
+    }
+    provision "/us/usc/t38/s709/b" subsection {
+      num "b" "(b)"
+      content "The number of positions in the Department which may be excepted from the competitive service, on a temporary or permanent basis, because of their confidential or policy-determining character may not at any time exceed the equivalent of 15 positions."
+      hash "7380028272b62c15b03a53f900a163fd7f476f8f28f42457394d012b38ffc237"
+    }
+    provision "/us/usc/t38/s709/c" subsection {
+      num "c" "(c)"
+      provision "/us/usc/t38/s709/c/1" paragraph {
+        num "1" "(1)"
+        content "Political affiliation or activity may not be taken into account in connection with the appointment of any person to any position in or to perform any service for the Department or in the assignment or advancement of any employee in the Department."
+        hash "049fc1ef912e9ce2ce6dbf0aa4f7daccb25a9c17bfd4d58f7575b9089bef5c03"
+      }
+      provision "/us/usc/t38/s709/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "Paragraph (1) shall not apply—"
+        provision "/us/usc/t38/s709/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "to the appointment of any person by the President under this title, other than the appointment of the Under Secretary for Health, the Under Secretary for Benefits, and the Inspector General; or"
+          hash "a0a051edc76f4a01998ddbe6e5cd92c2af0914abc8d7326d9597c7ea201fbaa4"
+        }
+        provision "/us/usc/t38/s709/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "to the appointment of any person to (i) a Senior Executive Service position as a noncareer appointee, or (ii) a position that is excepted from the competitive service, on a temporary or permanent basis, because of the confidential or policy-determining character of the position."
+          hash "afa7abf92d55da456842cbf923d8f70e9565dcb5a151a8752418518a7f3ccd86"
+        }
+        hash "7734c622b43f097050ce3e34a677cee3cebbee287fd9864f03eb827a71bfdd60"
+      }
+      hash "d825cb34865561bac6ac49143c1eb7f9b1c9782f54ad7312ef44feb2cce8bab1"
+    }
+    hash "7a9046dfbbd51498681716aa8332158b568fb9f70a55f59c01ceac6126279a59"
+  }
+  credit "(Added " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] ", Aug. 6, 1991, " ["105 Stat. 395" -> "/us/stat/105/395"] "; amended " ["Pub. L. 102–405, title III, § 302(c)(1)" -> "/us/pl/102/405/tIII/s302/c/1"] ", Oct. 9, 1992, " ["106 Stat. 1984" -> "/us/stat/106/1984"] ".)"
+  note "/us/usc/t38/s709/note/editorialNotes/pl.100.527/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 709 and 710 were renumbered sections 1909 and 1910 of this title, respectively."
+    p "Provisions similar to those in this section were contained in " ["section 12 of Pub. L. 100–527" -> "/us/pl/100/527/s12"] ", known as the Department of Veterans Affairs Act, prior to repeal by " ["Pub. L. 102–83, § 3(3)" -> "/us/pl/102/83/s3/3"] "."
+    hash "6ba5097cb0f7c04b030dc37e89cf03fa9d0cf9b87ccdafaa39429e5ea3b21c01"
+  }
+  note "/us/usc/t38/s709/note/editorialNotes/pl.102.405/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1992—Subsec. (c)(2)(A). " ["Pub. L. 102–405" -> "/us/pl/102/405"] " substituted “Under Secretary for Health” for “Chief Medical Director” and “Under Secretary for Benefits” for “Chief Benefits Director”."
+    hash "37e0651f964b7742bbaa24f8fb3ff7365a36ef7bb631ccb72a9d98aaacacd66e"
+  }
+  layers {
+    operative "7a9046dfbbd51498681716aa8332158b568fb9f70a55f59c01ceac6126279a59"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "248bb0381508e0ede0c08e830b91b2c40434ced108f048df2208e387cfbfc593"
+  }
+}

@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t11/s925" {
+  within "/us/usc/t11/ch9/schII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s925" section {
+    num "925" "§ 925."
+    heading "Effect of list of claims"
+    content "A proof of claim is deemed filed under " ["section 501 of this title" -> "/us/usc/t11/s501"] " for any claim that appears in the list filed under " ["section 924 of this title" -> "/us/usc/t11/s924"] ", except a claim that is listed as disputed, contingent, or unliquidated."
+    hash "e6e348be2e7c254dd8bdc612878ab26942db7ddcf9fd2e4e5f1dcaa632f15997"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2623" -> "/us/stat/92/2623"] ".)"
+  note "/us/usc/t11/s925/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s925/note/ungrouped/nolaw/legislative-statements" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "legislative statements"
+    p "Section 925 of the Senate amendment regarding venue and fees has been deleted."
+    hash "d5e78a8e19dbfab9489778a1500d0bca0c45edace0cd00eeef7b764ff5e1127b"
+  }
+  note "/us/usc/t11/s925/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 926 [enacted as section 925] follows the policy contained in section 88(a) of the present Act [section 408(a) of former title 11], though certain details are left to the Rules. The language of section 926 is the same as that of proposed " ["11 U.S.C. 1111" -> "/us/usc/t11/s1111"] ", which applies in chapter 11 cases. The list of creditors filed under section 924 is given weight as prima facie evidence of the claims listed (except claims that are listed as disputed, contingent, or unliquidated), which are deemed filed under section 501, obviating the need for listed creditors to file proofs of claim."
+    hash "31f4100522692a326d462ae811de07e57c1ed417a2dddccfaa6a8ab4403e7b7e"
+  }
+  layers {
+    operative "e6e348be2e7c254dd8bdc612878ab26942db7ddcf9fd2e4e5f1dcaa632f15997"
+    enacted "429782363ea997c64f5dabe1904a10daad6733b4eb3b5fa35303c0b5828a2db9"
+    editorial "68f880894f2d3c6e6770ac3c3d21f4bd89319a6c87c1edd08b05e1c12ac38870"
+  }
+}

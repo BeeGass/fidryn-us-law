@@ -1,0 +1,557 @@
+edition 2
+module "/us/usc/t29/s1301" {
+  within "/us/usc/t29/ch18/schIII/stA"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s1301" section {
+    num "1301" "§ 1301."
+    heading "Definitions"
+    provision "/us/usc/t29/s1301/a" subsection {
+      num "a" "(a)"
+      chapeau "For purposes of this subchapter, the term—"
+      provision "/us/usc/t29/s1301/a/1" paragraph {
+        num "1" "(1)"
+        content "“administrator” means the person or persons described in paragraph (16) of " ["section 1002 of this title" -> "/us/usc/t29/s1002"] ";"
+        hash "ca60013cee383e7600c2afa9aa186dca04fe5d7c83c610d75b060defe29c42aa"
+      }
+      provision "/us/usc/t29/s1301/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "“substantial employer”, for any plan year of a single-employer plan, means one or more persons—"
+        provision "/us/usc/t29/s1301/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "who are contributing sponsors of the plan in such plan year,"
+          hash "bf751adba935d00b5de9d1bfee3c1ac01db06ffbfe76a49d7541fe6d838169ac"
+        }
+        provision "/us/usc/t29/s1301/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "who, at any time during such plan year, are members of the same controlled group, and"
+          hash "fdfc1b80e165e90bb37df7fd465a5b626b8f301bafaedfc74eacade7627ee657"
+        }
+        provision "/us/usc/t29/s1301/a/2/C" subparagraph {
+          num "C" "(C)"
+          chapeau "whose required contributions to the plan for each plan year constituting one of—"
+          provision "/us/usc/t29/s1301/a/2/C/i" clause {
+            num "i" "(i)"
+            content "the two immediately preceding plan years, or"
+            hash "d5e168770d0713b3e89c2d8b28dc68bd3a9f3a23acfa35a1cc5c21569c37bcfc"
+          }
+          provision "/us/usc/t29/s1301/a/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "the first two of the three immediately preceding plan years,"
+            hash "1922f305d103eb0a9bd1a78d20f896dbc4a3e5e037867cf09ee397426b3acab1"
+          }
+          continuation "total an amount greater than or equal to 10 percent of all contributions required to be paid to or under the plan for such plan year;"
+          hash "fe90104c6c65881e54321c086ae93308fb237d1e42ea23586e0e6b0f977c3778"
+        }
+        hash "053db6486ab31e3e09e8a0705631ae1cebb0269be8cfabeb9dcbd100ff77dc21"
+      }
+      provision "/us/usc/t29/s1301/a/3" paragraph {
+        num "3" "(3)"
+        chapeau "“multiemployer plan” means a plan—"
+        provision "/us/usc/t29/s1301/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "to which more than one employer is required to contribute,"
+          hash "e238d0521c89890731a79fcee5000b803e70f26b62ea9fdb3849718beb4e260c"
+        }
+        provision "/us/usc/t29/s1301/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "which is maintained pursuant to one or more collective bargaining agreements between one or more employee organizations and more than one employer, and"
+          hash "f1e6e70dd9ba7a20882a66f5f89a8c9468ba40eb50c52b1cdeebd5def585e1b8"
+        }
+        provision "/us/usc/t29/s1301/a/3/C" subparagraph {
+          num "C" "(C)"
+          content "which satisfies such other requirements as the Secretary of Labor may prescribe by regulation,"
+          hash "4008aa1990414b70cf044672aafb630965657e93a98d1915360e284e8835d351"
+        }
+        continuation "except that, in applying this paragraph—"
+        provision "/us/usc/t29/s1301/a/3/i" clause {
+          num "i" "(i)"
+          content "a plan shall be considered a multiemployer plan on and after its termination date if the plan was a multiemployer plan under this paragraph for the plan year preceding such termination, and"
+          hash "aa3f9dbf4db64b93e71c85e6c9da2beaccc225dd7d8748ecac7242e4053e6898"
+        }
+        provision "/us/usc/t29/s1301/a/3/ii" clause {
+          num "ii" "(ii)"
+          content "for any plan year which began before September 26, 1980, the term “multiemployer plan” means a plan described in " ["section 414(f) of title 26" -> "/us/usc/t26/s414/f"] " as in effect immediately before such date;"
+          hash "4dbcc7d3118c6389f7d50767dd1c67dfb0be15628330306c19396275b07a4a6c"
+        }
+        hash "23489f60e26d5a30d3454902d5c5665045da2996f407af1f09ba1fe71bc14633"
+      }
+      provision "/us/usc/t29/s1301/a/4" paragraph {
+        num "4" "(4)"
+        content "“corporation”, except where the context clearly requires otherwise, means the Pension Benefit Guaranty Corporation established under " ["section 1302 of this title" -> "/us/usc/t29/s1302"] ";"
+        hash "879c095acce2641fabef126729d928c032a971031aa54b99563f820e25d6955c"
+      }
+      provision "/us/usc/t29/s1301/a/5" paragraph {
+        num "5" "(5)"
+        content "“fund” means the appropriate fund established under " ["section 1305 of this title" -> "/us/usc/t29/s1305"] ";"
+        hash "3a1dd2cf245d3f3645453fa7b05c54909cd155bd7b78ab2fc4c4fc19ad76e71c"
+      }
+      provision "/us/usc/t29/s1301/a/6" paragraph {
+        num "6" "(6)"
+        content "“basic benefits” means benefits guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] " (other than under section 1322(c)" mark "1" 1 " of this title), or under " ["section 1322a of this title" -> "/us/usc/t29/s1322a"] " (other than under " ["section 1322a(g) of this title" -> "/us/usc/t29/s1322a/g"] ");"
+        hash "1c4b97d8a5e614fd43efc2f60c3ae2757589faecc87cf418d8482e6b60dafddf"
+      }
+      provision "/us/usc/t29/s1301/a/7" paragraph {
+        num "7" "(7)"
+        content "“non-basic benefits” means benefits guaranteed under section 1322(c) " sup "1" " of this title or 1322a(g) of this title;"
+        hash "9eb1528b00ba858ecb222e8d358c582e6b5524b820737f205d55beeeb8f8c3ea"
+      }
+      provision "/us/usc/t29/s1301/a/8" paragraph {
+        num "8" "(8)"
+        content "“nonforfeitable benefit” means, with respect to a plan, a benefit for which a participant has satisfied the conditions for entitlement under the plan or the requirements of this chapter (other than submission of a formal application, retirement, completion of a required waiting period, or death in the case of a benefit which returns all or a portion of a participant’s accumulated mandatory employee contributions upon the participant’s death), whether or not the benefit may subsequently be reduced or suspended by a plan amendment, an occurrence of any condition, or operation of this chapter or title 26;"
+        hash "81f09da6ae439f926224b626098286244557d233a32ce7cb2908122fa42f4212"
+      }
+      provision "/us/usc/t29/s1301/a/9" paragraph {
+        num "9" "(9)"
+        content "Repealed. " ["Pub. L. 113–235, div. O, title I, § 108(a)(3)(A)" -> "/us/pl/113/235/dO/tI/s108/a/3/A"] ", Dec. 16, 2014, " ["128 Stat. 2787" -> "/us/stat/128/2787"] "."
+        hash "c47b18c7e79de4f85ad16b08be7bf84a8513fe3ccbd2fa4ad2d7364ab3e1b00e"
+      }
+      provision "/us/usc/t29/s1301/a/10" paragraph {
+        num "10" "(10)"
+        chapeau "“plan sponsor” means, with respect to a multiemployer plan—"
+        provision "/us/usc/t29/s1301/a/10/A" subparagraph {
+          num "A" "(A)"
+          content "the plan’s joint board of trustees, or"
+          hash "fd7709a72fbe4d8f4a6a82e7c8dbba09f0d2fa4c9ba3b4432752f210d29fd55f"
+        }
+        provision "/us/usc/t29/s1301/a/10/B" subparagraph {
+          num "B" "(B)"
+          content "if the plan has no joint board of trustees, the plan administrator;"
+          hash "a276ced519e113cf27fe631831ed5b72fc5be8d24f3c3c7426a486203d730b01"
+        }
+        hash "ef7384a54c806dad3d9ba6dd2ac84b866f227f077d58c7acd2de130038c2bf61"
+      }
+      provision "/us/usc/t29/s1301/a/11" paragraph {
+        num "11" "(11)"
+        content "“contribution base unit” means a unit with respect to which an employer has an obligation to contribute under a multiemployer plan, as defined in regulations prescribed by the Secretary of the Treasury;"
+        hash "3430ea28c92fee67f8c31696ab10a7a73e8cf826a168cc9e1ee397a2c249f27c"
+      }
+      provision "/us/usc/t29/s1301/a/12" paragraph {
+        num "12" "(12)"
+        content "“outstanding claim for withdrawal liability” means a plan’s claim for the unpaid balance of the liability determined under part 1 of subtitle E for which demand has been made, valued in accordance with regulations prescribed by the corporation;"
+        hash "4e74632ceb0c31cb6533865b1761dad66bfb218bc238ddf19b5c9ef639101f95"
+      }
+      provision "/us/usc/t29/s1301/a/13" paragraph {
+        num "13" "(13)"
+        content "“contributing sponsor”, of a single-employer plan, means a person described in " ["section 1082(b)(1) of this title" -> "/us/usc/t29/s1082/b/1"] " (without regard to " ["section 1082(b)(2) of this title" -> "/us/usc/t29/s1082/b/2"] ") or " ["section 412(b)(1) of title 26" -> "/us/usc/t26/s412/b/1"] " (without regard to section 412(b)(2) of such title)." mark "2" 2
+        hash "0354e079f3aaf715f9587149ec747446153686d0a4ebbb3557646f4eed79b6a4"
+      }
+      provision "/us/usc/t29/s1301/a/14" paragraph {
+        num "14" "(14)"
+        chapeau "in the case of a single-employer plan—"
+        provision "/us/usc/t29/s1301/a/14/A" subparagraph {
+          num "A" "(A)"
+          content "“controlled group” means, in connection with any person, a group consisting of such person and all other persons under common control with such person;"
+          hash "049fd5542ebf1e346c04ae17c1a1d266a5d64f000d74b1a04a0575685cf31b4f"
+        }
+        provision "/us/usc/t29/s1301/a/14/B" subparagraph {
+          num "B" "(B)"
+          content "the determination of whether two or more persons are under “common control” shall be made under regulations of the corporation which are consistent and coextensive with regulations prescribed for similar purposes by the Secretary of the Treasury under subsections (b) and (c) of " ["section 414 of title 26" -> "/us/usc/t26/s414"] "; and"
+          hash "9de4bc9e7cd562988adf9908bc9c4f82522cd3a7c7b581d64a147a25bf7ce0e1"
+        }
+        provision "/us/usc/t29/s1301/a/14/C" subparagraph {
+          num "C" "(C)"
+          provision "/us/usc/t29/s1301/a/14/C/i" clause {
+            num "i" "(i)"
+            content "notwithstanding any other provision of this subchapter, during any period in which an individual possesses, directly or indirectly, the power to direct or cause the direction of the management and policies of an affected air carrier of which he was an accountable owner, whether through the ownership of voting securities, by contract, or otherwise, the affected air carrier shall be considered to be under common control not only with those persons described in subparagraph (B), but also with all related persons; and"
+            hash "ef5d714eff387f8d2048ca3872e5ee9cb5372173321e9e93e067bc84693d1999"
+          }
+          provision "/us/usc/t29/s1301/a/14/C/ii" clause {
+            num "ii" "(ii)"
+            chapeau "for purposes of this subparagraph, the term—"
+            provision "/us/usc/t29/s1301/a/14/C/ii/I" subclause {
+              num "I" "(I)"
+              content "“affected air carrier” means an air carrier, as defined in " ["section 40102(a)(2) of title 49" -> "/us/usc/t49/s40102/a/2"] ", that holds a certificate of public convenience and necessity under " ["section 41102 of title 49" -> "/us/usc/t49/s41102"] " for route number 147, as of November 12, 1991;"
+              hash "2d7085998128acbca35ef07e623adde7e25fb3583a7f54c3e3be0a9f891a9e59"
+            }
+            provision "/us/usc/t29/s1301/a/14/C/ii/II" subclause {
+              num "II" "(II)"
+              content "“related person” means any person which was under common control (as determined under subparagraph (B)) with an affected air carrier on October 10, 1991, or any successor to such related person;"
+              hash "ad34354f9f3792a856c6d95fcd9d8dc4223f35736e0ef3acfc426be918e7eed7"
+            }
+            provision "/us/usc/t29/s1301/a/14/C/ii/III" subclause {
+              num "III" "(III)"
+              content "“accountable owner” means any individual who on October 10, 1991, owned directly or indirectly through the application of " ["section 318 of title 26" -> "/us/usc/t26/s318"] " more than 50 percent of the total voting power of the stock of an affected air carrier;"
+              hash "1b1c32eba5c3db67abd9045a84624ccea94a4aa534f478446f4069490b414c71"
+            }
+            provision "/us/usc/t29/s1301/a/14/C/ii/IV" subclause {
+              num "IV" "(IV)"
+              content "“successor” means any person that acquires, directly or indirectly through the application of " ["section 318 of title 26" -> "/us/usc/t26/s318"] ", more than 50 percent of the total voting power of the stock of a related person, more than 50 percent of the total value of the securities (as defined in " ["section 1002(20) of this title" -> "/us/usc/t29/s1002/20"] ") of the related person, more than 50 percent of the total value of the assets of the related person, or any person into which such related person shall be merged or consolidated; and"
+              hash "26fb0436a21f3a4c8d460cbefe85f029604b3faf44e990b8360e97e25b6b6c25"
+            }
+            provision "/us/usc/t29/s1301/a/14/C/ii/V" subclause {
+              num "V" "(V)"
+              content "“individual” means a living human being;"
+              hash "5c20dc7b59142af2c75f35cfde86bd20ec98585f2a16df531cb051485a39ce07"
+            }
+            hash "aedcf9490a461a15259ae0aa59b7ee3241af68659ef2fdb3e43f4650aaac1ab3"
+          }
+          hash "89a52e6010a71f8c0e03d11489c3afc3bd60472c766a2fab4c5c64a71a544754"
+        }
+        hash "ab98dc703b22252ca5cf896f3ca76e0f4545d4ee21e6e222d867c232e319cbbe"
+      }
+      provision "/us/usc/t29/s1301/a/15" paragraph {
+        num "15" "(15)"
+        content "“single-employer plan” means any defined benefit plan (as defined in " ["section 1002(35) of this title" -> "/us/usc/t29/s1002/35"] ") which is not a multiemployer plan;"
+        hash "282ff679d28bf8db569c4f98e51c2f6fff7b49bc814bed293aa3b200b5a6d606"
+      }
+      provision "/us/usc/t29/s1301/a/16" paragraph {
+        num "16" "(16)"
+        content "“benefit liabilities” means the benefits of employees and their beneficiaries under the plan (within the meaning of " ["section 401(a)(2) of title 26" -> "/us/usc/t26/s401/a/2"] ");"
+        hash "07792f9232964277f77c22a24a97d0869495fe14977b2d04470bc352b09774cd"
+      }
+      provision "/us/usc/t29/s1301/a/17" paragraph {
+        num "17" "(17)"
+        chapeau "“amount of unfunded guaranteed benefits”, of a participant or beneficiary as of any date under a single-employer plan, means an amount equal to the excess of—"
+        provision "/us/usc/t29/s1301/a/17/A" subparagraph {
+          num "A" "(A)"
+          content "the actuarial present value (determined as of such date on the basis of assumptions prescribed by the corporation for purposes of " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ") of the benefits of the participant or beneficiary under the plan which are guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] ", over"
+          hash "63d7315e32e303e680538bca390c49a4b67fb04114feaf972e74ae56c1e42b80"
+        }
+        provision "/us/usc/t29/s1301/a/17/B" subparagraph {
+          num "B" "(B)"
+          content "the current value (as of such date) of the assets of the plan which are required to be allocated to those benefits under " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ";"
+          hash "14874fd1e2973906b08f1b25ced613ec9c06e4222625f15a797fb4f5caa7b025"
+        }
+        hash "425509d52a7aadda5a71780b626603ff1a432210c8e4d739b6d7d38b69f6d7ae"
+      }
+      provision "/us/usc/t29/s1301/a/18" paragraph {
+        num "18" "(18)"
+        chapeau "“amount of unfunded benefit liabilities” means, as of any date, the excess (if any) of—"
+        provision "/us/usc/t29/s1301/a/18/A" subparagraph {
+          num "A" "(A)"
+          content "the value of the benefit liabilities under the plan (determined as of such date on the basis of assumptions prescribed by the corporation for purposes of " ["section 1344 of this title" -> "/us/usc/t29/s1344"] "), over"
+          hash "b70628f7766ca02ea8042fe377842a422ad8f01659d918f8b3db73da0ce9e139"
+        }
+        provision "/us/usc/t29/s1301/a/18/B" subparagraph {
+          num "B" "(B)"
+          content "the current value (as of such date) of the assets of the plan;"
+          hash "6331a4179191cced7646d30fcd2727e5eea18542f0c8def37099d4e1f1d8bdd4"
+        }
+        hash "9d58de7feec1869e689a8deb6e8d52569a88f06725223291773ee0ce65f225af"
+      }
+      provision "/us/usc/t29/s1301/a/19" paragraph {
+        num "19" "(19)"
+        chapeau "“outstanding amount of benefit liabilities” means, with respect to any plan, the excess (if any) of—"
+        provision "/us/usc/t29/s1301/a/19/A" subparagraph {
+          num "A" "(A)"
+          content "the value of the benefit liabilities under the plan (determined as of the termination date on the basis of assumptions prescribed by the corporation for purposes of " ["section 1344 of this title" -> "/us/usc/t29/s1344"] "), over"
+          hash "e5c7ee0232b4525365a3f72d315a90a9743802de35ba193406863a89181a2de0"
+        }
+        provision "/us/usc/t29/s1301/a/19/B" subparagraph {
+          num "B" "(B)"
+          content "the value of the benefit liabilities which would be so determined by only taking into account benefits which are guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] " or to which assets of the plan are allocated under " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ";"
+          hash "c343d8d97c4af937cce9cb0e404a32aa4580c6502560c614236421d367c090d6"
+        }
+        hash "0dd921f694a7c96e37109999dcdc7dbd86027c46350512374714aae1260f0fc5"
+      }
+      provision "/us/usc/t29/s1301/a/20" paragraph {
+        num "20" "(20)"
+        content "“person” has the meaning set forth in " ["section 1002(9) of this title" -> "/us/usc/t29/s1002/9"] ";"
+        hash "6289f1cb65cec39b8368faa371b1db5149cbdbb29971dcf3c97d5de9a5f2cee4"
+      }
+      provision "/us/usc/t29/s1301/a/21" paragraph {
+        num "21" "(21)"
+        chapeau "“affected party” means, with respect to a plan—"
+        provision "/us/usc/t29/s1301/a/21/A" subparagraph {
+          num "A" "(A)"
+          content "each participant in the plan,"
+          hash "ce0e1feea36f2e11ff46c36fe375ae071db0a9e54cc497dba6e3ab1eedf33cd4"
+        }
+        provision "/us/usc/t29/s1301/a/21/B" subparagraph {
+          num "B" "(B)"
+          content "each beneficiary under the plan who is a beneficiary of a deceased participant or who is an alternate payee (within the meaning of " ["section 1056(d)(3)(K) of this title" -> "/us/usc/t29/s1056/d/3/K"] ") under an applicable qualified domestic relations order (within the meaning of " ["section 1056(d)(3)(B)(i) of this title" -> "/us/usc/t29/s1056/d/3/B/i"] "),"
+          hash "35b54a58e500f8029202418ca8ffa6fcf2e71c839bcaff0bd41bbea3195c72e4"
+        }
+        provision "/us/usc/t29/s1301/a/21/C" subparagraph {
+          num "C" "(C)"
+          content "each employee organization representing participants in the plan, and"
+          hash "1cdb89975bec49430e7523195065c178dd2ea49c59bc974c8c3076c2558b4e74"
+        }
+        provision "/us/usc/t29/s1301/a/21/D" subparagraph {
+          num "D" "(D)"
+          content "the corporation,"
+          hash "958da38d6533240c4d1075fd782009c0e5dc675b4392ec5873724ac0455b785a"
+        }
+        continuation "except that, in connection with any notice required to be provided to the affected party, if an affected party has designated, in writing, a person to receive such notice on behalf of the affected party, any reference to the affected party shall be construed to refer to such person."
+        hash "fae24883d4c7392df9a309eea0c87fe415fa586cacb60e9000e7642d1bf894ff"
+      }
+      hash "000a1f608732dd2aebfabc1844c27a3e17b5eb7f72e3442514de9509c5d557d2"
+    }
+    provision "/us/usc/t29/s1301/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t29/s1301/b/1" paragraph {
+        num "1" "(1)"
+        content "An individual who owns the entire interest in an unincorporated trade or business is treated as his own employer, and a partnership is treated as the employer of each partner who is an employee within the meaning of " ["section 401(c)(1) of title 26" -> "/us/usc/t26/s401/c/1"] ". For purposes of this subchapter, under regulations prescribed by the corporation, all employees of trades or businesses (whether or not incorporated) which are under common control shall be treated as employed by a single employer and all such trades and businesses as a single employer. The regulations prescribed under the preceding sentence shall be consistent and coextensive with regulations prescribed for similar purposes by the Secretary of the Treasury under " ["section 414(c) of title 26" -> "/us/usc/t26/s414/c"] "."
+        hash "81f5c51e064e4c97829527beb5e9495a8f1675e2c0aa0a69fcc6717f3602bb9d"
+      }
+      provision "/us/usc/t29/s1301/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "For purposes of subtitle E—"
+        provision "/us/usc/t29/s1301/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "except as otherwise provided in subtitle E, contributions or other payments shall be considered made under a plan for a plan year if they are made within the period prescribed under section 412(c)(10)" mark "3" 3 " of title 26 (determined, in the case of a terminated plan, as if the plan had continued beyond the termination date), and"
+          hash "a2c839d4d3c6b9d1faa6c161c33d07c6d72b7ef23960375071e892feaccf76bc"
+        }
+        provision "/us/usc/t29/s1301/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the term “Secretary of the Treasury” means the Secretary of the Treasury or such Secretary’s delegate."
+          hash "8d08642424922f54a724163405dc2f860aba75ce878316d81e8060899a9c5a39"
+        }
+        hash "7b8bcfc89f74ed1e6c4c259dd29713e0fa9b9a639e00f6b83bc25fc68d92f807"
+      }
+      hash "2b55d6b2f7179530c3db21fed86a47c22c8dcf6e17beff221dc8b319b9691b30"
+    }
+    hash "38a5fd68375d5d31d9271b95d3a9cc76db338d8095092878e482cfdaccdc4359"
+  }
+  credit "(" ["Pub. L. 93–406, title IV, § 4001" -> "/us/pl/93/406/tIV/s4001"] ", Sept. 2, 1974, " ["88 Stat. 1003" -> "/us/stat/88/1003"] "; " ["Pub. L. 96–364, title IV, § 402(a)(1)" -> "/us/pl/96/364/tIV/s402/a/1"] ", Sept. 26, 1980, " ["94 Stat. 1296" -> "/us/stat/94/1296"] "; " ["Pub. L. 99–272, title XI, § 11004" -> "/us/pl/99/272/tXI/s11004"] ", Apr. 7, 1986, " ["100 Stat. 238" -> "/us/stat/100/238"] "; " ["Pub. L. 100–203, title IX" -> "/us/pl/100/203/tIX"] ", §§ 9312(b)(4), (5), 9313(a)(2)(F), Dec. 22, 1987, " ["101 Stat. 1330–363" -> "/us/stat/101/1330-363"] ", 1330–365; " ["Pub. L. 101–239, title VII, § 7891(a)(1)" -> "/us/pl/101/239/tVII/s7891/a/1"] ", Dec. 19, 1989, " ["103 Stat. 2445" -> "/us/stat/103/2445"] "; " ["Pub. L. 102–229, title II, § 214" -> "/us/pl/102/229/tII/s214"] ", Dec. 12, 1991, " ["105 Stat. 1718" -> "/us/stat/105/1718"] "; " ["Pub. L. 103–465, title VII, § 761(a)(11)" -> "/us/pl/103/465/tVII/s761/a/11"] ", Dec. 8, 1994, " ["108 Stat. 5034" -> "/us/stat/108/5034"] "; " ["Pub. L. 109–280, title I, § 108(b)(1)" -> "/us/pl/109/280/tI/s108/b/1"] ", formerly § 107(b)(1), Aug. 17, 2006, " ["120 Stat. 819" -> "/us/stat/120/819"] ", renumbered " ["Pub. L. 111–192, title II, § 202(a)" -> "/us/pl/111/192/tII/s202/a"] ", June 25, 2010, " ["124 Stat. 1297" -> "/us/stat/124/1297"] "; " ["Pub. L. 113–235, div. O, title I, § 108(a)(3)(A)" -> "/us/pl/113/235/dO/tI/s108/a/3/A"] ", Dec. 16, 2014, " ["128 Stat. 2787" -> "/us/stat/128/2787"] ".)"
+  note "/us/usc/t29/s1301/note/editorialNotes/pl.100.203/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 1322(c) of this title" -> "/us/usc/t29/s1322/c"] ", referred to in subsec. (a)(6), (7), was redesignated " ["section 1322(d) of this title" -> "/us/usc/t29/s1322/d"] " by " ["Pub. L. 100–203, title IX, § 9312(b)(3)(A)(i)" -> "/us/pl/100/203/tIX/s9312/b/3/A/i"] ", Dec. 22, 1987, " ["101 Stat. 1330–362" -> "/us/stat/101/1330-362"] "."
+    p "This chapter, referred to in subsec. (a)(8), was in the original “this Act”, meaning " ["Pub. L. 93–406" -> "/us/pl/93/406"] ", known as the Employee Retirement Income Security Act of 1974. Titles I, III, and IV of such Act are classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1001 of this title" -> "/us/usc/t29/s1001"] " and Tables."
+    p "Section 412, referred to in subsec. (b)(2)(A), was amended generally by " ["Pub. L. 109–280, title I, § 111(a)" -> "/us/pl/109/280/tI/s111/a"] ", Aug. 17, 2006, " ["120 Stat. 820" -> "/us/stat/120/820"] ", and as so amended, no longer contains a subsec. (c)(10)."
+    hash "d7de77840d2a2274b5e0f7f8fbe6fa4f1d2aab463f53a97fae7301841416512f"
+  }
+  note "/us/usc/t29/s1301/note/editorialNotes/pl.103.272/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "In subsec. (a)(14)(C)(ii)(I), “" ["section 40102(a)(2) of title 49" -> "/us/usc/t49/s40102/a/2"] "” substituted for “section 101(3) of the Federal Aviation Act of 1958” and “" ["section 41102 of title 49" -> "/us/usc/t49/s41102"] "” substituted for “section 401 of such Act” on authority of " ["Pub. L. 103–272, § 6(b)" -> "/us/pl/103/272/s6/b"] ", July 5, 1994, " ["108 Stat. 1378" -> "/us/stat/108/1378"] ", the first section of which enacted subtitles II, III, and V to X of Title 49, Transportation."
+    hash "ff5517a3e21593621bb05b0e7bed0f3a6aac1749a10d432cf623581bcccd42d6"
+  }
+  note "/us/usc/t29/s1301/note/editorialNotes/pl.113.235/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2014—Subsec. (a)(9). " ["Pub. L. 113–235" -> "/us/pl/113/235"] " struck out par. (9) which defined “reorganization index”."
+    p "2006—Subsec. (a)(13). " ["Pub. L. 109–280" -> "/us/pl/109/280"] " substituted “1082(b)(1)” for “1082(c)(11)(A)”, “1082(b)(2)” for “1082(c)(11)(B)”, “412(b)(1)” for “412(c)(11)(A)”, and “412(b)(2)” for “412(c)(11)(B)”."
+    p "1994—Subsec. (a)(13). " ["Pub. L. 103–465" -> "/us/pl/103/465"] " substituted “means a person described in " ["section 1082(c)(11)(A) of this title" -> "/us/usc/t29/s1082/c/11/A"] " (without regard to " ["section 1082(c)(11)(B) of this title" -> "/us/usc/t29/s1082/c/11/B"] ") or " ["section 412(c)(11)(A) of title 26" -> "/us/usc/t26/s412/c/11/A"] " (without regard to section 412(c)(11)(B) of such title).” for “means a person—"
+    p "“(A) who is responsible, in connection with such plan, for meeting the funding requirements under " ["section 1082 of this title" -> "/us/usc/t29/s1082"] " or " ["section 412 of title 26" -> "/us/usc/t26/s412"] ", or"
+    p "“(B) who is a member of the controlled group of a person described in subparagraph (A), has been responsible for meeting such funding requirements, and has employed a significant number (as may be defined in regulations of the corporation) of participants under such plan while such person was so responsible;”."
+    p "1991—Subsec. (a)(14)(C). " ["Pub. L. 102–229" -> "/us/pl/102/229"] ", which directed the amendment of section 4001(a)(14) of the Employment Retirement Income Security Act of 1974 by adding subpar. (C), was executed to section 4001(a)(14) of the Employee Retirement Income Security Act of 1974, which is classified to this section, to reflect the probable intent of Congress."
+    p "1989—Subsecs. (a)(8), (13)(A), (14)(B), (b)(1), (2)(A). " ["Pub. L. 101–239" -> "/us/pl/101/239"] " substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”, which for purposes of codification was translated as “title 26” thus requiring no change in text."
+    p "1987—Subsec. (a)(16). " ["Pub. L. 100–203, § 9312(b)(4)" -> "/us/pl/100/203/s9312/b/4"] ", amended par. (16) generally. Prior to amendment, par. (16) read as follows: “ ‘benefit commitments’, to a participant or beneficiary as of any date under a single-employer plan, means all benefits provided by the plan with respect to the participant or beneficiary which—"
+    p "“(A) are guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] ","
+    p "“(B) would be guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] ", but for the operation of sub" ["section 1322(b) of this title" -> "/us/usc/t29/s1322/b"] ", or"
+    p "“(C) constitute—"
+    p "“(i) early retirement supplements or subsidies, or"
+    p "“(ii) plant closing benefits,"
+    p "irrespective of whether any such supplements, subsidies, or benefits are benefits guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] ", if the participant or beneficiary has satisfied, as of such date, all of the conditions required of him or her under the provisions of the plan to establish entitlement to the benefits, except for the submission of a formal application, retirement, completion of a required waiting period subsequent to application for benefits, or designation of a beneficiary;”."
+    p "Subsec. (a)(18). " ["Pub. L. 100–203, § 9313(a)(2)(F)" -> "/us/pl/100/203/s9313/a/2/F"] ", amended par. (18) generally. Prior to amendment, par. (18) read as follows: “ ‘amount of unfunded benefit commitments’, of a participant or beneficiary as of any date under a single-employer plan, means an amount equal to the excess of—"
+    p "“(A) the actuarial present value (determined as of such date on the basis of assumptions prescribed by the corporation for purposes of " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ") of the benefit commitments to the participant or beneficiary under the plan, over"
+    p "“(B) the current value (as of such date) of the assets of the plan which are required to be allocated to those benefit commitments under " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ";”."
+    p "Subsec. (a)(19). " ["Pub. L. 100–203, § 9312(b)(5)" -> "/us/pl/100/203/s9312/b/5"] ", amended par. (19) generally. Prior to amendment, par. (19) read as follows: “ ‘outstanding amount of benefit commitments’, of a participant or beneficiary under a terminated single-employer plan, means the excess of—"
+    p "“(A) the actuarial present value (determined as of the termination date on the basis of assumptions prescribed by the corporation for purposes of " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ") of the benefit commitments to such participant or beneficiary under the plan, over"
+    p "“(B) the actuarial present value (determined as of such date on the basis of assumptions prescribed by the corporation for purposes of " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ") of the benefits of such participant or beneficiary which are guaranteed under " ["section 1322 of this title" -> "/us/usc/t29/s1322"] " or to which assets of the plan are required to be allocated under " ["section 1344 of this title" -> "/us/usc/t29/s1344"] ";”."
+    p "1986—Subsec. (a)(2). " ["Pub. L. 99–272, § 11004(a)(1)" -> "/us/pl/99/272/s11004/a/1"] ", amended par. (2) generally, substituting provisions defining “substantial employer” for any plan year of a single-employer plan for provisions defining “substantial employer” for any plan year as an employer, treating employers who are members of the same affiliated group as one employer, who has made contributions to or under a plan under which more than one employer, other than a multi-employer plan, makes contributions for each of the two immediately preceding plan years or the second and third preceding plan years equaling or exceeding 10 percent of all employer contributions paid to or under that plan for such year."
+    p "Subsec. (a)(13). " ["Pub. L. 99–272, § 11004(a)(2)" -> "/us/pl/99/272/s11004/a/2"] "–(4), added par. (13)."
+    p "Subsec. (a)(14). " ["Pub. L. 99–272, § 11004(a)(2)" -> "/us/pl/99/272/s11004/a/2"] "–(4), added par. (14)."
+    p "Subsec. (a)(15) to (21). " ["Pub. L. 99–272, § 11004(a)(2)" -> "/us/pl/99/272/s11004/a/2"] "–(4), added pars. (15) to (21)."
+    p "Subsec. (b). " ["Pub. L. 99–272, § 11004(b)" -> "/us/pl/99/272/s11004/b"] ", designated existing provisions as par. (1), added par. (2), and struck out amendments by " ["Pub. L. 96–364, § 402(a)(1)(F)" -> "/us/pl/96/364/s402/a/1/F"] ", which had been executed by designating existing provisions as par. (1) and adding pars. (2) to (4). See 1980 Amendment note below. For successor provisions to former pars. (2), (3), and (4), see subsecs. (a)(15), (b)(2)(A), and (b)(2)(B), respectively."
+    p "1980—Subsec. (a)(2). " ["Pub. L. 96–364, § 402(a)(1)(A)" -> "/us/pl/96/364/s402/a/1/A"] ", inserted provision excepting multiemployer plan."
+    p "Subsec. (a)(3). " ["Pub. L. 96–364, § 402(a)(1)(B)" -> "/us/pl/96/364/s402/a/1/B"] ", substantially revised definition of term “multiemployer plan” by, among other changes, adding subpars. (A) to (C) and cl. (i), and restating existing provisions as cl. (ii) with respect to plan years beginning before Sept. 26, 1980."
+    p "Subsec. (a)(6). " ["Pub. L. 96–364, § 402(a)(1)(C)" -> "/us/pl/96/364/s402/a/1/C"] ", inserted references to " ["section 1322a of this title" -> "/us/usc/t29/s1322a"] "."
+    p "Subsec. (a)(7). " ["Pub. L. 96–364, § 402(a)(1)(D)" -> "/us/pl/96/364/s402/a/1/D"] ", inserted reference to " ["section 1322a(g) of this title" -> "/us/usc/t29/s1322a/g"] "."
+    p "Subsec. (a)(8) to (12). " ["Pub. L. 96–364, § 402(a)(1)(E)" -> "/us/pl/96/364/s402/a/1/E"] ", added pars. (8) to (12)."
+    p "Subsec. (b). " ["Pub. L. 96–364, § 402(a)(1)(F)" -> "/us/pl/96/364/s402/a/1/F"] ", which was executed by designating existing provisions as par. (1) and adding pars. (2) to (4), notwithstanding directory language that pars. (2) to (4) be added at end of subsec. (c)(1) as redesignated, was struck out by " ["Pub. L. 99–272, § 11004(b)" -> "/us/pl/99/272/s11004/b"] ". See 1986 Amendment note above."
+    hash "708096cdde3ad24e96f9b4a25fc8d9754a33d7e69b2b9a6f5cf6e258cff33072"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.113.235/effective-date-of-2014-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2014 Amendment"
+    p "Amendment by " ["Pub. L. 113–235" -> "/us/pl/113/235"] " applicable with respect to plan years beginning after Dec. 31, 2014, see " ["section 108(c) of div. O of Pub. L. 113–235" -> "/us/pl/113/235/dO/s108/c"] ", set out as an Effective Date of Repeal note under " ["section 418 of Title 26" -> "/us/usc/t26/s418"] ", Internal Revenue Code."
+    hash "d7cde926504116febd45b59daee6f17489d85b7971f23e51cd5f007150562ae7"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.109.280/effective-date-of-2006-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2006 Amendment"
+    p "Amendment by " ["Pub. L. 109–280" -> "/us/pl/109/280"] " applicable to plan years beginning after 2007, see " ["section 108(e) of Pub. L. 109–280" -> "/us/pl/109/280/s108/e"] ", set out as a note under " ["section 1021 of this title" -> "/us/usc/t29/s1021"] "."
+    hash "f72d20e5085387234ab690b575bb89f152f95c25d90b0705d2706e134ea4b56b"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.103.465/effective-date-of-1994-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1994 Amendment"
+    p "Amendment by " ["Pub. L. 103–465" -> "/us/pl/103/465"] " effective as if included in the Pension Protection Act, " ["Pub. L. 100–203" -> "/us/pl/100/203"] ", §§ 9302–9346, see " ["section 761(b)(2) of Pub. L. 103–465" -> "/us/pl/103/465/s761/b/2"] ", set out as a note under " ["section 1056 of this title" -> "/us/usc/t29/s1056"] "."
+    hash "03070992b73bb32441e33b9172113ba733d543ca2d723da621ad5546e832bac2"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.101.239/effective-date-of-1989-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1989 Amendment"
+    p "Amendment by " ["Pub. L. 101–239" -> "/us/pl/101/239"] " effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", to which such amendment relates, see " ["section 7891(f) of Pub. L. 101–239" -> "/us/pl/101/239/s7891/f"] ", set out as a note under " ["section 1002 of this title" -> "/us/usc/t29/s1002"] "."
+    hash "3931cd50e5ec22075159c60cf976ab2a2e1c305640141b2c2732986d9c18aade"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.101.239/effective-date-of-1987-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1987 Amendment"
+    p ["Pub. L. 100–203, title IX, § 9312(d)(1)" -> "/us/pl/100/203/tIX/s9312/d/1"] ", Dec. 22, 1987, " ["101 Stat. 1330–364" -> "/us/stat/101/1330-364"] ", as amended by " ["Pub. L. 101–239, title VII, § 7881(f)(9)" -> "/us/pl/101/239/tVII/s7881/f/9"] ", Dec. 19, 1989, " ["103 Stat. 2440" -> "/us/stat/103/2440"] ", provided that:"
+    quoted "/us/pl/101/239/tVII/s7881/f/9" {
+      p "“The amendments made by this section [amending this section and sections 1305, 1322, 1341, 1342, 1349, 1362, 1364, and 1368 of this title and repealing " ["section 1349 of this title" -> "/us/usc/t29/s1349"] "] shall apply with respect to—"
+      level subparagraph {
+        num "A" "“(A)"
+        content "plan terminations under section 4041 of ERISA [" ["29 U.S.C. 1341" -> "/us/usc/t29/s1341"] "] with respect to which notices of intent to terminate are provided under section 4041(a)(2) of ERISA after December 17, 1987, and"
+      }
+      level subparagraph {
+        num "B" "“(B)"
+        content "plan terminations with respect to which proceedings are instituted by the Pension Benefit Guaranty Corporation under section 4042 of ERISA [" ["29 U.S.C. 1342" -> "/us/usc/t29/s1342"] "] after December 17, 1987.”"
+      }
+    }
+    p ["Pub. L. 100–203, title IX, § 9313(c)" -> "/us/pl/100/203/tIX/s9313/c"] ", Dec. 22, 1987, " ["101 Stat. 1330–366" -> "/us/stat/101/1330-366"] ", provided that:"
+    quoted "/us/pl/100/203/tIX/s9313/c" {
+      p "“The amendments made by this section [amending this section and sections 1341 and 1367 of this title] shall apply with respect to plan terminations under section 4041 of ERISA [" ["29 U.S.C. 1341" -> "/us/usc/t29/s1341"] "] with respect to which notices of intent to terminate are provided under section 4041(a)(2) of ERISA after December 17, 1987.”"
+    }
+    hash "e9ff4b38bb9df3b6a18a878eeed375742be207a92db4d99dde3448719deb2030"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.99.272/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["Pub. L. 99–272" -> "/us/pl/99/272"] " effective Jan. 1, 1986, with certain exceptions, see " ["section 11019 of Pub. L. 99–272" -> "/us/pl/99/272/s11019"] ", set out as a note under " ["section 1341 of this title" -> "/us/usc/t29/s1341"] "."
+    hash "4b51a243b72d4f463e72fe7200231bdad72ae66c72cc1e5b79ed9a433c9354af"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.96.364/effective-date-of-1980-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1980 Amendment"
+    p "Amendment by " ["Pub. L. 96–364" -> "/us/pl/96/364"] " effective Sept. 26, 1980, except as specifically provided, see " ["section 1461(e) of this title" -> "/us/usc/t29/s1461/e"] "."
+    hash "ddfea6b1972d42c47eac7d3b268d3486e25fc6b672d2dc736598ace16827793f"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.109.280/applicability-of-amendments-by-subtitles-a-and-b-of-title-i" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Applicability of Amendments by Subtitles A and B of Title I of " ["Pub. L. 109–280" -> "/us/pl/109/280"]
+    p "For special rules on applicability of amendments by subtitles A (§§ 101–108) and B (§§ 111–116) of title I of " ["Pub. L. 109–280" -> "/us/pl/109/280"] " to certain eligible cooperative plans, PBGC settlement plans, and eligible government contractor plans, see sections 104, 105, and 106 of " ["Pub. L. 109–280" -> "/us/pl/109/280"] ", set out as notes under " ["section 401 of Title 26" -> "/us/usc/t26/s401"] ", Internal Revenue Code."
+    hash "47f65a43137c16829e45db22ba43000c1e2c544a5a81f4d08e62e1cc23d67f86"
+  }
+  note "/us/usc/t29/s1301/note/statutoryNotes/pl.100.203/coordination-of-internal-revenue-code-of-1986-with-employee" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Coordination of Internal Revenue Code of 1986 With Employee Retirement Income Security Act of 1974"
+    p "This subchapter not applicable in interpreting Internal Revenue Code of 1986, except to the extent specifically provided in such Code, or as determined by the Secretary of the Treasury, see " ["section 9343(a) of Pub. L. 100–203" -> "/us/pl/100/203/s9343/a"] ", set out as a note under " ["section 401 of Title 26" -> "/us/usc/t26/s401"] ", Internal Revenue Code."
+    hash "189860aa14279d7cad154d01bb563241e7c06464dff0da77c2cc9e307bf3221e"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  footnote 2 "2" {
+    p "So in original. The period probably should be a semicolon."
+  }
+  footnote 3 "3" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t29/s1301/a/1" {
+    term "administrator"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/3" {
+    term "multiemployer plan"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/5" {
+    term "fund"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/6" {
+    term "basic benefits"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/7" {
+    term "non-basic benefits"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/8" {
+    term "nonforfeitable benefit"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/10" {
+    term "plan sponsor"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/11" {
+    term "contribution base unit"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/12" {
+    term "outstanding claim for withdrawal liability"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/15" {
+    term "single-employer plan"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/16" {
+    term "benefit liabilities"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/18" {
+    term "amount of unfunded benefit liabilities"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/19" {
+    term "outstanding amount of benefit liabilities"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/a/21" {
+    term "affected party"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t29/ch18/schIII"
+    basis restated
+  }
+  definition "/us/usc/t29/s1301/b/2/B" {
+    term "Secretary of the Treasury"
+    kind means
+    words "For purposes of subtitle E"
+    basis unresolved
+  }
+  layers {
+    operative "38a5fd68375d5d31d9271b95d3a9cc76db338d8095092878e482cfdaccdc4359"
+    enacted "e07153ef8b9fd427c4516201fa5f1c0a18ac756f1d6437e43050c0bb15fde160"
+    editorial "225280353dfde5d92880865187455a63eb782a50ce0e356b0d183b9ffaeadbdb"
+  }
+}

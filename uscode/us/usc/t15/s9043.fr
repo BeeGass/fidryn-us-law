@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t15/s9043" {
+  within "/us/usc/t15/ch116/schIII/ptA"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s9043" section {
+    num "9043" "§ 9043."
+    heading "Limitation on certain employee compensation"
+    provision "/us/usc/t15/s9043/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "The Secretary may only enter into an agreement with an eligible business to make a loan or loan guarantee under paragraph (1), (2) or (3) of " ["section 9042(b) of this title" -> "/us/usc/t15/s9042/b"] " if such agreement provides that, during the period beginning on the date on which the agreement is executed and ending on the date that is 1 year after the date on which the loan or loan guarantee is no longer outstanding—"
+      provision "/us/usc/t15/s9043/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "no officer or employee of the eligible business whose total compensation exceeded $425,000 in calendar year 2019 (other than an employee whose compensation is determined through an existing collective bargaining agreement entered into prior to March 1, 2020)—"
+        provision "/us/usc/t15/s9043/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "will receive from the eligible business total compensation which exceeds, during any 12 consecutive months of such period, the total compensation received by the officer or employee from the eligible business in calendar year 2019; or"
+          hash "c9c67a633590076760ea4f73ed7b2e60e3baa620dc6083708c9a9492748c2b3d"
+        }
+        provision "/us/usc/t15/s9043/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "will receive from the eligible business severance pay or other benefits upon termination of employment with the eligible business which exceeds twice the maximum total compensation received by the officer or employee from the eligible business in calendar year 2019; and"
+          hash "cde2d10bc828a05fedec9955025615c555628e842de8c5077f18ccd2097b9e58"
+        }
+        hash "86ba18165bbd4f79f91ddbaea7f75259fa3f303938c2a0a67018af123d354f6c"
+      }
+      provision "/us/usc/t15/s9043/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "no officer or employee of the eligible business whose total compensation exceeded $3,000,000 in calendar year 2019 may receive during any 12 consecutive months of such period total compensation in excess of the sum of—"
+        provision "/us/usc/t15/s9043/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "$3,000,000; and"
+          hash "f5ccbb24c4d7977e840b599d594682ed490b4b071eee79f0702c430d3e5088c1"
+        }
+        provision "/us/usc/t15/s9043/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "50 percent of the excess over $3,000,000 of the total compensation received by the officer or employee from the eligible business in calendar year 2019."
+          hash "112b6d42619fa15de0891e580f536685faebb9c974bce6229fde42f993171846"
+        }
+        hash "c5e0e768d537b5ee65f935c0291829d98318e1d7472e3a419c789d514e800f44"
+      }
+      hash "26ba58e1edcba95e10bd3501cb38cf1ea7cb73492c27acdd602cd4a82b2e6a87"
+    }
+    provision "/us/usc/t15/s9043/b" subsection {
+      num "b" "(b)"
+      heading "Total compensation defined"
+      content "In this section, the term “total compensation” includes salary, bonuses, awards of stock, and other financial benefits provided by an eligible business to an officer or employee of the eligible business."
+      hash "95b25787bfb486a612e84cbc60bed42fbdb1add903f30bbfc6cc9a561a84e3a9"
+    }
+    hash "1decfcc6fc56dddf306a190a1a98e47386fb8d30951b01dddcbedebc0a1663e6"
+  }
+  credit "(" ["Pub. L. 116–136, div. A, title IV, § 4004" -> "/us/pl/116/136/dA/tIV/s4004"] ", Mar. 27, 2020, " ["134 Stat. 476" -> "/us/stat/134/476"] ".)"
+  definition "/us/usc/t15/s9043/b" {
+    term "total compensation"
+    kind includes
+    words "In this section"
+    region "/us/usc/t15/s9043"
+    basis restated
+  }
+  layers {
+    operative "1decfcc6fc56dddf306a190a1a98e47386fb8d30951b01dddcbedebc0a1663e6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c4c7be49b2a8dd02a2bc6cb88d42ae92cbfa9f77dea5348fede5e531e6c03568"
+  }
+}

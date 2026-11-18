@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t10/s2210" {
+  within "/us/usc/t10/stA/ptIV/ch131"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2210" section {
+    num "2210" "§ 2210."
+    heading "Proceeds of sales of supplies: credit to appropriations"
+    provision "/us/usc/t10/s2210/a" subsection {
+      num "a" "(a)"
+      provision "/us/usc/t10/s2210/a/1" paragraph {
+        num "1" "(1)"
+        content "A working-capital fund established pursuant to " ["section 2208 of this title" -> "/us/usc/t10/s2208"] " may retain so much of the proceeds of disposals of property referred to in paragraph (2) as is necessary to recover the expenses incurred by the fund in disposing of such property. Proceeds from the sale or disposal of such property in excess of amounts necessary to recover the expenses may be credited to current applicable appropriations of the Department of Defense."
+        hash "ae39468af5dca584f1cf695b7d75b68dc147635b90d3e82837b0728a1f9d1aaa"
+      }
+      provision "/us/usc/t10/s2210/a/2" paragraph {
+        num "2" "(2)"
+        content "Paragraph (1) applies to disposals of supplies, material, equipment, and other personal property that were not financed by stock funds established under " ["section 2208 of this title" -> "/us/usc/t10/s2208"] "."
+        hash "1f2980d5260c544a7aa4c36ebf2d42a4ef5ff09cbe094f1d8e0476b2204e4398"
+      }
+      hash "a3fe1e631a78b2dbd4dec69d7c8d7519b3fcb5269222d5f5d253052fdd5f3f2b"
+    }
+    provision "/us/usc/t10/s2210/b" subsection {
+      num "b" "(b)"
+      content "Obligations may, without regard to fiscal year limitations, be incurred against anticipated reimbursements to stock funds in such amounts and for such period as the Secretary of Defense, with the approval of the President, may determine to be necessary to maintain stock levels consistently with planned operations for the next fiscal year."
+      hash "8b7be730462afec4bfd8b3e8ce3709d4041567db61282a6503dea3d4d021a27a"
+    }
+    hash "2f14127410d7663205eee15d942be0dc8aba19f28cee35db140a65cd94f92588"
+  }
+  credit "(Added " ["Pub. L. 87–651, title II, § 207(a)" -> "/us/pl/87/651/tII/s207/a"] ", Sept. 7, 1962, " ["76 Stat. 522" -> "/us/stat/76/522"] "; amended " ["Pub. L. 96–513, title V, § 511(72)" -> "/us/pl/96/513/tV/s511/72"] ", Dec. 12, 1980, " ["94 Stat. 2926" -> "/us/stat/94/2926"] "; " ["Pub. L. 105–261, div. A, title X, § 1009" -> "/us/pl/105/261/dA/tX/s1009"] ", Oct. 17, 1998, " ["112 Stat. 2117" -> "/us/stat/112/2117"] ".)"
+  note "/us/usc/t10/s2210/note/ungrouped/nolaw/h.2911438fcff336da" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td {
+          p "2210(a)"
+          p "2210(b)"
+        }
+        td {
+          p "5:172d–1 (less proviso)."
+          p "5:172d–1 (proviso)."
+        }
+        td "Aug. 1, 1953, ch. 305, § 645, 67 Stat. 357."
+      }
+    }
+    p "In section (a), the words “proceeds of the disposal” are substituted for the words “moneys arising from the disposition”."
+    hash "2911438fcff336da0377424c70a020b347d8fb22343f1b74a6f61434d2d1da67"
+  }
+  note "/us/usc/t10/s2210/note/editorialNotes/pl.105.261/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—Subsec. (a). " ["Pub. L. 105–261" -> "/us/pl/105/261"] " amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Current applicable appropriations of the Department of Defense may be credited with proceeds of the disposals of supplies that are not financed by stock funds established under " ["section 2208 of this title" -> "/us/usc/t10/s2208"] ".”"
+    p "1980—Subsec. (b). " ["Pub. L. 96–513" -> "/us/pl/96/513"] " substituted “President” for “Director of the Bureau of the Budget”."
+    hash "da476789f2aa2427852e29c134af3ad985f27eeeed82655726a67b3b1daed35e"
+  }
+  note "/us/usc/t10/s2210/note/statutoryNotes/pl.96.513/effective-date-of-1980-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1980 Amendment"
+    p "Amendment by " ["Pub. L. 96–513" -> "/us/pl/96/513"] " effective Dec. 12, 1980, see " ["section 701(b)(3) of Pub. L. 96–513" -> "/us/pl/96/513/s701/b/3"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t10/s101"] "."
+    hash "9c389dbefe9e83ffe4e8787b0228bf5be1806983c4b94070367df5f334ab5115"
+  }
+  layers {
+    operative "2f14127410d7663205eee15d942be0dc8aba19f28cee35db140a65cd94f92588"
+    enacted "fa683a7c44f7175829ed0d0ccafbd11d13b0e384f5939814ce0c36ae49c131b7"
+    editorial "3b544bb786454daa3c7d660998e24d582b38ecdea5389662d2535ee27cf9c746"
+  }
+}

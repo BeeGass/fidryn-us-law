@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t16/s8101" {
+  within "/us/usc/t16/ch100"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s8101" section {
+    num "8101" "§ 8101."
+    heading "Findings and purposes"
+    provision "/us/usc/t16/s8101/a" subsection {
+      num "a" "(a)"
+      heading "Findings"
+      chapeau "The Congress finds the following:"
+      provision "/us/usc/t16/s8101/a/1" paragraph {
+        num "1" "(1)"
+        content "Wetlands, tidal marshes, and agricultural lands provide significant cultural, economic, and ecological benefits to the Nation."
+        hash "c2dc78a56a0f86c06bfc744a9072b60c0408920e9fe440589a5eada629ee4fe8"
+      }
+      provision "/us/usc/t16/s8101/a/2" paragraph {
+        num "2" "(2)"
+        content "The South American nutria (Myocastor coypus) is directly contributing to substantial marsh loss on Federal, State, and private land."
+        hash "693e1040561cd28cb203e076ef18bbd41bd52369a7131fa022a56af63e454272"
+      }
+      provision "/us/usc/t16/s8101/a/3" paragraph {
+        num "3" "(3)"
+        content "Traditional harvest methods to control or eradicate nutria have failed. Consequently, marsh loss, loss of public and private wetlands, and loss of agricultural lands are accelerating."
+        hash "4d1e9f463c397e8998a9bf32fbfcc014038a1ca270954b93da649e8323e60c35"
+      }
+      provision "/us/usc/t16/s8101/a/4" paragraph {
+        num "4" "(4)"
+        content "The nutria eradication and control pilot program authorized by " ["Public Law 105–322" -> "/us/pl/105/322"] " is to develop new and effective methods for eradication of nutria."
+        hash "630e026474ae88cbc87741e1ae27fd2fc97e6eae8731007beadc483beff7ba29"
+      }
+      hash "ab01a84f99ea712991642f559414fcafe2fbc57def4718b2fd99966a76c8b46b"
+    }
+    provision "/us/usc/t16/s8101/b" subsection {
+      num "b" "(b)"
+      heading "Purpose"
+      content "The purpose of this chapter is to authorize the Secretary of the Interior to provide financial assistance to any State that has demonstrated the need for a program to implement measures to eradicate or control nutria and restore marshland damaged by nutria."
+      hash "11dec1824ff6bf2d9b1cf0771b6eec6e92d7ccbb2ad97758f52151f939e47894"
+    }
+    hash "18335ef728a25af63fcb1b82d8893af15b30285b721718370bdb1c4a899f7fc9"
+  }
+  credit "(" ["Pub. L. 108–16, § 2" -> "/us/pl/108/16/s2"] ", Apr. 23, 2003, " ["117 Stat. 621" -> "/us/stat/117/621"] "; " ["Pub. L. 116–186, § 1(1)" -> "/us/pl/116/186/s1/1"] ", Oct. 30, 2020, " ["134 Stat. 901" -> "/us/stat/134/901"] ".)"
+  note "/us/usc/t16/s8101/note/editorialNotes/pl.105.322/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Public Law 105–322" -> "/us/pl/105/322"] ", referred to in subsec. (a)(4), is " ["Pub. L. 105–322" -> "/us/pl/105/322"] ", Oct. 30, 1998, " ["112 Stat. 3027" -> "/us/stat/112/3027"] ", which is not classified to the Code."
+    p "This chapter, referred to in subsec. (b), was in the original “this Act”, meaning " ["Pub. L. 108–16" -> "/us/pl/108/16"] ", Apr. 23, 2003, " ["117 Stat. 621" -> "/us/stat/117/621"] ", known as the Nutria Eradication and Control Act of 2003, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note below and Tables."
+    hash "c61a47d045c70f3906895951ea827e4ae82519154c9a9a74b4d5d3bf9d624c9e"
+  }
+  note "/us/usc/t16/s8101/note/editorialNotes/pl.116.186/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2020—Subsec. (a)(1). " ["Pub. L. 116–186, § 1(1)(A)(i)" -> "/us/pl/116/186/s1/1/A/i"] ", substituted “Wetlands, tidal marshes, and agricultural lands” for “Wetlands and tidal marshes of the Chesapeake Bay and in Louisiana”."
+    p "Subsec. (a)(2). " ["Pub. L. 116–186, § 1(1)(A)(ii)" -> "/us/pl/116/186/s1/1/A/ii"] ", struck out “in Maryland and Louisiana” after “substantial marsh loss”."
+    p "Subsec. (a)(3). " ["Pub. L. 116–186, § 1(1)(A)(iii)" -> "/us/pl/116/186/s1/1/A/iii"] ", amended par. (3) generally. Prior to amendment, par. (3) read as follows: “Traditional harvest methods to control or eradicate nutria have failed in Maryland and have had limited success in the eradication of nutria in Louisiana. Consequently, marsh loss is accelerating.”"
+    p "Subsec. (b). " ["Pub. L. 116–186, § 1(1)(B)" -> "/us/pl/116/186/s1/1/B"] ", substituted “any State that has demonstrated the need” for “the State of Maryland and the State of Louisiana”."
+    hash "cb5eb859e72c6c399e1da3f09c3423eb44c4a7fa811765b4bddd007b5c1b6996"
+  }
+  note "/us/usc/t16/s8101/note/statutoryNotes/pl.108.16/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 108–16, § 1" -> "/us/pl/108/16/s1"] ", Apr. 23, 2003, " ["117 Stat. 621" -> "/us/stat/117/621"] ", provided that:"
+    quoted "/us/pl/108/16/s1" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Nutria Eradication and Control Act of 2003’.”"
+    }
+    hash "4d39a3ce7c00faefee42b1be0ac4fc7ce84d00c987e0404539870ac1d74a7b84"
+  }
+  layers {
+    operative "18335ef728a25af63fcb1b82d8893af15b30285b721718370bdb1c4a899f7fc9"
+    enacted "16473263c1ddb0894184f1e60e9c082a65a8ecb39522a0d99e4570a7ab22ddfc"
+    editorial "6e55036541e791ce00b915df03fd70cd119f08475572b009944d508effc1727a"
+  }
+}

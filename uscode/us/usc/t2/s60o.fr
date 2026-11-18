@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s60o" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s60o" section {
+    num "60o" "§ 60o."
+    heading "Transferred"
+    status transferred
+    hash "9ed4b2e1a06f5920a0c4b22d42c0487d489fceb4a1c909c7982f32dae9c96624"
+  }
+  note "/us/usc/t2/s60o/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 60o was editorially reclassified as " ["section 4537 of this title" -> "/us/usc/t2/s4537"] "."
+    hash "8555526f84a65e394ceb606fa93b6ac40124b1e5fd0b1accc7ffa57bb17ba499"
+  }
+  note "/us/usc/t2/s60o/note/statutoryNotes/pl.106.554/lump-sum-payment-for-accrued-annual-leave-of-senate-employee" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Lump Sum Payment for Accrued Annual Leave of Senate Employees"
+    p ["Pub. L. 106–554, § 1(a)(2) [title I, § 6]" -> "/us/pl/106/554/s1/a/2/tI/s6"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–97, which related to lump sum payment for accrued annual leave of Senate employees, was editorially reclassified as " ["section 4580 of this title" -> "/us/usc/t2/s4580"] "."
+    hash "daf47ded7f46fb979b535e10e9a7ef74b8978a40d89297f32a904ef7b97d767a"
+  }
+  layers {
+    operative "9ed4b2e1a06f5920a0c4b22d42c0487d489fceb4a1c909c7982f32dae9c96624"
+    enacted "8c3edfdf9edfc78ed125c013b1d7a496bea7e0f3c2597dcf3c8c51b53eaeffd7"
+    editorial "36043c663cc554865106e18acf9ff48e3e4ff0f9de8b640061327833420b021e"
+  }
+}

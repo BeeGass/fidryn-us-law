@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t7/s1551" {
+  within "/us/usc/t7/ch37"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s1551" section {
+    num "1551" "§ 1551."
+    heading "Short title"
+    content "This chapter may be cited as the “Federal Seed Act.”"
+    hash "fca3877e227b787ace05fc1bd7df6ee2b4e249a91d7df44ab8a7c50b7670efb1"
+  }
+  credit "(" ["Aug. 9, 1939, ch. 615, § 1" -> "/us/act/1939-08-09/ch615/s1"] ", " ["53 Stat. 1275" -> "/us/stat/53/1275"] ".)"
+  note "/us/usc/t7/s1551/note/statutoryNotes/nolaw/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "See " ["section 1610 of this title" -> "/us/usc/t7/s1610"] "."
+    hash "02c6519c37572dc19ce2d4b11134046318080286ef195d0a5382e0ea841e383a"
+  }
+  note "/us/usc/t7/s1551/note/statutoryNotes/pl.97.439/short-title-of-1983-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 1983 Amendment"
+    p ["Pub. L. 97–439, § 1" -> "/us/pl/97/439/s1"] ", Jan. 8, 1983, " ["96 Stat. 2287" -> "/us/stat/96/2287"] ", provided that:"
+    quoted "/us/pl/97/439/s1" {
+      p "“This Act [amending sections 1561, 1571, 1581, 1582, 1585, and 1586 of this title and repealing sections 1583 and 1584 of this title] may be cited as the ‘Federal Seed Act Amendments of 1982’.”"
+    }
+    hash "af85b5f22e38421c6c925224e7537e53d4134cb600e194870497e8d4f7a4ca6c"
+  }
+  layers {
+    operative "fca3877e227b787ace05fc1bd7df6ee2b4e249a91d7df44ab8a7c50b7670efb1"
+    enacted "941e73eee84da9d2a91d6930f793eb27947ed6690043315522248074a3d3a221"
+    editorial "f33f977e26c0a666cac29d2985fc88c103d0e3eed49440d053ff4cc79a13e5a1"
+  }
+}

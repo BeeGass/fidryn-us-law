@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t3/s453" {
+  within "/us/usc/t3/ch5/schIII"
+  source "usc03.xml"
+  positive_law true
+  provision "/us/usc/t3/s453" section {
+    num "453" "§ 453."
+    heading "Election of proceeding"
+    chapeau "Not later than 90 days after a covered employee receives notice of the end of the period of mediation, but no sooner than 30 days after receipt of such notification, such covered employee may either—"
+    provision "/us/usc/t3/s453/1" paragraph {
+      num "1" "(1)"
+      content "file a complaint with the appropriate agency, as determined under section 454; or"
+      hash "7cf78aa87f18e9ab9999441d29fb1d720b6691f0d0b400fd244237d1c77817ef"
+    }
+    provision "/us/usc/t3/s453/2" paragraph {
+      num "2" "(2)"
+      content "file a civil action under " ["section 1346(g) of title 28" -> "/us/usc/t28/s1346/g"] "."
+      hash "314365a5a2998291fd1f21b46b2d658db00c288506d73275162622fc54f0ec09"
+    }
+    hash "868e73e320f57acbfc40838d5b073888fb45a0f5c426ca5d628aed2a5d148b38"
+  }
+  credit "(Added " ["Pub. L. 104–331, § 2(a)" -> "/us/pl/104/331/s2/a"] ", Oct. 26, 1996, " ["110 Stat. 4067" -> "/us/stat/110/4067"] ".)"
+  layers {
+    operative "868e73e320f57acbfc40838d5b073888fb45a0f5c426ca5d628aed2a5d148b38"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "de5e3aa5537ab3510808a1b9125423502bf6f3f77b93f7feb5b3513e6e40d75a"
+  }
+}

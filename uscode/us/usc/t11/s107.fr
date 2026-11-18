@@ -1,0 +1,107 @@
+edition 2
+module "/us/usc/t11/s107" {
+  within "/us/usc/t11/ch1"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s107" section {
+    num "107" "§ 107."
+    heading "Public access to papers"
+    provision "/us/usc/t11/s107/a" subsection {
+      num "a" "(a)"
+      content "Except as provided in subsections (b) and (c) and subject to section 112, a paper filed in a case under this title and the dockets of a bankruptcy court are public records and open to examination by an entity at reasonable times without charge."
+      hash "847993f21d3fff8cac583fe6a6d8614c89f9e306a28fd015af0a89321ac1d2a8"
+    }
+    provision "/us/usc/t11/s107/b" subsection {
+      num "b" "(b)"
+      chapeau "On request of a party in interest, the bankruptcy court shall, and on the bankruptcy court’s own motion, the bankruptcy court may—"
+      provision "/us/usc/t11/s107/b/1" paragraph {
+        num "1" "(1)"
+        content "protect an entity with respect to a trade secret or confidential research, development, or commercial information; or"
+        hash "74cc573dd9b892bad1b5d701f3f706732c05130ef85370428714156c00d10e0f"
+      }
+      provision "/us/usc/t11/s107/b/2" paragraph {
+        num "2" "(2)"
+        content "protect a person with respect to scandalous or defamatory matter contained in a paper filed in a case under this title."
+        hash "74e2aa3c0e4c5cf1d11fe1263007a7a4683df52bf0873348e36094907cd2050f"
+      }
+      hash "2870ad7f30ee3328e4a3766df762f90d8f841e3410b6f826cc02f58f4bf3a9b4"
+    }
+    provision "/us/usc/t11/s107/c" subsection {
+      num "c" "(c)"
+      provision "/us/usc/t11/s107/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "The bankruptcy court, for cause, may protect an individual, with respect to the following types of information to the extent the court finds that disclosure of such information would create undue risk of identity theft or other unlawful injury to the individual or the individual’s property:"
+        provision "/us/usc/t11/s107/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "Any means of identification (as defined in " ["section 1028(d) of title 18" -> "/us/usc/t18/s1028/d"] ") contained in a paper filed, or to be filed, in a case under this title."
+          hash "785a9a538df082f28e7639e706993df4275fe712c4aa5cfae3ef82b043069d0f"
+        }
+        provision "/us/usc/t11/s107/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "Other information contained in a paper described in subparagraph (A)."
+          hash "58d02279db2c1019d86d1596b7c08e3545958fe07bb3919aab494df4ef2a3b6a"
+        }
+        hash "b352205b4478b485ff258e085062be8893f6a52f66caadb9d5cb989da1fccc71"
+      }
+      provision "/us/usc/t11/s107/c/2" paragraph {
+        num "2" "(2)"
+        content "Upon ex parte application demonstrating cause, the court shall provide access to information protected pursuant to paragraph (1) to an entity acting pursuant to the police or regulatory power of a domestic governmental unit."
+        hash "aadfc0e661c59160c778e153fa30f47ec0a29de1b0d4a17370bead8d67194250"
+      }
+      provision "/us/usc/t11/s107/c/3" paragraph {
+        num "3" "(3)"
+        chapeau "The United States trustee, bankruptcy administrator, trustee, and any auditor serving under " ["section 586(f) of title 28" -> "/us/usc/t28/s586/f"] "—"
+        provision "/us/usc/t11/s107/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "shall have full access to all information contained in any paper filed or submitted in a case under this title; and"
+          hash "48b63c9f6628963abb2fb641e9ec75df52c10a626877d7ad5b3ae767cb1c1e2c"
+        }
+        provision "/us/usc/t11/s107/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "shall not disclose information specifically protected by the court under this title."
+          hash "45f48f6139d8ac21c13cbd7216da9737acf643e815a522bc65416ed4db5361b8"
+        }
+        hash "bf487af450afb0dbc7c3d1ea1fecacd627439a185a98f80557aecb36f5a1cfec"
+      }
+      hash "20c3c64a70bcf4b52b34b43685adab6f2e6ee47af4e466d678fdf28d62d06270"
+    }
+    hash "8424b3f0279d8ec3165e182ac354585e02952e10f8f5de63d4d2d46ecad7dff3"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2556" -> "/us/stat/92/2556"] "; " ["Pub. L. 109–8, title II" -> "/us/pl/109/8/tII"] ", §§ 233(c), 234(a), (c), Apr. 20, 2005, " ["119 Stat. 74" -> "/us/stat/119/74"] ", 75; " ["Pub. L. 111–327, § 2(a)(5)" -> "/us/pl/111/327/s2/a/5"] ", Dec. 22, 2010, " ["124 Stat. 3557" -> "/us/stat/124/3557"] ".)"
+  note "/us/usc/t11/s107/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s107/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Subsection (a) of this section makes all papers filed in a bankruptcy case and the dockets of the bankruptcy court public and open to examination at reasonable times without charge. “Docket” includes the claims docket, the proceedings docket, and all papers filed in a case."
+    p "Subsection (b) permits the court, on its own motion, and requires the court, on the request of a party in interest, to protect trade secrets, confidential research, development, or commercial information, and to protect persons against scandalous or defamatory matter."
+    hash "113951fbf3f8d74dbfecbe1d0defce87c627ad95f1ac2c30849a4a2e3f4d3e70"
+  }
+  note "/us/usc/t11/s107/note/editorialNotes/pl.111.327/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2010—Subsec. (a). " ["Pub. L. 111–327" -> "/us/pl/111/327"] " substituted “subsections (b) and (c)” for “subsection (b) of this section”."
+    p "2005—Subsec. (a). " ["Pub. L. 109–8, § 234(c)" -> "/us/pl/109/8/s234/c"] ", which directed the substitution of “subsections (b) and (c),” for “subsection (b),”, could not be executed because “subsection (b),” did not appear in text."
+    p ["Pub. L. 109–8, § 233(c)" -> "/us/pl/109/8/s233/c"] ", inserted “and subject to section 112” after “section”."
+    p "Subsec. (c). " ["Pub. L. 109–8, § 234(a)" -> "/us/pl/109/8/s234/a"] ", added subsec. (c)."
+    hash "514d4232a86cf2a588aa2388a2960ab3aeea3f9b98b801e95efd3a7d5ca9dda2"
+  }
+  note "/us/usc/t11/s107/note/statutoryNotes/pl.109.8/effective-date-of-2005-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2005 Amendment"
+    p "Amendment by " ["Pub. L. 109–8" -> "/us/pl/109/8"] " effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "6acadc3687136ff72f78814fc233db97520a7b77b2afba4e1f4beabef745e1ce"
+  }
+  layers {
+    operative "8424b3f0279d8ec3165e182ac354585e02952e10f8f5de63d4d2d46ecad7dff3"
+    enacted "9f5852c36d6c958f42f8aca6b30c75629004f3fa7bf0477c660371722f74bc8e"
+    editorial "bc8ea97a79f8bdbaafc067391ca44d5005513f9bb7adeaa1d17021b354613e8b"
+  }
+}

@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t2/s1536" {
+  within "/us/usc/t2/ch25/schII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1536" section {
+    num "1536" "§ 1536."
+    heading "Assistance to Congressional Budget Office"
+    chapeau "The Director of the Office of Management and Budget shall—"
+    provision "/us/usc/t2/s1536/1" paragraph {
+      num "1" "(1)"
+      content "collect from agencies the statements prepared under " ["section 1532 of this title" -> "/us/usc/t2/s1532"] "; and"
+      hash "2ca22eeffb49f5442e29321ff18626a82f366dd5967c91af38be6dc8ec519dbc"
+    }
+    provision "/us/usc/t2/s1536/2" paragraph {
+      num "2" "(2)"
+      content "periodically forward copies of such statements to the Director of the Congressional Budget Office on a reasonably timely basis after promulgation of the general notice of proposed rulemaking or of the final rule for which the statement was prepared."
+      hash "5b2c2a9546e7db1151af1a49d021aba4438c043b8cfcfba58633ab1e5093f187"
+    }
+    hash "183931b0c640c38c7f8498af7c4d606543646218ef4d0b002e477bc043823b3e"
+  }
+  credit "(" ["Pub. L. 104–4, title II, § 206" -> "/us/pl/104/4/tII/s206"] ", Mar. 22, 1995, " ["109 Stat. 66" -> "/us/stat/109/66"] ".)"
+  layers {
+    operative "183931b0c640c38c7f8498af7c4d606543646218ef4d0b002e477bc043823b3e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "542b42610ddf48814312246af87220406cbddff08872c35c400417ad577bb35a"
+  }
+}

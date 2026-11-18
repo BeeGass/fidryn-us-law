@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t28/s125" {
+  within "/us/usc/t28/ptI/ch5"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s125" section {
+    num "125" "§ 125."
+    heading "Utah"
+    chapeau "Utah constitutes one judicial district comprising two divisions."
+    provision "/us/usc/t28/s125/1" paragraph {
+      num "1" "(1)"
+      content {
+        p "The Northern Division comprises the counties of Box Elder, Cache, Davis, Morgan, Rich, and Weber."
+        p "Court for the Northern Division shall be held at Salt Lake City and Ogden."
+      }
+      hash "17f610e210a065c1fff1803bb8025f461f2296f29858838d51e74881ba9444f0"
+    }
+    provision "/us/usc/t28/s125/2" paragraph {
+      num "2" "(2)"
+      content {
+        p "The Central Division comprises the counties of Beaver, Carbon, Daggett, Duchesne, Emery, Garfield, Grand, Iron, Juab, Kane, Millard, Piute, Salt Lake, San Juan, Sanpete, Sevier, Summit, Tooele, Uintah, Utah, Wasatch, Washington, and Wayne."
+        p "Court for the Central Division shall be held at Salt Lake City, Provo, St. George, Moab, and Monticello.." mark "1" 1
+      }
+      hash "f6ca749a1aa66a7e60511dcf7bbe131fb394255c1656ec79315e805b1e486e6d"
+    }
+    hash "8daff3bf28800e44affe34eab8d5be6a94995dcad8708be4b4c694ae67c34eb8"
+  }
+  credit "(" ["June 25, 1948, ch. 646" -> "/us/act/1948-06-25/ch646"] ", " ["62 Stat. 893" -> "/us/stat/62/893"] "; " ["Pub. L. 104–317, title VI, § 606" -> "/us/pl/104/317/tVI/s606"] ", Oct. 19, 1996, " ["110 Stat. 3859" -> "/us/stat/110/3859"] "; " ["Pub. L. 118–250, § 1" -> "/us/pl/118/250/s1"] ", Jan. 4, 2025, " ["138 Stat. 2939" -> "/us/stat/138/2939"] ".)"
+  note "/us/usc/t28/s125/note/ungrouped/act.1911-03-03.ch231/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "Based on title 28, U.S.C., 1940 ed., § 190 (" ["Mar. 3, 1911, ch. 231, § 109" -> "/us/act/1911-03-03/ch231/s109"] ", " ["36 Stat. 1127" -> "/us/stat/36/1127"] ")."
+    p "A provision relating to the maintenance of offices by the clerk was omitted as covered by " ["section 751 of this title" -> "/us/usc/t28/s751"] "."
+    p "Changes in arrangement and phraseology were made."
+    hash "1cbcbd07e411373941ebea7663e638565a2225c4fff797f3f38edd34608cb582"
+  }
+  note "/us/usc/t28/s125/note/editorialNotes/pl.118.250/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 118–250" -> "/us/pl/118/250"] " substituted “St. George, Moab, and Monticello.” for “and St. George”."
+    p "1996—Par. (1). " ["Pub. L. 104–317, § 606(a)" -> "/us/pl/104/317/s606/a"] ", inserted “Salt Lake City and” before “Ogden”."
+    p "Par. (2). " ["Pub. L. 104–317, § 606(b)" -> "/us/pl/104/317/s606/b"] ", inserted “, Provo, and St. George” after “Salt Lake City”."
+    hash "eb909a6a3187fc89450dd6ae44997b5b391e903d3cbbfa5e4fff3c4e3949685e"
+  }
+  footnote 1 "1" {
+    p "So in original."
+  }
+  layers {
+    operative "8daff3bf28800e44affe34eab8d5be6a94995dcad8708be4b4c694ae67c34eb8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "44d982187f16cedb7b3cd0ae6ad8365b4df4e790987c92a5763884c6e9e07f16"
+  }
+}

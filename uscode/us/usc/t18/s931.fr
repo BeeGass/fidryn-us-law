@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t18/s931" {
+  within "/us/usc/t18/ptI/ch44"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s931" section {
+    num "931" "§ 931."
+    heading "Prohibition on purchase, ownership, or possession of body armor by violent felons"
+    provision "/us/usc/t18/s931/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "Except as provided in subsection (b), it shall be unlawful for a person to purchase, own, or possess body armor, if that person has been convicted of a felony that is—"
+      provision "/us/usc/t18/s931/a/1" paragraph {
+        num "1" "(1)"
+        content "a crime of violence (as defined in section 16); or"
+        hash "00635c3bc70e2b235ecee173fb9bbc0684d7c343765bbac2a2c5f678e4abe186"
+      }
+      provision "/us/usc/t18/s931/a/2" paragraph {
+        num "2" "(2)"
+        content "an offense under State law that would constitute a crime of violence under paragraph (1) if it occurred within the special maritime and territorial jurisdiction of the United States."
+        hash "a45912fccd06e30531743a4db0cb45952c881fb6034e7c22346aa966fbf76f74"
+      }
+      hash "8de235d333a43b619cad2b1d7c40377c659d59428c6abe4ed236372a693c7525"
+    }
+    provision "/us/usc/t18/s931/b" subsection {
+      num "b" "(b)"
+      heading "Affirmative Defense.—"
+      provision "/us/usc/t18/s931/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        chapeau "It shall be an affirmative defense under this section that—"
+        provision "/us/usc/t18/s931/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "the defendant obtained prior written certification from his or her employer that the defendant’s purchase, use, or possession of body armor was necessary for the safe performance of lawful business activity; and"
+          hash "703dfef6264f42faa80e192ca4238420e431a10576d1f5a22bc793696895fdab"
+        }
+        provision "/us/usc/t18/s931/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "the use and possession by the defendant were limited to the course of such performance."
+          hash "0a873de52f9726d3f75843a261a55c4702759897d36963a0234e4b3e2509f80f"
+        }
+        hash "8af406437deb3a5b8c822048b49ea5b3453a55d83af58286fcbdca416724a4cb"
+      }
+      provision "/us/usc/t18/s931/b/2" paragraph {
+        num "2" "(2)"
+        heading "Employer.—"
+        content "In this subsection, the term “employer” means any other individual employed by the defendant’s business that supervises defendant’s activity. If that defendant has no supervisor, prior written certification is acceptable from any other employee of the business."
+        hash "450653dc260c970f4038f7df3887c70bede3baf55634710edde2d1dc66bcf9e7"
+      }
+      hash "70e262101c961e19cc48b9a366e278cb0e576958c6e786f7cbe490dd0835853a"
+    }
+    hash "da1c5008ed6a0b2b06e40abd241ab0751b400147ca767aa7d077899e9982ff50"
+  }
+  credit "(Added " ["Pub. L. 107–273, div. C, title I, § 11009(e)(2)(A)" -> "/us/pl/107/273/dC/tI/s11009/e/2/A"] ", Nov. 2, 2002, " ["116 Stat. 1821" -> "/us/stat/116/1821"] ".)"
+  definition "/us/usc/t18/s931/b/2" {
+    term "employer"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t18/s931/b"
+    basis enacted
+  }
+  layers {
+    operative "da1c5008ed6a0b2b06e40abd241ab0751b400147ca767aa7d077899e9982ff50"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b141202f4177f23ae832c59e3237ebe68638b8a753f2d7c0b744adddac22ea89"
+  }
+}

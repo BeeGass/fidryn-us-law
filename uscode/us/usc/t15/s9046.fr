@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t15/s9046" {
+  within "/us/usc/t15/ch116/schIII/ptA"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s9046" section {
+    num "9046" "§ 9046."
+    heading "Suspension of certain aviation excise taxes"
+    provision "/us/usc/t15/s9046/a" subsection {
+      num "a" "(a)"
+      heading "Transportation by air"
+      content "In the case of any amount paid for transportation by air (including any amount treated as paid for transportation by air by reason of " ["section 4261(e)(3) of title 26" -> "/us/usc/t26/s4261/e/3"] ") during the excise tax holiday period, no tax shall be imposed under section 4261 or 4271 of title 26. The preceding sentence shall not apply to amounts paid on or before March 27, 2020."
+      hash "3f11623be79dab437267ebb11a0d826054af08038646ad70e03fe4b79c589b1c"
+    }
+    provision "/us/usc/t15/s9046/b" subsection {
+      num "b" "(b)"
+      heading "Use of Kerosene in commercial aviation"
+      chapeau "In the case of kerosene used in commercial aviation (as defined in " ["section 4083 of title 26" -> "/us/usc/t26/s4083"] ") during the excise tax holiday period—"
+      provision "/us/usc/t15/s9046/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "no tax shall be imposed on such kerosene under—"
+        provision "/us/usc/t15/s9046/b/1/A" subparagraph {
+          num "A" "(A)"
+          content ["section 4041(c) of title 26" -> "/us/usc/t26/s4041/c"] ", or"
+          hash "65d9c888f4e35737accfb05422dd01e60b7a8e5fc018971b481562f45f11fb3d"
+        }
+        provision "/us/usc/t15/s9046/b/1/B" subparagraph {
+          num "B" "(B)"
+          content ["section 4081 of title 26" -> "/us/usc/t26/s4081"] " (other than at the rate provided in subsection (a)(2)(B) thereof), and"
+          hash "5bb5d8cdfbc685d961c4e021cf835b9e86417629171a17ca85a148831c2dcd3b"
+        }
+        hash "8bb043023bee325e4ee3bf76b77d4bdad4f894ad3500deaa072d8edf8145c876"
+      }
+      provision "/us/usc/t15/s9046/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "section 6427(l) of title 26 shall be applied—"
+        provision "/us/usc/t15/s9046/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "by treating such use as a nontaxable use, and"
+          hash "33ab91716b959b67f20c7b9ada76be4cf73d010f1ab9a9746112f989860aebb2"
+        }
+        provision "/us/usc/t15/s9046/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "without regard to paragraph (4)(A)(ii) thereof."
+          hash "a0a1f2e379871a32a9c4ad30394ada586f1b82577f6692ffd0fba3dd89695567"
+        }
+        hash "e512f4885bd70fc4b9155c964fc20c10a82d531718e174a0524aa59f4048f44d"
+      }
+      hash "d6d081b53bdc88ab880b16de3714046290fcfd4f521e6f05977cd48cf5c5c873"
+    }
+    provision "/us/usc/t15/s9046/c" subsection {
+      num "c" "(c)"
+      heading "Excise tax holiday period"
+      content "For purposes of this section, the term “excise tax holiday period” means the period beginning after March 27, 2020, and ending before January 1, 2021."
+      hash "e27955383f351c8f6731ccfeffd28192d9b6ffc0458fe9d564244d40c856aa43"
+    }
+    hash "1fbbf9a37662de9d56627013c5374d4112a9cff572f319af49cbcaaabdbba61c"
+  }
+  credit "(" ["Pub. L. 116–136, div. A, title IV, § 4007" -> "/us/pl/116/136/dA/tIV/s4007"] ", Mar. 27, 2020, " ["134 Stat. 477" -> "/us/stat/134/477"] ".)"
+  definition "/us/usc/t15/s9046/c" {
+    term "excise tax holiday period"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t15/s9046"
+    basis restated
+  }
+  layers {
+    operative "1fbbf9a37662de9d56627013c5374d4112a9cff572f319af49cbcaaabdbba61c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3f841ebf6074d5ce031807acb7efda68769699223c27bebd5a2484ec41936bf1"
+  }
+}

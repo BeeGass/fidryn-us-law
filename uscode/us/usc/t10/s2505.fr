@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t10/s2505" {
+  within "/us/usc/t10/stA/ptIV/ch148/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2505" section {
+    num "2505" "[§ 2505."
+    heading "Renumbered § 4816]"
+    status renumbered
+    hash "88a302de2f11c143de8fa2cb97cad22b8a4afae9f6e28dda3724375aa683017f"
+  }
+  note "/us/usc/t10/s2505/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 2505 was renumbered " ["section 4852 of this title" -> "/us/usc/t10/s4852"] "."
+    hash "fc375d3d557111e41e46f38bce5ec91588ec5ca79590b7dfd9b54007e2991a28"
+  }
+  layers {
+    operative "88a302de2f11c143de8fa2cb97cad22b8a4afae9f6e28dda3724375aa683017f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ec7335fb79635bebdf7b5e3c622532474938b457b5fb8ce7b36f73ab9732c88c"
+  }
+}

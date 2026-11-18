@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t11/s351" {
+  within "/us/usc/t11/ch3/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s351" section {
+    num "351" "§ 351."
+    heading "Disposal of patient records"
+    chapeau "If a health care business commences a case under chapter 7, 9, or 11, and the trustee does not have a sufficient amount of funds to pay for the storage of patient records in the manner required under applicable Federal or State law, the following requirements shall apply:"
+    provision "/us/usc/t11/s351/1" paragraph {
+      num "1" "(1)"
+      chapeau "The trustee shall—"
+      provision "/us/usc/t11/s351/1/A" subparagraph {
+        num "A" "(A)"
+        content "promptly publish notice, in 1 or more appropriate newspapers, that if patient records are not claimed by the patient or an insurance provider (if applicable law permits the insurance provider to make that claim) by the date that is 365 days after the date of that notification, the trustee will destroy the patient records; and"
+        hash "bd52322a65824e6920589279cf6f4d6bd91e3497f8f58374740838b193df04ae"
+      }
+      provision "/us/usc/t11/s351/1/B" subparagraph {
+        num "B" "(B)"
+        content "during the first 180 days of the 365-day period described in subparagraph (A), promptly attempt to notify directly each patient that is the subject of the patient records and appropriate insurance carrier concerning the patient records by mailing to the most recent known address of that patient, or a family member or contact person for that patient, and to the appropriate insurance carrier an appropriate notice regarding the claiming or disposing of patient records."
+        hash "5660e5b310f4f61523545f38c719b0c44c495c522824a82e6b0ecba9eab6e6c7"
+      }
+      hash "b86d15d3eb5d06bc194d51ffc2e5b75166912c36b91c038f827a88c08059180c"
+    }
+    provision "/us/usc/t11/s351/2" paragraph {
+      num "2" "(2)"
+      content "If, after providing the notification under paragraph (1), patient records are not claimed during the 365-day period described under that paragraph, the trustee shall mail, by certified mail, at the end of such 365-day period a written request to each appropriate Federal agency to request permission from that agency to deposit the patient records with that agency, except that no Federal agency is required to accept patient records under this paragraph."
+      hash "041e3769971e79ae970242af374e76e51ba41ea87031b3254be790f4351f0b3a"
+    }
+    provision "/us/usc/t11/s351/3" paragraph {
+      num "3" "(3)"
+      chapeau "If, following the 365-day period described in paragraph (2) and after providing the notification under paragraph (1), patient records are not claimed by a patient or insurance provider, or request is not granted by a Federal agency to deposit such records with that agency, the trustee shall destroy those records by—"
+      provision "/us/usc/t11/s351/3/A" subparagraph {
+        num "A" "(A)"
+        content "if the records are written, shredding or burning the records; or"
+        hash "a6e149807ce5a53775e51b1dd4466bfc51cc775be98962d2724d4a7b7a814a8c"
+      }
+      provision "/us/usc/t11/s351/3/B" subparagraph {
+        num "B" "(B)"
+        content "if the records are magnetic, optical, or other electronic records, by otherwise destroying those records so that those records cannot be retrieved."
+        hash "391a5647bd670b0ad5200026b599639394b0188ad7ac2078d66b7354f6fc09bb"
+      }
+      hash "0a77fe8b3c6b37b6dd94717bbe6f49a6ebf7a65848e0ed680e6bbbfc59070760"
+    }
+    hash "80353fa3eccc75322fd01ad01c4c0d5ea560c493ea48548351dc60ee70053399"
+  }
+  credit "(Added " ["Pub. L. 109–8, title XI, § 1102(a)" -> "/us/pl/109/8/tXI/s1102/a"] ", Apr. 20, 2005, " ["119 Stat. 189" -> "/us/stat/119/189"] ".)"
+  note "/us/usc/t11/s351/note/statutoryNotes/pl.109.8/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as an Effective Date of 2005 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "9a9487edc1490adead1fb932572d64d4c17130cda8ad78a207713a725a67e11d"
+  }
+  layers {
+    operative "80353fa3eccc75322fd01ad01c4c0d5ea560c493ea48548351dc60ee70053399"
+    enacted "91b63a4d97817bd12fb20d0e060653fc83766896ff4c0b38f7ef4083c44b8cff"
+    editorial "2cca2fde23239b6d710ae9202589cfd37b9265f4a1d74e971f07e9edd21a9693"
+  }
+}

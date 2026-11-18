@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t5/s4511" {
+  within "/us/usc/t5/ptIII/sptC/ch45/schII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s4511" section {
+    num "4511" "§ 4511."
+    heading "Definition and general provisions"
+    provision "/us/usc/t5/s4511/a" subsection {
+      num "a" "(a)"
+      content "For purposes of this subchapter, the term “agency” means any Executive agency."
+      hash "bc989c874e00a961186e5b1d2fe9928a64946ccdc1d312f208e45bef32ee4089"
+    }
+    provision "/us/usc/t5/s4511/b" subsection {
+      num "b" "(b)"
+      content "A cash award under this subchapter is in addition to the regular pay of the recipient. Acceptance of a cash award under this subchapter constitutes an agreement that the use by the Government of an idea, method, or device for which the award is made does not form the basis of a further claim of any nature against the Government by the employee, his heirs, or assigns."
+      hash "486f1c557082393bcde9c2e66bb717257489834ecfb053ced1d972aa761eb289"
+    }
+    hash "56338821dfd95a33eaa2ea387416cc34cb9721adae9bc1834b4f32262cdb9a16"
+  }
+  credit "(Added " ["Pub. L. 97–35, title XVII, § 1703(a)" -> "/us/pl/97/35/tXVII/s1703/a"] ", Aug. 13, 1981, " ["95 Stat. 755" -> "/us/stat/95/755"] ".)"
+  note "/us/usc/t5/s4511/note/statutoryNotes/pl.97.35/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1981, see " ["section 1703(c) of Pub. L. 97–35" -> "/us/pl/97/35/s1703/c"] ", set out as an Effective Date of 1981 Amendment note under " ["section 4501 of this title" -> "/us/usc/t5/s4501"] "."
+    hash "d87df637732a53880505a6e671c9be836e2eb7aebff584a1b3dc3268c31940f7"
+  }
+  note "/us/usc/t5/s4511/note/statutoryNotes/pl.102.487/authority-to-make-awards" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Authority To Make Awards"
+    p ["Pub. L. 102–487, § 1(c)" -> "/us/pl/102/487/s1/c"] ", Oct. 24, 1992, " ["106 Stat. 3134" -> "/us/stat/106/3134"] ", provided that:"
+    quoted "/us/pl/102/487/s1/c" {
+      p "“Awards may be made under subchapter II of chapter 45 of title 5, United States Code, on and after the date of the enactment of this Act [Oct. 24, 1992].”"
+    }
+    hash "f5c5b2154f9ee706c5fd454e30439cd9c5d6862ca0584bc03a7c2852e2919e96"
+  }
+  definition "/us/usc/t5/s4511/a" {
+    term "agency"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t5/ptIII/sptC/ch45/schII"
+    basis enacted
+  }
+  layers {
+    operative "56338821dfd95a33eaa2ea387416cc34cb9721adae9bc1834b4f32262cdb9a16"
+    enacted "7483f09cb9f8d29a37c022d217b3fa08f3105c4fc4cc78880d80289d7a36b4a8"
+    editorial "2b4bf365b57ee8bb7e792abef530eeabe43a25ce2850bb05b6efc9f2149ed48b"
+  }
+}

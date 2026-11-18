@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s468" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s468" section {
+    num "468" "§ 468."
+    heading "Transferred"
+    status transferred
+    hash "cc191bf4f629ede9a17d39113fc1320244fa6632964511cd0b260bd5876c3305"
+  }
+  note "/us/usc/t25/s468/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 468 was editorially reclassified as " ["section 5111 of this title" -> "/us/usc/t25/s5111"] "."
+    hash "8c58813b44bb036750903a42bb3405d714e4024fd95e9742decf83b0ab011649"
+  }
+  layers {
+    operative "cc191bf4f629ede9a17d39113fc1320244fa6632964511cd0b260bd5876c3305"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e898c656f4c85b7a8426ba5d5d0c0fbb03f0d56e0d0e78d6ee7493b628cfff23"
+  }
+}

@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t18/s176" {
+  within "/us/usc/t18/ptI/ch10"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s176" section {
+    num "176" "§ 176."
+    heading "Seizure, forfeiture, and destruction"
+    provision "/us/usc/t18/s176/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      provision "/us/usc/t18/s176/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "Except as provided in paragraph (2), the Attorney General may request the issuance, in the same manner as provided for a search warrant, of a warrant authorizing the seizure of any biological agent, toxin, or delivery system that—"
+        provision "/us/usc/t18/s176/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "pertains to conduct prohibited under " ["section 175 of this title" -> "/us/usc/t18/s175"] "; or"
+          hash "7eef77da391d9da1f9fa89a1586aecd96e93d92f6e9ae4b7602b6865cf155d15"
+        }
+        provision "/us/usc/t18/s176/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "is of a type or in a quantity that under the circumstances has no apparent justification for prophylactic, protective, or other peaceful purposes."
+          hash "8d2740015b724a8abe3051e33ff2ee045676b202edc01c67a48f0a333f449b46"
+        }
+        hash "7e41c7c3426e66dcf66ab42fb187e5e61df3d3bf6aaa2ab28fcc875c22666cf6"
+      }
+      provision "/us/usc/t18/s176/a/2" paragraph {
+        num "2" "(2)"
+        content "In exigent circumstances, seizure and destruction of any biological agent, toxin, or delivery system described in subparagraphs (A) and (B) of paragraph (1) may be made upon probable cause without the necessity for a warrant."
+        hash "6055bfb9cbb8e28690359d0b55308f4dddf63fbff76c1a1c81f3ba454e9c1784"
+      }
+      hash "6b6e73705e2828fca3dea47c3ef19257780d42af4e1016536208041d03f812f4"
+    }
+    provision "/us/usc/t18/s176/b" subsection {
+      num "b" "(b)"
+      heading "Procedure.—"
+      content "Property seized pursuant to subsection (a) shall be forfeited to the United States after notice to potential claimants and an opportunity for a hearing. At such hearing, the Government shall bear the burden of persuasion by a preponderance of the evidence. Except as inconsistent herewith, the same procedures and provisions of law relating to a forfeiture under the customs laws shall extend to a seizure or forfeiture under this section. The Attorney General may provide for the destruction or other appropriate disposition of any biological agent, toxin, or delivery system seized and forfeited pursuant to this section."
+      hash "37af9c0894d8e2a01b5f2a63e223908407cfa079a578100a41f4fc7f064afb03"
+    }
+    provision "/us/usc/t18/s176/c" subsection {
+      num "c" "(c)"
+      heading "Affirmative Defense.—"
+      chapeau "It is an affirmative defense against a forfeiture under subsection (a)(1)(B) of this section that—"
+      provision "/us/usc/t18/s176/c/1" paragraph {
+        num "1" "(1)"
+        content "such biological agent, toxin, or delivery system is for a prophylactic, protective, or other peaceful purpose; and"
+        hash "1e90a4c06eeee897b5662a02397d2d0ebce7ae67adfaaaca5e19fc4311a2a1b5"
+      }
+      provision "/us/usc/t18/s176/c/2" paragraph {
+        num "2" "(2)"
+        content "such biological agent, toxin, or delivery system, is of a type and quantity reasonable for that purpose."
+        hash "14086d424a0e73ffd622b681bf6cb8e9fdd7f943b7045ff42ab25b1fbff1a1c6"
+      }
+      hash "08aef85d1c4c54af70097fe5c0d104ab15fc0cec91bcd89d63c10c34a3e7e736"
+    }
+    hash "1cb25be416f8066652eddf2cbb2f22d0db4896ad9aad298ab37211a7f5d4ed3b"
+  }
+  credit "(Added " ["Pub. L. 101–298, § 3(a)" -> "/us/pl/101/298/s3/a"] ", May 22, 1990, " ["104 Stat. 202" -> "/us/stat/104/202"] "; amended " ["Pub. L. 103–322, title XXXIII, § 330010(16)" -> "/us/pl/103/322/tXXXIII/s330010/16"] ", Sept. 13, 1994, " ["108 Stat. 2144" -> "/us/stat/108/2144"] "; " ["Pub. L. 107–188, title II, § 231(c)(3)" -> "/us/pl/107/188/tII/s231/c/3"] ", June 12, 2002, " ["116 Stat. 661" -> "/us/stat/116/661"] ".)"
+  note "/us/usc/t18/s176/note/editorialNotes/pl.107.188/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—Subsec. (a)(1)(A). " ["Pub. L. 107–188" -> "/us/pl/107/188"] " substituted “pertains to” for “exists by reason of”."
+    p "1994—Subsec. (b). " ["Pub. L. 103–322" -> "/us/pl/103/322"] " substituted “the Government” for “the government”."
+    hash "c2198aa2c2243d23e4edf40a5ff54d5e5438f47f7965077c45962b5f1c50e14a"
+  }
+  layers {
+    operative "1cb25be416f8066652eddf2cbb2f22d0db4896ad9aad298ab37211a7f5d4ed3b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e9adb1c719d7361552df34d731e9743e6c9d12c194b0c64437f64b65960707f4"
+  }
+}

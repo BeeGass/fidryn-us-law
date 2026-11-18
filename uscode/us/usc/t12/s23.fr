@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t12/s23" {
+  within "/us/usc/t12/ch2/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s23" section {
+    num "23" "§ 23."
+    heading "Acknowledgment and filing of certificate"
+    content "The organization certificate shall be acknowledged before a judge of some court of record, or notary public; and shall be, together with the acknowledgment thereof, authenticated by the seal of such court, or notary, transmitted to the Comptroller of the Currency, who shall record and carefully preserve the same in his office."
+    hash "1be19672e52ca91176f3be6068640749361eff5145a97892c0fdbe846e3bdaba"
+  }
+  credit "(R.S. § 5135.)"
+  note "/us/usc/t12/s23/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 5135 derived from " ["act June 3, 1864, ch. 106, § 6" -> "/us/act/1864-06-03/ch106/s6"] ", " ["13 Stat. 101" -> "/us/stat/13/101"] ", which was the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "54397aa56b0c5a0faee1a72d012d14559b789965ad281118990b8f79677bda3d"
+  }
+  note "/us/usc/t12/s23/note/execDoc/nolaw/exception-as-to-transfer-of-functions" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  layers {
+    operative "1be19672e52ca91176f3be6068640749361eff5145a97892c0fdbe846e3bdaba"
+    enacted "e09e3c62c6ef482819f919cb904bd562c0a87fdf93049d186cb9693933560fcd"
+    editorial "a464b757b97c904a5267729ec60beebdda4a316d00cfd263380d6c4eabbe1516"
+  }
+}

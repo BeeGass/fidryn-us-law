@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t42/s17141" {
+  within "/us/usc/t42/ch152/schIV/ptB"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s17141" section {
+    num "17141" "§ 17141."
+    heading "Prohibition on incandescent lamps by Coast Guard"
+    provision "/us/usc/t42/s17141/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition"
+      content "Except as provided by subsection (b), on and after January 1, 2009, a general service incandescent lamp shall not be purchased or installed in a Coast Guard facility by or on behalf of the Coast Guard."
+      hash "1ec54d1aa307192b1de66abdb35114dff08119ff53479b0f7720095d1f13020d"
+    }
+    provision "/us/usc/t42/s17141/b" subsection {
+      num "b" "(b)"
+      heading "Exception"
+      chapeau "A general service incandescent lamp may be purchased, installed, and used in a Coast Guard facility whenever the application of a general service incandescent lamp is—"
+      provision "/us/usc/t42/s17141/b/1" paragraph {
+        num "1" "(1)"
+        content "necessary due to purpose or design, including medical, security, and industrial applications;"
+        hash "99b861d2ddb94e65daea10b65bd95840db62fbf725c1c7c0682488b1ef22b832"
+      }
+      provision "/us/usc/t42/s17141/b/2" paragraph {
+        num "2" "(2)"
+        content "reasonable due to the architectural or historical value of a light fixture installed before January 1, 2009; or"
+        hash "777465ec987f71232ed80209ace12afbdb2dea70446ae8d7430d6eabcc304dd1"
+      }
+      provision "/us/usc/t42/s17141/b/3" paragraph {
+        num "3" "(3)"
+        content "the Commandant of the Coast Guard determines that operational requirements necessitate the use of a general service incandescent lamp."
+        hash "73843449c29cd16e52dd6d10cf0579934abae53fa6f0b997c7a0047b5a78e5c7"
+      }
+      hash "e38455ac0fe02dd9736befabbe87685e53f778f5baf7b6aa8624978aa845a6f3"
+    }
+    provision "/us/usc/t42/s17141/c" subsection {
+      num "c" "(c)"
+      heading "Limitation"
+      content "In this section, the term “facility” does not include a vessel or aircraft of the Coast Guard."
+      hash "26f5fb2b0f1f3af11269e523d0ce32baf6499df1854d9cbefab6c50ac10e9494"
+    }
+    hash "4cebb79b21b4f41d02abd1386df69afd1b4e02856ab70fb89fef882ec4ca90d7"
+  }
+  credit "(" ["Pub. L. 110–140, title V, § 522" -> "/us/pl/110/140/tV/s522"] ", Dec. 19, 2007, " ["121 Stat. 1662" -> "/us/stat/121/1662"] ".)"
+  note "/us/usc/t42/s17141/note/statutoryNotes/pl.110.140/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the date that is 1 day after Dec. 19, 2007, see " ["section 1601 of Pub. L. 110–140" -> "/us/pl/110/140/s1601"] ", set out as a note under " ["section 1824 of Title 2" -> "/us/usc/t2/s1824"] ", The Congress."
+    hash "4c564a7a9ab0d6ace70a022cb41e69ce62eb3664ca89b150fc6f239794f3bb1c"
+  }
+  definition "/us/usc/t42/s17141/c" {
+    term "facility"
+    kind does_not_include
+    words "In this section"
+    region "/us/usc/t42/s17141"
+    basis restated
+  }
+  layers {
+    operative "4cebb79b21b4f41d02abd1386df69afd1b4e02856ab70fb89fef882ec4ca90d7"
+    enacted "6757cd646b3502085564f95b775dad3569527d8b242b727c164d23b842efe435"
+    editorial "03340f50b9828c11fc3692238a5321c4d7d9d8c5f64fe1172121b73df2b4f4c1"
+  }
+}

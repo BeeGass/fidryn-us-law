@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t2/s5301" {
+  within "/us/usc/t2/ch53/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s5301" section {
+    num "5301" "§ 5301."
+    heading "Representatives’ and Delegates’ salaries payable monthly"
+    content "Representatives and Delegates-elect to Congress, whose credentials in due form of law have been duly filed with the Clerk of the House of Representatives, in accordance with the provisions of " ["section 26 of this title" -> "/us/usc/t2/s26"] ", may receive their compensation monthly, from the beginning of their term until the beginning of the first session of each Congress, upon a certificate in the form now in use to be signed by the Clerk of the House, which certificate shall have the like force and effect as is given to the certificate of the Speaker."
+    hash "ef9ae04c0e0dc926dc8e8381340f34a398c738f56237f9e86c7a07d9f23ea2ff"
+  }
+  credit "(R.S. § 38; " ["Mar. 3, 1875, ch. 130, § 1" -> "/us/act/1875-03-03/ch130/s1"] ", " ["18 Stat. 389" -> "/us/stat/18/389"] ".)"
+  note "/us/usc/t2/s5301/note/editorialNotes/act.1873-03-03.ch226/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 34 of this title" -> "/us/usc/t2/s34"] " prior to editorial reclassification and renumbering as this section."
+    p "R.S. § 38 derived from " ["act Mar. 3, 1873, ch. 226, § 1" -> "/us/act/1873-03-03/ch226/s1"] ", " ["17 Stat. 488" -> "/us/stat/17/488"] "."
+    hash "53a04b16c4049598cd908a26aca182f4d187603ccf5d71b7b1f6263e0628eaba"
+  }
+  layers {
+    operative "ef9ae04c0e0dc926dc8e8381340f34a398c738f56237f9e86c7a07d9f23ea2ff"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "08f744f1a710cd868f94e5073a3e433849c2590d78de9119efc70c91dd2ff1ff"
+  }
+}

@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t22/s4602" {
+  within "/us/usc/t22/ch56"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s4602" section {
+    num "4602" "§ 4602."
+    heading "Definitions"
+    chapeau "As used in this chapter, the term—"
+    provision "/us/usc/t22/s4602/1" paragraph {
+      num "1" "(1)"
+      content "“Institute” means the United States Institute of Peace established by this chapter; and"
+      hash "cc3d84f59bf142b0639837573844f0016298215fee672e38b7c24f2324700e69"
+    }
+    provision "/us/usc/t22/s4602/2" paragraph {
+      num "2" "(2)"
+      content "“Board” means the Board of Directors of the Institute."
+      hash "2f61652f9fb17dc20f9b3c97144974f033e1537f9b77fecc619bb8f796355606"
+    }
+    hash "a0c5cb38ea636b66b423ec78b11b1f7c669769e108cce13619b502b8090e6438"
+  }
+  credit "(" ["Pub. L. 98–525, title XVII, § 1703" -> "/us/pl/98/525/tXVII/s1703"] ", Oct. 19, 1984, " ["98 Stat. 2651" -> "/us/stat/98/2651"] ".)"
+  definition "/us/usc/t22/s4602/1" {
+    term "Institute"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t22/ch56"
+    basis restated
+  }
+  definition "/us/usc/t22/s4602/2" {
+    term "Board"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t22/ch56"
+    basis restated
+  }
+  layers {
+    operative "a0c5cb38ea636b66b423ec78b11b1f7c669769e108cce13619b502b8090e6438"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3257a37fd3b0345d73e985092928dd1601c99abd6908ef918bf96ffed13f77ab"
+  }
+}

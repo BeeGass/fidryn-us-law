@@ -1,0 +1,1211 @@
+edition 2
+module "/us/usc/t26/s223" {
+  within "/us/usc/t26/stA/ch1/schB/ptVII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s223" section {
+    num "223" "§ 223."
+    heading "Health savings accounts"
+    provision "/us/usc/t26/s223/a" subsection {
+      num "a" "(a)"
+      heading "Deduction allowed"
+      content "In the case of an individual who is an eligible individual for any month during the taxable year, there shall be allowed as a deduction for the taxable year an amount equal to the aggregate amount paid in cash during such taxable year by or on behalf of such individual to a health savings account of such individual."
+      hash "37a0cb52ac25bb049bbb58c7ffbc1a1e47e0269585e0bdf6acb77f7154c1afe2"
+    }
+    provision "/us/usc/t26/s223/b" subsection {
+      num "b" "(b)"
+      heading "Limitations"
+      provision "/us/usc/t26/s223/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The amount allowable as a deduction under subsection (a) to an individual for the taxable year shall not exceed the sum of the monthly limitations for months during such taxable year that the individual is an eligible individual."
+        hash "338fad191c0b93b34fa3538727a5bc0df6f5745c2b7bce8432db9bd788e68d08"
+      }
+      provision "/us/usc/t26/s223/b/2" paragraph {
+        num "2" "(2)"
+        heading "Monthly limitation"
+        chapeau "The monthly limitation for any month is " sup "1" "⁄" sub "12" " of—"
+        provision "/us/usc/t26/s223/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "in the case of an eligible individual who has self-only coverage under a high deductible health plan as of the first day of such month, $2,250."
+          hash "921ff0ff492263bac4e74c34e0cab30ee0c9e0c16d34ad49195e748e1c81d86d"
+        }
+        provision "/us/usc/t26/s223/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "in the case of an eligible individual who has family coverage under a high deductible health plan as of the first day of such month, $4,500."
+          hash "69a34ec08f34ad9ff90f1a36097a09589d1763100140da60c764cb2daa2756c5"
+        }
+        hash "fe9aeb72e445a39decc624cbc153f1d58bae23ea5edd3f3dcbc46107227fbc87"
+      }
+      provision "/us/usc/t26/s223/b/3" paragraph {
+        num "3" "(3)"
+        heading "Additional contributions for individuals 55 or older"
+        provision "/us/usc/t26/s223/b/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "In the case of an individual who has attained age 55 before the close of the taxable year, the applicable limitation under subparagraphs (A) and (B) of paragraph (2) shall be increased by the additional contribution amount."
+          hash "2cbf78eed798d1f0c9442c8c3b5aa953c56e72ff84b5ac2bbb4c837fd079a418"
+        }
+        provision "/us/usc/t26/s223/b/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Additional contribution amount"
+          content {
+            p "For purposes of this section, the additional contribution amount is the amount determined in accordance with the following table:"
+            table {
+              head {
+                th "For taxable years beginning in:"
+                th "The additional contribution amount is:"
+              }
+              body {
+                td "2004"
+                td "$500"
+              }
+              body {
+                td "2005"
+                td "$600"
+              }
+              body {
+                td "2006"
+                td "$700"
+              }
+              body {
+                td "2007"
+                td "$800"
+              }
+              body {
+                td "2008"
+                td "$900"
+              }
+              body {
+                td "2009 and thereafter"
+                td "$1,000."
+              }
+            }
+          }
+          hash "313f4d1b4e1e151c8575395adeec958138aafcf40d082b3e5ac58c89ec42f74b"
+        }
+        hash "f09517d11ccca5fa0c2e0f5ff6058e51376f3e98c780ae3191eda8c3e50c7119"
+      }
+      provision "/us/usc/t26/s223/b/4" paragraph {
+        num "4" "(4)"
+        heading "Coordination with other contributions"
+        chapeau "The limitation which would (but for this paragraph) apply under this subsection to an individual for any taxable year shall be reduced (but not below zero) by the sum of—"
+        provision "/us/usc/t26/s223/b/4/A" subparagraph {
+          num "A" "(A)"
+          content "the aggregate amount paid for such taxable year to Archer MSAs of such individual,"
+          hash "fa99ecf4fceb0e04c636273ad8c3f8e1c1fd2ad4ac6bd9900704934728d1f817"
+        }
+        provision "/us/usc/t26/s223/b/4/B" subparagraph {
+          num "B" "(B)"
+          content "the aggregate amount contributed to health savings accounts of such individual which is excludable from the taxpayer’s gross income for such taxable year under section 106(d) (and such amount shall not be allowed as a deduction under subsection (a)), and"
+          hash "17a97fd6010640a464b77ce675cad90934fc7a80651a4caf7a6b2f1e0541ef3d"
+        }
+        provision "/us/usc/t26/s223/b/4/C" subparagraph {
+          num "C" "(C)"
+          content "the aggregate amount contributed to health savings accounts of such individual for such taxable year under section 408(d)(9) (and such amount shall not be allowed as a deduction under subsection (a))."
+          hash "c2ccb93946d19bbc5988618b6149700905186ec6b38709266e170152e9ee07c1"
+        }
+        continuation "Subparagraph (A) shall not apply with respect to any individual to whom paragraph (5) applies."
+        hash "82ffbea0904e79d51344edd0401e1283d1efd55c8e2a394845deabc79deef394"
+      }
+      provision "/us/usc/t26/s223/b/5" paragraph {
+        num "5" "(5)"
+        heading "Special rule for married individuals"
+        chapeau "In the case of individuals who are married to each other, if either spouse has family coverage—"
+        provision "/us/usc/t26/s223/b/5/A" subparagraph {
+          num "A" "(A)"
+          content "both spouses shall be treated as having only such family coverage (and if such spouses each have family coverage under different plans, as having the family coverage with the lowest annual deductible), and"
+          hash "00bee4eedb5c7c8b16862b71555bf6cffd67392576d21e7fd781169cdc9d7f25"
+        }
+        provision "/us/usc/t26/s223/b/5/B" subparagraph {
+          num "B" "(B)"
+          chapeau "the limitation under paragraph (1) (after the application of subparagraph (A) and without regard to any additional contribution amount under paragraph (3))—"
+          provision "/us/usc/t26/s223/b/5/B/i" clause {
+            num "i" "(i)"
+            content "shall be reduced by the aggregate amount paid to Archer MSAs of such spouses for the taxable year, and"
+            hash "cbb0f65512241a30c6081a31014d48e096970c26fca255d8f02c7cf1feeb55ec"
+          }
+          provision "/us/usc/t26/s223/b/5/B/ii" clause {
+            num "ii" "(ii)"
+            content "after such reduction, shall be divided equally between them unless they agree on a different division."
+            hash "748bd308f75d1142e44345db6beb793b14e51dff4e7df7ea9fb2c98e7c097c28"
+          }
+          hash "9ac667e2efaa714beeac85062d3b623082f4a6d26da34dea966124a7ea2b6589"
+        }
+        hash "dd7537c498a0f34330a0e30da9fd1db2ccbf8b5caf849b3959fcfa6f466f2bf7"
+      }
+      provision "/us/usc/t26/s223/b/6" paragraph {
+        num "6" "(6)"
+        heading "Denial of deduction to dependents"
+        content "No deduction shall be allowed under this section to any individual with respect to whom a deduction under section 151 is allowable to another taxpayer for a taxable year beginning in the calendar year in which such individual’s taxable year begins."
+        hash "48a31770333935f4f38ee77bf9ffcc6cbc82ce895dff2a6adba5ae7c3cb7bb9c"
+      }
+      provision "/us/usc/t26/s223/b/7" paragraph {
+        num "7" "(7)"
+        heading "Medicare eligible individuals"
+        content "The limitation under this subsection for any month with respect to an individual shall be zero for the first month such individual is entitled to benefits under title XVIII of the Social Security Act and for each month thereafter."
+        hash "2f3e2bac45dcc1078e8f633b08297c3fb8a438480802c21860848553213a3123"
+      }
+      provision "/us/usc/t26/s223/b/8" paragraph {
+        num "8" "(8)"
+        heading "Increase in limit for individuals becoming eligible individuals after the beginning of the year"
+        provision "/us/usc/t26/s223/b/8/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "For purposes of computing the limitation under paragraph (1) for any taxable year, an individual who is an eligible individual during the last month of such taxable year shall be treated—"
+          provision "/us/usc/t26/s223/b/8/A/i" clause {
+            num "i" "(i)"
+            content "as having been an eligible individual during each of the months in such taxable year, and"
+            hash "0760f23079caeee11a63f5e832a275b6908d752203a819f3e133d65631456f0b"
+          }
+          provision "/us/usc/t26/s223/b/8/A/ii" clause {
+            num "ii" "(ii)"
+            content "as having been enrolled, during each of the months such individual is treated as an eligible individual solely by reason of clause (i), in the same high deductible health plan in which the individual was enrolled for the last month of such taxable year."
+            hash "fe40698947c6581418d5cd95f5491597177f288ab727f4eb45ec6abb577f13e6"
+          }
+          hash "31df826bb66cc8241b089b6ebdc703152daa06fefb461b3d6a9ff12a813789ca"
+        }
+        provision "/us/usc/t26/s223/b/8/B" subparagraph {
+          num "B" "(B)"
+          heading "Failure to maintain high deductible health plan coverage"
+          provision "/us/usc/t26/s223/b/8/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "If, at any time during the testing period, the individual is not an eligible individual, then—"
+            provision "/us/usc/t26/s223/b/8/B/i/I" subclause {
+              num "I" "(I)"
+              content "gross income of the individual for the taxable year in which occurs the first month in the testing period for which such individual is not an eligible individual is increased by the aggregate amount of all contributions to the health savings account of the individual which could not have been made but for subparagraph (A), and"
+              hash "0532689cdcb7b66e17b26724f72aedbd3dfda435d352abaf098a8b922d624ffd"
+            }
+            provision "/us/usc/t26/s223/b/8/B/i/II" subclause {
+              num "II" "(II)"
+              content "the tax imposed by this chapter for any taxable year on the individual shall be increased by 10 percent of the amount of such increase."
+              hash "ffa337077be4d7a46b3199fd29e227556c8b027ef2a606bd6cfb9171d4f4a902"
+            }
+            hash "7152f83911ebf72b17c89b8a243891b5ebe03a6c42f83eb6c5f77dc344263893"
+          }
+          provision "/us/usc/t26/s223/b/8/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Exception for disability or death"
+            content "Subclauses (I) and (II) of clause (i) shall not apply if the individual ceased to be an eligible individual by reason of the death of the individual or the individual becoming disabled (within the meaning of section 72(m)(7))."
+            hash "6d12f59234005e88079e0cd2b06dd70d02c8907b82ff0ece96ab70b1c5515c89"
+          }
+          provision "/us/usc/t26/s223/b/8/B/iii" clause {
+            num "iii" "(iii)"
+            heading "Testing period"
+            content "The term “testing period” means the period beginning with the last month of the taxable year referred to in subparagraph (A) and ending on the last day of the 12th month following such month."
+            hash "122df251004c549dc52ee4baf921199d8fbd2ec2315949b507c39e485892528e"
+          }
+          hash "25052fffb68ef1177dbb3f7f92bbc54e611693a6681fc7498e3ea49442501c55"
+        }
+        hash "383d2d725bf73570668bc221ed61376a20274163a45fec34e034ba694bc6cbef"
+      }
+      hash "e42b7b1be961610b602befe522dde274b340ccac47b1f5155cc37429dfacbcec"
+    }
+    provision "/us/usc/t26/s223/c" subsection {
+      num "c" "(c)"
+      heading "Definitions and special rules"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s223/c/1" paragraph {
+        num "1" "(1)"
+        heading "Eligible individual"
+        provision "/us/usc/t26/s223/c/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "The term “eligible individual” means, with respect to any month, any individual if—"
+          provision "/us/usc/t26/s223/c/1/A/i" clause {
+            num "i" "(i)"
+            content "such individual is covered under a high deductible health plan as of the 1st day of such month, and"
+            hash "1e369f8ef77e66e3514b7948627f4b49a2f45f1bc07c8cb1b253403e46fd73c3"
+          }
+          provision "/us/usc/t26/s223/c/1/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "such individual is not, while covered under a high deductible health plan, covered under any health plan—"
+            provision "/us/usc/t26/s223/c/1/A/ii/I" subclause {
+              num "I" "(I)"
+              content "which is not a high deductible health plan, and"
+              hash "3390b2ec65bdca18901766fd3bac5e4ca322286b35533b9ccfab6105629e0675"
+            }
+            provision "/us/usc/t26/s223/c/1/A/ii/II" subclause {
+              num "II" "(II)"
+              content "which provides coverage for any benefit which is covered under the high deductible health plan."
+              hash "ab96b244f97167ba62b907b9b7b834ea2e630a1cb9be7bc2c7042cacb054d57f"
+            }
+            hash "bb9b43aa2c053a649fe948cf87d3a88f23de43b93da685de2f2d2321b5fc73a9"
+          }
+          hash "9a45bcf09f1f6dbedda122c90d409ff12a0bacb4d5ea786a316beee34b0dc04c"
+        }
+        provision "/us/usc/t26/s223/c/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Certain coverage disregarded"
+          chapeau "Subparagraph (A)(ii) shall be applied without regard to—"
+          provision "/us/usc/t26/s223/c/1/B/i" clause {
+            num "i" "(i)"
+            content "coverage for any benefit provided by permitted insurance,"
+            hash "86064e46f843d3e1a7e98c63f48e2f850637643a5690ad1f22d5c19c59aa3837"
+          }
+          provision "/us/usc/t26/s223/c/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "coverage (whether through insurance or otherwise) for accidents, disability, dental care, vision care, long-term care, or telehealth and other remote care, and"
+            hash "70fdd131bfce28ec7fb590e456bd7c17be317e9527ac6490eeb128b520ae5614"
+          }
+          provision "/us/usc/t26/s223/c/1/B/iii" clause {
+            num "iii" "(iii)"
+            chapeau "for taxable years beginning after December 31, 2006, coverage under a health flexible spending arrangement during any period immediately following the end of a plan year of such arrangement during which unused benefits or contributions remaining at the end of such plan year may be paid or reimbursed to plan participants for qualified benefit expenses incurred during such period if—"
+            provision "/us/usc/t26/s223/c/1/B/iii/I" subclause {
+              num "I" "(I)"
+              content "the balance in such arrangement at the end of such plan year is zero, or"
+              hash "a17bf0338a6d424bc163bda85f202c70ae2d7649b20ef6e78beee10a34c73f1d"
+            }
+            provision "/us/usc/t26/s223/c/1/B/iii/II" subclause {
+              num "II" "(II)"
+              content "the individual is making a qualified HSA distribution (as defined in section 106(e)) in an amount equal to the remaining balance in such arrangement as of the end of such plan year, in accordance with rules prescribed by the Secretary."
+              hash "81781307eb7cafc4c6d82c13ea629e005a7ca844bee360b9fd79ea576b63bb73"
+            }
+            hash "d486121a7b6df1fd112867e225a53cea3ca8541fcaabfaf3bd96aae4f7fc55bc"
+          }
+          hash "b10a45bc6ecab4684129213f20087d84f92634dbd87f5aec89e5cb6a15a31f94"
+        }
+        provision "/us/usc/t26/s223/c/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Special rule for individuals eligible for certain veterans benefits"
+          content "An individual shall not fail to be treated as an eligible individual for any period merely because the individual receives hospital care or medical services under any law administered by the Secretary of Veterans Affairs for a service-connected disability (within the meaning of " ["section 101(16) of title 38" -> "/us/usc/t38/s101/16"] ", United States Code)."
+          hash "aff26a98a0f0d75699b0ec9d92bf97dc8a51184401c4761a96f44ebf0fb8803a"
+        }
+        provision "/us/usc/t26/s223/c/1/D" subparagraph {
+          num "D" "(D)"
+          heading "Special rule for individuals receiving benefits subject to surprise billing statutes"
+          content "An individual shall not fail to be treated as an eligible individual for any period merely because the individual receives benefits for medical care subject to and in accordance with section 9816 or 9817, section 2799A–1 or 2799A–2 of the Public Health Service Act, or section 716 or 717 of the Employee Retirement Income Security Act of 1974, or any State law providing similar protections to such individual."
+          hash "284e7c408c8a1010e0a288ca6a1828e576aa2d166cfc450161ae942eb80db7d5"
+        }
+        provision "/us/usc/t26/s223/c/1/E" subparagraph {
+          num "E" "(E)"
+          heading "Treatment of direct primary care service arrangements"
+          provision "/us/usc/t26/s223/c/1/E/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "A direct primary care service arrangement shall not be treated as a health plan for purposes of subparagraph (A)(ii)."
+            hash "e57d45f5672303edf1801de8f21de24f0c9bb84a8be79daa64dc498d9139cb45"
+          }
+          provision "/us/usc/t26/s223/c/1/E/ii" clause {
+            num "ii" "(ii)"
+            heading "Direct primary care service arrangement"
+            chapeau "For purposes of this subparagraph—"
+            provision "/us/usc/t26/s223/c/1/E/ii/I" subclause {
+              num "I" "(I)"
+              heading "In general"
+              content "The term “direct primary care service arrangement” means, with respect to any individual, an arrangement under which such individual is provided medical care (as defined in section 213(d)) consisting solely of primary care services provided by primary care practitioners (as defined in section 1833(x)(2)(A) of the Social Security Act, determined without regard to clause (ii) thereof), if the sole compensation for such care is a fixed periodic fee."
+              hash "cf8fb63d334659916ce9cedc9abeff92a37e63c761b1d00ecd18eaa6e801988d"
+            }
+            provision "/us/usc/t26/s223/c/1/E/ii/II" subclause {
+              num "II" "(II)"
+              heading "Limitation"
+              content "With respect to any individual for any month, such term shall not include any arrangement if the aggregate fees for all direct primary care service arrangements (determined without regard to this subclause) with respect to such individual for such month exceed $150 (twice such dollar amount in the case of an individual with any direct primary care service arrangement (as so determined) that covers more than one individual)."
+              hash "e0dc5f13c5b80738ca212fa25589d5fe84fa01a12badfdda97903801bfb9f86e"
+            }
+            hash "bf6cafd63c5875d12f8f468946c80d49d0e93e5963a5523c7a64e6dd475681bf"
+          }
+          provision "/us/usc/t26/s223/c/1/E/iii" clause {
+            num "iii" "(iii)"
+            heading "Certain services specifically excluded from treatment as primary care services"
+            chapeau "For purposes of this subparagraph, the term “primary care services” shall not include—"
+            provision "/us/usc/t26/s223/c/1/E/iii/I" subclause {
+              num "I" "(I)"
+              content "procedures that require the use of general anesthesia,"
+              hash "09e7f8a5c13cd072cc4046009952a3228f68017aa7d6b40bc49d2f275dc5fdc8"
+            }
+            provision "/us/usc/t26/s223/c/1/E/iii/II" subclause {
+              num "II" "(II)"
+              content "prescription drugs (other than vaccines), and"
+              hash "253b8cdd462c6cb432d1911a138df342db8fd62fc169b9cf5899ae6cb317bbac"
+            }
+            provision "/us/usc/t26/s223/c/1/E/iii/III" subclause {
+              num "III" "(III)"
+              content "laboratory services not typically administered in an ambulatory primary care setting."
+              hash "db6daca820fa92dde1e8e649ab02c542f573f24c946606a7a7cf4aa42ee4726b"
+            }
+            hash "a53c1c4c013324e728e392d04c4ee0665b9752e4858b1fd01144e610f46c701f"
+          }
+          continuation "The Secretary, after consultation with the Secretary of Health and Human Services, shall issue regulations or other guidance regarding the application of this clause."
+          hash "46c0e652a0587352ac1a3ab695bfe8ca7c72ced8cfe45e3be05f7598d9bcb2ec"
+        }
+        hash "3091a11e1a137bd96bcffc47c58756b8672c631b2fdd73b3ae1b524a28bc5bd6"
+      }
+      provision "/us/usc/t26/s223/c/2" paragraph {
+        num "2" "(2)"
+        heading "High deductible health plan"
+        provision "/us/usc/t26/s223/c/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "The term “high deductible health plan” means a health plan—"
+          provision "/us/usc/t26/s223/c/2/A/i" clause {
+            num "i" "(i)"
+            chapeau "which has an annual deductible which is not less than—"
+            provision "/us/usc/t26/s223/c/2/A/i/I" subclause {
+              num "I" "(I)"
+              content "$1,000 for self-only coverage, and"
+              hash "d1215accf5157cda6162ba97e52c122eb1a43fd75d18ec202cced906ae624c7a"
+            }
+            provision "/us/usc/t26/s223/c/2/A/i/II" subclause {
+              num "II" "(II)"
+              content "twice the dollar amount in subclause (I) for family coverage, and"
+              hash "187fe7a2d4e0372346a7599487be2f88be3be585fafd66c8f8d498a7e973717c"
+            }
+            hash "f9122efb654c3289e9ce0fdf705ae54a0e3f2a477a0c095f2cf101a4d3d07e62"
+          }
+          provision "/us/usc/t26/s223/c/2/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "the sum of the annual deductible and the other annual out-of-pocket expenses required to be paid under the plan (other than for premiums) for covered benefits does not exceed—"
+            provision "/us/usc/t26/s223/c/2/A/ii/I" subclause {
+              num "I" "(I)"
+              content "$5,000 for self-only coverage, and"
+              hash "c02549341a64473dc51c4dbd311e2ffbef7a72e35b2f7b5ea73fb5cac38c02f6"
+            }
+            provision "/us/usc/t26/s223/c/2/A/ii/II" subclause {
+              num "II" "(II)"
+              content "twice the dollar amount in subclause (I) for family coverage."
+              hash "a860590e5f9fcd8618eaafcb4f56704b47908892862cd1a232834654250d8ffa"
+            }
+            hash "061239bfb087f7e6799f4a43037a442fe9a67b01be2d3bf62279e60b1a1d2d2e"
+          }
+          hash "a1ef122740520e771eafc83ac87cbe9f890883bd2475cb3d6617df212d718ef0"
+        }
+        provision "/us/usc/t26/s223/c/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Exclusion of certain plans"
+          content "Such term does not include a health plan if substantially all of its coverage is coverage described in paragraph (1)(B)."
+          hash "4092447532f8b3447ecf38e9c08441a2fa932f78cf71ab7c2135025e5b40e7a0"
+        }
+        provision "/us/usc/t26/s223/c/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Safe harbor for absence of preventive care deductible"
+          content "A plan shall not fail to be treated as a high deductible health plan by reason of failing to have a deductible for preventive care (within the meaning of section 1861 of the Social Security Act, except as otherwise provided by the Secretary)."
+          hash "03b4b28046265e211438b108432ea79b4b343347bd31e1cd3dbc28b955236d70"
+        }
+        provision "/us/usc/t26/s223/c/2/D" subparagraph {
+          num "D" "(D)"
+          heading "Special rules for network plans"
+          chapeau "In the case of a plan using a network of providers—"
+          provision "/us/usc/t26/s223/c/2/D/i" clause {
+            num "i" "(i)"
+            heading "Annual out-of-pocket limitation"
+            content "Such plan shall not fail to be treated as a high deductible health plan by reason of having an out-of-pocket limitation for services provided outside of such network which exceeds the applicable limitation under subparagraph (A)(ii)."
+            hash "08c69df2d240d906dc7f156a56c170a1c67c537cbcd16a034c6d1ba30770a80b"
+          }
+          provision "/us/usc/t26/s223/c/2/D/ii" clause {
+            num "ii" "(ii)"
+            heading "Annual deductible"
+            content "Such plan’s annual deductible for services provided outside of such network shall not be taken into account for purposes of subsection (b)(2)."
+            hash "c568183402dfa6fc5148eb2e5d3a77cf7dcfaae780d801f8d6c931bf394e8236"
+          }
+          hash "36a137ac152a5af7ed848438464a50801a0ff3f9227b53ddd41b099971c64ed8"
+        }
+        provision "/us/usc/t26/s223/c/2/E" subparagraph {
+          num "E" "(E)"
+          heading "Safe harbor for absence of deductible for telehealth"
+          content "A plan shall not fail to be treated as a high deductible health plan by reason of failing to have a deductible for telehealth and other remote care services."
+          hash "bb393b3b98c5b5b331506fc8163f773157e7cc5a57777a108076ac0efaf8621d"
+        }
+        provision "/us/usc/t26/s223/c/2/F" subparagraph {
+          num "F" "(F)"
+          heading "Special rule for surprise billing"
+          content "A plan shall not fail to be treated as a high deductible health plan by reason of providing benefits for medical care in accordance with section 9816 or 9817, section 2799A–1 or 2799A–2 of the Public Health Service Act, or section 716 or 717 of the Employee Retirement Income Security Act of 1974, or any State law providing similar protections to individuals, prior to the satisfaction of the deductible under paragraph (2)(A)(i)."
+          hash "bb393fa3616250f0f9b91f394bedd0fa4fe1c40ab5e0fe0ff5493cc57b47b3ca"
+        }
+        provision "/us/usc/t26/s223/c/2/G" subparagraph {
+          num "G" "(G)"
+          heading "Safe harbor for absence of deductible for certain insulin products"
+          provision "/us/usc/t26/s223/c/2/G/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "A plan shall not fail to be treated as a high deductible health plan by reason of failing to have a deductible for selected insulin products."
+            hash "8b20496fe2aac930066093f411a983a0108925ee0e778ba47fe869a2211b3a20"
+          }
+          provision "/us/usc/t26/s223/c/2/G/ii" clause {
+            num "ii" "(ii)"
+            heading "Selected insulin products"
+            chapeau "For purposes of this subparagraph—"
+            provision "/us/usc/t26/s223/c/2/G/ii/I" subclause {
+              num "I" "(I)"
+              heading "In general"
+              content "The term “selected insulin products” means any dosage form (such as vial, pump, or inhaler dosage forms) of any different type (such as rapid-acting, short-acting, intermediate-acting, long-acting, ultra long-acting, and premixed) of insulin."
+              hash "cced6212235a7251f96a0dccbcc9d2e9a143559326efb0a2597ce090dae914d6"
+            }
+            provision "/us/usc/t26/s223/c/2/G/ii/II" subclause {
+              num "II" "(II)"
+              heading "Insulin"
+              content "The term “insulin” means insulin that is licensed under subsection (a) or (k) of section 351 of the Public Health Service Act (" ["42 U.S.C. 262" -> "/us/usc/t42/s262"] ") and continues to be marketed under such section, including any insulin product that has been deemed to be licensed under section 351(a) of such Act pursuant to section 7002(e)(4) of the Biologics Price Competition and Innovation Act of 2009 (" ["Public Law 111–148" -> "/us/pl/111/148"] ") and continues to be marketed pursuant to such licensure."
+              hash "737ed93550ce9600eed2646b55735c8cf229c652c157397e15b0c57298d4ccae"
+            }
+            hash "17358cf662bb634010ab10db958923bea043d4622a0a4e53c0ab46e3727f2d12"
+          }
+          hash "62934a21c5f9c5c1f743cf94ba4b60468707a39503ec66c51c05f054ccada03d"
+        }
+        provision "/us/usc/t26/s223/c/2/H" subparagraph {
+          num "H" "(H)"
+          heading "Bronze and catastrophic plans treated as high deductible health plans"
+          chapeau "The term “high deductible health plan” shall include any plan which is—"
+          provision "/us/usc/t26/s223/c/2/H/i" clause {
+            num "i" "(i)"
+            content "available as individual coverage through an Exchange established under section 1311 or 1321 of the Patient Protection and Affordable Care Act, and"
+            hash "540cb63a4aa657cae0a9a94b51fcba4ba785d14c5f981e112de4de31a70aac01"
+          }
+          provision "/us/usc/t26/s223/c/2/H/ii" clause {
+            num "ii" "(ii)"
+            content "described in subsection (d)(1)(A) or (e) of section 1302 of such Act."
+            hash "f90a8f19f1d14dd778927056f6ffe96afef098b970ebcc219b6e30cb5bba1adb"
+          }
+          hash "6b79695cde6e121836fe73e3d6379ad440d676195138b8add8333bd0f73e9368"
+        }
+        hash "afdb5cff4e046604e70042b9a99620b421e1d2372e2faab3dcabe9d4d8098df1"
+      }
+      provision "/us/usc/t26/s223/c/3" paragraph {
+        num "3" "(3)"
+        heading "Permitted insurance"
+        chapeau "The term “permitted insurance” means—"
+        provision "/us/usc/t26/s223/c/3/A" subparagraph {
+          num "A" "(A)"
+          chapeau "insurance if substantially all of the coverage provided under such insurance relates to—"
+          provision "/us/usc/t26/s223/c/3/A/i" clause {
+            num "i" "(i)"
+            content "liabilities incurred under workers’ compensation laws,"
+            hash "db24988897005f9f105a59f8eb386713f5be2702aee77279e9596d2c59159593"
+          }
+          provision "/us/usc/t26/s223/c/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "tort liabilities,"
+            hash "c3e1d39ffcb6d5e66b3c639394f9f63222c57d0577eb17238c0d9ae6767ecbb4"
+          }
+          provision "/us/usc/t26/s223/c/3/A/iii" clause {
+            num "iii" "(iii)"
+            content "liabilities relating to ownership or use of property, or"
+            hash "1715434c525e75becc3c2282b088174fd7c65af690e04e6486e5ed416e2596f0"
+          }
+          provision "/us/usc/t26/s223/c/3/A/iv" clause {
+            num "iv" "(iv)"
+            content "such other similar liabilities as the Secretary may specify by regulations,"
+            hash "ccb6f492025c413405ad10ef14d4e3104eabedd0ec2eca635b10c3cc9d18a497"
+          }
+          hash "7959a9500e0519591a516fbfdc3c33382e04b03f449181cc875f5a1e32f5dc4a"
+        }
+        provision "/us/usc/t26/s223/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "insurance for a specified disease or illness, and"
+          hash "750fe842c3211236a5b492bc06c9aae7f8ac131c41ceae1ea19828315e7f13b9"
+        }
+        provision "/us/usc/t26/s223/c/3/C" subparagraph {
+          num "C" "(C)"
+          content "insurance paying a fixed amount per day (or other period) of hospitalization."
+          hash "e2637b4e0b1c63fccd22fce6447cee0ad768b6ce12a17f5d1ad76249ff1d51a4"
+        }
+        hash "9e1cb5514be268c88df839e3343ceb3cf4376bd3ff067c9a846d2a8937d84bdf"
+      }
+      provision "/us/usc/t26/s223/c/4" paragraph {
+        num "4" "(4)"
+        heading "Family coverage"
+        content "The term “family coverage” means any coverage other than self-only coverage."
+        hash "8805e8f02e2a302346d8a54ff27053789ca201d79639a510c99702dbf83bbc52"
+      }
+      provision "/us/usc/t26/s223/c/5" paragraph {
+        num "5" "(5)"
+        heading "Archer MSA"
+        content "The term “Archer MSA” has the meaning given such term in section 220(d)."
+        hash "259f84e2547d8fb5a6a91ff97ae148abb3e0a02dfbe822278d733c6e45969d0e"
+      }
+      hash "2c33aa6bb648b5fa66c3f711c7081c9ecb2f74398fe536eeb057a1039e066d20"
+    }
+    provision "/us/usc/t26/s223/d" subsection {
+      num "d" "(d)"
+      heading "Health savings account"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s223/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The term “health savings account” means a trust created or organized in the United States as a health savings account exclusively for the purpose of paying the qualified medical expenses of the account beneficiary, but only if the written governing instrument creating the trust meets the following requirements:"
+        provision "/us/usc/t26/s223/d/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "Except in the case of a rollover contribution described in subsection (f)(5) or section 220(f)(5), no contribution will be accepted—"
+          provision "/us/usc/t26/s223/d/1/A/i" clause {
+            num "i" "(i)"
+            content "unless it is in cash, or"
+            hash "f4a39ff26527579ee6911ea2bc40d147a20c62c0c4c09754c9059d843793eb23"
+          }
+          provision "/us/usc/t26/s223/d/1/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "to the extent such contribution, when added to previous contributions to the trust for the calendar year, exceeds the sum of—"
+            provision "/us/usc/t26/s223/d/1/A/ii/I" subclause {
+              num "I" "(I)"
+              content "the dollar amount in effect under subsection (b)(2)(B), and"
+              hash "26c9f958d2566fb83b8d962a4c153a78c7698eecfcd7baf96c5d1c90d6b8c126"
+            }
+            provision "/us/usc/t26/s223/d/1/A/ii/II" subclause {
+              num "II" "(II)"
+              content "the dollar amount in effect under subsection (b)(3)(B)."
+              hash "36a2c923e17c5d7283abd4a0cf46469bf055a699fec75ba1421849e4ea2f64e1"
+            }
+            hash "1235142d622c8ef2a185c4ed43bc434d9e6e5cf3a83a98de57e1de3e4856d8c4"
+          }
+          hash "129cf780466a0e5fb24a26f8e536f866acf710b3c05f0c8f271c2fe25b90981a"
+        }
+        provision "/us/usc/t26/s223/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "The trustee is a bank (as defined in section 408(n)), an insurance company (as defined in section 816), or another person who demonstrates to the satisfaction of the Secretary that the manner in which such person will administer the trust will be consistent with the requirements of this section."
+          hash "dc8126542e5991c9a838d834f4eba8501962f8af09fcf834ccda1b1401a26bc7"
+        }
+        provision "/us/usc/t26/s223/d/1/C" subparagraph {
+          num "C" "(C)"
+          content "No part of the trust assets will be invested in life insurance contracts."
+          hash "5916affd8a827e540abe498ee80eca4c2973bc3702c87bdf410476ff22b1fe99"
+        }
+        provision "/us/usc/t26/s223/d/1/D" subparagraph {
+          num "D" "(D)"
+          content "The assets of the trust will not be commingled with other property except in a common trust fund or common investment fund."
+          hash "ec459c81cee91426f98fa5ff353c131447658a547e788fb04819d3d6f9a76288"
+        }
+        provision "/us/usc/t26/s223/d/1/E" subparagraph {
+          num "E" "(E)"
+          content "The interest of an individual in the balance in his account is nonforfeitable."
+          hash "0384f6f01873de7829f25bef85a6738e0a1fe35a5f13a3b601469d1598500704"
+        }
+        hash "ee748a447a012385ee98256d9338ed473254dcab535f3a27d5e7c39ca50daccf"
+      }
+      provision "/us/usc/t26/s223/d/2" paragraph {
+        num "2" "(2)"
+        heading "Qualified medical expenses"
+        provision "/us/usc/t26/s223/d/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "The term “qualified medical expenses” means, with respect to an account beneficiary, amounts paid by such beneficiary for medical care (as defined in section 213(d)) for such individual, the spouse of such individual, and any dependent (as defined in section 152, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof) of such individual, but only to the extent such amounts are not compensated for by insurance or otherwise. For purposes of this subparagraph, amounts paid for menstrual care products shall be treated as paid for medical care."
+          hash "0fd6b10fb9d035c7b10cd0c7876b6e50e114f43d6e3e6d6bad57b48cdcd41999"
+        }
+        provision "/us/usc/t26/s223/d/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Health insurance may not be purchased from account"
+          content "Subparagraph (A) shall not apply to any payment for insurance."
+          hash "2fefb5e7727564ba65dfdb90ece019aeadfcc1732b2e71d8f8c8d1f49e81ea99"
+        }
+        provision "/us/usc/t26/s223/d/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Exceptions"
+          chapeau "Subparagraph (B) shall not apply to any expense for coverage under—"
+          provision "/us/usc/t26/s223/d/2/C/i" clause {
+            num "i" "(i)"
+            content "a health plan during any period of continuation coverage required under any Federal law,"
+            hash "9658cea8f8bd7eb221c3fdc4b1263363e6cf19968012ba2e8d54a195224a15fb"
+          }
+          provision "/us/usc/t26/s223/d/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "a qualified long-term care insurance contract (as defined in section 7702B(b)),"
+            hash "5bbdeb213f45a5778d7d549311bf30bbe192d690d8ea60672447091e0989d1a1"
+          }
+          provision "/us/usc/t26/s223/d/2/C/iii" clause {
+            num "iii" "(iii)"
+            content "a health plan during a period in which the individual is receiving unemployment compensation under any Federal or State law,"
+            hash "f14bf5f1abc335cbf76550595a5ba96166995fde281d4b19f55e5752e1b5f092"
+          }
+          provision "/us/usc/t26/s223/d/2/C/iv" clause {
+            num "iv" "(iv)"
+            content "in the case of an account beneficiary who has attained the age specified in section 1811 of the Social Security Act, any health insurance other than a medicare supplemental policy (as defined in section 1882 of the Social Security Act), or"
+            hash "848075433a253a33513f73a7c6c16862335c95f6b3be770e06a92987b7f51525"
+          }
+          provision "/us/usc/t26/s223/d/2/C/v" clause {
+            num "v" "(v)"
+            content "any direct primary care service arrangement."
+            hash "a50eccf3e8ca66ba3940d477b54496866a7eba2f74bf9592dcd32af2044369bb"
+          }
+          hash "70847dab8ebcd5536b8f0d868cffb2a10d0e22daee7eed90c85074d52106ff69"
+        }
+        provision "/us/usc/t26/s223/d/2/D" subparagraph {
+          num "D" "(D)"
+          heading "Menstrual care product"
+          content "For purposes of this paragraph, the term “menstrual care product” means a tampon, pad, liner, cup, sponge, or similar product used by individuals with respect to menstruation or other genital-tract secretions."
+          hash "6400e4b82fff68ba93b96a8b15260d36c4a74d8af0ad624b5eff9078f526dd28"
+        }
+        hash "4b1bb0c9fc272a6aa271012e7b0e3c918e453ae8104aaea595fca9c094bad5c5"
+      }
+      provision "/us/usc/t26/s223/d/3" paragraph {
+        num "3" "(3)"
+        heading "Account beneficiary"
+        content "The term “account beneficiary” means the individual on whose behalf the health savings account was established."
+        hash "511de10af6fa22ddeda921c37a38a11b7afdf5765b4f1d36d1570b501962bcee"
+      }
+      provision "/us/usc/t26/s223/d/4" paragraph {
+        num "4" "(4)"
+        heading "Certain rules to apply"
+        chapeau "Rules similar to the following rules shall apply for purposes of this section:"
+        provision "/us/usc/t26/s223/d/4/A" subparagraph {
+          num "A" "(A)"
+          content "Section 219(d)(2) (relating to no deduction for rollovers)."
+          hash "c650a2fd6d04845c02b787b16470284ace0a6f8d1029550a11f4be2a22c630e2"
+        }
+        provision "/us/usc/t26/s223/d/4/B" subparagraph {
+          num "B" "(B)"
+          content "Section 219(f)(3) (relating to time when contributions deemed made)."
+          hash "2a768794b93c7dd19ebbc49d50acb08f2718d91cea45e6b4b02fc7aab4bbac8d"
+        }
+        provision "/us/usc/t26/s223/d/4/C" subparagraph {
+          num "C" "(C)"
+          content "Except as provided in section 106(d), section 219(f)(5) (relating to employer payments)."
+          hash "2f6bddd3eb361dcc4ad1096fe94aeb9754142cd79ea44a7948703f39ecc0c741"
+        }
+        provision "/us/usc/t26/s223/d/4/D" subparagraph {
+          num "D" "(D)"
+          content "Section 408(g) (relating to community property laws)."
+          hash "378a5ea6e01f1a9ffd85356651515003c6f77868810a6fe421b9182f278912f4"
+        }
+        provision "/us/usc/t26/s223/d/4/E" subparagraph {
+          num "E" "(E)"
+          content "Section 408(h) (relating to custodial accounts)."
+          hash "66bdd7e4822be35a2522cbcef366fddd88fc5c6d6195ec52b4cb3dbe4437f210"
+        }
+        hash "b192f992e62aedeafad99754989c02823d8597e1649393c8803b7fef83ad39c7"
+      }
+      hash "bf3168a8b3c8358f73ca8b7c04edb26c841985cb29c11bde9e0f88c4b906066a"
+    }
+    provision "/us/usc/t26/s223/e" subsection {
+      num "e" "(e)"
+      heading "Tax treatment of accounts"
+      provision "/us/usc/t26/s223/e/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "A health savings account is exempt from taxation under this subtitle unless such account has ceased to be a health savings account. Notwithstanding the preceding sentence, any such account is subject to the taxes imposed by section 511 (relating to imposition of tax on unrelated business income of charitable, etc. organizations)."
+        hash "964710d057cd6f821a430f72b0ca7d040181308e887fc122463b9ca97fe07622"
+      }
+      provision "/us/usc/t26/s223/e/2" paragraph {
+        num "2" "(2)"
+        heading "Account terminations"
+        content "Rules similar to the rules of paragraphs (2) and (4) of section 408(e) shall apply to health savings accounts, and any amount treated as distributed under such rules shall be treated as not used to pay qualified medical expenses."
+        hash "25b763a4d53ca088f4694fe907e51ead5e3b047bfa5614f23bfad9223ff214ea"
+      }
+      hash "a002591753253706938590ea5b431e2b78d721a48ceb2254074169d475b12a52"
+    }
+    provision "/us/usc/t26/s223/f" subsection {
+      num "f" "(f)"
+      heading "Tax treatment of distributions"
+      provision "/us/usc/t26/s223/f/1" paragraph {
+        num "1" "(1)"
+        heading "Amounts used for qualified medical expenses"
+        content "Any amount paid or distributed out of a health savings account which is used exclusively to pay qualified medical expenses of any account beneficiary shall not be includible in gross income."
+        hash "85d0a614bcf395b939e6afff97f7138786faee0ceace4f61d3d9f3278b37be44"
+      }
+      provision "/us/usc/t26/s223/f/2" paragraph {
+        num "2" "(2)"
+        heading "Inclusion of amounts not used for qualified medical expenses"
+        content "Any amount paid or distributed out of a health savings account which is not used exclusively to pay the qualified medical expenses of the account beneficiary shall be included in the gross income of such beneficiary."
+        hash "fffb058d1a8f1a6821f467bf1f10ed2802a54a8cd638b103d2e06ea8a074c881"
+      }
+      provision "/us/usc/t26/s223/f/3" paragraph {
+        num "3" "(3)"
+        heading "Excess contributions returned before due date of return"
+        provision "/us/usc/t26/s223/f/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "If any excess contribution is contributed for a taxable year to any health savings account of an individual, paragraph (2) shall not apply to distributions from the health savings accounts of such individual (to the extent such distributions do not exceed the aggregate excess contributions to all such accounts of such individual for such year) if—"
+          provision "/us/usc/t26/s223/f/3/A/i" clause {
+            num "i" "(i)"
+            content "such distribution is received by the individual on or before the last day prescribed by law (including extensions of time) for filing such individual’s return for such taxable year, and"
+            hash "5f5fe6ebb48234f172f476d8a93aa1ee3ee9de39bd3c9523cf9f9cecb68d522e"
+          }
+          provision "/us/usc/t26/s223/f/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "such distribution is accompanied by the amount of net income attributable to such excess contribution."
+            hash "69aa71abcb7cf20951f87b43ad800e6a2784edd963d4e955796ec0b54925bd30"
+          }
+          continuation "Any net income described in clause (ii) shall be included in the gross income of the individual for the taxable year in which it is received."
+          hash "02db7da40d6d52c93e1e5321e42253d7ff2e585395317abff3723ded47ffe97f"
+        }
+        provision "/us/usc/t26/s223/f/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Excess contribution"
+          content "For purposes of subparagraph (A), the term “excess contribution” means any contribution (other than a rollover contribution described in paragraph (5) or section 220(f)(5)) which is neither excludable from gross income under section 106(d) nor deductible under this section."
+          hash "5928343a31333079eb5d6493da1b280b39cd32f66e15f1bc7001b3a49d31eca0"
+        }
+        hash "19ec899d574089b1081b71d3d7c6b0e5c9ec4bacde206fb465b176fd313a44fc"
+      }
+      provision "/us/usc/t26/s223/f/4" paragraph {
+        num "4" "(4)"
+        heading "Additional tax on distributions not used for qualified medical expenses"
+        provision "/us/usc/t26/s223/f/4/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "The tax imposed by this chapter on the account beneficiary for any taxable year in which there is a payment or distribution from a health savings account of such beneficiary which is includible in gross income under paragraph (2) shall be increased by 20 percent of the amount which is so includible."
+          hash "c35fc978053205dadd5923a511955d05e8a4885430eb4c87545da0df41f906d9"
+        }
+        provision "/us/usc/t26/s223/f/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Exception for disability or death"
+          content "Subparagraph (A) shall not apply if the payment or distribution is made after the account beneficiary becomes disabled within the meaning of section 72(m)(7) or dies."
+          hash "71b498d758033c6836b198a90cf65e5eecfeb9f365a03f0949a2d71991bbf4ed"
+        }
+        provision "/us/usc/t26/s223/f/4/C" subparagraph {
+          num "C" "(C)"
+          heading "Exception for distributions after medicare eligibility"
+          content "Subparagraph (A) shall not apply to any payment or distribution after the date on which the account beneficiary attains the age specified in section 1811 of the Social Security Act."
+          hash "6ddd561519d9ba76dab1cf32654ff74c3216a50a7d5172b8c0f4d15f3e3a0524"
+        }
+        hash "b84d38cf4d600539147452ae42d3d148a577850fb8b0fec6c3d9df241c20dd9b"
+      }
+      provision "/us/usc/t26/s223/f/5" paragraph {
+        num "5" "(5)"
+        heading "Rollover contribution"
+        chapeau "An amount is described in this paragraph as a rollover contribution if it meets the requirements of subparagraphs (A) and (B)."
+        provision "/us/usc/t26/s223/f/5/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Paragraph (2) shall not apply to any amount paid or distributed from a health savings account to the account beneficiary to the extent the amount received is paid into a health savings account for the benefit of such beneficiary not later than the 60th day after the day on which the beneficiary receives the payment or distribution."
+          hash "bc51c2a301125415ad4b7c52bc9cb11431ad621ec181fa9493f17bb78f0a3e10"
+        }
+        provision "/us/usc/t26/s223/f/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitation"
+          content "This paragraph shall not apply to any amount described in subparagraph (A) received by an individual from a health savings account if, at any time during the 1-year period ending on the day of such receipt, such individual received any other amount described in subparagraph (A) from a health savings account which was not includible in the individual’s gross income because of the application of this paragraph."
+          hash "ca1f44d136bd0d4a957a666280f4f3f18f48bf402675da4225b02ae4d3600376"
+        }
+        hash "03a7d6c7a4ab4cb31b68b10a6aebbad9d0b0b6861f0e76b24387505463b5bfc2"
+      }
+      provision "/us/usc/t26/s223/f/6" paragraph {
+        num "6" "(6)"
+        heading "Coordination with medical expense deduction"
+        content "For purposes of determining the amount of the deduction under section 213, any payment or distribution out of a health savings account for qualified medical expenses shall not be treated as an expense paid for medical care."
+        hash "0c9bdcf85ae880cf02f2d4acd6e2d8f5e1d307de14cf48c4a444ce11b1621454"
+      }
+      provision "/us/usc/t26/s223/f/7" paragraph {
+        num "7" "(7)"
+        heading "Transfer of account incident to divorce"
+        content "The transfer of an individual’s interest in a health savings account to an individual’s spouse or former spouse under a divorce or separation instrument described in clause (i) of section 121(d)(3)(C) shall not be considered a taxable transfer made by such individual notwithstanding any other provision of this subtitle, and such interest shall, after such transfer, be treated as a health savings account with respect to which such spouse is the account beneficiary."
+        hash "607aa3d402b65fabdd14f2d6fc389a38dbb917ca0cc2dba5367813efa9857732"
+      }
+      provision "/us/usc/t26/s223/f/8" paragraph {
+        num "8" "(8)"
+        heading "Treatment after death of account beneficiary"
+        provision "/us/usc/t26/s223/f/8/A" subparagraph {
+          num "A" "(A)"
+          heading "Treatment if designated beneficiary is spouse"
+          content "If the account beneficiary’s surviving spouse acquires such beneficiary’s interest in a health savings account by reason of being the designated beneficiary of such account at the death of the account beneficiary, such health savings account shall be treated as if the spouse were the account beneficiary."
+          hash "ded1389d963a6119f07eb361a702e04edbe100ecdd49f6c3f210bf52510826b7"
+        }
+        provision "/us/usc/t26/s223/f/8/B" subparagraph {
+          num "B" "(B)"
+          heading "Other cases"
+          provision "/us/usc/t26/s223/f/8/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "If, by reason of the death of the account beneficiary, any person acquires the account beneficiary’s interest in a health savings account in a case to which subparagraph (A) does not apply—"
+            provision "/us/usc/t26/s223/f/8/B/i/I" subclause {
+              num "I" "(I)"
+              content "such account shall cease to be a health savings account as of the date of death, and"
+              hash "9bcf2a78d377fc11cf0ffb0ad711a6633869d1eeb02113ad83d603da08012c7b"
+            }
+            provision "/us/usc/t26/s223/f/8/B/i/II" subclause {
+              num "II" "(II)"
+              content "an amount equal to the fair market value of the assets in such account on such date shall be includible if such person is not the estate of such beneficiary, in such person’s gross income for the taxable year which includes such date, or if such person is the estate of such beneficiary, in such beneficiary’s gross income for the last taxable year of such beneficiary."
+              hash "4ceea4a0a0a78ec9f44d430ca9b19c2bea897fbbe4bcacc55107c766053aa007"
+            }
+            hash "0adb5f4f709512c237a6d7be25577b7f689574c93b02b2bcb9cac91d15e5dc80"
+          }
+          provision "/us/usc/t26/s223/f/8/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Special rules"
+            provision "/us/usc/t26/s223/f/8/B/ii/I" subclause {
+              num "I" "(I)"
+              heading "Reduction of inclusion for predeath expenses"
+              content "The amount includible in gross income under clause (i) by any person (other than the estate) shall be reduced by the amount of qualified medical expenses which were incurred by the decedent before the date of the decedent’s death and paid by such person within 1 year after such date."
+              hash "ea0fd1e16a50a5c25df0ae3e3150e126461c11ec5d26ef94b7532b0b14222c81"
+            }
+            provision "/us/usc/t26/s223/f/8/B/ii/II" subclause {
+              num "II" "(II)"
+              heading "Deduction for estate taxes"
+              content "An appropriate deduction shall be allowed under section 691(c) to any person (other than the decedent or the decedent’s spouse) with respect to amounts included in gross income under clause (i) by such person."
+              hash "efe5f89f7f9b7f9f85780cb82374b07acb538f118ee12ec297132848d0656e97"
+            }
+            hash "a614a4d5815ab7adac8413a0405884961ca86047e6af89357a5109bc7826373e"
+          }
+          hash "33eb60e299556257ad7cb82e2a4678a0aa848bf6038bf54397ff377df8f22817"
+        }
+        hash "7b234b8b1fb1d5de22c29bdc0b5a404b7df6c415857bfe23e3b90f62f8648148"
+      }
+      hash "bd1addd3b00840726b469de2114bea731217bcb694ea43cdc4fdc830dfd873fc"
+    }
+    provision "/us/usc/t26/s223/g" subsection {
+      num "g" "(g)"
+      heading "Cost-of-living adjustment"
+      provision "/us/usc/t26/s223/g/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Each dollar amount in subsections (b)(2), (c)(2)(A), and in the case of taxable years beginning after 2026, (c)(1)(E)(ii)(II) shall be increased by an amount equal to—"
+        provision "/us/usc/t26/s223/g/1/A" subparagraph {
+          num "A" "(A)"
+          content "such dollar amount, multiplied by"
+          hash "d059a006fa9651e6f511ac16c920e6f451099bcee34005851bc95451328f0558"
+        }
+        provision "/us/usc/t26/s223/g/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "the cost-of-living adjustment determined under section 1(f)(3) for the calendar year in which such taxable year begins determined by substituting for “calendar year 2016” in subparagraph (A)(ii) thereof—"
+          provision "/us/usc/t26/s223/g/1/B/i" clause {
+            num "i" "(i)"
+            content "except as provided in clauses (ii) and (iii), “calendar year 1997”,"
+            hash "2379b5acd8ba7c5c476436ce817c6e3bd876299dcea8a73e778651a3c543411a"
+          }
+          provision "/us/usc/t26/s223/g/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "in the case of each dollar amount in subsection (c)(2)(A), “calendar year 2003”, and"
+            hash "2f5034c8b5ce099c0ad554b268487d013fff5fff93ed8cc167b2ad8ba4080b99"
+          }
+          provision "/us/usc/t26/s223/g/1/B/iii" clause {
+            num "iii" "(iii)"
+            content "in the case of the dollar amount in subsection (c)(1)(E)(ii)(II), “calendar year 2025”."
+            hash "c037a4889a918cd63f78a0ea2c96543d5670c7ec8470d8a591b240a9d400e56c"
+          }
+          hash "f7762df9bd54993bc4f96821e00fe67fef7b6ed0f76545d6f52d7fb2824ae851"
+        }
+        continuation "In the case of adjustments made for any taxable year beginning after 2007, section 1(f)(4) shall be applied for purposes of this paragraph by substituting “March 31” for “August 31”, and the Secretary shall publish the adjusted amounts under subsections (b)(2), (c)(1)(E)(ii)(II), and (c)(2)(A) for taxable years beginning in any calendar year no later than June 1 of the preceding calendar year."
+        hash "69d2084814056cf5ba70285256468437e929f1f390a52b882dbd152cb06400e3"
+      }
+      provision "/us/usc/t26/s223/g/2" paragraph {
+        num "2" "(2)"
+        heading "Rounding"
+        content "If any increase under paragraph (1) is not a multiple of $50, such increase shall be rounded to the nearest multiple of $50."
+        hash "abc1f3ff5afe9b9317b528013b770ffc436a26d6c9e02c66b7b11a6375ed542e"
+      }
+      hash "9c314c4717b31ffda35e92fc51ab57017248ce7618c3c3c16e334134f8dc57ee"
+    }
+    provision "/us/usc/t26/s223/h" subsection {
+      num "h" "(h)"
+      heading "Reports"
+      chapeau "The Secretary may require—"
+      provision "/us/usc/t26/s223/h/1" paragraph {
+        num "1" "(1)"
+        content "the trustee of a health savings account to make such reports regarding such account to the Secretary and to the account beneficiary with respect to contributions, distributions, the return of excess contributions, and such other matters as the Secretary determines appropriate, and"
+        hash "03b5f61ee7b98476b0cd76b567f485ca2b1c9ba113c65ba8b960c4cf61dc3d6e"
+      }
+      provision "/us/usc/t26/s223/h/2" paragraph {
+        num "2" "(2)"
+        content "any person who provides an individual with a high deductible health plan to make such reports to the Secretary and to the account beneficiary with respect to such plan as the Secretary determines appropriate."
+        hash "4d857acbe2b05447f4ed9afb0e0b4d1a4d1f05d5b85e8a10108ae9669309da1d"
+      }
+      continuation "The reports required by this subsection shall be filed at such time and in such manner and furnished to such individuals at such time and in such manner as may be required by the Secretary."
+      hash "bb10eafe5cb4d4c68b62fae3aef47c5ef036bab80e3aa1b0783d387ddd037183"
+    }
+    hash "b24c0a5e9d35a62a32a97a705e3491dba58399122f08f5ec387bde48412d40d0"
+  }
+  credit "(Added " ["Pub. L. 108–173, title XII, § 1201(a)" -> "/us/pl/108/173/tXII/s1201/a"] ", Dec. 8, 2003, " ["117 Stat. 2469" -> "/us/stat/117/2469"] "; amended " ["Pub. L. 109–135, title IV, § 404(c)" -> "/us/pl/109/135/tIV/s404/c"] ", Dec. 21, 2005, " ["119 Stat. 2634" -> "/us/stat/119/2634"] "; " ["Pub. L. 109–432, div. A, title III" -> "/us/pl/109/432/dA/tIII"] ", §§ 302(b), 303(a), (b), 304, 305(a), 307(b), Dec. 20, 2006, " ["120 Stat. 2949" -> "/us/stat/120/2949"] ", 2950, 2953; " ["Pub. L. 111–148, title IX" -> "/us/pl/111/148/tIX"] ", §§ 9003(a), 9004(a), Mar. 23, 2010, " ["124 Stat. 854" -> "/us/stat/124/854"] "; " ["Pub. L. 114–41, title IV, § 4007(b)(1)" -> "/us/pl/114/41/tIV/s4007/b/1"] ", July 31, 2015, " ["129 Stat. 466" -> "/us/stat/129/466"] "; " ["Pub. L. 115–97, title I" -> "/us/pl/115/97/tI"] ", §§ 11002(d)(1)(V), 11051(b)(3)(E), Dec. 22, 2017, " ["131 Stat. 2060" -> "/us/stat/131/2060"] ", 2090; " ["Pub. L. 115–141, div. U, title IV, § 401(a)(57)" -> "/us/pl/115/141/dU/tIV/s401/a/57"] ", (58), Mar. 23, 2018, " ["132 Stat. 1186" -> "/us/stat/132/1186"] ", 1187; " ["Pub. L. 116–136, div. A, title III" -> "/us/pl/116/136/dA/tIII"] ", §§ 3701(a), (b), 3702(a), Mar. 27, 2020, " ["134 Stat. 415" -> "/us/stat/134/415"] ", 416; " ["Pub. L. 116–260, div. BB, title I, § 102(c)(4)(A)" -> "/us/pl/116/260/dBB/tI/s102/c/4/A"] ", Dec. 27, 2020, " ["134 Stat. 2796" -> "/us/stat/134/2796"] "; " ["Pub. L. 117–103, div. P, title II, § 307(a)" -> "/us/pl/117/103/dP/tII/s307/a"] ", (b), Mar. 15, 2022, " ["136 Stat. 807" -> "/us/stat/136/807"] "; " ["Pub. L. 117–169, title I, § 11408(a)" -> "/us/pl/117/169/tI/s11408/a"] ", Aug. 16, 2022, " ["136 Stat. 1905" -> "/us/stat/136/1905"] "; " ["Pub. L. 117–328, div. FF, title IV, § 4151(a)" -> "/us/pl/117/328/dFF/tIV/s4151/a"] ", (b), Dec. 29, 2022, " ["136 Stat. 5931" -> "/us/stat/136/5931"] "; " ["Pub. L. 119–21, title VII" -> "/us/pl/119/21/tVII"] ", §§ 71306(a), (b), 71307(a), 71308(a)–(c), July 4, 2025, " ["139 Stat. 325" -> "/us/stat/139/325"] ", 326.)"
+  note "/us/usc/t26/s223/note/ungrouped/nolaw/inflation-adjusted-items-for-certain-years" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Inflation Adjusted Items for Certain Years"
+    p "For inflation adjustment of certain items in this section, see Revenue Procedures listed in a table below and under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "ebfb2069d0c475606bc0e2b36ba5f81e4e39cc20669a8c5b8401f052e216c6d9"
+  }
+  note "/us/usc/t26/s223/note/editorialNotes/act.1935-08-14.ch531/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Social Security Act, referred to in subsecs. (b)(7), (c)(1)(E)(ii)(I), (2)(C), (d)(2)(C)(iv), and (f)(4)(C), is " ["act Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", " ["49 Stat. 620" -> "/us/stat/49/620"] ". Title XVIII of the Act is classified generally to subchapter XVIII (§ 1395 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. Sections 1811, 1833, 1861, and 1882 of the Act are classified to sections 1395c, 1395l, 1395x, and 1395ss, respectively, of Title 42. For complete classification of this Act to the Code, see " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] " and Tables."
+    p "Sections 2799A–1 and 2799A–2 of the Public Health Service Act, referred to in subsec. (c)(1)(D), (2)(F), are classified to sections 300gg–111 and 300gg–112, respectively, of Title 42, The Public Health and Welfare."
+    p "Sections 716 and 717 of the Employee Retirement Income Security Act of 1974, referred to in subsec. (c)(1)(D), (2)(F), are classified to sections 1185e and 1185f, respectively, of Title 29, Labor."
+    p "Section 7002(e)(4) of the Biologics Price Competition and Innovation Act of 2009, referred to in subsec. (c)(2)(G)(ii)(II), is " ["section 7002(e)(4) of Pub. L. 111–148" -> "/us/pl/111/148/s7002/e/4"] ", which is set out in a note under " ["section 262 of Title 42" -> "/us/usc/t42/s262"] ", The Public Health and Welfare."
+    p "The Patient Protection and Affordable Care Act, referred to in subsec. (c)(2)(H), is " ["Pub. L. 111–148" -> "/us/pl/111/148"] ", Mar. 23, 2010, " ["124 Stat. 119" -> "/us/stat/124/119"] ". Sections 1302, 1311, and 1321 of the Act are classified to sections 18022, 18031, and 18041, respectively, of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under " ["section 18001 of Title 42" -> "/us/usc/t42/s18001"] " and Tables."
+    hash "8a14a5ca059cb2c13cccd9c91e90c47f93ffe3975c0b5a483783a868e59bbfac"
+  }
+  note "/us/usc/t26/s223/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 223 was renumbered " ["section 226 of this title" -> "/us/usc/t26/s226"] "."
+    hash "ad7f9c37f5eaf2d3320c95780c10002b6e86c17971077f30459caacaf3bd0a3b"
+  }
+  note "/us/usc/t26/s223/note/editorialNotes/pl.119.21/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (c)(1)(B)(ii). " ["Pub. L. 119–21, § 71306(b)" -> "/us/pl/119/21/s71306/b"] ", struck out “(in the case of months or plan years to which paragraph (2)(E) applies)” after “long-term care, or”."
+    p "Subsec. (c)(1)(E). " ["Pub. L. 119–21, § 71308(a)" -> "/us/pl/119/21/s71308/a"] ", added subpar. (E)."
+    p "Subsec. (c)(2)(E). " ["Pub. L. 119–21, § 71306(a)" -> "/us/pl/119/21/s71306/a"] ", amended subpar. (E) generally. Prior to amendment, text read as follows: “In the case of—"
+    p "“(i) months beginning after March 31, 2022, and before January 1, 2023, and"
+    p "“(ii) plan years beginning on or before December 31, 2021, or after December 31, 2022, and before January 1, 2025,"
+    p "a plan shall not fail to be treated as a high deductible health plan by reason of failing to have a deductible for telehealth and other remote care services.”"
+    p "Subsec. (c)(2)(H). " ["Pub. L. 119–21, § 71307(a)" -> "/us/pl/119/21/s71307/a"] ", added subpar. (H)."
+    p "Subsec. (d)(2)(C)(v). " ["Pub. L. 119–21, § 71308(b)" -> "/us/pl/119/21/s71308/b"] ", added cl. (v)."
+    p "Subsec. (g)(1). " ["Pub. L. 119–21, § 71308(c)(1)" -> "/us/pl/119/21/s71308/c/1"] ", (3), substituted “in subsections (b)(2), (c)(2)(A), and in the case of taxable years beginning after 2026, (c)(1)(E)(ii)(II)” for “in subsections (b)(2) and (c)(2)(A)”, in introductory provisions, and inserted “, (c)(1)(E)(ii)(II),” after “(b)(2)”, in concluding provisions."
+    p "Subsec. (g)(1)(B). " ["Pub. L. 119–21, § 71308(c)(2)" -> "/us/pl/119/21/s71308/c/2"] ", substituted “clauses (ii) and (iii)” for “clause (ii)”, in cl. (i), and added cl. (iii)."
+    p "2022—Subsec. (c)(1)(B)(ii). " ["Pub. L. 117–328, § 4151(b)" -> "/us/pl/117/328/s4151/b"] ", which directed the substitution of “(in the case of months or plan years to which paragraph (2)(E) applies)” for “(in the case of plan years beginning on or before December 31, 2021, or in the case of months beginning after March 31, 2022, and before January 1, 2023)”, was executed by making the substitution for “(in the case of plan years beginning on or before December 31, 2021, or in the case of months beginning after March 31, 2022, and before January 1, 2023,)”, to reflect the probable intent of Congress."
+    p ["Pub. L. 117–103, § 307(b)" -> "/us/pl/117/103/s307/b"] ", inserted “, or in the case of months beginning after March 31, 2022, and before January 1, 2023,” after “December 31, 2021”."
+    p "Subsec. (c)(2)(E). " ["Pub. L. 117–328, § 4151(a)" -> "/us/pl/117/328/s4151/a"] ", substituted “In the case of—” and cls. (i) and (ii) for “In the case of plan years beginning on or before December 31, 2021, or in the case of months beginning after March 31, 2022, and before January 1, 2023,”."
+    p ["Pub. L. 117–103, § 307(a)" -> "/us/pl/117/103/s307/a"] ", inserted “or in the case of months beginning after March 31, 2022, and before January 1, 2023,” after “December 31, 2021,”."
+    p "Subsec. (c)(2)(G). " ["Pub. L. 117–169" -> "/us/pl/117/169"] " added subpar. (G)."
+    p "2020—Subsec. (c)(1)(B)(ii). " ["Pub. L. 116–136, § 3701(b)" -> "/us/pl/116/136/s3701/b"] ", substituted “long-term care, or (in the case of plan years beginning on or before December 31, 2021) telehealth and other remote care” for “or long-term care”."
+    p "Subsec. (c)(1)(D). " ["Pub. L. 116–260, § 102(c)(4)(A)(i)" -> "/us/pl/116/260/s102/c/4/A/i"] ", added subpar. (D)."
+    p "Subsec. (c)(2)(E). " ["Pub. L. 116–136, § 3701(a)" -> "/us/pl/116/136/s3701/a"] ", added subpar. (E)."
+    p "Subsec. (c)(2)(F). " ["Pub. L. 116–260, § 102(c)(4)(A)(ii)" -> "/us/pl/116/260/s102/c/4/A/ii"] ", added subpar. (F)."
+    p "Subsec. (d)(2)(A). " ["Pub. L. 116–136, § 3702(a)(1)" -> "/us/pl/116/136/s3702/a/1"] ", substituted “For purposes of this subparagraph, amounts paid for menstrual care products shall be treated as paid for medical care.” for “Such term shall include an amount paid for medicine or a drug only if such medicine or drug is a prescribed drug (determined without regard to whether such drug is available without a prescription) or is insulin.”"
+    p "Subsec. (d)(2)(D). " ["Pub. L. 116–136, § 3702(a)(2)" -> "/us/pl/116/136/s3702/a/2"] ", added subpar. (D)."
+    p "2018—Subsec. (c)(2)(C). " ["Pub. L. 115–141, § 401(a)(57)" -> "/us/pl/115/141/s401/a/57"] ", substituted “section 1861” for “section 1871”."
+    p "Subsec. (d)(2)(A). " ["Pub. L. 115–141, § 401(a)(58)" -> "/us/pl/115/141/s401/a/58"] ", substituted “section 213(d))” for “section 213(d)”."
+    p "2017—Subsec. (f)(7). " ["Pub. L. 115–97, § 11051(b)(3)(E)" -> "/us/pl/115/97/s11051/b/3/E"] ", substituted “clause (i) of section 121(d)(3)(C)” for “subparagraph (A) of section 71(b)(2)”."
+    p "Subsec. (g)(1)(B). " ["Pub. L. 115–97, § 11002(d)(1)(V)" -> "/us/pl/115/97/s11002/d/1/V"] ", substituted “for ‘calendar year 2016’ in subparagraph (A)(ii)” for “for ‘calendar year 1992’ in subparagraph (B)” in introductory provisions."
+    p "2015—Subsec. (c)(1)(C). " ["Pub. L. 114–41" -> "/us/pl/114/41"] " added subpar. (C)."
+    p "2010—Subsec. (d)(2)(A). " ["Pub. L. 111–148, § 9003(a)" -> "/us/pl/111/148/s9003/a"] ", inserted at end “Such term shall include an amount paid for medicine or a drug only if such medicine or drug is a prescribed drug (determined without regard to whether such drug is available without a prescription) or is insulin.”"
+    p "Subsec. (f)(4)(A). " ["Pub. L. 111–148, § 9004(a)" -> "/us/pl/111/148/s9004/a"] ", substituted “20 percent” for “10 percent”."
+    p "2006—Subsec. (b)(2)(A). " ["Pub. L. 109–432, § 303(a)(1)" -> "/us/pl/109/432/s303/a/1"] ", substituted “$2,250.” for “the lesser of—"
+    p "“(i) the annual deductible under such coverage, or"
+    p "“(ii) $2,250, or”."
+    p "Subsec. (b)(2)(B). " ["Pub. L. 109–432, § 303(a)(2)" -> "/us/pl/109/432/s303/a/2"] ", substituted “$4,500.” for “the lesser of—"
+    p "“(i) the annual deductible under such coverage, or"
+    p "“(ii) $4,500.”"
+    p "Subsec. (b)(4)(C). " ["Pub. L. 109–432, § 307(b)" -> "/us/pl/109/432/s307/b"] ", added subpar. (C)."
+    p "Subsec. (b)(8). " ["Pub. L. 109–432, § 305(a)" -> "/us/pl/109/432/s305/a"] ", added par. (8)."
+    p "Subsec. (c)(1)(B)(iii). " ["Pub. L. 109–432, § 302(b)" -> "/us/pl/109/432/s302/b"] ", added cl. (iii)."
+    p "Subsec. (d)(1)(A)(ii)(I). " ["Pub. L. 109–432, § 303(b)" -> "/us/pl/109/432/s303/b"] ", substituted “subsection (b)(2)(B)” for “subsection (b)(2)(B)(ii)”."
+    p "Subsec. (g)(1). " ["Pub. L. 109–432, § 304" -> "/us/pl/109/432/s304"] ", inserted concluding provisions."
+    p "2005—Subsec. (d)(2)(A). " ["Pub. L. 109–135" -> "/us/pl/109/135"] " inserted “, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof” after “section 152”."
+    hash "7851f29cb5c085de1112a48f46d4a209d05f8da4a517b8f7b7d41bc7159ac6b3"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.119.21/effective-date-of-2025-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2025 Amendment"
+    p ["Pub. L. 119–21, title VII, § 71306(c)" -> "/us/pl/119/21/tVII/s71306/c"] ", July 4, 2025, " ["139 Stat. 325" -> "/us/stat/139/325"] ", provided that:"
+    quoted "/us/pl/119/21/tVII/s71306/c" {
+      p "“The amendments made by this section [amending this section] shall apply to plan years beginning after December 31, 2024.”"
+    }
+    p ["Pub. L. 119–21, title VII, § 71307(b)" -> "/us/pl/119/21/tVII/s71307/b"] ", July 4, 2025, " ["139 Stat. 325" -> "/us/stat/139/325"] ", provided that:"
+    quoted "/us/pl/119/21/tVII/s71307/b" {
+      p "“The amendment made by this section [amending this section] shall apply to months beginning after December 31, 2025.”"
+    }
+    p ["Pub. L. 119–21, title VII, § 71308(d)" -> "/us/pl/119/21/tVII/s71308/d"] ", July 4, 2025, " ["139 Stat. 326" -> "/us/stat/139/326"] ", provided that:"
+    quoted "/us/pl/119/21/tVII/s71308/d" {
+      p "“The amendments made by this section [amending this section] shall apply to months beginning after December 31, 2025.”"
+    }
+    hash "b13f22362e34c8c4005a74ed9761a3cdc5bdf8087e4942dbc952d1e36b831ad3"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.117.328/effective-date-of-2022-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2022 Amendment"
+    p ["Pub. L. 117–328, div. FF, title IV, § 4151(c)" -> "/us/pl/117/328/dFF/tIV/s4151/c"] ", Dec. 29, 2022, " ["136 Stat. 5931" -> "/us/stat/136/5931"] ", provided that:"
+    quoted "/us/pl/117/328/dFF/tIV/s4151/c" {
+      p "“The amendments made by this section [amending this section] shall apply to plan years beginning after December 31, 2022.”"
+    }
+    p ["Pub. L. 117–169, title I, § 11408(b)" -> "/us/pl/117/169/tI/s11408/b"] ", Aug. 16, 2022, " ["136 Stat. 1905" -> "/us/stat/136/1905"] ", provided that:"
+    quoted "/us/pl/117/169/tI/s11408/b" {
+      p "“The amendment made by this section [amending this section] shall apply to plan years beginning after December 31, 2022.”"
+    }
+    p ["Pub. L. 117–103, div. P, title II, § 307(c)" -> "/us/pl/117/103/dP/tII/s307/c"] ", Mar. 15, 2022, " ["136 Stat. 807" -> "/us/stat/136/807"] ", provided that:"
+    quoted "/us/pl/117/103/dP/tII/s307/c" {
+      p "“The amendments made by this section [amending this section] shall take effect on the date of the enactment of this Act [Mar. 15, 2022].”"
+    }
+    hash "0787ae6c301d25117d40cc71bc4d7ff36f42c502c5c074478a35ba761ca8bba5"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.116.260/effective-date-of-2020-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2020 Amendment"
+    p ["Pub. L. 116–260, div. BB, title I, § 102(c)(4)(B)" -> "/us/pl/116/260/dBB/tI/s102/c/4/B"] ", Dec. 27, 2020, " ["134 Stat. 2796" -> "/us/stat/134/2796"] ", provided that:"
+    quoted "/us/pl/116/260/dBB/tI/s102/c/4/B" {
+      p "“The amendments made by subparagraph (A) [amending this section] shall apply for plan years beginning on or after January 1, 2022.”"
+    }
+    p ["Pub. L. 116–136, div. A, title III, § 3701(c)" -> "/us/pl/116/136/dA/tIII/s3701/c"] ", Mar. 27, 2020, " ["134 Stat. 415" -> "/us/stat/134/415"] ", provided that:"
+    quoted "/us/pl/116/136/dA/tIII/s3701/c" {
+      p "“The amendments made by this section [amending this section] shall take effect on the date of the enactment of this Act [Mar. 27, 2020].”"
+    }
+    p "Amendment by " ["section 3702(a) of Pub. L. 116–136" -> "/us/pl/116/136/s3702/a"] " applicable to amounts paid after Dec. 31, 2019, see " ["section 3702(d)(1) of Pub. L. 116–136" -> "/us/pl/116/136/s3702/d/1"] ", set out as a note under " ["section 220 of this title" -> "/us/usc/t26/s220"] "."
+    hash "de2ed4bc930adf22b7e46c70641c28baa9a4758a6a8d8810e0845de6ccf4f746"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.115.97/effective-date-of-2017-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2017 Amendment"
+    p "Amendment by " ["section 11002(d)(1)(V) of Pub. L. 115–97" -> "/us/pl/115/97/s11002/d/1/V"] " applicable to taxable years beginning after Dec. 31, 2017, see " ["section 11002(e) of Pub. L. 115–97" -> "/us/pl/115/97/s11002/e"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    p "Amendment by " ["section 11051(b)(3)(E) of Pub. L. 115–97" -> "/us/pl/115/97/s11051/b/3/E"] " applicable to any divorce or separation instrument (as defined in former " ["section 71(b)(2) of this title" -> "/us/usc/t26/s71/b/2"] " as in effect before Dec. 22, 2017) executed after Dec. 31, 2018, and to such instruments executed on or before Dec. 31, 2018, and modified after Dec. 31, 2018, if the modification expressly provides that the amendment made by " ["section 11051 of Pub. L. 115–97" -> "/us/pl/115/97/s11051"] " applies to such modification, see " ["section 11051(c) of Pub. L. 115–97" -> "/us/pl/115/97/s11051/c"] ", set out as a note under " ["section 61 of this title" -> "/us/usc/t26/s61"] "."
+    hash "880019e07104603eb16afcdc941a8d9f76d537a5928df965a3a936cd3e45c9ba"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.114.41/effective-date-of-2015-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2015 Amendment"
+    p ["Pub. L. 114–41, title IV, § 4007(b)(2)" -> "/us/pl/114/41/tIV/s4007/b/2"] ", July 31, 2015, " ["129 Stat. 466" -> "/us/stat/129/466"] ", provided that:"
+    quoted "/us/pl/114/41/tIV/s4007/b/2" {
+      p "“The amendment made by this subsection [amending this section] shall apply to months beginning after December 31, 2015.”"
+    }
+    hash "9dd03a1e96bc66d00a66b89d8e99ac758dd60644b627c816fb4a2c2a2e2ef98c"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.111.148/effective-date-of-2010-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2010 Amendment"
+    p "Amendment by " ["section 9003(a) of Pub. L. 111–148" -> "/us/pl/111/148/s9003/a"] " applicable to amounts paid with respect to taxable years beginning after Dec. 31, 2010, see " ["section 9003(d)(1) of Pub. L. 111–148" -> "/us/pl/111/148/s9003/d/1"] ", set out as a note under " ["section 220 of this title" -> "/us/usc/t26/s220"] "."
+    p "Amendment by " ["section 9004(a) of Pub. L. 111–148" -> "/us/pl/111/148/s9004/a"] " applicable to distributions made after Dec. 31, 2010, see " ["section 9004(c) of Pub. L. 111–148" -> "/us/pl/111/148/s9004/c"] ", set out as a note under " ["section 220 of this title" -> "/us/usc/t26/s220"] "."
+    hash "24a49209c5243f9de14f6f1e4f92bc2df5eb1af44776c67f84d14a33728aa861"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.109.432/effective-date-of-2006-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2006 Amendment"
+    p ["Pub. L. 109–432, div. A, title III, § 302(c)(2)" -> "/us/pl/109/432/dA/tIII/s302/c/2"] ", Dec. 20, 2006, " ["120 Stat. 2949" -> "/us/stat/120/2949"] ", provided that:"
+    quoted "/us/pl/109/432/dA/tIII/s302/c/2" {
+      p "“The amendment made by subsection (b) [amending this section] shall take effect on the date of the enactment of this Act [Dec. 20, 2006].”"
+    }
+    p ["Pub. L. 109–432, div. A, title III, § 303(c)" -> "/us/pl/109/432/dA/tIII/s303/c"] ", Dec. 20, 2006, " ["120 Stat. 2950" -> "/us/stat/120/2950"] ", provided that:"
+    quoted "/us/pl/109/432/dA/tIII/s303/c" {
+      p "“The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2006.”"
+    }
+    p ["Pub. L. 109–432, div. A, title III, § 305(b)" -> "/us/pl/109/432/dA/tIII/s305/b"] ", Dec. 20, 2006, " ["120 Stat. 2951" -> "/us/stat/120/2951"] ", provided that:"
+    quoted "/us/pl/109/432/dA/tIII/s305/b" {
+      p "“The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2006.”"
+    }
+    p ["Pub. L. 109–432, div. A, title III, § 307(c)" -> "/us/pl/109/432/dA/tIII/s307/c"] ", Dec. 20, 2006, " ["120 Stat. 2953" -> "/us/stat/120/2953"] ", provided that:"
+    quoted "/us/pl/109/432/dA/tIII/s307/c" {
+      p "“The amendments made by this section [amending this section and " ["section 408 of this title" -> "/us/usc/t26/s408"] "] shall apply to taxable years beginning after December 31, 2006.”"
+    }
+    hash "10d87c1b7c850dae4dfae0289e949f65a884ebff708c5255376bd5d30d8bb956"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.109.135/effective-date-of-2005-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2005 Amendment"
+    p "Amendment by " ["Pub. L. 109–135" -> "/us/pl/109/135"] " effective as if included in the provisions of the Working Families Tax Relief Act of 2004, " ["Pub. L. 108–311" -> "/us/pl/108/311"] ", to which such amendment relates, see " ["section 404(d) of Pub. L. 109–135" -> "/us/pl/109/135/s404/d"] ", set out as a note under " ["section 21 of this title" -> "/us/usc/t26/s21"] "."
+    hash "0706243e63b5a43641634a6c3539a7588d3bc22fadcb134b736a4f08a0305ac3"
+  }
+  note "/us/usc/t26/s223/note/statutoryNotes/pl.108.173/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to taxable years beginning after Dec. 31, 2003, see " ["section 1201(k) of Pub. L. 108–173" -> "/us/pl/108/173/s1201/k"] ", set out as an Effective Date of 2003 Amendment note under " ["section 62 of this title" -> "/us/usc/t26/s62"] "."
+    hash "230c182401fc0dc1c7bd2c347a779ddba6893d5f9d5e212dc6362deee7453c7c"
+  }
+  note "/us/usc/t26/s223/note/execDoc/nolaw/inflation-adjusted-items-for-certain-years" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Inflation Adjusted Items for Certain Years"
+    p "Provisions relating to inflation adjustment of items in this section for certain years were contained in the following:"
+    p "2027—Revenue Procedure 2026–24."
+    p "2026—Revenue Procedure 2025–19."
+    p "2025—Revenue Procedure 2024–25."
+    p "2024—Revenue Procedure 2023–23."
+    p "2023—Revenue Procedure 2022–24."
+    p "2022—Revenue Procedure 2021–25."
+    p "2021—Revenue Procedure 2020–32."
+    p "2020—Revenue Procedure 2019–25."
+    p "2019—Revenue Procedure 2018–30."
+    p "2018—Revenue Procedure 2017–37."
+    p "2017—Revenue Procedure 2016–28."
+    p "2016—Revenue Procedure 2015–30."
+    p "2015—Revenue Procedure 2014–30."
+    p "2014—Revenue Procedure 2013–25."
+    p "2013—Revenue Procedure 2012–26."
+    p "2012—Revenue Procedure 2011–32."
+    p "2011—Revenue Procedure 2010–22."
+    p "2010—Revenue Procedure 2009–29."
+    p "2009—Revenue Procedure 2008–29."
+    p "2008—Revenue Procedure 2007–36."
+    hash "1e2bd765dc112c1202e02de477c30bd94f09a7efaffb50ac41c24116d66550ea"
+  }
+  definition "/us/usc/t26/s223/b/8/B/iii" {
+    term "testing period"
+    kind means
+    words unstated
+    basis unresolved
+  }
+  definition "/us/usc/t26/s223/c/1/A" {
+    term "eligible individual"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/1/E/ii/I" {
+    term "direct primary care service arrangement"
+    kind means
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s223/c/1/E"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/1/E/iii" {
+    term "primary care services"
+    kind does_not_include
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s223/c/1/E"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/2/A" {
+    term "high deductible health plan"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/2/G/ii/I" {
+    term "selected insulin products"
+    kind means
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s223/c/2/G"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/2/G/ii/II" {
+    term "insulin"
+    kind means
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s223/c/2/G"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/2/H" {
+    term "high deductible health plan"
+    kind includes
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/3" {
+    term "permitted insurance"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/c/4" {
+    term "family coverage"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/d/1" {
+    term "health savings account"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/d/2/A" {
+    term "qualified medical expenses"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/d/2/D" {
+    term "menstrual care product"
+    kind means
+    words "For purposes of this paragraph"
+    region "/us/usc/t26/s223/d/2"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/d/3" {
+    term "account beneficiary"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s223"
+    basis restated
+  }
+  definition "/us/usc/t26/s223/f/3/B" {
+    term "excess contribution"
+    kind means
+    words "For purposes of subparagraph (A)"
+    basis unresolved
+  }
+  layers {
+    operative "b24c0a5e9d35a62a32a97a705e3491dba58399122f08f5ec387bde48412d40d0"
+    enacted "5f4dac8382df19f7b9ec5091b2cd15a10f7bb70ff63bb92175d2166d12adefd2"
+    editorial "6676a9df4748e49a58f4946a46a873efef6e4b64c12e07455c829141558114b1"
+  }
+}

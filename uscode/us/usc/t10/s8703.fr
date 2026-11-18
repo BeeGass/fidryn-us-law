@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t10/s8703" {
+  within "/us/usc/t10/stC/ptIV/ch865"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s8703" section {
+    num "8703" "§ 8703."
+    heading "Settlement of claims"
+    provision "/us/usc/t10/s8703/a" subsection {
+      num "a" "(a)"
+      heading "Authority to Settle Claim.—"
+      content "The Secretary of the Navy may settle any claim by the United States for salvage services rendered by the Department of the Navy and may receive payment of any such claim."
+      hash "42620172d1d6bbaf055924301535444522483fd6b1c2dfcca0db4168da1306bd"
+    }
+    provision "/us/usc/t10/s8703/b" subsection {
+      num "b" "(b)"
+      heading "Salvage Services Defined.—"
+      content "In this section, the term “salvage services” includes services performed in connection with a marine salvage operation that are intended to prevent, abate, or minimize damage to the environment."
+      hash "de93a921463029cf48c6d18c658c378fbfdd24e33889b29e0b24abf2ab80cd6b"
+    }
+    hash "95ba4220300bbe6ff94ce62d2a8a0f40c1c36fbe7848f8a6df88152848ffe99b"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title X, § 1015" -> "/us/pl/104/106/dA/tX/s1015"] ", Feb. 10, 1996, " ["110 Stat. 425" -> "/us/stat/110/425"] ", § 7363; amended " ["Pub. L. 108–136, div. A, title III, § 315(b)" -> "/us/pl/108/136/dA/tIII/s315/b"] ", Nov. 24, 2003, " ["117 Stat. 1431" -> "/us/stat/117/1431"] "; renumbered § 8703, " ["Pub. L. 115–232, div. A, title VIII, § 807(d)(3)" -> "/us/pl/115/232/dA/tVIII/s807/d/3"] ", Aug. 13, 2018, " ["132 Stat. 1836" -> "/us/stat/132/1836"] ".)"
+  note "/us/usc/t10/s8703/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 7363 of this title" -> "/us/usc/t10/s7363"] " as this section."
+    p "2003—" ["Pub. L. 108–136" -> "/us/pl/108/136"] " designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
+    hash "82656cc4933203aa9fe24c6cfde13a088c696f15c481d32e680a5b9665b71e82"
+  }
+  note "/us/usc/t10/s8703/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  definition "/us/usc/t10/s8703/b" {
+    term "salvage services"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s8703"
+    basis enacted
+  }
+  layers {
+    operative "95ba4220300bbe6ff94ce62d2a8a0f40c1c36fbe7848f8a6df88152848ffe99b"
+    enacted "8ec69b4d98d6b4d1583468cf903d57d580ad3ea13438eefbe88c39f2776a5d8a"
+    editorial "78f8588d746c1a340ead51be70b49d4b9598089a99264ffa817b7d72acefed7f"
+  }
+}

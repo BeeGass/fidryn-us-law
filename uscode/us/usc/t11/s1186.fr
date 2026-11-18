@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t11/s1186" {
+  within "/us/usc/t11/ch11/schV"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1186" section {
+    num "1186" "§ 1186."
+    heading "Property of the estate"
+    provision "/us/usc/t11/s1186/a" subsection {
+      num "a" "(a)"
+      heading "Inclusions.—"
+      chapeau "If a plan is confirmed under " ["section 1191(b) of this title" -> "/us/usc/t11/s1191/b"] ", property of the estate includes, in addition to the property specified in " ["section 541 of this title" -> "/us/usc/t11/s541"] "—"
+      provision "/us/usc/t11/s1186/a/1" paragraph {
+        num "1" "(1)"
+        content "all property of the kind specified in that section that the debtor acquires after the date of commencement of the case but before the case is closed, dismissed, or converted to a case under chapter 7, 12, or 13 of this title, whichever occurs first; and"
+        hash "0af782d734dedc72a1bb6f76a8c2644086051de6153d4e458fd1ed768a87de10"
+      }
+      provision "/us/usc/t11/s1186/a/2" paragraph {
+        num "2" "(2)"
+        content "earnings from services performed by the debtor after the date of commencement of the case but before the case is closed, dismissed, or converted to a case under chapter 7, 12, or 13 of this title, whichever occurs first."
+        hash "b5aeb86f99f9c939adf603a6bc6f72ff2abbf50c2d3ed6ffc59107f665f8d081"
+      }
+      hash "9a090d3f4b75b030337c61867f281940dc2bd82b81b10e4eff6ed6faec529f2d"
+    }
+    provision "/us/usc/t11/s1186/b" subsection {
+      num "b" "(b)"
+      heading "Debtor Remaining in Possession.—"
+      content "Except as provided in " ["section 1185 of this title" -> "/us/usc/t11/s1185"] ", a plan confirmed under this subchapter, or an order confirming a plan under this subchapter, the debtor shall remain in possession of all property of the estate."
+      hash "537cbe41c50ae63ff1a94811f2ae1f5495691526b40186a8e923eebd063bca89"
+    }
+    hash "aeb20fbd4f541f7c4bbc0d88875d82361f1cd07134af9f2a7d9bda98a0c93837"
+  }
+  credit "(Added " ["Pub. L. 116–54, § 2(a)" -> "/us/pl/116/54/s2/a"] ", Aug. 23, 2019, " ["133 Stat. 1081" -> "/us/stat/133/1081"] ".)"
+  note "/us/usc/t11/s1186/note/statutoryNotes/pl.116.54/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Aug. 23, 2019, see " ["section 5 of Pub. L. 116–54" -> "/us/pl/116/54/s5"] ", set out as an Effective Date of 2019 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "b4d742545caf3cd94031d25e46b143f5acea4322397439828d1b840847d20a32"
+  }
+  layers {
+    operative "aeb20fbd4f541f7c4bbc0d88875d82361f1cd07134af9f2a7d9bda98a0c93837"
+    enacted "3598dbfec962e78147c3955f648343c30bc2a11e9bff0491470a8b50b40fd628"
+    editorial "c998d23bcb5888db36a1ded7126bd4568ab70c33c2b869da6f1fffef71615b29"
+  }
+}

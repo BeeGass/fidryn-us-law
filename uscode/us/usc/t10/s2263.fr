@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t10/s2263" {
+  within "/us/usc/t10/stA/ptIV/ch134/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2263" section {
+    num "2263" "§ 2263."
+    heading "United States contributions to the North Atlantic Treaty Organization common-funded budgets"
+    provision "/us/usc/t10/s2263/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The total amount contributed by the Secretary of Defense in any fiscal year for the common-funded budgets of NATO may be an amount in excess of the maximum amount that would otherwise be applicable to those contributions in such fiscal year under the fiscal year 1998 baseline limitation."
+      hash "810fc3cf7cb52e07a8ac8e323801dd143efe5efbb126cc878d470a55f9b5dfaa"
+    }
+    provision "/us/usc/t10/s2263/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2263/b/1" paragraph {
+        num "1" "(1)"
+        heading "Common-funded budgets of nato.—"
+        content "The term “common-funded budgets of NATO” means the Military Budget, the Security Investment Program, and the Civil Budget of the North Atlantic Treaty Organization (and any successor or additional account or program of NATO)."
+        hash "2db746520416ca78ab3ded1b3912e0ba2661f3ddee656617d841f974819c23c7"
+      }
+      provision "/us/usc/t10/s2263/b/2" paragraph {
+        num "2" "(2)"
+        heading "Fiscal year 1998 baseline limitation.—"
+        content "The term “fiscal year 1998 baseline limitation” means the maximum annual amount of Department of Defense contributions for common-funded budgets of NATO that is set forth as the annual limitation in section 3(2)(C)(ii) of the resolution of the Senate giving the advice and consent of the Senate to the ratification of the Protocols to the North Atlantic Treaty of 1949 on the Accession of Poland, Hungary, and the Czech Republic (as defined in section 4(7) of that resolution), approved by the Senate on April 30, 1998."
+        hash "c833ba7f3f4a931a5b19d2efc0f504fbf0f69f8f9879f59e937123a174082c02"
+      }
+      hash "efb66fc4b3cdb84eefdb7f94a2c0f5aee6fbbd26f0566a18b3a50df406c3b965"
+    }
+    hash "cc3b6c3817d4d653f1ee643ec46db295f5dfe5b67c9fae10c98fb6ce6a5960b1"
+  }
+  credit "(Added " ["Pub. L. 110–417" -> "/us/pl/110/417"] ", [div. A], title X, § 1004(a)(1), Oct. 14, 2008, " ["122 Stat. 4582" -> "/us/stat/122/4582"] "; amended " ["Pub. L. 115–91, div. A, title X, § 1051(a)(12)" -> "/us/pl/115/91/dA/tX/s1051/a/12"] ", Dec. 12, 2017, " ["131 Stat. 1561" -> "/us/stat/131/1561"] ".)"
+  note "/us/usc/t10/s2263/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The resolution of ratification of the Protocols to the North Atlantic Treaty of 1949 on the Accession of Poland, Hungary, and the Czech Republic approved by the Senate on April 30, 1998, referred to in subsec. (b)(2), was adopted in the 105th Congress and is not classified to the Code. See Cong. Rec., vol. 144, pt. 5, p. 7555, Apr. 30, 1998."
+    hash "bd19c5a906b37c18c12dff06d5f180137de4600bee6a2a01387e52749d1e8014"
+  }
+  note "/us/usc/t10/s2263/note/editorialNotes/pl.115.91/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Subsecs. (b), (c). " ["Pub. L. 115–91" -> "/us/pl/115/91"] " redesignated subsec. (c) as (b) and struck out former subsec. (b) which required annual reports on contributions to the common-funded budgets of NATO."
+    hash "4b206f5617b7f0e1f2b76d62d885f01fbf7b717ddc5d1b5f631801f281cd06b0"
+  }
+  note "/us/usc/t10/s2263/note/statutoryNotes/pl.110.417/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 110–417" -> "/us/pl/110/417"] ", [div. A], title X, § 1004(b), Oct. 14, 2008, " ["122 Stat. 4583" -> "/us/stat/122/4583"] ", provided that:"
+    quoted "/us/pl/110/417" {
+      p "“The amendments made by this section [enacting this section] shall take effect on October 1, 2008, and shall apply to fiscal years that begin on or after that date.”"
+    }
+    hash "eb1ff5b245536f4a793228903c1715e103f5c2721cb41d2e18c5e08bc7889b4d"
+  }
+  definition "/us/usc/t10/s2263/b/1" {
+    term "common-funded budgets of NATO"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2263"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2263/b/2" {
+    term "fiscal year 1998 baseline limitation"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2263"
+    basis enacted
+  }
+  layers {
+    operative "cc3b6c3817d4d653f1ee643ec46db295f5dfe5b67c9fae10c98fb6ce6a5960b1"
+    enacted "6a8fd1cf77a12f2652362b1d100a79a360eb67ca6ef19a9ab7180d107c247acf"
+    editorial "2b783369eac8acf7d54623e844b68f02713bcd7ab51e96f5ea0cf07f5d89454a"
+  }
+}

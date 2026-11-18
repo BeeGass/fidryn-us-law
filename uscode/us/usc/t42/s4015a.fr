@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t42/s4015a" {
+  within "/us/usc/t42/ch50/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s4015a" section {
+    num "4015a" "§ 4015a."
+    heading "Premium surcharge"
+    provision "/us/usc/t42/s4015a/a" subsection {
+      num "a" "(a)"
+      heading "Imposition and collection"
+      content "The Administrator shall impose and collect an annual surcharge, in the amount provided in subsection (b), on all policies for flood insurance coverage under the National Flood Insurance Program that are newly issued or renewed after March 21, 2014. Such surcharge shall be in addition to the surcharge under " ["section 4011(b) of this title" -> "/us/usc/t42/s4011/b"] " and any other assessments and surcharges applied to such coverage."
+      hash "cc8146044f24e5b0472ccd1e5003f149cefcfa52a021a60d34ecf6e0003f7c72"
+    }
+    provision "/us/usc/t42/s4015a/b" subsection {
+      num "b" "(b)"
+      heading "Amount"
+      chapeau "The amount of the surcharge under subsection (a) shall be—"
+      provision "/us/usc/t42/s4015a/b/1" paragraph {
+        num "1" "(1)"
+        content "$25, except as provided in paragraph (2); and"
+        hash "4aefd8eb13139964c738e46bc974416cf9a524030729514140708d5da08deb0e"
+      }
+      provision "/us/usc/t42/s4015a/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "$250, in the case of a policy for any property that is—"
+        provision "/us/usc/t42/s4015a/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "a non-residential property; or"
+          hash "803cb1b46f5c7f2a93076df4949955de23d94f3a644cb2657931fce39c72e038"
+        }
+        provision "/us/usc/t42/s4015a/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "a residential property that is not the primary residence of an individual."
+          hash "b9825e02ad62631a482ffa87c88ee734c649a198cfe6e97bbeb0ee9cafa4697a"
+        }
+        hash "c076edbf856bc48b4a235288ba5c97e30055fa8daeb878864f754b288e01944a"
+      }
+      hash "7366aca692a06da46a54194e351f46eafcbbaf98c70c5698b9e213b546a7a393"
+    }
+    provision "/us/usc/t42/s4015a/c" subsection {
+      num "c" "(c)"
+      heading "Termination"
+      content "Subsections (a) and (b) shall cease to apply on the date on which the chargeable risk premium rate for flood insurance under this chapter for each property covered by flood insurance under this chapter, other than properties for which premiums are calculated under subsection (e) or (f) of " ["section 4014 of this title" -> "/us/usc/t42/s4014"] " or " ["section 4056 of this title" -> "/us/usc/t42/s4056"] " or under section 100230 of the Biggert-Waters Flood Insurance Reform Act of 2012 (" ["42 U.S.C. 4014" -> "/us/usc/t42/s4014"] " note), is not less than the applicable estimated risk premium rate under " ["section 4014(a)(1) of this title" -> "/us/usc/t42/s4014/a/1"] " for such property."
+      hash "e9ddb148ff6cd82c74154ca6e43402633225d28aa03aa22d0075367d70e03bbd"
+    }
+    hash "b0daeb3f7d389db4c4884bc357cac79a9075b1dc1e9ed3e849c28dec7d93a38c"
+  }
+  credit "(" ["Pub. L. 90–448, title XIII, § 1308A" -> "/us/pl/90/448/tXIII/s1308A"] ", as added " ["Pub. L. 113–89, § 8(a)" -> "/us/pl/113/89/s8/a"] ", Mar. 21, 2014, " ["128 Stat. 1023" -> "/us/stat/128/1023"] ".)"
+  note "/us/usc/t42/s4015a/note/editorialNotes/pl.90.448/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (c), was in the original a reference to “this title” meaning title XIII of " ["Pub. L. 90–448" -> "/us/pl/90/448"] ", Aug. 1, 1968, " ["82 Stat. 572" -> "/us/stat/82/572"] ", known as the National Flood Insurance Act of 1968, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 4001 of this title" -> "/us/usc/t42/s4001"] " and Tables."
+    p "Section 100230 of the Biggert-Waters Flood Insurance Reform Act of 2012, referred to in subsec. (c), is " ["section 100230 of Pub. L. 112–141" -> "/us/pl/112/141/s100230"] ", which is set out as a note under " ["section 4014 of this title" -> "/us/usc/t42/s4014"] "."
+    hash "a42795393bf4605f299ccf54e01c9e43c09ceea57abdf10107a1807b5212d80b"
+  }
+  layers {
+    operative "b0daeb3f7d389db4c4884bc357cac79a9075b1dc1e9ed3e849c28dec7d93a38c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1b6b4b7429d1ec52f1b8b58ff1927f0986f5f2c6c661df146b9ae2f904f284bd"
+  }
+}

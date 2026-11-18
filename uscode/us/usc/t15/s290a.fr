@@ -1,0 +1,96 @@
+edition 2
+module "/us/usc/t15/s290a" {
+  within "/us/usc/t15/ch7A"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s290a" section {
+    num "290a" "§ 290a."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter:"
+    provision "/us/usc/t15/s290a/1" paragraph {
+      num "1" "(1)"
+      heading "Standard reference data"
+      chapeau "The term “standard reference data” means data that is—"
+      provision "/us/usc/t15/s290a/1/A" subparagraph {
+        num "A" "(A)"
+        chapeau "either—"
+        provision "/us/usc/t15/s290a/1/A/i" clause {
+          num "i" "(i)"
+          content "quantitative information related to a measurable physical, or chemical, or biological property of a substance or system of substances of known composition and structure;"
+          hash "c0038b6046b0b048554e6b59ca6b30e1a072c243ec4f04e23e0a6430e02651b9"
+        }
+        provision "/us/usc/t15/s290a/1/A/ii" clause {
+          num "ii" "(ii)"
+          content "measurable characteristics of a physical artifact or artifacts;"
+          hash "232aafa4728befed1f75796f4d9afd14f5db739c493d556ed91121a0e7340a9a"
+        }
+        provision "/us/usc/t15/s290a/1/A/iii" clause {
+          num "iii" "(iii)"
+          content "engineering properties or performance characteristics of a system; or"
+          hash "d1a1f400b9bd067cb69ff0351bcfb7e6d33cf4b182bedbd1b7c75933eb5bf3b6"
+        }
+        provision "/us/usc/t15/s290a/1/A/iv" clause {
+          num "iv" "(iv)"
+          chapeau "1 or more digital data objects that serve—"
+          provision "/us/usc/t15/s290a/1/A/iv/I" subclause {
+            num "I" "(I)"
+            content "to calibrate or characterize the performance of a detection or measurement system; or"
+            hash "982509c0b81a840d4701e9156e9187f3ca1ed74c05bfbc8b4542b200e9ee32f8"
+          }
+          provision "/us/usc/t15/s290a/1/A/iv/II" subclause {
+            num "II" "(II)"
+            content "to interpolate or extrapolate, or both, data described in subparagraph (A) through (C);" mark "1" 1 " and"
+            hash "b2bd7d439734b6c3f1ad7eb28bc033625db7d6947c50a0372fe8babd84c68d5c"
+          }
+          hash "2cdfb332258bf69a0884136246d53824887238912847d85d5f1b79ff6e7956fb"
+        }
+        hash "7b94f59c32ba22a9e6eb4e4fcb0502a630467fb08e56a5641f08974decb1b12c"
+      }
+      provision "/us/usc/t15/s290a/1/B" subparagraph {
+        num "B" "(B)"
+        content "that is critically evaluated as to its reliability under " ["section 290b of this title" -> "/us/usc/t15/s290b"] "."
+        hash "73eb16e4dbb0268582dfb551e317cfa0e009d4e219b545bb4313879536f009e2"
+      }
+      hash "8774019c1dc956d709c1d39d58f17e6b6606da069a5e19a3efcaf8589348c945"
+    }
+    provision "/us/usc/t15/s290a/2" paragraph {
+      num "2" "(2)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Commerce."
+      hash "88a42e28d10f1be7177e1cc5df117f51c082d328c9b15b7639f798b3d9965360"
+    }
+    hash "c52a11d2505f565727c23b045af760dd4dfe60db200c5ed64e464cd7e7659884"
+  }
+  credit "(" ["Pub. L. 90–396, § 2" -> "/us/pl/90/396/s2"] ", July 11, 1968, " ["82 Stat. 340" -> "/us/stat/82/340"] "; " ["Pub. L. 114–329, title I, § 108" -> "/us/pl/114/329/tI/s108"] ", Jan. 6, 2017, " ["130 Stat. 2987" -> "/us/stat/130/2987"] ".)"
+  note "/us/usc/t15/s290a/note/editorialNotes/pl.114.329/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—" ["Pub. L. 114–329" -> "/us/pl/114/329"] " amended section generally. Prior to amendment, text read as follows: “For the purposes of this chapter—"
+    p "“(a) The term ‘standard reference data’ means quantitative information, related to a measurable physical or chemical property of a substance or system of substances of known composition and structure, which is critically evaluated as to its reliability under " ["section 290b of this title" -> "/us/usc/t15/s290b"] "."
+    p "“(b) The term ‘Secretary’ means the Secretary of Commerce.”"
+    hash "394082c94a5cd69457456035d38d834a74c217b8e0a73a2b15ae100497613960"
+  }
+  footnote 1 "1" {
+    p "So in original."
+  }
+  definition "/us/usc/t15/s290a/1" {
+    term "standard reference data"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t15/ch7A"
+    basis restated
+  }
+  definition "/us/usc/t15/s290a/2" {
+    term "Secretary"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t15/ch7A"
+    basis restated
+  }
+  layers {
+    operative "c52a11d2505f565727c23b045af760dd4dfe60db200c5ed64e464cd7e7659884"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6d879527c74f414648c1e52c578a2e5cffb364ad27528d943136b1bd5807f95c"
+  }
+}

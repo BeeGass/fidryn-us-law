@@ -1,0 +1,93 @@
+edition 2
+module "/us/usc/t2/s1881" {
+  within "/us/usc/t2/ch28/schV"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1881" section {
+    num "1881" "§ 1881."
+    heading "Definitions"
+    chapeau "In this subchapter—"
+    provision "/us/usc/t2/s1881/1" paragraph {
+      num "1" "(1)"
+      content "the term “Capitol-flown flag” means a flag of the United States flown over the Capitol in honor of the deceased individual for whom the flag is requested;"
+      hash "e78cba64c19de0cfa35837f6408af86134b16c89fa9488dad1aff6e0077289c3"
+    }
+    provision "/us/usc/t2/s1881/2" paragraph {
+      num "2" "(2)"
+      content "the terms “chaplain”, “firefighter”, “law enforcement officer”, “member of a rescue squad or ambulance crew”, and “public agency” have the meanings given such terms in " ["section 10284 of title 34" -> "/us/usc/t34/s10284"] ";"
+      hash "bd555abde679d1d969c1c2edb3100d9de07570fd7566c430dae4fa8272d5a622"
+    }
+    provision "/us/usc/t2/s1881/3" paragraph {
+      num "3" "(3)"
+      chapeau "the term “immediate family member”, with respect to an individual, means—"
+      provision "/us/usc/t2/s1881/3/A" subparagraph {
+        num "A" "(A)"
+        content "the spouse, parent, brother, sister, or child of the individual or a person to whom the individual stands in loco parentis; or"
+        hash "caf36a91d414f47706f44ee71e2b7df4b111758cab87241642f23097e53fd353"
+      }
+      provision "/us/usc/t2/s1881/3/B" subparagraph {
+        num "B" "(B)"
+        content "any other person related to the individual by blood or marriage;"
+        hash "01270cc43a2150d3c443dcdba1dec823df5a49ae238b90b043166309d67fceb8"
+      }
+      hash "ef38b2c1d4d69cf8f4ef713d6cc7c620ed3b9caa76dcd682c7e668004b93b385"
+    }
+    provision "/us/usc/t2/s1881/4" paragraph {
+      num "4" "(4)"
+      content "the term “public safety officer” means an individual serving a public agency in an official capacity, with or without compensation, as a law enforcement officer, as a firefighter, or as a chaplain; and"
+      hash "83bec4328298010479ac966836925b438e43dd5d2dd522cc2bd0e6e75a59f5b6"
+    }
+    provision "/us/usc/t2/s1881/5" paragraph {
+      num "5" "(5)"
+      content "the term “Representative” includes a Delegate or Resident Commissioner to the Congress."
+      hash "bf6fc79b7a498ad31171ccc502248d461fe5c2278e9bd1b39f0894165ee985ef"
+    }
+    hash "d6a3b88ef22723b55b55a96c6044b4d158593129a36d353312be7dc59c8d9b97"
+  }
+  credit "(" ["Pub. L. 114–156, § 2" -> "/us/pl/114/156/s2"] ", May 16, 2016, " ["130 Stat. 391" -> "/us/stat/130/391"] ".)"
+  definition "/us/usc/t2/s1881/1" {
+    term "Capitol-flown flag"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t2/ch28/schV"
+    basis restated
+  }
+  definition "/us/usc/t2/s1881/2" {
+    term "chaplain"
+    term "firefighter"
+    term "law enforcement officer"
+    term "member of a rescue squad or ambulance crew"
+    term "public agency"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t2/ch28/schV"
+    basis restated
+    borrowed_from "/us/usc/t34/s10284"
+  }
+  definition "/us/usc/t2/s1881/3" {
+    term "immediate family member"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t2/ch28/schV"
+    basis restated
+  }
+  definition "/us/usc/t2/s1881/4" {
+    term "public safety officer"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t2/ch28/schV"
+    basis restated
+  }
+  definition "/us/usc/t2/s1881/5" {
+    term "Representative"
+    kind includes
+    words "In this subchapter"
+    region "/us/usc/t2/ch28/schV"
+    basis restated
+  }
+  layers {
+    operative "d6a3b88ef22723b55b55a96c6044b4d158593129a36d353312be7dc59c8d9b97"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d6750e187335979ce7fc9f426fc94a58124029618c0cba5aedb64059c48281d3"
+  }
+}

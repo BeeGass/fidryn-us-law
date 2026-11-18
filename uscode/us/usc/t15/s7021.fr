@@ -1,0 +1,144 @@
+edition 2
+module "/us/usc/t15/s7021" {
+  within "/us/usc/t15/ch96/schII"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7021" section {
+    num "7021" "§ 7021."
+    heading "Transferable records"
+    provision "/us/usc/t15/s7021/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "For purposes of this section:"
+      provision "/us/usc/t15/s7021/a/1" paragraph {
+        num "1" "(1)"
+        heading "Transferable record"
+        chapeau "The term “transferable record” means an electronic record that—"
+        provision "/us/usc/t15/s7021/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "would be a note under Article 3 of the Uniform Commercial Code if the electronic record were in writing;"
+          hash "f2bffa82341fa7ba5719dde2ebdaa84861ed40d8f74c07c71e1f1a5d55dcfd89"
+        }
+        provision "/us/usc/t15/s7021/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "the issuer of the electronic record expressly has agreed is a transferable record; and"
+          hash "fa6135943192f0111e17a046e7e6c1850ce85e6fd07c5cbd514b465cfe6400e4"
+        }
+        provision "/us/usc/t15/s7021/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "relates to a loan secured by real property."
+          hash "e057170e7d93212b0a9758245a2b20144f1145c731f367bacb30f5839f5783b0"
+        }
+        continuation "A transferable record may be executed using an electronic signature."
+        hash "e31541904f071d685483654ac6b97212d9c59965dcca8385444fe228025ad20c"
+      }
+      provision "/us/usc/t15/s7021/a/2" paragraph {
+        num "2" "(2)"
+        heading "Other definitions"
+        content "The terms “electronic record”, “electronic signature”, and “person” have the same meanings provided in " ["section 7006 of this title" -> "/us/usc/t15/s7006"] "."
+        hash "5964f54c9f1ebcda4f672c8bfa72dcebb240ba9166ac711afbc136b66f1a05db"
+      }
+      hash "0ad4a74f0f7bfdfb5fc4cd2d1e1c5dd9bf1c34c856c0c62ad88f47ed0b437f3e"
+    }
+    provision "/us/usc/t15/s7021/b" subsection {
+      num "b" "(b)"
+      heading "Control"
+      content "A person has control of a transferable record if a system employed for evidencing the transfer of interests in the transferable record reliably establishes that person as the person to which the transferable record was issued or transferred."
+      hash "dd7d8ffaab9481c8e584fb29785ad8e7c6b0380dbb8fefdc9b74104edf814c82"
+    }
+    provision "/us/usc/t15/s7021/c" subsection {
+      num "c" "(c)"
+      heading "Conditions"
+      chapeau "A system satisfies subsection (b), and a person is deemed to have control of a transferable record, if the transferable record is created, stored, and assigned in such a manner that—"
+      provision "/us/usc/t15/s7021/c/1" paragraph {
+        num "1" "(1)"
+        content "a single authoritative copy of the transferable record exists which is unique, identifiable, and, except as otherwise provided in paragraphs (4), (5), and (6), unalterable;"
+        hash "7939b46b5e19a1a52683e09ed227211c67f6ed98f48e7e4da998b812f1c3bcd5"
+      }
+      provision "/us/usc/t15/s7021/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "the authoritative copy identifies the person asserting control as—"
+        provision "/us/usc/t15/s7021/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "the person to which the transferable record was issued; or"
+          hash "6ef60a41573f61e6b67f7b3bc4e1339e097d3fe851b131927006268d67f9c644"
+        }
+        provision "/us/usc/t15/s7021/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "if the authoritative copy indicates that the transferable record has been transferred, the person to which the transferable record was most recently transferred;"
+          hash "40fcdf4680e8c2770f44aaec4fe2390e656b61eaa49cc6d593d94f12c6ccd8ee"
+        }
+        hash "c031b58d25df932071c21491ebd6b692eddb4b288f6a2a435129eccc3607d079"
+      }
+      provision "/us/usc/t15/s7021/c/3" paragraph {
+        num "3" "(3)"
+        content "the authoritative copy is communicated to and maintained by the person asserting control or its designated custodian;"
+        hash "228465fdb605940ea131bc48881d8ad42224bb8a077e54ba2b3afb02c41d101b"
+      }
+      provision "/us/usc/t15/s7021/c/4" paragraph {
+        num "4" "(4)"
+        content "copies or revisions that add or change an identified assignee of the authoritative copy can be made only with the consent of the person asserting control;"
+        hash "da5260d52a8a3073d2d5edbd6953983ef8826f366f919bb2eae62658bfb36260"
+      }
+      provision "/us/usc/t15/s7021/c/5" paragraph {
+        num "5" "(5)"
+        content "each copy of the authoritative copy and any copy of a copy is readily identifiable as a copy that is not the authoritative copy; and"
+        hash "d4a434b9e319ddaa53665965779a3f9ef137fa940392b1638691f1be18259f6b"
+      }
+      provision "/us/usc/t15/s7021/c/6" paragraph {
+        num "6" "(6)"
+        content "any revision of the authoritative copy is readily identifiable as authorized or unauthorized."
+        hash "a67963c56434226d8248248f734cd0018ec249b75400bc5419c7fc26022db6ad"
+      }
+      hash "e7c38a1124553df0108ec24b02d92ddae601a82a59a6baebd1da484142457025"
+    }
+    provision "/us/usc/t15/s7021/d" subsection {
+      num "d" "(d)"
+      heading "Status as holder"
+      content "Except as otherwise agreed, a person having control of a transferable record is the holder, as defined in section 1–201(20) of the Uniform Commercial Code, of the transferable record and has the same rights and defenses as a holder of an equivalent record or writing under the Uniform Commercial Code, including, if the applicable statutory requirements under section 3–302(a), 9–308, or revised section 9–330 of the Uniform Commercial Code are satisfied, the rights and defenses of a holder in due course or a purchaser, respectively. Delivery, possession, and endorsement are not required to obtain or exercise any of the rights under this subsection."
+      hash "c0d3c1e0f0d4b1ce2cb4a69815f2290712760cde5997afb5ff87615f0fc71d2b"
+    }
+    provision "/us/usc/t15/s7021/e" subsection {
+      num "e" "(e)"
+      heading "Obligor rights"
+      content "Except as otherwise agreed, an obligor under a transferable record has the same rights and defenses as an equivalent obligor under equivalent records or writings under the Uniform Commercial Code."
+      hash "3e611e2b23f2a027f6ebb02c297cfde4264b0b0bab8185bee5e4c5e96ff79986"
+    }
+    provision "/us/usc/t15/s7021/f" subsection {
+      num "f" "(f)"
+      heading "Proof of control"
+      content "If requested by a person against which enforcement is sought, the person seeking to enforce the transferable record shall provide reasonable proof that the person is in control of the transferable record. Proof may include access to the authoritative copy of the transferable record and related business records sufficient to review the terms of the transferable record and to establish the identity of the person having control of the transferable record."
+      hash "8a8964fffa2be564a8a62a9ce7c36ecc54a6db9f3d9e8a8d872cfdcab8c963ee"
+    }
+    provision "/us/usc/t15/s7021/g" subsection {
+      num "g" "(g)"
+      heading "UCC references"
+      content "For purposes of this subsection, all references to the Uniform Commercial Code are to the Uniform Commercial Code as in effect in the jurisdiction the law of which governs the transferable record."
+      hash "5ef43d11093f9763762cc392231dff370dee46b9cfa79c0a20558fd9334624da"
+    }
+    hash "95feb549abd7e9118fc65e54caef61f9cb079c578954586ab00c53750d756f49"
+  }
+  credit "(" ["Pub. L. 106–229, title II, § 201" -> "/us/pl/106/229/tII/s201"] ", June 30, 2000, " ["114 Stat. 473" -> "/us/stat/114/473"] ".)"
+  note "/us/usc/t15/s7021/note/statutoryNotes/pl.106.229/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 106–229, title II, § 202" -> "/us/pl/106/229/tII/s202"] ", June 30, 2000, " ["114 Stat. 475" -> "/us/stat/114/475"] ", provided that:"
+    quoted "/us/pl/106/229/tII/s202" {
+      p "“This title [enacting this subchapter] shall be effective 90 days after the date of enactment of this Act [June 30, 2000].”"
+    }
+    hash "1e97b8502306485bcf16e48b34e0f30d34cc92b688f099f4a53e53568e90569c"
+  }
+  definition "/us/usc/t15/s7021/a/1" {
+    term "transferable record"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t15/s7021"
+    basis restated
+  }
+  layers {
+    operative "95feb549abd7e9118fc65e54caef61f9cb079c578954586ab00c53750d756f49"
+    enacted "2ca8dbced0e9932606bc9e09b3e43627671de212c926dd69ff6905ccfb39dadd"
+    editorial "7a30745ac5ab092df90ea743d896be861906710461d235d106a7a3693de9c5c4"
+  }
+}

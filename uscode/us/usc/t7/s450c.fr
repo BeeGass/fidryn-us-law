@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s450c" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s450c" section {
+    num "450c" "§ 450c."
+    heading "Transferred"
+    status transferred
+    hash "0517d065e171bcb540a3374514be3ef4ec73ce9db9ecafe713c9832ef76132e8"
+  }
+  note "/us/usc/t7/s450c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 450c was editorially reclassified as " ["section 2204–1 of this title" -> "/us/usc/t7/s2204–1"] "."
+    hash "4c21d08d3395b6c08eeae55df8443243fe8c66a337a7edf696d906b3a5bb243c"
+  }
+  layers {
+    operative "0517d065e171bcb540a3374514be3ef4ec73ce9db9ecafe713c9832ef76132e8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0304638754007bf84ceff672eb4421bda04f28eb9a914c4a20ec499499645f9e"
+  }
+}

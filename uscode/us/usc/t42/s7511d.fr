@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t42/s7511d" {
+  within "/us/usc/t42/ch85/schI/ptD/spt2"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7511d" section {
+    num "7511d" "§ 7511d."
+    heading "Enforcement for Severe and Extreme ozone nonattainment areas for failure to attain"
+    provision "/us/usc/t42/s7511d/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "Each implementation plan revision required under section 7511a(d) and (e) of this title (relating to the attainment plan for Severe and Extreme ozone nonattainment areas) shall provide that, if the area to which such plan revision applies has failed to attain the national primary ambient air quality standard for ozone by the applicable attainment date, each major stationary source of VOCs located in the area shall, except as otherwise provided under subsection (c), pay a fee to the State as a penalty for such failure, computed in accordance with subsection (b), for each calendar year beginning after the attainment date, until the area is redesignated as an attainment area for ozone. Each such plan revision should include procedures for assessment and collection of such fees."
+      hash "b1fed4757335f5411334e15d18f74d511e491b8c05cbb2466c01c3cad994100b"
+    }
+    provision "/us/usc/t42/s7511d/b" subsection {
+      num "b" "(b)"
+      heading "Computation of fee"
+      provision "/us/usc/t42/s7511d/b/1" paragraph {
+        num "1" "(1)"
+        heading "Fee amount"
+        content "The fee shall equal $5,000, adjusted in accordance with paragraph (3), per ton of VOC emitted by the source during the calendar year in excess of 80 percent of the baseline amount, computed under paragraph (2)."
+        hash "ba11bff369efa7e40b6c57a87ab4722ee4cc2438b8f855aba4431fb8d78e943e"
+      }
+      provision "/us/usc/t42/s7511d/b/2" paragraph {
+        num "2" "(2)"
+        heading "Baseline amount"
+        content "For purposes of this section, the baseline amount shall be computed, in accordance with such guidance as the Administrator may provide, as the lower of the amount of actual VOC emissions (“actuals”) or VOC emissions allowed under the permit applicable to the source (or, if no such permit has been issued for the attainment year, the amount of VOC emissions allowed under the applicable implementation plan (“allowables”)) during the attainment year. Notwithstanding the preceding sentence, the Administrator may issue guidance authorizing the baseline amount to be determined in accordance with the lower of average actuals or average allowables, determined over a period of more than one calendar year. Such guidance may provide that such average calculation for a specific source may be used if that source’s emissions are irregular, cyclical, or otherwise vary significantly from year to year."
+        hash "2aa7e17c3a6f733a985b2f9649e585150e4d07c795c6ded18d4cd7df86bdead3"
+      }
+      provision "/us/usc/t42/s7511d/b/3" paragraph {
+        num "3" "(3)"
+        heading "Annual adjustment"
+        content "The fee amount under paragraph (1) shall be adjusted annually, beginning in the year beginning after 1990, in accordance with " ["section 7661a(b)(3)(B)(v) of this title" -> "/us/usc/t42/s7661a/b/3/B/v"] " (relating to inflation adjustment)."
+        hash "e5da713f1ca99425262ba7c5eadc0a4965755bd1453fc71302c5c7b89bb7290f"
+      }
+      hash "8e473eab623890269435e4c9efcc6c0a8a93a01cfffaf511b83858d5135e36b9"
+    }
+    provision "/us/usc/t42/s7511d/c" subsection {
+      num "c" "(c)"
+      heading "Exception"
+      content "Notwithstanding any provision of this section, no source shall be required to pay any fee under subsection (a) with respect to emissions during any year that is treated as an Extension Year under " ["section 7511(a)(5) of this title" -> "/us/usc/t42/s7511/a/5"] "."
+      hash "9f9d6e47785679b254e68ca17d4819334eeea0b559c21eceedf7fdb52d8b4974"
+    }
+    provision "/us/usc/t42/s7511d/d" subsection {
+      num "d" "(d)"
+      heading "Fee collection by Administrator"
+      content "If the Administrator has found that the fee provisions of the implementation plan do not meet the requirements of this section, or if the Administrator makes a finding that the State is not administering and enforcing the fee required under this section, the Administrator shall, in addition to any other action authorized under this subchapter, collect, in accordance with procedures promulgated by the Administrator, the unpaid fees required under subsection (a). If the Administrator makes such a finding under " ["section 7509(a)(4) of this title" -> "/us/usc/t42/s7509/a/4"] ", the Administrator may collect fees for periods before the determination, plus interest computed in accordance with " ["section 6621(a)(2) of title 26" -> "/us/usc/t26/s6621/a/2"] " (relating to computation of interest on underpayment of Federal taxes), to the extent the Administrator finds such fees have not been paid to the State. The provisions of clauses (ii) through (iii) of " ["section 7661a(b)(3)(C) of this title" -> "/us/usc/t42/s7661a/b/3/C"] " (relating to penalties and use of the funds, respectively) shall apply with respect to fees collected under this subsection."
+      hash "73dda6a9e4f08761aa21bc1579ab31d78ed90f404691954df18e751f34a68d70"
+    }
+    provision "/us/usc/t42/s7511d/e" subsection {
+      num "e" "(e)"
+      heading "Exemptions for certain small areas"
+      content "For areas with a total population under 200,000 which fail to attain the standard by the applicable attainment date, no sanction under this section or under any other provision of this chapter shall apply if the area can demonstrate, consistent with guidance issued by the Administrator, that attainment in the area is prevented because of ozone or ozone precursors transported from other areas. The prohibition applies only in cases in which the area has met all requirements and implemented all measures applicable to the area under this chapter."
+      hash "f2fa0b192b8e7b4e850d7af9aa0756d01c1e4a5d6284383f061b5fd5ac9656d9"
+    }
+    hash "6002187a9a73e6fe21e21fc2e768c2e4c9d0ef50ddea0c0718be58f112b23a6c"
+  }
+  credit "(" ["July 14, 1955, ch. 360" -> "/us/act/1955-07-14/ch360"] ", title I, § 185, as added " ["Pub. L. 101–549, title I, § 103" -> "/us/pl/101/549/tI/s103"] ", Nov. 15, 1990, " ["104 Stat. 2450" -> "/us/stat/104/2450"] ".)"
+  layers {
+    operative "6002187a9a73e6fe21e21fc2e768c2e4c9d0ef50ddea0c0718be58f112b23a6c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3a56e5b3ababf734610445009db855da26146f3dad65df3cac75ab6cff69d08b"
+  }
+}

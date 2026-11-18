@@ -1,0 +1,328 @@
+edition 2
+module "/us/usc/t16/s7701" {
+  within "/us/usc/t16/ch96"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7701" section {
+    num "7701" "§ 7701."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t16/s7701/1" paragraph {
+      num "1" "(1)"
+      heading "Commission"
+      content "The term “Commission” means the North Pacific Fisheries Commission established in accordance with the North Pacific Fisheries Convention."
+      hash "86b2af051880d3c0c2f912e1df2271b7a6e2db67fcdf03fac8a5e9f15ffd030e"
+    }
+    provision "/us/usc/t16/s7701/2" paragraph {
+      num "2" "(2)"
+      heading "Commissioner"
+      content "The term “Commissioner” means a United States Commissioner appointed under " ["section 7702(a) of this title" -> "/us/usc/t16/s7702/a"] "."
+      hash "b354b1eb8ea66a8c3dd38e36724b578316b8690157401287b574ba35d11e6a53"
+    }
+    provision "/us/usc/t16/s7701/3" paragraph {
+      num "3" "(3)"
+      heading "Convention Area"
+      content "The term “Convention Area” means the area to which the Convention on the Conservation and Management of High Seas Fisheries Resources in the North Pacific Ocean applies under Article 4 of such Convention."
+      hash "019b87bacd5b8db1cd39be19e652e6be663d7583f2cc9bb31a1a3be403b02081"
+    }
+    provision "/us/usc/t16/s7701/4" paragraph {
+      num "4" "(4)"
+      heading "Council"
+      content "The term “Council” means the North Pacific Fishery Management Council, the Pacific Fishery Management Council, or the Western Pacific Fishery Management Council established under " ["section 1852 of this title" -> "/us/usc/t16/s1852"] ", as the context requires."
+      hash "c81cdc3d50a7398b2fd8f395e2a8e6f6baeea4fcf2d69b7261573b232a77cf82"
+    }
+    provision "/us/usc/t16/s7701/5" paragraph {
+      num "5" "(5)"
+      heading "Exclusive economic zone"
+      chapeau "The term “exclusive economic zone” means—"
+      provision "/us/usc/t16/s7701/5/A" subparagraph {
+        num "A" "(A)"
+        content "with respect to the United States, the zone established by Presidential Proclamation Numbered 5030 of March 10, 1983 (" ["16 U.S.C. 1453" -> "/us/usc/t16/s1453"] " note); and"
+        hash "308e238e4899c14db6e6909461290f881ce65e38b58c62d5571e652e63419263"
+      }
+      provision "/us/usc/t16/s7701/5/B" subparagraph {
+        num "B" "(B)"
+        content "with respect to a foreign country, a designated zone similar to the zone referred to in subparagraph (A) for that country, consistent with international law."
+        hash "8e82bf937cdea62a64d9e1c60b4fe5be45fdd7053d88c913797314ac88b540f5"
+      }
+      hash "78dc9be73235003b90a714c69cf622c1385f82a9e4f234c048d48cebbf6a7222"
+    }
+    provision "/us/usc/t16/s7701/6" paragraph {
+      num "6" "(6)"
+      heading "Fisheries resources"
+      provision "/us/usc/t16/s7701/6/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        content "Except as provided in subparagraph (B), the term “fisheries resources” means all fish, mollusks, crustaceans, and other marine species caught by a fishing vessel within the Convention Area, as well as any products thereof."
+        hash "12c19b2f6767f8ccecec84ff49e7c068e1a18d09ce5da25f67193306f277f5a0"
+      }
+      provision "/us/usc/t16/s7701/6/B" subparagraph {
+        num "B" "(B)"
+        heading "Exclusions"
+        chapeau "The term “fisheries resources” does not include—"
+        provision "/us/usc/t16/s7701/6/B/i" clause {
+          num "i" "(i)"
+          content "sedentary species insofar as they are subject to the sovereign rights of coastal nations consistent with Article 77, paragraph 4 of the 1982 Convention and indicator species of vulnerable marine ecosystems as listed in, or adopted pursuant to, Article 13, paragraph 5 of the North Pacific Fisheries Convention;"
+          hash "29e101642bb9d298808e3fbcb80087723b08c49c0f219896979b8768682b0fd2"
+        }
+        provision "/us/usc/t16/s7701/6/B/ii" clause {
+          num "ii" "(ii)"
+          content "catadromous species;"
+          hash "44201e49ce96c91907ba20e806982c070c5a86d8b8c903ca88248fe62f1349c3"
+        }
+        provision "/us/usc/t16/s7701/6/B/iii" clause {
+          num "iii" "(iii)"
+          content "marine mammals, marine reptiles, or seabirds; or"
+          hash "88b9a3c838444ec154fbc867953f279dc824a2208018b851a9f2d93b4ba812de"
+        }
+        provision "/us/usc/t16/s7701/6/B/iv" clause {
+          num "iv" "(iv)"
+          content "other marine species already covered by preexisting international fisheries management instruments within the area of competence of such instruments."
+          hash "d9d90a79af81977b4b7f610b58544b5e3adf87224add754acdbefe9e9a65b25a"
+        }
+        hash "4b740f84d7d3d21552a26d4785ba13beb59c63d4820a5c0a9e8997908794a832"
+      }
+      hash "bae22933ca12b857adba7da04db840c406ad97206fdef99abfd741ea24ebc047"
+    }
+    provision "/us/usc/t16/s7701/7" paragraph {
+      num "7" "(7)"
+      heading "Fishing activities"
+      provision "/us/usc/t16/s7701/7/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        chapeau "The term “fishing activities” means—"
+        provision "/us/usc/t16/s7701/7/A/i" clause {
+          num "i" "(i)"
+          content "the actual or attempted searching for, catching, taking, or harvesting of fisheries resources;"
+          hash "6b7ea62884647a4cfc761e57fbd24f46849a04b94e290f7c593ace5c77dce48a"
+        }
+        provision "/us/usc/t16/s7701/7/A/ii" clause {
+          num "ii" "(ii)"
+          content "engaging in any activity that can reasonably be expected to result in the locating, catching, taking, or harvesting of fisheries resources for any purpose;"
+          hash "8c0e203cc64cb811260f0d556b2614566c26def5c8746cc4fc9635f8761aaa9f"
+        }
+        provision "/us/usc/t16/s7701/7/A/iii" clause {
+          num "iii" "(iii)"
+          content "the processing of fisheries resources at sea;"
+          hash "5511691339678b2bbcc601275c71b428bcd0c1df1723608f77d64d3bf62b20fd"
+        }
+        provision "/us/usc/t16/s7701/7/A/iv" clause {
+          num "iv" "(iv)"
+          content "the transshipment of fisheries resources at sea or in port; or"
+          hash "7bc923182bc7257e07c956feeb91f8dc82207a4773c621bfca90bf5c3606c1b6"
+        }
+        provision "/us/usc/t16/s7701/7/A/v" clause {
+          num "v" "(v)"
+          content "any operation at sea in direct support of, or in preparation for, any activity described in clauses (i) through (iv), including transshipment."
+          hash "e0bea29a6d37c6460e55de0ae3b44c69d5c87c5122642974f699fb224a228cc4"
+        }
+        hash "c49eb7f58648763f4c203e55c3de12ea1906a10fabcf1418c473b9c6c40b46c4"
+      }
+      provision "/us/usc/t16/s7701/7/B" subparagraph {
+        num "B" "(B)"
+        heading "Exclusions"
+        content "The term “fishing activities” does not include any operation related to an emergency involving the health or safety of a crew member or the safety of a fishing vessel."
+        hash "a86218e04ad76849d6c3307b77c0c9d4e06e0f7a2606fb64341a08e4d5179de4"
+      }
+      hash "8917e448e5e5592288c66dce013674eb2c3b9a9c36c203c0d9484e85d6f40022"
+    }
+    provision "/us/usc/t16/s7701/8" paragraph {
+      num "8" "(8)"
+      heading "Fishing vessel"
+      content "The term “fishing vessel” means any vessel used or intended for use for the purpose of engaging in fishing activities, including a processing vessel, a support ship, a carrier vessel, or any other vessel directly engaged in such fishing activities."
+      hash "492f4ba845b78837f3d011eae4dc352ab0eeaffb8e800bf137d445d3fe3a2d4d"
+    }
+    provision "/us/usc/t16/s7701/9" paragraph {
+      num "9" "(9)"
+      heading "High seas"
+      content "The term “high seas” does not include an area that is within the exclusive economic zone of the United States or of any other country."
+      hash "cc6e1e6a5f7f03887e6f7e1b4676fba619430b1f0ddca94d6c2bb25e0f065754"
+    }
+    provision "/us/usc/t16/s7701/10" paragraph {
+      num "10" "(10)"
+      heading "North Pacific Fisheries Convention"
+      content "The term “North Pacific Fisheries Convention” means the Convention on the Conservation and Management of the High Seas Fisheries Resources in the North Pacific Ocean (including any annexes, amendments, or protocols that are in force, or have come into force) for the United States, which was adopted at Tokyo on February 24, 2012."
+      hash "5e31e023e0d5706e3c1e5b14a7f466fb87307624319a5e335c36ca5d79d877a6"
+    }
+    provision "/us/usc/t16/s7701/11" paragraph {
+      num "11" "(11)"
+      heading "Person"
+      chapeau "The term “person” means—"
+      provision "/us/usc/t16/s7701/11/A" subparagraph {
+        num "A" "(A)"
+        content "any individual, whether or not a citizen or national of the United States;"
+        hash "1cab45c97424cae64b4d8fb461db8138376b509ad6d8ba4d15e4e9cc05667083"
+      }
+      provision "/us/usc/t16/s7701/11/B" subparagraph {
+        num "B" "(B)"
+        content "any corporation, partnership, association, or other entity, whether or not organized or existing under the laws of any State; or"
+        hash "c4204a46df9f262c50d9617ad42b23b03621174fa48dcb75f423ef480f463ea9"
+      }
+      provision "/us/usc/t16/s7701/11/C" subparagraph {
+        num "C" "(C)"
+        content "any Federal, State, local, tribal, or foreign government or any entity of such government."
+        hash "0e63774b305f73b6e75da9728b140374e15affe48e4c09ec63f1d84bfa28b0a4"
+      }
+      hash "1266e218a70824a68c78af6999cbb6c4010502057a6af0f90a4363aae2911e02"
+    }
+    provision "/us/usc/t16/s7701/12" paragraph {
+      num "12" "(12)"
+      heading "Secretary"
+      content "Except as otherwise specifically provided, the term “Secretary” means the Secretary of Commerce."
+      hash "9ac37a5c33266eafe7d7fe0cf153cab063fd971be9aa1ea100da189b82d99ac1"
+    }
+    provision "/us/usc/t16/s7701/13" paragraph {
+      num "13" "(13)"
+      heading "State"
+      content "The term “State” means each of the several States of the United States, the District of Columbia, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, and any other commonwealth, territory, or possession of the United States."
+      hash "0a160e62793127811f777d26f04e89168df02c4b846778a09fc9baeedb2c3d19"
+    }
+    provision "/us/usc/t16/s7701/14" paragraph {
+      num "14" "(14)"
+      heading "Straddling stock"
+      content "The term “straddling stock” means a stock of fisheries resources that migrates between, or occurs in, the economic exclusion zone of one or more parties to the Convention and the Convention Area."
+      hash "5028dbb79791d4a37992f6db551aee396a7c7bd666f36c5e7f79075e7c723856"
+    }
+    provision "/us/usc/t16/s7701/15" paragraph {
+      num "15" "(15)"
+      heading "Transshipment"
+      content "The term “transshipment” means the unloading of any fisheries resources taken in the Convention Area from one fishing vessel to another fishing vessel either at sea or in port."
+      hash "c9a32229229fa3432e062ab8aa2ab41e5b550457b8403f5d7d555d246478aa08"
+    }
+    provision "/us/usc/t16/s7701/16" paragraph {
+      num "16" "(16)"
+      heading "1982 convention"
+      content "The term “1982 Convention” means the United Nations Convention on the Law of the Sea of 10 December 1982."
+      hash "915313fa860193ab3fb06fdd79d15ecfea537309efe9efff9fa35ff7a30fbfb1"
+    }
+    hash "d7b244c6d09b78a9f86c7a3bd21aedaad550ed305df12d323d74c5689dd8fd02"
+  }
+  credit "(" ["Pub. L. 114–327, title I, § 101" -> "/us/pl/114/327/tI/s101"] ", Dec. 16, 2016, " ["130 Stat. 1974" -> "/us/stat/130/1974"] ".)"
+  note "/us/usc/t16/s7701/note/statutoryNotes/pl.114.327/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 114–327, § 1" -> "/us/pl/114/327/s1"] ", Dec. 16, 2016, " ["130 Stat. 1974" -> "/us/stat/130/1974"] ", provided that:"
+    quoted "/us/pl/114/327/s1" {
+      p "“This Act [enacting this chapter, chapter 97, and " ["section 6909a of this title" -> "/us/usc/t16/s6909a"] ", amending sections 1826g, 1826h, 1826j, 1826k, 5003, 5004, 5601 to 5604, 5606, 5607, 5609, 5610, 6902, and 6910 of this title, " ["section 1541 of Title 15" -> "/us/usc/t15/s1541"] ", Commerce and Trade, and " ["section 3103 of Title 33" -> "/us/usc/t33/s3103"] ", Navigation and Navigable Waters, repealing " ["section 5612 of this title" -> "/us/usc/t16/s5612"] ", enacting provisions set out as a note under " ["section 5601 of this title" -> "/us/usc/t16/s5601"] ", and amending provisions set out as a note under " ["section 1823 of this title" -> "/us/usc/t16/s1823"] "] may be cited as the ‘Ensuring Access to Pacific Fisheries Act’.”"
+    }
+    hash "cf7e25ecfce309fdad2bf3c7a98e4300663cfb3dc0eeadffc8c4b3be1f15436f"
+  }
+  definition "/us/usc/t16/s7701/1" {
+    term "Commission"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/2" {
+    term "Commissioner"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/3" {
+    term "Convention Area"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/4" {
+    term "Council"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/5" {
+    term "exclusive economic zone"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/6/B" {
+    term "fisheries resources"
+    kind does_not_include
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/7/A" {
+    term "fishing activities"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/7/B" {
+    term "fishing activities"
+    kind does_not_include
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/8" {
+    term "fishing vessel"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/9" {
+    term "high seas"
+    kind does_not_include
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/10" {
+    term "North Pacific Fisheries Convention"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/11" {
+    term "person"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/13" {
+    term "State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/14" {
+    term "straddling stock"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/15" {
+    term "transshipment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  definition "/us/usc/t16/s7701/16" {
+    term "1982 Convention"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch96"
+    basis restated
+  }
+  layers {
+    operative "d7b244c6d09b78a9f86c7a3bd21aedaad550ed305df12d323d74c5689dd8fd02"
+    enacted "f0bf95d52e4c655812dbb0050019ce8fa7492547f5be7e2c72679f5da89d939f"
+    editorial "603d1da70322edb9a4afdd024d5c2e79f2f7c3cdc5bc2fa5c8613ea84b163d47"
+  }
+}

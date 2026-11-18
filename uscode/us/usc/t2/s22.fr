@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/s22" {
+  within "/us/usc/t2/ch2"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s22" section {
+    num "22" "§ 22."
+    heading "Oath of President of Senate"
+    content "When a President of the Senate has not taken the oath of office, it shall be administered to him by any Member of the Senate."
+    hash "0dff81cc6de9c1f90980df838829aec466b6b02a90617b7ee3524c29c426ff4e"
+  }
+  credit "(R.S. § 29.)"
+  note "/us/usc/t2/s22/note/editorialNotes/act.1789-06-01.ch1/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 29 derived from " ["act June 1, 1789, ch. 1, § 2" -> "/us/act/1789-06-01/ch1/s2"] ", " ["1 Stat. 23" -> "/us/stat/1/23"] "."
+    hash "8f6be9d6eaf2c5706ef1187b069ae901e9bb3910dd641d716dbdc291142c8670"
+  }
+  layers {
+    operative "0dff81cc6de9c1f90980df838829aec466b6b02a90617b7ee3524c29c426ff4e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a67b0e3e03756689497a62c8bdd657d6b525d63c4cf336a4780e00022d2fcca6"
+  }
+}

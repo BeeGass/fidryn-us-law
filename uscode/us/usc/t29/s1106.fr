@@ -1,0 +1,85 @@
+edition 2
+module "/us/usc/t29/s1106" {
+  within "/us/usc/t29/ch18/schI/stB/pt4"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s1106" section {
+    num "1106" "§ 1106."
+    heading "Prohibited transactions"
+    provision "/us/usc/t29/s1106/a" subsection {
+      num "a" "(a)"
+      heading "Transactions between plan and party in interest"
+      chapeau "Except as provided in " ["section 1108 of this title" -> "/us/usc/t29/s1108"] ":"
+      provision "/us/usc/t29/s1106/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "A fiduciary with respect to a plan shall not cause the plan to engage in a transaction, if he knows or should know that such transaction constitutes a direct or indirect—"
+        provision "/us/usc/t29/s1106/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "sale or exchange, or leasing, of any property between the plan and a party in interest;"
+          hash "50b5b6db818e297ba8b9d016767abbc79386a0154a5947fcab70be1402079600"
+        }
+        provision "/us/usc/t29/s1106/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "lending of money or other extension of credit between the plan and a party in interest;"
+          hash "ef5d79a75202320cb33767c77ac2a68fbc0d47a9b84aa71d8ec99cb5b4454f80"
+        }
+        provision "/us/usc/t29/s1106/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "furnishing of goods, services, or facilities between the plan and a party in interest;"
+          hash "c0a0fdcdc3fb4ce614093d1147ffda75243d2d2df4b55beb6b14bf3d92543970"
+        }
+        provision "/us/usc/t29/s1106/a/1/D" subparagraph {
+          num "D" "(D)"
+          content "transfer to, or use by or for the benefit of a party in interest, of any assets of the plan; or"
+          hash "b4ef1df41c44045a38406fe65548d66940886987178c051c6d284e1ae213f785"
+        }
+        provision "/us/usc/t29/s1106/a/1/E" subparagraph {
+          num "E" "(E)"
+          content "acquisition, on behalf of the plan, of any employer security or employer real property in violation of " ["section 1107(a) of this title" -> "/us/usc/t29/s1107/a"] "."
+          hash "2c82ac35704cda389832171c1c938279953cc453b18611822da1d3a7274a4446"
+        }
+        hash "01d4653a79472df4641b66e408b8f71ab7051bdc038d90aeff13328031d15076"
+      }
+      provision "/us/usc/t29/s1106/a/2" paragraph {
+        num "2" "(2)"
+        content "No fiduciary who has authority or discretion to control or manage the assets of a plan shall permit the plan to hold any employer security or employer real property if he knows or should know that holding such security or real property violates " ["section 1107(a) of this title" -> "/us/usc/t29/s1107/a"] "."
+        hash "b84c387e8d8d933453c4d305038fd8f5263afa92f78385d4790ad169c0dac153"
+      }
+      hash "51ecd2fd4386ab4dbfe13687db1063263c9fb610550c8f06f69f0222fb48f9dc"
+    }
+    provision "/us/usc/t29/s1106/b" subsection {
+      num "b" "(b)"
+      heading "Transactions between plan and fiduciary"
+      chapeau "A fiduciary with respect to a plan shall not—"
+      provision "/us/usc/t29/s1106/b/1" paragraph {
+        num "1" "(1)"
+        content "deal with the assets of the plan in his own interest or for his own account,"
+        hash "da5d1656171d4ab5e7d272af4694da4ad27669404f6c1c2af3d7ec41e3be3137"
+      }
+      provision "/us/usc/t29/s1106/b/2" paragraph {
+        num "2" "(2)"
+        content "in his individual or in any other capacity act in any transaction involving the plan on behalf of a party (or represent a party) whose interests are adverse to the interests of the plan or the interests of its participants or beneficiaries, or"
+        hash "8fd905bce1f496555ffae063c2035e2d357c92e54f996cda4eb7b0575e71df4f"
+      }
+      provision "/us/usc/t29/s1106/b/3" paragraph {
+        num "3" "(3)"
+        content "receive any consideration for his own personal account from any party dealing with such plan in connection with a transaction involving the assets of the plan."
+        hash "b68fd6e4532944e47ca31e28ac339647adb11383b30f65649d90f412c56284d1"
+      }
+      hash "a5a18b05e3009505efce65d1fc85459ee76515679e938e533c40346b51cef9d5"
+    }
+    provision "/us/usc/t29/s1106/c" subsection {
+      num "c" "(c)"
+      heading "Transfer of real or personal property to plan by party in interest"
+      content "A transfer of real or personal property by a party in interest to a plan shall be treated as a sale or exchange if the property is subject to a mortgage or similar lien which the plan assumes or if it is subject to a mortgage or similar lien which a party-in-interest placed on the property within the 10-year period ending on the date of the transfer."
+      hash "4e7cdf28c3bf3f3a429169c4d44df74dd5d1b461d9b542ffc827d6e4893bd70f"
+    }
+    hash "c278ed5608afed6d7b4d5d8a817aa5b7cee24d0a73dcb1d7d6ad61962d51f59b"
+  }
+  credit "(" ["Pub. L. 93–406, title I, § 406" -> "/us/pl/93/406/tI/s406"] ", Sept. 2, 1974, " ["88 Stat. 879" -> "/us/stat/88/879"] ".)"
+  layers {
+    operative "c278ed5608afed6d7b4d5d8a817aa5b7cee24d0a73dcb1d7d6ad61962d51f59b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4a6c61f84fbe4cf984d340e1d63ea5e9dd809b01ba051b1be0c285446599b43d"
+  }
+}

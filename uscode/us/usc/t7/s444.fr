@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s444" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s444" section {
+    num "444" "§ 444."
+    heading "Transferred"
+    status transferred
+    hash "969954ed7fdbacdd52145e3fb002ee039fe3e0974b88ca2bc2b830a2a2c08027"
+  }
+  note "/us/usc/t7/s444/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 444 was editorially reclassified as " ["section 667f–2 of Title 16" -> "/us/usc/t16/s667f–2"] ", Conservation."
+    hash "9046a758f1afc4edcfb7c85978a026debe0d755a6c7c8ffb1fe24776f0ef9c91"
+  }
+  layers {
+    operative "969954ed7fdbacdd52145e3fb002ee039fe3e0974b88ca2bc2b830a2a2c08027"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "63acfd8da5bebc073c640cff324521a9c912023a397fb2072362a35466371b29"
+  }
+}

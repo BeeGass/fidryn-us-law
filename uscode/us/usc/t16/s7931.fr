@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t16/s7931" {
+  within "/us/usc/t16/ch98/schIII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7931" section {
+    num "7931" "§ 7931."
+    heading "Respect for treaties and rights"
+    chapeau "Nothing in this title" mark "1" 1 " or the amendments made by this title—" mark "1" 1
+    provision "/us/usc/t16/s7931/1" paragraph {
+      num "1" "(1)"
+      content "affects or modifies any treaty or other right of any federally recognized Indian Tribe; or"
+      hash "eb3b19c51c167feada9c5dc8df4b3dc583698be48f57985940957056359ea945"
+    }
+    provision "/us/usc/t16/s7931/2" paragraph {
+      num "2" "(2)"
+      content "modifies any provision of Federal law relating to migratory birds or to endangered or threatened species."
+      hash "64f0f1e0758b3a037cc80cde593b24d6a08143deef9fb2042f8a925a762640ca"
+    }
+    hash "78482fbc213a7c1142fd01afaa243cf85dfa82d187144cff647566135367174c"
+  }
+  credit "(" ["Pub. L. 116–9, title IV, § 4401" -> "/us/pl/116/9/tIV/s4401"] ", Mar. 12, 2019, " ["133 Stat. 766" -> "/us/stat/133/766"] ".)"
+  note "/us/usc/t16/s7931/note/editorialNotes/pl.116.9/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This title, referred to in text, means title IV of " ["Pub. L. 116–9" -> "/us/pl/116/9"] ", Mar. 12, 2019, " ["133 Stat. 756" -> "/us/stat/133/756"] ", which enacted this chapter and amended " ["section 704 of this title" -> "/us/usc/t16/s704"] ", " ["section 504 of Title 5" -> "/us/usc/t5/s504"] ", Government Organization and Employees, " ["section 2412 of Title 28" -> "/us/usc/t28/s2412"] ", Judiciary and Judicial Procedure, and " ["section 1304 of Title 31" -> "/us/usc/t31/s1304"] ", Money and Finance. For complete classification of title IV to the Code, see Tables."
+    hash "d479d9633bff6d585817154b926a0f204e47d6d7ca88dec1e263267bf3647bc0"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  layers {
+    operative "78482fbc213a7c1142fd01afaa243cf85dfa82d187144cff647566135367174c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e3409e9402df4ffd334d8df4d02eb7c0c1d15704965aa1239f40df534ec2c672"
+  }
+}

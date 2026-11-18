@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s461" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s461" section {
+    num "461" "§ 461."
+    heading "Transferred"
+    status transferred
+    hash "5446b26d30c1f2972400513e303837029cbdd47551c1e127fe472507d220e1fb"
+  }
+  note "/us/usc/t25/s461/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 461 was editorially reclassified as " ["section 5101 of this title" -> "/us/usc/t25/s5101"] "."
+    hash "1f984e068e5bef42720ebc1db31ff4aadc522234e0a7ea0c03ef5b40e57fdbf9"
+  }
+  layers {
+    operative "5446b26d30c1f2972400513e303837029cbdd47551c1e127fe472507d220e1fb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9edbe4f11a00e12432c422c14a068080ff26760ba3e0eda12e5a2c4cf99bb63d"
+  }
+}

@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t10/s1608" {
+  within "/us/usc/t10/stA/ptII/ch83/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1608" section {
+    num "1608" "§ 1608."
+    heading "Time-limited appointments"
+    provision "/us/usc/t10/s1608/a" subsection {
+      num "a" "(a)"
+      heading "Authority for Time-Limited Appointments.—"
+      content "The Secretary of Defense may by regulation authorize appointing officials to make time-limited appointments to defense intelligence positions specified in the regulations."
+      hash "d5b6be7a7f7d2942066b36d9556f8e93206933476eaf1d9172c3a6d37fbbece0"
+    }
+    provision "/us/usc/t10/s1608/b" subsection {
+      num "b" "(b)"
+      heading "Review of Use of Authority.—"
+      content "The Secretary of Defense shall review each time-limited appointment in a defense intelligence position at the end of the first year of the period of the appointment and determine whether the appointment should be continued for the remainder of the period. The continuation of a time-limited appointment after the first year shall be subject to the approval of the Secretary."
+      hash "3584a5a47b884893b4e9a5b14b9738cddc57adb59b39d025618159ef0145d92e"
+    }
+    provision "/us/usc/t10/s1608/c" subsection {
+      num "c" "(c)"
+      heading "Condition on Permanent Appointment to Defense Intelligence Senior Executive Service.—"
+      content "An employee serving in a defense intelligence position pursuant to a time-limited appointment is not eligible for a permanent appointment to a Defense Intelligence Senior Executive Service position (including a position in which the employee is serving) unless the employee is selected for the permanent appointment on a competitive basis."
+      hash "5f140cc7af8a5199ca99abc4213dd1290fc49d5661f703bea509e822a846efcd"
+    }
+    provision "/us/usc/t10/s1608/d" subsection {
+      num "d" "(d)"
+      heading "Time-Limited Appointment Defined.—"
+      content "In this section, the term “time-limited appointment” means an appointment (subject to the condition in subsection (b)) for a period not to exceed two years."
+      hash "0f6d9b21c30678c093e238b6bc486a6d67984d7b641ce813d70a110503232481"
+    }
+    hash "df9d8b789d2f5f927c6b02db3457555adea5d811bbaffd539c083a6b1080edda"
+  }
+  credit "(Added " ["Pub. L. 104–201, div. A, title XVI, § 1632(b)" -> "/us/pl/104/201/dA/tXVI/s1632/b"] ", Sept. 23, 1996, " ["110 Stat. 2748" -> "/us/stat/110/2748"] ".)"
+  note "/us/usc/t10/s1608/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1608 was renumbered " ["section 1623 of this title" -> "/us/usc/t10/s1623"] "."
+    hash "b637d7441ab3b6a4000e74e123df96c6722d8d36b757b1046ef0553faac71472"
+  }
+  note "/us/usc/t10/s1608/note/statutoryNotes/pl.104.201/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1996, see " ["section 1635 of Pub. L. 104–201" -> "/us/pl/104/201/s1635"] ", set out as an Effective Date of 1996 Amendment note under " ["section 1593 of this title" -> "/us/usc/t10/s1593"] "."
+    hash "9fd5c4af7fab953daef0c91a9db99f13b340be5dd145b9633e36659a948bd676"
+  }
+  definition "/us/usc/t10/s1608/d" {
+    term "time-limited appointment"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1608"
+    basis enacted
+  }
+  layers {
+    operative "df9d8b789d2f5f927c6b02db3457555adea5d811bbaffd539c083a6b1080edda"
+    enacted "372670fbf5da4b164162f957dd705857f403a27af46265bca360ac9977107ef8"
+    editorial "02e33f74a3adaf1dc02aee433b59b2116812d0a92f009daed18a9b7b2d007b4c"
+  }
+}

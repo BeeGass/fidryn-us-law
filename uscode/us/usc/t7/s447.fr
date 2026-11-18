@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s447" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s447" section {
+    num "447" "§ 447."
+    heading "Transferred"
+    status transferred
+    hash "d55a7df2260b09231920bd6ed364404b829f3b8e1b9d649a900c46b0e710fe1d"
+  }
+  note "/us/usc/t7/s447/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 447 was editorially reclassified as " ["section 667g of Title 16" -> "/us/usc/t16/s667g"] ", Conservation."
+    hash "118020b48dbe519a810c744d12827e972d268010bfdee8ea9d80eb85344c46ab"
+  }
+  layers {
+    operative "d55a7df2260b09231920bd6ed364404b829f3b8e1b9d649a900c46b0e710fe1d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6b8b9eb19ff361f4d0478f02da30aacb7eb74bccdd240f5f2f761e721af015a8"
+  }
+}

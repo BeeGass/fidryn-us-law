@@ -1,0 +1,97 @@
+edition 2
+module "/us/usc/t10/s923" {
+  within "/us/usc/t10/stA/ptII/ch47/schX"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s923" section {
+    num "923" "§ 923."
+    heading "Art. 123. Offenses concerning Government computers"
+    provision "/us/usc/t10/s923/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "Any person subject to this chapter who—"
+      provision "/us/usc/t10/s923/a/1" paragraph {
+        num "1" "(1)"
+        content "knowingly accesses a Government computer, with an unauthorized purpose, and by doing so obtains classified information, with reason to believe such information could be used to the injury of the United States, or to the advantage of any foreign nation, and intentionally communicates, delivers, transmits, or causes to be communicated, delivered, or transmitted such information to any person not entitled to receive it;"
+        hash "9774b514ad2ecac81a6614d0b91e7111c0f8232a49b693c56661c4a942f49a97"
+      }
+      provision "/us/usc/t10/s923/a/2" paragraph {
+        num "2" "(2)"
+        content "intentionally accesses a Government computer, with an unauthorized purpose, and thereby obtains classified or other protected information from any Government computer; or"
+        hash "c588e2795809648f431847c115166c096c6e6d26c78684c3b87856517bfc6913"
+      }
+      provision "/us/usc/t10/s923/a/3" paragraph {
+        num "3" "(3)"
+        content "knowingly causes the transmission of a program, information, code, or command, and as a result of such conduct, intentionally causes damage without authorization to a Government computer;"
+        hash "eb74d77edf7c2af74297e1a2af594d88237133b3ce023b7bd2455f8dfae738b2"
+      }
+      continuation "shall be punished as a court-martial may direct."
+      hash "84f0859d5892ed0a97ed8a91bb37c052307d57dc2c9aea7106b398a263d2a53b"
+    }
+    provision "/us/usc/t10/s923/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s923/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “computer” has the meaning given that term in " ["section 1030 of title 18" -> "/us/usc/t18/s1030"] "."
+        hash "964b49695ae111d59fbabdfe8c0c25ef4f57260a1476c86a8907eed076b552f9"
+      }
+      provision "/us/usc/t10/s923/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “Government computer” means a computer owned or operated by or on behalf of the United States Government."
+        hash "317e1465ef99ecc4f39d0440ed5a5ea03ecfc61493bc6d869b4ef2d1c1306764"
+      }
+      provision "/us/usc/t10/s923/b/3" paragraph {
+        num "3" "(3)"
+        content "The term “damage” has the meaning given that term in " ["section 1030 of title 18" -> "/us/usc/t18/s1030"] "."
+        hash "3356646dfcaf92ea1e7b168ff0e983e1ad2ed6d6fdadfd689230036b7b433394"
+      }
+      hash "0c6237c2a7b28049f7b4554f6ac571c5cb54d43cd1f831a2bab960de735efa8d"
+    }
+    hash "9db2f9ad03bd9b0a8c3e364d65f7299e7e392e253589efa32347c787ae88228c"
+  }
+  credit "(Added " ["Pub. L. 114–328, div. E, title LX, § 5436" -> "/us/pl/114/328/dE/tLX/s5436"] ", Dec. 23, 2016, " ["130 Stat. 2952" -> "/us/stat/130/2952"] ".)"
+  note "/us/usc/t10/s923/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 923 was renumbered " ["section 905 of this title" -> "/us/usc/t10/s905"] "."
+    hash "5fcf7762ba121109c6a6009f6637010644e397efc9d763695cc67f19fac909bf"
+  }
+  note "/us/usc/t10/s923/note/statutoryNotes/pl.114.328/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see " ["section 5542 of Pub. L. 114–328" -> "/us/pl/114/328/s5542"] " and Ex. Ord. No. 13825, set out as notes under " ["section 801 of this title" -> "/us/usc/t10/s801"] "."
+    hash "2ef3e2d43dd570cb242f816b8ce290a193f146c1a4c6879c72f554d8f6f1805e"
+  }
+  definition "/us/usc/t10/s923/b/1" {
+    term "computer"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s923"
+    basis enacted
+    borrowed_from "/us/usc/t18/s1030"
+  }
+  definition "/us/usc/t10/s923/b/2" {
+    term "Government computer"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s923"
+    basis enacted
+  }
+  definition "/us/usc/t10/s923/b/3" {
+    term "damage"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s923"
+    basis enacted
+    borrowed_from "/us/usc/t18/s1030"
+  }
+  layers {
+    operative "9db2f9ad03bd9b0a8c3e364d65f7299e7e392e253589efa32347c787ae88228c"
+    enacted "4f10395a0cbfba333742d70e84b1ed7dafe507e0f087d30a672880abac6c3e5f"
+    editorial "c74551a9e6aa0086565c1caf650264269addab009115502b2d0bfafae7fd0a8e"
+  }
+}

@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t51/s51301" {
+  within "/us/usc/t51/stV/ch513"
+  source "usc51.xml"
+  positive_law true
+  provision "/us/usc/t51/s51301" section {
+    num "51301" "§ 51301."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t51/s51301/1" paragraph {
+      num "1" "(1)"
+      heading "Asteroid resource.—"
+      content "The term “asteroid resource” means a space resource found on or within a single asteroid."
+      hash "e46876182a127b500c4992e8080a08c4b978626065e81ac086b364734e131cc7"
+    }
+    provision "/us/usc/t51/s51301/2" paragraph {
+      num "2" "(2)"
+      heading "Space resource.—"
+      provision "/us/usc/t51/s51301/2/A" subparagraph {
+        num "A" "(A)"
+        heading "In general.—"
+        content "The term “space resource” means an abiotic resource in situ in outer space."
+        hash "ee5b00c3d4755c9ab841c91c73936f284b2825f81de5c344b35291777fcbc38d"
+      }
+      provision "/us/usc/t51/s51301/2/B" subparagraph {
+        num "B" "(B)"
+        heading "Inclusions.—"
+        content "The term “space resource” includes water and minerals."
+        hash "db44225f1eb02fdb06a96f5018cd20f2221536b7b5eb1f644b8a64f93eddddb1"
+      }
+      hash "9889e6c99043ecfc6feda2ad544e11d10e32f0bd1dcd718426e247876fd3aa80"
+    }
+    provision "/us/usc/t51/s51301/3" paragraph {
+      num "3" "(3)"
+      heading "United states citizen.—"
+      content "The term “United States citizen” has the meaning given the term “citizen of the United States” in section 50902."
+      hash "036a31019332231989c4bdc04d3afdcdab55403395c7612ffcf1321a0fc282b9"
+    }
+    hash "d63367c5d6dc970310acbc0c16b27877bc225e6b9c941bcc0fd7f752e6caf47e"
+  }
+  credit "(Added " ["Pub. L. 114–90, title IV, § 402(a)" -> "/us/pl/114/90/tIV/s402/a"] ", Nov. 25, 2015, " ["129 Stat. 721" -> "/us/stat/129/721"] ".)"
+  definition "/us/usc/t51/s51301/1" {
+    term "asteroid resource"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t51/stV/ch513"
+    basis enacted
+  }
+  definition "/us/usc/t51/s51301/2/A" {
+    term "space resource"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t51/stV/ch513"
+    basis enacted
+  }
+  definition "/us/usc/t51/s51301/2/B" {
+    term "space resource"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t51/stV/ch513"
+    basis enacted
+  }
+  layers {
+    operative "d63367c5d6dc970310acbc0c16b27877bc225e6b9c941bcc0fd7f752e6caf47e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "355ddffd632c66755e6a83b79eaffd35f648df4543b980c0a0ec3e866b84144e"
+  }
+}

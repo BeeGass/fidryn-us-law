@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t10/s2145" {
+  within "/us/usc/t10/stA/ptIII/ch106A"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2145" section {
+    num "2145" "§ 2145."
+    heading "Adjustments of amount of educational assistance and of subsistence allowance"
+    provision "/us/usc/t10/s2145/a" subsection {
+      num "a" "(a)"
+      content "Once each year, the Secretary of Defense shall adjust the amount of educational assistance which may be provided to any person in any standard academic year under " ["section 2143 of this title" -> "/us/usc/t10/s2143"] ", and the amount of the subsistence allowance authorized under " ["section 2144 of this title" -> "/us/usc/t10/s2144"] " for pursuit of a course of instruction on a full-time basis, in a manner consistent with the change over the preceding twelve-month period in the average actual cost of attendance at public institutions of higher education."
+      hash "858dba0b8d6d86d01daaf8acb39cdac51cee51b27b0f8a182ae517ff2ea19038"
+    }
+    provision "/us/usc/t10/s2145/b" subsection {
+      num "b" "(b)"
+      content "In this section, the term “actual cost of attendance” has the meaning given the term “cost of attendance” by section 472 of the Higher Education Act of 1965 (" ["20 U.S.C. 1087" -> "/us/usc/t20/s1087"] "ll)."
+      hash "8afa6b9a29d06111776927c4f8dcddaed1c837077972e2071a995a6841fdbfa1"
+    }
+    hash "9e6155c649a1f8c44ad6e83c529be0b99f3bde9a022d0759be05d6b7adac5a92"
+  }
+  credit "(Added " ["Pub. L. 96–342, title IX, § 901(a)" -> "/us/pl/96/342/tIX/s901/a"] ", Sept. 8, 1980, " ["94 Stat. 1113" -> "/us/stat/94/1113"] "; amended " ["Pub. L. 100–180, div. A, title XII, § 1231(18)(A)" -> "/us/pl/100/180/dA/tXII/s1231/18/A"] ", Dec. 4, 1987, " ["101 Stat. 1161" -> "/us/stat/101/1161"] "; " ["Pub. L. 103–35, title II, § 201(c)(2)" -> "/us/pl/103/35/tII/s201/c/2"] ", May 31, 1993, " ["107 Stat. 98" -> "/us/stat/107/98"] ".)"
+  note "/us/usc/t10/s2145/note/editorialNotes/pl.103.35/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1993—Subsec. (b). " ["Pub. L. 103–35" -> "/us/pl/103/35"] " substituted “has the meaning given the term ‘cost of attendance’ by section 472 of the Higher Education Act of 1965 (" ["20 U.S.C. 1087" -> "/us/usc/t20/s1087"] "ll)” for “means the actual cost of attendance as determined by the Secretary of Education pursuant to section 411(a)(2)(B)(iv) of the Higher Education Act of 1965 (" ["20 U.S.C. 1070a(a)(2)(B)(iv)" -> "/us/usc/t20/s1070a/a/2/B/iv"] ")”."
+    p "1987—Subsec. (b). " ["Pub. L. 100–180" -> "/us/pl/100/180"] " inserted “the term” after “In this section,”."
+    hash "b212d3f6667d2fd9d248b740bacc5bb47b597236e808b26dc303188da5c61b55"
+  }
+  definition "/us/usc/t10/s2145/b" {
+    term "actual cost of attendance"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s2145"
+    basis enacted
+    borrowed_from "/us/usc/t20/s1087"
+  }
+  layers {
+    operative "9e6155c649a1f8c44ad6e83c529be0b99f3bde9a022d0759be05d6b7adac5a92"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "db65d0d8842ff2c45dc84e6a2b5507241911e08361f9ec947cfa7069e2f3fd04"
+  }
+}

@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t34/s10351" {
+  within "/us/usc/t34/stI/ch101/schXIV"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s10351" section {
+    num "10351" "§ 10351."
+    heading "Rural drug enforcement assistance"
+    provision "/us/usc/t34/s10351/a" subsection {
+      num "a" "(a)"
+      chapeau "Of the total amount appropriated for this section in any fiscal year:"
+      provision "/us/usc/t34/s10351/a/1" paragraph {
+        num "1" "(1)"
+        content "50 percent shall be allocated to and shared equally among rural States as described in subsection (b); and"
+        hash "b28e8074b2f61d21e418d541f1b35830566aac7e0236151132073d9656a2f856"
+      }
+      provision "/us/usc/t34/s10351/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "50 percent shall be allocated to the remaining States for use in nonmetropolitan areas within those States, as follows:"
+        provision "/us/usc/t34/s10351/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "$250,000 to each nonrural State; and"
+          hash "57cafa431bf0bb71d0e7bf672dae04dd67a16ed37826d2f7505a80af6e154684"
+        }
+        provision "/us/usc/t34/s10351/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "of the total funds remaining after the allocation in subparagraph (A), there shall be allocated to each State an amount which bears the same ratio to the amount of remaining funds described as the population of such State bears to the population of all States."
+          hash "522b3aee959ada686a6208bba5bf343fe71eca33559f558f11a946f398218554"
+        }
+        hash "5eb505d3a665f0f50e40f2532777645a79794484e56000fd9b067343e7ec8df5"
+      }
+      hash "0980e902662108088d8819b91719d8f3765fc036001557b621ff85b2803f1817"
+    }
+    provision "/us/usc/t34/s10351/b" subsection {
+      num "b" "(b)"
+      content "For the purpose of this section, the term “rural State” means a State that has a population density of fifty-two or fewer persons per square mile or a State in which the largest county has fewer than one hundred and fifty thousand people, based on the decennial census of 1990 through fiscal year 1997."
+      hash "bea7fc5ad1137080ffa1ed17a29f545aa84f70aa24c4c52eba85c21d502ae8a9"
+    }
+    hash "84cfb27cabac76df444087c816cd660ed645b9992bfd02725999bd79b9cfeb04"
+  }
+  credit "(" ["Pub. L. 90–351, title I, § 1501" -> "/us/pl/90/351/tI/s1501"] ", as added " ["Pub. L. 101–647, title VIII, § 801(a)(3)" -> "/us/pl/101/647/tVIII/s801/a/3"] ", Nov. 29, 1990, " ["104 Stat. 4825" -> "/us/stat/104/4825"] "; amended " ["Pub. L. 103–322, title XVIII, § 180101(b)" -> "/us/pl/103/322/tXVIII/s180101/b"] ", (c), Sept. 13, 1994, " ["108 Stat. 2045" -> "/us/stat/108/2045"] ".)"
+  note "/us/usc/t34/s10351/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 3796bb of Title 42" -> "/us/usc/t42/s3796bb"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "a6a8fb523f78bc21ce71d43a1182d7c93efd49a6cfc03de3aa37b017df441c6c"
+  }
+  note "/us/usc/t34/s10351/note/editorialNotes/pl.90.351/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 1501 of Pub. L. 90–351" -> "/us/pl/90/351/s1501"] " was renumbered section 2601 and is classified to " ["section 10541 of this title" -> "/us/usc/t34/s10541"] "."
+    p "Another prior " ["section 1501 of Pub. L. 90–351" -> "/us/pl/90/351/s1501"] ", title X, June 19, 1968, " ["82 Stat. 238" -> "/us/stat/82/238"] ", was not classified to the Code."
+    hash "c000f445a075f63bed677d432daa69cdeac2d65d8efa8319a53ad7f8fdee4421"
+  }
+  note "/us/usc/t34/s10351/note/editorialNotes/pl.103.322/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—Subsec. (a)(2)(A). " ["Pub. L. 103–322, § 180101(b)" -> "/us/pl/103/322/s180101/b"] ", substituted “$250,000” for “$100,000”."
+    p "Subsec. (b). " ["Pub. L. 103–322, § 180101(c)" -> "/us/pl/103/322/s180101/c"] ", inserted before period at end “, based on the decennial census of 1990 through fiscal year 1997”."
+    hash "01f3ee8e8dd2352e719322d561751298f7c4076a0c5358c6f0e053f1f4c5bb06"
+  }
+  definition "/us/usc/t34/s10351/b" {
+    term "rural State"
+    kind means
+    words "For the purpose of this section"
+    region "/us/usc/t34/s10351"
+    basis restated
+  }
+  layers {
+    operative "84cfb27cabac76df444087c816cd660ed645b9992bfd02725999bd79b9cfeb04"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d71bddaddf3ceb4462713c9486dbb8178268d52bff289862da10dd37d9757b01"
+  }
+}

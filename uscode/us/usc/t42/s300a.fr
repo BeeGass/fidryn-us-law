@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t42/s300a" {
+  within "/us/usc/t42/ch6A/schVIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s300a" section {
+    num "300a" "§ 300a."
+    heading "Formula grants to States for family planning services"
+    provision "/us/usc/t42/s300a/a" subsection {
+      num "a" "(a)"
+      heading "Authority of Secretary; prerequisites"
+      content "The Secretary is authorized to make grants, from allotments made under subsection (b), to State health authorities to assist in planning, establishing, maintaining, coordinating, and evaluating family planning services. No grant may be made to a State health authority under this section unless such authority has submitted, and had approved by the Secretary, a State plan for a coordinated and comprehensive program of family planning services."
+      hash "ab18b357f23d2e61f32d3180d0e47d0481ce234b4b81691d2832077e11c58236"
+    }
+    provision "/us/usc/t42/s300a/b" subsection {
+      num "b" "(b)"
+      heading "Factors determining amount of State allotments"
+      content "The sums appropriated to carry out the provisions of this section shall be allotted to the States by the Secretary on the basis of the population and the financial need of the respective States."
+      hash "68ea1adef9b32a8db925c164309cc737bfa80508fff171c8fc5a2c97fb7fc138"
+    }
+    provision "/us/usc/t42/s300a/c" subsection {
+      num "c" "(c)"
+      heading "“State” defined"
+      content "For the purposes of this section, the term “State” includes the Commonwealth of Puerto Rico, the Northern Mariana Islands, Guam, American Samoa, the Virgin Islands, the District of Columbia, and the Trust Territory of the Pacific Islands."
+      hash "f32cb6b0da1acea2adbe7a884eb61b217e67f42453bb46aa8a9d1b20781c6cb6"
+    }
+    provision "/us/usc/t42/s300a/d" subsection {
+      num "d" "(d)"
+      heading "Authorization of appropriations"
+      content "For the purpose of making grants under this section, there are authorized to be appropriated $10,000,000 for the fiscal year ending June 30, 1971; $15,000,000 for the fiscal year ending June 30, 1972; and $20,000,000 for the fiscal year ending June 30, 1973."
+      hash "3703c41cfbe79b5ac16300a07569530dde810fb8d601b924d9b89c22c1d2e096"
+    }
+    hash "373d39e31b4276290ac354b771a4a2552dcc55d69fcaaa8449c74405000f60cb"
+  }
+  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title X, § 1002, as added " ["Pub. L. 91–572, § 6(c)" -> "/us/pl/91/572/s6/c"] ", Dec. 24, 1970, " ["84 Stat. 1506" -> "/us/stat/84/1506"] "; amended " ["Pub. L. 94–484, title IX, § 905(b)(1)" -> "/us/pl/94/484/tIX/s905/b/1"] ", Oct. 12, 1976, " ["90 Stat. 2325" -> "/us/stat/90/2325"] ".)"
+  note "/us/usc/t42/s300a/note/editorialNotes/pl.94.484/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—Subsec. (c). " ["Pub. L. 94–484" -> "/us/pl/94/484"] " defined “State” to include Northern Mariana Islands."
+    hash "0d6ad154ca5caf8d98bc18e775dd93b4677886bf8822a1ff987c0335945f5666"
+  }
+  note "/us/usc/t42/s300a/note/statutoryNotes/pl.97.35/study-of-state-delivery-of-services-report-to-congress" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Study of State Delivery of Services; Report to Congress"
+    p ["Pub. L. 97–35, title IX, § 931(c)" -> "/us/pl/97/35/tIX/s931/c"] ", Aug. 13, 1981, " ["95 Stat. 570" -> "/us/stat/95/570"] ", directed Secretary of Health and Human Services to conduct a study of possible ways of State delivery of services for which assistance is authorized by title X of the Public Health Service Act [" ["42 U.S.C. 300" -> "/us/usc/t42/s300"] " et seq.] and to report to Congress on results of such study 18 months after Aug. 13, 1981."
+    hash "67521c6693c77a7bb5314bc2c91b02c38377a6482477ad43cfcf13e9b04e8303"
+  }
+  note "/us/usc/t42/s300a/note/execDoc/nolaw/termination-of-trust-territory-of-the-pacific-islands" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Termination of Trust Territory of the Pacific Islands"
+    p "For termination of Trust Territory of the Pacific Islands, see note set out preceding " ["section 1681 of Title 48" -> "/us/usc/t48/s1681"] ", Territories and Insular Possessions."
+    hash "13c26c34cc723970871fea0d8283f19aab4574150b901e328016103b83c6ed6b"
+  }
+  definition "/us/usc/t42/s300a/c" {
+    term "State"
+    kind includes
+    words "For the purposes of this section"
+    region "/us/usc/t42/s300a"
+    basis restated
+  }
+  layers {
+    operative "373d39e31b4276290ac354b771a4a2552dcc55d69fcaaa8449c74405000f60cb"
+    enacted "2db268dbcbdc35f37077291fe00518e1f6e8ed3eba594e7ab8d6e38b55b19e66"
+    editorial "48d96d2a24f4b4c2a4d6714bfb529bb73b06c455be01541433c40ab32b5be56c"
+  }
+}

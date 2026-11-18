@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t42/s7322" {
+  within "/us/usc/t42/ch84/schVIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7322" section {
+    num "7322" "§ 7322."
+    heading "Congressional review"
+    provision "/us/usc/t42/s7322/a" subsection {
+      num "a" "(a)"
+      content "Each proposed Plan shall be referred to the appropriate committees in the Senate and the House of Representatives."
+      hash "61e94f0ded42350330ef8ab91f107a419ed7d897d8f49b1c1d772c24203eb763"
+    }
+    provision "/us/usc/t42/s7322/b" subsection {
+      num "b" "(b)"
+      content "Each such committee shall review the proposed Plan and, if it deems appropriate and necessary, report to the Senate or the House of Representatives legislation regarding such Plan which may contain such alternatives to, modifications of, or additions to the proposed Plan submitted by the President as the committee deems appropriate."
+      hash "301a8b7a0a5c96295e0ace19d7a491474630fa80ed7f0acbf5c50595d2b114c8"
+    }
+    hash "8eaff9ec545867629ec2ae037f88c3a01b535bb1586d11a61a5f82dc0d94317e"
+  }
+  credit "(" ["Pub. L. 95–91, title VIII, § 802" -> "/us/pl/95/91/tVIII/s802"] ", Aug. 4, 1977, " ["91 Stat. 611" -> "/us/stat/91/611"] ".)"
+  layers {
+    operative "8eaff9ec545867629ec2ae037f88c3a01b535bb1586d11a61a5f82dc0d94317e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cede6952e0486b330d9d99ce170cc9b02ed07335082be8b982d4cccff51ffe2d"
+  }
+}

@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t20/s9601" {
+  within "/us/usc/t20/ch76/schII"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s9601" section {
+    num "9601" "§ 9601."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t20/s9601/1" paragraph {
+      num "1" "(1)"
+      heading "In general"
+      content "The terms “local educational agency” and “State educational agency” have the meanings given those terms in " ["section 7801 of this title" -> "/us/usc/t20/s7801"] "."
+      hash "784d0b63610e8d7b98b0e095aa54a3ae04dd21c4097cdef6daa06c0551549f9f"
+    }
+    provision "/us/usc/t20/s9601/2" paragraph {
+      num "2" "(2)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Education."
+      hash "d93d305fc69ec3bce5d99145e592833e8209d91ff6e3822a7972fa7f96f78446"
+    }
+    hash "66c759fe1d594bc6fcf0ea0834f6ea440245504c5464ec696be0f3cb86c5272a"
+  }
+  credit "(" ["Pub. L. 107–279, title II, § 202" -> "/us/pl/107/279/tII/s202"] ", Nov. 5, 2002, " ["116 Stat. 1975" -> "/us/stat/116/1975"] "; " ["Pub. L. 114–95, title IX, § 9215(gg)(1)" -> "/us/pl/114/95/tIX/s9215/gg/1"] ", Dec. 10, 2015, " ["129 Stat. 2174" -> "/us/stat/129/2174"] ".)"
+  note "/us/usc/t20/s9601/note/editorialNotes/pl.114.95/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2015—Par. (1). " ["Pub. L. 114–95" -> "/us/pl/114/95"] " made technical amendment to reference in original act which appears in text as reference to " ["section 7801 of this title" -> "/us/usc/t20/s7801"] "."
+    hash "cfa58223e6017009c3a389050deafde1494488d24f948032e8ae05fd440e263a"
+  }
+  note "/us/usc/t20/s9601/note/statutoryNotes/pl.114.95/effective-date-of-2015-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2015 Amendment"
+    p "Amendment by " ["Pub. L. 114–95" -> "/us/pl/114/95"] " effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see " ["section 5 of Pub. L. 114–95" -> "/us/pl/114/95/s5"] ", set out as a note under " ["section 6301 of this title" -> "/us/usc/t20/s6301"] "."
+    hash "9b30ca0ddc05c4f8aea8cc190aecda6efbf995368de8192545fd18f4af3c0e7a"
+  }
+  note "/us/usc/t20/s9601/note/statutoryNotes/nolaw/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p "This subchapter known as the “Educational Technical Assistance Act of 2002”, see Short Title note set out under " ["section 9501 of this title" -> "/us/usc/t20/s9501"] "."
+    hash "7adc122459e90966fa80548842e693aab8046131fd8a315de564f74a0b77801f"
+  }
+  definition "/us/usc/t20/s9601/1" {
+    term "local educational agency"
+    term "State educational agency"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t20/ch76/schII"
+    basis restated
+    borrowed_from "/us/usc/t20/s7801"
+  }
+  definition "/us/usc/t20/s9601/2" {
+    term "Secretary"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t20/ch76/schII"
+    basis restated
+  }
+  layers {
+    operative "66c759fe1d594bc6fcf0ea0834f6ea440245504c5464ec696be0f3cb86c5272a"
+    enacted "c6b3647ba0fa284f8d159261c33a87d74375dc48f4e260e20f33f7b2b8428f23"
+    editorial "8717a192d48139d5b65cd3c1b366c9075f86cddc998261b6c3cc9ea28d948cc4"
+  }
+}

@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t10/s1074o" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1074o" section {
+    num "1074o" "§ 1074o."
+    heading "Provision of hyperbaric oxygen therapy for certain members"
+    provision "/us/usc/t10/s1074o/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary may furnish hyperbaric oxygen therapy available at a military medical treatment facility to a covered member if such therapy is prescribed by a physician to treat post-traumatic stress disorder or traumatic brain injury."
+      hash "e2c437843c2d11d9a69496fc0cf7a01d201e5149fada1f7bac17b9ba5a915f10"
+    }
+    provision "/us/usc/t10/s1074o/b" subsection {
+      num "b" "(b)"
+      heading "Covered Member Defined.—"
+      chapeau "In this section, the term “covered member” means a member of the armed forces who is—"
+      provision "/us/usc/t10/s1074o/b/1" paragraph {
+        num "1" "(1)"
+        content "serving on active duty; and"
+        hash "4145951cb24c7391c398f24441d03a864dd4dc56cfc02440ce25d075f7642f65"
+      }
+      provision "/us/usc/t10/s1074o/b/2" paragraph {
+        num "2" "(2)"
+        content "diagnosed with post-traumatic stress disorder or traumatic brain injury."
+        hash "3acfe1340c06fabbf5defeea83ea96e5d7175f31054d679b3702d1688e96e0e1"
+      }
+      hash "a6aaa337421bd2708456e31459ae24986e79bc8957c976982bfc125506841414"
+    }
+    hash "a1dfb4f5686dad99649286c70ba592ebff854872416918f0975d882e3bd0f584"
+  }
+  credit "(Added " ["Pub. L. 115–91, div. A, title VII, § 703(a)(1)" -> "/us/pl/115/91/dA/tVII/s703/a/1"] ", Dec. 12, 2017, " ["131 Stat. 1435" -> "/us/stat/131/1435"] ".)"
+  note "/us/usc/t10/s1074o/note/statutoryNotes/pl.115.91/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 115–91, div. A, title VII, § 703(b)" -> "/us/pl/115/91/dA/tVII/s703/b"] ", Dec. 12, 2017, " ["131 Stat. 1435" -> "/us/stat/131/1435"] ", provided that:"
+    quoted "/us/pl/115/91/dA/tVII/s703/b" {
+      p "“The amendments made by subsection (a) [enacting this section] shall take effect 90 days after the date of the enactment of this Act [Dec. 12, 2017].”"
+    }
+    hash "367c456b7dc5b56e209a243f72c5dff03ebd0f063e4888781d836229ba4178af"
+  }
+  definition "/us/usc/t10/s1074o/b" {
+    term "covered member"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1074o"
+    basis enacted
+  }
+  layers {
+    operative "a1dfb4f5686dad99649286c70ba592ebff854872416918f0975d882e3bd0f584"
+    enacted "b278706737f5599ccd1e7e52ff785f4db6c1ee7e03175f7324e2e619b953774f"
+    editorial "31132b5a1890a2b36e5c24335a690a62b7cbff4aea86c89912b59b4f104ed813"
+  }
+}

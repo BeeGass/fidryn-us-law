@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t2/s1741" {
+  within "/us/usc/t2/ch27/schIV"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1741" section {
+    num "1741" "§ 1741."
+    heading "Definitions"
+    chapeau "As used in this chapter:"
+    provision "/us/usc/t2/s1741/1" paragraph {
+      num "1" "(1)"
+      content "The term “Librarian” means the Librarian of Congress."
+      hash "73bff5b56d02b669b534698beb92bbd95f9f9233d20a036fbe135239699d5838"
+    }
+    provision "/us/usc/t2/s1741/2" paragraph {
+      num "2" "(2)"
+      content "The term “Board” means the National Recording Preservation Board."
+      hash "9cb4a9fa6e29cadfcc98a28bac6bc286f0d5645d40d4dbc10cdc0f00f9078e0f"
+    }
+    provision "/us/usc/t2/s1741/3" paragraph {
+      num "3" "(3)"
+      content "The term “sound recording” has the meaning given such term in " ["section 101 of title 17" -> "/us/usc/t17/s101"] "."
+      hash "c50f355bbb64e125eaa0ae7ea999fbf1d15328487345175f23627098ac328223"
+    }
+    provision "/us/usc/t2/s1741/4" paragraph {
+      num "4" "(4)"
+      content "The term “publication” has the meaning given such term in " ["section 101 of title 17" -> "/us/usc/t17/s101"] "."
+      hash "7b3c52e428dd810a2d8c154e7ac86ab5cf379f81e31f7b1ecb41325d40d6748d"
+    }
+    provision "/us/usc/t2/s1741/5" paragraph {
+      num "5" "(5)"
+      content "The term “Registry version” means, with respect to a sound recording, the version of a recording first published or offered for mass distribution whether as a publication or a broadcast, or as complete a version as bona fide preservation and restoration activities by the Librarian, an archivist other than the Librarian, or the copyright legal owner can compile in those cases where the original material has been irretrievably lost or the recording is unpublished."
+      hash "876ae47bc4226a08faa45779cc75aadf956841ae11ddaa5c01d010cdd648f5db"
+    }
+    hash "f5380b1772fa3138ae7f6c31ec2e22b2b98f8fe14a64c735981131e5a6928380"
+  }
+  credit "(" ["Pub. L. 106–474, title I, § 131" -> "/us/pl/106/474/tI/s131"] ", Nov. 9, 2000, " ["114 Stat. 2090" -> "/us/stat/114/2090"] ".)"
+  definition "/us/usc/t2/s1741/1" {
+    term "Librarian"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t2/ch27"
+    basis restated
+  }
+  definition "/us/usc/t2/s1741/2" {
+    term "Board"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t2/ch27"
+    basis restated
+  }
+  definition "/us/usc/t2/s1741/3" {
+    term "sound recording"
+    kind borrowed
+    words "As used in this chapter"
+    region "/us/usc/t2/ch27"
+    basis restated
+    borrowed_from "/us/usc/t17/s101"
+  }
+  definition "/us/usc/t2/s1741/4" {
+    term "publication"
+    kind borrowed
+    words "As used in this chapter"
+    region "/us/usc/t2/ch27"
+    basis restated
+    borrowed_from "/us/usc/t17/s101"
+  }
+  definition "/us/usc/t2/s1741/5" {
+    term "Registry version"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t2/ch27"
+    basis restated
+  }
+  layers {
+    operative "f5380b1772fa3138ae7f6c31ec2e22b2b98f8fe14a64c735981131e5a6928380"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3519fffe50ebceae9cfdb8ad41464964f085c636e27ad63a7ca2fa72f82a02a7"
+  }
+}

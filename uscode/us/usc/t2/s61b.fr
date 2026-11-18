@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s61b" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s61b" section {
+    num "61b" "§ 61b."
+    heading "Transferred"
+    status transferred
+    hash "dbff00232b49073cc8a2f82fd643ee4fe123ad94dc299302209593787ef92348"
+  }
+  note "/us/usc/t2/s61b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 61b was editorially reclassified as " ["section 6535 of this title" -> "/us/usc/t2/s6535"] "."
+    hash "c139d1a4c52351970e0e7d7a0514ca4dcb6aa69f4503df975e715701b0e1f8ec"
+  }
+  layers {
+    operative "dbff00232b49073cc8a2f82fd643ee4fe123ad94dc299302209593787ef92348"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4a57b70d5cf07b5ef9f40a6e4a4f554c3321ac1bf0aa189818fda5cca9641a7b"
+  }
+}

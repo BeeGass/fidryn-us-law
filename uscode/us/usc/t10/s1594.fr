@@ -1,0 +1,86 @@
+edition 2
+module "/us/usc/t10/s1594" {
+  within "/us/usc/t10/stA/ptII/ch81"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1594" section {
+    num "1594" "§ 1594."
+    heading "Reimbursement for financial institution charges incurred because of Government error in direct deposit of pay"
+    provision "/us/usc/t10/s1594/a" subsection {
+      num "a" "(a)"
+      provision "/us/usc/t10/s1594/a/1" paragraph {
+        num "1" "(1)"
+        content "A civilian officer or employee of the Department of Defense who, in accordance with law or regulation, participates in a program for the automatic deposit of pay to a financial institution may be reimbursed for a covered late-deposit charge."
+        hash "43a6f8205b79a8d073090cddc5906aba1cf4ad6f39b22dc983646a957844eb2b"
+      }
+      provision "/us/usc/t10/s1594/a/2" paragraph {
+        num "2" "(2)"
+        content "A covered late-deposit charge for purposes of paragraph (1) is a charge (including an overdraft charge or a minimum balance charge) that is levied by a financial institution and that results from an administrative or mechanical error on the part of the Government that causes the pay of the officer or employee concerned to be deposited late or in an incorrect manner or amount."
+        hash "686e6e5a1b1984e6d427951690931d259b8648b92834e5ce320ce49774489077"
+      }
+      hash "5f589272f2d33a503700cf0e0e9d0549abaf95b5da9735990e84a17384d0081d"
+    }
+    provision "/us/usc/t10/s1594/b" subsection {
+      num "b" "(b)"
+      content "Reimbursements under this section shall be made from appropriations available for the pay of the officer or employee concerned."
+      hash "185385b7cad3733b7ec80552de47d5c41dbaa31b72750f10b7d257a7856223fb"
+    }
+    provision "/us/usc/t10/s1594/c" subsection {
+      num "c" "(c)"
+      content "The Secretaries concerned shall prescribe regulations to carry out this section, including regulations for the manner in which reimbursement under this section is to be made."
+      hash "7431c16ab533faf991bd2d9e6bdc4a557caf71b976209027c1f5cce98fbfa946"
+    }
+    provision "/us/usc/t10/s1594/d" subsection {
+      num "d" "(d)"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1594/d/1" paragraph {
+        num "1" "(1)"
+        content "The term “financial institution” means a bank, savings and loan association, or similar institution or a credit union chartered by the United States or a State."
+        hash "77bfce8cb81029f1f9abf2a42f7db619b0fcc22df39d7149a71427f4c4528d60"
+      }
+      provision "/us/usc/t10/s1594/d/2" paragraph {
+        num "2" "(2)"
+        content "The term “pay” includes allowances."
+        hash "896606aa454b5ba2f7db2434b70903ff322fb3e75a598d1acf9fe47c96af719c"
+      }
+      hash "71974b3b47c23318f2f409272f1772c7e505c30a2651e1ef10c7b124eb5d3654"
+    }
+    hash "0b31736d40018b18142e7442bc27cb201a17a7f7525c93b8430572ee19572db5"
+  }
+  credit "(Added " ["Pub. L. 101–189, div. A, title VI, § 664(b)(1)" -> "/us/pl/101/189/dA/tVI/s664/b/1"] ", Nov. 29, 1989, " ["103 Stat. 1466" -> "/us/stat/103/1466"] "; amended " ["Pub. L. 101–510, div. A, title XIV, § 1484(k)(6)" -> "/us/pl/101/510/dA/tXIV/s1484/k/6"] ", Nov. 5, 1990, " ["104 Stat. 1719" -> "/us/stat/104/1719"] "; " ["Pub. L. 102–25, title VII, § 701(e)(8)(A)" -> "/us/pl/102/25/tVII/s701/e/8/A"] ", Apr. 6, 1991, " ["105 Stat. 115" -> "/us/stat/105/115"] "; " ["Pub. L. 105–261, div. A, title V, § 564(b)" -> "/us/pl/105/261/dA/tV/s564/b"] ", Oct. 17, 1998, " ["112 Stat. 2029" -> "/us/stat/112/2029"] ".)"
+  note "/us/usc/t10/s1594/note/editorialNotes/pl.105.261/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—Subsec. (d)(1). " ["Pub. L. 105–261" -> "/us/pl/105/261"] " amended par. (1) generally. Prior to amendment, par. (1) read as follows: “The term ‘financial institution’ has the meaning given the term ‘financial organization’ in " ["section 3332(a) of title 31" -> "/us/usc/t31/s3332/a"] ".”"
+    p "1991—" ["Pub. L. 102–25" -> "/us/pl/102/25"] " struck out “mandatory” after “error in” in section catchline."
+    p "1990—Subsec. (d). " ["Pub. L. 101–510" -> "/us/pl/101/510"] " substituted “In this section” for “in this section”."
+    hash "2a11d4f9088f003fff77eee681d11c6ae1d52b7cc0f8245b2cfce798ab37fd85"
+  }
+  note "/us/usc/t10/s1594/note/statutoryNotes/pl.101.189/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable with respect to pay and allowances deposited (or scheduled to be deposited) on or after first day of first month beginning after Nov. 29, 1989, see " ["section 664(c) of Pub. L. 101–189" -> "/us/pl/101/189/s664/c"] ", set out as an Effective Date of 1989 Amendment note under " ["section 1053 of this title" -> "/us/usc/t10/s1053"] "."
+    hash "321b4401e5d62a83db9d762dbe8e21d0cdd5c18e2a388b7985836f61edc8e224"
+  }
+  definition "/us/usc/t10/s1594/d/1" {
+    term "financial institution"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1594"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1594/d/2" {
+    term "pay"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1594"
+    basis enacted
+  }
+  layers {
+    operative "0b31736d40018b18142e7442bc27cb201a17a7f7525c93b8430572ee19572db5"
+    enacted "948a5c9f0574038c19d42d4005726bd2173c3a68ffcb18e37de495be3cd752c6"
+    editorial "2ee23185b197e6f50a534d49fe331f3edb77fd3233e0bb2391dce62e41a173b0"
+  }
+}

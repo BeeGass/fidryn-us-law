@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t26/s662" {
+  within "/us/usc/t26/stA/ch1/schJ/ptI/sptC"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s662" section {
+    num "662" "§ 662."
+    heading "Inclusion of amounts in gross income of beneficiaries of estates and trusts accumulating income or distributing corpus"
+    provision "/us/usc/t26/s662/a" subsection {
+      num "a" "(a)"
+      heading "Inclusion"
+      chapeau "Subject to subsection (b), there shall be included in the gross income of a beneficiary to whom an amount specified in section 661(a) is paid, credited, or required to be distributed (by an estate or trust described in section 661), the sum of the following amounts:"
+      provision "/us/usc/t26/s662/a/1" paragraph {
+        num "1" "(1)"
+        heading "Amounts required to be distributed currently"
+        content "The amount of income for the taxable year required to be distributed currently to such beneficiary, whether distributed or not. If the amount of income required to be distributed currently to all beneficiaries exceeds the distributable net income (computed without the deduction allowed by section 642(c), relating to deduction for charitable, etc., purposes) of the estate or trust, then, in lieu of the amount provided in the preceding sentence, there shall be included in the gross income of the beneficiary an amount which bears the same ratio to distributable net income (as so computed) as the amount of income required to be distributed currently to such beneficiary bears to the amount required to be distributed currently to all beneficiaries. For purposes of this section, the phrase “the amount of income for the taxable year required to be distributed currently” includes any amount required to be paid out of income or corpus to the extent such amount is paid out of income for such taxable year."
+        hash "4edff857b556f23d74641453a2ed4213b4b11019f2e874a1b8af62570f2ea954"
+      }
+      provision "/us/usc/t26/s662/a/2" paragraph {
+        num "2" "(2)"
+        heading "Other amounts distributed"
+        chapeau "All other amounts properly paid, credited, or required to be distributed to such beneficiary for the taxable year. If the sum of—"
+        provision "/us/usc/t26/s662/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "the amount of income for the taxable year required to be distributed currently to all beneficiaries, and"
+          hash "3cbd351325f094570a33a29ae591032ccb1cd1103a18d1e2dfaedc255553b1ce"
+        }
+        provision "/us/usc/t26/s662/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "all other amounts properly paid, credited, or required to be distributed to all beneficiaries"
+          hash "aa5365b0ad5820525305a23339ef538b101dcff8f7d29a642d1fb2d3e187d813"
+        }
+        continuation "exceeds the distributable net income of the estate or trust, then, in lieu of the amount provided in the preceding sentence, there shall be included in the gross income of the beneficiary an amount which bears the same ratio to distributable net income (reduced by the amounts specified in (A)) as the other amounts properly paid, credited or required to be distributed to the beneficiary bear to the other amounts properly paid, credited, or required to be distributed to all beneficiaries."
+        hash "c39c89bc1b99a4685a406ff1b88e533e15ec6fa72574f0a2f49f18a8fdf22884"
+      }
+      hash "a344d44ac6f4fb5bcdaf32f1a39a986e282e40e4c87bd52c735fc7d2fc8c282d"
+    }
+    provision "/us/usc/t26/s662/b" subsection {
+      num "b" "(b)"
+      heading "Character of amounts"
+      content "The amounts determined under subsection (a) shall have the same character in the hands of the beneficiary as in the hands of the estate or trust. For this purpose, the amounts shall be treated as consisting of the same proportion of each class of items entering into the computation of distributable net income as the total of each class bears to the total distributable net income of the estate or trust unless the terms of the governing instrument specifically allocate different classes of income to different beneficiaries. In the application of the preceding sentence, the items of deduction entering into the computation of distributable net income (including the deduction allowed under section 642(c)) shall be allocated among the items of distributable net income in accordance with regulations prescribed by the Secretary. In the application of this subsection to the amount determined under paragraph (1) of subsection (a), distributable net income shall be computed without regard to any portion of the deduction under section 642(c) which is not attributable to income of the taxable year."
+      hash "2d296519919cc400f04838be17c878df0d0b69f0443645f8b01d6537de466c7b"
+    }
+    provision "/us/usc/t26/s662/c" subsection {
+      num "c" "(c)"
+      heading "Different taxable years"
+      content "If the taxable year of a beneficiary is different from that of the estate or trust, the amount to be included in the gross income of the beneficiary shall be based on the distributable net income of the estate or trust and the amounts properly paid, credited, or required to be distributed to the beneficiary during any taxable year or years of the estate or trust ending within or with his taxable year."
+      hash "f9e65875303bd2a8a092cee983a7b23a7e8c005e6c53ef87d90638f1f5aeb45d"
+    }
+    hash "2bc3a4062759e4e8710a315f626fd556e0b46422091279bffb7768ffbe41d8d8"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 220" -> "/us/stat/68A/220"] "; " ["Pub. L. 94–455, title XIX, § 1906(b)(13)(A)" -> "/us/pl/94/455/tXIX/s1906/b/13/A"] ", Oct. 4, 1976, " ["90 Stat. 1834" -> "/us/stat/90/1834"] ".)"
+  note "/us/usc/t26/s662/note/editorialNotes/pl.94.455/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—Subsec. (b). " ["Pub. L. 94–455" -> "/us/pl/94/455"] " struck out “or his delegate” after “Secretary”."
+    hash "618dd62a6948c868a234716b0c7c430e35a7b716e7da10cd56b3de08478ab507"
+  }
+  layers {
+    operative "2bc3a4062759e4e8710a315f626fd556e0b46422091279bffb7768ffbe41d8d8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9581e77ac9523a5b106d10a7b3ca0ced270a1b1e40f6d88d00cce66441282fdd"
+  }
+}

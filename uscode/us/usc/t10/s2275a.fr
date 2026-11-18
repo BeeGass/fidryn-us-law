@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t10/s2275a" {
+  within "/us/usc/t10/stA/ptIV/ch135"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2275a" section {
+    num "2275a" "§ 2275a."
+    heading "Requirements for protection of satellites"
+    provision "/us/usc/t10/s2275a/a" subsection {
+      num "a" "(a)"
+      heading "Establishment of Requirements.—"
+      content "Before a major satellite acquisition program achieves Milestone A approval, or equivalent, the Chief of Staff of the Space Force, in consultation with the Commander of the United States Space Command, shall establish requirements for the defense and resilience of the satellites under that program against the capabilities of adversaries to target, degrade, or destroy the satellites."
+      hash "b92f74f4825fb88eb7f532837ae9e056430c1527131acac46771af29769e7730"
+    }
+    provision "/us/usc/t10/s2275a/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2275a/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “major satellite acquisition program” has the meaning given that term in " ["section 2275 of this title" -> "/us/usc/t10/s2275"] "."
+        hash "6d3b3d3b33c984a14795451d76486ed5c52507cd32bb7cfb1e77aef22f4f1185"
+      }
+      provision "/us/usc/t10/s2275a/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “Milestone A approval” has the meaning given that term in " ["section 4251 of this title" -> "/us/usc/t10/s4251"] " 10."
+        hash "41f4e96e5de5a590ccc8b320ed236fb0555fd245e1facaa5c1765a1308452a12"
+      }
+      hash "a84cf1b3a28d2be0063c1fd3832941c48808fa6ae8520c47d5f4fe26913a4f5c"
+    }
+    hash "d4f1797dee009a6f8d08a356f039435b6ed796dfa846db01dfba3a9891593eab"
+  }
+  credit "(Added " ["Pub. L. 117–263, div. A, title XVI, § 1601" -> "/us/pl/117/263/dA/tXVI/s1601"] ", Dec. 23, 2022, " ["136 Stat. 2929" -> "/us/stat/136/2929"] ".)"
+  definition "/us/usc/t10/s2275a/b/1" {
+    term "major satellite acquisition program"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s2275a"
+    basis enacted
+    borrowed_from "/us/usc/t10/s2275"
+  }
+  definition "/us/usc/t10/s2275a/b/2" {
+    term "Milestone A approval"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s2275a"
+    basis enacted
+    borrowed_from "/us/usc/t10/s4251"
+  }
+  layers {
+    operative "d4f1797dee009a6f8d08a356f039435b6ed796dfa846db01dfba3a9891593eab"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1f64cb7bade1e3e73358adb6972d38b2139333fac44ae9548cfa6997a652e927"
+  }
+}

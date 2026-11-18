@@ -1,0 +1,774 @@
+edition 2
+module "/us/usc/t26/s5000A" {
+  within "/us/usc/t26/stD/ch48"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s5000A" section {
+    num "5000A" "§ 5000A."
+    heading "Requirement to maintain minimum essential coverage"
+    provision "/us/usc/t26/s5000A/a" subsection {
+      num "a" "(a)"
+      heading "Requirement to maintain minimum essential coverage"
+      content "An applicable individual shall for each month beginning after 2013 ensure that the individual, and any dependent of the individual who is an applicable individual, is covered under minimum essential coverage for such month."
+      hash "7a0ad861776bc0c134be714efdd2b2397174e408adb7c9ccc372392bd9453406"
+    }
+    provision "/us/usc/t26/s5000A/b" subsection {
+      num "b" "(b)"
+      heading "Shared responsibility payment"
+      provision "/us/usc/t26/s5000A/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "If a taxpayer who is an applicable individual, or an applicable individual for whom the taxpayer is liable under paragraph (3), fails to meet the requirement of subsection (a) for 1 or more months, then, except as provided in subsection (e), there is hereby imposed on the taxpayer a penalty with respect to such failures in the amount determined under subsection (c)."
+        hash "35588fb3d8c15f7a15f48fb3306a643a7866444b02e5959875510e871cb2e979"
+      }
+      provision "/us/usc/t26/s5000A/b/2" paragraph {
+        num "2" "(2)"
+        heading "Inclusion with return"
+        content "Any penalty imposed by this section with respect to any month shall be included with a taxpayer’s return under chapter 1 for the taxable year which includes such month."
+        hash "0bd9f8e00280032357403433c2da626be7d1689f542e0f1977f787c2ee51a5ef"
+      }
+      provision "/us/usc/t26/s5000A/b/3" paragraph {
+        num "3" "(3)"
+        heading "Payment of penalty"
+        chapeau "If an individual with respect to whom a penalty is imposed by this section for any month—"
+        provision "/us/usc/t26/s5000A/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "is a dependent (as defined in section 152) of another taxpayer for the other taxpayer’s taxable year including such month, such other taxpayer shall be liable for such penalty, or"
+          hash "f5167d0e48ff23d5044a5a1f4d586fb5a85588115af29f8c2ebe4dba12cac942"
+        }
+        provision "/us/usc/t26/s5000A/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "files a joint return for the taxable year including such month, such individual and the spouse of such individual shall be jointly liable for such penalty."
+          hash "a0224341d743bf1b956d12133ff12481950690a4893cb18b3f0dfb43365e6c2b"
+        }
+        hash "84f527a743214f37adbaa0065cea56e30f217262e888d406a6538f1283a4a47d"
+      }
+      hash "3c5518abfe03880ccacf719cce5b7096b6b043f6690041cc40efac3249c46918"
+    }
+    provision "/us/usc/t26/s5000A/c" subsection {
+      num "c" "(c)"
+      heading "Amount of penalty"
+      provision "/us/usc/t26/s5000A/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The amount of the penalty imposed by this section on any taxpayer for any taxable year with respect to failures described in subsection (b)(1) shall be equal to the lesser of—"
+        provision "/us/usc/t26/s5000A/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "the sum of the monthly penalty amounts determined under paragraph (2) for months in the taxable year during which 1 or more such failures occurred, or"
+          hash "6ada206d9c724ffefe814aa3986d02424ae2e439f65b31b566050b0092937c36"
+        }
+        provision "/us/usc/t26/s5000A/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "an amount equal to the national average premium for qualified health plans which have a bronze level of coverage, provide coverage for the applicable family size involved, and are offered through Exchanges for plan years beginning in the calendar year with or within which the taxable year ends."
+          hash "d9d56dfe3f95bfa640cc438dbd5dac01a12b339af14209edc6889673d24f7977"
+        }
+        hash "26b4be3a1aaddbf896ac20cc1a01bb89fa4e1b75e9f845b20b50862dc432de33"
+      }
+      provision "/us/usc/t26/s5000A/c/2" paragraph {
+        num "2" "(2)"
+        heading "Monthly penalty amounts"
+        chapeau "For purposes of paragraph (1)(A), the monthly penalty amount with respect to any taxpayer for any month during which any failure described in subsection (b)(1) occurred is an amount equal to " sup "1" "⁄" sub "12" " of the greater of the following amounts:"
+        provision "/us/usc/t26/s5000A/c/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Flat dollar amount"
+          chapeau "An amount equal to the lesser of—"
+          provision "/us/usc/t26/s5000A/c/2/A/i" clause {
+            num "i" "(i)"
+            content "the sum of the applicable dollar amounts for all individuals with respect to whom such failure occurred during such month, or"
+            hash "da60fa9417a6a4bdb7690b4f54dd3f9fccd1cd121fd66d848ff8ea5d94ae69e0"
+          }
+          provision "/us/usc/t26/s5000A/c/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "300 percent of the applicable dollar amount (determined without regard to paragraph (3)(C)) for the calendar year with or within which the taxable year ends."
+            hash "01b7be292483762252418c6a011c7768c0e04a2299e451e68ad4ed637cf3a407"
+          }
+          hash "ba87e8e2d05539a00ea1ad97150e94b22df5708bf1991d0d32e034891fd35125"
+        }
+        provision "/us/usc/t26/s5000A/c/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Percentage of income"
+          chapeau "An amount equal to the following percentage of the excess of the taxpayer’s household income for the taxable year over the amount of gross income specified in section 6012(a)(1) with respect to the taxpayer for the taxable year:"
+          provision "/us/usc/t26/s5000A/c/2/B/i" clause {
+            num "i" "(i)"
+            content "1.0 percent for taxable years beginning in 2014."
+            hash "cb2d758642254f8f4e8965a977ef79b58cdec283686c1d62af99beb4ffd63f07"
+          }
+          provision "/us/usc/t26/s5000A/c/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "2.0 percent for taxable years beginning in 2015."
+            hash "e740467862e4a5df34f169eb7c2f8a36b54a5b4ad536964af70baaa33b8fdb83"
+          }
+          provision "/us/usc/t26/s5000A/c/2/B/iii" clause {
+            num "iii" "(iii)"
+            content "Zero percent for taxable years beginning after 2015."
+            hash "c3f513455059e4610a96991373ddb4fe6eed474c3b1bd1490a38aff231202aa6"
+          }
+          hash "8f9912ee8781d4f5313b12358f530305f429260816981b121a576874b2ff4c3d"
+        }
+        hash "674f9a8e868804ab0bf3861c99035a79a308030ba86d52c4536f9b7eb9d5e866"
+      }
+      provision "/us/usc/t26/s5000A/c/3" paragraph {
+        num "3" "(3)"
+        heading "Applicable dollar amount"
+        chapeau "For purposes of paragraph (1)—"
+        provision "/us/usc/t26/s5000A/c/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Except as provided in subparagraphs (B) and (C), the applicable dollar amount is $0."
+          hash "22d19d96c4ea943ee284b5a003549e997029dc6f21570d318bef7cc06fbeeacc"
+        }
+        provision "/us/usc/t26/s5000A/c/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Phase in"
+          content "The applicable dollar amount is $95 for 2014 and $325 for 2015."
+          hash "4133ecccdc47e3d1509f3aa0280c199c5493f2850288248fd1a75c5450eef654"
+        }
+        provision "/us/usc/t26/s5000A/c/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Special rule for individuals under age 18"
+          content "If an applicable individual has not attained the age of 18 as of the beginning of a month, the applicable dollar amount with respect to such individual for the month shall be equal to one-half of the applicable dollar amount for the calendar year in which the month occurs."
+          hash "33c501c0938750383d3d934dcf93c5b2e04c7b6421fd571b4d35235467194488"
+        }
+        hash "6da0cf12eb6be453ac9e082a826e4f315dc5249e6717ea24644682c13e8b8eb6"
+      }
+      provision "/us/usc/t26/s5000A/c/4" paragraph {
+        num "4" "(4)"
+        heading "Terms relating to income and families"
+        chapeau "For purposes of this section—"
+        provision "/us/usc/t26/s5000A/c/4/A" subparagraph {
+          num "A" "(A)"
+          heading "Family size"
+          content "The family size involved with respect to any taxpayer shall be equal to the number of individuals for whom the taxpayer is allowed a deduction under section 151 (relating to allowance of deduction for personal exemptions) for the taxable year."
+          hash "351faa7a1ebfd2534cd122f58e5758c40d78a5c3f5b5ca0f1d1bf6db9948d139"
+        }
+        provision "/us/usc/t26/s5000A/c/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Household income"
+          chapeau "The term “household income” means, with respect to any taxpayer for any taxable year, an amount equal to the sum of—"
+          provision "/us/usc/t26/s5000A/c/4/B/i" clause {
+            num "i" "(i)"
+            content "the modified adjusted gross income of the taxpayer, plus"
+            hash "c245ce99c6852e843bfafbacf0ea13ad192d08c9f77ac4880b75e6333fe4738a"
+          }
+          provision "/us/usc/t26/s5000A/c/4/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "the aggregate modified adjusted gross incomes of all other individuals who—"
+            provision "/us/usc/t26/s5000A/c/4/B/ii/I" subclause {
+              num "I" "(I)"
+              content "were taken into account in determining the taxpayer’s family size under paragraph (1), and"
+              hash "d26673819c3d5d89c40567bb309eba85212e1cc9c42b8983b8984aa20250f9d4"
+            }
+            provision "/us/usc/t26/s5000A/c/4/B/ii/II" subclause {
+              num "II" "(II)"
+              content "were required to file a return of tax imposed by section 1 for the taxable year."
+              hash "628e137e99734fac538eb6cac56f17f84c1abb1d41934bd97b47df784162341c"
+            }
+            hash "506b2bfa02fcee30eea04eebe01061fd7012016ff4aba5f853697155bdbd8c7d"
+          }
+          hash "5a24989703a1ad079f2ad40c238abb9f8407385a3988ea91f57af7def67b05ea"
+        }
+        provision "/us/usc/t26/s5000A/c/4/C" subparagraph {
+          num "C" "(C)"
+          heading "Modified adjusted gross income"
+          chapeau "The term “modified adjusted gross income” means adjusted gross income increased by—"
+          provision "/us/usc/t26/s5000A/c/4/C/i" clause {
+            num "i" "(i)"
+            content "any amount excluded from gross income under section 911, and"
+            hash "5807c81a331dee255ab3c0ae0da0815f8db5f403a9f543e615722e0b0e9e94c0"
+          }
+          provision "/us/usc/t26/s5000A/c/4/C/ii" clause {
+            num "ii" "(ii)"
+            content "any amount of interest received or accrued by the taxpayer during the taxable year which is exempt from tax."
+            hash "f94de0d9b0502eb8e8416726315be3314ac6c3143dbce8265e14de360963c206"
+          }
+          hash "fe20e99fabfea5ae3d4ca9d2afa3fdf9c89eebcfe0731f277e883970c8cb2b29"
+        }
+        hash "162e4e404faed50646d9c2147cf38ddbcc42ef8e6a6187f67f32f8ddbf1a9b44"
+      }
+      hash "204b52c9a172acddff538bb1ab7a373173b4f6f59ace7737ff94107c5a1fa129"
+    }
+    provision "/us/usc/t26/s5000A/d" subsection {
+      num "d" "(d)"
+      heading "Applicable individual"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s5000A/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The term “applicable individual” means, with respect to any month, an individual other than an individual described in paragraph (2), (3), or (4)."
+        hash "53a4ced95463c8b1d854fed2203065c3de273671cb5338f94146aba4c32879d4"
+      }
+      provision "/us/usc/t26/s5000A/d/2" paragraph {
+        num "2" "(2)"
+        heading "Religious exemptions"
+        provision "/us/usc/t26/s5000A/d/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Religious conscience exemptions"
+          provision "/us/usc/t26/s5000A/d/2/A/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "Such term shall not include any individual for any month if such individual has in effect an exemption under section 1311(d)(4)(H) of the Patient Protection and Affordable Care Act which certifies that—"
+            provision "/us/usc/t26/s5000A/d/2/A/i/I" subclause {
+              num "I" "(I)"
+              content "such individual is a member of a recognized religious sect or division thereof which is described in section 1402(g)(1), and is adherent of established tenets or teachings of such sect or division as described in such section; or"
+              hash "a49fc6a6ece8d50947df0628f7696ca89292feb76cd527f2c676692cce3a1f10"
+            }
+            provision "/us/usc/t26/s5000A/d/2/A/i/II" subclause {
+              num "II" "(II)"
+              content "such individual is a member of a religious sect or division thereof which is not described in section 1402(g)(1), who relies solely on a religious method of healing, and for whom the acceptance of medical health services would be inconsistent with the religious beliefs of the individual."
+              hash "ea1ee5e23d7aee04203cff72865daf7ac117807328615540c16d4924065ebafa"
+            }
+            hash "c2cc27934a0c304914527e02a31ddeef62b767f97e9b0edc638f1c0f6601c9b3"
+          }
+          provision "/us/usc/t26/s5000A/d/2/A/ii" clause {
+            num "ii" "(ii)"
+            heading "Special rules"
+            provision "/us/usc/t26/s5000A/d/2/A/ii/I" subclause {
+              num "I" "(I)"
+              heading "Medical health services defined"
+              content "For purposes of this subparagraph, the term “medical health services” does not include routine dental, vision and hearing services, midwifery services, vaccinations, necessary medical services provided to children, services required by law or by a third party, and such other services as the Secretary of Health and Human Services may provide in implementing section 1311(d)(4)(H) of the Patient Protection and Affordable Care Act."
+              hash "5d69a58911c4b40dc7285252513ddfc31fb76e135ea442c92588b08bbe0218ec"
+            }
+            provision "/us/usc/t26/s5000A/d/2/A/ii/II" subclause {
+              num "II" "(II)"
+              heading "Attestation required"
+              content "Clause (i)(II) shall apply to an individual for months in a taxable year only if the information provided by the individual under section 1411(b)(5)(A) of such Act includes an attestation that the individual has not received medical health services during the preceding taxable year."
+              hash "e46688bd0598d2a8df8442a866a9c65d2e16a7b1b6db45bf4b0765c641584b11"
+            }
+            hash "578066bf207e98781abcb7c94bc151e87d15b4ec72d9029093b429e6800bee17"
+          }
+          hash "d33cfda9a0ac61ca9c2ac687ddd936d809bbb9d981586df47595b7aaefa7f934"
+        }
+        provision "/us/usc/t26/s5000A/d/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Health care sharing ministry"
+          provision "/us/usc/t26/s5000A/d/2/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "Such term shall not include any individual for any month if such individual is a member of a health care sharing ministry for the month."
+            hash "30e2bb30974cfcf4e9b47afd0568084abcbbcc219331e686fb645e619c359311"
+          }
+          provision "/us/usc/t26/s5000A/d/2/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Health care sharing ministry"
+            chapeau "The term “health care sharing ministry” means an organization—"
+            provision "/us/usc/t26/s5000A/d/2/B/ii/I" subclause {
+              num "I" "(I)"
+              content "which is described in section 501(c)(3) and is exempt from taxation under section 501(a),"
+              hash "e54426d945443ec15eabc149e63661b9b8cf05f6a6d9c7804f2871f49cc8bffe"
+            }
+            provision "/us/usc/t26/s5000A/d/2/B/ii/II" subclause {
+              num "II" "(II)"
+              content "members of which share a common set of ethical or religious beliefs and share medical expenses among members in accordance with those beliefs and without regard to the State in which a member resides or is employed,"
+              hash "370112b8c1e18e8e5aa43775f1521009851606278716fbfb329487c75a4472fa"
+            }
+            provision "/us/usc/t26/s5000A/d/2/B/ii/III" subclause {
+              num "III" "(III)"
+              content "members of which retain membership even after they develop a medical condition,"
+              hash "cad8cbc68929c8a5aeb2740bde1f9d03a8c39b0a5db4f37dda96c021a00663fc"
+            }
+            provision "/us/usc/t26/s5000A/d/2/B/ii/IV" subclause {
+              num "IV" "(IV)"
+              content "which (or a predecessor of which) has been in existence at all times since December 31, 1999, and medical expenses of its members have been shared continuously and without interruption since at least December 31, 1999, and"
+              hash "8b12c44284a619edb31798c6e3bbddaf4c4d9e08d6fb8e5cb408809101392416"
+            }
+            provision "/us/usc/t26/s5000A/d/2/B/ii/V" subclause {
+              num "V" "(V)"
+              content "which conducts an annual audit which is performed by an independent certified public accounting firm in accordance with generally accepted accounting principles and which is made available to the public upon request."
+              hash "55b92ea5c8e30becc8524cdce29a82e49ea9d8033454762f8eb55054e46a2e36"
+            }
+            hash "f85c6dcd363212f8a4343ae37b85b06a918bd229d106ad87996ea5c3793bad5b"
+          }
+          hash "aa761c5b340c9446d00ef4e4b9267607fbf90c5bb474c70bb90e8446b4997f9a"
+        }
+        hash "05d99ce869564f9bcc045815ca52438f091ef50063487717732275fd94b18bb6"
+      }
+      provision "/us/usc/t26/s5000A/d/3" paragraph {
+        num "3" "(3)"
+        heading "Individuals not lawfully present"
+        content "Such term shall not include an individual for any month if for the month the individual is not a citizen or national of the United States or an alien lawfully present in the United States."
+        hash "897516b92c213fdf676b1a3b13d903489bfdcb5fb71c7f92fafc5717a26ad3c9"
+      }
+      provision "/us/usc/t26/s5000A/d/4" paragraph {
+        num "4" "(4)"
+        heading "Incarcerated individuals"
+        content "Such term shall not include an individual for any month if for the month the individual is incarcerated, other than incarceration pending the disposition of charges."
+        hash "dab424fb0d34429594191388913dacec36c811b47924189f80a0529158bf4c44"
+      }
+      hash "b248514d950aeb73d0de864bdbab5d3acbd262cb32943f9dcba0e9613d696318"
+    }
+    provision "/us/usc/t26/s5000A/e" subsection {
+      num "e" "(e)"
+      heading "Exemptions"
+      chapeau "No penalty shall be imposed under subsection (a) with respect to—"
+      provision "/us/usc/t26/s5000A/e/1" paragraph {
+        num "1" "(1)"
+        heading "Individuals who cannot afford coverage"
+        provision "/us/usc/t26/s5000A/e/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Any applicable individual for any month if the applicable individual’s required contribution (determined on an annual basis) for coverage for the month exceeds 8 percent of such individual’s household income for the taxable year described in section 1412(b)(1)(B) of the Patient Protection and Affordable Care Act. For purposes of applying this subparagraph, the taxpayer’s household income shall be increased by any exclusion from gross income for any portion of the required contribution made through a salary reduction arrangement."
+          hash "cafb4de56e4185efa26a36393a9975c97664d9b6656a637e7ba625b5041a3fa0"
+        }
+        provision "/us/usc/t26/s5000A/e/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Required contribution"
+          chapeau "For purposes of this paragraph, the term “required contribution” means—"
+          provision "/us/usc/t26/s5000A/e/1/B/i" clause {
+            num "i" "(i)"
+            content "in the case of an individual eligible to purchase minimum essential coverage consisting of coverage through an eligible-employer-sponsored plan, the portion of the annual premium which would be paid by the individual (without regard to whether paid through salary reduction or otherwise) for self-only coverage, or"
+            hash "f004c7af895cabf3df825de95dbd583cba5b1f9fe82baf08b96c3971d10ea0e8"
+          }
+          provision "/us/usc/t26/s5000A/e/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "in the case of an individual eligible only to purchase minimum essential coverage described in subsection (f)(1)(C), the annual premium for the lowest cost bronze plan available in the individual market through the Exchange in the State in the rating area in which the individual resides (without regard to whether the individual purchased a qualified health plan through the Exchange), reduced by the amount of the credit allowable under section 36B for the taxable year (determined as if the individual was covered by a qualified health plan offered through the Exchange for the entire taxable year)."
+            hash "54ffe7f2dc774d3b0bbaca8b7b9d6a28f6cf1eb618729eb84b5d7a150a16dff3"
+          }
+          hash "65099e708e390ed240f70ff39e1c97808cd6014d8dba98c60d4bf8fdbe51c853"
+        }
+        provision "/us/usc/t26/s5000A/e/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Special rules for individuals related to employees"
+          content "For purposes of subparagraph (B)(i), if an applicable individual is eligible for minimum essential coverage through an employer by reason of a relationship to an employee, the determination under subparagraph (A) shall be made by reference to" mark "1" 1 " required contribution of the employee."
+          hash "6025c1bd2f9f933bbf37f901ce00ba58f9daf828806bd03b8a350c0ce8500902"
+        }
+        provision "/us/usc/t26/s5000A/e/1/D" subparagraph {
+          num "D" "(D)"
+          heading "Indexing"
+          content "In the case of plan years beginning in any calendar year after 2014, subparagraph (A) shall be applied by substituting for “8 percent” the percentage the Secretary of Health and Human Services determines reflects the excess of the rate of premium growth between the preceding calendar year and 2013 over the rate of income growth for such period."
+          hash "ed6aa83f2c1767d955bb23a7a110e80696468c3e24879ab90ebd96074e111a32"
+        }
+        hash "8831fbcf568e0a862574cf4b0921b9377b0bd2e6d6fe60bf9fd84df1e16e4c83"
+      }
+      provision "/us/usc/t26/s5000A/e/2" paragraph {
+        num "2" "(2)"
+        heading "Taxpayers with income below filing threshold"
+        content "Any applicable individual for any month during a calendar year if the individual’s household income for the taxable year described in section 1412(b)(1)(B) of the Patient Protection and Affordable Care Act is less than the amount of gross income specified in section 6012(a)(1) with respect to the taxpayer."
+        hash "793cead8ad4c669693546ad1f7b27d226875a60ffb5b4bc3fe5ddf43c8321548"
+      }
+      provision "/us/usc/t26/s5000A/e/3" paragraph {
+        num "3" "(3)"
+        heading "Members of Indian tribes"
+        content "Any applicable individual for any month during which the individual is a member of an Indian tribe (as defined in section 45A(c)(6))."
+        hash "51ca004d9ae779cc9fb8c2b117e2a57391918f00c83d109a1107ecc1726cb5f5"
+      }
+      provision "/us/usc/t26/s5000A/e/4" paragraph {
+        num "4" "(4)"
+        heading "Months during short coverage gaps"
+        provision "/us/usc/t26/s5000A/e/4/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Any month the last day of which occurred during a period in which the applicable individual was not covered by minimum essential coverage for a continuous period of less than 3 months."
+          hash "fdfee81cf07e5c35d5bca0847e09eb611d6e3f037f4bcae6ce12f3a75d44288e"
+        }
+        provision "/us/usc/t26/s5000A/e/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Special rules"
+          chapeau "For purposes of applying this paragraph—"
+          provision "/us/usc/t26/s5000A/e/4/B/i" clause {
+            num "i" "(i)"
+            content "the length of a continuous period shall be determined without regard to the calendar years in which months in such period occur,"
+            hash "fbe7cd9d9f2b6807d1bc743feaedfc6c6917dc3f6f6946069b1dd6eccdf00cc6"
+          }
+          provision "/us/usc/t26/s5000A/e/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "if a continuous period is greater than the period allowed under subparagraph (A), no exception shall be provided under this paragraph for any month in the period, and"
+            hash "8406841c4339b9b1930b9366025e64fd86719f04aed1606990eda606b3757124"
+          }
+          provision "/us/usc/t26/s5000A/e/4/B/iii" clause {
+            num "iii" "(iii)"
+            content "if there is more than 1 continuous period described in subparagraph (A) covering months in a calendar year, the exception provided by this paragraph shall only apply to months in the first of such periods."
+            hash "6a613ea821f8d8eded0f9ac50254d93009180bac355df97c19aad6b030e4e7ed"
+          }
+          continuation "The Secretary shall prescribe rules for the collection of the penalty imposed by this section in cases where continuous periods include months in more than 1 taxable year."
+          hash "4eb46eeb2b982429e8a1d045eb213866151d055d1502ebc9b9bbc3551d477454"
+        }
+        hash "f741489a380a90c07ed1514bd8f618cf971c51a506cae2283b7d74b3d5416dc0"
+      }
+      provision "/us/usc/t26/s5000A/e/5" paragraph {
+        num "5" "(5)"
+        heading "Hardships"
+        content "Any applicable individual who for any month is determined by the Secretary of Health and Human Services under section 1311(d)(4)(H) to have suffered a hardship with respect to the capability to obtain coverage under a qualified health plan."
+        hash "ebff136b371017191727322fce1d74a7aac4abc61716003978dbd81c536321d2"
+      }
+      hash "cb30d2cfa0f8407aae3c2152e0e9f968786232e49d9aa2afbb5ffb01082eefd1"
+    }
+    provision "/us/usc/t26/s5000A/f" subsection {
+      num "f" "(f)"
+      heading "Minimum essential coverage"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s5000A/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The term “minimum essential coverage” means any of the following:"
+        provision "/us/usc/t26/s5000A/f/1/A" subparagraph {
+          num "A" "(A)"
+          heading "Government sponsored programs"
+          chapeau "Coverage under—"
+          provision "/us/usc/t26/s5000A/f/1/A/i" clause {
+            num "i" "(i)"
+            content "the Medicare program under part A of title XVIII of the Social Security Act,"
+            hash "ee289961aafbb25bf1adc1754388971a99817581de0d47069bc8c34fcfcd7009"
+          }
+          provision "/us/usc/t26/s5000A/f/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the Medicaid program under title XIX of the Social Security Act,"
+            hash "e4a4a7af07a14d7bd93d9c4f0b7d0931b373a5d00433a94b366f4eb89500597d"
+          }
+          provision "/us/usc/t26/s5000A/f/1/A/iii" clause {
+            num "iii" "(iii)"
+            content "the CHIP program under title XXI of the Social Security Act or under a qualified CHIP look-alike program (as defined in section 2107(g) of the Social Security Act),"
+            hash "1f5e5112d096c78f8668b52310a7113d1a1cf4ab90429c761862bde9b688e6dd"
+          }
+          provision "/us/usc/t26/s5000A/f/1/A/iv" clause {
+            num "iv" "(iv)"
+            content "medical coverage under chapter 55 of title 10, United States Code, including coverage under the TRICARE program;" mark "2" 2
+            hash "4f14bd52c50f46e96bb4fd35356d87b8e2616f5a9d59ec127a18e1dbab9ed0f9"
+          }
+          provision "/us/usc/t26/s5000A/f/1/A/v" clause {
+            num "v" "(v)"
+            content "a health care program under chapter 17 or 18 of title 38, United States Code, as determined by the Secretary of Veterans Affairs, in coordination with the Secretary of Health and Human Services and the Secretary,"
+            hash "c6c1c83f3cc454eca6ce82ffa527f96fcd0073feb876451047a501c5918b61b0"
+          }
+          provision "/us/usc/t26/s5000A/f/1/A/vi" clause {
+            num "vi" "(vi)"
+            content "a health plan under " ["section 2504(e) of title 22" -> "/us/usc/t22/s2504/e"] ", United States Code (relating to Peace Corps volunteers); " sup "2" " or"
+            hash "08053e7ac8d8af89eb4f30b78a4ada2583c26a7effd25755d70f51390035cedd"
+          }
+          provision "/us/usc/t26/s5000A/f/1/A/vii" clause {
+            num "vii" "(vii)"
+            content "the Nonappropriated Fund Health Benefits Program of the Department of Defense, established under section 349 of the National Defense Authorization Act for Fiscal Year 1995 (" ["Public Law 103–337" -> "/us/pl/103/337"] "; " ["10 U.S.C. 1587" -> "/us/usc/t10/s1587"] " note)."
+            hash "b1e05c27d3f1784563fedd10a573b5793801411837bb23813a451c44bb2b7e18"
+          }
+          hash "b0aaec4b72ab9e6e697f9d2b9e6acf9174aafb464723a047d06c351eff6ec73f"
+        }
+        provision "/us/usc/t26/s5000A/f/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Employer-sponsored plan"
+          content "Coverage under an eligible employer-sponsored plan."
+          hash "f97f21f7937a91ec92ec008105401729efda87a3ed63230122deddab39ca77e8"
+        }
+        provision "/us/usc/t26/s5000A/f/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Plans in the individual market"
+          content "Coverage under a health plan offered in the individual market within a State."
+          hash "5d6f7fd6b7c95ce6607c40da4d4d79d6bf0105a00b012feda8d6b081de125cce"
+        }
+        provision "/us/usc/t26/s5000A/f/1/D" subparagraph {
+          num "D" "(D)"
+          heading "Grandfathered health plan"
+          content "Coverage under a grandfathered health plan."
+          hash "054047056b773f766dbd58b8ea6e1fb91fa9b39a57a4a52ee2180a1c81d03748"
+        }
+        provision "/us/usc/t26/s5000A/f/1/E" subparagraph {
+          num "E" "(E)"
+          heading "Other coverage"
+          content "Such other health benefits coverage, such as a State health benefits risk pool, as the Secretary of Health and Human Services, in coordination with the Secretary, recognizes for purposes of this subsection."
+          hash "b804e60cd6f0e9c45c16b0c0faa3f6f89a11c39ae17081b57a691965036837c6"
+        }
+        hash "ea7e62ba48a5401f74d0846265362878b649d030ad6a445fb4fa3054f5c6c9f6"
+      }
+      provision "/us/usc/t26/s5000A/f/2" paragraph {
+        num "2" "(2)"
+        heading "Eligible employer-sponsored plan"
+        chapeau "The term “eligible employer-sponsored plan” means, with respect to any employee, a group health plan or group health insurance coverage offered by an employer to the employee which is—"
+        provision "/us/usc/t26/s5000A/f/2/A" subparagraph {
+          num "A" "(A)"
+          content "a governmental plan (within the meaning of section 2791(d)(8) of the Public Health Service Act), or"
+          hash "9ec23dba1de2f1d4fc9304364922c86ee5e634c2754e38eacd8a916096359b0f"
+        }
+        provision "/us/usc/t26/s5000A/f/2/B" subparagraph {
+          num "B" "(B)"
+          content "any other plan or coverage offered in the small or large group market within a State."
+          hash "c31d09b1470a6017bd342fbfa7a0c3e94e3f9cb5832e0b41545dc74e208126d5"
+        }
+        continuation "Such term shall include a grandfathered health plan described in paragraph (1)(D) offered in a group market."
+        hash "8c619cdcde513cdcfccd09195970c569aa76f70bc47d6fe8fc327e59e256e4cd"
+      }
+      provision "/us/usc/t26/s5000A/f/3" paragraph {
+        num "3" "(3)"
+        heading "Excepted benefits not treated as minimum essential coverage"
+        chapeau "The term “minimum essential coverage” shall not include health insurance coverage which consists of coverage of excepted benefits—"
+        provision "/us/usc/t26/s5000A/f/3/A" subparagraph {
+          num "A" "(A)"
+          content "described in paragraph (1) of subsection (c) of section 2791 of the Public Health Service Act; or"
+          hash "8b5d9ab84887a99d0ba93ee6b5794d72f7b787f51b27a828020ebe5f0bc3fc1b"
+        }
+        provision "/us/usc/t26/s5000A/f/3/B" subparagraph {
+          num "B" "(B)"
+          content "described in paragraph (2), (3), or (4) of such subsection if the benefits are provided under a separate policy, certificate, or contract of insurance."
+          hash "343751a46900dffbce7d432127785e16603bfcbf0378df7c7fb69e34e87d51b7"
+        }
+        hash "2c7075a204e156d1e68571f19b91097029343bfb248d17fd01a67c2934b6ea9b"
+      }
+      provision "/us/usc/t26/s5000A/f/4" paragraph {
+        num "4" "(4)"
+        heading "Individuals residing outside United States or residents of territories"
+        chapeau "Any applicable individual shall be treated as having minimum essential coverage for any month—"
+        provision "/us/usc/t26/s5000A/f/4/A" subparagraph {
+          num "A" "(A)"
+          content "if such month occurs during any period described in subparagraph (A) or (B) of section 911(d)(1) which is applicable to the individual, or"
+          hash "438b2e3dafe8b4090d63be7b4f98f2fb92add2d640c4126a6a314916823fb713"
+        }
+        provision "/us/usc/t26/s5000A/f/4/B" subparagraph {
+          num "B" "(B)"
+          content "if such individual is a bona fide resident of any possession of the United States (as determined under section 937(a)) for such month."
+          hash "0476eb6a192ec0b3cd38aace6161352d413bbec4383dc21893e1f5fb8dc858a3"
+        }
+        hash "9be1566eee5f436cc45890bac8eaea5be38826bab4b57890dbaeebe631493b25"
+      }
+      provision "/us/usc/t26/s5000A/f/5" paragraph {
+        num "5" "(5)"
+        heading "Insurance-related terms"
+        content "Any term used in this section which is also used in title I of the Patient Protection and Affordable Care Act shall have the same meaning as when used in such title."
+        hash "2def4c37b9be8f9009b847768bf573177065c4ca77a815f26330b073c1ae4d6f"
+      }
+      hash "7d2cb7302f927153585a57c88013cf9ebed479954a9255ddffda69bea77ef0f8"
+    }
+    provision "/us/usc/t26/s5000A/g" subsection {
+      num "g" "(g)"
+      heading "Administration and procedure"
+      provision "/us/usc/t26/s5000A/g/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The penalty provided by this section shall be paid upon notice and demand by the Secretary, and except as provided in paragraph (2), shall be assessed and collected in the same manner as an assessable penalty under subchapter B of chapter 68."
+        hash "7292a0a0c4d95aa5cfd6e0d2e309b45fc333da20ca6828af9db274daa1cd5cb6"
+      }
+      provision "/us/usc/t26/s5000A/g/2" paragraph {
+        num "2" "(2)"
+        heading "Special rules"
+        chapeau "Notwithstanding any other provision of law—"
+        provision "/us/usc/t26/s5000A/g/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Waiver of criminal penalties"
+          content "In the case of any failure by a taxpayer to timely pay any penalty imposed by this section, such taxpayer shall not be subject to any criminal prosecution or penalty with respect to such failure."
+          hash "04f700ab97728cabb43bb75adf377a69a681c62d9b4445d5d81565ba911a1478"
+        }
+        provision "/us/usc/t26/s5000A/g/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitations on liens and levies"
+          chapeau "The Secretary shall not—"
+          provision "/us/usc/t26/s5000A/g/2/B/i" clause {
+            num "i" "(i)"
+            content "file notice of lien with respect to any property of a taxpayer by reason of any failure to pay the penalty imposed by this section, or"
+            hash "dd4b6b35eacdd0b0023dcc25ed1e177bbca8c5638f836c2a3a42069b13b9726a"
+          }
+          provision "/us/usc/t26/s5000A/g/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "levy on any such property with respect to such failure."
+            hash "7f0a9bc42983c8bef06b1199d0cf8279b99202456210a64f3dd602be033c1c38"
+          }
+          hash "d9f44f3e033c7dbefbb137b460b96482687dd8ebdf0937645f9ac3f4947cc152"
+        }
+        hash "40c9589668cf2774bf01d5f5b1f47d1ef90bf194b9615b74be8483a93935490f"
+      }
+      hash "574014ca0a8bc32db8dffdaece72a1ad9ba0d7dada1901e72ae88be24af2c9dc"
+    }
+    hash "52c7166d5e272f3647999587951e7c3ff2756fa1d767561f360628b684537cf9"
+  }
+  credit "(Added and amended " ["Pub. L. 111–148, title I, § 1501(b)" -> "/us/pl/111/148/tI/s1501/b"] ", title X, § 10106(b)–(d), Mar. 23, 2010, " ["124 Stat. 244" -> "/us/stat/124/244"] ", 909, 910; " ["Pub. L. 111–152, title I" -> "/us/pl/111/152/tI"] ", §§ 1002, 1004(a)(1)(C), (2)(B), Mar. 30, 2010, " ["124 Stat. 1032" -> "/us/stat/124/1032"] ", 1034; " ["Pub. L. 111–159, § 2(a)" -> "/us/pl/111/159/s2/a"] ", Apr. 26, 2010, " ["124 Stat. 1123" -> "/us/stat/124/1123"] "; " ["Pub. L. 111–173, § 1(a)" -> "/us/pl/111/173/s1/a"] ", May 27, 2010, " ["124 Stat. 1215" -> "/us/stat/124/1215"] "; " ["Pub. L. 115–97, title I" -> "/us/pl/115/97/tI"] ", §§ 11002(d)(1)(GG), 11081(a), Dec. 22, 2017, " ["131 Stat. 2060" -> "/us/stat/131/2060"] ", 2092; " ["Pub. L. 115–120, div. C, § 3002(g)(2)(A)" -> "/us/pl/115/120/dC/s3002/g/2/A"] ", Jan. 22, 2018, " ["132 Stat. 35" -> "/us/stat/132/35"] "; " ["Pub. L. 115–271, title IV, § 4003(a)" -> "/us/pl/115/271/tIV/s4003/a"] ", Oct. 24, 2018, " ["132 Stat. 3959" -> "/us/stat/132/3959"] "; " ["Pub. L. 119–21, title VII, § 71301(d)" -> "/us/pl/119/21/tVII/s71301/d"] ", July 4, 2025, " ["139 Stat. 322" -> "/us/stat/139/322"] ".)"
+  note "/us/usc/t26/s5000A/note/ungrouped/pl.119.21/amendment-of-subsection-d-3" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Amendment of Subsection (d)(3)"
+    p ["Pub. L. 119–21, title VII, § 71301(d)" -> "/us/pl/119/21/tVII/s71301/d"] ", (e), July 4, 2025, " ["139 Stat. 322" -> "/us/stat/139/322"] ", provided that, applicable to taxable years beginning after Dec. 31, 2026, subsection (d)(3) of this section is amended by striking “an alien lawfully present in the United States” and inserting “an eligible alien (within the meaning of section 36B(e)(2))”. See 2025 Amendment note below."
+    hash "abf0880e6a5145707ea8b0ca47376bb9f3cf6ec6137e280152d74f146feb938c"
+  }
+  note "/us/usc/t26/s5000A/note/ungrouped/nolaw/inflation-adjusted-items-for-certain-years" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Inflation Adjusted Items for Certain Years"
+    p "For inflation adjustment of certain items in this section, see Revenue Procedures listed in a table under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "d6d5516f71473e2c68805fff2b0ce6084e360586241fa5164e09d304f767d950"
+  }
+  note "/us/usc/t26/s5000A/note/editorialNotes/pl.111.148/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Patient Protection and Affordable Care Act and such Act, referred to in subsecs. (d)(2)(A), (e)(1)(A), (2), and (f)(5), are " ["Pub. L. 111–148" -> "/us/pl/111/148"] ", Mar. 23, 2010, " ["124 Stat. 119" -> "/us/stat/124/119"] ". Title I of the Act enacted chapter 157 of Title 42, The Public Health and Welfare, and enacted, amended, and transferred numerous other sections and notes in the Code. Sections 1311(d)(4)(H), 1411(b)(5)(A), and 1412(b)(1)(B) of the Act are classified to sections 18031(d)(4)(H), 18081(b)(5)(A), and 18082(b)(1)(B), respectively, of Title 42. For complete classification of this Act to the Code, see Short Title note set out under " ["section 18001 of Title 42" -> "/us/usc/t42/s18001"] " and Tables."
+    p "The Social Security Act, referred to in subsec. (f)(1)(A)(i) to (iii), is " ["act Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", " ["49 Stat. 620" -> "/us/stat/49/620"] ". Part A of title XVIII of the Act is classified generally to part A (§ 1395c et seq.) of subchapter XVIII of chapter 7 of Title 42, The Public Health and Welfare. Titles XIX and XXI of the Act are classified generally to subchapters XIX (§ 1396 et seq.) and XXI (§ 1397aa et seq.), respectively, of chapter 7 of Title 42. Section 2107(g) of the Act is classified to " ["section 1397gg(g) of Title 42" -> "/us/usc/t42/s1397gg/g"] ". For complete classification of this Act to the Code, see " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] " and Tables."
+    p "Section 2791 of the Public Health Service Act, referred to in subsec. (f)(2)(A), (3), is classified to " ["section 300gg–91 of Title 42" -> "/us/usc/t42/s300gg–91"] ", The Public Health and Welfare."
+    hash "f42e796ebcba1f63c9b8cf454fb1128b2a76e7a25fc415904570bc39ba0e570b"
+  }
+  note "/us/usc/t26/s5000A/note/editorialNotes/pl.119.21/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (d)(3). " ["Pub. L. 119–21" -> "/us/pl/119/21"] " substituted “an eligible alien (within the meaning of section 36B(e)(2))” for “an alien lawfully present in the United States”."
+    p "2018—Subsec. (d)(2)(A). " ["Pub. L. 115–271" -> "/us/pl/115/271"] " amended subpar. (A) generally. Prior to amendment, text read as follows: “Such term shall not include any individual for any month if such individual has in effect an exemption under section 1311(d)(4)(H) of the Patient Protection and Affordable Care Act which certifies that such individual is—"
+    p "“(i) a member of a recognized religious sect or division thereof which is described in section 1402(g)(1), and"
+    p "“(ii) an adherent of established tenets or teachings of such sect or division as described in such section.”"
+    p "Subsec. (f)(1)(A)(iii). " ["Pub. L. 115–120" -> "/us/pl/115/120"] " inserted “or under a qualified CHIP look-alike program (as defined in section 2107(g) of the Social Security Act)” before comma at end."
+    p "2017—Subsec. (c)(2)(B)(iii). " ["Pub. L. 115–97, § 11081(a)(1)" -> "/us/pl/115/97/s11081/a/1"] ", substituted “Zero percent” for “2.5 percent”."
+    p "Subsec. (c)(3)(A). " ["Pub. L. 115–97, § 11081(a)(2)(A)" -> "/us/pl/115/97/s11081/a/2/A"] ", substituted “$0” for “$695”."
+    p "Subsec. (c)(3)(D). " ["Pub. L. 115–97, § 11081(a)(2)(B)" -> "/us/pl/115/97/s11081/a/2/B"] ", struck out subpar. (D). Text read as follows: “In the case of any calendar year beginning after 2016, the applicable dollar amount shall be equal to $695, increased by an amount equal to—"
+    p "“(i) $695, multiplied by"
+    p "“(ii) the cost-of-living adjustment determined under section 1(f)(3) for the calendar year, determined by substituting ‘calendar year 2015’ for ‘calendar year 2016’ in subparagraph (A)(ii) thereof."
+    p "If the amount of any increase under clause (i) is not a multiple of $50, such increase shall be rounded to the next lowest multiple of $50.”"
+    p "Subsec. (c)(3)(D)(ii). " ["Pub. L. 115–97, § 11002(d)(1)(GG)" -> "/us/pl/115/97/s11002/d/1/GG"] ", substituted “for ‘calendar year 2016’ in subparagraph (A)(ii)” for “for ‘calendar year 1992’ in subparagraph (B)”."
+    p "2010—Subsec. (b)(1). " ["Pub. L. 111–148, § 10106(b)(1)" -> "/us/pl/111/148/s10106/b/1"] ", amended par. (1) generally. Prior to amendment, text read as follows: “If an applicable individual fails to meet the requirement of subsection (a) for 1 or more months during any calendar year beginning after 2013, then, except as provided in subsection (d), there is hereby imposed a penalty with respect to the individual in the amount determined under subsection (c).”"
+    p "Subsec. (c)(1), (2). " ["Pub. L. 111–148, § 10106(b)(2)" -> "/us/pl/111/148/s10106/b/2"] ", amended pars. (1) and (2) generally. Prior to amendment pars. (1) and (2) related to the amount of and dollar limitations on penalty for failure to maintain minimum essential coverage."
+    p "Subsec. (c)(2)(B). " ["Pub. L. 111–152, § 1002(a)(1)(A)" -> "/us/pl/111/152/s1002/a/1/A"] ", inserted “the excess of” before “the taxpayer’s household income” and “for the taxable year over the amount of gross income specified in section 6012(a)(1) with respect to the taxpayer” before “for the taxable year” in introductory provisions."
+    p "Subsec. (c)(2)(B)(i). " ["Pub. L. 111–152, § 1002(a)(1)(B)" -> "/us/pl/111/152/s1002/a/1/B"] ", substituted “1.0” for “0.5”."
+    p "Subsec. (c)(2)(B)(ii). " ["Pub. L. 111–152, § 1002(a)(1)(C)" -> "/us/pl/111/152/s1002/a/1/C"] ", substituted “2.0” for “1.0”."
+    p "Subsec. (c)(2)(B)(iii). " ["Pub. L. 111–152, § 1002(a)(1)(D)" -> "/us/pl/111/152/s1002/a/1/D"] ", substituted “2.5” for “2.0”."
+    p "Subsec. (c)(3)(A). " ["Pub. L. 111–152, § 1002(a)(2)(A)" -> "/us/pl/111/152/s1002/a/2/A"] ", substituted “$695” for “$750”."
+    p "Subsec. (c)(3)(B). " ["Pub. L. 111–152, § 1002(a)(2)(B)" -> "/us/pl/111/152/s1002/a/2/B"] ", substituted “$325” for “$495”."
+    p ["Pub. L. 111–148, § 10106(b)(3)" -> "/us/pl/111/148/s10106/b/3"] ", substituted “$495” for “$350”."
+    p "Subsec. (c)(3)(D). " ["Pub. L. 111–152, § 1002(a)(2)(C)" -> "/us/pl/111/152/s1002/a/2/C"] ", substituted “$695” for “$750” in introductory provisions and cl. (i)."
+    p "Subsec. (c)(4)(B)(i), (ii). " ["Pub. L. 111–152, § 1004(a)(1)(C)" -> "/us/pl/111/152/s1004/a/1/C"] ", substituted “modified adjusted gross” for “modified gross”."
+    p "Subsec. (c)(4)(C). " ["Pub. L. 111–152, § 1004(a)(2)(B)" -> "/us/pl/111/152/s1004/a/2/B"] ", amended subpar. (C) generally. Prior to amendment, text read as follows: “The term ‘modified gross income’ means gross income—"
+    p "“(i) decreased by the amount of any deduction allowable under paragraph (1), (3), (4), or (10) of section 62(a),"
+    p "“(ii) increased by the amount of interest received or accrued during the taxable year which is exempt from tax imposed by this chapter, and"
+    p "“(iii) determined without regard to sections 911, 931, and 933.”"
+    p "Subsec. (c)(4)(D). " ["Pub. L. 111–152, § 1002(b)(1)" -> "/us/pl/111/152/s1002/b/1"] ", struck out subpar. (D). Text read as follows:"
+    p "“(i) In general.—The term ‘poverty line’ has the meaning given that term in section 2110(c)(5) of the Social Security Act (" ["42 U.S.C. 1397jj(c)(5)" -> "/us/usc/t42/s1397jj/c/5"] ")."
+    p "“(ii) Poverty line used.—In the case of any taxable year ending with or within a calendar year, the poverty line used shall be the most recently published poverty line as of the 1st day of such calendar year.”"
+    p "Subsec. (d)(2)(A). " ["Pub. L. 111–148, § 10106(c)" -> "/us/pl/111/148/s10106/c"] ", amended subpar. (A) generally. Prior to amendment, text read as follows: “Such term shall not include any individual for any month if such individual has in effect an exemption under section 1311(d)(4)(H) of the Patient Protection and Affordable Care Act which certifies that such individual is a member of a recognized religious sect or division thereof described in section 1402(g)(1) and an adherent of established tenets or teachings of such sect or division as described in such section.”"
+    p "Subsec. (e)(1)(C). " ["Pub. L. 111–148, § 10106(d)" -> "/us/pl/111/148/s10106/d"] ", amended subpar. (C) generally. Prior to amendment, text read as follows: “For purposes of subparagraph (B)(i), if an applicable individual is eligible for minimum essential coverage through an employer by reason of a relationship to an employee, the determination shall be made by reference to the affordability of the coverage to the employee.”"
+    p "Subsec. (e)(2). " ["Pub. L. 111–152, § 1002(b)(2)" -> "/us/pl/111/152/s1002/b/2"] ", substituted “below filing threshold” for “under 100 percent of poverty line” in heading and “the amount of gross income specified in section 6012(a)(1) with respect to the taxpayer.” for “100 percent of the poverty line for the size of the family involved (determined in the same manner as under subsection (b)(4)).” in text."
+    p "Subsec. (f)(1)(A)(iv). " ["Pub. L. 111–159, § 2(a)(1)" -> "/us/pl/111/159/s2/a/1"] ", added cl. (iv) and struck out former cl. (iv) which read as follows: “the TRICARE for Life program,”."
+    p "Subsec. (f)(1)(A)(v). " ["Pub. L. 111–173, § 1(a)" -> "/us/pl/111/173/s1/a"] ", amended cl. (v) generally. Prior to amendment, cl. (v) read as follows: “the veteran’s health care program under chapter 17 of title 38, United States Code,”."
+    p "Subsec. (f)(1)(A)(vii). " ["Pub. L. 111–159, § 2(a)(2)" -> "/us/pl/111/159/s2/a/2"] "–(4), added cl. (vii)."
+    hash "126c1e53f20e1bc4fa1def02f20c00dac57e0180acedf83203579b9f2bb6fb63"
+  }
+  note "/us/usc/t26/s5000A/note/statutoryNotes/pl.119.21/effective-date-of-2025-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2025 Amendment"
+    p "Amendment by " ["Pub. L. 119–21" -> "/us/pl/119/21"] ", applicable to taxable years beginning after Dec. 31, 2026, see " ["section 71301(e) of Pub. L. 119–21" -> "/us/pl/119/21/s71301/e"] ", set out as a note under " ["section 36B of this title" -> "/us/usc/t26/s36B"] "."
+    hash "e12d89081e40ec012280b13e5a636dff59385003735992cdab9141c6cac2758f"
+  }
+  note "/us/usc/t26/s5000A/note/statutoryNotes/pl.115.271/effective-date-of-2018-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p ["Pub. L. 115–271, title IV, § 4003(b)" -> "/us/pl/115/271/tIV/s4003/b"] ", Oct. 24, 2018, " ["132 Stat. 3960" -> "/us/stat/132/3960"] ", provided that:"
+    quoted "/us/pl/115/271/tIV/s4003/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall apply to taxable years beginning after December 31, 2018.”"
+    }
+    p ["Pub. L. 115–120, div. C, § 3002(g)(2)(B)" -> "/us/pl/115/120/dC/s3002/g/2/B"] ", Jan. 22, 2018, " ["132 Stat. 35" -> "/us/stat/132/35"] ", provided that:"
+    quoted "/us/pl/115/120/dC/s3002/g/2/B" {
+      p "“The amendment made by subparagraph (A) [amending this section] shall apply with respect to taxable years beginning after December 31, 2017.”"
+    }
+    hash "475eb859cea97a940dbf5b3bb55b3fb40cf946ae9c089f9b41f308f23a78d97e"
+  }
+  note "/us/usc/t26/s5000A/note/statutoryNotes/pl.115.97/effective-date-of-2017-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2017 Amendment"
+    p "Amendment by " ["section 11002(d)(1)(GG) of Pub. L. 115–97" -> "/us/pl/115/97/s11002/d/1/GG"] " applicable to taxable years beginning after Dec. 31, 2017, see " ["section 11002(e) of Pub. L. 115–97" -> "/us/pl/115/97/s11002/e"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    p ["Pub. L. 115–97, title I, § 11081(b)" -> "/us/pl/115/97/tI/s11081/b"] ", Dec. 22, 2017, " ["131 Stat. 2092" -> "/us/stat/131/2092"] ", provided that:"
+    quoted "/us/pl/115/97/tI/s11081/b" {
+      p "“The amendments made by this section [amending this section] shall apply to months beginning after December 31, 2018.”"
+    }
+    hash "89a8dcb208ee54f9b57491feca10ebd8ae8923b50af50201a730b53d3ece7ec2"
+  }
+  note "/us/usc/t26/s5000A/note/statutoryNotes/pl.111.173/effective-date-of-2010-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2010 Amendment"
+    p ["Pub. L. 111–173, § 1(b)" -> "/us/pl/111/173/s1/b"] ", May 27, 2010, " ["124 Stat. 1215" -> "/us/stat/124/1215"] ", provided that:"
+    quoted "/us/pl/111/173/s1/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall take effect as if included in section 1501(b) of the Patient Protection and Affordable Care Act [" ["Pub. L. 111–148" -> "/us/pl/111/148"] "].”"
+    }
+    p ["Pub. L. 111–159, § 2(b)" -> "/us/pl/111/159/s2/b"] ", Apr. 26, 2010, " ["124 Stat. 1123" -> "/us/stat/124/1123"] ", provided that:"
+    quoted "/us/pl/111/159/s2/b" {
+      p "“The amendments made by this section [amending this section] shall take effect as if included in section 1501(b) of the Patient Protection and Affordable Care Act [" ["Pub. L. 111–148" -> "/us/pl/111/148"] "] and shall be executed immediately after the amendments made by such section 1501(b).”"
+    }
+    hash "9b54229be9dd3f14162fc435132a470cc0b118375c0e6c7dc4655ea871439b20"
+  }
+  note "/us/usc/t26/s5000A/note/statutoryNotes/pl.111.148/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 111–148, title I, § 1501(d)" -> "/us/pl/111/148/tI/s1501/d"] ", Mar. 23, 2010, " ["124 Stat. 249" -> "/us/stat/124/249"] ", provided that:"
+    quoted "/us/pl/111/148/tI/s1501/d" {
+      p "“The amendments made by this section [enacting this section and " ["section 18091 of Title 42" -> "/us/usc/t42/s18091"] ", The Public Health and Welfare] shall apply to taxable years ending after December 31, 2013.”"
+    }
+    hash "719b841513479c4aed6b557d26ec37fa1c71f359571eaa8b4ae67ca9f37067f7"
+  }
+  note "/us/usc/t26/s5000A/note/statutoryNotes/pl.115.271/construction-of-2018-amendment" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Construction of 2018 Amendment"
+    p ["Pub. L. 115–271, title IV, § 4003(c)" -> "/us/pl/115/271/tIV/s4003/c"] ", Oct. 24, 2018, " ["132 Stat. 3960" -> "/us/stat/132/3960"] ", provided that:"
+    quoted "/us/pl/115/271/tIV/s4003/c" {
+      p "“Nothing in the amendment made by subsection (a) [amending this section] shall preempt any State law requiring the provision of medical treatment for children, especially those who are seriously ill.”"
+    }
+    hash "4727e9883abc6e9238869a2b1749d6a62286528892fff791a2685b7ae5d25abb"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be followed by “the”."
+  }
+  footnote 2 "2" {
+    p "So in original. The semicolon probably should be a comma."
+  }
+  definition "/us/usc/t26/s5000A/c/4/B" {
+    term "household income"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/c/4/C" {
+    term "modified adjusted gross income"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/d/1" {
+    term "applicable individual"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/d/2/A/ii/I" {
+    term "medical health services"
+    kind does_not_include
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s5000A/d/2/A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/d/2/B/ii" {
+    term "health care sharing ministry"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/e/1/B" {
+    term "required contribution"
+    kind means
+    words "For purposes of this paragraph"
+    region "/us/usc/t26/s5000A/e/1"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/f/1" {
+    term "minimum essential coverage"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/f/2" {
+    term "eligible employer-sponsored plan"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  definition "/us/usc/t26/s5000A/f/3" {
+    term "minimum essential coverage"
+    kind does_not_include
+    words "For purposes of this section"
+    region "/us/usc/t26/s5000A"
+    basis restated
+  }
+  layers {
+    operative "52c7166d5e272f3647999587951e7c3ff2756fa1d767561f360628b684537cf9"
+    enacted "e40e06e2c830a6a79e6e5a636c3d0f7c3f7913106a0bb4737ef62e9af118509b"
+    editorial "0714377b7751211ad88787169a51b8fcfeaba6e371f657381c43b410287e2911"
+  }
+}

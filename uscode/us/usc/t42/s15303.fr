@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s15303" {
+  within "/us/usc/t42/ch146/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s15303" section {
+    num "15303" "§ 15303."
+    heading "Transferred"
+    status transferred
+    hash "f788c43c776457aaebc29295d5579f23133de233b30de7a78a35fa9a262f5bff"
+  }
+  note "/us/usc/t42/s15303/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 15303 was editorially reclassified as " ["section 20903 of Title 52" -> "/us/usc/t52/s20903"] ", Voting and Elections."
+    hash "524fdda2dd1c4f97c6efe1eef1f00acafbab66edd0579f395564be6b4237d814"
+  }
+  layers {
+    operative "f788c43c776457aaebc29295d5579f23133de233b30de7a78a35fa9a262f5bff"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c1b2882afb92aef6abc41798aa3f05087dfac5403a613360fa77bec2ab8dc1e1"
+  }
+}

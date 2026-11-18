@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t42/s3716" {
+  within "/us/usc/t42/ch46/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s3716" section {
+    num "3716" "§ 3716."
+    heading "Transferred"
+    status transferred
+    hash "beacb152e03b02a23dec7e48d7bd9e6a5638b9b732cfde0916b2918c49af69c8"
+  }
+  note "/us/usc/t42/s3716/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 3716 was editorially reclassified as " ["section 30503 of Title 34" -> "/us/usc/t34/s30503"] ", Crime Control and Law Enforcement."
+    hash "6e64a845819745ddf86eee0e2b1a66778839dbca87f5777747cbcb6a9c829eb7"
+  }
+  note "/us/usc/t42/s3716/note/statutoryNotes/pl.111.84/definitions" enacted {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p ["Pub. L. 111–84, div. E, § 4703(b)" -> "/us/pl/111/84/dE/s4703/b"] ", Oct. 28, 2009, " ["123 Stat. 2836" -> "/us/stat/123/2836"] ", which defined terms, was editorially reclassified as " ["section 30502 of Title 34" -> "/us/usc/t34/s30502"] ", Crime Control and Law Enforcement."
+    hash "388c80a9be0b0a3d059f6323dfa9005bc95977f3f2505c48ec62444d19793f88"
+  }
+  layers {
+    operative "beacb152e03b02a23dec7e48d7bd9e6a5638b9b732cfde0916b2918c49af69c8"
+    enacted "53fdb27f629fb523078d6a78c2895250975577862235d9711538880500dcd74f"
+    editorial "b72c2e8dc51a0f676f3650eb9081570f43b8fc0eca15f4a4f5998621b8e5db95"
+  }
+}

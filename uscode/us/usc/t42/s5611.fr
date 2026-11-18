@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t42/s5611" {
+  within "/us/usc/t42/ch72/schII/ptA"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5611" section {
+    num "5611" "§ 5611."
+    heading "Transferred"
+    status transferred
+    hash "0966573a05eaba0d31578ce7e48119fa27c2735cd392afee9d5dd37b5131760a"
+  }
+  note "/us/usc/t42/s5611/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5611 was editorially reclassified as " ["section 11111 of Title 34" -> "/us/usc/t34/s11111"] ", Crime Control and Law Enforcement."
+    hash "b6bc508dbf6c5178e310d061efed9ad26dbbef262a036304e7fe2b8b633da148"
+  }
+  note "/us/usc/t42/s5611/note/statutoryNotes/pl.114.22/education-and-outreach-to-trafficking-survivors" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Education and Outreach to Trafficking Survivors"
+    p ["Pub. L. 114–22, title I, § 119" -> "/us/pl/114/22/tI/s119"] ", May 29, 2015, " ["129 Stat. 247" -> "/us/stat/129/247"] ", which required the Attorney General to make available, on the website of the Office of Juvenile Justice and Delinquency Prevention, educational and outreach information for trafficking victim advocates, crisis hotline personnel, foster parents, law enforcement personnel, and crime survivors, was editorially reclassified as " ["section 20710 of Title 34" -> "/us/usc/t34/s20710"] ", Crime Control and Law Enforcement."
+    hash "e0eaf89da815c1bbaf66c9ea68f1d28c875514c853bff174217d8987200200db"
+  }
+  layers {
+    operative "0966573a05eaba0d31578ce7e48119fa27c2735cd392afee9d5dd37b5131760a"
+    enacted "940f5c8f9f16703a7ff92f33b087df683df2f999f0352f23bf0412b6df7ee8d0"
+    editorial "4a6e9837e261ba0b305b3469510526cf76f39a526cefa9edaf1fa7829ff771de"
+  }
+}

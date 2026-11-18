@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t10/s1074l" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1074l" section {
+    num "1074l" "§ 1074l."
+    heading "Notification to Congress of hospitalization of combat wounded members"
+    provision "/us/usc/t10/s1074l/a" subsection {
+      num "a" "(a)"
+      heading "Notification Required.—"
+      content "The Secretary concerned shall provide notification of the hospitalization of any member of the armed forces evacuated from a theater of combat and admitted to any military medical treatment facility to the appropriate Members of Congress."
+      hash "69f4bb6f02254f0ad8cd4f425554fe4efbad87e785f01dbbbfc7af038a65ca5d"
+    }
+    provision "/us/usc/t10/s1074l/b" subsection {
+      num "b" "(b)"
+      heading "Appropriate Members.—"
+      content "In this section, the term “appropriate Members of Congress”, with respect to the member of the armed forces about whom notification is being made, means the Senators representing the State, and the Member, Delegate, or Resident Commissioner of the House of Representatives representing the district, that includes the member’s home of record or a different location as provided by the member."
+      hash "daf31489439e072476e9846bcc84cddf4e9621c7e8807744eb958b6a46c0cd2d"
+    }
+    provision "/us/usc/t10/s1074l/c" subsection {
+      num "c" "(c)"
+      heading "Consent of Member Required.—"
+      content "The notification under subsection (a) may be provided only with the consent of the member of the armed forces about whom notification is to be made. In the case of a member who is unable to provide consent, information and consent may be provided by next of kin."
+      hash "784579cadd6036f96cb540d10bbf385e6f4b33ee56115054ea0ecd4363d83d0f"
+    }
+    hash "963f40192354db9f53f8422a3cd1d6be3a75421221360e2b1a08d5095d54a928"
+  }
+  credit "(Added " ["Pub. L. 110–181, div. A, title XVI, § 1617(a)(1)" -> "/us/pl/110/181/dA/tXVI/s1617/a/1"] ", Jan. 28, 2008, " ["122 Stat. 449" -> "/us/stat/122/449"] "; amended " ["Pub. L. 115–232, div. A, title VII, § 720" -> "/us/pl/115/232/dA/tVII/s720"] ", Aug. 13, 2018, " ["132 Stat. 1817" -> "/us/stat/132/1817"] ".)"
+  note "/us/usc/t10/s1074l/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (a). " ["Pub. L. 115–232" -> "/us/pl/115/232"] " substituted “admitted to any military medical treatment facility” for “admitted to a military treatment facility within the United States”."
+    hash "aff9cf8b02d77846aedaf721ac6417c6acd9e50842c375812817ef74cab23bda"
+  }
+  note "/us/usc/t10/s1074l/note/statutoryNotes/pl.110.181/effective-date-of-2008-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2008 Amendment"
+    p ["Pub. L. 110–181, div. A, title XVI, § 1617(a)(2)" -> "/us/pl/110/181/dA/tXVI/s1617/a/2"] ", Jan. 28, 2008, " ["122 Stat. 449" -> "/us/stat/122/449"] ", provided that:"
+    quoted "/us/pl/110/181/dA/tXVI/s1617/a/2" {
+      p "“The notification requirement under " ["section 1074l(a) of title 10" -> "/us/usc/t10/s1074l/a"] ", United States Code, as added by paragraph (1), shall apply beginning 60 days after the date of the enactment of this Act [Jan. 28, 2008].”"
+    }
+    hash "cc9795dddf7f56d51dc04f1fbd5cbe127b9fcafa510f41d5cbc6d62c0c19ce47"
+  }
+  definition "/us/usc/t10/s1074l/b" {
+    term "appropriate Members of Congress"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1074l"
+    basis enacted
+  }
+  layers {
+    operative "963f40192354db9f53f8422a3cd1d6be3a75421221360e2b1a08d5095d54a928"
+    enacted "dff4034655c7fdb18b3081df4e380aed65902e168eecf567079e0fc62260cc3d"
+    editorial "63b1e17059a525b6ebfc5fb00d76f1cc2a457e1683c050363135102eff63ee7e"
+  }
+}

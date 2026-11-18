@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s505" {
+  within "/us/usc/t25/ch14/schVIII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s505" section {
+    num "505" "§ 505."
+    heading "Transferred"
+    status transferred
+    hash "364eb7dfcc987325ec1e6d3fbce6027523790fa22f86b22c01267eed12bb68e7"
+  }
+  note "/us/usc/t25/s505/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 505 was editorially reclassified as " ["section 5205 of this title" -> "/us/usc/t25/s5205"] "."
+    hash "3559ca2b4cdf21b04d228825dfd5835cf87b0e93ffd417623de65a28d50c3baf"
+  }
+  layers {
+    operative "364eb7dfcc987325ec1e6d3fbce6027523790fa22f86b22c01267eed12bb68e7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0b97300ab5c3c7a45d2fb233d1114e41b52eb859657bff037d81dc73365da966"
+  }
+}

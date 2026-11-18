@@ -1,0 +1,426 @@
+edition 2
+module "/us/usc/t10/s391" {
+  within "/us/usc/t10/stA/ptI/ch19"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s391" section {
+    num "391" "§ 391."
+    heading "Reporting on cyber incidents with respect to networks and information systems of operationally critical contractors and certain other contractors"
+    provision "/us/usc/t10/s391/a" subsection {
+      num "a" "(a)"
+      heading "Designation of Department Component to Receive Reports.—"
+      content "The Secretary of Defense shall designate a component of the Department of Defense to receive reports of cyber incidents from contractors in accordance with this section and " ["section 393 of this title" -> "/us/usc/t10/s393"] " or from other governmental entities."
+      hash "2ba6d6203d1273751b9f684d5c7a9ef597f47a7d8b32864e07fc254a0ff4ea1a"
+    }
+    provision "/us/usc/t10/s391/b" subsection {
+      num "b" "(b)"
+      heading "Procedures for Reporting Cyber Incidents.—"
+      content "The Secretary of Defense shall establish procedures that require an operationally critical contractor to report in a timely manner to component designated under subsection (a) each time a cyber incident occurs with respect to a network or information system of such operationally critical contractor."
+      hash "237130f18ac0c67e9db626e94520d58beb7e5b85ad69f82d0a4b4e8f1ced5ce3"
+    }
+    provision "/us/usc/t10/s391/c" subsection {
+      num "c" "(c)"
+      heading "Procedure Requirements.—"
+      provision "/us/usc/t10/s391/c/1" paragraph {
+        num "1" "(1)"
+        heading "Designation and notification.—"
+        chapeau "The procedures established pursuant to subsection (a) shall include a process for—"
+        provision "/us/usc/t10/s391/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "designating operationally critical contractors; and"
+          hash "db126fa90d566cdca0fdfb6ad99ce3989eecf212de4662b5b221e6250bc52ffe"
+        }
+        provision "/us/usc/t10/s391/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "notifying a contractor that it has been designated as an operationally critical contractor."
+          hash "198ba9cf3fd29f7515a3d8a9c927966ffa5fdc5cf14e29ce31a2d91108a4e09c"
+        }
+        hash "471081a31fa513b43ef1d824beeb5a41703d10f30fb7ec9c0e0cd3a0ad336aec"
+      }
+      provision "/us/usc/t10/s391/c/2" paragraph {
+        num "2" "(2)"
+        heading "Rapid reporting.—"
+        chapeau "The procedures established pursuant to subsection (a) shall require each operationally critical contractor to rapidly report to the component of the Department designated pursuant to subsection (d)(2)(A) on each cyber incident with respect to any network or information systems of such contractor. Each such report shall include the following:"
+        provision "/us/usc/t10/s391/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "An assessment by the contractor of the effect of the cyber incident on the ability of the contractor to meet the contractual requirements of the Department."
+          hash "fcde5dc8e358e6f2a6d96bb531d8da532a1083eda8c4cfeecf58ed0ecfd8e41d"
+        }
+        provision "/us/usc/t10/s391/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "The technique or method used in such cyber incident."
+          hash "a6e6c465bd733ae143d8d3e780b3b1b1fdbfb7369579169794a852b8c9aa7ee8"
+        }
+        provision "/us/usc/t10/s391/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "A sample of any malicious software, if discovered and isolated by the contractor, involved in such cyber incident."
+          hash "c59182a1d6ae0542b870138b2ed8074a9cdb0f239d4fce9229b780189ad323e5"
+        }
+        provision "/us/usc/t10/s391/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "A summary of information compromised by such cyber incident."
+          hash "8bbcb1961afecda30515b7f64cfffa7d86a0fbca794cdcb0ee1042dd1ce152fd"
+        }
+        hash "76fbb058521cb0d2e0f2232a972b90d3bc2daa6e9710fcac17dd9abd30e48574"
+      }
+      provision "/us/usc/t10/s391/c/3" paragraph {
+        num "3" "(3)"
+        heading "Department assistance and access to equipment and information by department personnel.—"
+        chapeau "The procedures established pursuant to subsection (a) shall—"
+        provision "/us/usc/t10/s391/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "include mechanisms for Department personnel to, if requested, assist operationally critical contractors in detecting and mitigating penetrations; and"
+          hash "971bb16624781e360a162f94458e50e4d06f949d838f4bd6178a08d9c4ac89f9"
+        }
+        provision "/us/usc/t10/s391/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "provide that an operationally critical contractor is only required to provide access to equipment or information as described in subparagraph (A) to determine whether information created by or for the Department in connection with any Department program was successfully exfiltrated from a network or information system of such contractor and, if so, what information was exfiltrated."
+          hash "c5899f642bf47bced859d74507f42124d75d8b8d18bbea887e3b2ee9dbf6e49c"
+        }
+        hash "b97d6447715f797edd9bc17b166819d73e8846e2843c747a590d13fac669111a"
+      }
+      provision "/us/usc/t10/s391/c/4" paragraph {
+        num "4" "(4)"
+        heading "Protection of trade secrets and other information.—"
+        content "The procedures established pursuant to subsection (a) shall provide for the reasonable protection of trade secrets, commercial or financial information, and information that can be used to identify a specific person."
+        hash "4beb08d25462700f23dcd3b06f5e9917d310112f837a2857301b2017cf92bf0f"
+      }
+      provision "/us/usc/t10/s391/c/5" paragraph {
+        num "5" "(5)"
+        heading "Dissemination of information.—"
+        chapeau "The procedures established pursuant to subsection (a) shall limit the dissemination of information obtained or derived through the procedures to entities—"
+        provision "/us/usc/t10/s391/c/5/A" subparagraph {
+          num "A" "(A)"
+          content "with missions that may be affected by such information;"
+          hash "2e90b57292bd94d5515c9f59f7decc353787b7d500e465c21992c6cb67d65668"
+        }
+        provision "/us/usc/t10/s391/c/5/B" subparagraph {
+          num "B" "(B)"
+          content "that may be called upon to assist in the diagnosis, detection, or mitigation of cyber incidents;"
+          hash "f04970574100f2afdc672c6005ecbf6356a99741a854c0a04c2d463c91f95e16"
+        }
+        provision "/us/usc/t10/s391/c/5/C" subparagraph {
+          num "C" "(C)"
+          content "that conduct counterintelligence or law enforcement investigations; or"
+          hash "06d7d379dff29861d1b1b2ca6cd5ae9f5f993ef007a510615d82df01c1b7acd0"
+        }
+        provision "/us/usc/t10/s391/c/5/D" subparagraph {
+          num "D" "(D)"
+          content "for national security purposes, including cyber situational awareness and defense purposes."
+          hash "3049755d4f5dc1984e022300f029a15ae37839fee93ea37e9bc591c318ddd91f"
+        }
+        hash "a97c796669c7ba279c1bc1cf94d2f815b6acfdbcaff8753ce7f28b56ddc87299"
+      }
+      hash "2ff6a38a81bd6ad5705b4f757de6272b9d91e8be00eb54d9be6c7f956eab4098"
+    }
+    provision "/us/usc/t10/s391/d" subsection {
+      num "d" "(d)"
+      heading "Protection From Liability of Operationally Critical Contractors.—"
+      provision "/us/usc/t10/s391/d/1" paragraph {
+        num "1" "(1)"
+        content "No cause of action shall lie or be maintained in any court against any operationally critical contractor, and such action shall be promptly dismissed, for compliance with this section and contract requirements established pursuant to Defense Federal Acquisition Regulation Supplement clause 252.204-7012, Safeguarding Covered Defense Information and Cyber Incident Reporting, that is conducted in accordance with procedures established pursuant to subsection (b) and such contract requirements."
+        hash "a0ced531ac32b0700832280ac614c3091c85406bbdd2c3466ebb2200222559b9"
+      }
+      provision "/us/usc/t10/s391/d/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t10/s391/d/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "Nothing in this section shall be construed—"
+          provision "/us/usc/t10/s391/d/2/A/i" clause {
+            num "i" "(i)"
+            content "to require dismissal of a cause of action against an operationally critical contractor that has engaged in willful misconduct in the course of complying with the procedures established pursuant to subsection (b); or"
+            hash "9401ae0547507fe23924461bbe68a825e97153a589b2d4f4fcd4c4d57e581e66"
+          }
+          provision "/us/usc/t10/s391/d/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "to undermine or limit the availability of otherwise applicable common law or statutory defenses."
+            hash "a5f83ed354a9ff7e1ff90339fd0c15c1b9100820a7a8f058ac54544b5db0637b"
+          }
+          hash "97b5f2598888d2cf2a36275e64df6366bc25f923fb51f156b099a1a5e6479e83"
+        }
+        provision "/us/usc/t10/s391/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "In any action claiming that paragraph (1) does not apply due to willful misconduct described in subparagraph (A), the plaintiff shall have the burden of proving by clear and convincing evidence the willful misconduct by each operationally critical contractor subject to such claim and that such willful misconduct proximately caused injury to the plaintiff."
+          hash "d515cb50d024bbc11473f7799a88f8d03cf038575fbd891b5832113b8287c427"
+        }
+        provision "/us/usc/t10/s391/d/2/C" subparagraph {
+          num "C" "(C)"
+          chapeau "In this subsection, the term “willful misconduct” means an act or omission that is taken—"
+          provision "/us/usc/t10/s391/d/2/C/i" clause {
+            num "i" "(i)"
+            content "intentionally to achieve a wrongful purpose;"
+            hash "ccc1464cab701b0f80174a62dbdde5a850725ee83a20262585bc90bd4771ade7"
+          }
+          provision "/us/usc/t10/s391/d/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "knowingly without legal or factual justification; and"
+            hash "7989acfd9ecae9934d3cc93f331ac54bc5d2904ffe142800f2be477a0bd84965"
+          }
+          provision "/us/usc/t10/s391/d/2/C/iii" clause {
+            num "iii" "(iii)"
+            content "in disregard of a known or obvious risk that is so great as to make it highly probable that the harm will outweigh the benefit."
+            hash "79cc6884bbf5459e2f61bbc7938a3e25324638c484beb8a8e422e13390f0fea5"
+          }
+          hash "daf2275e14476f2e512958f5efb61b849e903f370ce0a7050333fcba89d47fc3"
+        }
+        hash "cdeb214f59b77045a94284277167209c6517d14ff154ee2037f199774f114493"
+      }
+      hash "7cf2b0974563e9d52b2cb6e75a6a0f03173fd299dbca7d9d32a754e9c458a8ed"
+    }
+    provision "/us/usc/t10/s391/e" subsection {
+      num "e" "(e)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s391/e/1" paragraph {
+        num "1" "(1)"
+        heading "Cyber incident.—"
+        content "The term “cyber incident” means actions taken through the use of computer networks that result in an actual or potentially adverse effect on an information system or the information residing therein."
+        hash "7c8b758d925cb5f03aeea305eb6331e9de80b6db6772eb9c52a19e6c43be4022"
+      }
+      provision "/us/usc/t10/s391/e/2" paragraph {
+        num "2" "(2)"
+        heading "Operationally critical contractor.—"
+        content "The term “operationally critical contractor” means a contractor designated by the Secretary for purposes of this section as a critical source of supply for airlift, sealift, intermodal transportation services, or logistical support that is essential to the mobilization, deployment, or sustainment of the Armed Forces in a contingency operation."
+        hash "e024aae337f46c4951c86281c4bdd6634fdcd0e00484dca6ae46f7ff1c1b5662"
+      }
+      hash "8073636e4c3c76bfdaaec3276d834a3ece3a24feb5d23d09ae0ec841e3628c43"
+    }
+    hash "056996fcbf0475989659313fb1fab95b82d8052b212f03874bb8ca43c737435c"
+  }
+  credit "(Added " ["Pub. L. 113–291, div. A, title XVI, § 1632(a)" -> "/us/pl/113/291/dA/tXVI/s1632/a"] ", Dec. 19, 2014, " ["128 Stat. 3639" -> "/us/stat/128/3639"] "; amended " ["Pub. L. 114–92, div. A, title XVI, § 1641(b)" -> "/us/pl/114/92/dA/tXVI/s1641/b"] ", (c)(1), Nov. 25, 2015, " ["129 Stat. 1115" -> "/us/stat/129/1115"] ", 1116; " ["Pub. L. 116–283, div. A, title XVII, § 1704" -> "/us/pl/116/283/dA/tXVII/s1704"] ", Jan. 1, 2021, " ["134 Stat. 4082" -> "/us/stat/134/4082"] ".)"
+  note "/us/usc/t10/s391/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (d)(1). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " inserted “and contract requirements established pursuant to Defense Federal Acquisition Regulation Supplement clause 252.204-7012, Safeguarding Covered Defense Information and Cyber Incident Reporting,” after “compliance with this section” and “and such contract requirements” before period at end."
+    p "2015—Subsec. (a). " ["Pub. L. 114–92, § 1641(c)(1)" -> "/us/pl/114/92/s1641/c/1"] ", substituted “and " ["section 393 of this title" -> "/us/usc/t10/s393"] "” for “and with section 941 of the National Defense Authorization Act for Fiscal Year 2013 (" ["10 U.S.C. 2224" -> "/us/usc/t10/s2224"] " note)”."
+    p "Subsecs. (d), (e). " ["Pub. L. 114–92, § 1641(b)" -> "/us/pl/114/92/s1641/b"] ", added subsec. (d) and redesignated former subsec. (d) as (e)."
+    hash "a75b8b72e7ec6094d12cde5a04881817a194841f0953822c27fa794c5c562d2f"
+  }
+  note "/us/usc/t10/s391/note/statutoryNotes/pl.116.92/senior-military-advisor-for-cyber-policy-and-deputy-principa" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Senior Military Advisor for Cyber Policy and Deputy Principal Cyber Advisor"
+    p ["Pub. L. 116–92, div. A, title IX, § 905" -> "/us/pl/116/92/dA/tIX/s905"] ", Dec. 20, 2019, " ["133 Stat. 1557" -> "/us/stat/133/1557"] ", as amended by " ["Pub. L. 116–283, div. A, title XVII, § 1713(b)" -> "/us/pl/116/283/dA/tXVII/s1713/b"] ", Jan. 1, 2021, " ["134 Stat. 4090" -> "/us/stat/134/4090"] "; " ["Pub. L. 117–81, div. A, title XV, § 1503(b)" -> "/us/pl/117/81/dA/tXV/s1503/b"] ", Dec. 27, 2021, " ["135 Stat. 2021" -> "/us/stat/135/2021"] "; " ["Pub. L. 117–263, div. A, title X, § 1081(c)" -> "/us/pl/117/263/dA/tX/s1081/c"] ", Dec. 23, 2022, " ["136 Stat. 2797" -> "/us/stat/136/2797"] ", which authorized the Secretary of Defense to designate an officer within the Office of the Under Secretary of Defense for Policy to serve within that Office as Senior Military Advisor for Cyber Policy, and concurrently, as Deputy Principal Cyber Advisor, was transferred to section 392a of this chapter and designated as subsec. (b) of that section by " ["Pub. L. 117–263, div. A, title XV, § 1501(b)(3)(A)" -> "/us/pl/117/263/dA/tXV/s1501/b/3/A"] ", Dec. 23, 2022, " ["136 Stat. 2878" -> "/us/stat/136/2878"] "."
+    hash "922105face69b4ec1085520ef583b962fe6c44881133197cc5d53ffb5b3a6ec3"
+  }
+  note "/us/usc/t10/s391/note/statutoryNotes/pl.116.92/cyber-governance-structures-and-principal-cyber-advisors-on" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Cyber Governance Structures and Principal Cyber Advisors on Military Cyber Force Matters"
+    p ["Pub. L. 116–92, div. A, title XVI, § 1657" -> "/us/pl/116/92/dA/tXVI/s1657"] ", Dec. 20, 2019, " ["133 Stat. 1767" -> "/us/stat/133/1767"] ", which authorized each of the secretaries of the military departments, in consultation with the service chiefs, to appoint an independent Principal Cyber Advisor for each service to act as the principal advisor to the relevant secretary on all cyber matters affecting that military service, was transferred to section 392a of this chapter and designated as subsec. (c) of that section by " ["Pub. L. 117–263, div. A, title XV, § 1501(b)(4)(A)" -> "/us/pl/117/263/dA/tXV/s1501/b/4/A"] ", Dec. 23, 2022, " ["136 Stat. 2878" -> "/us/stat/136/2878"] "."
+    hash "ca89fce92795789086e1d240fc914dcd7c30bf0a4394a08a0ef7947a6f04db49"
+  }
+  note "/us/usc/t10/s391/note/statutoryNotes/pl.118.31/consortia-of-universities-to-advise-secretary-of-defense-on" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Consortia of Universities To Advise Secretary of Defense on Cybersecurity Matters"
+    p ["Pub. L. 116–92, div. A, title XVI, § 1659" -> "/us/pl/116/92/dA/tXVI/s1659"] ", Dec. 20, 2019, " ["133 Stat. 1770" -> "/us/stat/133/1770"] ", as amended by " ["Pub. L. 117–81, div. A, title XV, § 1530" -> "/us/pl/117/81/dA/tXV/s1530"] ", Dec. 27, 2021, " ["135 Stat. 2049" -> "/us/stat/135/2049"] "; " ["Pub. L. 117–263, div. A, title XV, § 1505" -> "/us/pl/117/263/dA/tXV/s1505"] ", Dec. 23, 2022, " ["136 Stat. 2881" -> "/us/stat/136/2881"] "; " ["Pub. L. 118–31, div. A, title XV, § 1531(c)(3)" -> "/us/pl/118/31/dA/tXV/s1531/c/3"] ", Dec. 22, 2023, " ["137 Stat. 562" -> "/us/stat/137/562"] ", provided that:"
+    quoted "/us/pl/118/31/dA/tXV/s1531/c/3" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Establishment and Function.—"
+        chapeau "The Secretary of Defense shall establish a consortium of universities to assist the Secretary on cybersecurity matters relating to the following:"
+        level paragraph {
+          num "1" "“(1)"
+          content "To provide the Secretary a formal mechanism to communicate with consortium members regarding the Department of Defense’s cybersecurity strategic plans, cybersecurity requirements, and priorities for basic and applied cybersecurity research."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "To advise the Secretary on the needs of academic institutions related to cybersecurity and research conducted on behalf of the Department and provide feedback to the Secretary from members of the consortium or consortia."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "To serve as a focal point or focal points for the Secretary and the Department for the academic community on matters related to cybersecurity, cybersecurity research, conceptual and academic developments in cybersecurity, and opportunities for closer collaboration between academia and the Department."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "To provide to the Secretary access to the expertise of the institutions of the consortium or consortia on matters relating to cybersecurity."
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "To align the efforts of such members in support of the Department."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Membership.—"
+        content "The consortium established under subsection (a) shall be open to all universities that have been designated as centers of academic excellence by the Director of the National Security Agency or the Secretary of Homeland Security."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Organization.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Designation of administrative chair.—"
+          content "The Secretary of Defense shall designate the National Defense University College of Information and Cyberspace to function as the administrative chair of the consortium established pursuant to subsection (a)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Duties of administrative chair.—"
+          chapeau "The administrative chair designated under paragraph (1) for the consortium shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "act as the leader of the consortium;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "be the liaison between the consortium and the Secretary;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "distribute requests from the Secretary for advice and assistance to appropriate members of the consortium and coordinate responses back to the Secretary; and"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "act as a clearinghouse for Department of Defense requests relating to assistance on matters relating to cybersecurity and to provide feedback to the Secretary from members of the consortium."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Executive committee.—"
+          content "The Secretary, in consultation with the administrative chair, may form an executive committee for the consortium that is comprised of representatives of the Federal Government to assist the chair with the management and functions of the consortium."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Consultation.—"
+        content "The Secretary shall meet with such members of the consortium as the Secretary considers appropriate, not less frequently than twice each year or at such periodicity as is agreed to by the Secretary and the consortium."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Procedures.—"
+        content "The Secretary shall establish procedures for organizations within the Department to access the work product produced by and the research, capabilities, and expertise of a consortium established under subsection (a) and the universities that constitute such consortium."
+      }
+      level subsection {
+        num "f" "“(f)"
+        heading "Support Center.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Establishment.—"
+          content "The Secretary shall establish a center to provide support to the consortium established under subsection (a)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Composition.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "Requirement.—"
+            chapeau "The center established under paragraph (1) shall be composed of one or two universities, as the Secretary considers appropriate, that—"
+            level clause {
+              num "i" "“(i)"
+              content "have been designated as centers of academic excellence by the Director of the National Security Agency or the Secretary of Homeland Security; and"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "are eligible for access to classified information."
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Publication.—"
+            content "The Secretary shall publish in the Federal Register the process for selection of universities to serve as the center established under paragraph (1)."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Functions.—"
+          chapeau "The functions of the center established under paragraph (1) are as follows:"
+          level subparagraph {
+            num "A" "“(A)"
+            content "To promote the consortium established under subsection (a)."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "To distribute on behalf of the Department requests for information or assistance to members of the consortium."
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "To collect and assemble responses from requests distributed under subparagraph (B)."
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "To provide additional administrative support for the consortium."
+          }
+        }
+      }
+      level subsection {
+        num "g" "“(g)"
+        heading "Discharge Through Director.—"
+        content "In carrying out this section, the Secretary of Defense shall act through the Director of the office established under " ["section 2192c of title 10" -> "/us/usc/t10/s2192c"] ", United States Code.”"
+      }
+    }
+    hash "ca4e97e56329d39abcc31f9181a9223e42c35ba4bdae390a052d00ba70c684e3"
+  }
+  note "/us/usc/t10/s391/note/statutoryNotes/pl.113.291/issuance-of-procedures" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Issuance of Procedures"
+    p ["Pub. L. 113–291, div. A, title XVI, § 1632(b)" -> "/us/pl/113/291/dA/tXVI/s1632/b"] ", Dec. 19, 2014, " ["128 Stat. 3640" -> "/us/stat/128/3640"] ", provided that:"
+    quoted "/us/pl/113/291/dA/tXVI/s1632/b" {
+      p "“The Secretary shall establish the procedures required by subsection (b) of " ["section 391 of title 10" -> "/us/usc/t10/s391"] ", United States Code, as added by subsection (a) of this section, not later than 90 days after the date of the enactment of this Act [Dec. 19, 2014].”"
+    }
+    hash "b4bdbed6545785ac2f6cafeab366327d1fd7361f731f64de295eeb80022790d0"
+  }
+  note "/us/usc/t10/s391/note/statutoryNotes/pl.113.291/assessment-of-department-policies" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Assessment of Department Policies"
+    p ["Pub. L. 113–291, div. A, title XVI, § 1632(c)" -> "/us/pl/113/291/dA/tXVI/s1632/c"] ", Dec. 19, 2014, " ["128 Stat. 3640" -> "/us/stat/128/3640"] ", provided that:"
+    quoted "/us/pl/113/291/dA/tXVI/s1632/c" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "In general.—"
+        chapeau "Not later than 90 days after the date of the enactment of the Act [Dec. 19, 2014], the Secretary of Defense shall complete an assessment of—"
+        level subparagraph {
+          num "A" "“(A)"
+          content "requirements that were in effect on the day before the date of the enactment of this Act for contractors to share information with Department components regarding cyber incidents (as defined in subsection (d) [now (e)] of such section 391 [" ["10 U.S.C. 391(e)" -> "/us/usc/t10/s391/e"] "]) with respect to networks or information systems of contractors; and"
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          content "Department policies and systems for sharing information on cyber incidents with respect to networks or information systems of Department contractors."
+        }
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Actions following assessment.—"
+        chapeau "Upon completion of the assessment required by paragraph (1), the Secretary shall—"
+        level subparagraph {
+          num "A" "“(A)"
+          content "designate a Department component under subsection (a) of such section 391; and"
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          content "issue or revise guidance applicable to Department components that ensures the rapid sharing by the component designated pursuant to such section 391 or section 941 of the National Defense Authorization Act for Fiscal Year 2013 [" ["Pub. L. 112–239" -> "/us/pl/112/239"] "] (" ["10 U.S.C. 2224" -> "/us/usc/t10/s2224"] " note) of information relating to cyber incidents with respect to networks or information systems of contractors with other appropriate Department components.”"
+        }
+      }
+    }
+    hash "174b92462a725223815416f6c852b8667b0450905e6aeacc20196763f60858dc"
+  }
+  definition "/us/usc/t10/s391/d/2/C" {
+    term "willful misconduct"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t10/s391/d"
+    basis enacted
+  }
+  definition "/us/usc/t10/s391/e/1" {
+    term "cyber incident"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s391"
+    basis enacted
+  }
+  definition "/us/usc/t10/s391/e/2" {
+    term "operationally critical contractor"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s391"
+    basis enacted
+  }
+  layers {
+    operative "056996fcbf0475989659313fb1fab95b82d8052b212f03874bb8ca43c737435c"
+    enacted "336d34eee3942143bfed9565dea91ee1ffbb2e7b06b43f53157e9ca0399837b2"
+    editorial "c520025eeae8c9146089dd5ab347a0efccde8fc9f917962bd8777dfe650c1ffc"
+  }
+}

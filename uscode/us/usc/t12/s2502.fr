@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t12/s2502" {
+  within "/us/usc/t12/ch26"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s2502" section {
+    num "2502" "§ 2502."
+    heading "Definitions"
+    chapeau "As used in this chapter—"
+    provision "/us/usc/t12/s2502/1" paragraph {
+      num "1" "(1)"
+      content "“banking organization” means any bank, trust company, savings bank, safe deposit company, or a private banker engaged in business in the United States;"
+      hash "b2837c4bf8e059b02a022bc9a0dc962f337f2f92c322eb59d6e5f9ebf2602a93"
+    }
+    provision "/us/usc/t12/s2502/2" paragraph {
+      num "2" "(2)"
+      content "“business association” means any corporation (other than a public corporation), joint stock company, business trust, partnership, or any association for business purposes of two or more individuals; and"
+      hash "8f12d736e1c6a1d90960e5950f2e5062cb5f3e0af84d74df761ed443230d31be"
+    }
+    provision "/us/usc/t12/s2502/3" paragraph {
+      num "3" "(3)"
+      content "“financial organization” means any savings and loan association, building and loan association, credit union, or investment company engaged in business in the United States."
+      hash "2ea9be285ba581d299469a0c19dc38df075318acc253e0c4158adc5844a2d2b0"
+    }
+    hash "d04bdadcc7612f4ac0e1da21848bbae07d31793532a2e46bbfb41e0564665ccc"
+  }
+  credit "(" ["Pub. L. 93–495, title VI, § 602" -> "/us/pl/93/495/tVI/s602"] ", Oct. 28, 1974, " ["88 Stat. 1525" -> "/us/stat/88/1525"] ".)"
+  definition "/us/usc/t12/s2502/1" {
+    term "banking organization"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t12/ch26"
+    basis restated
+  }
+  definition "/us/usc/t12/s2502/2" {
+    term "business association"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t12/ch26"
+    basis restated
+  }
+  definition "/us/usc/t12/s2502/3" {
+    term "financial organization"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t12/ch26"
+    basis restated
+  }
+  layers {
+    operative "d04bdadcc7612f4ac0e1da21848bbae07d31793532a2e46bbfb41e0564665ccc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "06df298a8cbecec8527bb425d607c8c0c7cceb93718c45ad7235dea679388e27"
+  }
+}

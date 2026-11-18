@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s430" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s430" section {
+    num "430" "§ 430."
+    heading "Transferred"
+    status transferred
+    hash "4dcd305f44cc79a6c90ac4ef904df29a8afb9883a9a136297bede956011f7563"
+  }
+  note "/us/usc/t7/s430/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 430 was editorially reclassified as " ["section 398 of this title" -> "/us/usc/t7/s398"] "."
+    hash "6b8a3a0e7b5ff25eb5b19776f417bbfb0886f7a2b9708ee32beb107474ca52a7"
+  }
+  layers {
+    operative "4dcd305f44cc79a6c90ac4ef904df29a8afb9883a9a136297bede956011f7563"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0ae1f384b5cae3ccdcde2eb99d9da89b039a5989abf3dfb88748de50f1c1a95a"
+  }
+}

@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t5/s321" {
+  within "/us/usc/t5/ptI/ch3/schIII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s321" section {
+    num "321" "§ 321."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t5/s321/1" paragraph {
+      num "1" "(1)"
+      heading "Agency.—"
+      content "The term “agency” has the meaning given that term in " ["section 3502 of title 44" -> "/us/usc/t44/s3502"] "."
+      hash "8b5b9a2926f2a90f9d5540002292a220e452dbf61754158ebc14bbb248269b02"
+    }
+    provision "/us/usc/t5/s321/2" paragraph {
+      num "2" "(2)"
+      heading "Director.—"
+      content "The term “Director” means the Director of the Office of Management and Budget."
+      hash "8c2eccc1de5de9abf690887608bfa6c5a7ffc4c02cdfc5918645cc04951e9c40"
+    }
+    provision "/us/usc/t5/s321/3" paragraph {
+      num "3" "(3)"
+      heading "Government service delivery.—"
+      content "The term “Government service delivery” means any action by an agency related to providing a benefit or service to an individual, business, or organization (such as a grantee or State, local, or Tribal entity), including any such action of a contractor or nonprofit organization acting on behalf of the agency or administering a federally-funded program."
+      hash "5f002bce3781fadf84606810a39df245bed7e7e49e14efa3ccba1808a664eb2b"
+    }
+    provision "/us/usc/t5/s321/4" paragraph {
+      num "4" "(4)"
+      heading "Government service delivery channel.—"
+      content "The term “Government service delivery channel” means the format or medium of an interaction or transaction with the Federal Government, including in-person, through the mail, through a digital service, by telephone, through a contact center, on a website, through outreach and communication, and through collaboration with a third party, or through other ways in which an individual or entity significantly interacts with the Federal Government."
+      hash "988163692034b35553adccacf7d3e36547d761f1f39e8c21ca5227852513a08e"
+    }
+    provision "/us/usc/t5/s321/5" paragraph {
+      num "5" "(5)"
+      heading "High impact service provider.—"
+      content "The term “high impact service provider” means an agency program identified by the Director due to the scale and impact of the public-facing services of the program."
+      hash "8305e0987ea4154659a1c5942d4afdae5673fd7011387a959d4658a47e33c809"
+    }
+    hash "b85f0668611ba010550d8436f1bdda1c4a43c926d9e0a4b7fa5b7e6baa2a0236"
+  }
+  credit "(Added " ["Pub. L. 118–231, § 2(a)" -> "/us/pl/118/231/s2/a"] ", Jan. 4, 2025, " ["138 Stat. 2829" -> "/us/stat/138/2829"] ".)"
+  definition "/us/usc/t5/s321/1" {
+    term "agency"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t5/ptI/ch3/schIII"
+    basis enacted
+    borrowed_from "/us/usc/t44/s3502"
+  }
+  definition "/us/usc/t5/s321/2" {
+    term "Director"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t5/ptI/ch3/schIII"
+    basis enacted
+  }
+  definition "/us/usc/t5/s321/3" {
+    term "Government service delivery"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t5/ptI/ch3/schIII"
+    basis enacted
+  }
+  definition "/us/usc/t5/s321/4" {
+    term "Government service delivery channel"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t5/ptI/ch3/schIII"
+    basis enacted
+  }
+  definition "/us/usc/t5/s321/5" {
+    term "high impact service provider"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t5/ptI/ch3/schIII"
+    basis enacted
+  }
+  layers {
+    operative "b85f0668611ba010550d8436f1bdda1c4a43c926d9e0a4b7fa5b7e6baa2a0236"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "21a231ca081b52029f996e28a9b2cbe1d478231db7d4379b05f62fef58b804d1"
+  }
+}

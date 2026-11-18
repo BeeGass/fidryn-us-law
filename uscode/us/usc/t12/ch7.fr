@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t12/ch7" {
+  within "/us/usc/t12"
+  source "usc12.xml"
+  positive_law false
+  container "/us/usc/t12/ch7" chapter {
+    num "7" "CHAPTER 7—"
+    heading "FARM CREDIT ADMINISTRATION"
+    member "/us/usc/t12/ch7/~level.1"
+    member "/us/usc/t12/ch7/~level.2"
+    member "/us/usc/t12/ch7/schI"
+    member "/us/usc/t12/ch7/schII"
+    member "/us/usc/t12/ch7/schII–A"
+    member "/us/usc/t12/ch7/schII–B"
+    member "/us/usc/t12/ch7/schIII"
+    member "/us/usc/t12/ch7/schIV"
+    member "/us/usc/t12/ch7/schV"
+    member "/us/usc/t12/ch7/schVI"
+    hash "5c52a498ab8e749026922f62b9a391dbe308cd4951690967f8d360d3d72fbafa"
+  }
+  note "/us/usc/t12/ch7/note/editorialNotes/pl.92.181/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "The bulk of this chapter was repealed by " ["Pub. L. 92–181, § 5" -> "/us/pl/92/181/s5"] ".26(a), Dec. 10, 1971, " ["85 Stat. 625" -> "/us/stat/85/625"] ", which completely rewrote the farm credit laws and represented a fundamental reworking of the statutory basis for the farm credit system. The farm credit system is covered in chapter 23 (§ 2001 et seq.) of this title. See notes set out under " ["section 2001 of this title" -> "/us/usc/t12/s2001"] "."
+    hash "cf7c4584e389480b54ffe3f939805f1940e7bfd85fd0063c707ddbbea9a37211"
+  }
+  layers {
+    operative "5c52a498ab8e749026922f62b9a391dbe308cd4951690967f8d360d3d72fbafa"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5de346f4f697b68e553c08606c8afacf9952acb1b14c8f27860bb47130d8197b"
+  }
+}

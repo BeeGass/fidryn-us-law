@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t39/s405" {
+  within "/us/usc/t39/ptI/ch4"
+  source "usc39.xml"
+  positive_law true
+  provision "/us/usc/t39/s405" section {
+    num "405" "§ 405."
+    heading "Printing of illustrations of United States postage stamps"
+    provision "/us/usc/t39/s405/a" subsection {
+      num "a" "(a)"
+      content "When requested by the Postal Service, the Director of the Government Publishing Office shall print, as a public document for sale by the Superintendent of Documents, illustrations in black and white or in color of postage stamps of the United States, together with such descriptive, historical, and philatelic information with regard to the stamps as the Postal Service deems suitable."
+      hash "6bc0d6ddf30819014b3605834060c58b18c3c0f217af8f50e6b21480252f4cd4"
+    }
+    provision "/us/usc/t39/s405/b" subsection {
+      num "b" "(b)"
+      content "Notwithstanding the provisions of " ["section 505 of title 44" -> "/us/usc/t44/s505"] ", stereotype or electrotype plates, or duplicates thereof, used in the publications authorized to be printed by this section may not be sold or otherwise disposed of."
+      hash "45c02e8c55fff41ced2c3db7a6eb679370cd856ec9f0b0a4161963cbd46b536f"
+    }
+    hash "4b224f13c51fb0b0a12a363e37837b7e6b9880342e851c519a190a8c46622cc4"
+  }
+  credit "(" ["Pub. L. 91–375" -> "/us/pl/91/375"] ", Aug. 12, 1970, " ["84 Stat. 724" -> "/us/stat/84/724"] "; " ["Pub. L. 113–235, div. H, title I, § 1301(d)" -> "/us/pl/113/235/dH/tI/s1301/d"] ", Dec. 16, 2014, " ["128 Stat. 2537" -> "/us/stat/128/2537"] ".)"
+  note "/us/usc/t39/s405/note/statutoryNotes/pl.113.235/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "“Director of the Government Publishing Office” substituted for “Public Printer” in subsec. (a) on authority of " ["section 1301(d) of Pub. L. 113–235" -> "/us/pl/113/235/s1301/d"] ", set out as a note under " ["section 301 of Title 44" -> "/us/usc/t44/s301"] ", Public Printing and Documents."
+    hash "101595619edbc006ff63514df409c31a7da03d6eab2080c966aa242a083de86d"
+  }
+  note "/us/usc/t39/s405/note/statutoryNotes/pl.91.375/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See " ["section 15(a) of Pub. L. 91–375" -> "/us/pl/91/375/s15/a"] ", set out as a note preceding " ["section 101 of this title" -> "/us/usc/t39/s101"] "."
+    hash "d52a0d4226146a1da5ae162cc047aae5dbf039173d175b56a22e74e3bfa49ccd"
+  }
+  layers {
+    operative "4b224f13c51fb0b0a12a363e37837b7e6b9880342e851c519a190a8c46622cc4"
+    enacted "6672895defa654ec86af3e4f06ff9bad18658a2443b0b7c82c3bdea28e7158a0"
+    editorial "856dddad82aa3d5fb0370b392d52b0c08f85dc36887702804faf641bd7f54e4e"
+  }
+}

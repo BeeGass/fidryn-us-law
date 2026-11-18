@@ -1,0 +1,85 @@
+edition 2
+module "/us/usc/t44/s2911" {
+  within "/us/usc/t44/ch29"
+  source "usc44.xml"
+  positive_law true
+  provision "/us/usc/t44/s2911" section {
+    num "2911" "§ 2911."
+    heading "Disclosure requirement for official business conducted using non-official electronic messaging accounts"
+    provision "/us/usc/t44/s2911/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "An officer or employee of an executive agency may not create or send a record using a non-official electronic messaging account unless such officer or employee—"
+      provision "/us/usc/t44/s2911/a/1" paragraph {
+        num "1" "(1)"
+        content "copies an official electronic messaging account of the officer or employee in the original creation or transmission of the record; or"
+        hash "b25d0c0f8c3e4ca11a4fc22882c39db07fc5b7628d796f2e614680ebf545bc7a"
+      }
+      provision "/us/usc/t44/s2911/a/2" paragraph {
+        num "2" "(2)"
+        content "forwards a complete copy of the record to an official electronic messaging account of the officer or employee not later than 20 days after the original creation or transmission of the record."
+        hash "cd59bc7a29210411d450df1f689ae4fcfaf97e4c41c4a8443994c22187932b77"
+      }
+      hash "0aa68b4dda5254d54a3e8a8e2e4f02cc3bc90510c4bf62bb039b0998a28e450c"
+    }
+    provision "/us/usc/t44/s2911/b" subsection {
+      num "b" "(b)"
+      heading "Adverse Actions.—"
+      content "The intentional violation of subsection (a) (including any rules, regulations, or other implementing guidelines), as determined by the appropriate supervisor, shall be a basis for disciplinary action in accordance with subchapter I, II, or V of chapter 75 of title 5, as the case may be."
+      hash "b4aeab4780f23c93e6e6c44a99ce58f4328dacbfc681f14af227c222b5bbd089"
+    }
+    provision "/us/usc/t44/s2911/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t44/s2911/c/1" paragraph {
+        num "1" "(1)"
+        heading "Electronic messages.—"
+        content "The term “electronic messages” means electronic mail and other electronic messaging systems that are used for purposes of communicating between individuals."
+        hash "915abf64dc2baeeeb8cd1d681330b7f7534bc22132d6bab5750ae646dca3013f"
+      }
+      provision "/us/usc/t44/s2911/c/2" paragraph {
+        num "2" "(2)"
+        heading "Electronic messaging account.—"
+        content "The term “electronic messaging account” means any account that sends electronic messages."
+        hash "a0a5ad869fd03dad2ba88ae5910d6fb2a3096e5ffc7a744c6f42b95d7864b332"
+      }
+      provision "/us/usc/t44/s2911/c/3" paragraph {
+        num "3" "(3)"
+        heading "Executive agency.—"
+        content "The term “executive agency” has the meaning given that term in " ["section 105 of title 5" -> "/us/usc/t5/s105"] "."
+        hash "cfe9c6fafff4883cd970b7f28e2dc9996d21b38ef59e565f55a4ab36494c2057"
+      }
+      hash "a4b0a688cbb10ea98907ca1c6cb5c03eb7a85659d9a345a8f24d4afd7c596578"
+    }
+    hash "476e039ceb7718fc6dfc4a9cd38a0699220ad0228c0ae17e2c4514fa68feffee"
+  }
+  credit "(Added " ["Pub. L. 113–187, § 10(a)" -> "/us/pl/113/187/s10/a"] ", Nov. 26, 2014, " ["128 Stat. 2014" -> "/us/stat/128/2014"] ".)"
+  definition "/us/usc/t44/s2911/c/1" {
+    term "electronic messages"
+    kind means
+    words "In this section"
+    region "/us/usc/t44/s2911"
+    basis enacted
+  }
+  definition "/us/usc/t44/s2911/c/2" {
+    term "electronic messaging account"
+    kind means
+    words "In this section"
+    region "/us/usc/t44/s2911"
+    basis enacted
+  }
+  definition "/us/usc/t44/s2911/c/3" {
+    term "executive agency"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t44/s2911"
+    basis enacted
+    borrowed_from "/us/usc/t5/s105"
+  }
+  layers {
+    operative "476e039ceb7718fc6dfc4a9cd38a0699220ad0228c0ae17e2c4514fa68feffee"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "33020bd5b675fdc64b66cc5ed1b6dde494bc1d777da919bb24bfdd398ca88ff2"
+  }
+}

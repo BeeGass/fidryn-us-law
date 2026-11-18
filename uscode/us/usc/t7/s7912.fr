@@ -1,0 +1,140 @@
+edition 2
+module "/us/usc/t7/s7912" {
+  within "/us/usc/t7/ch106/schI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7912" section {
+    num "7912" "§ 7912."
+    heading "Establishment of payment yield"
+    provision "/us/usc/t7/s7912/a" subsection {
+      num "a" "(a)"
+      heading "Establishment and purpose"
+      content "For the purpose of making direct payments and counter-cyclical payments under this subchapter, the Secretary shall provide for the establishment of a payment yield for each farm for each covered commodity in accordance with this section."
+      hash "a4f6d559e33fd46c07719e57fee98a1603c01868cf4302fee1b5625f3cad17da"
+    }
+    provision "/us/usc/t7/s7912/b" subsection {
+      num "b" "(b)"
+      heading "Use of farm program payment yield"
+      content "Except as otherwise provided in this section, the payment yield for each of the 2002 through 2007 crops of a covered commodity for a farm shall be the farm program payment yield established for the 1995 crop of the covered commodity under " ["section 1465 of this title" -> "/us/usc/t7/s1465"] ", as adjusted by the Secretary to account for any additional yield payments made with respect to that crop under " ["section 1465(b)(2) of this title" -> "/us/usc/t7/s1465/b/2"] "."
+      hash "b77f6f8964e938998ac7eca828ad38c47f08115f49749a140ce3b4c40389287d"
+    }
+    provision "/us/usc/t7/s7912/c" subsection {
+      num "c" "(c)"
+      heading "Farms without farm program payment yield"
+      content "In the case of a farm for which a farm program payment yield is unavailable for a covered commodity (other than soybeans or other oilseeds), the Secretary shall establish an appropriate payment yield for the covered commodity on the farm taking into consideration the farm program payment yields applicable to the commodity under subsection (b) for similar farms, but before the yields for the similar farms are updated as provided in subsection (e)."
+      hash "b541914d82a223327411f3ff5630adb766049c4020beb12e8e73fe9124668678"
+    }
+    provision "/us/usc/t7/s7912/d" subsection {
+      num "d" "(d)"
+      heading "Payment yields for oilseeds"
+      provision "/us/usc/t7/s7912/d/1" paragraph {
+        num "1" "(1)"
+        heading "Determination of average yield"
+        content "In the case of soybeans and each other oilseed, the Secretary shall determine the average yield per planted acre for the oilseed on a farm for the 1998 through 2001 crop years, excluding any crop year in which the acreage planted to the oilseed was zero."
+        hash "2ab6a388fbeb5c6a04e09351586ab23e7a1034588ce83d02237ac751b63940e3"
+      }
+      provision "/us/usc/t7/s7912/d/2" paragraph {
+        num "2" "(2)"
+        heading "Adjustment for payment yield"
+        chapeau "The payment yield for a farm for an oilseed shall be equal to the product of the following:"
+        provision "/us/usc/t7/s7912/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "The average yield for the oilseed determined under paragraph (1)."
+          hash "abc8eee903f73f755bb946d936c9dcdc336b1b41d59d4bbecb5432d6f689a567"
+        }
+        provision "/us/usc/t7/s7912/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "The ratio resulting from dividing the national average yield for the oilseed for the 1981 through 1985 crops by the national average yield for the oilseed for the 1998 through 2001 crops."
+          hash "c0a42f96a7a8da7c051b0d78f5c3b4b6f6d71b919b88934fbdc5b71ec157a5ac"
+        }
+        hash "11ece7fb4815d3c1c0a4b0d484dbda57bca52c84f7f0811087e38e6b901190fb"
+      }
+      provision "/us/usc/t7/s7912/d/3" paragraph {
+        num "3" "(3)"
+        heading "Use of partial county average yield"
+        content "If the yield per planted acre for a crop of an oilseed for a farm for any of the 1998 through 2001 crop years was less than 75 percent of the county yield for that oilseed, the Secretary shall assign a yield for that crop year equal to 75 percent of the county yield for the purpose of determining the average under paragraph (1)."
+        hash "2ea430659e7ddf0ba9e25a1ceb7c428823718257a0121d48d8fdc3fdeb2b74e5"
+      }
+      hash "b53182f235e3c112ffd4e89ef7fd4c7c394b7a5dde5446b9452f539877c15100"
+    }
+    provision "/us/usc/t7/s7912/e" subsection {
+      num "e" "(e)"
+      heading "Opportunity to partially update yields used to determine counter-cyclical payments"
+      provision "/us/usc/t7/s7912/e/1" paragraph {
+        num "1" "(1)"
+        heading "Election to update"
+        content "If the owner of a farm elects to use the base acres calculation method described in " ["section 7911(a)(1)(A) of this title" -> "/us/usc/t7/s7911/a/1/A"] ", the owner shall also have a 1-time opportunity to elect to use 1 of the methods described in paragraph (3) to partially update the payment yields that would otherwise be used in calculating any counter-cyclical payments for covered commodities on the farm."
+        hash "74dbd24ac23b8e2d6aa2a7ba2eeae48b5408b6c1a2e56c3a4279dee5bfe1fd5d"
+      }
+      provision "/us/usc/t7/s7912/e/2" paragraph {
+        num "2" "(2)"
+        heading "Time for election"
+        content "The election under paragraph (1) shall be made at the same time and in the same manner as the Secretary prescribes for the election required under " ["section 7911 of this title" -> "/us/usc/t7/s7911"] "."
+        hash "4f37b7cc136984fcc0bab4a411d2c30323649da28363d181b6784d3f5bccec4c"
+      }
+      provision "/us/usc/t7/s7912/e/3" paragraph {
+        num "3" "(3)"
+        heading "Methods of updating yields"
+        chapeau "If the owner of a farm elects to update yields under this subsection, the payment yield for a covered commodity on the farm, for the purpose of calculating counter-cyclical payments only, shall be equal to the yield determined using either of the following:"
+        provision "/us/usc/t7/s7912/e/3/A" subparagraph {
+          num "A" "(A)"
+          chapeau "The sum of the following:"
+          provision "/us/usc/t7/s7912/e/3/A/i" clause {
+            num "i" "(i)"
+            content "The payment yield applicable for direct payments for the covered commodity on the farm."
+            hash "3ef578d0b70813cdfc9ff7bce9c1bce2c4c136e490ac99ef354d49bcfb6a3ac9"
+          }
+          provision "/us/usc/t7/s7912/e/3/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "70 percent of the difference between—"
+            provision "/us/usc/t7/s7912/e/3/A/ii/I" subclause {
+              num "I" "(I)"
+              content "the average yield per planted acre for the crop of the covered commodity on the farm for the 1998 through 2001 crop years, as determined by the Secretary, excluding any crop year in which the acreage planted to the crop of the covered commodity was zero; and"
+              hash "4568d89c1b3b1328c1ff40d724a307874f62b5c79db8675ba8080b93cc14d4f1"
+            }
+            provision "/us/usc/t7/s7912/e/3/A/ii/II" subclause {
+              num "II" "(II)"
+              content "the payment yield applicable for direct payments for the covered commodity on the farm."
+              hash "6a5e843cca068e2ae1adb65b67b465c87de607790ffb0eee3e8369d8d3de9965"
+            }
+            hash "4b3110bcc269c8c4280578713059ba0e3d78d6edb5b1afb3960a6c57f3ad0737"
+          }
+          hash "afaf0424b9c80d0b2bbbe49dae03b3b489232f7ce7a15886357184cae54f7454"
+        }
+        provision "/us/usc/t7/s7912/e/3/B" subparagraph {
+          num "B" "(B)"
+          content "93.5 percent of the average of the yield per planted acre for the crop of the covered commodity on the farm for the 1998 through 2001 crop years, as determined by the Secretary, excluding any crop year in which the acreage planted to the crop of the covered commodity was zero."
+          hash "30118c625570ce0d267dbb8a9cf3357b5f1256b1c1d3e5e5063087f160d3947a"
+        }
+        hash "50bd144189607280b31aa17aa07b7c888afc7e62192a347b757337d12d6b8c6d"
+      }
+      provision "/us/usc/t7/s7912/e/4" paragraph {
+        num "4" "(4)"
+        heading "Use of partial county average yield"
+        content "If the yield per planted acre for a crop of the covered commodity for a farm for any of the 1998 through 2001 crop years was less than 75 percent of the county yield for that commodity, the Secretary shall assign a yield for that crop year equal to 75 percent of the county yield for the purpose of determining the average yield under paragraph (3)."
+        hash "43313b54112d084bf74e746370167d8db0dc04acf65183916bde7dc8bf8c6802"
+      }
+      provision "/us/usc/t7/s7912/e/5" paragraph {
+        num "5" "(5)"
+        heading "Application of election and method to all covered commodities"
+        content "The owner of a farm may not elect the method described in paragraph (3)(A) for 1 covered commodity on the farm and the method described in paragraph (3)(B) for other covered commodities on the farm."
+        hash "9812fd2777430882eae14991944b28634fae7797e5da40b24eab11453f1617e5"
+      }
+      hash "c380dec7ed2c13cc8c425b06480c86e4b0c2388d86512e0490719179d87b12a7"
+    }
+    hash "8b56d467e1b6f8426ca7d3a8079ca47de855dad49592f2eae91855bc861101c2"
+  }
+  credit "(" ["Pub. L. 107–171, title I, § 1102" -> "/us/pl/107/171/tI/s1102"] ", May 13, 2002, " ["116 Stat. 147" -> "/us/stat/116/147"] ".)"
+  note "/us/usc/t7/s7912/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 1465 of this title" -> "/us/usc/t7/s1465"] ", referred to in subsec. (b), was omitted from the Code."
+    hash "21484dd3c1f258028fca1aad925f0c7627daadffe552a358239e74397071079c"
+  }
+  layers {
+    operative "8b56d467e1b6f8426ca7d3a8079ca47de855dad49592f2eae91855bc861101c2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f707b9dd83b51ba0510f7f7d7aa861175dc15d0a51e408e2e560741ae751e6a4"
+  }
+}

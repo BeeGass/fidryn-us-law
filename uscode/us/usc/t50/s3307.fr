@@ -1,0 +1,93 @@
+edition 2
+module "/us/usc/t50/s3307" {
+  within "/us/usc/t50/ch45/schI"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3307" section {
+    num "3307" "§ 3307."
+    heading "Communications with the Committees on Armed Services of the Senate and the House of Representatives"
+    provision "/us/usc/t50/s3307/a" subsection {
+      num "a" "(a)"
+      heading "Requests of committees"
+      content "The Director of the National Counterterrorism Center, the Director of a national intelligence center, or the head of any element of the intelligence community shall, not later than 45 days after receiving a written request from the Chair or ranking minority member of the Committee on Armed Services of the Senate or the Committee on Armed Services of the House of Representatives for any existing intelligence assessment, report, estimate, or legal opinion relating to matters within the jurisdiction of such Committee, make available to such committee such assessment, report, estimate, or legal opinion, as the case may be."
+      hash "392ec2a54164422dd078bac714d7bb664df6813f14d565d08929a08c648dabad"
+    }
+    provision "/us/usc/t50/s3307/b" subsection {
+      num "b" "(b)"
+      heading "Assertion of privilege"
+      provision "/us/usc/t50/s3307/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "In response to a request covered by subsection (a), the Director of the National Counterterrorism Center, the Director of a national intelligence center, or the head of any element of the intelligence community shall provide to the Committee making such request the document or information covered by such request unless the President determines that such document or information shall not be provided because the President is asserting a privilege pursuant to the Constitution of the United States."
+        hash "6e15637cf6bb3d45a02aa3c8fa89360e4087dc7226e75d8964b9fa269b9bd982"
+      }
+      provision "/us/usc/t50/s3307/b/2" paragraph {
+        num "2" "(2)"
+        heading "Submission to Congress"
+        content "The White House Counsel shall submit to Congress in writing any assertion by the President under paragraph (1) of a privilege pursuant to the Constitution."
+        hash "fd9307f31043f309d72ee1dcf294ab50a4eedf5350a090823a1de08993f58234"
+      }
+      hash "292690fde2a5a8137bcce3ba181528c9fca18e040d050eceb9b0a9ede4e05f0c"
+    }
+    provision "/us/usc/t50/s3307/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t50/s3307/c/1" paragraph {
+        num "1" "(1)"
+        heading "Intelligence community"
+        content "The term “intelligence community” has the meaning given the term in " ["section 3003(4) of this title" -> "/us/usc/t50/s3003/4"] "."
+        hash "536bfcf950e5b9414915a53d5d0021e228996463e814ba7866d28708cc69f721"
+      }
+      provision "/us/usc/t50/s3307/c/2" paragraph {
+        num "2" "(2)"
+        heading "Intelligence assessment"
+        content "The term “intelligence assessment” means an intelligence-related analytical study of a subject of policy significance and does not include building-block papers, research projects, and reference aids."
+        hash "0bc64d5a772c1f8e36d95e386983264129d415f5cfafd31d7a16ab0c279e2ca9"
+      }
+      provision "/us/usc/t50/s3307/c/3" paragraph {
+        num "3" "(3)"
+        heading "Intelligence estimate"
+        content "The term “intelligence estimate” means an appraisal of available intelligence relating to a specific situation or condition with a view to determining the courses of action open to an enemy or potential enemy and the probable order of adoption of such courses of action."
+        hash "6c9566c2ed9f795776b2bdf76ef4955c8c1211beb477ca4cc8e2a8bc09744539"
+      }
+      hash "1afa83ebc856e0710280bee4603b0e29ea3be301821605426a7e2a2c62add52f"
+    }
+    hash "ed9d981eca7fc23959c8e99228e70713ae9235608a0cdc76d2eed4be5dd08193"
+  }
+  credit "(" ["Pub. L. 110–181, div. A, title X, § 1079" -> "/us/pl/110/181/dA/tX/s1079"] ", Jan. 28, 2008, " ["122 Stat. 334" -> "/us/stat/122/334"] ".)"
+  note "/us/usc/t50/s3307/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 413c of this title" -> "/us/usc/t50/s413c"] " prior to editorial reclassification and renumbering as this section."
+    hash "631856be90a5eb238739e072330ffd5a81893f0d22d6cf7b24adb59a0ed2a550"
+  }
+  definition "/us/usc/t50/s3307/c/1" {
+    term "intelligence community"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t50/s3307"
+    basis restated
+    borrowed_from "/us/usc/t50/s3003/4"
+  }
+  definition "/us/usc/t50/s3307/c/2" {
+    term "intelligence assessment"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3307"
+    basis restated
+  }
+  definition "/us/usc/t50/s3307/c/3" {
+    term "intelligence estimate"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3307"
+    basis restated
+  }
+  layers {
+    operative "ed9d981eca7fc23959c8e99228e70713ae9235608a0cdc76d2eed4be5dd08193"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7463f13ef2f2d1b73020b075514b6aee38f25059a64a9bc7c4e90af530c071be"
+  }
+}

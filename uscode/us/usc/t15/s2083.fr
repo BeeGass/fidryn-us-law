@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t15/s2083" {
+  within "/us/usc/t15/ch47"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s2083" section {
+    num "2083" "§ 2083."
+    heading "Congressional veto of consumer product safety rules"
+    provision "/us/usc/t15/s2083/a" subsection {
+      num "a" "(a)"
+      heading "Transmission to Congress"
+      content "The Commission shall transmit to the Secretary of the Senate and the Clerk of the House of Representatives a copy of any consumer product safety rule promulgated by the Commission under " ["section 2058 of this title" -> "/us/usc/t15/s2058"] "."
+      hash "b7f85ba22485d10483052913460fd7df6ca52e62425b814c2b2e7a245ada5dfd"
+    }
+    provision "/us/usc/t15/s2083/b" subsection {
+      num "b" "(b)"
+      heading "Disapproval by concurrent resolution"
+      chapeau "Any rule specified in subsection (a) shall not take effect if—"
+      provision "/us/usc/t15/s2083/b/1" paragraph {
+        num "1" "(1)"
+        content "within the 90 calendar days of continuous session of the Congress which occur after the date of the promulgation of such rule, both Houses of the Congress adopt a concurrent resolution, the matter after the resolving clause of which is as follows (with the blank spaces appropriately filled): “That the Congress disapproves the consumer product safety rule which was promulgated by the Consumer Product Safety Commission with respect to and which was transmitted to the Congress on and disapproves the rule for the following reasons: .”; or"
+        hash "df981c16020a76ff501f0bd341f8d1c551c7a12f62f1dda1e2b8c48bfdc02625"
+      }
+      provision "/us/usc/t15/s2083/b/2" paragraph {
+        num "2" "(2)"
+        content "within the 60 calendar days of continuous session of the Congress which occur after the date of the promulgation of such rule, one House of the Congress adopts such concurrent resolution and transmits such resolution to the other House and such resolution is not disapproved by such other House within the 30 calendar days of continuous session of the Congress which occur after the date of such transmittal."
+        hash "742c0d3d7428155d5ccd435a5d3c9af02338d49285771c2a0c91e62412f743cc"
+      }
+      hash "f1d91c80ef69752e6591b472ba66c3671f6597f7a78430f77d07e81edf1c6413"
+    }
+    provision "/us/usc/t15/s2083/c" subsection {
+      num "c" "(c)"
+      heading "Presumptions from Congressional action or inaction"
+      content "Congressional inaction on, or rejection of, a concurrent resolution of disapproval under this section shall not be construed as an expression of approval of the rule involved, and shall not be construed to create any presumption of validity with respect to such rule."
+      hash "e3c57035b010c1422b71184b4ecbade6952b90c95f2cf4a96ca9e63f6816f8c9"
+    }
+    provision "/us/usc/t15/s2083/d" subsection {
+      num "d" "(d)"
+      heading "Continuous session of Congress"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t15/s2083/d/1" paragraph {
+        num "1" "(1)"
+        content "continuity of session is broken only by an adjournment of the Congress sine die; and"
+        hash "73f76fcd838a0fecf45d33c1d25f18577e146654f0ce8e0fb6b0ef1c46b5a1a8"
+      }
+      provision "/us/usc/t15/s2083/d/2" paragraph {
+        num "2" "(2)"
+        content "the days on which either House is not in session because of an adjournment of more than 3 days to a day certain are excluded in the computation of the periods of continuous session of the Congress specified in subsection (b)."
+        hash "064f34c89ac00378c7257cc893faa1e0bd13697239642e9493a6e6a25a219d8b"
+      }
+      hash "2fefb9fae0a78be9fbd7a9306a104d6be652bea35b463fa8f209d279ec5a38a1"
+    }
+    hash "7da4acb9043147e689e95b07fb453eae96ba801fbebd4416db0940532190ffe5"
+  }
+  credit "(" ["Pub. L. 92–573, § 36" -> "/us/pl/92/573/s36"] ", as added " ["Pub. L. 97–35, title XII, § 1207(a)" -> "/us/pl/97/35/tXII/s1207/a"] ", Aug. 13, 1981, " ["95 Stat. 718" -> "/us/stat/95/718"] ".)"
+  note "/us/usc/t15/s2083/note/statutoryNotes/pl.97.35/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable with respect to consumer product safety rules under this chapter and regulations under chapters 25 and 30 of this title promulgated after Aug. 13, 1981, see " ["section 1215 of Pub. L. 97–35" -> "/us/pl/97/35/s1215"] ", set out as an Effective Date of 1981 Amendment note under " ["section 2052 of this title" -> "/us/usc/t15/s2052"] "."
+    hash "ab97ab21c5df2175fda307809e2aa545fd1bddf77db30e8535bae224906d32be"
+  }
+  layers {
+    operative "7da4acb9043147e689e95b07fb453eae96ba801fbebd4416db0940532190ffe5"
+    enacted "517856bb85d70e7f00f82f0a995f36c10e4f888b9a746224507838cd8ea3b7f6"
+    editorial "ccb7233bf3a3db7657ed0d0e06ec807bd72663e9767a3b5ab64164da53b61992"
+  }
+}

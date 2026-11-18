@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s80a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s80a" section {
+    num "80a" "§ 80a."
+    heading "Transferred"
+    status transferred
+    hash "62a6b4f40edfbdb18f7b45d23aad24d50e8ecf01946489162195ad75bdc3bfe3"
+  }
+  note "/us/usc/t2/s80a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 80a was editorially reclassified as " ["section 4560 of this title" -> "/us/usc/t2/s4560"] "."
+    hash "5df1dfdc75b65e39e0fb399d2729f84a5e4684686dd89760d8a301a7aa6b32d6"
+  }
+  layers {
+    operative "62a6b4f40edfbdb18f7b45d23aad24d50e8ecf01946489162195ad75bdc3bfe3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a4b163067effeaac50063aa4c8f5cee483c5a1e88c6e6563a65afb5bfe39fc88"
+  }
+}

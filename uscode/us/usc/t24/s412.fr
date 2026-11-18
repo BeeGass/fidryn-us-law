@@ -1,0 +1,180 @@
+edition 2
+module "/us/usc/t24/s412" {
+  within "/us/usc/t24/ch10/schI"
+  source "usc24.xml"
+  positive_law false
+  provision "/us/usc/t24/s412" section {
+    num "412" "§ 412."
+    heading "Residents of Retirement Home"
+    provision "/us/usc/t24/s412/a" subsection {
+      num "a" "(a)"
+      heading "Persons eligible to be residents"
+      chapeau "Except as provided in subsection (b), the following persons who served as members of the Armed Forces, at least one-half of whose service was not commissioned service (other than as a warrant officer or limited-duty officer), are eligible to become residents of the Retirement Home:"
+      provision "/us/usc/t24/s412/a/1" paragraph {
+        num "1" "(1)"
+        content "Persons who were discharged or released from service in the Armed Forces after 20 or more years of active service."
+        hash "8d2e8d4d8c8bbdf9b9c5ba6457d19cc672970d1fcb07ab7af9479444aa2c2215"
+      }
+      provision "/us/usc/t24/s412/a/2" paragraph {
+        num "2" "(2)"
+        content "Persons who are determined under rules prescribed by the Chief Operating Officer to be suffering from a service-connected disability incurred in the line of duty in the Armed Forces."
+        hash "acd1307c5ea5a7777eeaacf4f6190983dad269f68b36ad772861ff9e0e0a06a7"
+      }
+      provision "/us/usc/t24/s412/a/3" paragraph {
+        num "3" "(3)"
+        content "Persons who served in a war theater during a time of war declared by Congress or were eligible for hostile fire special pay under section 310 or 351 of title 37 and who are determined under rules prescribed by the Chief Operating Officer to be suffering from injuries, disease, or disability."
+        hash "ee920f5ce1d835fd85b85817b3971b17a436ebc9c27dbb35ae99b6548c71ddb7"
+      }
+      provision "/us/usc/t24/s412/a/4" paragraph {
+        num "4" "(4)"
+        content "Persons who served in a women’s component of the Armed Forces before June 12, 1948, and are determined under rules prescribed by the Chief Operating Officer to be eligible for admission because of compelling personal circumstances."
+        hash "ae44f6e3b4e63839fe3e767ecd7c06c32ca6ba781b3b17c23d42009019b38ddf"
+      }
+      provision "/us/usc/t24/s412/a/5" paragraph {
+        num "5" "(5)"
+        chapeau "Persons who are eligible for retired pay under chapter 1223 of title 10 and are—"
+        provision "/us/usc/t24/s412/a/5/A" subparagraph {
+          num "A" "(A)"
+          content "eligible for care under " ["section 1710 of title 38" -> "/us/usc/t38/s1710"] ";"
+          hash "ce66570158db0e6084b1a99d8e0e9e4a7e1b4a541927b220d84c43aecb6121a1"
+        }
+        provision "/us/usc/t24/s412/a/5/B" subparagraph {
+          num "B" "(B)"
+          content "enrolled in coverage under chapter 55 of title 10; or"
+          hash "4a4aee0471af9d7fe9fd0be8d41ab366cc4a58bd8683aa7479c7a1785b4885c8"
+        }
+        provision "/us/usc/t24/s412/a/5/C" subparagraph {
+          num "C" "(C)"
+          content "enrolled in a qualified health plan (as defined in " ["section 18021(a) of title 42" -> "/us/usc/t42/s18021/a"] ") that is acceptable to the Chief Operating Officer."
+          hash "2daa7f62b189a8bf4fcccc863c5e211f00f01f4fe6fea512f516b9026a8ec1f1"
+        }
+        hash "0976ebd7b5afadfc60ebed5c2d5d1222eb047d058c53175f436d441af9e1de7e"
+      }
+      hash "247b0761f662a12e2f7fea9d5d5057d088cf81c6af11b1eb91d3f759bd6c3d2d"
+    }
+    provision "/us/usc/t24/s412/b" subsection {
+      num "b" "(b)"
+      heading "Persons ineligible to be residents"
+      chapeau "The following persons are ineligible to become a resident of the Retirement Home:"
+      provision "/us/usc/t24/s412/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "A person who—"
+        provision "/us/usc/t24/s412/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "has been convicted of a felony; or"
+          hash "8776670f6a5a96d0dc2ac81778b09467166028a7b3ceacfa5082f5813ac8a78d"
+        }
+        provision "/us/usc/t24/s412/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "was discharged or released from service in the Armed Forces under other than honorable conditions."
+          hash "49b6811b65896caca8739148a1eff607c165b9dd36144844254e02d8f3370a10"
+        }
+        hash "c966eccc5add461300db424fcc3d04fe9473644cb543c4fb1aeb95374c5509f7"
+      }
+      provision "/us/usc/t24/s412/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "A person with substance abuse or mental health problems, except upon a judgment and satisfactory determination by the Chief Operating Officer that—"
+        provision "/us/usc/t24/s412/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the person has been evaluated by a qualified health professional selected by the Retirement Home;"
+          hash "12914a03c6dd407c7e1afb19ff578ea0d9bccc8853047be03a7068e0efd0a67e"
+        }
+        provision "/us/usc/t24/s412/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the Retirement Home can accommodate the person’s condition; and"
+          hash "11cb57ba32506603bc91516a105c5da49b1b25bcd199ea040392e0b48d0a00ab"
+        }
+        provision "/us/usc/t24/s412/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "the person agrees to such conditions of residency as the Retirement Home may require."
+          hash "8618dfb05426bf3ab41cd873e75d3a4161dc028109c18d90bbc9d2af9006c6f8"
+        }
+        hash "cfe486fcc4ea9b463ca501f97904052cd53e6a944a15bf6101885e49473bed6f"
+      }
+      hash "38d02b598344a8abaeea0aa857537051746eed9cd15d07122fcc9c371eae541d"
+    }
+    provision "/us/usc/t24/s412/c" subsection {
+      num "c" "(c)"
+      heading "Acceptance"
+      content "To apply for acceptance as a resident of a facility of the Retirement Home, a person eligible to be a resident shall submit to the Administrator of that facility an application in such form and containing such information as the Chief Operating Officer may require."
+      hash "6135de421fe2da479bceed2e226e10a542262f2e70c10515cfcc1398bc6ee719"
+    }
+    provision "/us/usc/t24/s412/d" subsection {
+      num "d" "(d)"
+      heading "Priorities for acceptance"
+      content "The Chief Operating Officer shall establish a system of priorities for the acceptance of residents so that the most deserving applicants will be accepted whenever the number of eligible applicants is greater than the Retirement Home can accommodate."
+      hash "65afb69b085f664b42c30ad35d9ad60d2245d29a3c7f7769b63b3474d2ad6784"
+    }
+    provision "/us/usc/t24/s412/e" subsection {
+      num "e" "(e)"
+      heading "Spouses of residents"
+      provision "/us/usc/t24/s412/e/1" paragraph {
+        num "1" "(1)"
+        heading "Authority to admit"
+        chapeau "Except as otherwise established pursuant to subsection (d), the spouse of a person accepted as a resident of a facility of the Retirement Home may be admitted to that facility if the spouse—"
+        provision "/us/usc/t24/s412/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "is a covered beneficiary within the meaning of " ["section 1072(5) of title 10" -> "/us/usc/t10/s1072/5"] ";"
+          hash "e1475715906e04af838f14adedc2f03a1f431401ff27c2ed102a8ad83f10aea8"
+        }
+        provision "/us/usc/t24/s412/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "is not ineligible to become a resident as provided in subsection (b); and"
+          hash "76925706cce6961fe8946870d48d0b62c69873dae7232c7288b44403e159c8c1"
+        }
+        provision "/us/usc/t24/s412/e/1/C" subparagraph {
+          num "C" "(C)"
+          content "submits an application for admittance in accordance with subsection (c)."
+          hash "2e3304c04ff12c65e6e1ee2395a7e1328eff2f0005a54b641c0c89cd4ab655bf"
+        }
+        hash "7f125611d62ecdb26fc9d0703dda8ff65a8af779e373ca5bf86cd301c53cf2ca"
+      }
+      provision "/us/usc/t24/s412/e/2" paragraph {
+        num "2" "(2)"
+        heading "Treatment as resident"
+        content "A spouse admitted in accordance with paragraph (1) shall be a resident of the Retirement Home consistent with this chapter, except as the Chief Operating Officer may otherwise provide."
+        hash "375a01fcb813c32e0a91c865c8da6fcf906b38d6c3d35574a5bf141503f31a5f"
+      }
+      hash "1efa17271f47baefd325976a9e604ca568655dfa3da10d9ab50092ec1674582e"
+    }
+    hash "46c2c80ec006ea0b9492c417f07482131c4f3ee8102ccdae3107bcb10f1af091"
+  }
+  credit "(" ["Pub. L. 101–510, div. A, title XV, § 1512" -> "/us/pl/101/510/dA/tXV/s1512"] ", Nov. 5, 1990, " ["104 Stat. 1724" -> "/us/stat/104/1724"] "; " ["Pub. L. 107–107, div. A, title XIV" -> "/us/pl/107/107/dA/tXIV"] ", §§ 1404(b)(1)(A), 1405(a), 1410(b)(1), Dec. 28, 2001, " ["115 Stat. 1260" -> "/us/stat/115/1260"] ", 1261, 1266; " ["Pub. L. 112–81, div. A, title V" -> "/us/pl/112/81/dA/tV"] ", §§ 564(b)(1), 567(c)(6), Dec. 31, 2011, " ["125 Stat. 1424" -> "/us/stat/125/1424"] ", 1426; " ["Pub. L. 114–328, div. A, title VI, § 618(f)" -> "/us/pl/114/328/dA/tVI/s618/f"] ", Dec. 23, 2016, " ["130 Stat. 2160" -> "/us/stat/130/2160"] "; " ["Pub. L. 115–232, div. A, title XIV, § 1412" -> "/us/pl/115/232/dA/tXIV/s1412"] ", Aug. 13, 2018, " ["132 Stat. 2090" -> "/us/stat/132/2090"] "; " ["Pub. L. 116–283, div. A, title XIV, § 1412(a)" -> "/us/pl/116/283/dA/tXIV/s1412/a"] ", Jan. 1, 2021, " ["134 Stat. 4030" -> "/us/stat/134/4030"] ".)"
+  note "/us/usc/t24/s412/note/editorialNotes/pl.101.510/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (e)(2), was in the original “this Act”, and was translated as meaning title XV of " ["Pub. L. 101–510, div. A" -> "/us/pl/101/510/dA"] ", Nov. 5, 1990, " ["104 Stat. 1722" -> "/us/stat/104/1722"] ", known as the Armed Forces Retirement Home Act of 1991, which is classified principally to this chapter, to reflect the probable intent of Congress. For complete classification of title XV to the Code, see Short Title note set out under " ["section 401 of this title" -> "/us/usc/t24/s401"] " and Tables."
+    hash "2b2f2bd0e84d9e619ca7d76c82382c4ffb33d30072a3fad19c4526485015b58d"
+  }
+  note "/us/usc/t24/s412/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (a). " ["Pub. L. 116–283, § 1412(a)(1)" -> "/us/pl/116/283/s1412/a/1"] ", struck out “active” before “commissioned service” in introductory provisions."
+    p "Subsec. (a)(1). " ["Pub. L. 116–283, § 1412(a)(2)" -> "/us/pl/116/283/s1412/a/2"] ", struck out “are 60 years of age or over and” before “were discharged”."
+    p "Subsec. (a)(5). " ["Pub. L. 116–283, § 1412(a)(3)" -> "/us/pl/116/283/s1412/a/3"] ", added par. (5)."
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " amended section generally. Prior to amendment, section consisted of subsecs. (a) to (d) relating to persons eligible to be residents, persons ineligible to be residents, acceptance, and priorities for acceptance, respectively."
+    p "2016—Subsec. (a)(3)(A). " ["Pub. L. 114–328" -> "/us/pl/114/328"] " inserted “or 351” after “section 310”."
+    p "2011—" ["Pub. L. 112–81, § 567(c)(6)" -> "/us/pl/112/81/s567/c/6"] ", made technical amendment to section catchline."
+    p "Subsec. (c). " ["Pub. L. 112–81, § 564(b)(1)" -> "/us/pl/112/81/s564/b/1"] ", substituted “Administrator” for “Director”."
+    p "2001—Subsecs. (a), (c), (d). " ["Pub. L. 107–107, § 1404(b)(1)(A)" -> "/us/pl/107/107/s1404/b/1/A"] ", substituted “Chief Operating Officer” for “Retirement Home Board” wherever appearing."
+    p "Subsec. (e). " ["Pub. L. 107–107, § 1405(a)" -> "/us/pl/107/107/s1405/a"] ", struck out heading and text of subsec. (e). Text read as follows: “A resident of the Retirement Home who leaves the Retirement Home for more than 45 consecutive days (other than for inpatient medical care) shall be required to reapply for acceptance as a resident.”"
+    p "Subsec. (f). " ["Pub. L. 107–107, § 1410(b)(1)" -> "/us/pl/107/107/s1410/b/1"] ", struck out heading and text of subsec. (f). Text read as follows: “Residents of the Naval Home and the United States Soldiers’ and Airmen’s Home as of the effective date specified in section 1541(a)—"
+    p "“(1) shall not be required to apply for acceptance as residents of the Retirement Home; and"
+    p "“(2) shall become residents of the Retirement Home on that date.”"
+    hash "c87d19f8bef86ef8a647a735350af439ad1130439246e9b694ed856c6da483a0"
+  }
+  note "/us/usc/t24/s412/note/statutoryNotes/pl.101.510/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective one year after Nov. 5, 1990, see " ["section 1541(a) of Pub. L. 101–510" -> "/us/pl/101/510/s1541/a"] ", formerly set out as a note under " ["section 401 of this title" -> "/us/usc/t24/s401"] "."
+    hash "9c4cd7a53a0347ea81b9911bf315031b4957c264491ee91dd0b41f660ed55f42"
+  }
+  layers {
+    operative "46c2c80ec006ea0b9492c417f07482131c4f3ee8102ccdae3107bcb10f1af091"
+    enacted "6ec578fd363e17106666c0021a185253d26e0f4ecdbecee64d32b52f1ca76d71"
+    editorial "1ce55a49310ee7b7a9c01ae8e82464f8cab7145a3a3b35abecae3e331ece5754"
+  }
+}

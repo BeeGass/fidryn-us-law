@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t10/s2525" {
+  within "/us/usc/t10/stA/ptIV/ch148/schIV"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2525" section {
+    num "2525" "[§ 2525."
+    heading "Renumbered § 2521]"
+    status renumbered
+    hash "0bee42997c6bdadd63705ac7f305ff545851f71e726c5742a36d81c3e2b4fe3c"
+  }
+  note "/us/usc/t10/s2525/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 2525 was renumbered " ["section 2517 of this title" -> "/us/usc/t10/s2517"] " and was subsequently repealed."
+    p "A prior section 2526 was renumbered " ["section 4834 of this title" -> "/us/usc/t10/s4834"] "."
+    hash "e6a45bb95f4acf673b2b748e32ef611872073592e236fc3202fffd7ba54fb32b"
+  }
+  layers {
+    operative "0bee42997c6bdadd63705ac7f305ff545851f71e726c5742a36d81c3e2b4fe3c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c149b47787135bd5315c3e32bcda8c58385771df4438bfefdc410da4077dcf31"
+  }
+}

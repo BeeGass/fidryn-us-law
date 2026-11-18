@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t22/s1741e" {
+  within "/us/usc/t22/ch23/schII"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s1741e" section {
+    num "1741e" "§ 1741e."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t22/s1741e/1" paragraph {
+      num "1" "(1)"
+      heading "Appropriate congressional committees"
+      chapeau "The term “appropriate congressional committees” means—"
+      provision "/us/usc/t22/s1741e/1/A" subparagraph {
+        num "A" "(A)"
+        content "the Committee on Foreign Relations, the Committee on Appropriations, the Committee on Banking, Housing, and Urban Affairs, the Committee on the Judiciary, the Committee on Armed Services, and the Select Committee on Intelligence of the United States Senate; and"
+        hash "162729223817cb578ea5f6dc040ee05679835051f4091fc201648810453f40d6"
+      }
+      provision "/us/usc/t22/s1741e/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Committee on Foreign Affairs, the Committee on Appropriations, the Committee on Financial Services, the Committee on the Judiciary, the Committee on Armed Services, and the Permanent Select Committee on Intelligence of the House of Representatives."
+        hash "8e099da05795ecb3bde1c458cf05a4a373f6d332cbf3d53f35fae496234ac8a4"
+      }
+      hash "e8e57a4f2c50f843eda2a1d028f1b26d2a6f7d9bf64381a9ee7457423772f98e"
+    }
+    provision "/us/usc/t22/s1741e/2" paragraph {
+      num "2" "(2)"
+      heading "United States national"
+      chapeau "The term “United States national” means—"
+      provision "/us/usc/t22/s1741e/2/A" subparagraph {
+        num "A" "(A)"
+        content "a United States national as defined in section 1101(a)(22) or " ["section 1408 of title 8" -> "/us/usc/t8/s1408"] "; and"
+        hash "2744a4a9e5024f2d27d2c41be469fe07deb1d2fe9353f5f7ef94f2535f2aba81"
+      }
+      provision "/us/usc/t22/s1741e/2/B" subparagraph {
+        num "B" "(B)"
+        content "a lawful permanent resident alien with significant ties to the United States."
+        hash "deb01bdad8e3f955347467fb1e72047e4c0f4cedd4c13422f9adb2a71adfc14f"
+      }
+      hash "a8d78c8a629e06b6be926fb40a2fc2ea22452d9d19622c0c88821e53303a668f"
+    }
+    hash "299d64d065885468819a218ab3de54df703434db1a46024507449d98b7503bb2"
+  }
+  credit "(" ["Pub. L. 116–260, div. FF, title III, § 307" -> "/us/pl/116/260/dFF/tIII/s307"] ", Dec. 27, 2020, " ["134 Stat. 3098" -> "/us/stat/134/3098"] ".)"
+  note "/us/usc/t22/s1741e/note/editorialNotes/pl.116.260/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this Act” and was translated as reading “this subtitle”, meaning subtitle A (§§ 301–308) of title III of div. FF of " ["Pub. L. 116–260" -> "/us/pl/116/260"] ", Dec. 27, 2020, " ["134 Stat. 3091" -> "/us/stat/134/3091"] ", known as the Robert Levinson Hostage Recovery and Hostage-Taking Accountability Act, which enacted this subchapter, to reflect the probable intent of Congress."
+    hash "09042c55ffa79a7c7d518ec6ce0a683d84e2f1539cb3ab505e73da3f5235ee41"
+  }
+  definition "/us/usc/t22/s1741e/1" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t22/ch23/schII"
+    basis restated
+    see_note "/us/usc/t22/s1741e/note/editorialNotes/pl.116.260/references-in-text"
+  }
+  definition "/us/usc/t22/s1741e/2" {
+    term "United States national"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t22/ch23/schII"
+    basis restated
+    see_note "/us/usc/t22/s1741e/note/editorialNotes/pl.116.260/references-in-text"
+  }
+  layers {
+    operative "299d64d065885468819a218ab3de54df703434db1a46024507449d98b7503bb2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "35b495bb34127e46efb1ef41553947d3f9382786e4cc22d05e7980aa7e522a9c"
+  }
+}

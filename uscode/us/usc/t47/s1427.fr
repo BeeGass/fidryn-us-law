@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t47/s1427" {
+  within "/us/usc/t47/ch13/schII"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s1427" section {
+    num "1427" "§ 1427."
+    heading "Initial funding for the First Responder Network Authority"
+    provision "/us/usc/t47/s1427/a" subsection {
+      num "a" "(a)"
+      heading "Borrowing authority"
+      content "Prior to the deposit of proceeds into the Public Safety Trust Fund from the incentive auctions to be carried out under " ["section 309(j)(8)(G) of this title" -> "/us/usc/t47/s309/j/8/G"] " or the auction of spectrum pursuant to " ["section 1451 of this title" -> "/us/usc/t47/s1451"] ", the NTIA may borrow from the Treasury such sums as may be necessary, but not to exceed $2,000,000,000, to implement this subchapter. The NTIA shall reimburse the Treasury, without interest, from funds deposited into the Public Safety Trust Fund."
+      hash "43ed52e7caca673965620ecb6fe84d25298c2ca480cc42856459b08a561ec871"
+    }
+    provision "/us/usc/t47/s1427/b" subsection {
+      num "b" "(b)"
+      heading "Prohibition"
+      provision "/us/usc/t47/s1427/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Administrative expenses of the First Responder Network Authority may not exceed $100,000,000 during the 10-year period beginning on February 22, 2012."
+        hash "312c483a12b4d8a57382a914b15a04a08aea4cb9dd3544a61038fd59fba961c2"
+      }
+      provision "/us/usc/t47/s1427/b/2" paragraph {
+        num "2" "(2)"
+        heading "Definition"
+        content "For purposes of this subsection, the term “administrative expenses” does not include the costs incurred by the First Responder Network Authority for oversight and audits to protect against waste, fraud, and abuse."
+        hash "782a540db845d6a152548f1c2f2d0c982a84e5a0cc26199b3768c083802accc1"
+      }
+      hash "3319532ec4b1ca12d19dd45666e8f9300320af4d745498172197eb38f34e7b33"
+    }
+    hash "ca9c44e4d6d9e96581b40b8f0fd9934185a8a66dd341b96845e5f97fe022be5f"
+  }
+  credit "(" ["Pub. L. 112–96, title VI, § 6207" -> "/us/pl/112/96/tVI/s6207"] ", Feb. 22, 2012, " ["126 Stat. 215" -> "/us/stat/126/215"] ".)"
+  note "/us/usc/t47/s1427/note/editorialNotes/pl.112.96/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 1451, referred to in subsec. (a), was in the original “section 6401” and means " ["section 6401 of Pub. L. 112–96" -> "/us/pl/112/96/s6401"] ", which enacted " ["section 1451 of this title" -> "/us/usc/t47/s1451"] " and amended " ["section 309 of this title" -> "/us/usc/t47/s309"] "."
+    hash "de7283c82485335147a468a5c055e9e9cc394d614e661bf58e01d664c36c8d7d"
+  }
+  definition "/us/usc/t47/s1427/b/2" {
+    term "administrative expenses"
+    kind does_not_include
+    words "For purposes of this subsection"
+    region "/us/usc/t47/s1427/b"
+    basis restated
+  }
+  layers {
+    operative "ca9c44e4d6d9e96581b40b8f0fd9934185a8a66dd341b96845e5f97fe022be5f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1c042dabec5613dcdfe11c27be912cac705f57919bd7d7958f0ea0683b127031"
+  }
+}

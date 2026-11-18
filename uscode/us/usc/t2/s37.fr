@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s37" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s37" section {
+    num "37" "§ 37."
+    heading "Transferred"
+    status transferred
+    hash "4170803b3dbae229cebde3070e822ad6c85ab47cec717b27cf1cd9ca0d72ba32"
+  }
+  note "/us/usc/t2/s37/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 37 was editorially reclassified as " ["section 5304 of this title" -> "/us/usc/t2/s5304"] "."
+    hash "d11c1bcf2c2623aeac554a5c086c9330ad888b9eddd02c71c3f350cc9bc1e8f0"
+  }
+  layers {
+    operative "4170803b3dbae229cebde3070e822ad6c85ab47cec717b27cf1cd9ca0d72ba32"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "67cee1f7074276fb7a86dc485ae780a9b0e0b5042d7e78e498098d718b148321"
+  }
+}

@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t6/s488" {
+  within "/us/usc/t6/ch1/schVIII/ptJ"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s488" section {
+    num "488" "§ 488."
+    heading "Definitions"
+    chapeau "In this part:"
+    provision "/us/usc/t6/s488/1" paragraph {
+      num "1" "(1)"
+      heading "Ammonium nitrate"
+      chapeau "The term “ammonium nitrate” means—"
+      provision "/us/usc/t6/s488/1/A" subparagraph {
+        num "A" "(A)"
+        content "solid ammonium nitrate that is chiefly the ammonium salt of nitric acid and contains not less than 33 percent nitrogen by weight; and"
+        hash "eabe0dc728c88b42355cd591fb1d8978c9b459439ba2e3b883d0b7386707aa2b"
+      }
+      provision "/us/usc/t6/s488/1/B" subparagraph {
+        num "B" "(B)"
+        content "any mixture containing a percentage of ammonium nitrate that is equal to or greater than the percentage determined by the Secretary under " ["section 488a(b) of this title" -> "/us/usc/t6/s488a/b"] "."
+        hash "2010929116a43e81e1a31774d59bbaa99abe0af5090c7163a82961da582314b5"
+      }
+      hash "b5da7ca54e492a0670d5898c84e1e245680a9a7ec2789d69464fc7154ce69d68"
+    }
+    provision "/us/usc/t6/s488/2" paragraph {
+      num "2" "(2)"
+      heading "Ammonium nitrate facility"
+      content "The term “ammonium nitrate facility” means any entity that produces, sells or otherwise transfers ownership of, or provides application services for ammonium nitrate."
+      hash "a06ee7ba1e9c99426210cf6e091e14cb38246075509ca6efdcfbd0547e4a69b0"
+    }
+    provision "/us/usc/t6/s488/3" paragraph {
+      num "3" "(3)"
+      heading "Ammonium nitrate purchaser"
+      content "The term “ammonium nitrate purchaser” means any person who purchases ammonium nitrate from an ammonium nitrate facility."
+      hash "2c5828c185c54228c05893a85d7bf5c4ae4ef091e22e3996272e24a6dbafc3a1"
+    }
+    hash "22a4ad6e9e51ba37ab62b6dd2c75874ee2f3fe0b49ff13a97b5abe5f993eeb0b"
+  }
+  credit "(" ["Pub. L. 107–296, title VIII, § 899A" -> "/us/pl/107/296/tVIII/s899A"] ", as added " ["Pub. L. 110–161, div. E, title V, § 563(a)" -> "/us/pl/110/161/dE/tV/s563/a"] ", Dec. 26, 2007, " ["121 Stat. 2083" -> "/us/stat/121/2083"] ".)"
+  definition "/us/usc/t6/s488/1" {
+    term "ammonium nitrate"
+    kind means
+    words "In this part"
+    region "/us/usc/t6/ch1/schVIII/ptJ"
+    basis restated
+  }
+  definition "/us/usc/t6/s488/2" {
+    term "ammonium nitrate facility"
+    kind means
+    words "In this part"
+    region "/us/usc/t6/ch1/schVIII/ptJ"
+    basis restated
+  }
+  definition "/us/usc/t6/s488/3" {
+    term "ammonium nitrate purchaser"
+    kind means
+    words "In this part"
+    region "/us/usc/t6/ch1/schVIII/ptJ"
+    basis restated
+  }
+  layers {
+    operative "22a4ad6e9e51ba37ab62b6dd2c75874ee2f3fe0b49ff13a97b5abe5f993eeb0b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b644b35a830cc6af09ae04b357454a67f9f904bd3262d32686e09066b9c4fe8e"
+  }
+}

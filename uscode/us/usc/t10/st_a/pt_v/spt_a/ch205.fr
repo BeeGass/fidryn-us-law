@@ -1,0 +1,892 @@
+edition 2
+module "/us/usc/t10/stA/ptV/sptA/ch205" {
+  within "/us/usc/t10/stA/ptV/sptA"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptV/sptA/ch205" chapter {
+    num "205" "CHAPTER 205—"
+    heading "DEFENSE ACQUISITION SYSTEM"
+    member "/us/usc/t10/s3101"
+    member "/us/usc/t10/s3102"
+    member "/us/usc/t10/s3103"
+    member "/us/usc/t10/s3104"
+    member "/us/usc/t10/s3105"
+    member "/us/usc/t10/s3106"
+    hash "7f8083554c51b75d1384f44e1ef34859094b41143f7d8bc0921985d4baa0cf7c"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/editorialNotes/pl.115.232/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior chapter 205 “DEFENSE ACQUISITION SYSTEM”, as added by " ["Pub. L. 115–232, div. A, title VIII, § 801(a)" -> "/us/pl/115/232/dA/tVIII/s801/a"] ", Aug. 13, 2018, " ["132 Stat. 1826" -> "/us/stat/132/1826"] ", and consisting of reserved section 3051, was repealed by " ["Pub. L. 116–283, div. A, title XVIII, § 1808(a)(1)" -> "/us/pl/116/283/dA/tXVIII/s1808/a/1"] ", Jan. 1, 2021, " ["134 Stat. 4159" -> "/us/stat/134/4159"] "."
+    hash "ac6c92d5306b51c3a5f73b57b4f46cfb1c75c13b5633c2ec336386e08bb36705"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 119–60, div. A, title VIII, § 811(a)(3)" -> "/us/pl/119/60/dA/tVIII/s811/a/3"] ", title XVIII, § 1801(a)(1), (c)(1)(A), Dec. 18, 2025, " ["139 Stat. 948" -> "/us/stat/139/948"] ", 1221, 1223, substituted “Objectives of the defense acquisition system” for “Customer-oriented acquisition system” and “Acquisition-related functions of service chiefs” for “Acquisition-related functions of chiefs of the armed forces” in items 3102 and 3104, respectively, and struck out item 3106 “Elements of the defense acquisition system: performance goals”. Amendments were made pursuant to operation of " ["section 102 of this title" -> "/us/usc/t10/s102"] "."
+    p "2023—" ["Pub. L. 118–31, div. A, title XVIII, § 1801(a)(25)" -> "/us/pl/118/31/dA/tXVIII/s1801/a/25"] ", Dec. 22, 2023, " ["137 Stat. 684" -> "/us/stat/137/684"] ", inserted period at end of item 3106."
+    p "2021—" ["Pub. L. 116–283, div. A, title XVIII" -> "/us/pl/116/283/dA/tXVIII"] ", §§ 1808(a)(1), (3)(B), (c)(3), Jan. 1, 2021, " ["134 Stat. 4159" -> "/us/stat/134/4159"] ", 4160, transferred chapter 149 of this title to this chapter, renumbered items 2545, 2546, 2546a, 2547, and 2548 as 3101, 3103, 3102, 3104, and 3105, respectively, moved item 3102 so as to follow item 3101, added items 3105 and 3106, and struck out former item 3105 (as renumbered from 2548) “Performance assessments of the defense acquisition system”."
+    hash "dccfab1a3d5d3fe72af8f1640c83b5b4c24170c5096b919f841cc620e8aa9f29"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.119.60/review-and-alignment-of-standards-guidance-and-policies-rela" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Review and Alignment of Standards, Guidance, and Policies Relating to Digital Engineering"
+    p ["Pub. L. 119–60, div. A, title II, § 221" -> "/us/pl/119/60/dA/tII/s221"] ", Dec. 18, 2025, " ["139 Stat. 779" -> "/us/stat/139/779"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tII/s221" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Review Required.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "Not later than 180 days after the date of the enactment of this Act [Dec. 18, 2025], each Secretary of a military department, in coordination with the officials specified in subsection (c), shall complete a comprehensive review of the standards, guidance, and policies relating to digital engineering within the covered Armed Forces under the jurisdiction of that Secretary."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Elements.—"
+          chapeau "Each review under paragraph (1) shall include, with respect to the covered Armed Forces under the jurisdiction of the Secretary concerned, the following:"
+          level subparagraph {
+            num "A" "“(A)"
+            content "A review of the reference architectures, standards, and best practices for the use of digital engineering tools (including digital twins and digital threads) as in effect at the time of the review, including standards for the use of such tools at all stages of program design, development, and testing."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "Identification of the current standards guiding the use of such digital engineering tools, at all stages of program design, development, and testing."
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            chapeau "Assessment of—"
+            level clause {
+              num "i" "“(i)"
+              content "the extent to which the use of such standards and related governance structures is consistent across the covered Armed Forces under the jurisdiction of the Secretary concerned; and"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "the level of interoperability of such standards across such Armed Forces."
+            }
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "Identification of best practices for digital engineering within each such Armed Force."
+          }
+          level subparagraph {
+            num "E" "“(E)"
+            content "Recommendations for improvements to the use of digital engineering tools in each such Armed Force."
+          }
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Development of Standard Reference Architecture.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          chapeau "Not later than 180 days after the date on which the Secretary of a military department completes the review required under subsection (a), the Secretary shall develop and implement a standard reference architecture to guide the use of, and best practices for, digital engineering for program design, development, and testing within each covered Armed Force under the jurisdiction of that Secretary. Each reference architecture shall include—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "a framework and clear requirements for developing and deploying digital engineering tools across program lifecycles;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "defined standards for data management and modeling; and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "consideration for either consensus-based standards or nonconsensus-based standards, depending on what is determined to be in the best interests of the government based on the ability to adopt such standards quickly and prevent technology vendor lock."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Periodic review.—"
+          chapeau "Not less frequently than once every three years following implementation of the standard reference architecture required under paragraph (1), but ending on September 30, 2034, each Secretary of a military department shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "conduct periodic reviews of the reference architecture to ensure it effectively addresses advancements in technology and evolving operational needs; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "if necessary, modify the reference architecture to address such advancements and needs."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Approval and certification required.—"
+          chapeau "Before a reference architecture may be implemented under this subsection, the Under Secretary of Defense for Acquisition and Sustainment, in coordination with the Under Secretary of Defense for Research and Engineering and the Director of Operational Test and Evaluation, shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "review and approve the reference architecture; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "submit certification of such approval to the Secretary of the military department concerned."
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          heading "Recommendations for further standardization.—"
+          chapeau "Based on the reviews conducted under paragraph (3), the Under Secretary of Defense for Acquisition and Sustainment, in coordination with the Under Secretary of Defense for Research and Engineering and the Director of Operational Test and Evaluation, shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "identify and develop recommendations regarding areas in which further standardization of reference architectures across the covered Armed Forces may be feasible; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "submit such recommendations to the Secretaries of the military departments."
+          }
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Officials Specified.—"
+        chapeau "The officials specified in this subsection are the following:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The Under Secretary of Defense for Acquisition and Sustainment."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The Under Secretary of Defense for Research and Engineering."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "The Director of Operational Test and Evaluation."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The term ‘covered Armed Forces’ means the Army, Navy, Air Force, Marine Corps, and Space Force."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The term ‘reference architecture’ means an authoritative source of information about a specific subject area that guides and constrains the instantiations of multiple architectures and solutions, as described in the guidance of the Office of the Assistant Secretary of Defense titled ‘Reference Architecture Description’, dated June 2010, or any successor to such guidance.”"
+        }
+      }
+    }
+    hash "bfc3e3948263eb25aa27fac48606945d5f41c1ed585da0284c4a08e9289c4660"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.119.60/pilot-program-for-data-enabled-ground-vehicle-maintenance" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Pilot Program for Data-Enabled Ground Vehicle Maintenance"
+    p ["Pub. L. 119–60, div. A, title III, § 350" -> "/us/pl/119/60/dA/tIII/s350"] ", Dec. 18, 2025, " ["139 Stat. 831" -> "/us/stat/139/831"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tIII/s350" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        content "Not later than 90 days after the date of the enactment of this Act [Dec. 18, 2025], the Secretary concerned with respect to a covered Armed Force, in consultation with the Chief Digital and Artificial Intelligence Officer of the Department of Defense, shall establish in such covered Armed Force a pilot program under which the covered Armed Force shall use commercially available artificial intelligence technologies to improve the maintenance of ground vehicles performed by such covered Armed Force."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Objectives.—"
+        chapeau "Under the pilot program established under subsection (a), the Secretary concerned shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "assess the feasibility and effectiveness of artificial intelligence-driven approaches in improving maintenance regimes for ground vehicles;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "assess the cost savings resulting from the use of artificial intelligence technology for the maintenance of ground vehicles; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "identify and mitigate potential challenges and risks associated with the integration of artificial intelligence technology for modernized maintenance of ground vehicles, including cybersecurity concerns."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Report.—"
+        content "Not later than one year after the date of the enactment of this Act, each Secretary concerned with respect to a covered Armed Force shall submit to Committees on Armed Services of the House of Representatives and the Senate a report on the activities performed under the pilot program established under subsection (a) in such covered Armed Force."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Termination.—"
+        content "The authority to carry out a pilot program under subsection (a) shall terminate on January 1, 2029."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The term ‘covered Armed Force’ means the Army, Navy, or Air Force."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The term ‘Secretary concerned’ has the meaning given such term in " ["section 101(a)(9) of title 10" -> "/us/usc/t10/s101/a/9"] ", United States Code.”"
+        }
+      }
+    }
+    hash "e1725a71798d4d994d309d1d45b1856293bbddcd25a85d2ec57b30408e30d9bc"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.119.60/objectives-for-accelerating-requirements-consultation" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Objectives for Accelerating Requirements; Consultation"
+    p ["Pub. L. 119–60, div. A, title XVIII, § 1812(c)" -> "/us/pl/119/60/dA/tXVIII/s1812/c"] ", (d), Dec. 18, 2025, " ["139 Stat. 1245" -> "/us/stat/139/1245"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tXVIII/s1812/c" {
+      level subsection {
+        num "c" "“(c)"
+        heading "Objectives for Accelerating Requirements.—"
+        chapeau "Not later than 90 days after the date of enactment of this Act [Dec. 18, 2025], the Secretary of Defense shall establish annual objectives for requirements processes that include, at a minimum, objectives for—"
+        level paragraph {
+          num "1" "“(1)"
+          content "the end-to-end time to complete the requirements process, from problem statement to validated decision;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the percentage of requirements decisions made within standard timelines;"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "the rate and median time of transition from successful prototype to production (including timelines for follow-on production contracts or transactions, as defined in " ["section 4022 of title 10" -> "/us/usc/t10/s4022"] ", United States Code); and"
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "the use and effectiveness of systematic, iterative cycles of concept exploration, prototyping, mission-based analysis, and rigorous field demonstrations in informing capability requirements."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Consultation.—"
+        content "In carrying out this section, the Secretary of Defense shall consult, as appropriate, with the Deputy Secretary of Defense, the Chairman of the Joint Chiefs of Staff, the Under Secretary of Defense for Acquisition and Sustainment, the Director of Cost Assessment and Program Evaluation, the Chief Information Officer of the Department of Defense, each Secretary of a military department, the commanders of the combatant commands, and relevant mission-engineering and integration activities.”"
+      }
+    }
+    hash "3201379050b6edfe264dc33179091c64262a7ef3f650d5630b6602c2efcc8c6b"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.118.159/management-and-utilization-of-digital-data-to-enhance-mainte" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Management and Utilization of Digital Data To Enhance Maintenance Activities"
+    p ["Pub. L. 118–159, div. A, title II, § 233" -> "/us/pl/118/159/dA/tII/s233"] ", Dec. 23, 2024, " ["138 Stat. 1838" -> "/us/stat/138/1838"] ", provided that:"
+    quoted "/us/pl/118/159/dA/tII/s233" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Policies Required.—"
+        content "Not later than one year after the date of the enactment of this Act [Dec. 23, 2024], the Under Secretary of Defense for Acquisition and Sustainment, in consultation with the Secretaries of the military departments and the Chief Digital and Artificial Intelligence Officer of the Department of Defense, shall develop and implement policies to manage and utilize data derived from digital data systems for aircraft, ships, and ground vehicles to inform and support maintenance activities conducted with respect to such aircraft, ships, and vehicles."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Elements.—"
+        chapeau "The policies required by subsection (a) shall include investment in advanced and scalable data infrastructure to efficiently record, transmit, categorize, and otherwise process data generated by digital data systems described in such subsection. Such policies shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "require development of a strategy to invest in advanced technologies, including automated systems and artificial intelligence, to streamline the process of organizing, indexing, and categorizing data;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "require work with vendors to address and resolve limitations imposed by proprietary information and data, including through the adoption of open data and open mission systems approaches;"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          chapeau "address data transmission capabilities, such as—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "implementing high-speed data transfer technologies;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "optimizing network infrastructure; and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "developing secure and efficient methods for transmitting mission-critical data between bases;"
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "require central compilation of maintenance data and creation of user interfaces, prioritizing analysis of long-lead components;"
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "require the use of vendor-agnostic, government-owned tagging and interoperable systems, except in cases where there is a compelling reason not to use such systems;"
+        }
+        level paragraph {
+          num "6" "“(6)"
+          content "require review of classification policies relating to digital data to ensure that data is appropriately classified without unnecessarily restricting its usability; and"
+        }
+        level paragraph {
+          num "7" "“(7)"
+          content "establish protocols for detecting unauthorized access or intrusion into vehicle or platform systems."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Briefing.—"
+        chapeau "Not later than one year after the date of the enactment of this Act, the Under Secretary of Defense for Acquisition and Sustainment shall provide to the Committees on Armed Services of the Senate and the House of Representatives a briefing on—"
+        level paragraph {
+          num "1" "“(1)"
+          content "the policies developed under subsection (a); and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the status of the implementation of such policies.”"
+        }
+      }
+    }
+    hash "91a1771626b60a22bc1d0f78f04bfa6ba61f98709eb0a31ee68afce9e21ddac5"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.118.31/modernizing-the-department-of-defense-requirements-process" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Modernizing the Department of Defense Requirements Process"
+    p ["Pub. L. 118–31, div. A, title VIII, § 811" -> "/us/pl/118/31/dA/tVIII/s811"] ", Dec. 22, 2023, " ["137 Stat. 321" -> "/us/stat/137/321"] ", provided that:"
+    quoted "/us/pl/118/31/dA/tVIII/s811" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Modernizing the Department of Defense Requirements Process.—"
+        content "Not later than October 1, 2025, the Secretary of Defense, acting through the Vice Chairman of the Joint Chiefs of Staff, in coordination with the Secretaries of the military departments and the commanders of the combatant commands, and in consultation with the Under Secretary of Defense for Acquisition and Sustainment, shall develop and implement a streamlined requirements development process for the Department of Defense, to include revising the Joint Capabilities Integration and Development System, in order to improve alignment between modern warfare concepts, technologies, and system development and reduce the time to deliver needed capabilities to warfighters."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Reform Elements.—"
+        chapeau "The process required by subsection (a) shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "streamline requirements documents, reviews, and approval processes, focusing on programs below the major defense acquisition program threshold described in " ["section 4201 of title 10" -> "/us/usc/t10/s4201"] ", United States Code;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "revise requirements management practices using a clean-sheet approach that avoids prescriptive language, is based on mission outcomes and assessed threats, enables a more iterative and collaborative approach with the Armed Forces, maximizes the use of commercial products or commercial services in accordance with " ["section 3453 of title 10" -> "/us/usc/t10/s3453"] ", United States Code, and allows for a broader range of new or alternative technological opportunities to be incorporated without the requirement being validated again;"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "develop a capability needs and requirements framework and pathways that are aligned to the pathways of the adaptive acquisition framework (as described in Department of Defense Instruction 5000.02, ‘Operation of the Adaptive Acquisition Framework’), and better aligned and integrated with the science and technology development processes of the Department;"
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "provide continuity to the acquisition and research programs of the military departments by enabling the military departments to develop, with respect to collections of capabilities grouped by function by the Department of Defense, sets of requirements that are designed to remain applicable to programs and systems relating to such capabilities over substantial periods of time;"
+        }
+        level paragraph {
+          num "5" "“(5)"
+          chapeau "require the military departments to—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "articulate in a concise model and document with a set of mission impact measures the sets of requirements developed under paragraph (4); and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "seek to continuously improve the capabilities subject to such sets of requirements the acquisition of additional capabilities;"
+          }
+        }
+        level paragraph {
+          num "6" "“(6)"
+          content "establish a process to rapidly validate the ability of commercial products and services to meet capability needs or opportunities;"
+        }
+        level paragraph {
+          num "7" "“(7)"
+          content "retire and replace the Department of Defense Architecture Framework with a new structure focused on enabling interoperability through application program interfaces, enterprise architectures and platforms, and government and commercial standards; and"
+        }
+        level paragraph {
+          num "8" "“(8)"
+          content "ensure that requirements processes for software, artificial intelligence, data, and related capability areas enable a more rapid, dynamic, and iterative approach than the requirements processes for traditional hardware systems."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Elements.—"
+        chapeau "With respect to the implementation of the process required by subsection (a), the Vice Chairman of the Joint Chiefs of Staff shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "collaborate with industry partners, contractors of the Department and nontraditional defense contractors (as defined in " ["section 3014 of title 10" -> "/us/usc/t10/s3014"] ", United States Code), and Department of Defense science and technology reinvention laboratories (as designated under " ["section 4121(b) of title 10" -> "/us/usc/t10/s4121/b"] ", United States Code) regarding the development of the streamlined requirements development process under subsection (a) to ensure such process effectively uses the innovation ecosystem (as defined in section 236(g) of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023 [" ["Pub. L. 117–263" -> "/us/pl/117/263"] "] (" ["10 U.S.C. 4001" -> "/us/usc/t10/s4001"] " note));"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "develop a formal career path, training, and structure for requirements managers; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "publish new policies, guidance, and templates for the operational, requirements, and acquisition workforces online in digital formats."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Interim Report.—"
+        chapeau "Not later than October 1, 2024, the Secretary of Defense shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a report on the development and implementation of the process required by subsection (a), including—"
+        level paragraph {
+          num "1" "“(1)"
+          content "a description of the efforts to develop and implement the streamlined requirements development process under subsection (a);"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the plans of the Department of Defense to implement, communicate, and continuously improve the requirements development process required by subsection (a); and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "any additional recommendations for legislation that the Secretary determines appropriate."
+        }
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Final Report.—"
+        content "Not later than October 1, 2025, the Secretary of Defense shall submit to the congressional defense committees a report describing activities carried out pursuant to this section.”"
+      }
+    }
+    hash "2caedf63f10af68a1efb98a64652670a0a017d087ec382ca35caeba6006594e7"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.116.283/digital-modernization-of-analytical-and-decision-support-pro" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Digital Modernization of Analytical and Decision-Support Processes for Managing and Overseeing Department of Defense Acquisition Programs"
+    p ["Pub. L. 116–283, div. A, title VIII, § 836" -> "/us/pl/116/283/dA/tVIII/s836"] ", Jan. 1, 2021, " ["134 Stat. 3756" -> "/us/stat/134/3756"] ", provided that:"
+    quoted "/us/pl/116/283/dA/tVIII/s836" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Digital Data Management and Analytics Capabilities.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          chapeau "The Secretary of Defense shall iteratively develop and integrate advanced digital data management and analytics capabilities, consistent with private sector best practices, that—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "integrate all aspects of the defense acquisition system, including the development of capability requirements, research, design, development, testing, evaluation, acquisition, management, operations, and sustainment of systems;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "facilitate the management and analysis of all relevant data generated during the development of capability requirements, research, design, development, testing, evaluation, acquisition, operations, and sustainment of systems;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "enable the use of such data to inform further development, acquisition, management and oversight of such systems, including portfolio management; and"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "include software capabilities to collect, transport, organize, manage, make available, and analyze relevant data throughout the life cycle of defense acquisition programs, including any data needed to support individual and portfolio management of acquisition programs."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Requirements.—"
+          chapeau "The capabilities developed under paragraph (1) shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "be accessible to, and useable by, individuals throughout the Department of Defense who have responsibilities relating to activities described in clauses (A) through (C) of paragraph (1);"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            chapeau "enable the development, use, curation, and maintenance of original form and real-time digital systems by—"
+            level clause {
+              num "i" "“(i)"
+              content "ensuring shared access to data within the Department;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "supplying data to digital engineering models for use in the defense acquisition, sustainment, and portfolio management processes; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "supplying data to testing infrastructure and software to support automated approaches for testing, evaluation, and deployment throughout the defense acquisition, sustainment, and portfolio management processes; and"
+            }
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            chapeau "feature—"
+            level clause {
+              num "i" "“(i)"
+              content "improved data management and sharing processes;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "timely, high-quality, transparent, and actionable analyses; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "analytical models and simulations."
+            }
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Enabling data infrastructure, tools, and processes.—"
+          chapeau "In developing the capability required under paragraph (1), the Secretary of Defense shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "move supporting processes and the data associated with such processes from analog to digital format, including planning and reporting processes;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "make new and legacy data more accessible to, and usable by, appropriate employees and contractors (at any tier) of the Department of Defense and members of the Armed Forces, including through migration of program and other documentation into digital formats;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "modernize the query, collection, storage, retrieval, reporting, and analysis capabilities for stakeholders within the Department, including research entities, Program Management Offices, analytic organizations, oversight staff, and decision makers;"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "automate data collection and storage to minimize or eliminate manual data entry or manual reporting;"
+          }
+          level subparagraph {
+            num "E" "“(E)"
+            chapeau "enable employees and other appropriate users to access data from all relevant data sources, including through—"
+            level clause {
+              num "i" "“(i)"
+              content "streamlining data access privileges;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "sharing of appropriate data between and among Federal Government and contractor information systems; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "enabling timely and continuous data collection and sharing from all appropriate personnel, including contractors;"
+            }
+          }
+          level subparagraph {
+            num "F" "“(F)"
+            content "modernize existing enterprise information systems to enable interoperability consistent with technical best practices; and"
+          }
+          level subparagraph {
+            num "G" "“(G)"
+            content "provide capabilities and platforms to enable continuous development and integration of software using public and private sector best practices."
+          }
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Portfolio Management.—"
+        content "The Secretary of Defense shall establish capabilities for robust, effective, and data-driven portfolio management described in subsection (a)(1)(C), using the capability established in this section, to improve the Department of Defense-wide assessment, management, and optimization of the investments in weapon systems of the Department, including through consolidation of duplicate or similar weapon system programs."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Demonstration Activities.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "The Secretary of Defense shall carry out activities to demonstrate the capability required under subsection (a)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Activity selection.—"
+          chapeau "Not later than July 15, 2021, the Secretary of Defense shall select decision support processes and individual acquisition programs to participate in the demonstration activities under paragraph (1), including—"
+          level subparagraph {
+            num "A" "“(A)"
+            chapeau "decision support processes, including—"
+            level clause {
+              num "i" "“(i)"
+              content "portfolio management as described in subsection (b);"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "one or more acquisition data management test cases; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "one or more development and test modeling and simulation test cases to demonstrate the ability to collect data from tests and operations in the field, and feed the data back into models and simulations for better software development and testing;"
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            chapeau "individual acquisition programs representing—"
+            level clause {
+              num "i" "“(i)"
+              content "one or more defense business systems;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "one or more command and control systems;"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "one or more middle tier of acquisition programs;"
+            }
+            level clause {
+              num "iv" "“(iv)"
+              content "programs featuring a cost-plus contract type, and a fixed-price contract type, and a transaction authorized under section 2371 [now " ["10 U.S.C. 4021" -> "/us/usc/t10/s4021"] "] or 2371b [now " ["10 U.S.C. 4022" -> "/us/usc/t10/s4022"] "] of title 10, United States Code; and"
+            }
+            level clause {
+              num "v" "“(v)"
+              content "at least one program in each military department."
+            }
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Execution of demonstration activities.—"
+          chapeau "As part of the demonstration activities under paragraph (1), the Secretary shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "conduct a comparative analysis that assesses the risks and benefits of the digital management and analytics capability used in each of the programs participating in the demonstration activities relative to the traditional data collection, reporting, exposing, and analysis approaches of the Department;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "ensure that the intellectual property strategy for each of the programs participating in the demonstration activities is best aligned to meet the goals of the program; and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "develop a workforce and infrastructure plan to support any new policies and guidance implemented in connection with the demonstration activities, including any policies and guidance implemented after the completion of such activities."
+          }
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Policies and Guidance Required.—"
+        chapeau "Not later than March 15, 2022, based on the results of the demonstration activities carried out under subsection (c), the Secretary of Defense shall issue or modify policies and guidance to—"
+        level paragraph {
+          num "1" "“(1)"
+          content "promote the use of digital data management and analytics capabilities; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "address roles, responsibilities, and procedures relating to such capabilities."
+        }
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Steering Committee.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "The Secretary of Defense shall establish a steering committee to assist the Secretary in carrying out subsections (a) through (c)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Membership.—"
+          chapeau "The steering committee shall be composed of the following members or their designees:"
+          level subparagraph {
+            num "A" "“(A)"
+            content "The Deputy Secretary of Defense."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "The Chief Information Officer."
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "The Director of Cost Assessment and Program Evaluation."
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "The Under Secretary of Defense for Research and Engineering."
+          }
+          level subparagraph {
+            num "E" "“(E)"
+            content "The Under Secretary of Defense for Acquisition and Sustainment."
+          }
+          level subparagraph {
+            num "F" "“(F)"
+            content "The Director of Operational Test and Evaluation."
+          }
+          level subparagraph {
+            num "G" "“(G)"
+            content "The Service Acquisition Executives."
+          }
+          level subparagraph {
+            num "H" "“(H)"
+            content "The Director for Force Structure, Resources, and Assessment of the Joint Staff."
+          }
+          level subparagraph {
+            num "I" "“(I)"
+            content "The Director of the Defense Digital Service."
+          }
+          level subparagraph {
+            num "J" "“(J)"
+            content "Such other officials of the Department of Defense as the Secretary determines appropriate."
+          }
+        }
+      }
+      level subsection {
+        num "f" "“(f)"
+        heading "Independent Assessments.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Initial assessment.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            content "The Defense Innovation Board, in consultation with the Defense Digital Service, shall conduct an independent assessment and cost-benefits analysis to identify recommended approaches for the implementation of subsections (a) through (c)."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Elements.—"
+            chapeau "The assessment under subparagraph (A) shall include the following:"
+            level clause {
+              num "i" "“(i)"
+              content "A plan for the development and implementation of the capabilities required under subsection (a), including a plan for any procurement that may be required as part of such development and implementation."
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "An independent cost assessment of the total estimated cost of developing and implementing the capability, as well as an assessment of any potential cost savings."
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "An independent estimate of the schedule for the development approach, and order of priorities for implementation of the capability, including a reasonable estimate of the dates on which the capability can be expected to achieve initial operational capability and full operational capability, respectively."
+            }
+            level clause {
+              num "iv" "“(iv)"
+              content "A recommendation identifying the office or other organization of the Department of Defense that would be most appropriate to manage and execute the capability."
+            }
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            heading "Report.—"
+            content "Not later than July 15, 2021, the Defense Innovation Board, in consultation with the Defense Digital Service, shall submit to the Secretary of Defense and the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a report on the findings of the assessment under subparagraph (A), including the findings of the assessment with respect to each element specified in subparagraph (B)."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Second assessment.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            content "Not later than March 15, 2023, the Defense Innovation Board and the Defense Science Board shall jointly complete an independent assessment of the progress of the Secretary in implementing subsections (a) through (c). The Secretary of Defense shall ensure that the Defense Innovation Board and the Defense Science Board have access to the resources, data, and information necessary to complete the assessment."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Information to congress.—"
+            chapeau "Not later than 30 days after the date on which the assessment under subparagraph (A) is completed, the Defense Innovation Board and the Defense Science Board shall jointly provide to the congressional defense committees—"
+            level clause {
+              num "i" "“(i)"
+              content "a report summarizing the assessment; and"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "a briefing on the findings of the assessment."
+            }
+          }
+        }
+      }
+      level subsection {
+        num "g" "“(g)"
+        heading "Demonstrations and Briefing.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Demonstration of implementation.—"
+          content "Not later than October 20, 2021, the Secretary of Defense shall submit to the congressional defense committees a demonstration and briefing on the progress of the Secretary in implementing subsections (a) through (c). The briefing shall include an explanation of how the results of the demonstration activities carried out under subsection (c) will be incorporated into the policy and guidance required under subsection (d), particularly the policy and guidance of the members of the steering committee established under subsection (e)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Briefing on legislative recommendations.—"
+          content "Not later than February 1, 2022, the Secretary of Defense shall submit to the Committees on Armed Services of the Senate and of the House of Representatives a briefing that identifies any changes to existing law that may be necessary to facilitate the implementation of subsections (a) through (c)."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Demonstration of portfolio management.—"
+          content "In conjunction with the budget of the President for fiscal year 2023 (as submitted to Congress under " ["section 1105(a) of title 21" -> "/us/usc/t21/s1105/a"] " [probably should be title “31”], United States Code), the Deputy Secretary of Defense shall schedule a demonstration of the portfolio management capability developed under subsection (b) with the congressional defense committees.”"
+        }
+      }
+    }
+    hash "1b39a70f2af3e03c7cd0f13de07c43ee0cae90116246408107234666a6beeb0e"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.115.91/prototype-projects-to-digitize-defense-acquisition-regulatio" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Prototype Projects To Digitize Defense Acquisition Regulations, Policies, and Guidance, and Empower User Tailoring of Acquisition Process"
+    p ["Pub. L. 115–91, div. A, title VIII, § 868" -> "/us/pl/115/91/dA/tVIII/s868"] ", Dec. 12, 2017, " ["131 Stat. 1495" -> "/us/stat/131/1495"] ", provided that:"
+    quoted "/us/pl/115/91/dA/tVIII/s868" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        content "The Secretary of Defense, acting through the Under Secretary of Defense for Research and Engineering, shall conduct development efforts to develop prototypes to digitize defense acquisition regulations, policies, and guidance and to develop a digital decision support tool that facilitates the ability of users to tailor programs in accordance with existing laws, regulations, and guidance."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Elements.—"
+        chapeau "Under the prototype projects, the Secretary shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "convert existing acquisition policies, guides, memos, templates, and reports to an online, interactive digital format to create a dynamic, integrated, and authoritative knowledge environment for purposes of assisting program managers and the acquisition workforce of the Department of Defense to navigate the complex lifecycle for each major type of acquisition program or activity of the Department;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "as part of this digital environment, create a digital decision support capability that uses decision trees and tailored acquisition models to assist users to develop strategies and facilitate coordination and approvals; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "as part of this environment, establish a foundational data layer to enable advanced data analytics on the acquisition enterprise of the Department, to include business process reengineering to improve productivity."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Use of Prototypes in Acquisition Activities.—"
+        content "The Under Secretary of Defense for Research and Engineering shall encourage the use of these prototypes to model, develop, and test any procedures, policies, instructions, or other forms of direction and guidance that may be required to support acquisition training, practices, and policies of the Department of Defense."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Funding.—"
+        content "The Secretary may use the authority under " ["section 1705(e)(4)(B) of title 10" -> "/us/usc/t10/s1705/e/4/B"] ", United States Code, to develop acquisition support prototypes and tools under this program.”"
+      }
+    }
+    hash "b288296676f57bccb48b9520e689ee571732156940e5ddc32abf473c0018ae5f"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.115.91/software-development-pilot-program-using-agile-best-practice" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Software Development Pilot Program Using Agile Best Practices"
+    p ["Pub. L. 115–91, div. A, title VIII, § 874" -> "/us/pl/115/91/dA/tVIII/s874"] ", Dec. 12, 2017, " ["131 Stat. 1500" -> "/us/stat/131/1500"] ", which required the Secretary of Defense to identify no fewer than four and up to eight software development activities within the Department of Defense or military departments to be developed in a pilot program using agile acquisition methods, was repealed by " ["Pub. L. 119–60, div. A, title VIII, § 811(b)(6)(B)" -> "/us/pl/119/60/dA/tVIII/s811/b/6/B"] ", Dec. 18, 2025, " ["139 Stat. 948" -> "/us/stat/139/948"] "."
+    hash "1aa3e88d5571aba3825d7802a99d1716658770dac66feef9c5a4b6cd2b010a29"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.118.159/establishment-of-set-of-activities-that-use-data-analysis-me" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Establishment of Set of Activities That Use Data Analysis, Measurement, and Other Evaluation-Related Methods To Improve Acquisition Program Outcomes"
+    p ["Pub. L. 115–91, div. A, title IX, § 913" -> "/us/pl/115/91/dA/tIX/s913"] ", Dec. 12, 2017, " ["131 Stat. 1523" -> "/us/stat/131/1523"] ", as amended by " ["Pub. L. 115–232, div. A, title X, § 1081(c)(2)" -> "/us/pl/115/232/dA/tX/s1081/c/2"] ", Aug. 13, 2018, " ["132 Stat. 1985" -> "/us/stat/132/1985"] "; " ["Pub. L. 118–159, div. A, title XVII, § 1701(d)(2)" -> "/us/pl/118/159/dA/tXVII/s1701/d/2"] ", Dec. 23, 2024, " ["138 Stat. 2207" -> "/us/stat/138/2207"] ", provided that:"
+    quoted "/us/pl/118/159/dA/tXVII/s1701/d/2" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Establishment Required.—"
+        content "Not later than one year after the date of the enactment of this Act [Dec. 12, 2017], the Secretary of Defense shall establish a set of activities that use data analysis, measurement, and other evaluation-related methods to improve the acquisition outcomes of the Department of Defense and enhance organizational learning."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Types of Activities.—"
+        chapeau "The set of activities established under subsection (a) may include any or all of the following:"
+        level paragraph {
+          num "1" "“(1)"
+          content "Establishment of data analytics capabilities and organizations within an Armed Force."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "Development of capabilities in Department of Defense laboratories, test centers, and federally funded research and development centers to provide technical support for data analytics activities that support acquisition program management and business process re-engineering activities."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "Increased use of existing analytical capabilities available to acquisition programs and offices to support improved acquisition outcomes."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "Funding of intramural and extramural research and development activities to develop and implement data analytics capabilities in support of improved acquisition outcomes."
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "Publication, to the maximum extent practicable, and in a manner that protects classified and proprietary information, of data collected by the Department of Defense related to acquisition program costs and activities for access and analyses by the general public or Department research and education organizations."
+        }
+        level paragraph {
+          num "6" "“(6)"
+          content "Promulgation by the Chief of Staff of the Army, the Chief of Naval Operations, the Chief of Staff of the Air Force, the Chief of Space Operations, and the Commandant of the Marine Corps, in coordination with the Deputy Secretary of Defense, the Under Secretary of Defense for Research and Engineering, and the Under Secretary for Acquisition and Sustainment, of a consistent policy as to the role of data analytics in establishing budgets and making milestone decisions for major defense acquisition programs."
+        }
+        level paragraph {
+          num "7" "“(7)"
+          content "Continual assessment, in consultation with the private sector, of the efficiency of current data collection and analyses processes, so as to minimize the requirement for collection and delivery of data by, from, and to Government organizations."
+        }
+        level paragraph {
+          num "8" "“(8)"
+          content "Promulgation of guidance to acquisition programs and activities on the efficient use, quality, and sharing of enterprise data between programs and organizations to improve acquisition program analytics and outcomes."
+        }
+        level paragraph {
+          num "9" "“(9)"
+          content "Establishment of focused research and educational activities at the Defense Acquisition University, and appropriate private sector academic institutions, to support enhanced use of data management, data analytics, and other evaluation-related methods to improve acquisition outcomes.”"
+        }
+      }
+    }
+    p "[" ["Pub. L. 115–232, div. A, title X, § 1081(c)" -> "/us/pl/115/232/dA/tX/s1081/c"] ", Aug. 13, 2018, " ["132 Stat. 1985" -> "/us/stat/132/1985"] ", provided that the amendment made by section 1081(c)(2) to " ["section 913 of Pub. L. 115–91" -> "/us/pl/115/91/s913"] ", set out above, is effective as of Dec. 12, 2017, and as if included in " ["Pub. L. 115–91" -> "/us/pl/115/91"] " as enacted.]"
+    hash "332d0c5bbc989b35cafa5a60f6b2bbb5163d38690e9dd9b404e8ec62c96955b6"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/ch205/note/statutoryNotes/pl.114.92/review-of-time-based-requirements-process-and-budgeting-and" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Review of Time-Based Requirements Process and Budgeting and Acquisition Systems"
+    p ["Pub. L. 114–92, div. A, title VIII, § 810" -> "/us/pl/114/92/dA/tVIII/s810"] ", Nov. 25, 2015, " ["129 Stat. 890" -> "/us/stat/129/890"] ", which related to review of time-based requirements process and budgeting and acquisition systems, was repealed by " ["Pub. L. 119–60, div. A, title VIII, § 811(b)(8)(B)" -> "/us/pl/119/60/dA/tVIII/s811/b/8/B"] ", Dec. 18, 2025, " ["139 Stat. 948" -> "/us/stat/139/948"] "."
+    hash "fdb6cf23d136fbd20994023eab36811491dd58e6162ba49aab4e707c552241d3"
+  }
+  layers {
+    operative "7f8083554c51b75d1384f44e1ef34859094b41143f7d8bc0921985d4baa0cf7c"
+    enacted "acd176f5ad15d4761365c2a1893a0a3574faa2361d4c14483485eb50c2525b92"
+    editorial "9379d4f119ea4882f4f8fe63aebf9af6509e5957ae924a7cedc3a482344d3b2f"
+  }
+}

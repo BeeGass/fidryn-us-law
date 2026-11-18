@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t15/s15e" {
+  within "/us/usc/t15/ch1"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s15e" section {
+    num "15e" "§ 15e."
+    heading "Distribution of damages"
+    chapeau "Monetary relief recovered in an action under " ["section 15c(a)(1) of this title" -> "/us/usc/t15/s15c/a/1"] " shall—"
+    provision "/us/usc/t15/s15e/1" paragraph {
+      num "1" "(1)"
+      content "be distributed in such manner as the district court in its discretion may authorize; or"
+      hash "0b6e969aa6cdff9e0798186d3adcee61ab5a100b0c07bbc0514ebc13ffa5c0c1"
+    }
+    provision "/us/usc/t15/s15e/2" paragraph {
+      num "2" "(2)"
+      content "be deemed a civil penalty by the court and deposited with the State as general revenues;"
+      hash "b574c8d7d7ada963545d7551e309ab250698771ca9033562f3d9cebcbe192751"
+    }
+    continuation "subject in either case to the requirement that any distribution procedure adopted afford each person a reasonable opportunity to secure his appropriate portion of the net monetary relief."
+    hash "9daa847daeffb45d70cd84739a892a8c5400438c9ffaace454f580cd521f819b"
+  }
+  credit "(" ["Oct. 15, 1914, ch. 323, § 4E" -> "/us/act/1914-10-15/ch323/s4E"] ", as added " ["Pub. L. 94–435, title III, § 301" -> "/us/pl/94/435/tIII/s301"] ", Sept. 30, 1976, " ["90 Stat. 1395" -> "/us/stat/90/1395"] ".)"
+  note "/us/usc/t15/s15e/note/statutoryNotes/pl.94.435/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Injuries sustained prior to Sept. 30, 1976, not covered by this section, see " ["section 304 of Pub. L. 94–435" -> "/us/pl/94/435/s304"] ", set out as a note under " ["section 15c of this title" -> "/us/usc/t15/s15c"] "."
+    hash "461e589475068ca3020138f602bbf06f0299e8a636cd17534b20e1bb6dad0ad6"
+  }
+  layers {
+    operative "9daa847daeffb45d70cd84739a892a8c5400438c9ffaace454f580cd521f819b"
+    enacted "ecc26de25415f139ff4fd323d1bf8272489d4a7efacb923d7690896a1f566db1"
+    editorial "74060090b510f706af493b95a3db9b7f28c5d73a2165dfe4514d3c27e3ce98b4"
+  }
+}

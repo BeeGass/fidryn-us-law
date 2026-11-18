@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t10/s130g" {
+  within "/us/usc/t10/stA/ptI/ch3"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s130g" section {
+    num "130g" "§ 130g." mark "1" 1
+    heading "Oversight of sensitive activities of the Department of Defense."
+    provision "/us/usc/t10/s130g/a" subsection {
+      num "a" "(a)"
+      heading "Requirement.—"
+      content "The Secretary of Defense shall keep the congressional defense committees fully and currently informed of Department of Defense sensitive activities."
+      hash "6f9edae608195456eae5642c18cc89921e873b1beb27ded9c4a6dba3449a208e"
+    }
+    provision "/us/usc/t10/s130g/b" subsection {
+      num "b" "(b)"
+      heading "Notification.—"
+      content "In addition to the requirement under subsection (a), the Secretary shall submit to the congressional defense committees a written notification of any compromise or failure of a sensitive activity of the Department of Defense by not later than 48 hours after the date on which the Secretary determines that such a compromise or failure has occurred."
+      hash "e1054b34a9dce39309bcdb5b1759c7997dd626d0f05f38a4bcdf1c1bf78dcafd"
+    }
+    provision "/us/usc/t10/s130g/c" subsection {
+      num "c" "(c)"
+      heading "Procedures.—"
+      content "The Secretary, in consultation with the congressional defense committees, shall establish and submit to such committees procedures for complying with the requirements of subsections (a) and (b), including clearly established reporting thresholds and timelines for the prompt delivery of written notifications consistent with the national security of the United States and the protection of operational security. The Secretary shall promptly notify the congressional defense committees in writing of any changes to such procedures at least 14 days prior to the adoption of any such changes."
+      hash "20c0c95038c7b22290ab134a132a0a6671767f58cf92eac036ed8b6f4f0ee5e6"
+    }
+    provision "/us/usc/t10/s130g/d" subsection {
+      num "d" "(d)"
+      heading "Sensitive Activities Defined.—"
+      content "In this section, the term “Department of Defense sensitive activities” means operations, actions, activities, or programs of the Department of Defense that if compromised, could have enduring adverse effects on United States foreign policy, Department of Defense activities, or military operations, or cause significant embarrassment to the United States, its allies, or the Department of Defense. Such activities are generally handled through special access, compartmented, or other sensitive control mechanisms."
+      hash "03acc2ac72b73d6d90fede88bfe2b4b912fcc9d8ac89f68cfd41f2f0214126d3"
+    }
+    hash "5ef5ee1e5e1af72fb0e12456caeafc4eb9fe0c8e520256b55a4bf471475124be"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. A, title XVI, § 1622(a)" -> "/us/pl/119/60/dA/tXVI/s1622/a"] ", Dec. 18, 2025, " ["139 Stat. 1182" -> "/us/stat/139/1182"] ".)"
+  note "/us/usc/t10/s130g/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 130g was renumbered " ["section 394 of this title" -> "/us/usc/t10/s394"] "."
+    hash "952ce134b3a21ded099220034e5bdc38588b16d1b81a63d601b6a7ef068fa79d"
+  }
+  note "/us/usc/t10/s130g/note/statutoryNotes/pl.119.60/application-of-notifications" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Application of Notifications"
+    p ["Pub. L. 119–60, div. A, title XVI, § 1622(b)" -> "/us/pl/119/60/dA/tXVI/s1622/b"] ", Dec. 18, 2025, " ["139 Stat. 1182" -> "/us/stat/139/1182"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tXVI/s1622/b" {
+      p "“The Secretary of Defense shall—"
+      level paragraph {
+        num "1" "“(1)"
+        content "not later than 180 days after the date of the enactment of this Act [Dec. 18, 2025], establish the procedures under subsection (c) of " ["section 130g of title 10" -> "/us/usc/t10/s130g"] ", United States Code, as added by subsection (a) of this section; and"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "not later than 90 days after the date of such establishment, begin making notifications under subsection (b) of such section 130g.”"
+      }
+    }
+    hash "7c3bf0b2dd374d52d25f811c104f427758441402968d6db962266944b15385a8"
+  }
+  footnote 1 "1" {
+    p "Another section 130g is set out after this section."
+  }
+  definition "/us/usc/t10/s130g/d" {
+    term "Department of Defense sensitive activities"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s130g"
+    basis enacted
+  }
+  layers {
+    operative "5ef5ee1e5e1af72fb0e12456caeafc4eb9fe0c8e520256b55a4bf471475124be"
+    enacted "eccfc3017f4553de9e706c93e6bd44facfee309c96f72717e546384dbbfdcee5"
+    editorial "320c179cedd2b995fd5a84b89d9d9165af48658c3c7bbcdb89fc4683fcb042f8"
+  }
+}

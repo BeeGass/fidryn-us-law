@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t38/s7810" {
+  within "/us/usc/t38/ptV/ch78"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7810" section {
+    num "7810" "§ 7810."
+    heading "Exemption from personnel ceilings"
+    content "Persons who are employed by the Service and compensated from the revolving fund established by " ["section 7804 of this title" -> "/us/usc/t38/s7804"] " may not be considered to be employees of the Department for the purposes of any personnel ceiling which may otherwise be applied to employees of the Department by the President or an official of the executive branch."
+    hash "09cfe24ade0f98ae87f6026bc8d83fd50da310726af068e2e2cfc1fbf2bfb6ec"
+  }
+  credit "(Added " ["Pub. L. 100–322, title IV, § 414(b)(1)" -> "/us/pl/100/322/tIV/s414/b/1"] ", May 20, 1988, " ["102 Stat. 549" -> "/us/stat/102/549"] ", § 4210; renumbered § 7810 and amended " ["Pub. L. 102–40, title IV, § 402(a)" -> "/us/pl/102/40/tIV/s402/a"] ", (b)(1), (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239; " ["Pub. L. 102–83, § 4(a)(3)" -> "/us/pl/102/83/s4/a/3"] ", (4), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] ".)"
+  note "/us/usc/t38/s7810/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40, § 402(a)" -> "/us/pl/102/40/s402/a"] ", (b)(1), renumbered " ["section 4210 of this title" -> "/us/usc/t38/s4210"] " as this section."
+    p ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Department” for “Veterans’ Administration” in two places."
+    p ["Pub. L. 102–40, § 402(d)(1)" -> "/us/pl/102/40/s402/d/1"] ", substituted “7804” for “4204”."
+    hash "2df76d70475d280bddbe0b0c7dd92f627bf80f38225285c16f7f875841cd16ca"
+  }
+  layers {
+    operative "09cfe24ade0f98ae87f6026bc8d83fd50da310726af068e2e2cfc1fbf2bfb6ec"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fe1c77774f1475a3a337803a0e5b745e88d66c8adaa63f350aea35b6db04d7e9"
+  }
+}

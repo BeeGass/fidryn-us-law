@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t21/s2332" {
+  within "/us/usc/t21/ch28/schII"
+  source "usc21.xml"
+  positive_law false
+  provision "/us/usc/t21/s2332" section {
+    num "2332" "§ 2332."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t21/s2332/a" subsection {
+      num "a" "(a)"
+      heading "Department of the Treasury"
+      content "There are authorized to be appropriated to the Secretary of the Treasury such sums as may be necessary for fiscal year 2020 to carry out operations and activities of the Department of the Treasury solely for purposes of carrying out this chapter."
+      hash "11166f75ba1bf667b93aa37d86eea1bb33af722aa6c8062084df5f24e4e6c2c4"
+    }
+    provision "/us/usc/t21/s2332/b" subsection {
+      num "b" "(b)"
+      heading "Commission on Combating Synthetic Opioid Trafficking"
+      content "Of the amount authorized to be appropriated by section 1403 for fiscal year 2020 [" ["133 Stat. 1711" -> "/us/stat/133/1711"] "] and available for Drug Interdiction and Counter-Drug Activities, Defense-wide, as specified in the funding table in section 4501 [" ["133 Stat. 2086" -> "/us/stat/133/2086"] "], the Secretary of Defense may, notwithstanding " ["section 2215 of title 10" -> "/us/usc/t10/s2215"] ", transfer $5,000,000 to the Commission on Combating Synthetic Opioid Trafficking established under section 7221 [" ["133 Stat. 2270" -> "/us/stat/133/2270"] "] in order to carry out the duties of the Commission."
+      hash "0fe0305c77c04305f0f0871c557f08601dea9546e7bdcb4d02d7d6d60c290e61"
+    }
+    provision "/us/usc/t21/s2332/c" subsection {
+      num "c" "(c)"
+      heading "Supplement not supplant"
+      content "Amounts authorized to be appropriated by subsection (a) shall supplement and not supplant other amounts available to carry out operations and activities described in such subsections."
+      hash "0114afd3c0726a901d66280ff661549d57f27e9bd0e6ede6d29deb92d5826445"
+    }
+    provision "/us/usc/t21/s2332/d" subsection {
+      num "d" "(d)"
+      heading "Notification requirement"
+      content "Amounts authorized to be appropriated by subsection (a) may not be obligated until 15 days after the date on which the President notifies the appropriate committees of Congress of the President’s intention to obligate such funds."
+      hash "4e0df04130e552a8d3003f46dc0fbacd4496511cbb843eeb82cb2d495304a069"
+    }
+    provision "/us/usc/t21/s2332/e" subsection {
+      num "e" "(e)"
+      heading "Appropriate committees of Congress defined"
+      chapeau "In this section, the term “appropriate committees of Congress” means—"
+      provision "/us/usc/t21/s2332/e/1" paragraph {
+        num "1" "(1)"
+        content "the Committee on Armed Services, the Committee on Banking, Housing, and Urban Affairs, the Committee on Foreign Relations, the Select Committee on Intelligence, the Committee on the Judiciary, and the Committee on Appropriations of the Senate; and"
+        hash "c33f6313186b0a642dd3ed4e43d0aee45f0ed346634d27004b2824e6f460e420"
+      }
+      provision "/us/usc/t21/s2332/e/2" paragraph {
+        num "2" "(2)"
+        content "the Committee on Armed Services, the Committee on Financial Services, the Committee on Foreign Affairs, the Permanent Select Committee on Intelligence, the Committee on Oversight and Reform, and the Committee on Appropriations of the House of Representatives."
+        hash "9517266aea7173af34d57d9e501c5bdb9b7e93cbdc15e6ac297c28a9123d1bcf"
+      }
+      hash "2aaeafca4fc3afa8ac8c958a3d0bf61923770d83d8a1999d2178b2ae5b64bd1c"
+    }
+    hash "afaa787bfbc87a454d588f2e15e73ef0fecd737249397b870c869149b565c5a4"
+  }
+  credit "(" ["Pub. L. 116–92, div. F, title LXXII, § 7232" -> "/us/pl/116/92/dF/tLXXII/s7232"] ", Dec. 20, 2019, " ["133 Stat. 2274" -> "/us/stat/133/2274"] ".)"
+  note "/us/usc/t21/s2332/note/editorialNotes/pl.116.92/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a), was in the original “this title”, meaning title LXXII of div. F of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", known as the Fentanyl Sanctions Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Tables."
+    p "Sections 1403, 4501, and section 7221, referred to in subsec. (b), mean sections sections 1403, 4501, and " ["section 7221 of Pub. L. 116–92" -> "/us/pl/116/92/s7221"] ", respectively, which are not classified to the Code."
+    hash "1441f8dfc5327d49dfce62b53f1486134039b3a3e98515d2870abcba926407d0"
+  }
+  note "/us/usc/t21/s2332/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023."
+    hash "7d99ed75d4ccdb7bbecb5ba1df470ea25ca6bd131a2a615a1b1cd88edfa9be7e"
+  }
+  definition "/us/usc/t21/s2332/e" {
+    term "appropriate committees of Congress"
+    kind means
+    words "In this section"
+    region "/us/usc/t21/s2332"
+    basis restated
+  }
+  layers {
+    operative "afaa787bfbc87a454d588f2e15e73ef0fecd737249397b870c869149b565c5a4"
+    enacted "2a6d713a2111f078e356238f5e6c9b3f1c1fe6c4cddbf2de59758fd568627b4f"
+    editorial "a1216110c7eb1a83a226c11fd21bce07c14035d49a02369b8031d46bada85063"
+  }
+}

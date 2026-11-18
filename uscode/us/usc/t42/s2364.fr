@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t42/s2364" {
+  within "/us/usc/t42/ch24/schV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s2364" section {
+    num "2364" "§ 2364."
+    heading "Community employment and population"
+    chapeau "The indemnity obligation specified in " ["section 2363 of this title" -> "/us/usc/t42/s2363"] " shall arise only if, for the six months just preceding the date on which it is invoked—"
+    provision "/us/usc/t42/s2364/a" subsection {
+      num "a" "(a)"
+      content "the total number of operating, maintenance, and administrative employees in the project area, as determined by the Commission, has been less than fourteen thousand three hundred and thirty-seven in the case of Oak Ridge or seven thousand six hundred and twenty-two in the case of Richland or four thousand six hundred and twenty in the case of Los Alamos; and"
+      hash "361960afc02559b45715d95b2ebcbe996dc6e6f38a57aa89d62977597cef36ba"
+    }
+    provision "/us/usc/t42/s2364/b" subsection {
+      num "b" "(b)"
+      content "the population in the community has been less than twenty-nine thousand two hundred and fifty in the case of Oak Ridge or twenty-five thousand two hundred in the case of Richland or eleven thousand seven hundred and sixty-nine in the case of Los Alamos."
+      hash "7c1241478418240771cd1e7f434feaeae073b28c64c1349047fc8d47c78a42c9"
+    }
+    continuation "For purposes of this section employment shall be determined on the basis of the pay period or periods ending nearest the 15th of each month."
+    hash "b9bf38ef38275cc2ebc36daf8570c0b45398c2f21c48bbe1d00abb38d5fa5fe2"
+  }
+  credit "(" ["Aug. 4, 1955, ch. 543" -> "/us/act/1955-08-04/ch543"] ", ch. 6, § 64, " ["69 Stat. 479" -> "/us/stat/69/479"] "; " ["Pub. L. 87–719" -> "/us/pl/87/719"] ", §§ 18, 19, Sept. 28, 1962, " ["76 Stat. 666" -> "/us/stat/76/666"] ".)"
+  note "/us/usc/t42/s2364/note/editorialNotes/pl.87.719/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1962—Subsec. (a). " ["Pub. L. 87–719, § 18" -> "/us/pl/87/719/s18"] ", inserted “or four thousand six hundred and twenty in the case of Los Alamos” after “Richland”."
+    p "Subsec. (b). " ["Pub. L. 87–719, § 19" -> "/us/pl/87/719/s19"] ", inserted “or eleven thousand seven hundred and sixty-nine in the case of Los Alamos” after “Richland”."
+    hash "85e6bb17fcf12b8c73f79fab20c0ad5f700c5cd94c9a1b9344b20ce74e2e1e29"
+  }
+  note "/us/usc/t42/s2364/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections."
+    hash "3967cc43b7cc3d0f19bfdbb1072b5da0fb7f59bc321843531e63e563aa5bf8f3"
+  }
+  layers {
+    operative "b9bf38ef38275cc2ebc36daf8570c0b45398c2f21c48bbe1d00abb38d5fa5fe2"
+    enacted "487ddb2c1b99c415c0ea14e058008b585dacdc2147848bf6765f39b1ba393f53"
+    editorial "d584e6ccc81a79f7605ab7202593c1ad849476f2a5158c36c1032e3539df9fc1"
+  }
+}

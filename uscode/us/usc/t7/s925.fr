@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t7/s925" {
+  within "/us/usc/t7/ch31/schII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s925" section {
+    num "925" "§ 925."
+    heading "Loan feasibility"
+    chapeau "The Secretary may not, as a condition of making a telephone loan to an applicant therefor, require the applicant to—"
+    provision "/us/usc/t7/s925/1" paragraph {
+      num "1" "(1)"
+      content "increase the rates charged to the applicant’s customers or subscribers; or"
+      hash "f4439aa193e266579099e27bb8c82e0061957ebfd534cbd0ce74a83f09b57517"
+    }
+    provision "/us/usc/t7/s925/2" paragraph {
+      num "2" "(2)"
+      chapeau "increase the applicant’s ratio of—"
+      provision "/us/usc/t7/s925/2/A" subparagraph {
+        num "A" "(A)"
+        content "net income or margins before interest; to"
+        hash "0d1caa2619d6c200a271e0f98534cea3f1f1a57979e7fe6a64031bfe147b572f"
+      }
+      provision "/us/usc/t7/s925/2/B" subparagraph {
+        num "B" "(B)"
+        content "the interest requirements on all of the applicant’s outstanding and proposed loans."
+        hash "326ccd3ac6af6c399ec73814e72eb0f9cc7959e692f7638c9802be9c137247d9"
+      }
+      hash "a16b37a9510082a02ed2c9b989179f94568c51c89aa34ec341638c8aa0ad4c1d"
+    }
+    hash "38551181f9ab5e92eaecce7d802f63afb1876112f89d50f91b94d5cfa70a9267"
+  }
+  credit "(" ["May 20, 1936, ch. 432" -> "/us/act/1936-05-20/ch432"] ", title II, § 204, as added " ["Pub. L. 101–624, title XXIII, § 2355" -> "/us/pl/101/624/tXXIII/s2355"] ", Nov. 28, 1990, " ["104 Stat. 4039" -> "/us/stat/104/4039"] "; amended " ["Pub. L. 103–354, title II, § 235(a)(13)" -> "/us/pl/103/354/tII/s235/a/13"] ", Oct. 13, 1994, " ["108 Stat. 3221" -> "/us/stat/108/3221"] "; " ["Pub. L. 115–334, title VI, § 6602(b)(2)" -> "/us/pl/115/334/tVI/s6602/b/2"] ", Dec. 20, 2018, " ["132 Stat. 4776" -> "/us/stat/132/4776"] ".)"
+  note "/us/usc/t7/s925/note/editorialNotes/pl.115.334/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–334" -> "/us/pl/115/334"] " struck out “and the Governor of the telephone bank” after “The Secretary” in introductory provisions."
+    p "1994—" ["Pub. L. 103–354" -> "/us/pl/103/354"] " substituted “Secretary” for “Administrator”."
+    hash "17d2f6bc52c4069dc12d3bce81fa7138e93602103fb339850977f790e158411d"
+  }
+  layers {
+    operative "38551181f9ab5e92eaecce7d802f63afb1876112f89d50f91b94d5cfa70a9267"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "29b1bac828f14b0f828f25c1f214b1b91a9b7ebc2adcbd21aef8160e6a6ad8e6"
+  }
+}

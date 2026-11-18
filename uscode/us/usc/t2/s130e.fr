@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s130e" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s130e" section {
+    num "130e" "§ 130e."
+    heading "Transferred"
+    status transferred
+    hash "226f6a61f68a4c3567ade90d3ba1fe22c8cc342720dfe2e199eb1ebe1ac95c24"
+  }
+  note "/us/usc/t2/s130e/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 130e was editorially reclassified as " ["section 2172 of this title" -> "/us/usc/t2/s2172"] "."
+    hash "d760ba968223e2589e4a0387c479f4b3054732bd02dbad4fcb337c8e45393f75"
+  }
+  layers {
+    operative "226f6a61f68a4c3567ade90d3ba1fe22c8cc342720dfe2e199eb1ebe1ac95c24"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "680276861f2be4af9728665e493030d3fe8d6ffb10719001fac7f75e3c2a4faf"
+  }
+}

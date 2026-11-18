@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t42/s7505" {
+  within "/us/usc/t42/ch85/schI/ptD/spt1"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7505" section {
+    num "7505" "§ 7505."
+    heading "Environmental Protection Agency grants"
+    provision "/us/usc/t42/s7505/a" subsection {
+      num "a" "(a)"
+      heading "Plan revision development costs"
+      content "The Administrator shall make grants to any organization of local elected officials with transportation or air quality maintenance planning responsibilities recognized by the State under " ["section 7504(a) of this title" -> "/us/usc/t42/s7504/a"] " for payment of the reasonable costs of developing a plan revision under this part."
+      hash "e151c86dcac4339b1a89389a1a3401f1f096f89a65228c25820ddacd2ba359f3"
+    }
+    provision "/us/usc/t42/s7505/b" subsection {
+      num "b" "(b)"
+      heading "Uses of grant funds"
+      content "The amount granted to any organization under subsection (a) shall be 100 percent of any additional costs of developing a plan revision under this part for the first two fiscal years following receipt of the grant under this paragraph, and shall supplement any funds available under Federal law to such organization for transportation or air quality maintenance planning. Grants under this section shall not be used for construction."
+      hash "7ddfee0aa63c040b3e3a7d4ee2d4b19d9417c191b715df615f44306bafb65d26"
+    }
+    hash "9587cd482b8d8dcacc5c0351c40d3caa0814e3a61218a0cad93b4899ea3ec6d7"
+  }
+  credit "(" ["July 14, 1955, ch. 360" -> "/us/act/1955-07-14/ch360"] ", title I, § 175, as added " ["Pub. L. 95–95, title I, § 129(b)" -> "/us/pl/95/95/tI/s129/b"] ", Aug. 7, 1977, " ["91 Stat. 749" -> "/us/stat/91/749"] ".)"
+  layers {
+    operative "9587cd482b8d8dcacc5c0351c40d3caa0814e3a61218a0cad93b4899ea3ec6d7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d66c1f2e04d470a407bb80f72d054e6a9114f028d3086c46907c3165a420a1f2"
+  }
+}

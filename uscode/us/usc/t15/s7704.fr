@@ -1,0 +1,317 @@
+edition 2
+module "/us/usc/t15/s7704" {
+  within "/us/usc/t15/ch103"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7704" section {
+    num "7704" "§ 7704."
+    heading "Other protections for users of commercial electronic mail"
+    provision "/us/usc/t15/s7704/a" subsection {
+      num "a" "(a)"
+      heading "Requirements for transmission of messages"
+      provision "/us/usc/t15/s7704/a/1" paragraph {
+        num "1" "(1)"
+        heading "Prohibition of false or misleading transmission information"
+        chapeau "It is unlawful for any person to initiate the transmission, to a protected computer, of a commercial electronic mail message, or a transactional or relationship message, that contains, or is accompanied by, header information that is materially false or materially misleading. For purposes of this paragraph—"
+        provision "/us/usc/t15/s7704/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "header information that is technically accurate but includes an originating electronic mail address, domain name, or Internet Protocol address the access to which for purposes of initiating the message was obtained by means of false or fraudulent pretenses or representations shall be considered materially misleading;"
+          hash "d9986e57fd93edfa8eb73852eadc3048d50f4fad0a09b6f528e36ebad73129bf"
+        }
+        provision "/us/usc/t15/s7704/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "a “from” line (the line identifying or purporting to identify a person initiating the message) that accurately identifies any person who initiated the message shall not be considered materially false or materially misleading; and"
+          hash "04540a735f6225d9288a5930494c9cc073b69ab8af5d5558ac41888e1e44fe72"
+        }
+        provision "/us/usc/t15/s7704/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "header information shall be considered materially misleading if it fails to identify accurately a protected computer used to initiate the message because the person initiating the message knowingly uses another protected computer to relay or retransmit the message for purposes of disguising its origin."
+          hash "8e0ae03926c5da2d8b4a643890312b4b016aa3b244ed2775e34d40427509e5d7"
+        }
+        hash "ecc2299f962b391fcea253b80350d1cec2d2052c794774292a57644ff094e192"
+      }
+      provision "/us/usc/t15/s7704/a/2" paragraph {
+        num "2" "(2)"
+        heading "Prohibition of deceptive subject headings"
+        content "It is unlawful for any person to initiate the transmission to a protected computer of a commercial electronic mail message if such person has actual knowledge, or knowledge fairly implied on the basis of objective circumstances, that a subject heading of the message would be likely to mislead a recipient, acting reasonably under the circumstances, about a material fact regarding the contents or subject matter of the message (consistent with the criteria used in enforcement of " ["section 45 of this title" -> "/us/usc/t15/s45"] ")."
+        hash "55efb9d8e8c521c906a00dcf36344ea8adf2c4731fc3b280655ad6b6104ecc80"
+      }
+      provision "/us/usc/t15/s7704/a/3" paragraph {
+        num "3" "(3)"
+        heading "Inclusion of return address or comparable mechanism in commercial electronic mail"
+        provision "/us/usc/t15/s7704/a/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "It is unlawful for any person to initiate the transmission to a protected computer of a commercial electronic mail message that does not contain a functioning return electronic mail address or other Internet-based mechanism, clearly and conspicuously displayed, that—"
+          provision "/us/usc/t15/s7704/a/3/A/i" clause {
+            num "i" "(i)"
+            content "a recipient may use to submit, in a manner specified in the message, a reply electronic mail message or other form of Internet-based communication requesting not to receive future commercial electronic mail messages from that sender at the electronic mail address where the message was received; and"
+            hash "78e1509cdb6fa4b23aa2be8f3246707eb988c76d48deb9f6b4dd8e7ebc761bc8"
+          }
+          provision "/us/usc/t15/s7704/a/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "remains capable of receiving such messages or communications for no less than 30 days after the transmission of the original message."
+            hash "9f4dbe42f7d44490985f2ac50de9796f8a15d5abb2685dfdf68258e9adb7aacb"
+          }
+          hash "2f922c2582ce56ea0eaec0ce84477f5111e3309735af1147532ada41c1d2cb57"
+        }
+        provision "/us/usc/t15/s7704/a/3/B" subparagraph {
+          num "B" "(B)"
+          heading "More detailed options possible"
+          content "The person initiating a commercial electronic mail message may comply with subparagraph (A)(i) by providing the recipient a list or menu from which the recipient may choose the specific types of commercial electronic mail messages the recipient wants to receive or does not want to receive from the sender, if the list or menu includes an option under which the recipient may choose not to receive any commercial electronic mail messages from the sender."
+          hash "82d971b25b814576d499943abb938d5b05de28fec4605ed056928fa14d0f7df3"
+        }
+        provision "/us/usc/t15/s7704/a/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Temporary inability to receive messages or process requests"
+          content "A return electronic mail address or other mechanism does not fail to satisfy the requirements of subparagraph (A) if it is unexpectedly and temporarily unable to receive messages or process requests due to a technical problem beyond the control of the sender if the problem is corrected within a reasonable time period."
+          hash "7970c0f053280d70ec51b8eafe248c665fee463b529337eeebdab88ab81dc56a"
+        }
+        hash "8a691b7a01ac5f4bd90e8aff6e2c312f8270ada904e10429db2d09ad81d49fa8"
+      }
+      provision "/us/usc/t15/s7704/a/4" paragraph {
+        num "4" "(4)"
+        heading "Prohibition of transmission of commercial electronic mail after objection"
+        provision "/us/usc/t15/s7704/a/4/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "If a recipient makes a request using a mechanism provided pursuant to paragraph (3) not to receive some or any commercial electronic mail messages from such sender, then it is unlawful—"
+          provision "/us/usc/t15/s7704/a/4/A/i" clause {
+            num "i" "(i)"
+            content "for the sender to initiate the transmission to the recipient, more than 10 business days after the receipt of such request, of a commercial electronic mail message that falls within the scope of the request;"
+            hash "e46e871d6fa4684f445679258e99d3710e93b64736a0d2736de43c29c8a4b230"
+          }
+          provision "/us/usc/t15/s7704/a/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "for any person acting on behalf of the sender to initiate the transmission to the recipient, more than 10 business days after the receipt of such request, of a commercial electronic mail message with actual knowledge, or knowledge fairly implied on the basis of objective circumstances, that such message falls within the scope of the request;"
+            hash "6a8b72d2c1bf5258e3f7185ff4801b5f4474f386ffadb88059d290eca25058a8"
+          }
+          provision "/us/usc/t15/s7704/a/4/A/iii" clause {
+            num "iii" "(iii)"
+            content "for any person acting on behalf of the sender to assist in initiating the transmission to the recipient, through the provision or selection of addresses to which the message will be sent, of a commercial electronic mail message with actual knowledge, or knowledge fairly implied on the basis of objective circumstances, that such message would violate clause (i) or (ii); or"
+            hash "49e902d040f57d67066fc7644e7619532b6f13de31c61ec25d84f04b32eec9d1"
+          }
+          provision "/us/usc/t15/s7704/a/4/A/iv" clause {
+            num "iv" "(iv)"
+            content "for the sender, or any other person who knows that the recipient has made such a request, to sell, lease, exchange, or otherwise transfer or release the electronic mail address of the recipient (including through any transaction or other transfer involving mailing lists bearing the electronic mail address of the recipient) for any purpose other than compliance with this chapter or other provision of law."
+            hash "d2d1e2ff839418f3f1d3975a7b49312fdbe42c639444811ea658f7557b95eb6c"
+          }
+          hash "1eddfa1450cebddfad6e9ce0a4604436f94315bf910911be024e0c52a52824a7"
+        }
+        provision "/us/usc/t15/s7704/a/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Subsequent affirmative consent"
+          content "A prohibition in subparagraph (A) does not apply if there is affirmative consent by the recipient subsequent to the request under subparagraph (A)."
+          hash "44aba3598f72745e68c84e3a978d630500ffc9de1b32d352c00c985d206836ed"
+        }
+        hash "2c85146ad6930ba36901f193cca5c344b0a09a15bb077aec63f8f59c41d9f44d"
+      }
+      provision "/us/usc/t15/s7704/a/5" paragraph {
+        num "5" "(5)"
+        heading "Inclusion of identifier, opt-out, and physical address in commercial electronic mail"
+        provision "/us/usc/t15/s7704/a/5/A" subparagraph {
+          num "A" "(A)"
+          chapeau "It is unlawful for any person to initiate the transmission of any commercial electronic mail message to a protected computer unless the message provides—"
+          provision "/us/usc/t15/s7704/a/5/A/i" clause {
+            num "i" "(i)"
+            content "clear and conspicuous identification that the message is an advertisement or solicitation;"
+            hash "3cfa34cd82cb78032b706035894a8e4711819ae44329158e91153f67e49039a5"
+          }
+          provision "/us/usc/t15/s7704/a/5/A/ii" clause {
+            num "ii" "(ii)"
+            content "clear and conspicuous notice of the opportunity under paragraph (3) to decline to receive further commercial electronic mail messages from the sender; and"
+            hash "81c13362ab45ac5c7ccaab02b9f9a26e92f403d3ab4d2568526d66633d0f5650"
+          }
+          provision "/us/usc/t15/s7704/a/5/A/iii" clause {
+            num "iii" "(iii)"
+            content "a valid physical postal address of the sender."
+            hash "c84d0f3bab2b163f2b97938795460d8219471efb27fc865eb8a0cac17428db44"
+          }
+          hash "77260080ab1e1714f9a81583ffa7bbba761646077dcda0f1945d3429787050cf"
+        }
+        provision "/us/usc/t15/s7704/a/5/B" subparagraph {
+          num "B" "(B)"
+          content "Subparagraph (A)(i) does not apply to the transmission of a commercial electronic mail message if the recipient has given prior affirmative consent to receipt of the message."
+          hash "f03b5bdb01101c36422fa385d4cdd98f76c37e9c89b04fa2dfcbebf93d3b9d11"
+        }
+        hash "924af82bfad856fef4336e924d8f1f05ef17a8e1bd141cf56c8329a4b6542106"
+      }
+      provision "/us/usc/t15/s7704/a/6" paragraph {
+        num "6" "(6)"
+        heading "Materially"
+        content "For purposes of paragraph (1), the term “materially”, when used with respect to false or misleading header information, includes the alteration or concealment of header information in a manner that would impair the ability of an Internet access service processing the message on behalf of a recipient, a person alleging a violation of this section, or a law enforcement agency to identify, locate, or respond to a person who initiated the electronic mail message or to investigate the alleged violation, or the ability of a recipient of the message to respond to a person who initiated the electronic message."
+        hash "97d83bf0007d65ea34d5182540a552f97daa2d3069bf96e6ab77525a6b2e122c"
+      }
+      hash "46a1d4843c0f1f29c472b11c203483377a51be7b64518d30acb246e7a79323fc"
+    }
+    provision "/us/usc/t15/s7704/b" subsection {
+      num "b" "(b)"
+      heading "Aggravated violations relating to commercial electronic mail"
+      provision "/us/usc/t15/s7704/b/1" paragraph {
+        num "1" "(1)"
+        heading "Address harvesting and dictionary attacks"
+        provision "/us/usc/t15/s7704/b/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "It is unlawful for any person to initiate the transmission, to a protected computer, of a commercial electronic mail message that is unlawful under subsection (a), or to assist in the origination of such message through the provision or selection of addresses to which the message will be transmitted, if such person had actual knowledge, or knowledge fairly implied on the basis of objective circumstances, that—"
+          provision "/us/usc/t15/s7704/b/1/A/i" clause {
+            num "i" "(i)"
+            content "the electronic mail address of the recipient was obtained using an automated means from an Internet website or proprietary online service operated by another person, and such website or online service included, at the time the address was obtained, a notice stating that the operator of such website or online service will not give, sell, or otherwise transfer addresses maintained by such website or online service to any other party for the purposes of initiating, or enabling others to initiate, electronic mail messages; or"
+            hash "b0ae866ab9ac059505bdba2fa008734a9f72f0ac0af7d5cce581f97f813ef80c"
+          }
+          provision "/us/usc/t15/s7704/b/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the electronic mail address of the recipient was obtained using an automated means that generates possible electronic mail addresses by combining names, letters, or numbers into numerous permutations."
+            hash "c41e6947b01b4f2e761cab7c424c029870eae0caeafe286a0d1ea159257db8b7"
+          }
+          hash "74a8ad731070a643fd670e9c657b9c8f805bc8ed8af3e8e613a971936e4cdbd8"
+        }
+        provision "/us/usc/t15/s7704/b/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Disclaimer"
+          content "Nothing in this paragraph creates an ownership or proprietary interest in such electronic mail addresses."
+          hash "16181b4f12e5e0f5b3cd8d1c53132bdc35f7da5f6d83c8e997240288d3ed91ba"
+        }
+        hash "be7c6f7c94b3a57862a1c25493e083a1111d183d810490f76015549bc0c330ef"
+      }
+      provision "/us/usc/t15/s7704/b/2" paragraph {
+        num "2" "(2)"
+        heading "Automated creation of multiple electronic mail accounts"
+        content "It is unlawful for any person to use scripts or other automated means to register for multiple electronic mail accounts or online user accounts from which to transmit to a protected computer, or enable another person to transmit to a protected computer, a commercial electronic mail message that is unlawful under subsection (a)."
+        hash "28a65ecc9aed84b3f4caeaaaeadbcc419be6514be646c8cceefd12e13eacecaf"
+      }
+      provision "/us/usc/t15/s7704/b/3" paragraph {
+        num "3" "(3)"
+        heading "Relay or retransmission through unauthorized access"
+        content "It is unlawful for any person knowingly to relay or retransmit a commercial electronic mail message that is unlawful under subsection (a) from a protected computer or computer network that such person has accessed without authorization."
+        hash "fefc6962bd1dfb8a40e09e7cb7b7045b9b9204b923202e8bd7308480ccaaab93"
+      }
+      hash "88cd0bdfdbb4f40e875aed8b1319e7d01300a3acd463da5772a6fc0028499a0f"
+    }
+    provision "/us/usc/t15/s7704/c" subsection {
+      num "c" "(c)"
+      heading "Supplementary rulemaking authority"
+      chapeau "The Commission shall by regulation, pursuant to " ["section 7711 of this title" -> "/us/usc/t15/s7711"] "—"
+      provision "/us/usc/t15/s7704/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "modify the 10-business-day period under subsection (a)(4)(A) or subsection (a)(4)(B), or both, if the Commission determines that a different period would be more reasonable after taking into account—"
+        provision "/us/usc/t15/s7704/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "the purposes of subsection (a);"
+          hash "95ff5487753253f781d289681910902ab043268d46c3ce9b1de85857b2333068"
+        }
+        provision "/us/usc/t15/s7704/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "the interests of recipients of commercial electronic mail; and"
+          hash "7cd8b786ca80ed0999e9eaac693e2d2307281ee3386a820574feea7342cb4b0e"
+        }
+        provision "/us/usc/t15/s7704/c/1/C" subparagraph {
+          num "C" "(C)"
+          content "the burdens imposed on senders of lawful commercial electronic mail; and"
+          hash "f7b2fa54641d6a87c2ddb7ed578ace0f7d0b3cc9e10d14cd01649589d1b3b21d"
+        }
+        hash "41d3c63fee341418196e9b34c972a0cc4029e4b2db1d50d8a1d8fc21e2e7334a"
+      }
+      provision "/us/usc/t15/s7704/c/2" paragraph {
+        num "2" "(2)"
+        content "specify additional activities or practices to which subsection (b) applies if the Commission determines that those activities or practices are contributing substantially to the proliferation of commercial electronic mail messages that are unlawful under subsection (a)."
+        hash "c6f53301ef701fb40795749b554db0c9e368413f4533760ebd6b530592c39a63"
+      }
+      hash "4243866ad8ee1f5c6e161d3b8641f897a6d234e350349cc40ec9a6757c8cd108"
+    }
+    provision "/us/usc/t15/s7704/d" subsection {
+      num "d" "(d)"
+      heading "Requirement to place warning labels on commercial electronic mail containing sexually oriented material"
+      provision "/us/usc/t15/s7704/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "No person may initiate in or affecting interstate commerce the transmission, to a protected computer, of any commercial electronic mail message that includes sexually oriented material and—"
+        provision "/us/usc/t15/s7704/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "fail to include in subject heading for the electronic mail message the marks or notices prescribed by the Commission under this subsection; or"
+          hash "b465957aa61ba80f3a772943abdb32d18736fde231c9cdf90e76aa6189eb8653"
+        }
+        provision "/us/usc/t15/s7704/d/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "fail to provide that the matter in the message that is initially viewable to the recipient, when the message is opened by any recipient and absent any further actions by the recipient, includes only—"
+          provision "/us/usc/t15/s7704/d/1/B/i" clause {
+            num "i" "(i)"
+            content "to the extent required or authorized pursuant to paragraph (2), any such marks or notices;"
+            hash "912967bcede6d6ae417100546448b9d8572a1f51f27452fcc4985ba485611f71"
+          }
+          provision "/us/usc/t15/s7704/d/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "the information required to be included in the message pursuant to subsection (a)(5); and"
+            hash "e6811be011a2f2eae37c74466b7467761212facccfbbed5048016d1b66f8702e"
+          }
+          provision "/us/usc/t15/s7704/d/1/B/iii" clause {
+            num "iii" "(iii)"
+            content "instructions on how to access, or a mechanism to access, the sexually oriented material."
+            hash "71e93d6ccd4d4ff40fe20b649c17644a9bab7945fef8084688dd971c583f7f97"
+          }
+          hash "87c8d6664041bbce0a8becca63c6601ab28e01c85d27b3bc38aa7d37969bbddd"
+        }
+        hash "5bd155cc7611bc80766ab91ad73848bc45f75598e2e208ebab9a9ec8e5c8dd05"
+      }
+      provision "/us/usc/t15/s7704/d/2" paragraph {
+        num "2" "(2)"
+        heading "Prior affirmative consent"
+        content "Paragraph (1) does not apply to the transmission of an electronic mail message if the recipient has given prior affirmative consent to receipt of the message."
+        hash "30fec7557a53a06d04d452f29c1af53d0b84c16453e1f1cacdc1b75d123ba3af"
+      }
+      provision "/us/usc/t15/s7704/d/3" paragraph {
+        num "3" "(3)"
+        heading "Prescription of marks and notices"
+        content "Not later than 120 days after December 16, 2003, the Commission in consultation with the Attorney General shall prescribe clearly identifiable marks or notices to be included in or associated with commercial electronic mail that contains sexually oriented material, in order to inform the recipient of that fact and to facilitate filtering of such electronic mail. The Commission shall publish in the Federal Register and provide notice to the public of the marks or notices prescribed under this paragraph."
+        hash "e2559ca48a49edd460976452efbe4fe78a0d5817e0875f20c33d0200d3094ca7"
+      }
+      provision "/us/usc/t15/s7704/d/4" paragraph {
+        num "4" "(4)"
+        heading "Definition"
+        content "In this subsection, the term “sexually oriented material” means any material that depicts sexually explicit conduct (as that term is defined in " ["section 2256 of title 18" -> "/us/usc/t18/s2256"] "), unless the depiction constitutes a small and insignificant part of the whole, the remainder of which is not primarily devoted to sexual matters."
+        hash "3573345f0d5ce502f45adf7724f61d5e978fe96525b01ed566c1f9644b69374e"
+      }
+      provision "/us/usc/t15/s7704/d/5" paragraph {
+        num "5" "(5)"
+        heading "Penalty"
+        content "Whoever knowingly violates paragraph (1) shall be fined under title 18, or imprisoned not more than 5 years, or both."
+        hash "46bca0d7fcfb882e5a3568f77cc170edba65c953d2632ccb79aca38114ab9592"
+      }
+      hash "d537657f694603bbfac34edaecd6f4e5f60c5c32197a2c3b3007b9aa5ee1dc8d"
+    }
+    hash "230d4f99eccd4b0317b7defe8ae6963bef21bbe46c4d46ae10e5ed0710b991ec"
+  }
+  credit "(" ["Pub. L. 108–187, § 5" -> "/us/pl/108/187/s5"] ", Dec. 16, 2003, " ["117 Stat. 2706" -> "/us/stat/117/2706"] ".)"
+  note "/us/usc/t15/s7704/note/editorialNotes/pl.108.187/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a)(4)(A)(iv), was in the original “this Act”, meaning " ["Pub. L. 108–187" -> "/us/pl/108/187"] ", Dec. 16, 2003, " ["117 Stat. 2699" -> "/us/stat/117/2699"] ", which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 7701 of this title" -> "/us/usc/t15/s7701"] " and Tables."
+    hash "ba36ac6d9bcad35ae575b79d10f86371243b692889bad3894312cf9a0bdf06c6"
+  }
+  note "/us/usc/t15/s7704/note/statutoryNotes/pl.108.187/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 1, 2004, see " ["section 16 of Pub. L. 108–187" -> "/us/pl/108/187/s16"] ", set out as a note under " ["section 7701 of this title" -> "/us/usc/t15/s7701"] "."
+    hash "c062075e85f5b34f004f8a4c2a07147a6f0ba07c42c8c792e7851930a713bbc1"
+  }
+  definition "/us/usc/t15/s7704/a/6" {
+    term "materially"
+    kind includes
+    words "For purposes of paragraph (1)"
+    basis unresolved
+  }
+  definition "/us/usc/t15/s7704/d/4" {
+    term "sexually oriented material"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t15/s7704/d"
+    basis restated
+  }
+  layers {
+    operative "230d4f99eccd4b0317b7defe8ae6963bef21bbe46c4d46ae10e5ed0710b991ec"
+    enacted "4ce3983f537a0f00f6d6108bd2c1d3f2f15f4d4cb0c67e1280478ac04a9928ed"
+    editorial "9af2a98a04336a5b50384811f51634e2a9cb999a58c334bf670374065d594f6d"
+  }
+}

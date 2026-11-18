@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t28/s100" {
+  within "/us/usc/t28/ptI/ch5"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s100" section {
+    num "100" "§ 100."
+    heading "Maryland"
+    chapeau "Maryland constitutes one judicial district comprising two divisions."
+    provision "/us/usc/t28/s100/1" paragraph {
+      num "1" "(1)"
+      content {
+        p "The Northern Division comprises the counties of Allegany, Anne Arundel, Baltimore, Caroline, Carroll, Cecil, Dorchester, Frederick, Garrett, Harford, Howard, Kent, Queen Anne’s, Somerset, Talbot, Washington, Wicomico, and Worcester, and the City of Baltimore."
+        p "Court for the Northern Division shall be held at Baltimore, Cumberland, and Denton."
+      }
+      hash "2fe5932ba57fa6a8b933cf01a63dc892f6eee37a7e30e143172bfd46eb8773d8"
+    }
+    provision "/us/usc/t28/s100/2" paragraph {
+      num "2" "(2)"
+      content {
+        p "The Southern Division comprises the counties of Calvert, Charles, Montgomery, Prince George’s, and St. Mary’s."
+        p "Court for the Southern Division shall be held at a suitable site in Montgomery or Prince George’s County not more than five miles from the boundary of Montgomery and Prince George’s Counties."
+      }
+      hash "5f9bfdb9e747f1f1d22549a2bd9c06809baa39e5c1ea5874169f8db000c8060d"
+    }
+    hash "e3321de74d37f6d7015bfea76394884b077b574f7f5c6554cc532a3c58700389"
+  }
+  credit "(" ["June 25, 1948, ch. 646" -> "/us/act/1948-06-25/ch646"] ", " ["62 Stat. 882" -> "/us/stat/62/882"] "; " ["Pub. L. 91–546, § 4" -> "/us/pl/91/546/s4"] ", Dec. 14, 1970, " ["84 Stat. 1412" -> "/us/stat/84/1412"] "; " ["Pub. L. 100–487, § 1" -> "/us/pl/100/487/s1"] ", Oct. 14, 1988, " ["102 Stat. 2431" -> "/us/stat/102/2431"] ".)"
+  note "/us/usc/t28/s100/note/ungrouped/act.1911-03-03.ch231/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "Based on title 28, U.S.C., 1940 ed., § 166 (" ["Mar. 3, 1911, ch. 231, § 86" -> "/us/act/1911-03-03/ch231/s86"] ", " ["36 Stat. 1114" -> "/us/stat/36/1114"] "; " ["Mar. 3, 1925, ch. 422" -> "/us/act/1925-03-03/ch422"] ", " ["43 Stat. 1106" -> "/us/stat/43/1106"] ")."
+    p "Provisions relating to appointment of a deputy clerk and a deputy marshal and the maintenance of offices by such deputies were omitted as covered by sections 541 [see 561], 542 [see 561], and 751 of this title."
+    p "The provisions respecting court accommodations at Denton were omitted as covered by " ["section 142 of this title" -> "/us/usc/t28/s142"] "."
+    p "Changes in arrangement and phraseology were made."
+    hash "d81a33055bf1f1167d5840cd576b1206d9528690f4db10cff96bd52e6b459338"
+  }
+  note "/us/usc/t28/s100/note/editorialNotes/pl.100.702/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—" ["Pub. L. 100–702" -> "/us/pl/100/702"] " amended section generally. Prior to amendment, section provided that Maryland constituted one judicial district and that court be held at Baltimore, Cumberland, Denton, and at a suitable site in Prince Georges County not more than five miles from the boundary of Montgomery and Prince Georges Counties."
+    p "1970—" ["Pub. L. 91–546" -> "/us/pl/91/546"] " added a suitable site in Prince Georges County not more than five miles from the boundary of Montgomery and Prince Georges Counties to the list of enumerated places for holding court in Maryland."
+    hash "f15d6fc31080a79a0b22241be4af75195ced902a7eb238b9da85496e37d2a55f"
+  }
+  note "/us/usc/t28/s100/note/statutoryNotes/pl.100.487/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p ["Pub. L. 100–487, § 2" -> "/us/pl/100/487/s2"] ", Oct. 14, 1988, " ["102 Stat. 2431" -> "/us/stat/102/2431"] ", provided that:"
+    quoted "/us/pl/100/487/s2" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        content "This Act and the amendments made by this Act [amending this section] shall take effect 180 days after the date of the enactment of this Act [Oct. 14, 1988]."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Pending Cases Not Affected.—"
+        content "This Act and the amendments made by this Act shall not affect any action commenced before the effective date of this Act and pending in the United States District Court for the District of Maryland on such date."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Juries Not Affected.—"
+        content "This Act and the amendments made by this Act shall not affect the composition, or preclude the service, of any grand or petit jury summoned, empaneled, or actually serving in the Judicial District of Maryland on the effective date of this Act.”"
+      }
+    }
+    hash "1c9ed9565d240d1eed3f4ff8107341386560a33bb6f0f1d0680fd364cd9429c8"
+  }
+  layers {
+    operative "e3321de74d37f6d7015bfea76394884b077b574f7f5c6554cc532a3c58700389"
+    enacted "e9115a770dcd05b803f09c80735d5b36c11de28166d2919abbd1faa63e3e80d6"
+    editorial "10d511317215b77025bd8f0c1353f1c6b504564f622a825e97d556792b168203"
+  }
+}

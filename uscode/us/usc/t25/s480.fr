@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s480" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s480" section {
+    num "480" "§ 480."
+    heading "Transferred"
+    status transferred
+    hash "2febc8ce55a7998a6426a2c67b03f5380afbaa334a77790721269564561b4c7b"
+  }
+  note "/us/usc/t25/s480/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 480 was editorially reclassified as " ["section 5132 of this title" -> "/us/usc/t25/s5132"] "."
+    hash "1d980a83fa42b7f8718a28548177a6310ef0176fada33d669b2a112f77174f83"
+  }
+  layers {
+    operative "2febc8ce55a7998a6426a2c67b03f5380afbaa334a77790721269564561b4c7b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a591ee2bb0d7cadb013775b9881228e285fb8164caef0e78d1aaad997d5d0ea9"
+  }
+}

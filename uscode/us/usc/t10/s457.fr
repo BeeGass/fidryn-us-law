@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t10/s457" {
+  within "/us/usc/t10/stA/ptI/ch22/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s457" section {
+    num "457" "§ 457."
+    heading "Operational files previously maintained by or concerning activities of National Photographic Interpretation Center: authority to withhold from public disclosure"
+    provision "/us/usc/t10/s457/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "The Secretary of Defense may withhold from public disclosure operational files described in subsection (b) to the same extent that operational files may be withheld under section 701 of the National Security Act of 1947 (" ["50 U.S.C. 3141" -> "/us/usc/t50/s3141"] ")."
+      hash "0a2943d09fabfa4ee824d98776c5d00921292e7e2b015e5d50b01179f5fb30fa"
+    }
+    provision "/us/usc/t10/s457/b" subsection {
+      num "b" "(b)"
+      heading "Covered Operational Files.—"
+      chapeau "The authority under subsection (a) applies to operational files in the possession of the National Geospatial-Intelligence Agency that—"
+      provision "/us/usc/t10/s457/b/1" paragraph {
+        num "1" "(1)"
+        content "as of September 22, 1996, were maintained by the National Photographic Interpretation Center; or"
+        hash "2ab51f25f385d81df3ae82560efdbdc58a02df51d20e4bd7409509b21c9c1a60"
+      }
+      provision "/us/usc/t10/s457/b/2" paragraph {
+        num "2" "(2)"
+        content "concern the activities of the Agency that, as of such date, were performed by the National Photographic Interpretation Center."
+        hash "648ffbc8a88e6454f40a561c5350d1c890a8e386fdd8306a53445a503ca5fcb5"
+      }
+      hash "c895ea1368a058005409b13285a79bbed5c0adb4ec5e43820c37e27496f02557"
+    }
+    provision "/us/usc/t10/s457/c" subsection {
+      num "c" "(c)"
+      heading "Operational Files Defined.—"
+      content "In this section, the term “operational files” has the meaning given that term in section 701(b) of the National Security Act of 1947 (" ["50 U.S.C. 3141(b)" -> "/us/usc/t50/s3141/b"] ")."
+      hash "851791563cd4d91402985aa36b527db394961855f082997f3d2d1aeb77f0d40c"
+    }
+    hash "37e020e360b3f416ddb9cf6b58cf0cc1f0f0202a15543ed88865ee65d5724175"
+  }
+  credit "(Added " ["Pub. L. 106–65, div. A, title X, § 1045(a)" -> "/us/pl/106/65/dA/tX/s1045/a"] ", Oct. 5, 1999, " ["113 Stat. 762" -> "/us/stat/113/762"] "; amended " ["Pub. L. 108–136, div. A, title IX, § 921(d)(2)(A)" -> "/us/pl/108/136/dA/tIX/s921/d/2/A"] ", Nov. 24, 2003, " ["117 Stat. 1568" -> "/us/stat/117/1568"] "; " ["Pub. L. 113–291, div. A, title X, § 1071(c)(8)" -> "/us/pl/113/291/dA/tX/s1071/c/8"] ", Dec. 19, 2014, " ["128 Stat. 3509" -> "/us/stat/128/3509"] ".)"
+  note "/us/usc/t10/s457/note/editorialNotes/pl.113.291/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2014—Subsec. (a). " ["Pub. L. 113–291, § 1071(c)(8)(A)" -> "/us/pl/113/291/s1071/c/8/A"] ", substituted “(" ["50 U.S.C. 3141" -> "/us/usc/t50/s3141"] ")” for “(" ["50 U.S.C. 431" -> "/us/usc/t50/s431"] ")”."
+    p "Subsec. (c). " ["Pub. L. 113–291, § 1071(c)(8)(B)" -> "/us/pl/113/291/s1071/c/8/B"] ", substituted “(" ["50 U.S.C. 3141(b)" -> "/us/usc/t50/s3141/b"] ")” for “(" ["50 U.S.C. 431(b)" -> "/us/usc/t50/s431/b"] ")”."
+    p "2003—Subsec. (b). " ["Pub. L. 108–136" -> "/us/pl/108/136"] " substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency” in introductory provisions."
+    hash "0eabe4a19a6c1d3c2f151cb3b3618e07709c990068804e6ad86482a2afba30a7"
+  }
+  definition "/us/usc/t10/s457/c" {
+    term "operational files"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s457"
+    basis enacted
+    borrowed_from "/us/usc/t50/s3141/b"
+  }
+  layers {
+    operative "37e020e360b3f416ddb9cf6b58cf0cc1f0f0202a15543ed88865ee65d5724175"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f9f4c8ba2dc09012ec9e192f8d53cf288ecff66b81d144849e5fa0fcfbd340e7"
+  }
+}

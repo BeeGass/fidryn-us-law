@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t12/s4550" {
+  within "/us/usc/t12/ch46/schI/ptB/spt1"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4550" section {
+    num "4550" "§ 4550." mark "1" 1
+    heading "Uniform residential loan application"
+    chapeau "Not later than 6 months after July 11, 2026, the Director shall require each enterprise to—"
+    provision "/us/usc/t12/s4550/1" paragraph {
+      num "1" "(1)"
+      content "include a military service question on the form known as the Uniform Residential Loan Application to include selection options of “Yes”, “No”, and “Prefer Not To Answer”; and"
+      hash "85e83c3adcf2de41e1e0202cc94cd4a27da270f45ae8db7598f58824c49306d4"
+    }
+    provision "/us/usc/t12/s4550/2" paragraph {
+      num "2" "(2)"
+      content "position the question described in paragraph (1) above the signature line of the Uniform Residential Loan Application."
+      hash "92bb76abca1d17b0ff48468b355f26b2e4ede85319ecb38db68a98a02c322d65"
+    }
+    hash "dff3e5c958f55d5bedc450a19a04c81c76780664195ddf15bab68ae614d2750a"
+  }
+  credit "(" ["Pub. L. 102–550, title XIII, § 1330" -> "/us/pl/102/550/tXIII/s1330"] ", as added " ["Pub. L. 119–101, title VI, § 603(b)(1)" -> "/us/pl/119/101/tVI/s603/b/1"] ", July 11, 2026, " ["140 Stat. 954" -> "/us/stat/140/954"] ".)"
+  note "/us/usc/t12/s4550/note/statutoryNotes/pl.119.101/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 119–101, title VI, § 603(b)(2)" -> "/us/pl/119/101/tVI/s603/b/2"] ", July 11, 2026, " ["140 Stat. 955" -> "/us/stat/140/955"] ", provided that:"
+    quoted "/us/pl/119/101/tVI/s603/b/2" {
+      p "“Not later than 6 months after the date of enactment of this Act [July 11, 2026], the Director of the Federal Housing Finance Agency shall issue a rule to carry out the amendment made by this section [probably means this subsection, enacting this section].”"
+    }
+    hash "b763e3aeabfe6b5eb384aea29c9fa229cd815599e285c0ea5a40a2248243e497"
+  }
+  footnote 1 "1" {
+    p "Another section with identical catchline is set out preceding this section as 4549."
+  }
+  layers {
+    operative "dff3e5c958f55d5bedc450a19a04c81c76780664195ddf15bab68ae614d2750a"
+    enacted "c05369d62e36f1ff605032011bbfd324ecb71eec4bf959870c89f6e3698507aa"
+    editorial "8c391e93d9996308ba27d2968c9ffc987e6ed4f53ddb620934506db2421eaa4c"
+  }
+}

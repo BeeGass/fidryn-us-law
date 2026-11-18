@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t42/s19501" {
+  within "/us/usc/t42/ch165/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s19501" section {
+    num "19501" "§ 19501."
+    heading "Increasing housing in opportunity zones"
+    provision "/us/usc/t42/s19501/a" subsection {
+      num "a" "(a)"
+      heading "Covered grant defined"
+      content "In this section, the term “covered grant” means any competitive grant relating to the construction, modification, rehabilitation, or preservation of housing, as determined by the Secretary of Housing and Urban Development."
+      hash "7d4d7ba03cfae4e7455dde33ccce3f673671a93b3a4f40f709340c901cd083f6"
+    }
+    provision "/us/usc/t42/s19501/b" subsection {
+      num "b" "(b)"
+      heading "Priority"
+      content "When awarding a covered grant, the Secretary of Housing and Urban Development may give additional weight to applicants with proposed activities or projects that are located in or substantially and directly benefit a community designated as a qualified opportunity zone under " ["section 1400Z–1 of title 26" -> "/us/usc/t26/s1400Z–1"] "."
+      hash "927d77f62c91974d6d2188285a0945d16f60b6a6e3845654657158da7ac2f322"
+    }
+    hash "b5166466c9b0d491fb63f33db1cdd98ab3385d0da2e5cab64b9b856071257362"
+  }
+  credit "(" ["Pub. L. 119–101, title II, § 201" -> "/us/pl/119/101/tII/s201"] ", July 11, 2026, " ["140 Stat. 859" -> "/us/stat/140/859"] ".)"
+  definition "/us/usc/t42/s19501/a" {
+    term "covered grant"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s19501"
+    basis restated
+  }
+  layers {
+    operative "b5166466c9b0d491fb63f33db1cdd98ab3385d0da2e5cab64b9b856071257362"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ed1f16dcc42fc99c4a74b3224f6c05d02eae57dbd32b0dc8482b5227a6c24a00"
+  }
+}

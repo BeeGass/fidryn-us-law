@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t42/s6371h" {
+  within "/us/usc/t42/ch77/schIII/ptE"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s6371h" section {
+    num "6371h" "§ 6371h."
+    heading "Administration; detailed description in annual report"
+    provision "/us/usc/t42/s6371h/a" subsection {
+      num "a" "(a)"
+      content "The Secretary may prescribe such rules as may be necessary in order to carry out the provisions of this part."
+      hash "04daea7f0fe45dc5bc8f2aaa8466a7d68e10e63ddf6425834b5afcc2332ab8cd"
+    }
+    provision "/us/usc/t42/s6371h/b" subsection {
+      num "b" "(b)"
+      content "The Secretary shall include in his annual report a detailed description of the actions taken under this part in the preceding fiscal year and the actions planned to be taken in the subsequent fiscal year. Such description shall show the allocations made (including the allocations made to each State) and include information on the types of conservation measures implemented, with funds allocated, and an estimate of the energy savings achieved."
+      hash "4da57c6ff986bf8e23b6a445092cd2eccedebac54235e74d96c779e2b59d2477"
+    }
+    hash "2478a3cd13a05f2e7a55ac35bd89af8d30003f18ad92d11fb91f676b7aad61e0"
+  }
+  credit "(" ["Pub. L. 94–163, title III, § 399" -> "/us/pl/94/163/tIII/s399"] ", as added " ["Pub. L. 95–619, title III, § 302(a)" -> "/us/pl/95/619/tIII/s302/a"] ", Nov. 9, 1978, " ["92 Stat. 3247" -> "/us/stat/92/3247"] "; amended " ["Pub. L. 96–470, title II, § 203(b)" -> "/us/pl/96/470/tII/s203/b"] ", Oct. 19, 1980, " ["94 Stat. 2242" -> "/us/stat/94/2242"] ".)"
+  note "/us/usc/t42/s6371h/note/editorialNotes/pl.96.470/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1980—Subsec. (b). " ["Pub. L. 96–470" -> "/us/pl/96/470"] " substituted “include in his annual report a detailed description” for “, within one year after November 9, 1978, and annually thereafter while funds are available under this part, submit to Congress a detailed report” and “Such description” for “Such report”."
+    hash "2fe5a7ceb2fb0d39d88f1e12ac6869cad7d435515215def266e1ccb0888c3e53"
+  }
+  layers {
+    operative "2478a3cd13a05f2e7a55ac35bd89af8d30003f18ad92d11fb91f676b7aad61e0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b5b128e8223d835d9025988f5fb3d2dbeaad23e1a55a807025f1a6951951df9d"
+  }
+}

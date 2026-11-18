@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t48/s2162" {
+  within "/us/usc/t48/ch20/schIII"
+  source "usc48.xml"
+  positive_law false
+  provision "/us/usc/t48/s2162" section {
+    num "2162" "§ 2162."
+    heading "Who may be a debtor"
+    chapeau "An entity may be a debtor under this subchapter if—"
+    provision "/us/usc/t48/s2162/1" paragraph {
+      num "1" "(1)"
+      chapeau "the entity is—"
+      provision "/us/usc/t48/s2162/1/A" subparagraph {
+        num "A" "(A)"
+        content "a territory that has requested the establishment of an Oversight Board or has had an Oversight Board established for it by the United States Congress in accordance with " ["section 2121 of this title" -> "/us/usc/t48/s2121"] "; or"
+        hash "f377a2a15296c8a31cb8ee4fd1464bb0366050f33fb39051f047b1c946d3b739"
+      }
+      provision "/us/usc/t48/s2162/1/B" subparagraph {
+        num "B" "(B)"
+        content "a covered territorial instrumentality of a territory described in paragraph (1)(A);"
+        hash "028b1ae69ea0983d00a5e89bbf2a7be1ffcc740279deb1b09f61c5a55edeabad"
+      }
+      hash "9173bf7bb6e0076980a1f9a9146ecdd353b9a2eda57de21df4e3be032a343eb8"
+    }
+    provision "/us/usc/t48/s2162/2" paragraph {
+      num "2" "(2)"
+      content "the Oversight Board has issued a certification under " ["section 2146(b) of this title" -> "/us/usc/t48/s2146/b"] " for such entity; and"
+      hash "528e9c5a668cab71ec6e20d721dd4d4358bfab145f445f74f1033cc915a3edfc"
+    }
+    provision "/us/usc/t48/s2162/3" paragraph {
+      num "3" "(3)"
+      content "the entity desires to effect a plan to adjust its debts."
+      hash "79d1470c0a5b6db7fbf7bf65d9a35a65cf47a6aef75c82ef170aeaa9c5c89ef0"
+    }
+    hash "3d1ad656ec5fd25e9c1a9bdad6518f7a66a8d0f9afd7a6ca1a2f5d7bed79b65c"
+  }
+  credit "(" ["Pub. L. 114–187, title III, § 302" -> "/us/pl/114/187/tIII/s302"] ", June 30, 2016, " ["130 Stat. 579" -> "/us/stat/130/579"] ".)"
+  layers {
+    operative "3d1ad656ec5fd25e9c1a9bdad6518f7a66a8d0f9afd7a6ca1a2f5d7bed79b65c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cc4c47edf0f9dc0c5c864fb0c748119ec37156ddf7c80ceda728bd97f2c3ef80"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s29d" {
+  within "/us/usc/t2/ch2"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s29d" section {
+    num "29d" "§ 29d."
+    heading "Transferred"
+    status transferred
+    hash "48a7607a5049cb9ea698859816cd9b321644d9781233e0cc850aceff3e3888ec"
+  }
+  note "/us/usc/t2/s29d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 29d was editorially reclassified as " ["section 4711 of this title" -> "/us/usc/t2/s4711"] "."
+    hash "48d10fa2486c3b3a6b53b565e20532dce12ab2dc105a27047f0b8324ca14070b"
+  }
+  layers {
+    operative "48a7607a5049cb9ea698859816cd9b321644d9781233e0cc850aceff3e3888ec"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fe4fb61ed545b3379168a3fc807804458938a19dd615321f38ecaae5c8bfa414"
+  }
+}

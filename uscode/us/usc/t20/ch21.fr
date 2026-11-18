@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t20/ch21" {
+  within "/us/usc/t20"
+  source "usc20.xml"
+  positive_law false
+  container "/us/usc/t20/ch21" chapter {
+    num "21" "CHAPTER 21—"
+    heading "HIGHER EDUCATION FACILITIES"
+    member "/us/usc/t20/s701"
+    member "/us/usc/t20/ch21/schI"
+    member "/us/usc/t20/ch21/schII"
+    member "/us/usc/t20/ch21/schIII"
+    member "/us/usc/t20/ch21/schIV"
+    hash "aa459fd4d6f04c38cea983f6b0e284cce61ca71f63809dc6a8316dd6893fee14"
+  }
+  note "/us/usc/t20/ch21/note/statutoryNotes/pl.92.318/continuation-of-programs" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Continuation of Programs"
+    p ["Pub. L. 92–318, § 161(b)(1)" -> "/us/pl/92/318/s161/b/1"] ", June 23, 1972, " ["86 Stat. 303" -> "/us/stat/86/303"] ", provided that:"
+    quoted "/us/pl/92/318/s161/b/1" {
+      p "“The programs authorized by title VII of the Higher Education Act of 1965 [title VII of " ["Pub. L. 89–329" -> "/us/pl/89/329"] ", which was classified to section 1132a et seq. of this title, prior to being amended generally by " ["Pub. L. 105–244" -> "/us/pl/105/244"] "] shall be deemed to be a continuation of the comparable programs authorized by the Higher Education Facilities Act of 1963 [this chapter].”"
+    }
+    hash "fd349b129f65e45d94d00702bc60fc508b3e278618688e46cb49da23cfa80333"
+  }
+  layers {
+    operative "aa459fd4d6f04c38cea983f6b0e284cce61ca71f63809dc6a8316dd6893fee14"
+    enacted "665246b686c512671d0a3d9dc700c9e0cfe4ab9823718cbf1b32f68fd2948879"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t25/s1680p" {
+  within "/us/usc/t25/ch18/schVI"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s1680p" section {
+    num "1680p" "§ 1680p."
+    heading "Annual budget submission"
+    chapeau "Effective beginning with the submission of the annual budget request to Congress for fiscal year 2011, the President shall include, in the amount requested and the budget justification, amounts that reflect any changes in—"
+    provision "/us/usc/t25/s1680p/1" paragraph {
+      num "1" "(1)"
+      content "the cost of health care services, as indexed for United States dollar inflation (as measured by the Consumer Price Index); and"
+      hash "172114d0f85e89f1c5c22f1ecbc5b46ff018f9b7d88ec884ab68e2ed1de3e442"
+    }
+    provision "/us/usc/t25/s1680p/2" paragraph {
+      num "2" "(2)"
+      content "the size of the population served by the Service."
+      hash "47ecfc966b5cf62d59314b1476269487b082f6f8a2fe0cdaf919f24351cb5184"
+    }
+    hash "c96a4ac6b1ab9761f0b123eea9452ff161a6b14420c8987986a78346d4306ad4"
+  }
+  credit "(" ["Pub. L. 94–437, title VIII, § 826" -> "/us/pl/94/437/tVIII/s826"] ", as added " ["Pub. L. 111–148, title X, § 10221(a)" -> "/us/pl/111/148/tX/s10221/a"] ", Mar. 23, 2010, " ["124 Stat. 935" -> "/us/stat/124/935"] ".)"
+  note "/us/usc/t25/s1680p/note/editorialNotes/pl.94.437/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p ["Section 826 of Pub. L. 94–437" -> "/us/pl/94/437/s826"] " is based on section 195 of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by " ["section 10221(a) of Pub. L. 111–148" -> "/us/pl/111/148/s10221/a"] "."
+    hash "254e9fa9e37d95d0db139089830f5e3a117658086dfb5753bae3edb60548e058"
+  }
+  layers {
+    operative "c96a4ac6b1ab9761f0b123eea9452ff161a6b14420c8987986a78346d4306ad4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ddb2b8b96095c4469e98713532fe09d600e766d70310c11166e809774f8e7b90"
+  }
+}

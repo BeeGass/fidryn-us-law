@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t38/s1928" {
+  within "/us/usc/t38/ptII/ch19/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1928" section {
+    num "1928" "§ 1928."
+    heading "Authority for payment of interest on settlements"
+    provision "/us/usc/t38/s1928/a" subsection {
+      num "a" "(a)"
+      content "Subject to subsection (b) of this section, the Secretary may pay interest on the proceeds of a participating National Service Life Insurance, Veterans’ Special Life Insurance, and Veterans Reopened Insurance policy from the date the policy matures to the date of payment of the proceeds to the beneficiary or, in the case of an endowment policy, to the policyholder."
+      hash "a0790f751c13081aa733b07dcdd5173d85783934e99d45c7e5f2e585a7ff6bdb"
+    }
+    provision "/us/usc/t38/s1928/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t38/s1928/b/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary may pay interest under subsection (a) of this section only if the Secretary determines that the payment of such interest is administratively and actuarially sound for the settlement option involved."
+        hash "f702d405388eeaf979849a844942d7c8e2fdbcf89aece4524b5fc97d001aa3ba"
+      }
+      provision "/us/usc/t38/s1928/b/2" paragraph {
+        num "2" "(2)"
+        content "Interest paid under subsection (a) of this section shall be at the rate that is established by the Secretary for dividends held on credit or deposit in policyholders’ accounts under the insurance program involved."
+        hash "ec1bd4269b1f4efa4c69a30aae2f68a88f38222a259fc9c57c07b345428298d3"
+      }
+      hash "2f94b2544a880d7f11d9e95ee283d1b18189760ce65d66b64ae2f4f605feadf4"
+    }
+    hash "fad508545893a8b68d128ed104681870ab9a3aaa516ccd612b482e8ba9c0b5dc"
+  }
+  credit "(Added " ["Pub. L. 100–687, div. B, title XIV, § 1401(a)(1)" -> "/us/pl/100/687/dB/tXIV/s1401/a/1"] ", Nov. 18, 1988, " ["102 Stat. 4128" -> "/us/stat/102/4128"] ", § 728; renumbered § 1928 and amended " ["Pub. L. 102–83" -> "/us/pl/102/83"] ", §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, " ["105 Stat. 404–406" -> "/us/stat/105/404-406"] ".)"
+  note "/us/usc/t38/s1928/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 728 of this title" -> "/us/usc/t38/s728"] " as this section and substituted “Secretary” for “Administrator” wherever appearing."
+    hash "ce374b353c90f4b0227512410d41883fe45700be90a079af167e48c8eb653314"
+  }
+  note "/us/usc/t38/s1928/note/statutoryNotes/pl.100.687/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–687, div. B, title XIV, § 1401(a)(3)" -> "/us/pl/100/687/dB/tXIV/s1401/a/3"] ", Nov. 18, 1988, " ["102 Stat. 4129" -> "/us/stat/102/4129"] ", provided that:"
+    quoted "/us/pl/100/687/dB/tXIV/s1401/a/3" {
+      p "“The amendments made by this subsection [enacting this section and section 763 [now 1963] of this title] shall take effect with respect to insurance policies maturing after the date of the enactment of this Act [Nov. 18, 1988].”"
+    }
+    hash "97080c68e55354de51a117906788774e8bbb6eee54d0581261b2f3ccadd410a3"
+  }
+  layers {
+    operative "fad508545893a8b68d128ed104681870ab9a3aaa516ccd612b482e8ba9c0b5dc"
+    enacted "c2a43bf678a9579bc92133ba216e9a800795301af9448ca65bfbead7e61c3090"
+    editorial "815d65474c8867112f3bd1ec820d8a6877ea5d0d1ecdc78ae9bf3a33063bb17b"
+  }
+}

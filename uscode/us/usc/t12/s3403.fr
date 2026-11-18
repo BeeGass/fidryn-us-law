@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t12/s3403" {
+  within "/us/usc/t12/ch35"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3403" section {
+    num "3403" "§ 3403."
+    heading "Confidentiality of financial records"
+    provision "/us/usc/t12/s3403/a" subsection {
+      num "a" "(a)"
+      heading "Release of records by financial institutions prohibited"
+      content "No financial institution, or officer, employees, or agent of a financial institution, may provide to any Government authority access to or copies of, or the information contained in, the financial records of any customer except in accordance with the provisions of this chapter."
+      hash "422472a9455d37a0d7a586c3827f4433b058aded2e14bef51924dd051fac5c48"
+    }
+    provision "/us/usc/t12/s3403/b" subsection {
+      num "b" "(b)"
+      heading "Release of records upon certification of compliance with chapter"
+      content "A financial institution shall not release the financial records of a customer until the Government authority seeking such records certifies in writing to the financial institution that it has complied with the applicable provisions of this chapter."
+      hash "de9d61fa5c807111c05a94f315d4038b641a3379c4b3feeb3849fa8658e241cd"
+    }
+    provision "/us/usc/t12/s3403/c" subsection {
+      num "c" "(c)"
+      heading "Notification to Government authority of existence of relevant information in records"
+      content "Nothing in this chapter shall preclude any financial institution, or any officer, employee, or agent of a financial institution, from notifying a Government authority that such institution, or officer, employee, or agent has information which may be relevant to a possible violation of any statute or regulation. Such information may include only the name or other identifying information concerning any individual, corporation, or account involved in and the nature of any suspected illegal activity. Such information may be disclosed notwithstanding any constitution, law, or regulation of any State or political subdivision thereof to the contrary. Any financial institution, or officer, employee, or agent thereof, making a disclosure of information pursuant to this subsection, shall not be liable to the customer under any law or regulation of the United States or any constitution, law, or regulation of any State or political subdivision thereof, for such disclosure or for any failure to notify the customer of such disclosure."
+      hash "632f157d62dc7f647e37fe0947bc2af4a34b1eb6dea5f08a3e1657ba2e4e0230"
+    }
+    provision "/us/usc/t12/s3403/d" subsection {
+      num "d" "(d)"
+      heading "Release of records as incident to perfection of security interest, proving a claim in bankruptcy, collecting a debt, or processing an application with regard to a Government loan, loan guarantee, etc."
+      provision "/us/usc/t12/s3403/d/1" paragraph {
+        num "1" "(1)"
+        content "Nothing in this chapter shall preclude a financial institution, as an incident to perfecting a security interest, proving a claim in bankruptcy, or otherwise collecting on a debt owing either to the financial institution itself or in its role as a fiduciary, from providing copies of any financial record to any court or Government authority."
+        hash "50789da1c5906bc8130557aa8da9a438c1e259e5bd5cf541904332f12ffdefd8"
+      }
+      provision "/us/usc/t12/s3403/d/2" paragraph {
+        num "2" "(2)"
+        content "Nothing in this chapter shall preclude a financial institution, as an incident to processing an application for assistance to a customer in the form of a Government loan, loan guaranty, or loan insurance agreement, or as an incident to processing a default on, or administering, a Government guaranteed or insured loan, from initiating contact with an appropriate Government authority for the purpose of providing any financial record necessary to permit such authority to carry out its responsibilities under a loan, loan guaranty, or loan insurance agreement."
+        hash "ba27578c0722c338d5a9b5e103ad5e30040fa073c486254b99d6a92387559783"
+      }
+      hash "6d4016d3c30a7d068fbc49f5d56a7d8d68219ccb65ca6d5c5ded342553486220"
+    }
+    hash "9aec4827687e174c224347856343c8304cad33d7bea7af6c626f6d4981f73e67"
+  }
+  credit "(" ["Pub. L. 95–630, title XI, § 1103" -> "/us/pl/95/630/tXI/s1103"] ", Nov. 10, 1978, " ["92 Stat. 3698" -> "/us/stat/92/3698"] "; " ["Pub. L. 99–570, title I, § 1353(a)" -> "/us/pl/99/570/tI/s1353/a"] ", Oct. 27, 1986, " ["100 Stat. 3207–21" -> "/us/stat/100/3207-21"] "; " ["Pub. L. 100–690, title VI, § 6186(a)" -> "/us/pl/100/690/tVI/s6186/a"] ", Nov. 18, 1988, " ["102 Stat. 4357" -> "/us/stat/102/4357"] ".)"
+  note "/us/usc/t12/s3403/note/editorialNotes/pl.100.690/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—Subsec. (c). " ["Pub. L. 100–690" -> "/us/pl/100/690"] " inserted “, corporation,” after “individual”."
+    p "1986—Subsec. (c). " ["Pub. L. 99–570" -> "/us/pl/99/570"] " inserted provisions that the disclosure of only the name or other identifying information concerning any individual or account involved in and the nature of any suspected illegal activity is permitted notwithstanding any constitution, law, or regulation of any State or political subdivision thereof to the contrary, and any financial institutions, officers, agents, or employees thereof making such disclosure shall not be liable to the customer under any State constitution or any Federal, State, or local law or regulation for such disclosure or failure to notify the customer thereof."
+    hash "72908d5b474d4c82dcc885c7fa28185e27799500c7002af7c18a3ca712840617"
+  }
+  note "/us/usc/t12/s3403/note/statutoryNotes/pl.95.630/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective upon the expiration of 120 days after Nov. 10, 1978, see " ["section 2101 of Pub. L. 95–630" -> "/us/pl/95/630/s2101"] ", set out as a note under " ["section 375b of this title" -> "/us/usc/t12/s375b"] "."
+    hash "895df4b9841ac0d84c9bde6adfa645e186bf879be73e518200091b2e2d5ee266"
+  }
+  layers {
+    operative "9aec4827687e174c224347856343c8304cad33d7bea7af6c626f6d4981f73e67"
+    enacted "5b334deacac2586a08e96e0e84c07cc888d81793eaf474171e35fb585462c720"
+    editorial "afc33c46b34d9ac4a16e279232bed9d788783375765afc0349462926246a92d2"
+  }
+}

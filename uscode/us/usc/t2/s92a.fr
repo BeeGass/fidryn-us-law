@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s92a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s92a" section {
+    num "92a" "§ 92a."
+    heading "Transferred"
+    status transferred
+    hash "4a90bce653d5b40d744f44c8abb41a8810ec49f4c8313b840e694082e9f39b2e"
+  }
+  note "/us/usc/t2/s92a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 92a was editorially reclassified as " ["section 5323 of this title" -> "/us/usc/t2/s5323"] "."
+    hash "22b6cd7d38c655e160062d21e572c205311db4aeae768b4c0de53466776eadd0"
+  }
+  layers {
+    operative "4a90bce653d5b40d744f44c8abb41a8810ec49f4c8313b840e694082e9f39b2e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1fb1bc99b52b149a1c39c2615f357da3bb05ef40ad1ab61dd6f035e3243fe7a4"
+  }
+}

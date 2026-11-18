@@ -1,0 +1,93 @@
+edition 2
+module "/us/usc/t26/s645" {
+  within "/us/usc/t26/stA/ch1/schJ/ptI/sptA"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s645" section {
+    num "645" "§ 645."
+    heading "Certain revocable trusts treated as part of estate"
+    provision "/us/usc/t26/s645/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "For purposes of this subtitle, if both the executor (if any) of an estate and the trustee of a qualified revocable trust elect the treatment provided in this section, such trust shall be treated and taxed as part of such estate (and not as a separate trust) for all taxable years of the estate ending after the date of the decedent’s death and before the applicable date."
+      hash "1fdd44dfd727b620f84899ab5b284404cfb352b417f907b60a738a5062396f04"
+    }
+    provision "/us/usc/t26/s645/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "For purposes of subsection (a)—"
+      provision "/us/usc/t26/s645/b/1" paragraph {
+        num "1" "(1)"
+        heading "Qualified revocable trust"
+        content "The term “qualified revocable trust” means any trust (or portion thereof) which was treated under section 676 as owned by the decedent of the estate referred to in subsection (a) by reason of a power in the grantor (determined without regard to section 672(e))."
+        hash "831e755d1bdf7548632c935d0500db3b80d08065d37983eea073eb6b2d3ebb05"
+      }
+      provision "/us/usc/t26/s645/b/2" paragraph {
+        num "2" "(2)"
+        heading "Applicable date"
+        chapeau "The term “applicable date” means—"
+        provision "/us/usc/t26/s645/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "if no return of tax imposed by chapter 11 is required to be filed, the date which is 2 years after the date of the decedent’s death, and"
+          hash "a27f9286e82c08c40fec51d5e9d49f4eeb90ecdd97a69f850d07b7d225ebc06b"
+        }
+        provision "/us/usc/t26/s645/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "if such a return is required to be filed, the date which is 6 months after the date of the final determination of the liability for tax imposed by chapter 11."
+          hash "7b936d0fbdd04f31609fe95dbb552c113dc42e4e36d30670e49f7085381108f4"
+        }
+        hash "1e32e07ec80732acb0bcbd373dc1507bd369f1d31cbf79942f4e6a95ac529d2a"
+      }
+      hash "0895e5f9215826051ae29d02fdc5c175c6b2abff27430a12a2603f8e8a982d82"
+    }
+    provision "/us/usc/t26/s645/c" subsection {
+      num "c" "(c)"
+      heading "Election"
+      content "The election under subsection (a) shall be made not later than the time prescribed for filing the return of tax imposed by this chapter for the first taxable year of the estate (determined with regard to extensions) and, once made, shall be irrevocable."
+      hash "a779b3d80a268214641069d46f410ad1cebba067a3a38fe80afb2b53862e0728"
+    }
+    hash "f6c68f38989faed9b523bf1d893d8443ee93a528de4021b4217eac2708ebccb8"
+  }
+  credit "(Added " ["Pub. L. 105–34, title XIII, § 1305(a)" -> "/us/pl/105/34/tXIII/s1305/a"] ", Aug. 5, 1997, " ["111 Stat. 1040" -> "/us/stat/111/1040"] ", § 646; renumbered § 645, " ["Pub. L. 105–206, title VI, § 6013(a)(1)" -> "/us/pl/105/206/tVI/s6013/a/1"] ", July 22, 1998, " ["112 Stat. 819" -> "/us/stat/112/819"] ".)"
+  note "/us/usc/t26/s645/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 645 was renumbered " ["section 644 of this title" -> "/us/usc/t26/s644"] "."
+    hash "6451a75090ef4196531d7c7b596a858e0c81018fc2ecff276506f38a07223da1"
+  }
+  note "/us/usc/t26/s645/note/editorialNotes/pl.105.206/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—" ["Pub. L. 105–206" -> "/us/pl/105/206"] " renumbered " ["section 646 of this title" -> "/us/usc/t26/s646"] " as this section."
+    hash "f5dce6523e41399c51b6b80215dd17510e605556b5b823e8819e44c545001cdf"
+  }
+  note "/us/usc/t26/s645/note/statutoryNotes/pl.105.34/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 105–34, title XIII, § 1305(d)" -> "/us/pl/105/34/tXIII/s1305/d"] ", Aug. 5, 1997, " ["111 Stat. 1041" -> "/us/stat/111/1041"] ", provided that:"
+    quoted "/us/pl/105/34/tXIII/s1305/d" {
+      p "“The amendments made by this section [enacting this section and amending " ["section 2652 of this title" -> "/us/usc/t26/s2652"] "] shall apply with respect to estates of decedents dying after the date of the enactment of this Act [Aug. 5, 1997].”"
+    }
+    hash "c097fa7b111164726e206377e3ae6254fccf4168adbf0ad50f36be2822781c22"
+  }
+  definition "/us/usc/t26/s645/b/1" {
+    term "qualified revocable trust"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  definition "/us/usc/t26/s645/b/2" {
+    term "applicable date"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "f6c68f38989faed9b523bf1d893d8443ee93a528de4021b4217eac2708ebccb8"
+    enacted "eabad733a754d6207f1a150c1ec5bf873dc8a2565257043c1356dc28d7356eb8"
+    editorial "ff0455bc4071becc3b5f4e3a787a0190ba1f96e23dbd784aa48e332693c99442"
+  }
+}

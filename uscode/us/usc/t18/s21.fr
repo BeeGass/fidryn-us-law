@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t18/s21" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s21" section {
+    num "21" "§ 21."
+    heading "Stolen or counterfeit nature of property for certain crimes defined"
+    provision "/us/usc/t18/s21/a" subsection {
+      num "a" "(a)"
+      chapeau "Wherever in this title it is an element of an offense that—"
+      provision "/us/usc/t18/s21/a/1" paragraph {
+        num "1" "(1)"
+        content "any property was embezzled, robbed, stolen, converted, taken, altered, counterfeited, falsely made, forged, or obliterated; and"
+        hash "eb875934e93a819fa59dc3024df39f98097dc72f6f21f102e83a0d1b360608cf"
+      }
+      provision "/us/usc/t18/s21/a/2" paragraph {
+        num "2" "(2)"
+        content "the defendant knew that the property was of such character;"
+        hash "34f625fc62f04367f100687f3e2cfd0322349905c0edd92f275025a84726a480"
+      }
+      continuation "such element may be established by proof that the defendant, after or as a result of an official representation as to the nature of the property, believed the property to be embezzled, robbed, stolen, converted, taken, altered, counterfeited, falsely made, forged, or obliterated."
+      hash "9225292d74ca042d6683d563f7e376e70a70155d04e663e91b6a19877b4cf7c6"
+    }
+    provision "/us/usc/t18/s21/b" subsection {
+      num "b" "(b)"
+      content "For purposes of this section, the term “official representation” means any representation made by a Federal law enforcement officer (as defined in section 115) or by another person at the direction or with the approval of such an officer."
+      hash "679150812ecc60c78c7e88f0d19ad4f356ad2f9af1c0bf3b9a45ad329d8faffe"
+    }
+    hash "e9efb8272d23921696f38a2b0d67e14c4597d5fdf0f45c59b0e092d23854e034"
+  }
+  credit "(Added " ["Pub. L. 103–322, title XXXII, § 320910(a)" -> "/us/pl/103/322/tXXXII/s320910/a"] ", Sept. 13, 1994, " ["108 Stat. 2127" -> "/us/stat/108/2127"] ".)"
+  definition "/us/usc/t18/s21/b" {
+    term "official representation"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t18/s21"
+    basis enacted
+  }
+  layers {
+    operative "e9efb8272d23921696f38a2b0d67e14c4597d5fdf0f45c59b0e092d23854e034"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f5b757d64488e9dc3efa4ebd69eb121ae9fd511ebbbf453a783e7a8b041cc98c"
+  }
+}

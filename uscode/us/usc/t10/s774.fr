@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t10/s774" {
+  within "/us/usc/t10/stA/ptII/ch45"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s774" section {
+    num "774" "§ 774."
+    heading "Religious apparel: wearing while in uniform"
+    provision "/us/usc/t10/s774/a" subsection {
+      num "a" "(a)"
+      heading "General Rule.—"
+      content "Except as provided under subsection (b), a member of the armed forces may wear an item of religious apparel while wearing the uniform of the member’s armed force."
+      hash "27f5f4b71ac7cfacf7e88e2fe7446e8fd20c77b224db259d4bd6d31222da3519"
+    }
+    provision "/us/usc/t10/s774/b" subsection {
+      num "b" "(b)"
+      heading "Exceptions.—"
+      chapeau "The Secretary concerned may prohibit the wearing of an item of religious apparel—"
+      provision "/us/usc/t10/s774/b/1" paragraph {
+        num "1" "(1)"
+        content "in circumstances with respect to which the Secretary determines that the wearing of the item would interfere with the performance of the member’s military duties; or"
+        hash "6bd0e95cf2c434cdc816722d0549c8bf2df890b46f35f30f79acf94303872a70"
+      }
+      provision "/us/usc/t10/s774/b/2" paragraph {
+        num "2" "(2)"
+        content "if the Secretary determines, under regulations under subsection (c), that the item of apparel is not neat and conservative."
+        hash "1d0677cc0f092478b5bcbcf28efea57fdfba05ee471bde1efc8ec1528ffae1fd"
+      }
+      hash "aee28fc3b8792b057d5f67d7b9538090fe8444162e7c6b1ed1f0774e127359a6"
+    }
+    provision "/us/usc/t10/s774/c" subsection {
+      num "c" "(c)"
+      heading "Regulations.—"
+      content "The Secretary concerned shall prescribe regulations concerning the wearing of religious apparel by members of the armed forces under the Secretary’s jurisdiction while the members are wearing the uniform. Such regulations shall be consistent with subsections (a) and (b)."
+      hash "025180fee5339c80b994bd84c8bdbd69852e2784d722e8242e1dda230ad35350"
+    }
+    provision "/us/usc/t10/s774/d" subsection {
+      num "d" "(d)"
+      heading "Religious Apparel Defined.—"
+      content "In this section, the term “religious apparel” means apparel the wearing of which is part of the observance of the religious faith practiced by the member."
+      hash "380ed528bc7908e965ee47a45474fc0f3bb954b63350f9eaae6c7d832190fa31"
+    }
+    hash "733efa9a2949b7bf2bcd7fcaa196e4b8b0510ede3572a4c8be7d3b2b6568e533"
+  }
+  credit "(Added " ["Pub. L. 100–180, div. A, title V, § 508(a)(2)" -> "/us/pl/100/180/dA/tV/s508/a/2"] ", Dec. 4, 1987, " ["101 Stat. 1086" -> "/us/stat/101/1086"] ".)"
+  note "/us/usc/t10/s774/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 774 was renumbered " ["section 776 of this title" -> "/us/usc/t10/s776"] "."
+    hash "0ca6965dd35f6de88c6525d15b59c3b8f7a7f4f3ca4def7999325a4256404881"
+  }
+  note "/us/usc/t10/s774/note/statutoryNotes/pl.100.180/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 100–180, div. A, title V, § 508(c)" -> "/us/pl/100/180/dA/tV/s508/c"] ", Dec. 4, 1987, " ["101 Stat. 1087" -> "/us/stat/101/1087"] ", directed the Secretary concerned to prescribe the regulations required by subsec. (c) of this section not later than the end of the 120-day period beginning on Dec. 4, 1987."
+    hash "d4fb2e7a4c9f0483b3bf6f6099d70357a6f6b83e7cc7d4803748545ab8c1b608"
+  }
+  definition "/us/usc/t10/s774/d" {
+    term "religious apparel"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s774"
+    basis enacted
+  }
+  layers {
+    operative "733efa9a2949b7bf2bcd7fcaa196e4b8b0510ede3572a4c8be7d3b2b6568e533"
+    enacted "5bc74676ced4832f8040ee0be3f5c51eeb2e9f4218703b0e3f86b9b6d8167ee1"
+    editorial "7fae3352b65f130d74fb7700664cd43d77e34a9f6f01e1d519a3e9010b2b82ae"
+  }
+}

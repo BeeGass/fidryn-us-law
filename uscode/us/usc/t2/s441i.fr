@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s441i" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s441i" section {
+    num "441i" "§ 441i."
+    heading "Transferred"
+    status transferred
+    hash "b21a3a85e95f6df485376fd6451e7a52208cfa48bed6ee4caa90a138853cb05a"
+  }
+  note "/us/usc/t2/s441i/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 441i was editorially reclassified as " ["section 30125 of Title 52" -> "/us/usc/t52/s30125"] ", Voting and Elections."
+    hash "4342486c85926e825696b4aa4201ea51c80ab1aaa89cf6b92ae4e62aa7cf9df0"
+  }
+  layers {
+    operative "b21a3a85e95f6df485376fd6451e7a52208cfa48bed6ee4caa90a138853cb05a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e6c114e177d6fe384da95d247354ff66fba9aa5194b0d5d0d05fa816da3b271c"
+  }
+}

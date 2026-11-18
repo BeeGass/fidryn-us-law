@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t11/s744" {
+  within "/us/usc/t11/ch7/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s744" section {
+    num "744" "§ 744."
+    heading "Executory contracts"
+    content "Notwithstanding " ["section 365(d)(1) of this title" -> "/us/usc/t11/s365/d/1"] ", the trustee shall assume or reject, under " ["section 365 of this title" -> "/us/usc/t11/s365"] ", any executory contract of the debtor for the purchase or sale of a security in the ordinary course of the debtor’s business, within a reasonable time after the date of the order for relief, but not to exceed 30 days. If the trustee does not assume such a contract within such time, such contract is rejected."
+    hash "79ecbac3b4eb89c9a41869c95818b6c003d19f7556ef3710598e248b90ff85bf"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2613" -> "/us/stat/92/2613"] "; " ["Pub. L. 97–222, § 10" -> "/us/pl/97/222/s10"] ", July 27, 1982, " ["96 Stat. 238" -> "/us/stat/96/238"] ".)"
+  note "/us/usc/t11/s744/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s744/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 744 instructs the court to give the trustee a reasonable time, not to exceed 30 days, to assume or reject any executory contract of the stockbroker to buy or sell securities. Any contract not assumed within the time fixed by the court is considered to be rejected."
+    hash "947056c6fd25f6824e4d5909a4a668c7f67ee11229c23cfee0d561814ab3d2d1"
+  }
+  note "/us/usc/t11/s744/note/editorialNotes/pl.97.222/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1982—" ["Pub. L. 97–222" -> "/us/pl/97/222"] " inserted “but” after “relief,”."
+    hash "901480e10493370e7862e2da3c33cfdbeec64f41f1b9747a1f61e0de4d789916"
+  }
+  layers {
+    operative "79ecbac3b4eb89c9a41869c95818b6c003d19f7556ef3710598e248b90ff85bf"
+    enacted "fd5a357f24dd1134aae38b05b91719df48bad117128a7fb5dae18efd5f0d9c80"
+    editorial "287ca2ecde03438f536813663f8949ce95f36fb70d038e20cbf7defd0fa73469"
+  }
+}

@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t26/s7432" {
+  within "/us/usc/t26/stF/ch76/schB"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s7432" section {
+    num "7432" "§ 7432."
+    heading "Civil damages for failure to release lien"
+    provision "/us/usc/t26/s7432/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "If any officer or employee of the Internal Revenue Service knowingly, or by reason of negligence, fails to release a lien under section 6325 on property of the taxpayer, such taxpayer may bring a civil action for damages against the United States in a district court of the United States."
+      hash "4ce32f8b7cd7d108bc5a9afb9479d433148babb3bdfa8598a27ebc26cfb72eb2"
+    }
+    provision "/us/usc/t26/s7432/b" subsection {
+      num "b" "(b)"
+      heading "Damages"
+      chapeau "In any action brought under subsection (a), upon a finding of liability on the part of the defendant, the defendant shall be liable to the plaintiff in an amount equal to the sum of—"
+      provision "/us/usc/t26/s7432/b/1" paragraph {
+        num "1" "(1)"
+        content "actual, direct economic damages sustained by the plaintiff which, but for the actions of the defendant, would not have been sustained, plus"
+        hash "f4760bb01a72cb521bf138a65a55d6282b3ab559ed598c45ebd64cfa5eac6dd4"
+      }
+      provision "/us/usc/t26/s7432/b/2" paragraph {
+        num "2" "(2)"
+        content "the costs of the action."
+        hash "1f75c6e767f95ce2348810320aa2a78eb99a0fa78a2e055aec546e64d30faee7"
+      }
+      hash "e991662af09e25fe795242c208a71e97e06794b053cf34e6185d29c84493e3e2"
+    }
+    provision "/us/usc/t26/s7432/c" subsection {
+      num "c" "(c)"
+      heading "Payment authority"
+      content "Claims pursuant to this section shall be payable out of funds appropriated under " ["section 1304 of title 31" -> "/us/usc/t31/s1304"] ", United States Code."
+      hash "fd02ba8275bd7f6debeb27b7cd11bb4226ef33c439a9477937dbb011a77de356"
+    }
+    provision "/us/usc/t26/s7432/d" subsection {
+      num "d" "(d)"
+      heading "Limitations"
+      provision "/us/usc/t26/s7432/d/1" paragraph {
+        num "1" "(1)"
+        heading "Requirement that administrative remedies be exhausted"
+        content "A judgment for damages shall not be awarded under subsection (b) unless the court determines that the plaintiff has exhausted the administrative remedies available to such plaintiff within the Internal Revenue Service."
+        hash "d3e12690b8b19e58219e2ff38d043a0bdc37f8955927733349a057ca02ba74d3"
+      }
+      provision "/us/usc/t26/s7432/d/2" paragraph {
+        num "2" "(2)"
+        heading "Mitigation of damages"
+        content "The amount of damages awarded under subsection (b)(1) shall be reduced by the amount of such damages which could have reasonably been mitigated by the plaintiff."
+        hash "6b8e9a95d7e785127d00106ab3bbbd4145ceb382e9f55bb8598f35c9c5c862ab"
+      }
+      provision "/us/usc/t26/s7432/d/3" paragraph {
+        num "3" "(3)"
+        heading "Period for bringing action"
+        content "Notwithstanding any other provision of law, an action to enforce liability created under this section may be brought without regard to the amount in controversy and may be brought only within 2 years after the date the right of action accrues."
+        hash "2fb16902ff225f33109a39e9c9c7e076feaf1a1a77637e19b8370a049aabc670"
+      }
+      hash "46746493427280f74f826ce22aeb2707dc8ad45ab4c72e5b1b7ac87b260f84ad"
+    }
+    provision "/us/usc/t26/s7432/e" subsection {
+      num "e" "(e)"
+      heading "Notice of failure to release lien"
+      content "The Secretary shall by regulation prescribe reasonable procedures for a taxpayer to notify the Secretary of the failure to release a lien under section 6325 on property of the taxpayer."
+      hash "d2e16785cde50a6ad748e402174048d62ba8f84dc9f54b517f4f8e44984d8bcf"
+    }
+    hash "8e758f4cccf0d88c008cecef9e92e0111916ed0963c7a707e7e340d3a38c9c65"
+  }
+  credit "(Added " ["Pub. L. 100–647, title VI, § 6240(a)" -> "/us/pl/100/647/tVI/s6240/a"] ", Nov. 10, 1988, " ["102 Stat. 3746" -> "/us/stat/102/3746"] ".)"
+  note "/us/usc/t26/s7432/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 7432 was renumbered 7437 of this title."
+    hash "58239c586d2f72191d3cb533a01946cd2a70645a94a55df63537e98df40359a3"
+  }
+  note "/us/usc/t26/s7432/note/statutoryNotes/pl.100.647/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–647, title VI, § 6240(c)" -> "/us/pl/100/647/tVI/s6240/c"] ", Nov. 10, 1988, " ["102 Stat. 3747" -> "/us/stat/102/3747"] ", provided that:"
+    quoted "/us/pl/100/647/tVI/s6240/c" {
+      p "“The amendments made by this section [enacting this section] shall apply to notices provided by the taxpayer of the failure to release a lien, and damages arising, after December 31, 1988.”"
+    }
+    hash "d0b4728541e66810190f357327b421f1692ff69bd60e057c708855246793020e"
+  }
+  layers {
+    operative "8e758f4cccf0d88c008cecef9e92e0111916ed0963c7a707e7e340d3a38c9c65"
+    enacted "ca9d3ae023e285e8e485a24741ca404564a96eb4eace58ad0823a9dc774cf5ae"
+    editorial "971d5068ed2c1d4145e33277f2faea76e49a05a9e95c854be0e4367ac274ab00"
+  }
+}

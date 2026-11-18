@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t2/ch41/schII" {
+  within "/us/usc/t2/ch41"
+  source "usc02.xml"
+  positive_law false
+  container "/us/usc/t2/ch41/schII" subchapter {
+    num "II" "SUBCHAPTER II—"
+    heading "ATTENDING PHYSICIAN"
+    member "/us/usc/t2/s4121"
+    member "/us/usc/t2/s4122"
+    member "/us/usc/t2/s4123"
+    hash "d25c97661350cdfa476294b57fd33089bec7f8ebe68998336439f688cca80456"
+  }
+  note "/us/usc/t2/ch41/schII/note/statutoryNotes/pl.118.31/extension-of-active-duty-term-for-attending-physician-at-uni" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Extension of Active Duty Term for Attending Physician at United States Capitol"
+    p ["Pub. L. 118–31, div. A, title V, § 502" -> "/us/pl/118/31/dA/tV/s502"] ", Dec. 22, 2023, " ["137 Stat. 240" -> "/us/stat/137/240"] ", provided that:"
+    quoted "/us/pl/118/31/dA/tV/s502" {
+      p "“The present incumbent Attending Physician at the United States Capitol shall be continued on active duty until six years after the date of the enactment of this Act [Dec. 22, 2023].”"
+    }
+    hash "de4803c0fde4f8ee9ef5745b5eb5c9e844ce83d352437740de7750b8a1ce77ba"
+  }
+  layers {
+    operative "d25c97661350cdfa476294b57fd33089bec7f8ebe68998336439f688cca80456"
+    enacted "4be6d05c7bec97227464ecddcfefd49a74f547a9d918837b9d30e42f8f9ff1d0"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

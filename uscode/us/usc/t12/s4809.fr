@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t12/s4809" {
+  within "/us/usc/t12/ch48"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4809" section {
+    num "4809" "§ 4809."
+    heading "“Plain language” requirement for Federal banking agency rules"
+    provision "/us/usc/t12/s4809/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Each Federal banking agency shall use plain language in all proposed and final rulemakings published by the agency in the Federal Register after January 1, 2000."
+      hash "7b840895be95a6185c057827daa57d3cfb677faa4d57bfeb3d2bbdd18bb54132"
+    }
+    provision "/us/usc/t12/s4809/b" subsection {
+      num "b" "(b)"
+      heading "Report"
+      content "Not later than March 1, 2001, each Federal banking agency shall submit to the Congress a report that describes how the agency has complied with subsection (a)."
+      hash "522013a848996ec14f912f9df4c4ec5ba4e95ad7f98a63500e9f70383f4fe92d"
+    }
+    provision "/us/usc/t12/s4809/c" subsection {
+      num "c" "(c)"
+      heading "Definition"
+      content "For purposes of this section, the term “Federal banking agency” has the meaning given that term in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "."
+      hash "19337ac9529aa6c3914f20fb4331e1f180213ecd60b8f0122c8088a556ab71e0"
+    }
+    hash "74248ae08ea4634cddc333262a2d997a370da6dbd7e7a716fc85fda9979d26e9"
+  }
+  credit "(" ["Pub. L. 106–102, title VII, § 722" -> "/us/pl/106/102/tVII/s722"] ", Nov. 12, 1999, " ["113 Stat. 1471" -> "/us/stat/113/1471"] ".)"
+  note "/us/usc/t12/s4809/note/editorialNotes/pl.103.322/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Gramm-Leach-Bliley Act, and not as part of title III of " ["Pub. L. 103–322" -> "/us/pl/103/322"] " which comprises this chapter."
+    hash "87600cef9e4f6be6a828b6f4d4634ae891d8a25fbd1c1423991cc70f52c043a3"
+  }
+  definition "/us/usc/t12/s4809/c" {
+    term "Federal banking agency"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t12/s4809"
+    basis restated
+    borrowed_from "/us/usc/t12/s1813"
+  }
+  layers {
+    operative "74248ae08ea4634cddc333262a2d997a370da6dbd7e7a716fc85fda9979d26e9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "982c6e4058b1993662453584c43deeb259e846c9bbc3510f9cdec46abf13da98"
+  }
+}

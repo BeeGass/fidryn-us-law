@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s112f" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s112f" section {
+    num "112f" "§ 112f."
+    heading "Transferred"
+    status transferred
+    hash "782744987571fcf725f69cb9d4ca4080bf520dd1ee3be9ab4a1be8dd80b70621"
+  }
+  note "/us/usc/t2/s112f/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 112f was editorially reclassified as " ["section 5509 of this title" -> "/us/usc/t2/s5509"] "."
+    hash "a253cff8466a20360c2446869f0bb1eb8ceb2286958c24fddc538b385d79c598"
+  }
+  layers {
+    operative "782744987571fcf725f69cb9d4ca4080bf520dd1ee3be9ab4a1be8dd80b70621"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fb61bafeb3d7a0d8aa86ac627991cd068d8f5548d6676dca2847eb7c29838211"
+  }
+}

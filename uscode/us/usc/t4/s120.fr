@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t4/s120" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s120" section {
+    num "120" "§ 120."
+    heading "Procedure if no electronic database provided"
+    provision "/us/usc/t4/s120/a" subsection {
+      num "a" "(a)"
+      heading "Safe Harbor.—"
+      chapeau "If neither a State nor designated database provider provides an electronic database under section 119, a home service provider shall be held harmless from any tax, charge, or fee liability in such State that otherwise would be due solely as a result of an assignment of a street address to an incorrect taxing jurisdiction if, subject to section 121, the home service provider employs an enhanced zip code to assign each street address to a specific taxing jurisdiction for each level of taxing jurisdiction and exercises due diligence at each level of taxing jurisdiction to ensure that each such street address is assigned to the correct taxing jurisdiction. If an enhanced zip code overlaps boundaries of taxing jurisdictions of the same level, the home service provider must designate one specific jurisdiction within such enhanced zip code for use in taxing the activity for such enhanced zip code for each level of taxing jurisdiction. Any enhanced zip code assignment changed in accordance with section 121 is deemed to be in compliance with this section. For purposes of this section, there is a rebuttable presumption that a home service provider has exercised due diligence if such home service provider demonstrates that it has—"
+      provision "/us/usc/t4/s120/a/1" paragraph {
+        num "1" "(1)"
+        content "expended reasonable resources to implement and maintain an appropriately detailed electronic database of street address assignments to taxing jurisdictions;"
+        hash "5c1edf14a44db7510e3d1cde2ab3420c2f8272abf7159fc8a6753d3e1ec59a16"
+      }
+      provision "/us/usc/t4/s120/a/2" paragraph {
+        num "2" "(2)"
+        content "implemented and maintained reasonable internal controls to promptly correct misassignments of street addresses to taxing jurisdictions; and"
+        hash "cc5f43d7db032e1d915e6fbb6bc2d83c00f8d9bee112453be696eb93298d3a0c"
+      }
+      provision "/us/usc/t4/s120/a/3" paragraph {
+        num "3" "(3)"
+        content "used all reasonably obtainable and usable data pertaining to municipal annexations, incorporations, reorganizations and any other changes in jurisdictional boundaries that materially affect the accuracy of such database."
+        hash "aeb54a1cb7bde15308185b0f1b5a2cd34df8e152b2362bb4edcb721de387264a"
+      }
+      hash "1cd07b82afdda84241b3e2efbc4da3eb48c38daa304a05e0c10a06e87dc0195e"
+    }
+    provision "/us/usc/t4/s120/b" subsection {
+      num "b" "(b)"
+      heading "Termination of Safe Harbor.—"
+      chapeau "Subsection (a) applies to a home service provider that is in compliance with the requirements of subsection (a), with respect to a State for which an electronic database is not provided under section 119 until the later of—"
+      provision "/us/usc/t4/s120/b/1" paragraph {
+        num "1" "(1)"
+        content "18 months after the nationwide standard numeric code described in section 119(a) has been approved by the Federation of Tax Administrators and the Multistate Tax Commission; or"
+        hash "710986078667d1614199c73963fe6c337f199a01c2be9e57b14970624bb9468c"
+      }
+      provision "/us/usc/t4/s120/b/2" paragraph {
+        num "2" "(2)"
+        content "6 months after such State or a designated database provider in such State provides such database as prescribed in section 119(a)."
+        hash "4625a88ec2eff0795f4a86ca1a3e1cfb4db498ad64420471437296c8a97ffa2a"
+      }
+      hash "c29071eb72ff802a3225be8748c28b7855c2aea9ca82fc1a6175a3e4b3e18d1c"
+    }
+    hash "683f3bc10d045cbc04028b21fee9a25d6f37f0decbbfdb77b95d7a9dcb588584"
+  }
+  credit "(Added " ["Pub. L. 106–252, § 2(a)" -> "/us/pl/106/252/s2/a"] ", July 28, 2000, " ["114 Stat. 628" -> "/us/stat/114/628"] ".)"
+  note "/us/usc/t4/s120/note/statutoryNotes/pl.106.252/effective-date-application-of-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date; Application of Amendment"
+    p "Section effective July 28, 2000, and applicable only to customer bills issued after the first day of the first month beginning more than 2 years after July 28, 2000, see " ["section 3 of Pub. L. 106–252" -> "/us/pl/106/252/s3"] ", set out as a note under " ["section 116 of this title" -> "/us/usc/t4/s116"] "."
+    hash "209b4d3d3efab7d27ddd9f267274575fb7c8613bbd8afa6dadc68ea1a88028ee"
+  }
+  layers {
+    operative "683f3bc10d045cbc04028b21fee9a25d6f37f0decbbfdb77b95d7a9dcb588584"
+    enacted "9c1bfa0bcf9fa720b62e05e292cf7a21ccc1787d232c53151f53c2c58c3d9623"
+    editorial "0b62cfcb6e9f52ca964c625b9756ebb344aae5150df29a34407a1ad19e2a099c"
+  }
+}

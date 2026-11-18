@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t22/s6105" {
+  within "/us/usc/t22/ch70"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s6105" section {
+    num "6105" "§ 6105."
+    heading "Liability for repayments"
+    chapeau "If any fellow fails to fulfill the fellow’s agreement to pay the United States Information Agency for the expenses incurred by the United States Information Agency in connection with the fellowship, a sum equal to the amount of the expenses of the fellowship shall be recoverable by the United States Information Agency from the fellow (or a legal representative) by—"
+    provision "/us/usc/t22/s6105/1" paragraph {
+      num "1" "(1)"
+      content "setoff against accrued pay, compensation, amount of retirement credit, or other amount due the fellow from the Federal Government; and"
+      hash "339e3803698bbf0fb8c6ab7118e663d882f963549afb8e7029e844fffdf1540a"
+    }
+    provision "/us/usc/t22/s6105/2" paragraph {
+      num "2" "(2)"
+      content "such other method as is provided by law for the recovery of amounts owing to the Federal Government."
+      hash "37ca5aa0d502492c5b70ba281a2d16b87058f50062e6a0efa1ef0b8e32ce53b3"
+    }
+    hash "de9cf0aa5c61a7641707c0d7fc05f6818744f94504bde74236eaf11ca19ef920"
+  }
+  credit "(" ["Pub. L. 103–236, title II, § 256" -> "/us/pl/103/236/tII/s256"] ", Apr. 30, 1994, " ["108 Stat. 432" -> "/us/stat/108/432"] ".)"
+  note "/us/usc/t22/s6105/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title."
+    hash "84a326c3d31478677c8e9f32a652161323729b941c6c8ae77e69c4686c796ae4"
+  }
+  layers {
+    operative "de9cf0aa5c61a7641707c0d7fc05f6818744f94504bde74236eaf11ca19ef920"
+    enacted "5cc5d006dfc0b2ff3d5ac1c9028e978d2fc76091ecb492fd09426ff4009cde38"
+    editorial "ad3c89daee292010314dac137fd3faf5a3eb684ee2606634d3c6efd4116549a0"
+  }
+}

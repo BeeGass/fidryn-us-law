@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t5/s3113" {
+  within "/us/usc/t5/ptIII/sptB/ch31/schI"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s3113" section {
+    num "3113" "§ 3113."
+    heading "Restriction on reemployment after conviction of certain crimes"
+    chapeau "An employee shall be separated from service and barred from reemployment in the Federal service, if—"
+    provision "/us/usc/t5/s3113/1" paragraph {
+      num "1" "(1)"
+      content "the employee is convicted of a violation of " ["section 201(b) of title 18" -> "/us/usc/t18/s201/b"] "; and"
+      hash "9fe1762fd4c3320c0090dd0504db0a7c6538ecfc65a607f7575d4bb9444180b9"
+    }
+    provision "/us/usc/t5/s3113/2" paragraph {
+      num "2" "(2)"
+      content "such violation related to conduct prohibited under section 1010(a) of the Controlled Substances Import and Export Act (" ["21 U.S.C. 960(a)" -> "/us/usc/t21/s960/a"] ")."
+      hash "350eee3980b4bf07beb7cbb77fc0e68069fe57609898e70ffc92863f892d6c32"
+    }
+    hash "85ea5009078448f1672f3b0071584e65a25e65dce174760002e6d814edbbe30a"
+  }
+  credit "(Added " ["Pub. L. 105–61, title VI, § 638(a)" -> "/us/pl/105/61/tVI/s638/a"] ", Oct. 10, 1997, " ["111 Stat. 1316" -> "/us/stat/111/1316"] ".)"
+  note "/us/usc/t5/s3113/note/statutoryNotes/pl.105.61/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 105–61, title VI, § 638(c)" -> "/us/pl/105/61/tVI/s638/c"] ", Oct. 10, 1997, " ["111 Stat. 1317" -> "/us/stat/111/1317"] ", provided that:"
+    quoted "/us/pl/105/61/tVI/s638/c" {
+      p "“This section [enacting this section] shall apply during fiscal year 1998 and each fiscal year thereafter.”"
+    }
+    hash "72500a248905f23f706d4191dc76e3b4dd562b1762225dbeda3cecf968d6d3f5"
+  }
+  layers {
+    operative "85ea5009078448f1672f3b0071584e65a25e65dce174760002e6d814edbbe30a"
+    enacted "23f58bfc9b8977134cac0b576724ff7963463ba8905ca936254e403659aa1d80"
+    editorial "fd234fa7aad2a422ea50cd94597f61428061095d8e9fdc9658d037785559192e"
+  }
+}

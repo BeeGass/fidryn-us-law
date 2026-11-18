@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t42/s8001" {
+  within "/us/usc/t42/ch89"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s8001" section {
+    num "8001" "§ 8001."
+    heading "Congressional findings"
+    chapeau "The Congress finds that—"
+    provision "/us/usc/t42/s8001/1" paragraph {
+      num "1" "(1)"
+      content "congregate housing, coordinated with the delivery of supportive services, offers an innovative, proven, and cost-effective means of enabling temporarily disabled or handicapped individuals to maintain their dignity and independence and to avoid costly and unnecessary institutionalization;"
+      hash "e7ee1b742f5f9c33125be938a0240b73001dedbf8d0b8f0442c4f6acac92d92c"
+    }
+    provision "/us/usc/t42/s8001/2" paragraph {
+      num "2" "(2)"
+      content "a large and growing number of elderly and handicapped residents of public housing projects and of nonprofit projects for the elderly and handicapped face premature and unnecessary institutionalization because of the absence of or deficiencies in the availability, adequacy, coordination, or delivery of the supportive services required for the successful development of adequate numbers of congregate housing projects; and"
+      hash "1eacd068c5a3124f14bba8caf9c7e8bc3b91c71180da0eded3f810c7c569a08b"
+    }
+    provision "/us/usc/t42/s8001/3" paragraph {
+      num "3" "(3)"
+      content "supplemental supportive services, available on a secure and continuing basis, are essential to a successful congregate housing program."
+      hash "61167ff875bea374182afa035749931d75e30570e217963e7c99fb33914b589a"
+    }
+    hash "9e901339573cfe0a0206fb5ff7f346430447a31d22e606560f0a9a5a0c02e49e"
+  }
+  credit "(" ["Pub. L. 95–557, title IV, § 402" -> "/us/pl/95/557/tIV/s402"] ", Oct. 31, 1978, " ["92 Stat. 2104" -> "/us/stat/92/2104"] ".)"
+  note "/us/usc/t42/s8001/note/statutoryNotes/pl.111.374/short-title-of-2011-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 2011 Amendment"
+    p ["Pub. L. 111–374, § 1(a)" -> "/us/pl/111/374/s1/a"] ", Jan. 4, 2011, " ["124 Stat. 4089" -> "/us/stat/124/4089"] ", provided that:"
+    quoted "/us/pl/111/374/s1/a" {
+      p "“This Act [amending " ["section 8013 of this title" -> "/us/usc/t42/s8013"] " and enacting provisions set out as a note under " ["section 8013 of this title" -> "/us/usc/t42/s8013"] "] may be cited as the ‘Frank Melville Supportive Housing Investment Act of 2010’.”"
+    }
+    hash "e41885fc52cf209d460d550daa2e461f57247ffd97a8dbf5da981ea1c3857e44"
+  }
+  note "/us/usc/t42/s8001/note/statutoryNotes/pl.95.557/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 95–557, title IV, § 401" -> "/us/pl/95/557/tIV/s401"] ", Oct. 31, 1978, " ["92 Stat. 2104" -> "/us/stat/92/2104"] ", provided that:"
+    quoted "/us/pl/95/557/tIV/s401" {
+      p "“This title [enacting this chapter and amending " ["section 1437e of this title" -> "/us/usc/t42/s1437e"] "] may be cited as the ‘Congregate Housing Services Act of 1978’.”"
+    }
+    hash "2cc99a499a88782c589013cc8a1e4a44a8d45ebb32b06dc37866e32d834c8e04"
+  }
+  layers {
+    operative "9e901339573cfe0a0206fb5ff7f346430447a31d22e606560f0a9a5a0c02e49e"
+    enacted "dbf5a38f6f18fb9cc71b027df7e5e87bc439d80740c9f31e7f24d294fcc800e7"
+    editorial "dbfc0d288c233062e2148451a2e54c5d8f6fb104e6bdb26dd31261444adf9bf0"
+  }
+}

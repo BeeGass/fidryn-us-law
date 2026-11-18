@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t49/s14121" {
+  within "/us/usc/t49/stIV/ptB/ch141/schII"
+  source "usc49.xml"
+  positive_law true
+  provision "/us/usc/t49/s14121" section {
+    num "14121" "§ 14121."
+    heading "Definitions"
+    chapeau "In this subchapter, the following definitions apply:"
+    provision "/us/usc/t49/s14121/1" paragraph {
+      num "1" "(1)"
+      heading "Carrier and broker.—"
+      content "The terms “carrier” and “broker” include a receiver or trustee of a carrier and broker, respectively."
+      hash "06faf81583fcef9b9c0fbbc1462987fbcf83ee09e2a781382c97c7704ef5dbd2"
+    }
+    provision "/us/usc/t49/s14121/2" paragraph {
+      num "2" "(2)"
+      heading "Association.—"
+      content "The term “association” means an organization maintained by or in the interest of a group of carriers or brokers providing transportation or service subject to jurisdiction under chapter 135 that performs a service, or engages in activities, related to transportation under this part."
+      hash "65954ae395b71e4cb77d3ea64448fd9e7ba0735df7f36189cdfc0803216c8c60"
+    }
+    hash "a9152dec18993cb2f3156e5f7f0d647a0890d23a25a2b67c963fd4f768f7ea06"
+  }
+  credit "(Added " ["Pub. L. 104–88, title I, § 103" -> "/us/pl/104/88/tI/s103"] ", Dec. 29, 1995, " ["109 Stat. 892" -> "/us/stat/109/892"] ".)"
+  note "/us/usc/t49/s14121/note/editorialNotes/pl.104.88/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 11141 of this title" -> "/us/usc/t49/s11141"] " prior to the general amendment of this subtitle by " ["Pub. L. 104–88, § 102(a)" -> "/us/pl/104/88/s102/a"] "."
+    hash "9a78b736998d3b95a754b9507fb858ae66fa8cf4263bf55cd50cdf56b122b643"
+  }
+  note "/us/usc/t49/s14121/note/statutoryNotes/pl.104.88/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 1, 1996, except as otherwise provided in " ["Pub. L. 104–88" -> "/us/pl/104/88"] ", see " ["section 2 of Pub. L. 104–88" -> "/us/pl/104/88/s2"] ", set out as a note under " ["section 1301 of this title" -> "/us/usc/t49/s1301"] "."
+    hash "b29641457472572486d5a8924aee1be39f22861fd699357e88795b0c01958795"
+  }
+  definition "/us/usc/t49/s14121/1" {
+    term "carrier"
+    term "broker"
+    kind includes
+    words "In this subchapter"
+    region "/us/usc/t49/stIV/ptB/ch141/schII"
+    basis enacted
+  }
+  definition "/us/usc/t49/s14121/2" {
+    term "association"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t49/stIV/ptB/ch141/schII"
+    basis enacted
+  }
+  layers {
+    operative "a9152dec18993cb2f3156e5f7f0d647a0890d23a25a2b67c963fd4f768f7ea06"
+    enacted "1a328e337ece6a035c99b8921e4868929f24ae03e54c2c9a081a504c3fd7d988"
+    editorial "22864e0018a430e201bc3a2433ab906c59ca36dc66d9470f426e7c7741245337"
+  }
+}

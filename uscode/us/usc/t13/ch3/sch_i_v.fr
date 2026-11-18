@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t13/ch3/schIV" {
+  within "/us/usc/t13/ch3"
+  source "usc13.xml"
+  positive_law true
+  container "/us/usc/t13/ch3/schIV" subchapter {
+    num "IV" "SUBCHAPTER IV—"
+    heading "QUARTERLY FINANCIAL STATISTICS"
+    member "/us/usc/t13/s91"
+    hash "c07921d3b4262514fc03bf99adb113dff272aa3bb5c544041b2e1b1421a3c594"
+  }
+  note "/us/usc/t13/ch3/schIV/note/editorialNotes/pl.99.467/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1986—" ["Pub. L. 99–467, § 1(a)" -> "/us/pl/99/467/s1/a"] ", Oct. 14, 1986, " ["100 Stat. 1192" -> "/us/stat/100/1192"] ", substituted “IV” for “III” as subchapter designation."
+    hash "ae4b8b8d8660b4a1328b151d6346063afb552bbe79fc7cec34620150cfb0ccb8"
+  }
+  layers {
+    operative "c07921d3b4262514fc03bf99adb113dff272aa3bb5c544041b2e1b1421a3c594"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "48bd213384218d5ed52e1906b8e9d20b2043591e45d60cbb5362d7edb8606ffd"
+  }
+}

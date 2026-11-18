@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t12/s3017a" {
+  within "/us/usc/t12/ch31/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3017a" section {
+    num "3017a" "§ 3017a."
+    heading "Class A notes as paid-in capital of the Bank"
+    content "Only for purposes of " ["section 3017(a) of this title" -> "/us/usc/t12/s3017/a"] ", class A notes shall be deemed to be paid-in capital of the Bank."
+    hash "f70099a304aa9321cc9ad7119f7c6063eac6d4cff650a74c7ebe82391bd89595"
+  }
+  credit "(" ["Pub. L. 97–35, title III, § 391(b)(1)" -> "/us/pl/97/35/tIII/s391/b/1"] ", Aug. 13, 1981, " ["95 Stat. 434" -> "/us/stat/95/434"] ".)"
+  note "/us/usc/t12/s3017a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the National Consumer Cooperative Bank Act Amendments of 1981 and also as part of the Omnibus Budget Reconciliation Act of 1981, and not as part of the National Consumer Cooperative Bank Act which comprises this chapter."
+    hash "c575253beadfe781831e5227971bc2d3ff3bf1ae6deeb435afecb48acfaa276e"
+  }
+  note "/us/usc/t12/s3017a/note/statutoryNotes/pl.97.35/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 97–35, title III, § 391(b)(2)" -> "/us/pl/97/35/tIII/s391/b/2"] ", Aug. 13, 1981, " ["95 Stat. 434" -> "/us/stat/95/434"] ", provided that:"
+    quoted "/us/pl/97/35/tIII/s391/b/2" {
+      p "“This subsection [enacting this section] shall take effect on the day after the Final Government Equity Redemption Date [Dec. 31, 1981].”"
+    }
+    p "For definition of “Final Government Equity Redemption Date”, see " ["section 396(a) of Pub. L. 97–35" -> "/us/pl/97/35/s396/a"] ", set out as a note under " ["section 3012 of this title" -> "/us/usc/t12/s3012"] "."
+    hash "d5eb25bd8ef886c6a20b3ed415b695f6a171b0eb8e6f2599893f22d4dbe47f68"
+  }
+  layers {
+    operative "f70099a304aa9321cc9ad7119f7c6063eac6d4cff650a74c7ebe82391bd89595"
+    enacted "e1b6208a7239fddbbb6b59d63ca03d48c212001155d1e93e72225369c296ff4a"
+    editorial "5ad4d758fed2154da030d79cb12faa9e95f73440cbdb612a51c83f6e0abeb093"
+  }
+}

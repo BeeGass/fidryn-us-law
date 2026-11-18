@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s439" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s439" section {
+    num "439" "§ 439."
+    heading "Transferred"
+    status transferred
+    hash "42f3c0fc76e0ac2f1bfcc852aa8d79534a8051412c015dfc3ef4f7c653669f31"
+  }
+  note "/us/usc/t2/s439/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 439 was editorially reclassified as " ["section 30113 of Title 52" -> "/us/usc/t52/s30113"] ", Voting and Elections."
+    hash "04f38d35e88a2d4edfa0991a1e690cb857f759163bb8e80ce3f235438d8fe646"
+  }
+  layers {
+    operative "42f3c0fc76e0ac2f1bfcc852aa8d79534a8051412c015dfc3ef4f7c653669f31"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bfdc9c2723ca16fa7afe8192fe0a02eadff931634399391d162d942fa5179509"
+  }
+}

@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t42/s15101" {
+  within "/us/usc/t42/ch144/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s15101" section {
+    num "15101" "§ 15101."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t42/s15101/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "There are authorized to be appropriated to carry out this subchapter such sums as may be necessary for each of fiscal years 2001 through 2007."
+      hash "b60a147db2ebccac684910aaa5971606807ab6aafce24de063eb0feb9f7c650b"
+    }
+    provision "/us/usc/t42/s15101/b" subsection {
+      num "b" "(b)"
+      heading "Reservation"
+      provision "/us/usc/t42/s15101/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The Secretary shall reserve for each fiscal year 10 percent, or $400,000 (whichever is greater), of the amount appropriated pursuant to subsection (a) to carry out—"
+        provision "/us/usc/t42/s15101/b/1/A" subparagraph {
+          num "A" "(A)"
+          content ["section 15098 of this title" -> "/us/usc/t42/s15098"] " (relating to the provision of technical assistance and information to States); and"
+          hash "88a871b2305614e1a667dcbcf591a19258a8c77f207a748fa8181648b6ab1d29"
+        }
+        provision "/us/usc/t42/s15101/b/1/B" subparagraph {
+          num "B" "(B)"
+          content ["section 15099 of this title" -> "/us/usc/t42/s15099"] " (relating to the conduct of evaluations)."
+          hash "9fd590be7ae67922138b9a891d8d6d26daf467f94f1a80d20c6ef87ef185c55d"
+        }
+        hash "d73eb9cf987044be5c7b64870bf7d1edbfcf2212aebffe39e6a63c8ec513b8cd"
+      }
+      provision "/us/usc/t42/s15101/b/2" paragraph {
+        num "2" "(2)"
+        heading "Special rule"
+        content "For each year that the amount appropriated pursuant to subsection (a) is $10,000,000 or greater, the Secretary may reserve 5 percent of such amount to carry out " ["section 15100 of this title" -> "/us/usc/t42/s15100"] "."
+        hash "a2417ce97009cefe5f64becc352e6a9850fbdf7ecc1ca07e29044433d3e91e5c"
+      }
+      hash "e4baf05f0436a38b5078222e1a57e83f20fe330c3f70b3d0fe692ea7994cc9c2"
+    }
+    hash "9419bc3d5fa8975560d25f647a8efa95adbf425fb618abc04e505a70c4aea5c7"
+  }
+  credit "(" ["Pub. L. 106–402, title II, § 212" -> "/us/pl/106/402/tII/s212"] ", Oct. 30, 2000, " ["114 Stat. 1734" -> "/us/stat/114/1734"] ".)"
+  layers {
+    operative "9419bc3d5fa8975560d25f647a8efa95adbf425fb618abc04e505a70c4aea5c7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9cf9b53ba75c9e33c4ebd3e264fd4bcaac08f595398e0a0deb58e086099abb71"
+  }
+}

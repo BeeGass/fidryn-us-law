@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t15/s34" {
+  within "/us/usc/t15/ch1"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s34" section {
+    num "34" "§ 34."
+    heading "Definitions applicable to sections 34 to 36"
+    chapeau "For purposes of sections 34 to 36 of this title—"
+    provision "/us/usc/t15/s34/1" paragraph {
+      num "1" "(1)"
+      chapeau "the term “local government” means—"
+      provision "/us/usc/t15/s34/1/A" subparagraph {
+        num "A" "(A)"
+        content "a city, county, parish, town, township, village, or any other general function governmental unit established by State law, or"
+        hash "d7adb75dbf7d687fcf65ec21745ba7fed6600b029ae285e60b0f1cb480243720"
+      }
+      provision "/us/usc/t15/s34/1/B" subparagraph {
+        num "B" "(B)"
+        content "a school district, sanitary district, or any other special function governmental unit established by State law in one or more States,"
+        hash "71ab7255cfac9635e6e2ea9e6e7f4adb79e6a2c57ab5ea51d5e1b16619c97df1"
+      }
+      hash "2c390b84d2a48b2735bfa4311aff146c47fe04274a8a96add4039c2d7779031e"
+    }
+    provision "/us/usc/t15/s34/2" paragraph {
+      num "2" "(2)"
+      content "the term “person” has the meaning given it in subsection (a) of the first section of the Clayton Act [" ["15 U.S.C. 12(a)" -> "/us/usc/t15/s12/a"] "], but does not include any local government as defined in paragraph (1) of this section, and"
+      hash "d46f68869f3d0393c1fd3fc0179797f7f78cf593cdc79a464c6aade924dd3e51"
+    }
+    provision "/us/usc/t15/s34/3" paragraph {
+      num "3" "(3)"
+      content "the term “State” has the meaning given it in section 4G(2) of the Clayton Act (" ["15 U.S.C. 15g(2)" -> "/us/usc/t15/s15g/2"] ")."
+      hash "3fda36c9737b2756a85621ecee419c745d3b9e77e2e52b256719bac2b007690b"
+    }
+    hash "b26fd5236df8b58c840116bb1885387e5a59e50a837e40008f6716d0bca3cfd0"
+  }
+  credit "(" ["Pub. L. 98–544, § 2" -> "/us/pl/98/544/s2"] ", Oct. 24, 1984, " ["98 Stat. 2750" -> "/us/stat/98/2750"] ".)"
+  note "/us/usc/t15/s34/note/statutoryNotes/pl.98.544/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 98–544, § 6" -> "/us/pl/98/544/s6"] ", Oct. 24, 1984, " ["98 Stat. 2751" -> "/us/stat/98/2751"] ", provided that:"
+    quoted "/us/pl/98/544/s6" {
+      p "“This Act [enacting this section, sections 35 and 36 of this title, and provisions set out as a note under " ["section 1 of this title" -> "/us/usc/t15/s1"] "] shall take effect thirty days before the date of the enactment of this Act [Oct. 24, 1984].”"
+    }
+    hash "4eb00039d4b90c531dce763f728fde69044f2775146accba9402806c68543490"
+  }
+  definition "/us/usc/t15/s34/1" {
+    term "local government"
+    kind means
+    words "For purposes of sections 34 to 36 of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t15/s34/2" {
+    term "person"
+    kind borrowed
+    words "For purposes of sections 34 to 36 of this title"
+    basis unresolved
+    borrowed_from "/us/usc/t15/s12/a"
+  }
+  definition "/us/usc/t15/s34/3" {
+    term "State"
+    kind borrowed
+    words "For purposes of sections 34 to 36 of this title"
+    basis unresolved
+    borrowed_from "/us/usc/t15/s15g/2"
+  }
+  layers {
+    operative "b26fd5236df8b58c840116bb1885387e5a59e50a837e40008f6716d0bca3cfd0"
+    enacted "f57bfa17f9c997a0cef2abdd3fefb8c09726d0fae4e17f0c91bec30a4ad2090d"
+    editorial "1f8567168387f1398d29702fda69f2898b243bc17655aa25c5b486c743e1e884"
+  }
+}

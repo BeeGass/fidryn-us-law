@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t42/s6250" {
+  within "/us/usc/t42/ch77/schI/ptD"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s6250" section {
+    num "6250" "§ 6250."
+    heading "Establishment"
+    provision "/us/usc/t42/s6250/a" subsection {
+      num "a" "(a)"
+      content "Notwithstanding any other provision of this chapter, the Secretary may establish, maintain, and operate in the Northeast a Northeast Home Heating Oil Reserve. A Reserve established under this part is not a component of the Strategic Petroleum Reserve established under part B of this subchapter. A Reserve established under this part shall contain no more than 2 million barrels of petroleum distillate."
+      hash "5fb9f450e97853cdb36ff0c6b8ef2c39e9ba5abc1e6d317acf9422364d79537a"
+    }
+    provision "/us/usc/t42/s6250/b" subsection {
+      num "b" "(b)"
+      chapeau "For the purposes of this part—"
+      provision "/us/usc/t42/s6250/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “Northeast” means the States of Maine, New Hampshire, Vermont, Massachusetts, Connecticut, Rhode Island, New York, Pennsylvania, and New Jersey;"
+        hash "2af4b88751ce249689a44f5e9386d39abb4b32902f40298db1677656406fd54a"
+      }
+      provision "/us/usc/t42/s6250/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “petroleum distillate” includes heating oil and diesel fuel; and"
+        hash "faeaa5ac145a6e1a0386ba75f54f4d6c1bd5547b0b03174d51af202e20aa3d3e"
+      }
+      provision "/us/usc/t42/s6250/b/3" paragraph {
+        num "3" "(3)"
+        content "the term “Reserve” means the Northeast Home Heating Oil Reserve established under this part."
+        hash "a7223ece20c75f9091b349bb90f2d191159e0ad69ba03a6dd1c021a749771049"
+      }
+      hash "1163532a99461e7be7c804f126d95801839b95c7475eb65e8907a218664ebcf6"
+    }
+    hash "604644f4e5eb6caf7ae01185c4bef4e791092137bbe7004bac88e90fe7b563ea"
+  }
+  credit "(" ["Pub. L. 94–163, title I, § 181" -> "/us/pl/94/163/tI/s181"] ", as added " ["Pub. L. 106–469, title II, § 201(a)(3)" -> "/us/pl/106/469/tII/s201/a/3"] ", Nov. 9, 2000, " ["114 Stat. 2034" -> "/us/stat/114/2034"] ".)"
+  note "/us/usc/t42/s6250/note/editorialNotes/pl.94.163/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a), was in the original “this Act”, meaning " ["Pub. L. 94–163" -> "/us/pl/94/163"] ", Dec. 22, 1975, " ["89 Stat. 871" -> "/us/stat/89/871"] ", known as the Energy Policy and Conservation Act. For complete classification of this Act to the Code, see Short Title note set out under " ["section 6201 of this title" -> "/us/usc/t42/s6201"] " and Tables."
+    hash "bf8ec756a35c192b2656db5db2023bbd12ce99072092907806cd369972e8a066"
+  }
+  note "/us/usc/t42/s6250/note/editorialNotes/pl.94.163/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 181 of Pub. L. 94–163" -> "/us/pl/94/163/s181"] " was renumbered section 191 and was classified to " ["section 6251 of this title" -> "/us/usc/t42/s6251"] ", prior to repeal by " ["Pub. L. 109–58" -> "/us/pl/109/58"] "."
+    hash "0122d0197c40a1328371ae17adde27e41356029b0491a3128ab788c3e673b43b"
+  }
+  definition "/us/usc/t42/s6250/b/1" {
+    term "Northeast"
+    kind means
+    words "For the purposes of this part"
+    region "/us/usc/t42/ch77/schI/ptD"
+    basis restated
+  }
+  definition "/us/usc/t42/s6250/b/2" {
+    term "petroleum distillate"
+    kind includes
+    words "For the purposes of this part"
+    region "/us/usc/t42/ch77/schI/ptD"
+    basis restated
+  }
+  definition "/us/usc/t42/s6250/b/3" {
+    term "Reserve"
+    kind means
+    words "For the purposes of this part"
+    region "/us/usc/t42/ch77/schI/ptD"
+    basis restated
+  }
+  layers {
+    operative "604644f4e5eb6caf7ae01185c4bef4e791092137bbe7004bac88e90fe7b563ea"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dad30c6f9464527687f115dac0b23607a3b6a299cc1a066931b351117652870f"
+  }
+}

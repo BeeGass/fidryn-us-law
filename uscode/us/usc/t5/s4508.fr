@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t5/s4508" {
+  within "/us/usc/t5/ptIII/sptC/ch45/schI"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s4508" section {
+    num "4508" "§ 4508."
+    heading "Limitation of awards during a Presidential election year"
+    provision "/us/usc/t5/s4508/a" subsection {
+      num "a" "(a)"
+      chapeau "For purposes of this section, the term—"
+      provision "/us/usc/t5/s4508/a/1" paragraph {
+        num "1" "(1)"
+        content "“Presidential election period” means any period beginning on June 1 in a calendar year in which the popular election of the President occurs, and ending on January 20 following the date of such election; and"
+        hash "c7bd239c12a2fc4f7da077feb697fc86433c731adc94ebf2061e5c324d2f698c"
+      }
+      provision "/us/usc/t5/s4508/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "“senior politically appointed officer” means any officer who during a Presidential election period serves—"
+        provision "/us/usc/t5/s4508/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "in a Senior Executive Service position and is not a career appointee as defined under section 3132(a)(4); or"
+          hash "e090ebe5c7da7cd16235e77f4e729867fd290b4e75bef5cbec81c17a4a3ff247"
+        }
+        provision "/us/usc/t5/s4508/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "in a position of a confidential or policy-determining character under schedule C of subpart C of part 213 of title 5 of the Code of Federal Regulations."
+          hash "11b949436add1e914c0992ba65f3eeff2d2bfb1183ee899ea8aa6e78b59b090e"
+        }
+        hash "a86030a30008183fb47a07175ee0e0c5f990e3e8ccdaadb8007d28a658cf558f"
+      }
+      hash "56e8ca2679b223c37d7967d53d722a0857f1296a3ec8bc3bdf74f5643f804cdf"
+    }
+    provision "/us/usc/t5/s4508/b" subsection {
+      num "b" "(b)"
+      content "No senior politically appointed officer may receive an award under the provisions of this subchapter during a Presidential election period."
+      hash "b3e8b7377bcaecee06a3eceb48e66f285a99420ae8fffba853a1640d6c55ec1f"
+    }
+    hash "d3ddce19a4bf0bf445c6eb987d85b2a2b4869bafe7797b2e36133a3b9b694f77"
+  }
+  credit "(Added " ["Pub. L. 103–425, § 2(a)" -> "/us/pl/103/425/s2/a"] ", Oct. 31, 1994, " ["108 Stat. 4369" -> "/us/stat/108/4369"] ".)"
+  definition "/us/usc/t5/s4508/a/1" {
+    term "Presidential election period"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t5/s4508"
+    basis enacted
+  }
+  definition "/us/usc/t5/s4508/a/2" {
+    term "senior politically appointed officer"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t5/s4508"
+    basis enacted
+  }
+  layers {
+    operative "d3ddce19a4bf0bf445c6eb987d85b2a2b4869bafe7797b2e36133a3b9b694f77"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "62661b72095d72434afcaec85f777cb32e997867ce1b7228da10967dc3fb6420"
+  }
+}

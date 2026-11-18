@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t12/s5013" {
+  within "/us/usc/t12/ch50"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5013" section {
+    num "5013" "§ 5013."
+    heading "Variation by agreement"
+    provision "/us/usc/t12/s5013/a" subsection {
+      num "a" "(a)"
+      heading "Section 5007"
+      content "Any provision of " ["section 5007 of this title" -> "/us/usc/t12/s5007"] " may be varied by agreement of the banks involved."
+      hash "41e25d77d9e69e5c5226308cfe471b4e0345e15f403a4314d748632c80e7552b"
+    }
+    provision "/us/usc/t12/s5013/b" subsection {
+      num "b" "(b)"
+      heading "No other provisions may be varied"
+      content "Except as provided in subsection (a), no provision of this chapter may be varied by agreement of any person or persons."
+      hash "7586ed4f5985bdd453f82f6ce3d6d3339b30eb3a927487cd13873c1089b7d649"
+    }
+    hash "5982d15b5f4e28322ab84689b77ed9ab93cfae43b56cdcbdf1242a288e6b3c65"
+  }
+  credit "(" ["Pub. L. 108–100, § 14" -> "/us/pl/108/100/s14"] ", Oct. 28, 2003, " ["117 Stat. 1190" -> "/us/stat/117/1190"] ".)"
+  note "/us/usc/t12/s5013/note/editorialNotes/pl.108.100/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (b), was in the original “this Act”, meaning " ["Pub. L. 108–100" -> "/us/pl/108/100"] ", Oct. 28, 2003, " ["117 Stat. 1177" -> "/us/stat/117/1177"] ", which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5001 of this title" -> "/us/usc/t12/s5001"] " and Tables."
+    hash "f04d023d922c609d064b2448bd3040a9c70390c828cba15a8cb086bae99c95bc"
+  }
+  note "/us/usc/t12/s5013/note/statutoryNotes/pl.108.100/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective at the end of the 12-month period beginning on Oct. 28, 2003, see " ["section 20 of Pub. L. 108–100" -> "/us/pl/108/100/s20"] ", set out as a note under " ["section 5001 of this title" -> "/us/usc/t12/s5001"] "."
+    hash "52bdce42008fa5f39e8b555ff3d052e80f5834aa39a0f70165f912797d7d5852"
+  }
+  layers {
+    operative "5982d15b5f4e28322ab84689b77ed9ab93cfae43b56cdcbdf1242a288e6b3c65"
+    enacted "e241c6a2151d21b30f2f17437391ed9a2e6cbc170b00d931990082b05f3c5460"
+    editorial "b4b45685c9ee18db61eb14b6662527c6d70cd8ad5ff3dcf9f3c3eb7657d58c4b"
+  }
+}

@@ -1,0 +1,123 @@
+edition 2
+module "/us/usc/t15/s8223" {
+  within "/us/usc/t15/ch108/schII"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s8223" section {
+    num "8223" "§ 8223."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter, the following definitions shall apply:"
+    provision "/us/usc/t15/s8223/1" paragraph {
+      num "1" "(1)"
+      heading "Ceding insurer"
+      content "The term “ceding insurer” means an insurer that purchases reinsurance."
+      hash "43455df3ebc20e08c52c38dbc44582738f2fdf9e197f68b25a1111e84a1bda31"
+    }
+    provision "/us/usc/t15/s8223/2" paragraph {
+      num "2" "(2)"
+      heading "Domiciliary State"
+      content "The terms “State of domicile” and “domiciliary State” mean, with respect to an insurer or reinsurer, the State in which the insurer or reinsurer is incorporated or entered through, and licensed."
+      hash "b1054cae31970a575602f9b1ce5e4302259aad85af31a94024b74b6b9ddfdf89"
+    }
+    provision "/us/usc/t15/s8223/3" paragraph {
+      num "3" "(3)"
+      heading "NAIC"
+      content "The term “NAIC” means the National Association of Insurance Commissioners or any successor entity."
+      hash "8de9cbcf76ae47c7c28bd7a718231c8f201552d6bc47cf0e944ed05f641099c5"
+    }
+    provision "/us/usc/t15/s8223/4" paragraph {
+      num "4" "(4)"
+      heading "Reinsurance"
+      content "The term “reinsurance” means the assumption by an insurer of all or part of a risk undertaken originally by another insurer."
+      hash "249eeec8a120f70f5b118ec4903c7d76f4a3977a65efd464503e7205750dcae6"
+    }
+    provision "/us/usc/t15/s8223/5" paragraph {
+      num "5" "(5)"
+      heading "Reinsurer"
+      provision "/us/usc/t15/s8223/5/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        chapeau "The term “reinsurer” means an insurer to the extent that the insurer—"
+        provision "/us/usc/t15/s8223/5/A/i" clause {
+          num "i" "(i)"
+          content "is principally engaged in the business of reinsurance;"
+          hash "74b57512449ccd49341d82fb0718e9398baa65d4c1d5f7a81f630a3d879cb9d5"
+        }
+        provision "/us/usc/t15/s8223/5/A/ii" clause {
+          num "ii" "(ii)"
+          content "does not conduct significant amounts of direct insurance as a percentage of its net premiums; and"
+          hash "d0ef5451be50d14801eafc0af6c8a03bf029c7b999b29ce2127d32600b81ece4"
+        }
+        provision "/us/usc/t15/s8223/5/A/iii" clause {
+          num "iii" "(iii)"
+          content "is not engaged in an ongoing basis in the business of soliciting direct insurance."
+          hash "2626754829349cb46b26a2679ac2391b58af7a81343c0485f1f420985664b2b6"
+        }
+        hash "b6d6627bbbb9ffd95405bfe685b12471299d836387e59b3d42a61985ce2ba8fa"
+      }
+      provision "/us/usc/t15/s8223/5/B" subparagraph {
+        num "B" "(B)"
+        heading "Determination"
+        content "A determination of whether an insurer is a reinsurer shall be made under the laws of the State of domicile in accordance with this paragraph."
+        hash "88e6a4e9047a919a5a7e5a4ab27e516867ec67917c765e7dff5fc1e655788aec"
+      }
+      hash "b802e19bdd6564f2b1f6acb4f81c575af99883607b29a148816701c8c873793a"
+    }
+    provision "/us/usc/t15/s8223/6" paragraph {
+      num "6" "(6)"
+      heading "State"
+      content "The term “State” includes any State of the United States, the District of Columbia, the Commonwealth of Puerto Rico, Guam, the Northern Mariana Islands, the Virgin Islands, and American Samoa."
+      hash "3590b6217302ac212003a8c239151b204f536ae19affc202cf4c59a9d506e4e1"
+    }
+    hash "bb42e32137d9144ceb30934f92e422ccd69720beda4b44763f263a7435fe0f5a"
+  }
+  credit "(" ["Pub. L. 111–203, title V, § 533" -> "/us/pl/111/203/tV/s533"] ", July 21, 2010, " ["124 Stat. 1595" -> "/us/stat/124/1595"] ".)"
+  definition "/us/usc/t15/s8223/1" {
+    term "ceding insurer"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t15/ch108/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8223/2" {
+    term "State of domicile"
+    term "domiciliary State"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t15/ch108/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8223/3" {
+    term "NAIC"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t15/ch108/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8223/4" {
+    term "reinsurance"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t15/ch108/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8223/5/A" {
+    term "reinsurer"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t15/ch108/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8223/6" {
+    term "State"
+    kind includes
+    words "For purposes of this subchapter"
+    region "/us/usc/t15/ch108/schII"
+    basis restated
+  }
+  layers {
+    operative "bb42e32137d9144ceb30934f92e422ccd69720beda4b44763f263a7435fe0f5a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "96cd493ea696f661f7097a4d98b04e8ff4451f10f91f7bbf4ab0dd64ac791128"
+  }
+}

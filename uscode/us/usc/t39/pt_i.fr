@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t39/ptI" {
+  within "/us/usc/t39"
+  source "usc39.xml"
+  positive_law true
+  container "/us/usc/t39/ptI" part {
+    num "I" "PART I—"
+    heading "GENERAL"
+    member "/us/usc/t39/ptI/ch1"
+    member "/us/usc/t39/ptI/ch2"
+    member "/us/usc/t39/ptI/ch4"
+    member "/us/usc/t39/ptI/ch5"
+    member "/us/usc/t39/ptI/ch6"
+    hash "ca771517b7b0502816b9b688b033d55941cd6ca85117402b384db7f8c4c3ca89"
+  }
+  note "/us/usc/t39/ptI/note/ungrouped/pl.109.435/noheading" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    p "2006—" ["Pub. L. 109–435, title VI, § 601(c)" -> "/us/pl/109/435/tVI/s601/c"] ", Dec. 20, 2006, " ["120 Stat. 3239" -> "/us/stat/120/3239"] ", added item for chapter 5."
+    hash "a851d52f4186c1311f4edb6f0d5f3f74ce57bbfe37f3ace309b55213ba0c6763"
+  }
+  layers {
+    operative "ca771517b7b0502816b9b688b033d55941cd6ca85117402b384db7f8c4c3ca89"
+    enacted "04d35bb473b447c3beedf8abb8e21101550e31be6ec7cf0e2efae8f374d23afa"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

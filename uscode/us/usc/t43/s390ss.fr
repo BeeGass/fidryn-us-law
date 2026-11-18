@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t43/s390ss" {
+  within "/us/usc/t43/ch12/schI–A"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s390ss" section {
+    num "390ss" "§ 390ss."
+    heading "Religious or charitable organizations"
+    chapeau "An individual religious or charitable entity or organization (including but not limited to a congregation, parish, school, ward, or chapter) which is exempt from taxation under section 501 of the Internal Revenue Code of 1986, as amended (" ["26 U.S.C. 501" -> "/us/usc/t26/s501"] "), and which owns, operates, or leases any lands within a district shall be treated as an individual under the provisions of this subchapter regardless of such entity or organization’s affiliation with a central organization or its subjugation to a hierarchical authority of the same faith and regardless of whether or not the individual entity is the owner of record if—"
+    provision "/us/usc/t43/s390ss/1" paragraph {
+      num "1" "(1)"
+      content "the agricultural produce and the proceeds of sales of such produce are directly used only for charitable purposes;"
+      hash "c31ed2207927de30859e881eba57732e1ea22ad15141b8ee636df31d0ad65bd5"
+    }
+    provision "/us/usc/t43/s390ss/2" paragraph {
+      num "2" "(2)"
+      content "said land is operated by said individual religious or charitable entity or organization (or subdivisions thereof); and"
+      hash "5f90d56db48feb5c2ec067e5fe398a9ff483f700bad5a28eeb970f9525ea7b10"
+    }
+    provision "/us/usc/t43/s390ss/3" paragraph {
+      num "3" "(3)"
+      content "no part of the net earnings of such religious or charitable entity or organization (or subdivision thereof) shall inure to the benefit of any private shareholder or individual."
+      hash "8fc5974d2a71deaf908b71c093d0c66af3528e8fdcc78c797cb28fdac98c452d"
+    }
+    hash "8622019efcc201263b377979b35d24964102c41a182528db570545e430cf46fa"
+  }
+  credit "(" ["Pub. L. 97–293, title II, § 219" -> "/us/pl/97/293/tII/s219"] ", Oct. 12, 1982, " ["96 Stat. 1271" -> "/us/stat/96/1271"] "; " ["Pub. L. 99–514, § 2" -> "/us/pl/99/514/s2"] ", Oct. 22, 1986, " ["100 Stat. 2095" -> "/us/stat/100/2095"] ".)"
+  note "/us/usc/t43/s390ss/note/editorialNotes/pl.99.514/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1986—" ["Pub. L. 99–514" -> "/us/pl/99/514"] " substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”."
+    hash "bbdd65e95dc3169b97967ed57f68f2e777fd7b6dea7a354bdc0382a4527122cd"
+  }
+  layers {
+    operative "8622019efcc201263b377979b35d24964102c41a182528db570545e430cf46fa"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ea01c41ebe9dbf9d0ce26b46eadcd8e144c726aad6d6c0671401a069ba3875eb"
+  }
+}

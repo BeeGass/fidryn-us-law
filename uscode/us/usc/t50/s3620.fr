@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t50/s3620" {
+  within "/us/usc/t50/ch47"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3620" section {
+    num "3620" "§ 3620."
+    heading "Congressional notification of intelligence collection adjustments"
+    provision "/us/usc/t50/s3620/a" subsection {
+      num "a" "(a)"
+      heading "Notification"
+      content "Not later than 30 days after the date on which the Director of the National Security Agency determines that a covered intelligence collection or sharing adjustment has occurred, the Director shall submit to the congressional intelligence committees, the Committee on Appropriations of the Senate, and the Committee on Appropriations of the House of Representatives a summary of such adjustment and the cause of such adjustment."
+      hash "6cf8a1781469c77fd85730648a2a095d7b56d54912288b885d66287f40361356"
+    }
+    provision "/us/usc/t50/s3620/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t50/s3620/b/1" paragraph {
+        num "1" "(1)"
+        heading "Congressional intelligence committees"
+        content "The term “congressional intelligence committees” has the meaning given that term in " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
+        hash "f6d8d1770b2e1aa770574d8b562f33be3bc0e90ce533d4ea820ac63f99a4e3f5"
+      }
+      provision "/us/usc/t50/s3620/b/2" paragraph {
+        num "2" "(2)"
+        heading "Covered intelligence collection or sharing adjustment"
+        chapeau "The term “covered intelligence collection or sharing adjustment” means an action or inaction by the National Security Agency that results in a significant change to—"
+        provision "/us/usc/t50/s3620/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the quantity of intelligence collected by the National Security Agency with respect to a foreign country, foreign organization, or senior leader of a foreign country or foreign organization; or"
+          hash "f09591c8979524a5e1e03191df4318f3f410bc5524f55bcd063c091739ffd1d2"
+        }
+        provision "/us/usc/t50/s3620/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "policies or practices of the National Security Agency with respect to the sharing of intelligence with a foreign country, organization of foreign countries, or organization of countries of which the United States is a member."
+          hash "b15698d9173ee3adc3795ed4a32572fb5324155ca397ecc3ed283da792643cbe"
+        }
+        hash "62ea03eb6c6ec1f29fd640238c0e804a1a6021c12bbd7c824299ce08cf78f3be"
+      }
+      hash "79711778c5cbee2db60978025159f85bf7696820b1f9d3ff691e100cd3bd9204"
+    }
+    hash "3ab1bba631a980f13d8fed521a72ada4848e715a2da8c7e7b9982ad1915cccdb"
+  }
+  credit "(" ["Pub. L. 86–36, § 22" -> "/us/pl/86/36/s22"] ", as added " ["Pub. L. 118–31, div. G, title III, § 7351" -> "/us/pl/118/31/dG/tIII/s7351"] ", Dec. 22, 2023, " ["137 Stat. 1064" -> "/us/stat/137/1064"] "; amended " ["Pub. L. 119–60, div. F, title LXVIII, § 6802" -> "/us/pl/119/60/dF/tLXVIII/s6802"] ", Dec. 18, 2025, " ["139 Stat. 1654" -> "/us/stat/139/1654"] ".)"
+  note "/us/usc/t50/s3620/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 6802(1)" -> "/us/pl/119/60/s6802/1"] ", substituted “that a covered intelligence collection or sharing adjustment has occurred” for “the occurrence of an intelligence collection adjustment” and “summary of such adjustment and the cause of such adjustment” for “notification of the intelligence collection adjustment”."
+    p "Subsec. (b)(2). " ["Pub. L. 119–60, § 6802(2)" -> "/us/pl/119/60/s6802/2"] ", amended par. (2) generally. Prior to amendment, text read as follows: “The term ‘intelligence collection adjustment’ includes a change by the United States Government to a policy on intelligence collection or the prioritization thereof that results in a significant loss of intelligence.”"
+    hash "53efc931c4d97fec1a7124cf9e447f0b02afa2e91b80305d96acfdeed7d06583"
+  }
+  definition "/us/usc/t50/s3620/b/1" {
+    term "congressional intelligence committees"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t50/s3620"
+    basis restated
+    borrowed_from "/us/usc/t50/s3003"
+  }
+  definition "/us/usc/t50/s3620/b/2" {
+    term "covered intelligence collection or sharing adjustment"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3620"
+    basis restated
+  }
+  layers {
+    operative "3ab1bba631a980f13d8fed521a72ada4848e715a2da8c7e7b9982ad1915cccdb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0126b546245589587aebb5e28041500b3df95ddc929166b8202d25593f1cdfb8"
+  }
+}

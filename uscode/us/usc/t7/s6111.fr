@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s6111" {
+  within "/us/usc/t7/ch90"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s6111" section {
+    num "6111" "§ 6111."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t7/s6111/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "There are authorized to be appropriated for each fiscal year such sums as are necessary to carry out this chapter."
+      hash "82df093dc1c6e33f098270bd4cf17a9acb721a7d38244d7f3288f9f339714e8a"
+    }
+    provision "/us/usc/t7/s6111/b" subsection {
+      num "b" "(b)"
+      heading "Administrative expenses"
+      content "The funds so appropriated shall not be available for payment of the expenses or expenditures of the Council in administering any provision of an order issued under this chapter."
+      hash "b13f9c75786bd2b2cddb2ab59ba7c7bd71553699dd58d2ef0b638ed9e9090c2c"
+    }
+    hash "e5211f6389786ce9cc458e80d09e9b3692a51e10847b837acdfa44353127e59b"
+  }
+  credit "(" ["Pub. L. 101–624, title XIX, § 1932" -> "/us/pl/101/624/tXIX/s1932"] ", Nov. 28, 1990, " ["104 Stat. 3865" -> "/us/stat/104/3865"] ".)"
+  layers {
+    operative "e5211f6389786ce9cc458e80d09e9b3692a51e10847b837acdfa44353127e59b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "be92f356902fce2a072a487691b6bc79c74ea216f3eccec35eb9a44c031b1b52"
+  }
+}

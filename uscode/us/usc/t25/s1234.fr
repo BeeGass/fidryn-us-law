@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s1234" {
+  within "/us/usc/t25/ch14/schLXV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s1234" section {
+    num "1234" "§ 1234."
+    heading "Omitted"
+    status omitted
+    hash "ec300068931dbb7c7a32e25cff1f3ed49d75407368c7601b1d362f6b686b1d9a"
+  }
+  note "/us/usc/t25/s1234/note/editorialNotes/pl.91.417/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section, " ["Pub. L. 91–417, § 4" -> "/us/pl/91/417/s4"] ", Sept. 25, 1970, " ["84 Stat. 868" -> "/us/stat/84/868"] ", which exempted funds distributed under this subchapter from Federal and State income taxes, was omitted from the Code as being of special and not general application."
+    hash "e34bde85e755a669ef3b442df2ebc7b1d5a260658652a6eafdb7595048492944"
+  }
+  layers {
+    operative "ec300068931dbb7c7a32e25cff1f3ed49d75407368c7601b1d362f6b686b1d9a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bf6a0f74559ec3370bca5cc1f030c1544ce1d2c343e0e94cb08032b76e4b0cbc"
+  }
+}

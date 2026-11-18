@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t15/s7707" {
+  within "/us/usc/t15/ch103"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7707" section {
+    num "7707" "§ 7707."
+    heading "Effect on other laws"
+    provision "/us/usc/t15/s7707/a" subsection {
+      num "a" "(a)"
+      heading "Federal law"
+      provision "/us/usc/t15/s7707/a/1" paragraph {
+        num "1" "(1)"
+        content "Nothing in this chapter shall be construed to impair the enforcement of section 223 or 231 of title 47, chapter 71 (relating to obscenity) or 110 (relating to sexual exploitation of children) of title 18, or any other Federal criminal statute."
+        hash "96c6dbd838a6aa809e613d08edef0d5f22dac3a3545be63d59de973f4928c056"
+      }
+      provision "/us/usc/t15/s7707/a/2" paragraph {
+        num "2" "(2)"
+        content "Nothing in this chapter shall be construed to affect in any way the Commission’s authority to bring enforcement actions under FTC Act for materially false or deceptive representations or unfair practices in commercial electronic mail messages."
+        hash "2a0391e68fe5cfd9274a0b343272d6a0b1ba938a917bb5b2757db40a2b61d2b5"
+      }
+      hash "6ea14b235fbe2ec6e86b3d217ace9b1cc96b3519c3a37ad8f0ab3cdb64129567"
+    }
+    provision "/us/usc/t15/s7707/b" subsection {
+      num "b" "(b)"
+      heading "State law"
+      provision "/us/usc/t15/s7707/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "This chapter supersedes any statute, regulation, or rule of a State or political subdivision of a State that expressly regulates the use of electronic mail to send commercial messages, except to the extent that any such statute, regulation, or rule prohibits falsity or deception in any portion of a commercial electronic mail message or information attached thereto."
+        hash "0366aca4731ff8ad3abc98678dc0e0ff2338eb5273722c15db5be48f71a64eaa"
+      }
+      provision "/us/usc/t15/s7707/b/2" paragraph {
+        num "2" "(2)"
+        heading "State law not specific to electronic mail"
+        chapeau "This chapter shall not be construed to preempt the applicability of—"
+        provision "/us/usc/t15/s7707/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "State laws that are not specific to electronic mail, including State trespass, contract, or tort law; or"
+          hash "d59ec8abd472869dc7af6aace588badf8154519bc5c15a9927c87c09fc8e9580"
+        }
+        provision "/us/usc/t15/s7707/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "other State laws to the extent that those laws relate to acts of fraud or computer crime."
+          hash "4c207f542c376bf5ca572de88d5d1b4f462fc27373b306118c11b3fa460487e5"
+        }
+        hash "d9a5a62fad32f0da62712e5231e10e731a11661ca974af8da386fc9aefd6f691"
+      }
+      hash "20330e16b64f1b272cb0a9db3a0d6cf14fbb7e6d5dc99f115c326a03e4d1af39"
+    }
+    provision "/us/usc/t15/s7707/c" subsection {
+      num "c" "(c)"
+      heading "No effect on policies of providers of Internet access service"
+      content "Nothing in this chapter shall be construed to have any effect on the lawfulness or unlawfulness, under any other provision of law, of the adoption, implementation, or enforcement by a provider of Internet access service of a policy of declining to transmit, route, relay, handle, or store certain types of electronic mail messages."
+      hash "3f97fd254ef12deca9f5fb2d3d00f0b960d4576d9aca1146bb3fb654c3851aec"
+    }
+    hash "28ceec1f1738f69e216b3bc7638d9eca182ff7b035ae91529f2f7b05cb30fa5f"
+  }
+  credit "(" ["Pub. L. 108–187, § 8" -> "/us/pl/108/187/s8"] ", Dec. 16, 2003, " ["117 Stat. 2716" -> "/us/stat/117/2716"] ".)"
+  note "/us/usc/t15/s7707/note/editorialNotes/pl.108.187/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 108–187" -> "/us/pl/108/187"] ", Dec. 16, 2003, " ["117 Stat. 2699" -> "/us/stat/117/2699"] ", which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 7701 of this title" -> "/us/usc/t15/s7701"] " and Tables."
+    hash "714b38cfc3676e768bde1e5aad9da91dfed0bda96af52bd5ce620504bb364966"
+  }
+  note "/us/usc/t15/s7707/note/statutoryNotes/pl.108.187/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 1, 2004, see " ["section 16 of Pub. L. 108–187" -> "/us/pl/108/187/s16"] ", set out as a note under " ["section 7701 of this title" -> "/us/usc/t15/s7701"] "."
+    hash "c062075e85f5b34f004f8a4c2a07147a6f0ba07c42c8c792e7851930a713bbc1"
+  }
+  layers {
+    operative "28ceec1f1738f69e216b3bc7638d9eca182ff7b035ae91529f2f7b05cb30fa5f"
+    enacted "042809c1c70c121dae41fb511d5c5a595601720ea47df1f85cbf7bd70038e3a9"
+    editorial "94488091bcaf266246d3c4b5149f4888d2cc4a19bc39c44016c101e31588e7dc"
+  }
+}

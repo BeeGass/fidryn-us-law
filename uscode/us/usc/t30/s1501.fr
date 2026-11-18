@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t30/s1501" {
+  within "/us/usc/t30/ch27"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s1501" section {
+    num "1501" "§ 1501."
+    heading "Congressional statement of findings"
+    chapeau "The Congress finds that—"
+    provision "/us/usc/t30/s1501/1" paragraph {
+      num "1" "(1)"
+      content "domestic geothermal reserves can be developed into regionally significant energy sources promoting the economic health and national security of the Nation;"
+      hash "c67eaf01b2387d0806885a08afe4aa209336df718fc01379b58c105a853ee050"
+    }
+    provision "/us/usc/t30/s1501/2" paragraph {
+      num "2" "(2)"
+      content "there are institutional and economic barriers to the commercialization of geothermal technology; and"
+      hash "5d36353e350e3713f5722d311176d4c186a6bfd833cec97b609aa55fb549381a"
+    }
+    provision "/us/usc/t30/s1501/3" paragraph {
+      num "3" "(3)"
+      content "Federal agencies should consider the use of geothermal energy in the Government’s buildings."
+      hash "5900201ec0c16299f71719d93efb3ba69ca16dd032594909f04431330b5a609c"
+    }
+    hash "2ca02503f204469370fa55aae19d294117cb9fa13a0003ebcec53db68230d8f2"
+  }
+  credit "(" ["Pub. L. 96–294, title VI, § 602" -> "/us/pl/96/294/tVI/s602"] ", June 30, 1980, " ["94 Stat. 763" -> "/us/stat/94/763"] ".)"
+  note "/us/usc/t30/s1501/note/statutoryNotes/pl.96.294/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 96–294, title VI, § 601" -> "/us/pl/96/294/tVI/s601"] ", June 30, 1980, " ["94 Stat. 763" -> "/us/stat/94/763"] ", provided that:"
+    quoted "/us/pl/96/294/tVI/s601" {
+      p "“This title [enacting this chapter and sections 1146 and 1147 of this title and amending sections 1141 and 1143 of this title and sections 796, 824a–3, 824i, and 824j of Title 16, Conservation] may be cited as the ‘Geothermal Energy Act of 1980’.”"
+    }
+    hash "7e8f7b2efcf0fff021c67ae8697a6d4932ccd1289880d8471080d47d016c16fc"
+  }
+  layers {
+    operative "2ca02503f204469370fa55aae19d294117cb9fa13a0003ebcec53db68230d8f2"
+    enacted "8e1b1b7b7a569b3923a0bf61e976186cc030983dce1dfa7787f7d1215333c499"
+    editorial "290be457db79f87eae2e61ff92e4352d811b39c19551a09c27c32c7ec19640fd"
+  }
+}

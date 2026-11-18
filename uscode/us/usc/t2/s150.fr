@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t2/s150" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s150" section {
+    num "150" "§ 150."
+    heading "Sale of copies of card indexes and other publications"
+    content "The Librarian of Congress is authorized to furnish to such institutions or individuals as may desire to buy them, such copies of the card indexes and other publications of the Library as may not be required for its ordinary transactions, and charge for the same a price which will cover their cost and ten per centum added, and all moneys received by him shall be deposited in the Treasury and shall be credited to the appropriation for necessary expenses for the preparation and distribution of catalog cards and other publications of the Library."
+    hash "7f9bf01361a29bc61219116096bc30cc0ea8a23a4508a4e6eb02d929a0571672"
+  }
+  credit "(" ["June 28, 1902, ch. 1301, § 1" -> "/us/act/1902-06-28/ch1301/s1"] ", " ["32 Stat. 480" -> "/us/stat/32/480"] "; " ["Pub. L. 95–94, title IV, § 405(a)" -> "/us/pl/95/94/tIV/s405/a"] ", Aug. 5, 1977, " ["91 Stat. 682" -> "/us/stat/91/682"] ".)"
+  note "/us/usc/t2/s150/note/editorialNotes/pl.95.94/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1977—" ["Pub. L. 95–94" -> "/us/pl/95/94"] " inserted provisions relating to crediting of the moneys deposited in the Treasury."
+    hash "27ae91069c3dcb7c034f239aabc4ff9fec560ab7db8d001b71ec76a6931f25c7"
+  }
+  note "/us/usc/t2/s150/note/statutoryNotes/pl.95.94/effective-date-of-1977-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1977 Amendment"
+    p ["Pub. L. 95–94, title IV, § 405(b)" -> "/us/pl/95/94/tIV/s405/b"] ", Aug. 5, 1977, " ["91 Stat. 682" -> "/us/stat/91/682"] ", provided that:"
+    quoted "/us/pl/95/94/tIV/s405/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall take effect on October 1, 1977.”"
+    }
+    hash "4999fd09932a60eee1fd13e5d2cd41d2dd0edffb08c4b18fbc1cf6a6aa9c0920"
+  }
+  layers {
+    operative "7f9bf01361a29bc61219116096bc30cc0ea8a23a4508a4e6eb02d929a0571672"
+    enacted "7db949de708f258f6adb890b2b684feb867c78444193fa468f843977f2996dc3"
+    editorial "dd2ec23d02ad3a6fe7c2a8d94967e62d0e6584b99924546d275128086cc82e1f"
+  }
+}

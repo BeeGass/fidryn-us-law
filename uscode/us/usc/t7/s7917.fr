@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s7917" {
+  within "/us/usc/t7/ch106/schI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7917" section {
+    num "7917" "§ 7917."
+    heading "Relation to remaining payment authority under production flexibility contracts"
+    provision "/us/usc/t7/s7917/a" subsection {
+      num "a" "(a)"
+      heading "Termination of superseded payment authority"
+      content "Notwithstanding " ["section 7213(a)(7) of this title" -> "/us/usc/t7/s7213/a/7"] " or any other provision of law, the Secretary shall not make payments for fiscal year 2002 after May 13, 2002, under a production flexibility contract entered into under " ["section 7211 of this title" -> "/us/usc/t7/s7211"] " unless requested by the producer that is a party to the contract."
+      hash "5260e55f6f491a02b16d9770c9bbe49e5364cbacad4d698d86f6c2ec20eaf27b"
+    }
+    provision "/us/usc/t7/s7917/b" subsection {
+      num "b" "(b)"
+      heading "Contract payments made before enactment"
+      content "If a producer receives all or any portion of the payment authorized for fiscal year 2002 under a production flexibility contract, the Secretary shall reduce the amount of the direct payment otherwise due the producer for the 2002 crop year under " ["section 7913 of this title" -> "/us/usc/t7/s7913"] " by the amount of the fiscal year 2002 payment received by the producer under the production flexibility contract."
+      hash "da43149b4ed7041cada8e8cac1a5f0e57439b26631e9a0be4e4fba1dd77535ba"
+    }
+    hash "b32587fd8c544b33d9413de7199a47435b878b719a05553b17fa93bc368189b9"
+  }
+  credit "(" ["Pub. L. 107–171, title I, § 1107" -> "/us/pl/107/171/tI/s1107"] ", May 13, 2002, " ["116 Stat. 154" -> "/us/stat/116/154"] ".)"
+  layers {
+    operative "b32587fd8c544b33d9413de7199a47435b878b719a05553b17fa93bc368189b9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "76d5c468c400c43ddb6d875f64aedf67c293c4c44096eec7038637051639c1c3"
+  }
+}

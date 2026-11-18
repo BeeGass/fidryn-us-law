@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t46/s7511" {
+  within "/us/usc/t46/stII/ptE/ch75"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s7511" section {
+    num "7511" "§ 7511."
+    heading "Convicted sex offender as grounds for denial"
+    provision "/us/usc/t46/s7511/a" subsection {
+      num "a" "(a)"
+      heading "Sexual Abuse.—"
+      chapeau "A license, certificate of registry, or merchant mariner’s document authorized to be issued under this part shall be denied to an individual who has been convicted of a sexual offense prohibited under—"
+      provision "/us/usc/t46/s7511/a/1" paragraph {
+        num "1" "(1)"
+        content "chapter 109A of title 18, except for subsection (b) of " ["section 2244 of title 18" -> "/us/usc/t18/s2244"] ";"
+        hash "08e7b4620c1533b94af80a87ca8397d07863ee2b842c1e322eb2a7c2691c074f"
+      }
+      provision "/us/usc/t46/s7511/a/2" paragraph {
+        num "2" "(2)"
+        content "section 920 or 920b of title 10 (article 120 and 120b of the Uniform Code of Military Justice); or"
+        hash "eeb2d89090c529a19d5068cae9fd29746c381ba1054c1784eebdb2952615055a"
+      }
+      provision "/us/usc/t46/s7511/a/3" paragraph {
+        num "3" "(3)"
+        content "a substantially similar offense under Federal, State, local, or Tribal law."
+        hash "8357561d4e05da83434fc75ca3b0557c14c9ff68450bec78503152bd09c89043"
+      }
+      hash "85af6f49d869408a65341c3e47c31f1cb554a4198d80cf456f5fcbbd63700558"
+    }
+    provision "/us/usc/t46/s7511/b" subsection {
+      num "b" "(b)"
+      heading "Abusive Sexual Contact.—"
+      content "A license, certificate of registry, or merchant mariner’s document authorized to be issued under this part may be denied to an individual who within 5 years before applying for the license, certificate, or document, has been convicted of a sexual offense prohibited under subsection (b) of " ["section 2244 of title 18" -> "/us/usc/t18/s2244"] ", or a substantially similar offense under State, local, or Tribal law."
+      hash "eba200d88901d766a454e7997f4315eb17c0460bfd3d8b60a45026717846179b"
+    }
+    hash "442193ce089735f5d761bbfd56558b114baf1a39f95e7a116535d7edfe988f98"
+  }
+  credit "(Added " ["Pub. L. 117–263, div. K, title CXVI, § 11602(a)" -> "/us/pl/117/263/dK/tCXVI/s11602/a"] ", Dec. 23, 2022, " ["136 Stat. 4147" -> "/us/stat/136/4147"] "; amended " ["Pub. L. 119–60, div. G, title LXXIII, § 7301(g)(3)" -> "/us/pl/119/60/dG/tLXXIII/s7301/g/3"] ", Dec. 18, 2025, " ["139 Stat. 1756" -> "/us/stat/139/1756"] ".)"
+  note "/us/usc/t46/s7511/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a)(1). " ["Pub. L. 119–60, § 7301(g)(3)(A)" -> "/us/pl/119/60/s7301/g/3/A"] ", struck out “or” after “title 18;”."
+    p "Subsec. (a)(2). " ["Pub. L. 119–60, § 7301(g)(3)(D)" -> "/us/pl/119/60/s7301/g/3/D"] ", added par. (2). Former par. (2) redesignated (3)."
+    p ["Pub. L. 119–60, § 7301(g)(3)(B)" -> "/us/pl/119/60/s7301/g/3/B"] ", substituted “Federal, State, local, or Tribal law” for “State, local, or Tribal law”."
+    p "Subsec. (a)(3). " ["Pub. L. 119–60, § 7301(g)(3)(C)" -> "/us/pl/119/60/s7301/g/3/C"] ", redesignated par. (2) as (3)."
+    hash "4b686660449e0dd2f125798a2171568a03cb03cfb5da4d862ca6527db7002e07"
+  }
+  layers {
+    operative "442193ce089735f5d761bbfd56558b114baf1a39f95e7a116535d7edfe988f98"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b990848faf8a2bc6c1dc35c8d6a995bc94d078690bddd27731187e120706a0f3"
+  }
+}

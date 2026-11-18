@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s130a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s130a" section {
+    num "130a" "§ 130a."
+    heading "Transferred"
+    status transferred
+    hash "388ed8bdd7980a659ec38f688bb52f593c257684cc1629577c1cfdf5a92dbf9d"
+  }
+  note "/us/usc/t2/s130a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 130a was editorially reclassified as " ["section 4504 of this title" -> "/us/usc/t2/s4504"] "."
+    hash "cfd451f9101bb46b7f5987d2428433bca6fb59dc9a7f09400a054a12d9eeee40"
+  }
+  layers {
+    operative "388ed8bdd7980a659ec38f688bb52f593c257684cc1629577c1cfdf5a92dbf9d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "69915777fb36d51d5759ef967b4268ae564804082a4c1903e89b8622fc830e09"
+  }
+}

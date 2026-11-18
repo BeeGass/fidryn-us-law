@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t42/s5180" {
+  within "/us/usc/t42/ch68/schIV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5180" section {
+    num "5180" "§ 5180."
+    heading "Food commodities"
+    provision "/us/usc/t42/s5180/a" subsection {
+      num "a" "(a)"
+      heading "Emergency mass feeding"
+      content "The President is authorized and directed to assure that adequate stocks of food will be ready and conveniently available for emergency mass feeding or distribution in any area of the United States which suffers a major disaster or emergency."
+      hash "e58d3f59d994d830d833037e38a4be9a724987212cb5c6538f1ee63379f5ce01"
+    }
+    provision "/us/usc/t42/s5180/b" subsection {
+      num "b" "(b)"
+      heading "Funds for purchase of food commodities"
+      content "The Secretary of Agriculture shall utilize funds appropriated under " ["section 612c of title 7" -> "/us/usc/t7/s612c"] ", to purchase food commodities necessary to provide adequate supplies for use in any area of the United States in the event of a major disaster or emergency in such area."
+      hash "731218c9b23f50cf6c413d1453a96f25d8b225f6d020854ab908ef8f9eac9090"
+    }
+    hash "6b95532a06c88221ca98738e68fd4b10b8498128426c6d716c44b1e25eec3908"
+  }
+  credit "(" ["Pub. L. 93–288, title IV, § 413" -> "/us/pl/93/288/tIV/s413"] ", formerly § 410, May 22, 1974, " ["88 Stat. 157" -> "/us/stat/88/157"] "; renumbered § 413, " ["Pub. L. 100–707, title I, § 106(h)" -> "/us/pl/100/707/tI/s106/h"] ", Nov. 23, 1988, " ["102 Stat. 4705" -> "/us/stat/102/4705"] ".)"
+  note "/us/usc/t42/s5180/note/editorialNotes/pl.93.288/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 413 of Pub. L. 93–288" -> "/us/pl/93/288/s413"] " was renumbered section 416 by " ["Pub. L. 100–707" -> "/us/pl/100/707"] " and is classified to " ["section 5183 of this title" -> "/us/usc/t42/s5183"] "."
+    hash "da31b66ceee79244a29d27cb22d1accc794d091a98cb2343d3bdc5d04b01dd1a"
+  }
+  layers {
+    operative "6b95532a06c88221ca98738e68fd4b10b8498128426c6d716c44b1e25eec3908"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9b3ec7741272fb58b4726d725b710cedf5c8aec83c9419bf47ff1ab936b6ab97"
+  }
+}

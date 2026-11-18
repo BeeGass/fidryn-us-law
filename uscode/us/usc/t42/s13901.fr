@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s13901" {
+  within "/us/usc/t42/ch136/schII/ptI/spt2"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s13901" section {
+    num "13901" "§ 13901."
+    heading "Transferred"
+    status transferred
+    hash "55f780ec445a49455d1e144e90c6e24fc57b080ada108d452a41433ebfead110"
+  }
+  note "/us/usc/t42/s13901/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 13901 was editorially reclassified as " ["section 12261 of Title 34" -> "/us/usc/t34/s12261"] ", Crime Control and Law Enforcement."
+    hash "8620a1e797f4de83b962f49ff51bbee48c78669a4b7f9a3755810e8f24a294cd"
+  }
+  layers {
+    operative "55f780ec445a49455d1e144e90c6e24fc57b080ada108d452a41433ebfead110"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f2a312ac48c5de311a7b004fda93d192eb938ae30da60ad41815b5716c720a42"
+  }
+}

@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t29/s1163" {
+  within "/us/usc/t29/ch18/schI/stB/pt6"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s1163" section {
+    num "1163" "§ 1163."
+    heading "Qualifying event"
+    chapeau "For purposes of this part, the term “qualifying event” means, with respect to any covered employee, any of the following events which, but for the continuation coverage required under this part, would result in the loss of coverage of a qualified beneficiary:"
+    provision "/us/usc/t29/s1163/1" paragraph {
+      num "1" "(1)"
+      content "The death of the covered employee."
+      hash "9dd82468bc9c81268f07f3bd5dec91bf117fa9c75beea8f41a700d714b67cdcb"
+    }
+    provision "/us/usc/t29/s1163/2" paragraph {
+      num "2" "(2)"
+      content "The termination (other than by reason of such employee’s gross misconduct), or reduction of hours, of the covered employee’s employment."
+      hash "7a23d7d1b3a5f0cea0778a5b73b8b37de0f1d08059d5a5bc9eb3dc974747166a"
+    }
+    provision "/us/usc/t29/s1163/3" paragraph {
+      num "3" "(3)"
+      content "The divorce or legal separation of the covered employee from the employee’s spouse."
+      hash "96cf3b86d64916a1a4278bedea6d50f1a20434e7d58f49614a7fb2ec33194228"
+    }
+    provision "/us/usc/t29/s1163/4" paragraph {
+      num "4" "(4)"
+      content "The covered employee becoming entitled to benefits under title XVIII of the Social Security Act [" ["42 U.S.C. 1395" -> "/us/usc/t42/s1395"] " et seq.]."
+      hash "f91dcc2147a6e9d35bb643af308e1fa7ebda6e3a503f45cc67524caa7e29d98c"
+    }
+    provision "/us/usc/t29/s1163/5" paragraph {
+      num "5" "(5)"
+      content "A dependent child ceasing to be a dependent child under the generally applicable requirements of the plan."
+      hash "a8a9fafe7fbd4965d3bb5e80bd3b5001208c7f71af2eb0f9d8bed79e0ecc8cc3"
+    }
+    provision "/us/usc/t29/s1163/6" paragraph {
+      num "6" "(6)"
+      content "A proceeding in a case under title 11, commencing on or after July 1, 1986, with respect to the employer from whose employment the covered employee retired at any time."
+      hash "ed104d4c972e0b3c2bc4d29d6cea04e44e904470694d74a276f18cbae8d89109"
+    }
+    continuation "In the case of an event described in paragraph (6), a loss of coverage includes a substantial elimination of coverage with respect to a qualified beneficiary described in " ["section 1167(3)(C) of this title" -> "/us/usc/t29/s1167/3/C"] " within one year before or after the date of commencement of the proceeding."
+    hash "034b2eac97aaba81c24dbd2505ad7a96f19d36789407293669b6c235471ae7b8"
+  }
+  credit "(" ["Pub. L. 93–406, title I, § 603" -> "/us/pl/93/406/tI/s603"] ", as added " ["Pub. L. 99–272, title X, § 10002(a)" -> "/us/pl/99/272/tX/s10002/a"] ", Apr. 7, 1986, " ["100 Stat. 229" -> "/us/stat/100/229"] "; amended " ["Pub. L. 99–509, title IX, § 9501(a)(2)" -> "/us/pl/99/509/tIX/s9501/a/2"] ", Oct. 21, 1986, " ["100 Stat. 2076" -> "/us/stat/100/2076"] ".)"
+  note "/us/usc/t29/s1163/note/editorialNotes/act.1935-08-14.ch531/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Social Security Act, referred to in par. (4), is " ["act Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", " ["49 Stat. 620" -> "/us/stat/49/620"] ". Title XVIII of the Social Security Act is classified generally to subchapter XVIII (§ 1395 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] " and Tables."
+    hash "480cbd25bd96575cf04e18f9fad090d46a2d1dc59f6f32b39883704e54145fc8"
+  }
+  note "/us/usc/t29/s1163/note/editorialNotes/pl.99.509/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1986—" ["Pub. L. 99–509" -> "/us/pl/99/509"] " added par. (6) and last sentence."
+    hash "8654997cd3736649ebf53e7bc2975d53207fd406d0e9e8343233d2c96f58dd12"
+  }
+  note "/us/usc/t29/s1163/note/statutoryNotes/pl.99.509/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["Pub. L. 99–509" -> "/us/pl/99/509"] " effective, except as otherwise provided, as if included in title X of the Consolidated Omnibus Budget Reconciliation Act of 1985, " ["Pub. L. 99–272" -> "/us/pl/99/272"] ", see " ["section 9501(e) of Pub. L. 99–509" -> "/us/pl/99/509/s9501/e"] ", set out as a note under " ["section 162 of Title 26" -> "/us/usc/t26/s162"] ", Internal Revenue Code."
+    hash "02fe7d39183034c92a68209d46c9aa4e9ad00b263a6a3aa362ce6b08b0273a7f"
+  }
+  definition "/us/usc/t29/s1163" {
+    term "qualifying event"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t29/ch18/schI/stB/pt6"
+    basis restated
+  }
+  layers {
+    operative "034b2eac97aaba81c24dbd2505ad7a96f19d36789407293669b6c235471ae7b8"
+    enacted "446e586d4334366d8751b7fbc8dbfae6d2f83f766d91c871ba46582edc3405ae"
+    editorial "f87510ff546cad1394b5e0807a7428ae7e2b7c693b715665be4420903811c92d"
+  }
+}

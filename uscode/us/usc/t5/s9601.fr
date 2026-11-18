@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t5/s9601" {
+  within "/us/usc/t5/ptIII/sptI/ch96"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s9601" section {
+    num "9601" "§ 9601."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t5/s9601/1" paragraph {
+      num "1" "(1)"
+      chapeau "the term “land management agency” means—"
+      provision "/us/usc/t5/s9601/1/A" subparagraph {
+        num "A" "(A)"
+        content "the Forest Service of the Department of Agriculture;"
+        hash "ac961c7fffb0e280b97c4c9966f37c84e78abe55e5e6d04185137177c7cfd26c"
+      }
+      provision "/us/usc/t5/s9601/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Bureau of Land Management of the Department of the Interior;"
+        hash "c9a8f9d9e4e7f31f2bb30c85b549237c713c9e19c00206f3ed340f68b2081ebf"
+      }
+      provision "/us/usc/t5/s9601/1/C" subparagraph {
+        num "C" "(C)"
+        content "the National Park Service of the Department of the Interior;"
+        hash "108abdcb5c87e4caa19eb31b1b845db5206ef2ba7d934f31fbe317d1065e3d34"
+      }
+      provision "/us/usc/t5/s9601/1/D" subparagraph {
+        num "D" "(D)"
+        content "the Fish and Wildlife Service of the Department of the Interior;"
+        hash "34fbe9d2ad4bcd36e6730d4dd6788c8409af929edf395de39ef6dd1268020efe"
+      }
+      provision "/us/usc/t5/s9601/1/E" subparagraph {
+        num "E" "(E)"
+        content "the Bureau of Indian Affairs of the Department of the Interior; and"
+        hash "75ef4006d552e77bc70a18afcc3eaad3f95622aa983043963036eec30adbd4b3"
+      }
+      provision "/us/usc/t5/s9601/1/F" subparagraph {
+        num "F" "(F)"
+        content "the Bureau of Reclamation of the Department of the Interior; and"
+        hash "3177b700a6a608c114d76a4666408b35afdf35a257fe767142b0d1a13dc04955"
+      }
+      hash "6cd6e787d133872493ddb5375ab83722e22a408e386aae6f2f90e66b70d6b4b1"
+    }
+    provision "/us/usc/t5/s9601/2" paragraph {
+      num "2" "(2)"
+      content "the term “time-limited appointment” includes a temporary appointment and a term appointment, as defined by the Office of Personnel Management."
+      hash "250a67950ccff2b686868b93fb8dca71e34148b561d537b3ee8dca6a36038e4b"
+    }
+    hash "c37f25d72051084a7a23dac17c85b3a5eda35b99a514138ae1d7a77bc8126019"
+  }
+  credit "(Added " ["Pub. L. 114–47, § 2(a)" -> "/us/pl/114/47/s2/a"] ", Aug. 7, 2015, " ["129 Stat. 485" -> "/us/stat/129/485"] ".)"
+  definition "/us/usc/t5/s9601/1" {
+    term "land management agency"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch96"
+    basis enacted
+  }
+  definition "/us/usc/t5/s9601/2" {
+    term "time-limited appointment"
+    kind includes
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch96"
+    basis enacted
+  }
+  layers {
+    operative "c37f25d72051084a7a23dac17c85b3a5eda35b99a514138ae1d7a77bc8126019"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "446a553942db82b33f42df4bd9537fc3c2957d10e07231b9ddc7c38fa74223b7"
+  }
+}

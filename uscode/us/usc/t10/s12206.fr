@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t10/s12206" {
+  within "/us/usc/t10/stE/ptII/ch1205"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12206" section {
+    num "12206" "§ 12206."
+    heading "Commissioned officers: appointment of former commissioned officers"
+    chapeau "Under regulations prescribed by the Secretary of Defense, a person who is a former commissioned officer may, if otherwise qualified, be appointed as a reserve officer of the Army, Navy, Air Force, or Marine Corps. A person so appointed—"
+    provision "/us/usc/t10/s12206/1" paragraph {
+      num "1" "(1)"
+      content "may be placed on the reserve active-status list of that armed force in the grade equivalent to the permanent regular or reserve grade, and in the same competitive category, in which the person previously served satisfactorily on active duty or in an active status; and"
+      hash "bc90d0219f51dcf60a51c3cc21304b3b6029822ccbc123c89d74f67b2545a305"
+    }
+    provision "/us/usc/t10/s12206/2" paragraph {
+      num "2" "(2)"
+      content "may be credited for the purpose of determining date of rank under " ["section 741(d) of this title" -> "/us/usc/t10/s741/d"] " with service in grade equal to that held by that person when discharged or separated."
+      hash "e267ffe7a7ac11744fa5792321b9b1929b1eb20300997895a02751c3bc211f10"
+    }
+    hash "75b988135d7a55959123fcfe83db53718505d532dd226ea4c08154cefb04eafe"
+  }
+  credit "(Added § 596a and renumbered § 12206, " ["Pub. L. 103–337, div. A, title XVI" -> "/us/pl/103/337/dA/tXVI"] ", §§ 1633, 1662(c)(2), Oct. 5, 1994, " ["108 Stat. 2965" -> "/us/stat/108/2965"] ", 2990.)"
+  note "/us/usc/t10/s12206/note/editorialNotes/pl.103.337/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—" ["Pub. L. 103–337, § 1662(c)(2)" -> "/us/pl/103/337/s1662/c/2"] ", renumbered " ["section 596a of this title" -> "/us/usc/t10/s596a"] " as this section."
+    hash "3c005ab4d7c9397fa6d5fa8fb239fba12f108ba59d7f11b8b682edfdc052f803"
+  }
+  note "/us/usc/t10/s12206/note/statutoryNotes/pl.103.337/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1996, see " ["section 1691(b)(1) of Pub. L. 103–337" -> "/us/pl/103/337/s1691/b/1"] ", set out as a note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "f0c463c70c4e15d63dbdaf3261ae334049e3de5eb0bbcf2aeff70ac4008bec2f"
+  }
+  layers {
+    operative "75b988135d7a55959123fcfe83db53718505d532dd226ea4c08154cefb04eafe"
+    enacted "cae68871d8e0d37d41bc1221fccdf7aa2d5179100fa5ee2e8c8ddff568c9e048"
+    editorial "961e1760cf78becbbd682f1d0739ad03ebe056ccd2ea5e0c0143bd53887d0f62"
+  }
+}

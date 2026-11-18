@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t10/s2244" {
+  within "/us/usc/t10/stA/ptIV/ch134/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2244" section {
+    num "2244" "§ 2244."
+    heading "Security investigations"
+    provision "/us/usc/t10/s2244/a" subsection {
+      num "a" "(a)"
+      chapeau "Funds appropriated to the Department of Defense may not be used for the conduct of an investigation by the Department of Defense, or by any other Federal department or agency, for purposes of determining whether to grant a security clearance to an individual or a facility unless the Secretary of Defense determines both of the following:"
+      provision "/us/usc/t10/s2244/a/1" paragraph {
+        num "1" "(1)"
+        content "That a current, complete investigation file is not available from any other department or agency of the Federal Government with respect to that individual or facility."
+        hash "62825d537ef55e054ef8faa0049dd6c145d8abe331db7f0abc930f406e14d223"
+      }
+      provision "/us/usc/t10/s2244/a/2" paragraph {
+        num "2" "(2)"
+        content "That no other department or agency of the Federal Government is conducting an investigation with respect to that individual or facility that could be used as the basis for determining whether to grant the security clearance."
+        hash "c01bc639552e80a6af131abe08f7ee6609cdff73fa840a0924ccd1bed6d55f73"
+      }
+      hash "091907dcf8621ebe9bf2a2558f23cb1ca524564d32005f12491ca65fd32996ca"
+    }
+    provision "/us/usc/t10/s2244/b" subsection {
+      num "b" "(b)"
+      content "For purposes of subsection (a)(1), a current investigation file is a file on an investigation that has been conducted within the past five years."
+      hash "4d7fad125e841cddc8955b2114a481ffce74e6e5c1b6cd8828591d6540c39793"
+    }
+    hash "2fcff795fc9ec4d4d6dd975a645b4561c43be4902a73e6137740aed3f813770f"
+  }
+  credit "(Added " ["Pub. L. 101–510, div. A, title IX, § 904(a)" -> "/us/pl/101/510/dA/tIX/s904/a"] ", Nov. 5, 1990, " ["104 Stat. 1621" -> "/us/stat/104/1621"] "; amended " ["Pub. L. 102–190, div. A, title X, § 1061(a)(11)" -> "/us/pl/102/190/dA/tX/s1061/a/11"] ", Dec. 5, 1991, " ["105 Stat. 1473" -> "/us/stat/105/1473"] ".)"
+  note "/us/usc/t10/s2244/note/editorialNotes/pl.102.190/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—Subsec. (a)(1), (2). " ["Pub. L. 102–190" -> "/us/pl/102/190"] " substituted “Government” for “government”."
+    hash "43eb7de7ad44211e8d939913ced0084beeb1e70d50cd243457bc1f7aa9261a35"
+  }
+  layers {
+    operative "2fcff795fc9ec4d4d6dd975a645b4561c43be4902a73e6137740aed3f813770f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "84296a617262b56deee30dba8a7020141aa96002989f146ca0be738b3cfb75e8"
+  }
+}

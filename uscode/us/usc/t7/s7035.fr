@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t7/s7035" {
+  within "/us/usc/t7/ch98/schX"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7035" section {
+    num "7035" "§ 7035."
+    heading "Confidentiality"
+    chapeau "In carrying out this subchapter, the Secretary—"
+    provision "/us/usc/t7/s7035/1" paragraph {
+      num "1" "(1)"
+      content "may not make available any information over the Internet that would otherwise not be available for release under section 552 or 552a of title 5; and"
+      hash "2f59a393ba8071d8fd5d2f316f8c2fd3afe0cf50a8031e92b7ec8fd091446063"
+    }
+    provision "/us/usc/t7/s7035/2" paragraph {
+      num "2" "(2)"
+      content "shall ensure, to the maximum extent practicable, that the confidentiality of persons is maintained."
+      hash "6733342c70b356ad394bb618aa4d31666fa17ebc0864ffdfccd22510fcb9f421"
+    }
+    hash "079cb3b2fe4fb457887cda6854ed29043e05e09685e73f6e1166129eac4a8dff"
+  }
+  credit "(" ["Pub. L. 106–222, § 6" -> "/us/pl/106/222/s6"] ", June 20, 2000, " ["114 Stat. 355" -> "/us/stat/114/355"] ".)"
+  layers {
+    operative "079cb3b2fe4fb457887cda6854ed29043e05e09685e73f6e1166129eac4a8dff"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b6573985bcba3c45e743fef1fe7a89ee29d6f14f73cb2c44aa2cc4eae9df431f"
+  }
+}

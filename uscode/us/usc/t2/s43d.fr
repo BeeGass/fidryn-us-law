@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s43d" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s43d" section {
+    num "43d" "§ 43d."
+    heading "Transferred"
+    status transferred
+    hash "f50aad967a72d7f67eec532c4da7ff7e439ede7bae4d4f9427fa95f82320a021"
+  }
+  note "/us/usc/t2/s43d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 43d was editorially reclassified as " ["section 6311 of this title" -> "/us/usc/t2/s6311"] "."
+    hash "81bf8eaa3c563eb353de0c40fd3538f3a8bb6ac804bbf670f3bb65fefc2f696d"
+  }
+  layers {
+    operative "f50aad967a72d7f67eec532c4da7ff7e439ede7bae4d4f9427fa95f82320a021"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8f229a00d97e4c29d65ae4f1b7ca4698bf255d243d7d87f7fabea279ffa96814"
+  }
+}

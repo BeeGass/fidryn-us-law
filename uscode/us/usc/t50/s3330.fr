@@ -1,0 +1,165 @@
+edition 2
+module "/us/usc/t50/s3330" {
+  within "/us/usc/t50/ch45/schII"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3330" section {
+    num "3330" "§ 3330."
+    heading "Reports to the intelligence community on penetrations of networks and information systems of certain contractors"
+    provision "/us/usc/t50/s3330/a" subsection {
+      num "a" "(a)"
+      heading "Procedures for reporting penetrations"
+      content "The Director of National Intelligence shall establish procedures that require each cleared intelligence contractor to report to an element of the intelligence community designated by the Director for purposes of such procedures when a network or information system of such contractor that meets the criteria established pursuant to subsection (b) is successfully penetrated."
+      hash "6cef9e0f80e75016c1a9ce9b8ea40cbd12864f57881fdbc39ec9746b87dc2052"
+    }
+    provision "/us/usc/t50/s3330/b" subsection {
+      num "b" "(b)"
+      heading "Networks and information systems subject to reporting"
+      content "The Director of National Intelligence shall, in consultation with appropriate officials, establish criteria for covered networks to be subject to the procedures for reporting system penetrations under subsection (a)."
+      hash "ab4fc4132105dac3433ce93c69190b5a87d4b02b8ad8dc449d2a4501c47a166e"
+    }
+    provision "/us/usc/t50/s3330/c" subsection {
+      num "c" "(c)"
+      heading "Procedure requirements"
+      provision "/us/usc/t50/s3330/c/1" paragraph {
+        num "1" "(1)"
+        heading "Rapid reporting"
+        chapeau "The procedures established pursuant to subsection (a) shall require each cleared intelligence contractor to rapidly report to an element of the intelligence community designated pursuant to subsection (a) of each successful penetration of the network or information systems of such contractor that meet the criteria established pursuant to subsection (b). Each such report shall include the following:"
+        provision "/us/usc/t50/s3330/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "A description of the technique or method used in such penetration."
+          hash "e9d65895418ccf1803b1ff951f89f3a9b0e568bc42601f3e0d80d1a0271f97da"
+        }
+        provision "/us/usc/t50/s3330/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "A sample of the malicious software, if discovered and isolated by the contractor, involved in such penetration."
+          hash "4a6a5d2fa4a37fad5f6b60e79f16c3fa1188bd66dbc3dc5ce892ace17a24a54e"
+        }
+        provision "/us/usc/t50/s3330/c/1/C" subparagraph {
+          num "C" "(C)"
+          content "A summary of information created by or for such element in connection with any program of such element that has been potentially compromised due to such penetration."
+          hash "aeceb863c28ea42c74b22aa6f61fd8a5b25ae3d6f63458fcf0ef71973d1bdc49"
+        }
+        hash "fccf1a059c940aed885847d70d62f9b3d62efa8d401b7f17da58a14c8f799b91"
+      }
+      provision "/us/usc/t50/s3330/c/2" paragraph {
+        num "2" "(2)"
+        heading "Access to equipment and information by intelligence community personnel"
+        chapeau "The procedures established pursuant to subsection (a) shall—"
+        provision "/us/usc/t50/s3330/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "include mechanisms for intelligence community personnel to, upon request, obtain access to equipment or information of a cleared intelligence contractor necessary to conduct forensic analysis in addition to any analysis conducted by such contractor;"
+          hash "53f1cb5d9ff0f6ff986683cb5a0182d12d119d4a907acc7a3be2e96343ceacd4"
+        }
+        provision "/us/usc/t50/s3330/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "provide that a cleared intelligence contractor is only required to provide access to equipment or information as described in subparagraph (A) to determine whether information created by or for an element of the intelligence community in connection with any intelligence community program was successfully exfiltrated from a network or information system of such contractor and, if so, what information was exfiltrated; and"
+          hash "f4eda9b31700abf8bdcb75bd16bcff8c232c2d873b6f95397f104f96cd9d62c3"
+        }
+        provision "/us/usc/t50/s3330/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "provide for the reasonable protection of trade secrets, commercial or financial information, and information that can be used to identify a specific person (other than the name of the suspected perpetrator of the penetration)."
+          hash "e5f41884acff2fe0eef12387900e0af2a2bfe79b9e6dd4318950937dd1a73d34"
+        }
+        hash "671d0140218db66d1865be845fe370f93338436284fcc7372ee9c49b2247e203"
+      }
+      provision "/us/usc/t50/s3330/c/3" paragraph {
+        num "3" "(3)"
+        heading "Limitation on dissemination of certain information"
+        chapeau "The procedures established pursuant to subsection (a) shall prohibit the dissemination outside the intelligence community of information obtained or derived through such procedures that is not created by or for the intelligence community except—"
+        provision "/us/usc/t50/s3330/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "with the approval of the contractor providing such information;"
+          hash "f35f98bd8bcded4ecedca6d9017c049ea1931a3229cb9c105e733267e65d0c6a"
+        }
+        provision "/us/usc/t50/s3330/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "to the congressional intelligence committees or the Subcommittees on Defense of the Committees on Appropriations of the House of Representatives and the Senate for such committees and such Subcommittees to perform oversight; or"
+          hash "7cee5bd4cf8e483c3888380f2496a3068844496ee467b851e838e8f92544c6f3"
+        }
+        provision "/us/usc/t50/s3330/c/3/C" subparagraph {
+          num "C" "(C)"
+          content "to law enforcement agencies to investigate a penetration reported under this section."
+          hash "de751c3640a1c9d589a8b00ef5e9f879e74f62599c3670803db7549306a77823"
+        }
+        hash "e44c35650f15f7bf41e4173dcb2377ec089b07f477dafcf48008e3e4ae05ee3f"
+      }
+      hash "193fb0d860f7d621fb5432f317bff10d751820ff4552703ebcaa0fbca723fdb7"
+    }
+    provision "/us/usc/t50/s3330/d" subsection {
+      num "d" "(d)"
+      heading "Issuance of procedures and establishment of criteria"
+      provision "/us/usc/t50/s3330/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Not later than 90 days after July 7, 2014, the Director of National Intelligence shall establish the procedures required under subsection (a) and the criteria required under subsection (b)."
+        hash "51e04dc1fce15e412d491f7fa6b5bab30885edba07110f0c328250e05a3238d4"
+      }
+      provision "/us/usc/t50/s3330/d/2" paragraph {
+        num "2" "(2)"
+        heading "Applicability date"
+        content "The requirements of this section shall apply on the date on which the Director of National Intelligence establishes the procedures required under this section."
+        hash "8f95cdd662dd0fcc853e84ae48909db8f7022a16aaa3c592c1fc27ca319bca8e"
+      }
+      hash "380d6b1f2848cd75e0a53d2225fc4fdcbd746532db26d7c5a73ffbf7ac64e9e9"
+    }
+    provision "/us/usc/t50/s3330/e" subsection {
+      num "e" "(e)"
+      heading "Coordination with the Secretary of Defense to prevent duplicate reporting"
+      content "Not later than 180 days after July 7, 2014, the Director of National Intelligence and the Secretary of Defense shall establish procedures to permit a contractor that is a cleared intelligence contractor and a cleared defense contractor under section 941 of the National Defense Authorization Act for Fiscal Year 2013 (" ["Public Law 112–239" -> "/us/pl/112/239"] "; " ["10 U.S.C. 2224" -> "/us/usc/t10/s2224"] " note) to submit a single report that satisfies the requirements of this section and such section 941 for an incident of penetration of network or information system."
+      hash "6193e01b74b493817f63f9fea04a0bd88f99eab8ba1b68b5aa1451934940f88a"
+    }
+    provision "/us/usc/t50/s3330/f" subsection {
+      num "f" "(f)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t50/s3330/f/1" paragraph {
+        num "1" "(1)"
+        heading "Cleared intelligence contractor"
+        content "The term “cleared intelligence contractor” means a private entity granted clearance by the Director of National Intelligence or the head of an element of the intelligence community to access, receive, or store classified information for the purpose of bidding for a contract or conducting activities in support of any program of an element of the intelligence community."
+        hash "76e04ae51b99683b78ebcbbba2059bd62a2202e9cc43de860fec478b1385e1c3"
+      }
+      provision "/us/usc/t50/s3330/f/2" paragraph {
+        num "2" "(2)"
+        heading "Covered network"
+        content "The term “covered network” means a network or information system of a cleared intelligence contractor that contains or processes information created by or for an element of the intelligence community with respect to which such contractor is required to apply enhanced protection."
+        hash "f5b5e970e2e5419fd951337a591d45199f4300143b4ddfabd1c10d4ec4eaaef4"
+      }
+      hash "b3fb0a6f1dd18b0006f134da3bf1512cc6934d5b7b05a6f7217fdd8940b4bbe9"
+    }
+    provision "/us/usc/t50/s3330/g" subsection {
+      num "g" "(g)"
+      heading "Savings clauses"
+      content "Nothing in this section shall be construed to alter or limit any otherwise authorized access by government personnel to networks or information systems owned or operated by a contractor that processes or stores government data."
+      hash "c37445f3975d66fa03a04fb0714071b610133d549d62e9e3b9ea0e59d03973a2"
+    }
+    hash "6f421d03ac69a346c8422e5a3ec04fcfcc06be97aa685edb5650d51461101a3e"
+  }
+  credit "(" ["Pub. L. 113–126, title III, § 325" -> "/us/pl/113/126/tIII/s325"] ", July 7, 2014, " ["128 Stat. 1402" -> "/us/stat/128/1402"] ".)"
+  note "/us/usc/t50/s3330/note/statutoryNotes/pl.113.126/definitions" enacted {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "For definitions of “intelligence community” and “congressional intelligence committees” as used in this section, see " ["section 2 of Pub. L. 113–126" -> "/us/pl/113/126/s2"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
+    hash "1f57df2d11b095385bb65665822568e0882619984110c125f2e73e86dddc3b23"
+  }
+  definition "/us/usc/t50/s3330/f/1" {
+    term "cleared intelligence contractor"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3330"
+    basis restated
+  }
+  definition "/us/usc/t50/s3330/f/2" {
+    term "covered network"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3330"
+    basis restated
+  }
+  layers {
+    operative "6f421d03ac69a346c8422e5a3ec04fcfcc06be97aa685edb5650d51461101a3e"
+    enacted "67b8f22a145555fd4b942370e4727da4c90c8fb568e688afc1ea4af701082e6a"
+    editorial "1b48c0fcbf7dbb1bc14fab1d0fffd7ad5bc0dd6d5cfa57350b4a17827416b256"
+  }
+}

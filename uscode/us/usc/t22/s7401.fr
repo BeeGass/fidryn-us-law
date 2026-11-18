@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t22/s7401" {
+  within "/us/usc/t22/ch81/schI"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s7401" section {
+    num "7401" "§ 7401."
+    heading "Restriction relating to United States accession to the International Criminal Court"
+    provision "/us/usc/t22/s7401/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition"
+      content "The United States shall not become a party to the International Criminal Court except pursuant to a treaty made under Article II, section 2, clause 2 of the Constitution of the United States on or after November 29, 1999."
+      hash "fb389abb52d6591ec85950b593a568f5a90ea737e5a2b4ca9bb221155b687d44"
+    }
+    provision "/us/usc/t22/s7401/b" subsection {
+      num "b" "(b)"
+      heading "Prohibition on use of funds"
+      content "None of the funds authorized to be appropriated by this or any other Act may be obligated for use by, or for support of, the International Criminal Court unless the United States has become a party to the Court pursuant to a treaty made under Article II, section 2, clause 2 of the Constitution of the United States on or after November 29, 1999."
+      hash "afc6c2ecde656d30e5fc26c75e24b634023aa31f8d5a915cad917d623ae3c704"
+    }
+    provision "/us/usc/t22/s7401/c" subsection {
+      num "c" "(c)"
+      heading "International Criminal Court defined"
+      content "In this section, the term “International Criminal Court” means the court established by the Rome Statute of the International Criminal Court, adopted by the United Nations Diplomatic Conference of Plenipotentiaries on the Establishment of an International Criminal Court on July 17, 1998."
+      hash "aa99b892d701d4d5a23e2b54ac1662beda2f5b4e594b7193a534d28b36fa5837"
+    }
+    hash "4cc05913226c5a08549537064b378e168e8825a7f710709ffccd30e641c0bfe1"
+  }
+  credit "(" ["Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title VII, § 705]" -> "/us/pl/106/113/dB/s1000/a/7/dA/tVII/s705"] ", Nov. 29, 1999, " ["113 Stat. 1536" -> "/us/stat/113/1536"] ", 1501A–460.)"
+  note "/us/usc/t22/s7401/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly set out as a note under " ["section 262–1 of this title" -> "/us/usc/t22/s262–1"] "."
+    hash "ffc5a8d34b63b393b8c42fdfa4c110d6455f7fcde5877f98bdb352ae20aeb31c"
+  }
+  note "/us/usc/t22/s7401/note/statutoryNotes/pl.107.206/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 107–206, title II, § 2001" -> "/us/pl/107/206/tII/s2001"] ", Aug. 2, 2002, " ["116 Stat. 899" -> "/us/stat/116/899"] ", provided that:"
+    quoted "/us/pl/107/206/tII/s2001" {
+      p "“This title [enacting subchapter II of this chapter] may be cited as the ‘American Servicemembers’ Protection Act of 2002’.”"
+    }
+    hash "ff66359267fc6ccca25747338fe1988e48f01121a127fb41ec4b66f4912dd18b"
+  }
+  definition "/us/usc/t22/s7401/c" {
+    term "International Criminal Court"
+    kind means
+    words "In this section"
+    region "/us/usc/t22/s7401"
+    basis restated
+  }
+  layers {
+    operative "4cc05913226c5a08549537064b378e168e8825a7f710709ffccd30e641c0bfe1"
+    enacted "fb72cd1753414f2e05cf071d97aa7cf862a5a75e4852fbc4cea8c6a0a82a1a83"
+    editorial "f3c85fad80f4bc20121130267d6bdeb2de007ca78369a133127ae23dff44d377"
+  }
+}

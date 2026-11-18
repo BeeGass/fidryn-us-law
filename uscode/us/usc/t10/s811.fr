@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t10/s811" {
+  within "/us/usc/t10/stA/ptII/ch47/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s811" section {
+    num "811" "§ 811."
+    heading "Art. 11. Reports and receiving of prisoners"
+    provision "/us/usc/t10/s811/a" subsection {
+      num "a" "(a)"
+      content "No provost marshal, commander of a guard, or master at arms may refuse to receive or keep any prisoner committed to his charge by a commissioned officer of the armed forces, when the committing officer furnishes a statement, signed by him, of the offense charged against the prisoner."
+      hash "972b189759f8c06a7077ec61ed10b8a0fd2c4a2d3a74b00430b8a2dc69d4f8cd"
+    }
+    provision "/us/usc/t10/s811/b" subsection {
+      num "b" "(b)"
+      content "Every commander of a guard or master at arms to whose charge a prisoner is committed shall, within twenty-four hours after that commitment or as soon as he is relieved from guard, report to the commanding officer the name of the prisoner, the offense charged against him, and the name of the person who ordered or authorized the commitment."
+      hash "fa38efebe5d3f09fba4c7ebe384adbb0e058f23f60c5c9aee2ae18da86907494"
+    }
+    hash "9bbc1828195f881303f130da14f8a877d1df796a477b340a3bd46f0da6209cf6"
+  }
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 40" -> "/us/stat/70A/40"] ".)"
+  note "/us/usc/t10/s811/note/ungrouped/nolaw/h.876b1a83fb2d0043" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td {
+          p "811(a)"
+          p "811(b)"
+        }
+        td {
+          p "50:565(a)."
+          p "50:565(b)."
+        }
+        td "May 5, 1950, ch. 169, § 1 (Art. 11), 64 Stat. 112."
+      }
+    }
+    p "In subsection (a), the word “may” is substituted for the word “shall”. The words “a commissioned” are substituted for the word “an” for clarity."
+    hash "876b1a83fb2d004305d5e3bed2aa1f76bdb37b8727b660f95355ed98b12de5e5"
+  }
+  layers {
+    operative "9bbc1828195f881303f130da14f8a877d1df796a477b340a3bd46f0da6209cf6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9d3977742b9017e95da590affb658167819c3746eafc19bc6171d9683ff9d1a1"
+  }
+}

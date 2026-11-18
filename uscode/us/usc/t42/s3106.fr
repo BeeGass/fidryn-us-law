@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t42/s3106" {
+  within "/us/usc/t42/ch37"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s3106" section {
+    num "3106" "§ 3106."
+    heading "Definitions"
+    chapeau "As used in this chapter—"
+    provision "/us/usc/t42/s3106/a" subsection {
+      num "a" "(a)"
+      content "The term “State” means the several States, the District of Columbia, the Commonwealth of Puerto Rico, and the territories and possessions of the United States."
+      hash "90986e225da380d2c24be4ed5d8ee574b8b7b3f7add434e188596d363feca3ee"
+    }
+    provision "/us/usc/t42/s3106/b" subsection {
+      num "b" "(b)"
+      content "The term “local public bodies and agencies” includes public corporate bodies or political subdivisions; public agencies or instrumentalities of one or more States, municipalities, or political subdivisions of one or more States (including public agencies and instrumentalities of one or more municipalities or other political subdivisions of one or more States); Indian tribes; and boards or commissions established under the laws of any State to finance specific capital improvement projects."
+      hash "e2f605bea31dcd31d36f3c1a1af43302b824cc29c8266341516fb3dc6bd381ce"
+    }
+    provision "/us/usc/t42/s3106/c" subsection {
+      num "c" "(c)"
+      content "The term “development cost” means the cost of constructing the facility and of acquiring the land on which it is located, including necessary site improvements to permit its use as a site for the facility."
+      hash "64c7bc14cb1b822bff6b835a0c1354e9367d1582c58509a439f4ba89d42eb410"
+    }
+    hash "d08d4cfbb3be48f0b6101c6e4b29191c216b8e4a80bd50943914b35cbf15e258"
+  }
+  credit "(" ["Pub. L. 89–117, title VII, § 706" -> "/us/pl/89/117/tVII/s706"] ", Aug. 10, 1965, " ["79 Stat. 492" -> "/us/stat/79/492"] ".)"
+  definition "/us/usc/t42/s3106/a" {
+    term "State"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t42/ch37"
+    basis restated
+  }
+  definition "/us/usc/t42/s3106/b" {
+    term "local public bodies and agencies"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t42/ch37"
+    basis restated
+  }
+  definition "/us/usc/t42/s3106/c" {
+    term "development cost"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t42/ch37"
+    basis restated
+  }
+  layers {
+    operative "d08d4cfbb3be48f0b6101c6e4b29191c216b8e4a80bd50943914b35cbf15e258"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a35d18555ac40b71cb40e878a8e023988e25a4ecc2c19d217b6e3c5039817084"
+  }
+}

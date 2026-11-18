@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t26/s4472" {
+  within "/us/usc/t26/stD/ch36/schB"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s4472" section {
+    num "4472" "§ 4472."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t26/s4472/1" paragraph {
+      num "1" "(1)"
+      heading "Covered voyage"
+      provision "/us/usc/t26/s4472/1/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        chapeau "The term “covered voyage” means a voyage of—"
+        provision "/us/usc/t26/s4472/1/A/i" clause {
+          num "i" "(i)"
+          content "a commercial passenger vessel which extends over 1 or more nights, or"
+          hash "40e9f1e3e11bc04ae56f9355419799b8eecd1652735f2cd8c87750b226407665"
+        }
+        provision "/us/usc/t26/s4472/1/A/ii" clause {
+          num "ii" "(ii)"
+          content "a commercial vessel transporting passengers engaged in gambling aboard the vessel beyond the territorial waters of the United States,"
+          hash "6fe4ce98ac71bea71b3c5b485cf98f13fc61f96ba2a1fa6331f907256debecd9"
+        }
+        continuation "during which passengers embark or disembark the vessel in the United States. Such term shall not include any voyage on any vessel owned or operated by the United States, a State, or any agency or subdivision thereof."
+        hash "415fb7a513cd11f8aec555469deccdaa349c7093f06ff6e4b41dd2f2ef70c8e8"
+      }
+      provision "/us/usc/t26/s4472/1/B" subparagraph {
+        num "B" "(B)"
+        heading "Exception for certain voyages on passenger vessels"
+        content "The term “covered voyage” shall not include a voyage of a passenger vessel of less than 12 hours between 2 ports in the United States."
+        hash "df4199b7b2a14732115996305c94ec77722dd94b3d83a5bfe9483d9f168ec4c1"
+      }
+      hash "1bc2e136d97227b4a7b61d5901aa50434beb94a48ac5b97f2988d32ed302b500"
+    }
+    provision "/us/usc/t26/s4472/2" paragraph {
+      num "2" "(2)"
+      heading "Passenger vessel"
+      content "The term “passenger vessel” means any vessel having berth or stateroom accommodations for more than 16 passengers."
+      hash "320f3f0e01d0e1900da88041573b1471f5b124af039797c723a565e354276922"
+    }
+    hash "bf1b019feabb0d12932f5c8b52a0f1bdcf5348ff5a92ba778287e24f96701511"
+  }
+  credit "(Added " ["Pub. L. 101–239, title VII, § 7504(a)" -> "/us/pl/101/239/tVII/s7504/a"] ", Dec. 19, 1989, " ["103 Stat. 2362" -> "/us/stat/103/2362"] ".)"
+  note "/us/usc/t26/s4472/note/editorialNotes/pl.89.44/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 4472 was contained in subchapter C of this chapter prior to repeal by " ["Pub. L. 89–44, title IV, § 404" -> "/us/pl/89/44/tIV/s404"] ", June 21, 1965, " ["79 Stat. 149" -> "/us/stat/79/149"] "."
+    hash "745c22166e2ae8214c65a4077426748389c7039217162dac6a7f24bcbdc78b3a"
+  }
+  definition "/us/usc/t26/s4472/1/A" {
+    term "covered voyage"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch36/schB"
+    basis restated
+  }
+  definition "/us/usc/t26/s4472/1/B" {
+    term "covered voyage"
+    kind does_not_include
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch36/schB"
+    basis restated
+  }
+  definition "/us/usc/t26/s4472/2" {
+    term "passenger vessel"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch36/schB"
+    basis restated
+  }
+  layers {
+    operative "bf1b019feabb0d12932f5c8b52a0f1bdcf5348ff5a92ba778287e24f96701511"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c62c5b4f2eb3f4cc19e2d5746900649034787e2deeb465977386d0316705fc0f"
+  }
+}

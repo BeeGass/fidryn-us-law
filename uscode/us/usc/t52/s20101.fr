@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t52/s20101" {
+  within "/us/usc/t52/stII/ch201"
+  source "usc52.xml"
+  positive_law false
+  provision "/us/usc/t52/s20101" section {
+    num "20101" "§ 20101."
+    heading "Congressional declaration of purpose"
+    content "It is the intention of Congress in enacting this chapter to promote the fundamental right to vote by improving access for handicapped and elderly individuals to registration facilities and polling places for Federal elections."
+    hash "ca87ad45fc96f67ac3336e7a93259fc5c0a45f1556b4dee999d94a9e1d64b25b"
+  }
+  credit "(" ["Pub. L. 98–435, § 2" -> "/us/pl/98/435/s2"] ", Sept. 28, 1984, " ["98 Stat. 1678" -> "/us/stat/98/1678"] ".)"
+  note "/us/usc/t52/s20101/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 1973ee of Title 42" -> "/us/usc/t42/s1973ee"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "3f6979749222e590c8b26189d01d0a0bafea37f32b02ff1d2736c0baf9601cf0"
+  }
+  note "/us/usc/t52/s20101/note/statutoryNotes/pl.98.435/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 98–435, § 9" -> "/us/pl/98/435/s9"] ", Sept. 28, 1984, " ["98 Stat. 1680" -> "/us/stat/98/1680"] ", provided that:"
+    quoted "/us/pl/98/435/s9" {
+      p "“This Act [enacting this chapter] shall apply with respect to elections taking place after December 31, 1985.”"
+    }
+    hash "4370dfc631b0b9c8cc467465e613039997bc8024150323edc72ac581a5f0abde"
+  }
+  layers {
+    operative "ca87ad45fc96f67ac3336e7a93259fc5c0a45f1556b4dee999d94a9e1d64b25b"
+    enacted "e7a80ac8869023b68f8db6087840660fed9a13611801850f87dd355de7505a12"
+    editorial "03c503a6ae3b5eb9f4b9a800e7249681f75dbbad10737089a29a68846cecdf82"
+  }
+}

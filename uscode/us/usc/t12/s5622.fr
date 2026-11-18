@@ -1,0 +1,107 @@
+edition 2
+module "/us/usc/t12/s5622" {
+  within "/us/usc/t12/ch53/schVII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5622" section {
+    num "5622" "§ 5622."
+    heading "Definitions"
+    chapeau "In this subchapter, the following definitions shall apply:"
+    provision "/us/usc/t12/s5622/1" paragraph {
+      num "1" "(1)"
+      heading "Account"
+      content "The term “account” means an agreement between an individual and an eligible entity under which the individual obtains from or through the entity 1 or more banking products and services, and includes a deposit account, a savings account (including a money market savings account), an account for a closed-end loan, and other products or services, as the Secretary deems appropriate."
+      hash "b66a3e1f9698c6de701f826e37ae46adbe26712397f246b8bf92c069dfc7c0e7"
+    }
+    provision "/us/usc/t12/s5622/2" paragraph {
+      num "2" "(2)"
+      heading "Community development financial institution"
+      content "The term “community development financial institution” has the same meaning as in " ["section 4702(5) of this title" -> "/us/usc/t12/s4702/5"] "."
+      hash "3f3a0e6d950f0a95ea4020055f5297c45312ece6a9aa950b77db361ac05dc9a0"
+    }
+    provision "/us/usc/t12/s5622/3" paragraph {
+      num "3" "(3)"
+      heading "Eligible entity"
+      chapeau "The term “eligible entity” means—"
+      provision "/us/usc/t12/s5622/3/A" subparagraph {
+        num "A" "(A)"
+        content "an organization described in " ["section 501(c)(3) of title 26" -> "/us/usc/t26/s501/c/3"] ", and exempt from tax under section 501(a) of such title;"
+        hash "2a09d371eadc744853c01a66a6150c6915252ddfe40c045c295b20350a8943ae"
+      }
+      provision "/us/usc/t12/s5622/3/B" subparagraph {
+        num "B" "(B)"
+        content "a federally insured depository institution;"
+        hash "6271453e18330bf88b31de19dde7396b0e292b3bccbba9fcd18d701658fc6583"
+      }
+      provision "/us/usc/t12/s5622/3/C" subparagraph {
+        num "C" "(C)"
+        content "a community development financial institution;"
+        hash "90d720ef8322d9d8788e9c928172bd558aaea962d57d77263d83ac40f7fa3b33"
+      }
+      provision "/us/usc/t12/s5622/3/D" subparagraph {
+        num "D" "(D)"
+        content "a State, local, or tribal government entity; or"
+        hash "0d33dd2737735ce808650dc2fd5a8a33a8c37a754192545cefae76a5cd2e6ae9"
+      }
+      provision "/us/usc/t12/s5622/3/E" subparagraph {
+        num "E" "(E)"
+        content "a partnership or other joint venture comprised of 1 or more of the entities described in subparagraphs (A) through (D), in accordance with regulations prescribed by the Secretary under this subchapter."
+        hash "40b211daefb8eebece8a09fc7e8f0fb4a6f1de77246294b67dc1bc42c9fbdf3d"
+      }
+      hash "332d7d1afed48d2be6cf08dafdf592ab4e669cdaea9a856f8ff1e74578ba8151"
+    }
+    provision "/us/usc/t12/s5622/4" paragraph {
+      num "4" "(4)"
+      heading "Federally insured depository institution"
+      content "The term “federally insured depository institution” means any insured depository institution (as that term is defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] ") and any insured credit union (as that term is defined in " ["section 1752 of this title" -> "/us/usc/t12/s1752"] ")."
+      hash "4f915f8d2ec9f7deee56a7109387e8093153eabae714553f38ad1c1e528d0a66"
+    }
+    hash "70d6c8452c1c6ee043adb8aca00fa163ddf7e8bbbcda206b8e4654743c104b93"
+  }
+  credit "(" ["Pub. L. 111–203, title XII, § 1203" -> "/us/pl/111/203/tXII/s1203"] ", July 21, 2010, " ["124 Stat. 2129" -> "/us/stat/124/2129"] ".)"
+  note "/us/usc/t12/s5622/note/editorialNotes/pl.111.203/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this title”, meaning title XII of " ["Pub. L. 111–203" -> "/us/pl/111/203"] ", July 21, 2010, " ["124 Stat. 2129" -> "/us/stat/124/2129"] ", known as the Improving Access to Mainstream Financial Institutions Act of 2010, which is classified principally to this subchapter. For complete classification of title XII to the Code, see Short Title note set out under " ["section 5301 of this title" -> "/us/usc/t12/s5301"] " and Tables."
+    hash "e1450653649b4ca87c916cd0e84b9183150616f3608752801ee0e0c7f88feb9a"
+  }
+  definition "/us/usc/t12/s5622/1" {
+    term "account"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t12/ch53/schVII"
+    basis restated
+    see_note "/us/usc/t12/s5622/note/editorialNotes/pl.111.203/references-in-text"
+  }
+  definition "/us/usc/t12/s5622/2" {
+    term "community development financial institution"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t12/ch53/schVII"
+    basis restated
+    borrowed_from "/us/usc/t12/s4702/5"
+    see_note "/us/usc/t12/s5622/note/editorialNotes/pl.111.203/references-in-text"
+  }
+  definition "/us/usc/t12/s5622/3" {
+    term "eligible entity"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t12/ch53/schVII"
+    basis restated
+    see_note "/us/usc/t12/s5622/note/editorialNotes/pl.111.203/references-in-text"
+  }
+  definition "/us/usc/t12/s5622/4" {
+    term "federally insured depository institution"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t12/ch53/schVII"
+    basis restated
+    see_note "/us/usc/t12/s5622/note/editorialNotes/pl.111.203/references-in-text"
+  }
+  layers {
+    operative "70d6c8452c1c6ee043adb8aca00fa163ddf7e8bbbcda206b8e4654743c104b93"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c9ff3615ae4f7eb26f3c03f2fafbfc58c35bd53de5737545f213c6f60d9147bc"
+  }
+}

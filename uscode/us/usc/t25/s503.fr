@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s503" {
+  within "/us/usc/t25/ch14/schVIII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s503" section {
+    num "503" "§ 503."
+    heading "Transferred"
+    status transferred
+    hash "190af03b295708faddb9ae1ea735768aedffca6734b39512c2f5529dbf287300"
+  }
+  note "/us/usc/t25/s503/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 503 was editorially reclassified as " ["section 5203 of this title" -> "/us/usc/t25/s5203"] "."
+    hash "f532c74251e024a6c642fc7eb2979f53bd4f505124669286556d002d044f4493"
+  }
+  layers {
+    operative "190af03b295708faddb9ae1ea735768aedffca6734b39512c2f5529dbf287300"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a7f970f2d9b060476f65d12a43a3f282bfcedced1a1b05ac6dfc08e9cf62330b"
+  }
+}

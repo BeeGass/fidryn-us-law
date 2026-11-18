@@ -1,0 +1,85 @@
+edition 2
+module "/us/usc/t12/s5009" {
+  within "/us/usc/t12/ch50"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5009" section {
+    num "5009" "§ 5009."
+    heading "Measure of damages"
+    provision "/us/usc/t12/s5009/a" subsection {
+      num "a" "(a)"
+      heading "Liability"
+      provision "/us/usc/t12/s5009/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Except as provided in " ["section 5005 of this title" -> "/us/usc/t12/s5005"] ", any person who, in connection with a substitute check, breaches any warranty under this chapter or fails to comply with any requirement imposed by, or regulation prescribed pursuant to, this chapter with respect to any other person shall be liable to such person in an amount equal to the sum of—"
+        provision "/us/usc/t12/s5009/a/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "the lesser of—"
+          provision "/us/usc/t12/s5009/a/1/A/i" clause {
+            num "i" "(i)"
+            content "the amount of the loss suffered by the other person as a result of the breach or failure; or"
+            hash "45598f1c26e0db015575ff8c3c8c7363159b9dedcea742c9a90e83caf2c9caac"
+          }
+          provision "/us/usc/t12/s5009/a/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the amount of the substitute check; and"
+            hash "6f6365298ba961e3ae2df0945db9f592e6db24874614a14bf1e33236d619d245"
+          }
+          hash "c96b695e3ae37897b787960f58b17abdd85d4969458da0eaea062564dd3c77c9"
+        }
+        provision "/us/usc/t12/s5009/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "interest and expenses (including costs and reasonable attorney’s fees and other expenses of representation) related to the substitute check."
+          hash "a661a1329704006df53879f5961f1c7008446ca1a7cb531b00fa4ebdd6675bdf"
+        }
+        hash "852ee7ccf9609046e5c372aa3e20c240ecfa9de2f52250adf279dfee51d615bb"
+      }
+      provision "/us/usc/t12/s5009/a/2" paragraph {
+        num "2" "(2)"
+        heading "Offset of recredits"
+        content "The amount of damages any person receives under paragraph (1), if any, shall be reduced by the amount, if any, that the claimant receives and retains as a recredit under section 5006 or 5007 of this title."
+        hash "f006c8967123c9478ece0e7af4de77297b8d4613de83c6090892c187eedeea16"
+      }
+      hash "fffbaf1d681808147e523f8a126d5134efd0ba9f74654ac489d7963b1c3d1059"
+    }
+    provision "/us/usc/t12/s5009/b" subsection {
+      num "b" "(b)"
+      heading "Comparative negligence"
+      provision "/us/usc/t12/s5009/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "If a person incurs damages that resulted in whole or in part from the negligence or failure of that person to act in good faith, then the amount of any liability due to that person under subsection (a) shall be reduced in proportion to the amount of negligence or bad faith attributable to that person."
+        hash "411a9298c3c399bb5c481b2382d8329056dcbeb43354b7458e7659ef27c80335"
+      }
+      provision "/us/usc/t12/s5009/b/2" paragraph {
+        num "2" "(2)"
+        heading "Rule of construction"
+        content "Nothing in this subsection reduces the rights of a consumer or any other person under the Uniform Commercial Code or other applicable provision of Federal or State law."
+        hash "9560ee480cf7b41ca93c8ddfa9a8b9a48d146575a4336deed9bcb83e9af2582f"
+      }
+      hash "aacc083f465034bac299b168f0859de859fed08caf04141f345b95b89a5408f0"
+    }
+    hash "ad45165869e2eec1236be86677096bcd6e2e2f467ad331772c5d30f603150d10"
+  }
+  credit "(" ["Pub. L. 108–100, § 10" -> "/us/pl/108/100/s10"] ", Oct. 28, 2003, " ["117 Stat. 1188" -> "/us/stat/117/1188"] ".)"
+  note "/us/usc/t12/s5009/note/editorialNotes/pl.108.100/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a)(1), was in the original “this Act”, meaning " ["Pub. L. 108–100" -> "/us/pl/108/100"] ", Oct. 28, 2003, " ["117 Stat. 1177" -> "/us/stat/117/1177"] ", which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5001 of this title" -> "/us/usc/t12/s5001"] " and Tables."
+    hash "f0132630868aaed29cd34f410b293d70543a3d9273359266f88fa7702994a9db"
+  }
+  note "/us/usc/t12/s5009/note/statutoryNotes/pl.108.100/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective at the end of the 12-month period beginning on Oct. 28, 2003, see " ["section 20 of Pub. L. 108–100" -> "/us/pl/108/100/s20"] ", set out as a note under " ["section 5001 of this title" -> "/us/usc/t12/s5001"] "."
+    hash "52bdce42008fa5f39e8b555ff3d052e80f5834aa39a0f70165f912797d7d5852"
+  }
+  layers {
+    operative "ad45165869e2eec1236be86677096bcd6e2e2f467ad331772c5d30f603150d10"
+    enacted "e5370ab77bf5c0976b542cd2066d39a3425d23682340f9c57c35fa1ca354b518"
+    editorial "d77bad30c581986ba39f75da6e44f8b56d5956ca53fb1dbc672d2f3a5438b365"
+  }
+}

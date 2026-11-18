@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s36" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s36" section {
+    num "36" "§ 36."
+    heading "Transferred"
+    status transferred
+    hash "d33460185f7ab2ec7f3e0f901b70dcb866c69dbbe51fc1ae53e37114bfc109d6"
+  }
+  note "/us/usc/t2/s36/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 36 was editorially reclassified as " ["section 6302 of this title" -> "/us/usc/t2/s6302"] "."
+    hash "710c945fcb6a1e1fd6089072b8e42ba9b66cf59d49c3089259ff49d9d398eb4d"
+  }
+  layers {
+    operative "d33460185f7ab2ec7f3e0f901b70dcb866c69dbbe51fc1ae53e37114bfc109d6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b909198756aaea24bda027662952388812a3e980efcdf933e6470d6c34eb6d5c"
+  }
+}

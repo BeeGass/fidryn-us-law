@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s431" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s431" section {
+    num "431" "§ 431."
+    heading "Transferred"
+    status transferred
+    hash "ca85b9cf8fc3026c7bd22154e34b6622fb5f3578df28ef357015350fdf40aa08"
+  }
+  note "/us/usc/t2/s431/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 431 was editorially reclassified as " ["section 30101 of Title 52" -> "/us/usc/t52/s30101"] ", Voting and Elections."
+    hash "d04f12dba4f7421e0188cbfd9351bb3af66506da9d0f7b1ba54bcadd65b0c5b9"
+  }
+  layers {
+    operative "ca85b9cf8fc3026c7bd22154e34b6622fb5f3578df28ef357015350fdf40aa08"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "146f021d48f5ddfeb6993f4d3df24e9db084b093baaf90beac740ff51cb9366c"
+  }
+}

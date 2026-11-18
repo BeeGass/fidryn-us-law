@@ -1,0 +1,97 @@
+edition 2
+module "/us/usc/t16/s7121" {
+  within "/us/usc/t16/ch90/schII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7121" section {
+    num "7121" "§ 7121."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t16/s7121/1" paragraph {
+      num "1" "(1)"
+      heading "Participating county"
+      content "The term “participating county” means an eligible county that elects under " ["section 7112(d) of this title" -> "/us/usc/t16/s7112/d"] " to expend a portion of the Federal funds received under " ["section 7112 of this title" -> "/us/usc/t16/s7112"] " in accordance with this subchapter."
+      hash "b08c9cdc8414a5e67e641a44aaecfa488a326131c558b8050ccd1146bce61d4f"
+    }
+    provision "/us/usc/t16/s7121/2" paragraph {
+      num "2" "(2)"
+      heading "Project funds"
+      content "The term “project funds” means all funds an eligible county elects under " ["section 7112(d) of this title" -> "/us/usc/t16/s7112/d"] " to reserve for expenditure in accordance with this subchapter."
+      hash "18b690796a9992074301f3705b987a0ea9af34834ef3d8dfd5ae578eaa4c6ac0"
+    }
+    provision "/us/usc/t16/s7121/3" paragraph {
+      num "3" "(3)"
+      heading "Resource advisory committee"
+      chapeau "The term “resource advisory committee” means—"
+      provision "/us/usc/t16/s7121/3/A" subparagraph {
+        num "A" "(A)"
+        content "an advisory committee established by the Secretary concerned under " ["section 7125 of this title" -> "/us/usc/t16/s7125"] "; or"
+        hash "c4c398ffbce2c498b0d8f65b848f1fe9ec3849c59ceb71b137de5eedfd5b7995"
+      }
+      provision "/us/usc/t16/s7121/3/B" subparagraph {
+        num "B" "(B)"
+        content "an advisory committee determined by the Secretary concerned to meet the requirements of " ["section 7125 of this title" -> "/us/usc/t16/s7125"] "."
+        hash "1aefa452e6ea8c68e506bb25a9b829720e6dc2df8fc194e5b72e0e34fdf7f03c"
+      }
+      hash "951b1b15e10da1be8024c7fc70152ef1aa394a6ba42d6378042176cc78c57076"
+    }
+    provision "/us/usc/t16/s7121/4" paragraph {
+      num "4" "(4)"
+      heading "Resource management plan"
+      chapeau "The term “resource management plan” means—"
+      provision "/us/usc/t16/s7121/4/A" subparagraph {
+        num "A" "(A)"
+        content "a land use plan prepared by the Bureau of Land Management for units of the Federal land described in " ["section 7102(7)(B) of this title" -> "/us/usc/t16/s7102/7/B"] " pursuant to " ["section 1712 of title 43" -> "/us/usc/t43/s1712"] "; or"
+        hash "ee2897448b02f005442cc051a07d568872bba6d447a5aee4f24f4beff54dfc76"
+      }
+      provision "/us/usc/t16/s7121/4/B" subparagraph {
+        num "B" "(B)"
+        content "a land and resource management plan prepared by the Forest Service for units of the National Forest System pursuant to " ["section 1604 of this title" -> "/us/usc/t16/s1604"] "."
+        hash "90b24ccd624fb6bd8cdd80bec09b1e692bbee8ac33e848feec6bd00d13d6e301"
+      }
+      hash "8777036d8d63365578b5016cecd49a80900ae15abe80eaefdf3780ed36ff8a5c"
+    }
+    hash "b4ffdc0279a1119c579645b6a7860691c3d114d7cd1042eda5b353f77036feb4"
+  }
+  credit "(" ["Pub. L. 106–393, title II, § 201" -> "/us/pl/106/393/tII/s201"] ", as added " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3900" -> "/us/stat/122/3900"] ".)"
+  note "/us/usc/t16/s7121/note/editorialNotes/pl.106.393/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 201 of Pub. L. 106–393" -> "/us/pl/106/393/s201"] " was set out in a note under " ["section 500 of this title" -> "/us/usc/t16/s500"] " prior to repeal by " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3893" -> "/us/stat/122/3893"] "."
+    hash "e1a27581629418b9fcf134d6decb04a9bbc5ef7d62ecf4497da9df053788d120"
+  }
+  definition "/us/usc/t16/s7121/1" {
+    term "participating county"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch90/schII"
+    basis restated
+  }
+  definition "/us/usc/t16/s7121/2" {
+    term "project funds"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch90/schII"
+    basis restated
+  }
+  definition "/us/usc/t16/s7121/3" {
+    term "resource advisory committee"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch90/schII"
+    basis restated
+  }
+  definition "/us/usc/t16/s7121/4" {
+    term "resource management plan"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch90/schII"
+    basis restated
+  }
+  layers {
+    operative "b4ffdc0279a1119c579645b6a7860691c3d114d7cd1042eda5b353f77036feb4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6a2e3e411ef4da206510aca40e26c7db553ec273dd949e9368b0e1a4020da7fa"
+  }
+}

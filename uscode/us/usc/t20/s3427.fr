@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t20/s3427" {
+  within "/us/usc/t20/ch48/schII"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s3427" section {
+    num "3427" "§ 3427."
+    heading "Coordinator for the outlying areas"
+    provision "/us/usc/t20/s3427/a" subsection {
+      num "a" "(a)"
+      heading "Establishment"
+      content "The Secretary shall designate an office of the Department to coordinate the activities of the Department as they relate to the outlying areas."
+      hash "0ef83056a28aba504afa05fb8141bbdc90cb288a9bf038866252d338f06449c8"
+    }
+    provision "/us/usc/t20/s3427/b" subsection {
+      num "b" "(b)"
+      heading "Appointment"
+      content "Not later than 90 days after January 8, 2002, the head of the office designated under subsection (a) shall appoint a coordinator for the outlying areas, who shall be a person with substantial experience in the operation of Federal programs in the outlying areas."
+      hash "a13f43df61c423af6503c247acd8a01f7160d856d4904cf78c2b5f3ae099ef1e"
+    }
+    provision "/us/usc/t20/s3427/c" subsection {
+      num "c" "(c)"
+      heading "Duties"
+      chapeau "The coordinator for the outlying areas shall—"
+      provision "/us/usc/t20/s3427/c/1" paragraph {
+        num "1" "(1)"
+        content "serve as the principal advisor to the Department on Federal matters affecting the outlying areas;"
+        hash "3e06d04dda553ac9ee9bddb545c5d3c1b24a8719aee4d3579895a30cdc281a72"
+      }
+      provision "/us/usc/t20/s3427/c/2" paragraph {
+        num "2" "(2)"
+        content "evaluate, on a periodic basis, the needs of education programs in the outlying areas;"
+        hash "95d921c1640827f5d6d1f6fae079783e4f4742f9e102378b2154642e51f6607a"
+      }
+      provision "/us/usc/t20/s3427/c/3" paragraph {
+        num "3" "(3)"
+        content "assist with the coordination of programs that serve the outlying areas; and"
+        hash "e631a48416f9d144a71f91cd6c12bb207b92d242732eced8e20226be17b0af50"
+      }
+      provision "/us/usc/t20/s3427/c/4" paragraph {
+        num "4" "(4)"
+        content "provide guidance to programs within the Department that serve the outlying areas."
+        hash "1951af70dcfcee452a9e95a8b7c1bb454bef7b1adc80d67b47c26bc186ecb571"
+      }
+      hash "dfd89072d48880665202e94d827ba678c7c34c161a9758db78bad7b543dcc03f"
+    }
+    provision "/us/usc/t20/s3427/d" subsection {
+      num "d" "(d)"
+      heading "Outlying areas defined"
+      content "As used in this section, the term “outlying areas” includes Guam, the Virgin Islands, American Samoa, and the Commonwealth of the Northern Marianas Islands, but does not include the freely associated states of the Republic of the Marshall Islands, the Federated States of Micronesia, and the Republic of Palau."
+      hash "712cf0efd32c704e5be295678e640a5f2c1f300c1aa31ff291cf6dcdbb844e4d"
+    }
+    hash "229f3d8d2545d5ff45c97d0c175358dcd9f51270c877cb9d24735290814e8d9a"
+  }
+  credit "(" ["Pub. L. 96–88, title II, § 220" -> "/us/pl/96/88/tII/s220"] ", as added " ["Pub. L. 107–110, title X, § 1072(a)" -> "/us/pl/107/110/tX/s1072/a"] ", Jan. 8, 2002, " ["115 Stat. 2088" -> "/us/stat/115/2088"] ".)"
+  note "/us/usc/t20/s3427/note/statutoryNotes/pl.107.110/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 8, 2002, except with respect to certain noncompetitive programs and competitive programs, see " ["section 5 of Pub. L. 107–110" -> "/us/pl/107/110/s5"] ", set out as a note under " ["section 6301 of this title" -> "/us/usc/t20/s6301"] "."
+    hash "ecb6ef02705bf094e52fc0dfa0e22a1796683d6e5e8cc2424254fda497fd8f19"
+  }
+  definition "/us/usc/t20/s3427/d" {
+    term "outlying areas"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t20/s3427"
+    basis restated
+  }
+  layers {
+    operative "229f3d8d2545d5ff45c97d0c175358dcd9f51270c877cb9d24735290814e8d9a"
+    enacted "4aa9103ad03341b7918b2481391cb33ac4eeff0800bcf7d4d824ea6e4e4f51f3"
+    editorial "a6c1d79b796b29a11e27a9ce6d4688aed86fa35f7ecca9cdc6047afa9d9e5add"
+  }
+}

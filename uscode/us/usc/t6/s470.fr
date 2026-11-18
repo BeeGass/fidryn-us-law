@@ -1,0 +1,95 @@
+edition 2
+module "/us/usc/t6/s470" {
+  within "/us/usc/t6/ch1/schVIII/ptH"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s470" section {
+    num "470" "§ 470."
+    heading "Disclosures regarding homeland security grants"
+    provision "/us/usc/t6/s470/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t6/s470/a/1" paragraph {
+        num "1" "(1)"
+        heading "Homeland security grant"
+        chapeau "The term “homeland security grant” means any grant made or administered by the Department, including—"
+        provision "/us/usc/t6/s470/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "the State Homeland Security Grant Program;"
+          hash "82f8491960549ced01cdc951d9b7854e08bde5cf4d7d27a0ffe4f1511d8b755a"
+        }
+        provision "/us/usc/t6/s470/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "the Urban Area Security Initiative Grant Program;"
+          hash "006e310de014c0b64fec5422d9a6fd9c113055debaceafe918978fd42994f845"
+        }
+        provision "/us/usc/t6/s470/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "the Law Enforcement Terrorism Prevention Program;"
+          hash "c64653d49f0ee971ec82a6ba951e7f5d539544ebe939b22ec6c3503486d5280e"
+        }
+        provision "/us/usc/t6/s470/a/1/D" subparagraph {
+          num "D" "(D)"
+          content "the Citizen Corps; and"
+          hash "84e6b08988f1d0181cfc0c67596b910453517ef3546b20a4bae048175885c490"
+        }
+        provision "/us/usc/t6/s470/a/1/E" subparagraph {
+          num "E" "(E)"
+          content "the Metropolitan Medical Response System."
+          hash "ae95630a493482e2ab64f3b28daa91f60c0a29a9048363312f9d8ed530909bd9"
+        }
+        hash "ad1b1baa636f35c5c2899f9711c8080fee6ddd3477cb5f7e90bf7974222747e1"
+      }
+      provision "/us/usc/t6/s470/a/2" paragraph {
+        num "2" "(2)"
+        heading "Local government"
+        content "The term “local government” has the meaning given the term in " ["section 101 of this title" -> "/us/usc/t6/s101"] "."
+        hash "43c4dc7fd10e8ae512a2564f00777c347c113978e34c7df33c4510581b4f204a"
+      }
+      hash "9ca64ee810af8e4966c5ff9eb609246a88dd6da870de48978629ce676f4d8665"
+    }
+    provision "/us/usc/t6/s470/b" subsection {
+      num "b" "(b)"
+      heading "Required disclosures"
+      content "Each State or local government that receives a homeland security grant shall, not later than 12 months after the later of October 13, 2006, and the date of receipt of such grant, and every 12 months thereafter until all funds provided under such grant are expended, submit a report to the Secretary that contains a list of all expenditures made by such State or local government using funds from such grant."
+      hash "d06e67900c4bc5a5fa6d13668e57652356516b687fc779c4f0e9c60dd9501320"
+    }
+    hash "90bf7f345f8de4e7597270e828ef6216fb05f4cfd8a9be5a88d131e982ae0384"
+  }
+  credit "(" ["Pub. L. 109–347, title VII, § 702" -> "/us/pl/109/347/tVII/s702"] ", Oct. 13, 2006, " ["120 Stat. 1943" -> "/us/stat/120/1943"] ".)"
+  note "/us/usc/t6/s470/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Security and Accountability For Every Port Act of 2006, also known as the SAFE Port Act, and not as part of the Homeland Security Act of 2002 which comprises this chapter."
+    hash "1044b28e1b707332a6e5aa9ed6c50bd6c8f6cd1ce45f2aa53a69eebb5fd424d2"
+  }
+  note "/us/usc/t6/s470/note/statutoryNotes/nolaw/definitions" enacted {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "For definitions of “Department” and “Secretary” as used in this section, see " ["section 901 of this title" -> "/us/usc/t6/s901"] "."
+    hash "9c418c5359c3c1f34b71c40e90282d7cc22a36669717ed168250257a813b986e"
+  }
+  definition "/us/usc/t6/s470/a/1" {
+    term "homeland security grant"
+    kind means
+    words "In this section"
+    region "/us/usc/t6/s470"
+    basis restated
+  }
+  definition "/us/usc/t6/s470/a/2" {
+    term "local government"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t6/s470"
+    basis restated
+    borrowed_from "/us/usc/t6/s101"
+  }
+  layers {
+    operative "90bf7f345f8de4e7597270e828ef6216fb05f4cfd8a9be5a88d131e982ae0384"
+    enacted "21805f636090a1875f252ac1788ce5397d6d504bd9ec40678388bf077a361d21"
+    editorial "ace932986a4751dc7efc02fc3c2954d5048fe1631fb9103286d60943ff427f9c"
+  }
+}

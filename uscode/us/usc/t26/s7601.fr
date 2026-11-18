@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t26/s7601" {
+  within "/us/usc/t26/stF/ch78/schA"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s7601" section {
+    num "7601" "§ 7601."
+    heading "Canvass of districts for taxable persons and objects"
+    provision "/us/usc/t26/s7601/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "The Secretary shall, to the extent he deems it practicable, cause officers or employees of the Treasury Department to proceed, from time to time, through each internal revenue district and inquire after and concerning all persons therein who may be liable to pay any internal revenue tax, and all persons owning or having the care and management of any objects with respect to which any tax is imposed."
+      hash "98f42e849bf41556cf470a43d2f42c38ce64c83849ea316d30b433d47549cd01"
+    }
+    provision "/us/usc/t26/s7601/b" subsection {
+      num "b" "(b)"
+      heading "Penalties"
+      content "For penalties applicable to forcible obstruction or hindrance of Treasury officers or employees in the performance of their duties, see section 7212."
+      hash "2e4e15a7a2d1c105aab54efbfef09db6ff7a46cad343fbe40aeb407829b274ac"
+    }
+    hash "658424dca9d739b590872fe2460c4b89316df85b174c965ff5ba6e5543050114"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 901" -> "/us/stat/68A/901"] "; " ["Pub. L. 94–455, title XIX, § 1906(b)(13)(A)" -> "/us/pl/94/455/tXIX/s1906/b/13/A"] ", Oct. 4, 1976, " ["90 Stat. 1834" -> "/us/stat/90/1834"] ".)"
+  note "/us/usc/t26/s7601/note/editorialNotes/pl.94.455/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—" ["Pub. L. 94–455" -> "/us/pl/94/455"] " struck out “or his delegate” after “Secretary”."
+    hash "c2137c5ac7fa420b1bd56701a2484559c93ab8fff1121d5f308f80b671173a77"
+  }
+  layers {
+    operative "658424dca9d739b590872fe2460c4b89316df85b174c965ff5ba6e5543050114"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a6f78580030c3361dfc822ba552fbd305e7674b8a89b26197165e8dda41e00fa"
+  }
+}

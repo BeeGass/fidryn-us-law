@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t12/s216" {
+  within "/us/usc/t12/ch2/schXVII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s216" section {
+    num "216" "§ 216."
+    heading "Purpose"
+    chapeau "The purpose of this subchapter is to dispose of unclaimed property in the possession, custody, or control of the Comptroller of the Currency by—"
+    provision "/us/usc/t12/s216/1" paragraph {
+      num "1" "(1)"
+      content "providing final notice of the availability of unclaimed property from closed national banks;"
+      hash "74166e228bb265c196959082fbd9e5452c6874001baf30c0d1381cf363a19a27"
+    }
+    provision "/us/usc/t12/s216/2" paragraph {
+      num "2" "(2)"
+      content "barring rights of claimants to obtain such property from the Comptroller after a reasonable period of time following such notice; and"
+      hash "50791ae95cf002e3078ebd8f7365a950c7a7edd787f0818a3bf78c2a81efa343"
+    }
+    provision "/us/usc/t12/s216/3" paragraph {
+      num "3" "(3)"
+      content "authorizing the Comptroller to dispose of such property for which no claims have been filed and validated under this subchapter."
+      hash "50e413dff6ec3e7aa26ffee0da8448683a8614a63f26be9508cfda40c8886227"
+    }
+    hash "36e485764f3d6c49c6d53abc45975a3855d750db67c584a06be0ec93e9ed61c2"
+  }
+  credit "(" ["Pub. L. 96–221, title VII, § 731" -> "/us/pl/96/221/tVII/s731"] ", as added " ["Pub. L. 97–320, title IV, § 408" -> "/us/pl/97/320/tIV/s408"] ", Oct. 15, 1982, " ["96 Stat. 1513" -> "/us/stat/96/1513"] "; amended " ["Pub. L. 109–351, title VII, § 725(c)(1)" -> "/us/pl/109/351/tVII/s725/c/1"] ", Oct. 13, 2006, " ["120 Stat. 2001" -> "/us/stat/120/2001"] "; " ["Pub. L. 109–356, title I, § 123(c)(1)" -> "/us/pl/109/356/tI/s123/c/1"] ", Oct. 16, 2006, " ["120 Stat. 2029" -> "/us/stat/120/2029"] ".)"
+  note "/us/usc/t12/s216/note/editorialNotes/pl.109.351/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Par. (1). " ["Pub. L. 109–351" -> "/us/pl/109/351"] " and 109–356 amended par. (1) identically, striking out “and closed banks in the District of Columbia” before semicolon at end."
+    hash "8ccf37980c0c977ec66546f3cddec17042181bb7c4b0b599482736b08872c60b"
+  }
+  layers {
+    operative "36e485764f3d6c49c6d53abc45975a3855d750db67c584a06be0ec93e9ed61c2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "15271662e399a86ae917fd5cd898c867b04de9cfebe51ce6d0cf03f02f3246e9"
+  }
+}

@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t5/ptII/ch13" {
+  within "/us/usc/t5/ptII"
+  source "usc05.xml"
+  positive_law true
+  container "/us/usc/t5/ptII/ch13" chapter {
+    num "13" "CHAPTER 13—"
+    heading "SPECIAL AUTHORITY"
+    member "/us/usc/t5/s1301"
+    member "/us/usc/t5/s1302"
+    member "/us/usc/t5/s1303"
+    member "/us/usc/t5/s1304"
+    member "/us/usc/t5/s1305"
+    member "/us/usc/t5/s1306"
+    member "/us/usc/t5/s1307"
+    member "/us/usc/t5/s1308"
+    hash "40d69096de7f40f4d8ea363c2547184d0615bee18da2d811c04ab169385f79c8"
+  }
+  note "/us/usc/t5/ptII/ch13/note/editorialNotes/pl.105.362/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—" ["Pub. L. 105–362, title XIII, § 1302(b)(2)(A)" -> "/us/pl/105/362/tXIII/s1302/b/2/A"] ", Nov. 10, 1998, " ["112 Stat. 3293" -> "/us/stat/112/3293"] ", struck out item 1308 “Annual reports”."
+    p "1978—" ["Pub. L. 95–251, § 2(c)(1)" -> "/us/pl/95/251/s2/c/1"] ", Mar. 27, 1978, " ["92 Stat. 183" -> "/us/stat/92/183"] ", substituted “Administrative law judges” for “Hearing examiners” in item 1305."
+    hash "4f975625adad53244e8a994254b670b270b040872af58f6b756c0e9b0bc36d18"
+  }
+  layers {
+    operative "40d69096de7f40f4d8ea363c2547184d0615bee18da2d811c04ab169385f79c8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "75e2f5ee82fa476c378059d2764fd903cac887d36913126c9384e64d0039bf10"
+  }
+}

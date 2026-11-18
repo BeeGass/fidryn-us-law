@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t22/s9221a" {
+  within "/us/usc/t22/ch99/schII"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s9221a" section {
+    num "9221a" "§ 9221a."
+    heading "Prohibition on indirect correspondent accounts"
+    provision "/us/usc/t22/s9221a/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Except as provided in subsection (b), if a United States financial institution has or obtains knowledge that a correspondent account established, maintained, administered, or managed by that institution for a foreign financial institution is being used by the foreign financial institution to provide significant financial services indirectly to any person, foreign government, or financial institution designated under " ["section 9214 of this title" -> "/us/usc/t22/s9214"] ", the United States financial institution shall ensure that such correspondent account is no longer used to provide such services."
+      hash "82d86681d72f4454e9af8d1e60a17b2c86aedbe1e55ab3a4afd3072cf0fab178"
+    }
+    provision "/us/usc/t22/s9221a/b" subsection {
+      num "b" "(b)"
+      heading "Exception"
+      chapeau "A United States financial institution is authorized to process transfers of funds to or from North Korea, or for the direct or indirect benefit of any person, foreign government, or financial institution that is designated under " ["section 9214 of this title" -> "/us/usc/t22/s9214"] ", only if the transfer—"
+      provision "/us/usc/t22/s9221a/b/1" paragraph {
+        num "1" "(1)"
+        content "arises from, and is ordinarily incident and necessary to give effect to, an underlying transaction that has been authorized by a specific or general license issued by the Secretary of the Treasury; and"
+        hash "5bb743127976041de21f3ba66a1a7ab798b5b0082c71f4a2cc9ddeb34275caa9"
+      }
+      provision "/us/usc/t22/s9221a/b/2" paragraph {
+        num "2" "(2)"
+        content "does not involve debiting or crediting a North Korean account."
+        hash "632ff82fcfc5aa5751c214e1aa53c6989019782fa1026d89d13d56bdb9a58c71"
+      }
+      hash "aa79cc3d065d5ab085718bac9467bd8474948663e1d63ab18f3893c5f1327207"
+    }
+    provision "/us/usc/t22/s9221a/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t22/s9221a/c/1" paragraph {
+        num "1" "(1)"
+        heading "Correspondent account"
+        content "The term “correspondent account” has the meaning given that term in " ["section 5318A of title 31" -> "/us/usc/t31/s5318A"] "."
+        hash "e538b215abe4898ad73fa2bfd53c661e5e8aab2c39bdbfff15af5f7073bde37d"
+      }
+      provision "/us/usc/t22/s9221a/c/2" paragraph {
+        num "2" "(2)"
+        heading "United States financial institution"
+        content "The term “United States financial institution” means" mark "1" 1 " has the meaning given that term in section 510.310 of title 31, Code of Federal Regulations, as in effect on August 2, 2017."
+        hash "4c94f7ad8675ee44b6df03d0cdaeaf0e9bce7dea5805ccb6cb4ba054b0c3fdc0"
+      }
+      provision "/us/usc/t22/s9221a/c/3" paragraph {
+        num "3" "(3)"
+        heading "Foreign financial institution"
+        content "The term “foreign financial institution” has the meaning given that term in section 1010.605 of title 31, Code of Federal Regulations, as in effect on August 2, 2017."
+        hash "c50bf4c430e2be81f15841c0190441a2bc75725c44fd10c8234bbea878177cea"
+      }
+      hash "5733413e0f9d603d1c2e91680dabb17b9c0e3bb847b65f09fa156b875f520698"
+    }
+    hash "b638e26bb4dd6f32576d181ef34565bcd7bd8451699b1f159f9cb3506c50118b"
+  }
+  credit "(" ["Pub. L. 114–122, title II, § 201A" -> "/us/pl/114/122/tII/s201A"] ", as added " ["Pub. L. 115–44, title III, § 312(a)" -> "/us/pl/115/44/tIII/s312/a"] ", Aug. 2, 2017, " ["131 Stat. 945" -> "/us/stat/131/945"] ".)"
+  footnote 1 "1" {
+    p "So in original."
+  }
+  definition "/us/usc/t22/s9221a/c/1" {
+    term "correspondent account"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t22/s9221a"
+    basis restated
+    borrowed_from "/us/usc/t31/s5318A"
+  }
+  definition "/us/usc/t22/s9221a/c/2" {
+    term "United States financial institution"
+    kind means
+    words "In this section"
+    region "/us/usc/t22/s9221a"
+    basis restated
+  }
+  layers {
+    operative "b638e26bb4dd6f32576d181ef34565bcd7bd8451699b1f159f9cb3506c50118b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a56a184a9f4ef8f3b0d8e5f0eebd20f63c60c284a3d0f564d99e36db621d7171"
+  }
+}

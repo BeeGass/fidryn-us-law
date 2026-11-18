@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s434" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s434" section {
+    num "434" "§ 434."
+    heading "Transferred"
+    status transferred
+    hash "333a4ddc3ac3fe2136042e30f0b2339ef21d50857eafe213ef790f5f89c7841b"
+  }
+  note "/us/usc/t2/s434/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 434 was editorially reclassified as " ["section 30104 of Title 52" -> "/us/usc/t52/s30104"] ", Voting and Elections."
+    hash "c08ed06072d69ffc99668ed0c106622b00888da7bf757954c514eb4e3562da9a"
+  }
+  layers {
+    operative "333a4ddc3ac3fe2136042e30f0b2339ef21d50857eafe213ef790f5f89c7841b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4f8904647fa72fe05d169b71221bd3b583f7c6d609c9bffb1b8afd8b98d26918"
+  }
+}

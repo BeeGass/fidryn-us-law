@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t10/s2275b" {
+  within "/us/usc/t10/stA/ptIV/ch135"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2275b" section {
+    num "2275b" "§ 2275b."
+    heading "Requirements for appropriate classification guidance"
+    provision "/us/usc/t10/s2275b/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "Before a space major defense acquisition program achieves Milestone B approval, or equivalent, the milestone decision authority shall determine whether the classification guidance for the program remains appropriate and—"
+      provision "/us/usc/t10/s2275b/a/1" paragraph {
+        num "1" "(1)"
+        content "if such guidance is determined to be appropriate, submit to the congressional defense committees a certification of such determination; or"
+        hash "369fdf0b02febd1113e79d0d5c2728f5346798615c75a45309569d59109b0ea1"
+      }
+      provision "/us/usc/t10/s2275b/a/2" paragraph {
+        num "2" "(2)"
+        content "if such guidance is determined to be inappropriate, initiate an update to such guidance."
+        hash "791abb3db93d0596c20d65f3004cc478d5810d9be12c631d6aa0e0f6cec162eb"
+      }
+      hash "9d43eb7e443a5c68ff3dbc70a017be8f47cd94c42f410de601d527631a0af730"
+    }
+    provision "/us/usc/t10/s2275b/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2275b/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “Milestone B approval” has the meaning given such term in " ["section 4172(e)(7) of this title" -> "/us/usc/t10/s4172/e/7"] "."
+        hash "1243b132690a1b58f803adddc927d81620531be921fc79bfe2230ef490e33dfc"
+      }
+      provision "/us/usc/t10/s2275b/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “major defense acquisition program” has the meaning given such term in " ["section 4201 of this title" -> "/us/usc/t10/s4201"] "."
+        hash "47163f607316ded4b4315e9f32b0c0078ad84f38836af98b6b10f6dcd8f27d76"
+      }
+      provision "/us/usc/t10/s2275b/b/3" paragraph {
+        num "3" "(3)"
+        content "The term “space major defense acquisition program” means a major defense acquisition program for the acquisition of a satellite, ground system, or command and control system."
+        hash "7edc1488331a2540682268ddb3ef3e866713e22275b83bf81c4cc12445c0bc77"
+      }
+      hash "c4236b56bf5f6385ac17b7e8f1c5409c316bbea4655ecd0036a1999a3af50c95"
+    }
+    hash "a006e75eafdead09252a417d043efffcdc10106fce48a9d1bb5592345d938cf6"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title XVI, § 1602" -> "/us/pl/118/31/dA/tXVI/s1602"] ", Dec. 22, 2023, " ["137 Stat. 584" -> "/us/stat/137/584"] "; amended " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(27)" -> "/us/pl/118/159/dA/tXVII/s1701/a/27"] ", Dec. 23, 2024, " ["138 Stat. 2204" -> "/us/stat/138/2204"] ".)"
+  note "/us/usc/t10/s2275b/note/editorialNotes/pl.118.159/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—" ["Pub. L. 118–159" -> "/us/pl/118/159"] " struck out period at end of section catchline."
+    hash "a70ca9446203afd03cb3ca9e9a551e0bfd44375abc02427a6dc7e42f586bcf07"
+  }
+  definition "/us/usc/t10/s2275b/b/1" {
+    term "Milestone B approval"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s2275b"
+    basis enacted
+    borrowed_from "/us/usc/t10/s4172/e/7"
+  }
+  definition "/us/usc/t10/s2275b/b/2" {
+    term "major defense acquisition program"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s2275b"
+    basis enacted
+    borrowed_from "/us/usc/t10/s4201"
+  }
+  definition "/us/usc/t10/s2275b/b/3" {
+    term "space major defense acquisition program"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2275b"
+    basis enacted
+  }
+  layers {
+    operative "a006e75eafdead09252a417d043efffcdc10106fce48a9d1bb5592345d938cf6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e6c465cd0deadf67cead50f260f4eb0882b02d6d1e5f37d9cfecf3106f68ada1"
+  }
+}

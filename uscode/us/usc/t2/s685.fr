@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t2/s685" {
+  within "/us/usc/t2/ch17B/schII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s685" section {
+    num "685" "§ 685."
+    heading "Transmission of messages; publication"
+    provision "/us/usc/t2/s685/a" subsection {
+      num "a" "(a)"
+      heading "Delivery to House and Senate"
+      content "Each special message transmitted under section 683 or 684 of this title shall be transmitted to the House of Representatives and the Senate on the same day, and shall be delivered to the Clerk of the House of Representatives if the House is not in session, and to the Secretary of the Senate if the Senate is not in session. Each special message so transmitted shall be referred to the appropriate committee of the House of Representatives and the Senate. Each such message shall be printed as a document of each House."
+      hash "227a95784db1906e23463a647177e42341e53b2c75d7ca5a8ff3856ad77fa958"
+    }
+    provision "/us/usc/t2/s685/b" subsection {
+      num "b" "(b)"
+      heading "Delivery to Comptroller General"
+      chapeau "A copy of each special message transmitted under section 683 or 684 of this title, shall be transmitted to the Comptroller General on the same day it is transmitted to the House of Representatives and the Senate. In order to assist the Congress in the exercise of its functions under section 683 or 684 of this title, the Comptroller General shall review each such message and inform the House of Representatives and the Senate as promptly as practicable with respect to—"
+      provision "/us/usc/t2/s685/b/1" paragraph {
+        num "1" "(1)"
+        content "in the case of a special message transmitted under " ["section 683 of this title" -> "/us/usc/t2/s683"] ", the facts surrounding the proposed rescission or the reservation of budget authority (including the probable effects thereof); and"
+        hash "77a315377a55462f8cee4ada1054bb9ac01b7914b39fe88d7b7b4c344c650f08"
+      }
+      provision "/us/usc/t2/s685/b/2" paragraph {
+        num "2" "(2)"
+        content "in the case of a special message transmitted under " ["section 684 of this title" -> "/us/usc/t2/s684"] ", (A) the facts surrounding each proposed deferral of budget authority (including the probable effects thereof) and (B) whether or not (or to what extent), in his judgment, such proposed deferral is in accordance with existing statutory authority."
+        hash "6a33f2d9d781cf8756f9be69ce75481d0f695b8b846b8ca519cc100687a760cb"
+      }
+      hash "1350186f16c008b426aaddb11a19cd66227117a0b5e31c0586e7b7033aced139"
+    }
+    provision "/us/usc/t2/s685/c" subsection {
+      num "c" "(c)"
+      heading "Transmission of supplementary messages"
+      content "If any information contained in a special message transmitted under section 683 or 684 of this title is subsequently revised, the President shall transmit to both Houses of Congress and the Comptroller General a supplementary message stating and explaining such revision. Any such supplementary message shall be delivered, referred, and printed as provided in subsection (a). The Comptroller General shall promptly notify the House of Representatives and the Senate of any changes in the information submitted by him under subsection (b) which may be necessitated by such revision."
+      hash "c732322ddb7e8c0cd1942d3af8a8c39e2791f85f4f7a4b65127ab1cee93d3918"
+    }
+    provision "/us/usc/t2/s685/d" subsection {
+      num "d" "(d)"
+      heading "Printing in Federal Register"
+      content "Any special message transmitted under section 683 or 684 of this title, and any supplementary message transmitted under subsection (c), shall be printed in the first issue of the Federal Register published after such transmittal."
+      hash "f65944edc73de00c89ad2d54c28b67f6b9877ab611be472103adf51b68938159"
+    }
+    provision "/us/usc/t2/s685/e" subsection {
+      num "e" "(e)"
+      heading "Cumulative reports of proposed rescissions, reservations, and deferrals of budget authority"
+      provision "/us/usc/t2/s685/e/1" paragraph {
+        num "1" "(1)"
+        chapeau "The President shall submit a report to the House of Representatives and the Senate, not later than the 10th day of each month during a fiscal year, listing all budget authority for that fiscal year with respect to which, as of the first day of such month—"
+        provision "/us/usc/t2/s685/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "he has transmitted a special message under " ["section 683 of this title" -> "/us/usc/t2/s683"] " with respect to a proposed rescission or a reservation; and"
+          hash "3e335db09889dd37db86e208459f8e257e6bf57febf4b66dd5b944b2cd6907ac"
+        }
+        provision "/us/usc/t2/s685/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "he has transmitted a special message under " ["section 684 of this title" -> "/us/usc/t2/s684"] " proposing a deferral."
+          hash "b9feb5c93d22e67149b8b0f84a915d707fd7d8a1e2296e0fec703ce9ad6eb303"
+        }
+        continuation "Such report shall also contain, with respect to each such proposed rescission or deferral, or each such reservation, the information required to be submitted in the special message with respect thereto under section 683 or 684 of this title."
+        hash "1fa3a4b559003d067721a1761ffa363e7cce6d0bc97f4b2ce9e59057b392781b"
+      }
+      provision "/us/usc/t2/s685/e/2" paragraph {
+        num "2" "(2)"
+        content "Each report submitted under paragraph (1) shall be printed in the first issue of the Federal Register published after its submission."
+        hash "c3657a75ac35d81dce520d3d304f674e28a1a292f0d534766c21e7ce099c4b31"
+      }
+      hash "9cd3f0d6b1eb6202b38b0f38724ee71f9e125fb19abcc7f8a4d18fd5ae88c749"
+    }
+    hash "566279f7d322588caf733f06e552c1e7ac5981706bc5e52f3940272d0493fb97"
+  }
+  credit "(" ["Pub. L. 93–344, title X, § 1014" -> "/us/pl/93/344/tX/s1014"] ", July 12, 1974, " ["88 Stat. 335" -> "/us/stat/88/335"] ".)"
+  note "/us/usc/t2/s685/note/editorialNotes/pl.97.258/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 1404 of Title 31" -> "/us/usc/t31/s1404"] " prior to the general revision and enactment of Title 31, Money and Finance, by " ["Pub. L. 97–258, § 1" -> "/us/pl/97/258/s1"] ", Sept. 13, 1982, " ["96 Stat. 877" -> "/us/stat/96/877"] "."
+    hash "b1674a1d48d79c38cb118be49472ba55e0cb7c71a2ab383a1360b3358b7f4490"
+  }
+  note "/us/usc/t2/s685/note/execDoc/pl.93.344/ex-ord-no-11845-delegation-of-certain-reporting-functions-to" enacted {
+    group execDoc
+    topic "executiveOrder"
+    heading "Ex. Ord. No. 11845. Delegation of Certain Reporting Functions to Director of Office of Management and Budget"
+    p "Ex. Ord. No. 11845, Mar. 24, 1975, 40 F.R. 13299, as amended by Ex. Ord. No. 12608, Sept. 9, 1987, 52 F.R. 34617, provided:"
+    p "By virtue of the authority vested in me by the Impoundment Control Act of 1974 (" ["Public Law 93–344" -> "/us/pl/93/344"] "; " ["88 Stat. 332" -> "/us/stat/88/332"] ", (" ["2 U.S.C. 681" -> "/us/usc/t2/s681"] " et seq.), hereinafter referred to as the Act) [subchapters I and II of this chapter], and " ["section 301 of title 3" -> "/us/usc/t3/s301"] " of the United States Code, the Director of the Office of Management and Budget is hereby designated and empowered to exercise, as of October 1, 1974 without ratification or other action of the President (1) the functions required by sections 1014(b) and 1014(d) of the Act [subsecs. (b) and (d) of this section] of transmitting to the Comptroller General of the United States and to the Office of the Federal Register copies of special messages transmitted pursuant to section 1012 or 1013 (" ["2 U.S.C. 683" -> "/us/usc/t2/s683"] " and 684) of the Act; and (2) the function conferred upon the President by section 1014(e) of the Act (" ["2 U.S.C. 685(e)" -> "/us/usc/t2/s685/e"] ") of submitting to the Congress cumulative reports of proposed rescissions, reservations, and deferrals of budget authority."
+    hash "6cefe94c8827a3818ef45b652ca573cad7b582249fbc0d040ef8b24f3c644fd9"
+  }
+  layers {
+    operative "566279f7d322588caf733f06e552c1e7ac5981706bc5e52f3940272d0493fb97"
+    enacted "c2d9e4fdcaf1ff7df9d915424a1461685623ab53713eef43c3e63cfe031912fc"
+    editorial "82423a77b3d322e6c65375a510ffdbe5bd7f53b8f434717c346e02aacd223dce"
+  }
+}

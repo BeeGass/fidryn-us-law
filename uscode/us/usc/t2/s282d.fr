@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/s282d" {
+  within "/us/usc/t2/ch9/schII/ptII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s282d" section {
+    num "282d" "§ 282d."
+    heading "Official mail matter"
+    content "The Legislative Counsel may send the official mail matter of the Office as franked mail under " ["section 3210 of title 39" -> "/us/usc/t39/s3210"] "."
+    hash "4e72d7a7c2697962ec7f4ff1d64f19681a0dfd3c8c522efc2bae956de49494b1"
+  }
+  credit "(" ["Pub. L. 91–510, title V, § 525" -> "/us/pl/91/510/tV/s525"] ", Oct. 26, 1970, " ["84 Stat. 1203" -> "/us/stat/84/1203"] "; " ["Pub. L. 92–51, § 101" -> "/us/pl/92/51/s101"] ", July 9, 1971, " ["85 Stat. 132" -> "/us/stat/85/132"] ".)"
+  note "/us/usc/t2/s282d/note/editorialNotes/pl.92.51/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1971—" ["Pub. L. 92–51" -> "/us/pl/92/51"] " substituted provision for Legislative Counsel to send official mail matter of the Office as franked mail under " ["section 3210 of title 39" -> "/us/usc/t39/s3210"] ", for former provision granting the Office the same privilege of free transmission of official mail matter as other offices of the United States Government."
+    hash "67863f82d0f9b1492f4b85579f444e359b68d41d519c572b1881bd7136b30adb"
+  }
+  layers {
+    operative "4e72d7a7c2697962ec7f4ff1d64f19681a0dfd3c8c522efc2bae956de49494b1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a1b17623ef16d4dcffd452df7776eda6fc81cc6840e3e78716a06099ffce9c50"
+  }
+}

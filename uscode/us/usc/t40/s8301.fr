@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t40/s8301" {
+  within "/us/usc/t40/stII/ptD/ch83"
+  source "usc40.xml"
+  positive_law true
+  provision "/us/usc/t40/s8301" section {
+    num "8301" "§ 8301."
+    heading "Definition"
+    content "In this chapter, the term “Washington metropolitan region” includes the District of Columbia, the counties of Montgomery and Prince Georges in Maryland, and the counties of Arlington and Fairfax and the cities of Alexandria and Falls Church in Virginia."
+    hash "17ab42bd1396f57bf36eede40076776ae30c9ad518bb3222ee94884710c0cfe0"
+  }
+  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1210" -> "/us/stat/116/1210"] ".)"
+  note "/us/usc/t40/s8301/note/ungrouped/nolaw/h.83ecbc4c703b084a" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "8301"
+        td "40:135."
+        td "Pub. L. 86–527, § 6, June 27, 1960, 74 Stat. 224."
+      }
+    }
+    hash "83ecbc4c703b084a3e950e5c859cd32d62746e3d491b7cc4a4e64f58388b5b56"
+  }
+  definition "/us/usc/t40/s8301" {
+    term "Washington metropolitan region"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t40/stII/ptD/ch83"
+    basis enacted
+  }
+  layers {
+    operative "17ab42bd1396f57bf36eede40076776ae30c9ad518bb3222ee94884710c0cfe0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "76dca96a443fecda8347fe3e0e93c25111ce3ad707db1f102e5fe015832fa9a0"
+  }
+}

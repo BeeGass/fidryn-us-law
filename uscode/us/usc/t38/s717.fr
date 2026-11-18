@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t38/s717" {
+  within "/us/usc/t38/ptI/ch7/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s717" section {
+    num "717" "§ 717."
+    heading "Limitation on administrative leave"
+    provision "/us/usc/t38/s717/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Except as provided in subsection (b), the Secretary may not place any covered individual on administrative leave, or any other type of paid non-duty status without charge to leave, for more than a total of 14 days during any 365-day period."
+      hash "70f619d8d268d11e3d5dba3063256fa6e5b7f61f60f6e55893b55fe15d33d8ad"
+    }
+    provision "/us/usc/t38/s717/b" subsection {
+      num "b" "(b)"
+      heading "Waiver.—"
+      content "The Secretary may waive the limitation under subsection (a) and extend the administrative leave or other paid non-duty status without charge to leave of a covered individual placed on such leave or status under subsection (a) if the Secretary submits to the Committees on Veterans’ Affairs of the Senate and House of Representatives a detailed explanation of the reasons the individual was placed on administrative leave or other paid non-duty status without charge to leave and the reasons for the extension of such leave or status. Such explanation shall include the job title and grade of the covered individual and the location where the individual is employed."
+      hash "515bccccbd5cb1dccf8cfb25fcc4ff9c89e738cddb2d6b69ae23f7ae0cd0d04f"
+    }
+    provision "/us/usc/t38/s717/c" subsection {
+      num "c" "(c)"
+      heading "Covered Individual.—"
+      chapeau "In this section, the term “covered individual” means an employee of the Department—"
+      provision "/us/usc/t38/s717/c/1" paragraph {
+        num "1" "(1)"
+        content "who is subject to an investigation for purposes of determining whether such individual should be subject to any disciplinary action under this title or title 5; or"
+        hash "573e6e0e7ae76f50ce260ad601ae6698e48511c7ddfa47a393804635cdf15366"
+      }
+      provision "/us/usc/t38/s717/c/2" paragraph {
+        num "2" "(2)"
+        content "against whom any disciplinary action is proposed or initiated under this title or title 5."
+        hash "6b39eaaa6d99e0cc3190de1cfe34f943ccf74680d16a49b38c001088d1418daf"
+      }
+      hash "d67036fd577edf51be7b223c9de57f4adb7b452d57b0d06c41b926216370a0b4"
+    }
+    hash "b64c6ae1baf858ec9cf0cdc96aa7d6d10f5b639d0fb6fbf99d0741ffafcdf8db"
+  }
+  credit "(Added " ["Pub. L. 114–315, title V, § 503(a)(1)" -> "/us/pl/114/315/tV/s503/a/1"] ", Dec. 16, 2016, " ["130 Stat. 1568" -> "/us/stat/130/1568"] ".)"
+  note "/us/usc/t38/s717/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 717 and 718 were renumbered sections 1917 and 1918 of this title, respectively."
+    hash "74b83c1d778a6deddd0a8e005f342676b3883e4b29ca24e837a9fb7d1342ca5b"
+  }
+  note "/us/usc/t38/s717/note/statutoryNotes/pl.114.315/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 114–315, title V, § 503(b)" -> "/us/pl/114/315/tV/s503/b"] ", Dec. 16, 2016, " ["130 Stat. 1568" -> "/us/stat/130/1568"] ", provided that:"
+    quoted "/us/pl/114/315/tV/s503/b" {
+      p "“" ["Section 717 of title 38" -> "/us/usc/t38/s717"] ", United States Code, as added by subsection (a)(1), shall apply with respect to any 365-day period beginning on or after the date of enactment of this Act [Dec. 16, 2016].”"
+    }
+    hash "21d36def36c07a56c0ff20eecf55297b53e2d784815ac48e35023c1c479a47b0"
+  }
+  definition "/us/usc/t38/s717/c" {
+    term "covered individual"
+    kind means
+    words "In this section"
+    region "/us/usc/t38/s717"
+    basis enacted
+  }
+  layers {
+    operative "b64c6ae1baf858ec9cf0cdc96aa7d6d10f5b639d0fb6fbf99d0741ffafcdf8db"
+    enacted "f9ca27ed7a5df0d06e201c74b3844bcc4169c2fdf2606e7b0ad5d90ebcf7e7a4"
+    editorial "6163b281898b0c4e0a3f0edd21e640b4900ba8ebfc1b350ab2c6d3420e52d09c"
+  }
+}

@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t34/s60104" {
+  within "/us/usc/t34/stVI/ch601"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s60104" section {
+    num "60104" "§ 60104."
+    heading "Enforcement"
+    chapeau "Any person who is found in violation of the regulations established by sections 60101 to 60104 of this title shall—"
+    provision "/us/usc/t34/s60104/1" paragraph {
+      num "1" "(1)"
+      content "be liable to the United States for a civil penalty in an amount not to exceed $10,000 for each violation and, in addition, to the United States for the costs of prosecution; and"
+      hash "35b80cb47e03f4bf87dc87d4097760ee2e7353ca07a57a7d077ba2523021be33"
+    }
+    provision "/us/usc/t34/s60104/2" paragraph {
+      num "2" "(2)"
+      content "make restitution to any entity of the United States, of a State, or of an inferior political subdivision of a State, which expends funds for the purpose of apprehending any violent prisoner who escapes from a prisoner transport company as the result, in whole or in part, of a violation of regulations promulgated pursuant to " ["section 60103(a) of this title" -> "/us/usc/t34/s60103/a"] "."
+      hash "74dd12e6bf100788f70fbaae90587e54edc187ac95784f49a9bffc6387c162f1"
+    }
+    hash "098c577763869641163b209dc825f7ea95884a7526c4af54dec6a0df9c560872"
+  }
+  credit "(" ["Pub. L. 106–560, § 5" -> "/us/pl/106/560/s5"] ", Dec. 21, 2000, " ["114 Stat. 2786" -> "/us/stat/114/2786"] ".)"
+  note "/us/usc/t34/s60104/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 13726c of Title 42" -> "/us/usc/t42/s13726c"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "e5a1137bafafe80269fd8be02fa276799811bb119a8ce819ebd8215585313e3a"
+  }
+  layers {
+    operative "098c577763869641163b209dc825f7ea95884a7526c4af54dec6a0df9c560872"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f0904485ab3b4576b2a78c84bd939000eaeb73d3aa032480b8aef2b94b38489e"
+  }
+}

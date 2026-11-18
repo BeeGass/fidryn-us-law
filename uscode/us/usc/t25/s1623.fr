@@ -1,0 +1,37 @@
+edition 2
+module "/us/usc/t25/s1623" {
+  within "/us/usc/t25/ch18/schII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s1623" section {
+    num "1623" "§ 1623."
+    heading "Special rules relating to Indians"
+    provision "/us/usc/t25/s1623/a" subsection {
+      num "a" "(a)"
+      heading "No Cost-sharing for Indians with income at or below 300 percent of poverty enrolled in coverage through a State Exchange"
+      content "For provisions prohibiting cost sharing for Indians enrolled in any qualified health plan in the individual market through an Exchange, see " ["section 18071(d) of title 42" -> "/us/usc/t42/s18071/d"] "."
+      hash "0cafe23d611e100f16550cdad9d452494efbf12a14e00479ca03dbd17976f1a4"
+    }
+    provision "/us/usc/t25/s1623/b" subsection {
+      num "b" "(b)"
+      heading "Payer of last resort"
+      content "Health programs operated by the Indian Health Service, Indian tribes, tribal organizations, and Urban Indian organizations (as those terms are defined in " ["section 1603 of this title" -> "/us/usc/t25/s1603"] ") shall be the payer of last resort for services provided by such Service, tribes, or organizations to individuals eligible for services through such programs, notwithstanding any Federal, State, or local law to the contrary."
+      hash "02cca9aa5317853c04cb9e8cacbcc4e6adfed97c4d7f491bdf6fd5e4d1bf5be6"
+    }
+    hash "26aa99d77060da7894528cc699e87d3ca6fc3ae9f3eb91b5815b06b6381f3402"
+  }
+  credit "(" ["Pub. L. 111–148, title II, § 2901(a)" -> "/us/pl/111/148/tII/s2901/a"] ", (b), Mar. 23, 2010, " ["124 Stat. 333" -> "/us/stat/124/333"] ".)"
+  note "/us/usc/t25/s1623/note/editorialNotes/pl.111.148/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of subsecs. (a) and (b) of " ["section 2901 of Pub. L. 111–148" -> "/us/pl/111/148/s2901"] ". Subsections (c) and (d) of section 2901 amended sections 1396a and 1320b–9, respectively, of Title 42, The Public Health and Welfare."
+    p "Section was enacted as part of the Patient Protection and Affordable Care Act, and not as part of the Indian Health Care Improvement Act which comprises this chapter."
+    hash "a5dc1c198f14b558196eff9bd36c0f15532c818c5adcfd57f6901e4bab4e69b6"
+  }
+  layers {
+    operative "26aa99d77060da7894528cc699e87d3ca6fc3ae9f3eb91b5815b06b6381f3402"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aafa6c8e965646ea259b578bb9d939376b77fe3f381f7ebcd304ff5b3de17f97"
+  }
+}

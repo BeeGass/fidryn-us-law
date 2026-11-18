@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t10/s20602" {
+  within "/us/usc/t10/stF/ptI/ch2013"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s20602" section {
+    num "20602" "§ 20602."
+    heading "Officers: computation of years of service for voluntary retirement"
+    provision "/us/usc/t10/s20602/a" subsection {
+      num "a" "(a)"
+      heading "Years of Active Service.—"
+      content "For the purpose of determining whether an officer of the Space Force may be retired under " ["section 20601 of this title" -> "/us/usc/t10/s20601"] ", the officer’s years of service are computed by adding all active service in the armed forces."
+      hash "95ee5fed418dd8614a1ec496e857e825e430b8d073facbd0fbef96dd66db2ac1"
+    }
+    provision "/us/usc/t10/s20602/b" subsection {
+      num "b" "(b)"
+      heading "Reference to Section Excluding Service During Certain Periods.—"
+      content ["Section 972(b) of this title" -> "/us/usc/t10/s972/b"] " excludes from computation of an officer’s years of service for purposes of this section any time identified with respect to that officer under that section."
+      hash "95041a0a250540711eb02bca95446ac4ee0a5c11b126ba93bb65f8621dc85d0e"
+    }
+    hash "3ca3afcd174e79eec733a8ba5e9ed3302abb07bb37a289eb3437f073f798fc30"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title XVII, § 1719A(a)" -> "/us/pl/118/31/dA/tXVII/s1719A/a"] ", Dec. 22, 2023, " ["137 Stat. 663" -> "/us/stat/137/663"] ".)"
+  layers {
+    operative "3ca3afcd174e79eec733a8ba5e9ed3302abb07bb37a289eb3437f073f798fc30"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dd6029345b79f0334399d5eaf57d1247b7e44d06ec67e875aacf311b18fa886f"
+  }
+}

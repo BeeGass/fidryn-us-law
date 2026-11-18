@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s95c" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s95c" section {
+    num "95c" "§ 95c."
+    heading "Transferred"
+    status transferred
+    hash "8b24de9c1fd1deb3b2de3e8c696ba1a94dd400e68cbc7d08ded29bd11464f8d3"
+  }
+  note "/us/usc/t2/s95c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 95c was editorially reclassified as " ["section 5532 of this title" -> "/us/usc/t2/s5532"] "."
+    hash "1c914c23f536e0fc599f9bd87002580cc1043b98672c816219d9376da72211b7"
+  }
+  layers {
+    operative "8b24de9c1fd1deb3b2de3e8c696ba1a94dd400e68cbc7d08ded29bd11464f8d3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "202c7dc6adebad343b0a01bcc10175ab5b4208abf8000cd18288582c23b9bbb6"
+  }
+}

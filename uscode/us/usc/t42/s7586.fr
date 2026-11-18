@@ -1,0 +1,206 @@
+edition 2
+module "/us/usc/t42/s7586" {
+  within "/us/usc/t42/ch85/schII/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7586" section {
+    num "7586" "§ 7586."
+    heading "Centrally fueled fleets"
+    provision "/us/usc/t42/s7586/a" subsection {
+      num "a" "(a)"
+      heading "Fleet program required for certain nonattainment areas"
+      provision "/us/usc/t42/s7586/a/1" paragraph {
+        num "1" "(1)"
+        heading "SIP revision"
+        content "Each State in which there is located all or part of a covered area (as defined in paragraph (2)) shall submit, within 42 months after November 15, 1990, a State implementation plan revision under " ["section 7410 of this title" -> "/us/usc/t42/s7410"] " and part D of subchapter I to establish a clean-fuel vehicle program for fleets under this section."
+        hash "e6fa3ccacbace412d86168b6e8051c0f97301d952cfea3d529ab648f6d6105ba"
+      }
+      provision "/us/usc/t42/s7586/a/2" paragraph {
+        num "2" "(2)"
+        heading "Covered areas"
+        chapeau "For purposes of this subsection, each of the following shall be a “covered area”:"
+        provision "/us/usc/t42/s7586/a/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Ozone nonattainment areas"
+          content "Any ozone nonattainment area with a 1980 population of 250,000 or more classified under subpart 2 of part D of subchapter I of this chapter as Serious, Severe, or Extreme based on data for the calendar years 1987, 1988, and 1989. In determining the ozone nonattainment areas to be treated as covered areas pursuant to this subparagraph, the Administrator shall use the most recent interpretation methodology issued by the Administrator prior to November 15, 1990."
+          hash "c816f5ac81e2efeecbaaa78574b50839e8656ac2b3829e1f4e426d4117199a97"
+        }
+        provision "/us/usc/t42/s7586/a/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Carbon monoxide nonattainment areas"
+          content "Any carbon monoxide nonattainment area with a 1980 population of 250,000 or more and a carbon monoxide design value at or above 16.0 parts per million based on data for calendar years 1988 and 1989 (as calculated according to the most recent interpretation methodology issued prior to November 15, 1990, by the United States Environmental Protection Agency), excluding those carbon monoxide nonattainment areas in which mobile sources do not contribute significantly to carbon monoxide exceedances."
+          hash "2ba6f85ea5299e6f8937a7da7d88d80a6ed50e92ca4e3b0d147fc531ebc582fa"
+        }
+        hash "2d1f85d76f48174fd7edbbd0fe87db92b90c01a4a519ca3570cfe61b26387753"
+      }
+      provision "/us/usc/t42/s7586/a/3" paragraph {
+        num "3" "(3)"
+        heading "Plan revisions for reclassified areas"
+        content "In the case of ozone nonattainment areas reclassified as Serious, Severe, or Extreme under part D of subchapter I with a 1980 population of 250,000 or more, the State shall submit a plan revision meeting the requirements of this subsection within 1 year after reclassification. Such plan revision shall implement the requirements applicable under this subsection at the time of reclassification and thereafter, except that the Administrator may adjust for a limited period the deadlines for compliance where compliance with such deadlines would be infeasible."
+        hash "ceeb71f2163fa8bf13c36ca3663c61551a986e79c0703dd37b8b6931117398bc"
+      }
+      provision "/us/usc/t42/s7586/a/4" paragraph {
+        num "4" "(4)"
+        heading "Consultation; consideration of factors"
+        content "Each State required to submit an implementation plan revision under this subsection shall develop such revision in consultation with fleet operators, vehicle manufacturers, fuel producers and distributors, motor vehicle fuel, and other interested parties, taking into consideration operational range, specialty uses, vehicle and fuel availability, costs, safety, resale values of vehicles and equipment and other relevant factors."
+        hash "0decdb15df7de36b4ab51b4f4a12defdfa27117ebe30657c7066e7b86aefa3b8"
+      }
+      hash "160e46362e520331419e1a2868e1ee0afcf7bf2ec74bcffbb22533d22d55c552"
+    }
+    provision "/us/usc/t42/s7586/b" subsection {
+      num "b" "(b)"
+      heading "Phase-in of requirements"
+      content {
+        p "The plan revision required under this section shall contain provisions requiring that at least a specified percentage of all new covered fleet vehicles in model year 1998 and thereafter purchased by each covered fleet operator in each covered area shall be clean-fuel vehicles and shall use clean alternative fuels when operating in the covered area. For the applicable model years (MY) specified in the following table and thereafter, the specified percentage shall be as provided in the table for the vehicle types set forth in the table:"
+        table {
+          head {
+            th span 4 1 "Clean Fuel Vehicle Phase-in Requirements for Fleets"
+          }
+          head {
+            th "Vehicle Type"
+            th "MY1998"
+            th "MY1999"
+            th "MY2000"
+          }
+          foot {
+            td span 4 1 "The term MY refers to model year."
+          }
+          body {
+            td "Light-duty trucks up to 6,000 lbs. GVWR and light-duty vehicles"
+            td "30%"
+            td "50%"
+            td "70%"
+          }
+          body {
+            td "Heavy-duty trucks above 8,500 lbs. GVWR"
+            td "50%"
+            td "50%"
+            td "50%"
+          }
+        }
+      }
+      hash "b8c2bb7452e2d24137d9e97e6f044fd6b02aa2c9485748c4a502e0f7ba47a213"
+    }
+    provision "/us/usc/t42/s7586/c" subsection {
+      num "c" "(c)"
+      heading "Accelerated standard for light-duty trucks up to 6,000 lbs. GVWR and light-duty vehicles"
+      chapeau "Notwithstanding the model years for which clean-fuel vehicle standards are applicable as provided in " ["section 7583 of this title" -> "/us/usc/t42/s7583"] ", for purposes of this section, light duty" mark "1" 1 " trucks of up to 6,000 lbs. GVWR and light-duty vehicles manufactured in model years 1998 through model year 2000 shall be treated as clean-fuel vehicles only if such vehicles comply with the standards applicable under " ["section 7583 of this title" -> "/us/usc/t42/s7583"] " for vehicles in the same class for the model year 2001. The requirements of subsection (b) shall take effect on the earlier of the following:"
+      provision "/us/usc/t42/s7586/c/1" paragraph {
+        num "1" "(1)"
+        content "The first model year after model year 1997 in which new light-duty trucks up to 6,000 lbs. GVWR and light-duty vehicles which comply with the model year 2001 standards under " ["section 7583 of this title" -> "/us/usc/t42/s7583"] " are offered for sale in California."
+        hash "0adf43623ef9dd96be2fcdf44f4c56dcaf3c29d4986add14df640952c56e3a36"
+      }
+      provision "/us/usc/t42/s7586/c/2" paragraph {
+        num "2" "(2)"
+        content "Model year 2001."
+        hash "a5cc434d4ab0f2f74ee936be29e0ce2837b9db8a03aa912d73f57f1306751f62"
+      }
+      continuation "Whenever the effective date of subsection (b) is delayed pursuant to paragraph (1) of this subsection, the phase-in schedule under subsection (b) shall be modified to commence with the model year referred to in paragraph (1) in lieu of model year 1998."
+      hash "9aaba92ff68abba259c1ff164c4ac1c633608e5060a147aab5e27b8a6e5e1b57"
+    }
+    provision "/us/usc/t42/s7586/d" subsection {
+      num "d" "(d)"
+      heading "Choice of vehicles and fuel"
+      content "The plan revision under this subsection shall provide that the choice of clean-fuel vehicles and clean alternative fuels shall be made by the covered fleet operator subject to the requirements of this subsection."
+      hash "c9f861355c1afa62f7a1b54fdb128c3ee9b13b5838d84a97fa96a977c57efd36"
+    }
+    provision "/us/usc/t42/s7586/e" subsection {
+      num "e" "(e)"
+      heading "Availability of clean alternative fuel"
+      content "The plan revision shall require fuel providers to make clean alternative fuel available to covered fleet operators at locations at which covered fleet vehicles are centrally fueled."
+      hash "940c560099a8d739d6eaa559e2cbfd6b4f06d428b2147a3fd9258cff4e754230"
+    }
+    provision "/us/usc/t42/s7586/f" subsection {
+      num "f" "(f)"
+      heading "Credits"
+      provision "/us/usc/t42/s7586/f/1" paragraph {
+        num "1" "(1)"
+        heading "Issuance of credits"
+        chapeau "The State plan revision required under this section shall provide for the issuance by the State of appropriate credits to a fleet operator for any of the following (or any combination thereof):"
+        provision "/us/usc/t42/s7586/f/1/A" subparagraph {
+          num "A" "(A)"
+          content "The purchase of more clean-fuel vehicles than required under this section."
+          hash "2a224cff75332d0783fd4acda43eb3f57525c06ce1e75a5bc7e0aec8f3c1074f"
+        }
+        provision "/us/usc/t42/s7586/f/1/B" subparagraph {
+          num "B" "(B)"
+          content "The purchase of clean fuel" mark "2" 2 " vehicles which meet more stringent standards established by the Administrator pursuant to paragraph (4)."
+          hash "1b72fed25a54d21b2e7b37f43ce4beb4bbad5b4b1a672f1ff8331a80aff8a69e"
+        }
+        provision "/us/usc/t42/s7586/f/1/C" subparagraph {
+          num "C" "(C)"
+          content "The purchase of vehicles in categories which are not covered by this section but which meet standards established for such vehicles under paragraph (4)."
+          hash "db0a71ace16bd3eeab8428ee21ec315a0143aae49bad49ed360831fbad7c6e02"
+        }
+        hash "e1b52e5255e6eaa075367ba3d4510c79c13ce7e923e44cf2deba171976caf63b"
+      }
+      provision "/us/usc/t42/s7586/f/2" paragraph {
+        num "2" "(2)"
+        heading "Use of credits; limitations based on weight classes"
+        provision "/us/usc/t42/s7586/f/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Use of credits"
+          content "Credits under this subsection may be used by the person holding such credits to demonstrate compliance with this section or may be traded or sold for use by any other person to demonstrate compliance with other requirements applicable under this section in the same nonattainment area. Credits obtained at any time may be held or banked for use at any later time, and when so used, such credits shall maintain the same value as if used at an earlier date."
+          hash "5e5f2fc664db8743f45b9d78935275ba9023ce9006ba017ab7c395db7dc582fc"
+        }
+        provision "/us/usc/t42/s7586/f/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitations based on weight classes"
+          content "Credits issued with respect to the purchase of vehicles of up to 8,500 lbs. GVWR may not be used to demonstrate compliance by any person with the requirements applicable under this subsection to vehicles of more than 8,500 lbs. GVWR. Credits issued with respect to the purchase of vehicles of more than 8,500 lbs. GVWR may not be used to demonstrate compliance by any person with the requirements applicable under this subsection to vehicles weighing up to 8,500 lbs. GVWR."
+          hash "3a691a2e75c754534474b388309658ca889fb08eaa2c673c4c607d6c89a26766"
+        }
+        provision "/us/usc/t42/s7586/f/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Weighting"
+          content "Credits issued for purchase of a clean fuel " sup "2" " vehicle under this subsection shall be adjusted with appropriate weighting to reflect the level of emission reduction achieved by the vehicle."
+          hash "9b7c4b3cf96a95cb24820b4a285bbdf74ab5818186c86f1cd4c7e1750905cc46"
+        }
+        hash "972e86b638daf40ea4939e3ea048d680577b54849bef8563b803e75594317117"
+      }
+      provision "/us/usc/t42/s7586/f/3" paragraph {
+        num "3" "(3)"
+        heading "Regulations and administration"
+        content "Within 12 months after November 15, 1990, the Administrator shall promulgate regulations for such credit program. The State shall administer the credit program established under this subsection."
+        hash "60abfbab9998681b3f0e3b4a55266151ce33572920091d438652ee77aa58965f"
+      }
+      provision "/us/usc/t42/s7586/f/4" paragraph {
+        num "4" "(4)"
+        heading "Standards for issuing credits for cleaner vehicles"
+        content "Solely for purposes of issuing credits under paragraph (1)(B), the Administrator shall establish under this paragraph standards for Ultra-Low Emission Vehicles (“ULEV”s) and Zero Emissions Vehicles (“ZEV”s) which shall be more stringent than those otherwise applicable to clean-fuel vehicles under this part. The Administrator shall certify clean fuel " sup "2" " vehicles as complying with such more stringent standards, and administer and enforce such more stringent standards, in the same manner as in the case of the otherwise applicable clean-fuel vehicle standards established under this section. The standards established by the Administrator under this paragraph for vehicles under 8,500 lbs. GVWR or greater shall conform as closely as possible to standards which are established by the State of California for ULEV and ZEV vehicles in the same class. For vehicles of 8,500 lbs. GVWR or more, the Administrator shall promulgate comparable standards for purposes of this subsection."
+        hash "bfacf2a85281b3a5c50faa043e8e9012298fcf96532658b93ec1f94e19621a9b"
+      }
+      provision "/us/usc/t42/s7586/f/5" paragraph {
+        num "5" "(5)"
+        heading "Early fleet credits"
+        content "The State plan revision shall provide credits under this subsection to fleet operators that purchase vehicles certified to meet clean-fuel vehicle standards under this part during any period after approval of the plan revision and prior to the effective date of the fleet program under this section."
+        hash "1705e08613ab99af17e4dea824348e82d3b592ee5369c2ea32e20c06ba1d1a84"
+      }
+      hash "336c9c4cfb588dab7fa3f0a539d13bd584a8c71d8dfffc003b8c6bf0ebf2dcaa"
+    }
+    provision "/us/usc/t42/s7586/g" subsection {
+      num "g" "(g)"
+      heading "Availability to public"
+      content "At any facility owned or operated by a department, agency, or instrumentality of the United States where vehicles subject to this subsection are supplied with clean alternative fuel, such fuel shall be offered for sale to the public for use in other vehicles during reasonable business times and subject to national security concerns, unless such fuel is commercially available for vehicles in the vicinity of such Federal facilities."
+      hash "5689cfa4b93de364b9179830e535b47b3ae164160fa899b7faa451793bb10fe7"
+    }
+    provision "/us/usc/t42/s7586/h" subsection {
+      num "h" "(h)"
+      heading "Transportation control measures"
+      content "The Administrator shall by rule, within 1 year after November 15, 1990, ensure that certain transportation control measures including time-of-day or day-of-week restrictions, and other similar measures that restrict vehicle usage, do not apply to any clean-fuel vehicle that meets the requirements of this section. This subsection shall apply notwithstanding subchapter I."
+      hash "617949ea58e17620860d1a8e6434f5b778091ae27958df22157bd8dd2b55dfe8"
+    }
+    hash "c03099a2326c1016c51773eead7e44f0b7b8f4d116be51355e4d813354939afe"
+  }
+  credit "(" ["July 14, 1955, ch. 360" -> "/us/act/1955-07-14/ch360"] ", title II, § 246, as added " ["Pub. L. 101–549, title II, § 229(a)" -> "/us/pl/101/549/tII/s229/a"] ", Nov. 15, 1990, " ["104 Stat. 2520" -> "/us/stat/104/2520"] ".)"
+  footnote 1 "1" {
+    p "So in original. Probably should be “light-duty”."
+  }
+  footnote 2 "2" {
+    p "So in original. Probably should be “clean-fuel”."
+  }
+  layers {
+    operative "c03099a2326c1016c51773eead7e44f0b7b8f4d116be51355e4d813354939afe"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "40f73224171ceec3a03328aaa8f87b40400550aa262bd7c2942e9821cafad85c"
+  }
+}

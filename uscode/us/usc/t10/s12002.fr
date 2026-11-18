@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t10/s12002" {
+  within "/us/usc/t10/stE/ptII/ch1201"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12002" section {
+    num "12002" "§ 12002."
+    heading "Authorized strengths: Army and Air Force reserve components, exclusive of members on active duty"
+    provision "/us/usc/t10/s12002/a" subsection {
+      num "a" "(a)"
+      content {
+        p "The authorized strengths of the National Guard and the reserve components of the Army and the Air Force, exclusive of members who are included in the strengths authorized for members of the Army and Air Force, respectively, on active duty, are as follows:"
+        table {
+          head {
+            th ""
+            th ""
+          }
+          body {
+            td "Army National Guard and the Army National Guard of the United States"
+            td "600,000"
+          }
+          body {
+            td "Army Reserve"
+            td "980,000"
+          }
+          body {
+            td "Air National Guard and the Air National Guard of the United States"
+            td "150,000"
+          }
+          body {
+            td "Air Force Reserve"
+            td "500,000."
+          }
+        }
+      }
+      hash "a4b3dde93b8eb5b6628950de5ab97bd7989f13a2fe63965d7b48c8a3ed7a4146"
+    }
+    provision "/us/usc/t10/s12002/b" subsection {
+      num "b" "(b)"
+      content "The strength authorized by this section for the Army National Guard and the Army National Guard of the United States, and the strength authorized by this section for the Air National Guard and the Air National Guard of the United States, shall be allocated among the States."
+      hash "efa13e14f822110f99a7053d195699c5f7bad135b0f8fcbecc33426b12ba5504"
+    }
+    hash "7230f0804805a025e59a309f9bdc96d01f6fccddb77cee0dd62a7df1d4837881"
+  }
+  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1662(a)(1)" -> "/us/pl/103/337/dA/tXVI/s1662/a/1"] ", Oct. 5, 1994, " ["108 Stat. 2983" -> "/us/stat/108/2983"] ".)"
+  note "/us/usc/t10/s12002/note/editorialNotes/pl.103.337/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in sections 3222, 3225, 8222, and 8225 of this title, prior to repeal by " ["Pub. L. 103–337, § 1662(a)(3)" -> "/us/pl/103/337/s1662/a/3"] "."
+    hash "2cacd0e1c28eaa3cab6043cf82041b108ca87ded4e41e9e9d50e8c54e869df2b"
+  }
+  note "/us/usc/t10/s12002/note/statutoryNotes/pl.103.337/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Dec. 1, 1994, except as otherwise provided, see " ["section 1691 of Pub. L. 103–337" -> "/us/pl/103/337/s1691"] ", set out as a note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "759be3f6557d4312ec8a7631c7928e106dbc2c966ad612a7ce42addf1068dfb4"
+  }
+  layers {
+    operative "7230f0804805a025e59a309f9bdc96d01f6fccddb77cee0dd62a7df1d4837881"
+    enacted "c2fd91af97c87cf0d3caeaf7826627209af90152e4f4f732ddde263e047b8924"
+    editorial "9ccfd74b8021b4a04d64bf20f36902bebb3ab336f2819e06810923ebec69be54"
+  }
+}

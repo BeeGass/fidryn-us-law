@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t25/s711" {
+  within "/us/usc/t25/ch14/schXXX–A"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s711" section {
+    num "711" "§ 711."
+    heading "Omitted"
+    status omitted
+    hash "55b75e5b051f49b5e7684323e1891689d55e237316606491b954017d0865c315"
+  }
+  note "/us/usc/t25/s711/note/editorialNotes/pl.95.195/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section, " ["Pub. L. 95–195, § 2" -> "/us/pl/95/195/s2"] ", Nov. 18, 1977, " ["91 Stat. 1415" -> "/us/stat/91/1415"] ", which set out definitions, was omitted from the Code as being of special and not general application."
+    hash "ed3665e142c168f4c8b816bad009ca2c943659c2849d90cc07df9a933722b520"
+  }
+  note "/us/usc/t25/s711/note/statutoryNotes/pl.95.195/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 95–195, § 1" -> "/us/pl/95/195/s1"] ", Nov. 18, 1977, " ["91 Stat. 1415" -> "/us/stat/91/1415"] ", provided that " ["Pub. L. 95–195" -> "/us/pl/95/195"] ", enacting this subchapter, could be cited as the “Siletz Indian Tribe Restoration Act”."
+    hash "f62ae883709c7b65b84c90e3a600fa27a8b0a181bf61acd4b4492ca3f93d9788"
+  }
+  layers {
+    operative "55b75e5b051f49b5e7684323e1891689d55e237316606491b954017d0865c315"
+    enacted "743e7b5cfa3b476954f82dfc6468a331b970b166a510622dea4abf503f38d565"
+    editorial "cbfa7b2351ab22fa2ad830f17e51a7b3c82657160269d6675b6665e5e14f2dac"
+  }
+}

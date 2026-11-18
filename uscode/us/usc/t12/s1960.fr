@@ -1,0 +1,99 @@
+edition 2
+module "/us/usc/t12/s1960" {
+  within "/us/usc/t12/ch21"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s1960" section {
+    num "1960" "§ 1960."
+    heading "Safe harbor with respect to keep open directives"
+    provision "/us/usc/t12/s1960/a" subsection {
+      num "a" "(a)"
+      heading "Definition"
+      content "In this section, the term “financial institution” means an entity to which " ["section 1953(b) of this title" -> "/us/usc/t12/s1953/b"] " applies."
+      hash "bf611a6143c055fb3bd642d25fd71ac45ce066c77e38e8758ebeafa852a377f4"
+    }
+    provision "/us/usc/t12/s1960/b" subsection {
+      num "b" "(b)"
+      heading "Safe harbor"
+      chapeau "With respect to a customer account or customer transaction of a financial institution, if a Federal law enforcement agency, after notifying FinCEN of the intent to submit a written request to the financial institution that the financial institution keep that account or transaction open (referred to in this section as a “keep open request”), or if a State, Tribal, or local law enforcement agency with the concurrence of FinCEN submits a keep open request—"
+      provision "/us/usc/t12/s1960/b/1" paragraph {
+        num "1" "(1)"
+        content "the financial institution shall not be liable under this chapter for maintaining that account or transaction consistent with the parameters and timing of the request; and"
+        hash "2510413d0f307b53a83f675ffbc811b97718f2d773e20b422b7745cf6cd4df9e"
+      }
+      provision "/us/usc/t12/s1960/b/2" paragraph {
+        num "2" "(2)"
+        content "no Federal or State department or agency may take any adverse supervisory action under this chapter with respect to the financial institution solely for maintaining that account or transaction consistent with the parameters of the request."
+        hash "ec8d48841a1bdcb7ee14df148e6e4c8cd344a89843dc248531852b250033e90e"
+      }
+      hash "ad3a111bd630d22ad61503fdf3b1e310729e4afcbc521d845852542aa532097a"
+    }
+    provision "/us/usc/t12/s1960/c" subsection {
+      num "c" "(c)"
+      heading "Rule of construction"
+      chapeau "Nothing in this section may be construed—"
+      provision "/us/usc/t12/s1960/c/1" paragraph {
+        num "1" "(1)"
+        content "to prevent a Federal or State department or agency from verifying the validity of a keep open request submitted under subsection (b) with the law enforcement agency submitting that request;"
+        hash "1fe3da361388c7e42c67fcad4f5e7572c7b010c1d126a1f09953e5480af6c1ea"
+      }
+      provision "/us/usc/t12/s1960/c/2" paragraph {
+        num "2" "(2)"
+        content "to relieve a financial institution from complying with any reporting requirements, including the reporting of suspicious transactions under " ["section 5318(g) of title 31" -> "/us/usc/t31/s5318/g"] "; or"
+        hash "e11dd5b2dc88bc40e4102fb68200f44310b45512e19311c1b9064320a95af20f"
+      }
+      provision "/us/usc/t12/s1960/c/3" paragraph {
+        num "3" "(3)"
+        chapeau "to extend the safe harbor described in subsection (b) to any actions taken by the financial institution—"
+        provision "/us/usc/t12/s1960/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "before the date of the keep open request to maintain a customer account; or"
+          hash "0de42640ed47bbde0fe882a123718437a7de365d10a71835b7b8c9c82dd1f176"
+        }
+        provision "/us/usc/t12/s1960/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "after the termination date stated in the keep open request."
+          hash "045c70e75fe316c1e1151a7d83ffe696b1a397938415b6ee3c6d7f2506f96cde"
+        }
+        hash "5a7e5fe33c22d27071fdebcabc4112dc4e3cdde8fb8902f09fa223865ba40d9e"
+      }
+      hash "282f63d3c86815c82e193c021d52fb12c4ec264767d759258d0c2993dbaf6978"
+    }
+    provision "/us/usc/t12/s1960/d" subsection {
+      num "d" "(d)"
+      heading "Letter termination date"
+      content "For the purposes of this section, any keep open request submitted under subsection (b) shall include a termination date after which that request shall no longer apply."
+      hash "16669f1f956e217824514a6d5ea660d0ddec4b930b06906ae7a73e1ab613d440"
+    }
+    provision "/us/usc/t12/s1960/e" subsection {
+      num "e" "(e)"
+      heading "Record keeping"
+      chapeau "Any Federal, State, Tribal, or local law enforcement agency that submits to a financial institution a keep open request shall, not later than 2 business days after the date on which the request is submitted to the financial institution—"
+      provision "/us/usc/t12/s1960/e/1" paragraph {
+        num "1" "(1)"
+        content "submit to FinCEN a copy of the request; and"
+        hash "3de7e13bdec3c1da4195f42abde1229c62d80aeb798fba3cdea2aac25450580e"
+      }
+      provision "/us/usc/t12/s1960/e/2" paragraph {
+        num "2" "(2)"
+        content "alert FinCEN as to whether the financial institution has implemented the request."
+        hash "5caeb946b0196507b2c533c90901da66957698b358b47d07bdd9e25c8489777e"
+      }
+      hash "124238b16f7926822bc4858a1305a1ef24a06ec3087291a68b94aa7bae260b7b"
+    }
+    hash "92d921902fdfa3d79b37673685a3410015f6e965b1ef26ac835254d168105301"
+  }
+  credit "(" ["Pub. L. 91–508, title I, § 130" -> "/us/pl/91/508/tI/s130"] ", as added " ["Pub. L. 116–283, div. F, title LXIII, § 6306(a)(2)" -> "/us/pl/116/283/dF/tLXIII/s6306/a/2"] ", Jan. 1, 2021, " ["134 Stat. 4588" -> "/us/stat/134/4588"] ".)"
+  definition "/us/usc/t12/s1960/a" {
+    term "financial institution"
+    kind means
+    words "In this section"
+    region "/us/usc/t12/s1960"
+    basis restated
+  }
+  layers {
+    operative "92d921902fdfa3d79b37673685a3410015f6e965b1ef26ac835254d168105301"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5e47acde1c102d15f5f9ffb2c7ea4378a23fd90feb9ea2bf25b65d61b582f064"
+  }
+}

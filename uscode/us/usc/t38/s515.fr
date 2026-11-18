@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t38/s515" {
+  within "/us/usc/t38/ptI/ch5/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s515" section {
+    num "515" "§ 515."
+    heading "Administrative settlement of tort claims"
+    provision "/us/usc/t38/s515/a" subsection {
+      num "a" "(a)"
+      provision "/us/usc/t38/s515/a/1" paragraph {
+        num "1" "(1)"
+        content "Notwithstanding the limitations contained in " ["section 2672 of title 28" -> "/us/usc/t28/s2672"] ", the Secretary may settle a claim for money damages against the United States cognizable under section 1346(b) or 2672 of title 28 or " ["section 7316 of this title" -> "/us/usc/t38/s7316"] " to the extent the authority to do so is delegated to the Secretary by the Attorney General. Such delegation may not exceed the authority delegated by the Attorney General to United States attorneys to settle claims for money damages against the United States."
+        hash "c1e67716b0b2a1ad57cad1746f2a079c4635b7e7cad611ea1bca89d328cf69a5"
+      }
+      provision "/us/usc/t38/s515/a/2" paragraph {
+        num "2" "(2)"
+        content "For purposes of this subsection, the term “settle”, with respect to a claim, means consider, ascertain, adjust, determine, and dispose of the claim, whether by full or partial allowance or by disallowance."
+        hash "cfa3ecaddb8b9ab73654e151712126e47f2c54e3e29f4367a58b6067b407862c"
+      }
+      hash "731af725936e981d56580f239ab849f5182349dc4167479915ad15149101692f"
+    }
+    provision "/us/usc/t38/s515/b" subsection {
+      num "b" "(b)"
+      content "The Secretary may pay tort claims, in the manner authorized in the first paragraph of " ["section 2672 of title 28" -> "/us/usc/t28/s2672"] ", when such claims arise in foreign countries in connection with Department operations abroad. A claim may not be allowed under this subsection unless it is presented in writing to the Secretary within two years after the claim accrues."
+      hash "a812671e46d9fd4fca7a27c64ce7a7073ebab3f6f62a9ab82e9bc12392665ba9"
+    }
+    hash "be5f710b8a96bb465756a1be987a2ae02fee279119d191ed430ffbd264109717"
+  }
+  credit "(Added " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] ", Aug. 6, 1991, " ["105 Stat. 389" -> "/us/stat/105/389"] ".)"
+  note "/us/usc/t38/s515/note/editorialNotes/pl.102.83/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in sections 224 and 236 of this title prior to repeal by " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] "."
+    hash "bba9469dbcfb0bde9a0fce949348b8b42c145997b403f39a7cd3e9367b1ad0af"
+  }
+  note "/us/usc/t38/s515/note/statutoryNotes/pl.116.315/department-of-veterans-affairs-requirement-to-provide-certai" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Department of Veterans Affairs Requirement To Provide Certain Notice to Persons Filing Claims for Damage, Injury, or Death on Standard Form 95"
+    p ["Pub. L. 116–315, title VII, § 7010" -> "/us/pl/116/315/tVII/s7010"] ", Jan. 5, 2021, " ["134 Stat. 5061" -> "/us/stat/134/5061"] ", provided that:"
+    quoted "/us/pl/116/315/tVII/s7010" {
+      p "“Not later than 90 days after the date on which a person submits to the Secretary of Veterans Affairs a claim for damage, injury, or death on Standard Form 95, or any successor form, the Secretary shall provide to such person notice of each of the following:"
+      level paragraph {
+        num "1" "“(1)"
+        content "The benefit of obtaining legal advice concerning such claim."
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "The employment status of any individual listed on the form."
+      }
+      level paragraph {
+        num "3" "“(3)"
+        content "If the claim involves a contractor that entered into an agreement with the Secretary, the importance of obtaining legal advice as to the statute of limitations regarding the claim in the State in which the claim arose.”"
+      }
+    }
+    hash "686846b73f7b3469caf077c0ed72f902a503bb213a9583b4968a16651d475646"
+  }
+  definition "/us/usc/t38/s515/a/2" {
+    term "settle"
+    kind means
+    words "For purposes of this subsection"
+    region "/us/usc/t38/s515/a"
+    basis enacted
+  }
+  layers {
+    operative "be5f710b8a96bb465756a1be987a2ae02fee279119d191ed430ffbd264109717"
+    enacted "083f1283278ee3020d28a23c270a65cf654f357f657205c2d99c6768c4a6a577"
+    editorial "a165c0f7ecb110aa012496a3d1490b36e1c6b45baf13bf8dd601e9e7bfbc14e6"
+  }
+}

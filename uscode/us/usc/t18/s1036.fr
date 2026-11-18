@@ -1,0 +1,98 @@
+edition 2
+module "/us/usc/t18/s1036" {
+  within "/us/usc/t18/ptI/ch47"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1036" section {
+    num "1036" "§ 1036."
+    heading "Entry by false pretenses to any real property, vessel, or aircraft of the United States or secure area of any airport or seaport"
+    provision "/us/usc/t18/s1036/a" subsection {
+      num "a" "(a)"
+      chapeau "Whoever, by any fraud or false pretense, enters or attempts to enter—"
+      provision "/us/usc/t18/s1036/a/1" paragraph {
+        num "1" "(1)"
+        content "any real property belonging in whole or in part to, or leased by, the United States;"
+        hash "853f8dfb52e64518994dc5298c53aa2df125eb947086ce015d8f92f60b0a4fa9"
+      }
+      provision "/us/usc/t18/s1036/a/2" paragraph {
+        num "2" "(2)"
+        content "any vessel or aircraft belonging in whole or in part to, or leased by, the United States;"
+        hash "6a41cb00f3f670ff7a815d9b10f13974aac65e60cea2200a77f03b8eaf90a66b"
+      }
+      provision "/us/usc/t18/s1036/a/3" paragraph {
+        num "3" "(3)"
+        content "any secure or restricted area of any seaport, designated as secure in an approved security plan, as required under " ["section 70103 of title 46" -> "/us/usc/t46/s70103"] ", United States Code, and the rules and regulations promulgated under that section; or"
+        hash "c34d262f6e1ff19e160202fcd30d968bff15d00dcca2ca76743493f81f110154"
+      }
+      provision "/us/usc/t18/s1036/a/4" paragraph {
+        num "4" "(4)"
+        content "any secure area of any airport,"
+        hash "e445f0d491fcb0966eb5acdecab58964eaeb6cc2694a8e674e0f8c68e85612b2"
+      }
+      continuation "shall be punished as provided in subsection (b) of this section."
+      hash "8ce62dfd8a2418275d0d55b62fb7b646a5f9a3afa61872a08faf1b66f129d8a6"
+    }
+    provision "/us/usc/t18/s1036/b" subsection {
+      num "b" "(b)"
+      chapeau "The punishment for an offense under subsection (a) of this section is—"
+      provision "/us/usc/t18/s1036/b/1" paragraph {
+        num "1" "(1)"
+        content "a fine under this title or imprisonment for not more than 10 years, or both, if the offense is committed with the intent to commit a felony; or"
+        hash "33e4ac0edbe305aae596e84872069ad2d34f9935e96916b944ab3a597b8bbc1e"
+      }
+      provision "/us/usc/t18/s1036/b/2" paragraph {
+        num "2" "(2)"
+        content "a fine under this title or imprisonment for not more than 6 months, or both, in any other case."
+        hash "87d811e21c31c8076f2a9ae1dd18bbb69e257fa33c2db61687200b897f4f783d"
+      }
+      hash "74473be61f2d0913cb8b9187e135f2ceb1710b7be325e9d93b22cd31c4032902"
+    }
+    provision "/us/usc/t18/s1036/c" subsection {
+      num "c" "(c)"
+      chapeau "As used in this section—"
+      provision "/us/usc/t18/s1036/c/1" paragraph {
+        num "1" "(1)"
+        content "the term “secure area” means an area access to which is restricted by the airport authority, captain of the seaport, or a public agency; and"
+        hash "31aacc54805334f844bf34a6726a597ceff2ef6624f35910b90b991c077e4378"
+      }
+      provision "/us/usc/t18/s1036/c/2" paragraph {
+        num "2" "(2)"
+        content "the term “airport” has the meaning given such term in " ["section 47102 of title 49" -> "/us/usc/t49/s47102"] "."
+        hash "b4e8d32168493093f452c487341e06db071f8b0123ac5ffe197cadaff4e45622"
+      }
+      hash "13b0ee491c5886c6f67602f99fe7167a730c3d57c3bb375fd84f0c03981a9c80"
+    }
+    hash "0b72e4fdf17e5d9ab4aca5a12005c96e7ebf450097e9e2e0ca39d3e29ad0927f"
+  }
+  credit "(Added " ["Pub. L. 106–547, § 2(a)" -> "/us/pl/106/547/s2/a"] ", Dec. 19, 2000, " ["114 Stat. 2738" -> "/us/stat/114/2738"] "; amended " ["Pub. L. 109–177, title III, § 302(a)" -> "/us/pl/109/177/tIII/s302/a"] ", Mar. 9, 2006, " ["120 Stat. 233" -> "/us/stat/120/233"] ".)"
+  note "/us/usc/t18/s1036/note/editorialNotes/pl.109.177/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—" ["Pub. L. 109–177, § 302(a)(4)" -> "/us/pl/109/177/s302/a/4"] ", substituted “any airport or seaport” for “any airport” in section catchline."
+    p "Subsec. (a)(3), (4). " ["Pub. L. 109–177, § 302(a)(1)" -> "/us/pl/109/177/s302/a/1"] ", added par. (3) and redesignated former par. (3) as (4)."
+    p "Subsec. (b)(1). " ["Pub. L. 109–177, § 302(a)(2)" -> "/us/pl/109/177/s302/a/2"] ", substituted “10 years” for “5 years”."
+    p "Subsec. (c)(1). " ["Pub. L. 109–177, § 302(a)(3)" -> "/us/pl/109/177/s302/a/3"] ", inserted “, captain of the seaport,” after “airport authority”."
+    hash "14a8e4448c09f673dfbcef540e4e8df60bfdc8d141af034bab14123e6894e1db"
+  }
+  definition "/us/usc/t18/s1036/c/1" {
+    term "secure area"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t18/s1036"
+    basis enacted
+  }
+  definition "/us/usc/t18/s1036/c/2" {
+    term "airport"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t18/s1036"
+    basis enacted
+    borrowed_from "/us/usc/t49/s47102"
+  }
+  layers {
+    operative "0b72e4fdf17e5d9ab4aca5a12005c96e7ebf450097e9e2e0ca39d3e29ad0927f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "00f0dc007691d8024efa80526aba5a3bae82f51f4650e4cfac33c464d39027bb"
+  }
+}

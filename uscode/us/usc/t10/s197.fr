@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t10/s197" {
+  within "/us/usc/t10/stA/ptI/ch8/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s197" section {
+    num "197" "§ 197."
+    heading "Defense Logistics Agency: fees charged for logistics information"
+    provision "/us/usc/t10/s197/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "The Secretary of Defense may charge fees for providing information in the Federal Logistics Information System through Defense Logistics Information Services to a department or agency of the executive branch outside the Department of Defense, or to a State, a political subdivision of a State, or any person."
+      hash "2f98ccab91bed9848c65ac439b53743ae91d3fb8eb5c25b87a46b6ca3046ea84"
+    }
+    provision "/us/usc/t10/s197/b" subsection {
+      num "b" "(b)"
+      heading "Amount.—"
+      content "The fee or fees prescribed under subsection (a) shall be such amount or amounts as the Secretary of Defense determines appropriate for recovering the costs of providing information as described in such subsection."
+      hash "36a712c4dcf5f19b259490e1b421fb8f8a81a130005e3542ed6f54fd2d4da1ef"
+    }
+    provision "/us/usc/t10/s197/c" subsection {
+      num "c" "(c)"
+      heading "Retention of Fees.—"
+      content "Fees collected under this section shall be credited to the appropriation available for Defense Logistics Information Services for the fiscal year in which collected, shall be merged with other sums in such appropriation, and shall be available for the same purposes and period as the appropriation with which merged."
+      hash "5b8ca71f30a3b3af5acd99f2403456e757969bd8517819eac51e7ef0868bca92"
+    }
+    provision "/us/usc/t10/s197/d" subsection {
+      num "d" "(d)"
+      heading "Defense Logistics Information Services Defined.—"
+      content "In this section, the term “Defense Logistics Information Services” means the organization within the Defense Logistics Agency that is known as Defense Logistics Information Services."
+      hash "daf0e32b7e9b90ee80a14efe554f1ffc7b16ef15c502a37a7693c52fc3619062"
+    }
+    hash "3741820f0cfad12bca1bd06dc372d6a0923bfcd088981c1e8925a27191487951"
+  }
+  credit "(Added " ["Pub. L. 108–375, div. A, title X, § 1010(a)" -> "/us/pl/108/375/dA/tX/s1010/a"] ", Oct. 28, 2004, " ["118 Stat. 2038" -> "/us/stat/118/2038"] ".)"
+  definition "/us/usc/t10/s197/d" {
+    term "Defense Logistics Information Services"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s197"
+    basis enacted
+  }
+  layers {
+    operative "3741820f0cfad12bca1bd06dc372d6a0923bfcd088981c1e8925a27191487951"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b0556b34046a4ac39c0bb3e0de99a3bbe37925c9d7395e3701ef8337ef98260d"
+  }
+}

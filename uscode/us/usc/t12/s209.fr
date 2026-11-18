@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t12/s209" {
+  within "/us/usc/t12/ch2/schXIV"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s209" section {
+    num "209" "§ 209."
+    heading "Liability protection"
+    provision "/us/usc/t12/s209/a" subsection {
+      num "a" "(a)"
+      heading "Federal agency and employees"
+      content "In any case in which the conservator is a Federal agency or an employee of the Government, the provisions of chapters 161 and 171 of title 28 shall apply with respect to such conservator’s liability for acts or omissions performed pursuant to and in the course of the duties and responsibilities of the conservatorship."
+      hash "afd7437b40b55d26b67f4582f38512ddadda57a654b875aa4d46afe83a45a47b"
+    }
+    provision "/us/usc/t12/s209/b" subsection {
+      num "b" "(b)"
+      heading "Other conservators"
+      content "In any case where the conservator is not a conservator described in subsection (a), the conservator shall not be liable for damages in tort or otherwise for acts or omissions performed pursuant to and in the course of the duties and responsibilities of the conservatorship, unless such acts or omissions constitute gross negligence, including any similar conduct or any form of intentional tortious conduct, as determined by a court."
+      hash "29e29b55923dfc4a8bc2db43025d032c8311afee4f465cd371b5de5782d74a0e"
+    }
+    provision "/us/usc/t12/s209/c" subsection {
+      num "c" "(c)"
+      heading "Indemnification"
+      content "The Comptroller" mark "1" 1 " shall have authority to indemnify the conservator on such terms as the Comptroller deems proper."
+      hash "759eb51db60fb2a695451ea0ec907f38472441b0f08dd6f002cf7e2977668613"
+    }
+    hash "a309cb406e147db838b4c9ab8b94dd35f83edee25db8b18f0674006ee2944d76"
+  }
+  credit "(" ["Mar. 9, 1933, ch. 1" -> "/us/act/1933-03-09/ch1"] ", title II, § 209, " ["48 Stat. 5" -> "/us/stat/48/5"] "; " ["Sept. 3, 1954, ch. 1263, § 23" -> "/us/act/1954-09-03/ch1263/s23"] ", " ["68 Stat. 1234" -> "/us/stat/68/1234"] "; " ["Pub. L. 101–73, title VIII, § 806" -> "/us/pl/101/73/tVIII/s806"] ", Aug. 9, 1989, " ["103 Stat. 445" -> "/us/stat/103/445"] ".)"
+  note "/us/usc/t12/s209/note/editorialNotes/pl.101.73/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1989—" ["Pub. L. 101–73" -> "/us/pl/101/73"] " amended section generally. Prior to amendment, section read as follows: “Conservators appointed pursuant to the provisions of this subchapter shall be subject to the provisions of and to the penalties prescribed by sections 334, 656, and 1005 of title 18; and sections 202, 216, 281, 431, 432, and 433 of title 18, in so far as applicable, are extended to apply to contracts, agreements, proceedings, dealings, claims and controversies by or with any such conservator or the Comptroller of the Currency under the provisions of this subchapter.”"
+    p "1954—Act Sept. 3, 1954, corrected references to title 18."
+    hash "a07078f89480e1b735c942b3040aeb9fef3ce3ed6f97b650a39093d6f9d02b2d"
+  }
+  note "/us/usc/t12/s209/note/execDoc/nolaw/exception-as-to-transfer-of-functions" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “Comptroller of the Currency”."
+  }
+  layers {
+    operative "a309cb406e147db838b4c9ab8b94dd35f83edee25db8b18f0674006ee2944d76"
+    enacted "1cc407239e17606bb46c96ef6aaa53f44b091b850a453e92a52351578999aecd"
+    editorial "7370be91100420bca357877c9591cd441d3052f1edfce29ec20c80813a596a4e"
+  }
+}

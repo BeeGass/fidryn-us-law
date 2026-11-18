@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s7452" {
+  within "/us/usc/t7/ch101/schIII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7452" section {
+    num "7452" "§ 7452."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t7/s7452/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "There are authorized to be appropriated for each fiscal year such sums as are necessary to carry out this subchapter."
+      hash "d9c35c25757fc6fa922681163024376f61adae5d948072f2bd9754d86c3e5761"
+    }
+    provision "/us/usc/t7/s7452/b" subsection {
+      num "b" "(b)"
+      heading "Administrative expenses"
+      content "Funds appropriated under subsection (a) shall not be available for payment of the expenses or expenditures of the Board in administering a provision of an order issued under this subchapter."
+      hash "c97bbd086dab799de4a29d8b0ddf91666037fb736e6a82cf4bccf6c76285ea91"
+    }
+    hash "4e832b6075f96a3b8d193575a98625da984babbdcc123555c2a3d57791e3ca9f"
+  }
+  credit "(" ["Pub. L. 104–127, title V, § 543" -> "/us/pl/104/127/tV/s543"] ", Apr. 4, 1996, " ["110 Stat. 1063" -> "/us/stat/110/1063"] ".)"
+  layers {
+    operative "4e832b6075f96a3b8d193575a98625da984babbdcc123555c2a3d57791e3ca9f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "435bc439a76fb29055ec7f234699b1b509e4e57336742324d08e95f7383feab6"
+  }
+}

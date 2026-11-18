@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t12/s5801" {
+  within "/us/usc/t12/ch55"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5801" section {
+    num "5801" "§ 5801."
+    heading "Findings and purpose"
+    provision "/us/usc/t12/s5801/a" subsection {
+      num "a" "(a)"
+      heading "Findings"
+      chapeau "Congress finds that—"
+      provision "/us/usc/t12/s5801/a/1" paragraph {
+        num "1" "(1)"
+        content "LIBOR is used as a benchmark rate in more than $200,000,000,000,000 worth of contracts worldwide;"
+        hash "0818c52e684df2df03c19efad8f0571082c3ac0f895ae246c6c22a5850710d7b"
+      }
+      provision "/us/usc/t12/s5801/a/2" paragraph {
+        num "2" "(2)"
+        content "a significant number of existing contracts that reference LIBOR do not provide for the use of a clearly defined or practicable replacement benchmark rate when LIBOR is discontinued; and"
+        hash "65e117b82ac246f569d9d6c34c556014835d4d7140e28bfa3b56281907747700"
+      }
+      provision "/us/usc/t12/s5801/a/3" paragraph {
+        num "3" "(3)"
+        content "the cessation or nonrepresentativeness of LIBOR could result in disruptive litigation related to existing contracts that do not provide for the use of a clearly defined or practicable replacement benchmark rate."
+        hash "9693eaae45df72cf970873d3887f8808217b4269fcb77bc9870141d68876736a"
+      }
+      hash "3e317a132972db128bbc73254be37baa9fdad097f6fcb390bbf2cb0f3789c2d4"
+    }
+    provision "/us/usc/t12/s5801/b" subsection {
+      num "b" "(b)"
+      heading "Purpose"
+      chapeau "It is the purpose of this chapter—"
+      provision "/us/usc/t12/s5801/b/1" paragraph {
+        num "1" "(1)"
+        content "to establish a clear and uniform process, on a nationwide basis, for replacing LIBOR in existing contracts the terms of which do not provide for the use of a clearly defined or practicable replacement benchmark rate, without affecting the ability of parties to use any appropriate benchmark rate in new contracts;"
+        hash "ede06baa8e15f3458f475ed42c153eeb8b5580c9b1317874e062a2b1e5d8692d"
+      }
+      provision "/us/usc/t12/s5801/b/2" paragraph {
+        num "2" "(2)"
+        content "to preclude litigation related to existing contracts the terms of which do not provide for the use of a clearly defined or practicable replacement benchmark rate;"
+        hash "4ed7fd8dcaecc59b73e53c857a9d2ca821f3f2f1333f95abea6d5ad200e7344a"
+      }
+      provision "/us/usc/t12/s5801/b/3" paragraph {
+        num "3" "(3)"
+        content "to allow existing contracts that reference LIBOR but provide for the use of a clearly defined and practicable replacement rate, to operate according to their terms; and"
+        hash "bceaaf7c713c41b217fc10c2da1dabc12aae9a10e7b1925b44b5f3475e8ecfe8"
+      }
+      provision "/us/usc/t12/s5801/b/4" paragraph {
+        num "4" "(4)"
+        content "to address LIBOR references in Federal law."
+        hash "b2678c34fba53e0b6d170abfad4b094405cd9f950779de60ffdf0739a5d91381"
+      }
+      hash "1ba015da0d423f97f9c5e6d5f9c9056c67e61339431a5346ca735f129689e67c"
+    }
+    hash "1d247acc2f796e939c76a9da9e86b26fe0997e5d00dc904a63ed0e2158513dc6"
+  }
+  credit "(" ["Pub. L. 117–103, div. U, § 102" -> "/us/pl/117/103/dU/s102"] ", Mar. 15, 2022, " ["136 Stat. 825" -> "/us/stat/136/825"] ".)"
+  note "/us/usc/t12/s5801/note/editorialNotes/pl.117.103/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (b), was in the original “this division”, meaning div. U of " ["Pub. L. 117–103" -> "/us/pl/117/103"] ", Mar. 15, 2022, " ["136 Stat. 825" -> "/us/stat/136/825"] ", known as the Adjustable Interest Rate (LIBOR) Act, which is classified principally to this chapter. For complete classification of div. U to the Code, see Short Title note set out below and Tables."
+    hash "8b7be10c1997f676b457b7a03e87ffeeeb1992ac7bf5f247e651b0ade17f0c42"
+  }
+  note "/us/usc/t12/s5801/note/statutoryNotes/pl.117.103/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 117–103, div. U, § 101" -> "/us/pl/117/103/dU/s101"] ", Mar. 15, 2022, " ["136 Stat. 825" -> "/us/stat/136/825"] ", provided that:"
+    quoted "/us/pl/117/103/dU/s101" {
+      p "“This division [enacting this chapter and amending " ["section 77ppp of Title 15" -> "/us/usc/t15/s77ppp"] ", Commerce and Trade, and " ["section 1087–1 of Title 20" -> "/us/usc/t20/s1087–1"] ", Education] may be cited as the ‘Adjustable Interest Rate (LIBOR) Act’.”"
+    }
+    hash "a74e2e971304ae7e26e85f4f5bdecd534481b1017571dbc8ab09d169bb4ec536"
+  }
+  layers {
+    operative "1d247acc2f796e939c76a9da9e86b26fe0997e5d00dc904a63ed0e2158513dc6"
+    enacted "c4735c55397e04a35338cb0abd7bfcba0d1f2cc0b02cd116ebea8b2af3f09324"
+    editorial "296048c241870a969d91b3fa61312a6f9d935bbcd238c308f6d9ae2ca550333e"
+  }
+}

@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t10/s1095g" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1095g" section {
+    num "1095g" "§ 1095g."
+    heading "TRICARE program: waiver of recoupment of erroneous payments caused by administrative error"
+    provision "/us/usc/t10/s1095g/a" subsection {
+      num "a" "(a)"
+      heading "Waiver of Recoupment.—"
+      chapeau "The Secretary of Defense may waive recoupment from an individual who has benefitted from an erroneous TRICARE payment in a case in which each of the following applies:"
+      provision "/us/usc/t10/s1095g/a/1" paragraph {
+        num "1" "(1)"
+        content "The payment was made because of an administrative error by an employee of the Department of Defense or a contractor under the TRICARE program."
+        hash "0555637ba4268fe81ef944bd3a87d6a364a5d73ada2e3b291825c814d5482256"
+      }
+      provision "/us/usc/t10/s1095g/a/2" paragraph {
+        num "2" "(2)"
+        content "The individual (or in the case of a minor, the parent or guardian of the individual) had a good faith, reasonable belief that the individual was entitled to the benefit of such payment under this chapter."
+        hash "d212147b4478ca0417e8620c25ae5c77c3dcc161a4d9ef5240eef7c24e5570b1"
+      }
+      provision "/us/usc/t10/s1095g/a/3" paragraph {
+        num "3" "(3)"
+        content "The individual relied on the expectation of such entitlement."
+        hash "7a81664d4ad5e1e8587d232408323dd8b538eb68e198c5a1c4a47c23e1151f5d"
+      }
+      provision "/us/usc/t10/s1095g/a/4" paragraph {
+        num "4" "(4)"
+        content "The Secretary determines that a waiver of recoupment of such payment is necessary to prevent an injustice."
+        hash "2b22b0031f1132d03b31f150461fb5c3fe33cfb37d2f22285ddb69df1f3ec014"
+      }
+      hash "238d6af2f4e71764bbbb17fa96acda79ff2942bf73182b90dd07996acaeb2404"
+    }
+    provision "/us/usc/t10/s1095g/b" subsection {
+      num "b" "(b)"
+      heading "Responsibility of Contractor.—"
+      content "In any case in which the Secretary waives recoupment under subsection (a) and the administrative error was on the part of a contractor under the TRICARE program, the Secretary shall, consistent with the requirements and procedures of the applicable contract, impose financial responsibility on the contractor for the erroneous payment."
+      hash "f554fc7c7c2e031241f35458148565d6d7b111e4345da383fb5161edc0a8f6d4"
+    }
+    provision "/us/usc/t10/s1095g/c" subsection {
+      num "c" "(c)"
+      heading "Finality of Determinations.—"
+      content "Any determination by the Secretary under this section to waive or decline to waive recoupment under subsection (a) is a final determination and shall not be subject to appeal or judicial review."
+      hash "dc4315ae789a09ce27a6a4302a111a7dc6a24b82f7213f963f1cfce57bbb728a"
+    }
+    hash "dc58e0e2793af8e757cf19d6a5910edc2655763f56670834770be6992ef5bb5d"
+  }
+  credit "(Added " ["Pub. L. 114–92, div. A, title VII, § 711(a)" -> "/us/pl/114/92/dA/tVII/s711/a"] ", Nov. 25, 2015, " ["129 Stat. 864" -> "/us/stat/129/864"] ".)"
+  layers {
+    operative "dc58e0e2793af8e757cf19d6a5910edc2655763f56670834770be6992ef5bb5d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c6002f52cf199b8fc5b6083f40c25c4a8c758f319f60f8fc463e596ac2064628"
+  }
+}

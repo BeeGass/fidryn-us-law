@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t34/s50105" {
+  within "/us/usc/t34/stV/ch501"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s50105" section {
+    num "50105" "§ 50105."
+    heading "Confidentiality of information"
+    chapeau ["Section 10231 of this title" -> "/us/usc/t34/s10231"] " shall apply with respect to—"
+    provision "/us/usc/t34/s50105/1" paragraph {
+      num "1" "(1)"
+      content "information furnished under this chapter,"
+      hash "a294dcddd058dd44b130789654071121898d6b02353079034290466a9f6e92c7"
+    }
+    provision "/us/usc/t34/s50105/2" paragraph {
+      num "2" "(2)"
+      content "criminal history information collected, stored, or disseminated with the support of Federal law enforcement assistance provided under this chapter, and"
+      hash "cfa7a0374c26403f68bcf16e4885c5efa72ad7568fb7a141ca8c9d672848b0ee"
+    }
+    provision "/us/usc/t34/s50105/3" paragraph {
+      num "3" "(3)"
+      content "criminal intelligence systems operating with the support of Federal law enforcement assistance provided under this chapter,"
+      hash "c22e614e33b9ce040e025bf62310de89c83c9ecebd2da8d9dcbe4f74461805a5"
+    }
+    continuation "except that the terms “this chapter” and “this section”, as such terms appear in such " ["section 10231 of this title" -> "/us/usc/t34/s10231"] ", shall be deemed to be references to this chapter and this section, respectively, and a reference to the Office of Justice Programs in such section 10231 shall be deemed to be a reference to the Attorney General."
+    hash "d7e381619860b88696b9d898a8fcdc40384b1b1278fec20407f1bf7708cd8471"
+  }
+  credit "(" ["Pub. L. 98–473, title II, § 609Q" -> "/us/pl/98/473/tII/s609Q"] ", Oct. 12, 1984, " ["98 Stat. 2105" -> "/us/stat/98/2105"] ".)"
+  note "/us/usc/t34/s50105/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 10505 of Title 42" -> "/us/usc/t42/s10505"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "1f6b841e397522f525cbf766606e49180f9e9d769ba2a95cb02f06474db456bf"
+  }
+  layers {
+    operative "d7e381619860b88696b9d898a8fcdc40384b1b1278fec20407f1bf7708cd8471"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d4d4832d849d23f066615141bd17728ed3c9f248aca7b0c96b3e6b303491d6dc"
+  }
+}

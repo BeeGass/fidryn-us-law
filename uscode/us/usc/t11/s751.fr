@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t11/s751" {
+  within "/us/usc/t11/ch7/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s751" section {
+    num "751" "§ 751."
+    heading "Customer name securities"
+    content "The trustee shall deliver any customer name security to or on behalf of the customer entitled to such security, unless such customer has a negative net equity. With the approval of the trustee, a customer may reclaim a customer name security after payment to the trustee, within such period as the trustee allows, of any claim of the debtor against such customer to the extent that such customer will not have a negative net equity after such payment."
+    hash "ed223325bfe6a074d247bf28b8268b8db02246e00863fd3b5f562f3e1ef9af53"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2614" -> "/us/stat/92/2614"] ".)"
+  note "/us/usc/t11/s751/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s751/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 751 requires the trustee to deliver a customer name security to the customer entitled to such security unless the customer has a negative net equity. The customer’s net equity will be negative when the amount owed by the customer to the stockbroker exceeds the liquidation value of the non-customer name securities in the customer’s account. If the customer is a net debtor of the stockbroker, then the trustee may permit the customer to repay debts to the stockbroker so that the customer will no longer be in debt to the stockbroker. If the customer refuses to pay such amount, then the court may order the customer to endorse the security in order that the trustee may liquidate such property."
+    hash "2e890d604455debee78aa5f95e0e0bf769de521ccbece7eb3041aa24f9c1aa7c"
+  }
+  layers {
+    operative "ed223325bfe6a074d247bf28b8268b8db02246e00863fd3b5f562f3e1ef9af53"
+    enacted "938fb757e9f54f81c03a1344ddba6932ddffac70ec18a26c5ee090eaf76c4d4f"
+    editorial "ee402774ddc03ff10d430aff406869b80a3acf091663f21b12bb9208088bfe58"
+  }
+}

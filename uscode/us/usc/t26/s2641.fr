@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t26/s2641" {
+  within "/us/usc/t26/stB/ch13/schE"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s2641" section {
+    num "2641" "§ 2641."
+    heading "Applicable rate"
+    provision "/us/usc/t26/s2641/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      chapeau "For purposes of this chapter, the term “applicable rate” means, with respect to any generation-skipping transfer, the product of—"
+      provision "/us/usc/t26/s2641/a/1" paragraph {
+        num "1" "(1)"
+        content "the maximum Federal estate tax rate, and"
+        hash "2700676a5d20b4c9160dd7ef822ef49e4e79c6205d10a0d0e73cb0495e5ecfc8"
+      }
+      provision "/us/usc/t26/s2641/a/2" paragraph {
+        num "2" "(2)"
+        content "the inclusion ratio with respect to the transfer."
+        hash "dcc024c46107e5f5c66a882f5bb3666c22a363084230ba272cd10daaf00fc45d"
+      }
+      hash "ea17ed2f5eb8fd3c68f23d92dbdf109d8ec5846fbfb1e49fcc5324de390f79a4"
+    }
+    provision "/us/usc/t26/s2641/b" subsection {
+      num "b" "(b)"
+      heading "Maximum Federal estate tax rate"
+      content "For purposes of subsection (a), the term “maximum Federal estate tax rate” means the maximum rate imposed by section 2001 on the estates of decedents dying at the time of the taxable distribution, taxable termination, or direct skip, as the case may be."
+      hash "7e10392125527ca35522434d6dcc005f02dae9b890f2536c62cd4eba87603060"
+    }
+    hash "169ef9eaba14ad706bec6a2b708daa044b03a4cb53fc9ed623fba541d8f0a6f8"
+  }
+  credit "(Added " ["Pub. L. 99–514, title XIV, § 1431(a)" -> "/us/pl/99/514/tXIV/s1431/a"] ", Oct. 22, 1986, " ["100 Stat. 2722" -> "/us/stat/100/2722"] ".)"
+  note "/us/usc/t26/s2641/note/statutoryNotes/pl.99.514/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to generation-skipping transfers (within the meaning of " ["section 2611 of this title" -> "/us/usc/t26/s2611"] ") made after Oct. 22, 1986, except as otherwise provided, see " ["section 1433 of Pub. L. 99–514" -> "/us/pl/99/514/s1433"] ", set out as a note under " ["section 2601 of this title" -> "/us/usc/t26/s2601"] "."
+    hash "3d56e949d803e87bd7e17ae840d46d31ffd77876b07c792f9f3c137c87f11cfd"
+  }
+  note "/us/usc/t26/s2641/note/statutoryNotes/pl.111.312/modification-of-generation-skipping-transfer-tax" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Modification of Generation-Skipping Transfer Tax"
+    p ["Pub. L. 111–312, title III, § 302(c)" -> "/us/pl/111/312/tIII/s302/c"] ", Dec. 17, 2010, " ["124 Stat. 3302" -> "/us/stat/124/3302"] ", provided that:"
+    quoted "/us/pl/111/312/tIII/s302/c" {
+      p "“In the case of any generation-skipping transfer made after December 31, 2009, and before January 1, 2011, the applicable rate determined under section 2641(a) of the Internal Revenue Code of 1986 shall be zero.”"
+    }
+    hash "99e0ebf9fcd3807caa99c740f64415dc88b70844fcc56e37a532c24760a07646"
+  }
+  definition "/us/usc/t26/s2641/a" {
+    term "applicable rate"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t26/stB/ch13"
+    basis restated
+  }
+  definition "/us/usc/t26/s2641/b" {
+    term "maximum Federal estate tax rate"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "169ef9eaba14ad706bec6a2b708daa044b03a4cb53fc9ed623fba541d8f0a6f8"
+    enacted "7d2e70106be0778c46d4ba9021431b254b4fa87cff660eb41e200225a66e4b18"
+    editorial "056fd4fe50742a35f6ae905fabd4095d672d793d043e2f8680130cf87fe0c2ec"
+  }
+}

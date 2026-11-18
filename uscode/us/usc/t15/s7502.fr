@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t15/s7502" {
+  within "/us/usc/t15/ch101"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7502" section {
+    num "7502" "§ 7502."
+    heading "Program coordination"
+    provision "/us/usc/t15/s7502/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "The President shall establish a National Nanotechnology Coordination Office, with a Director and full-time staff, which shall—"
+      provision "/us/usc/t15/s7502/a/1" paragraph {
+        num "1" "(1)"
+        content "provide technical and administrative support to the Council and the Advisory Panel;"
+        hash "0abd3ee22db4c731c866ccb42ce106cef01f9c80de08d0d4ed309dc7faf14bc2"
+      }
+      provision "/us/usc/t15/s7502/a/2" paragraph {
+        num "2" "(2)"
+        content "serve as the point of contact on Federal nanotechnology activities for government organizations, academia, industry, professional societies, State nanotechnology programs, interested citizen groups, and others to exchange technical and programmatic information;"
+        hash "265ab4c3ea1cec3d3c1d289d83b9b2053fe732f89e78fd35311f64ac43fb78e1"
+      }
+      provision "/us/usc/t15/s7502/a/3" paragraph {
+        num "3" "(3)"
+        content "conduct public outreach, including dissemination of findings and recommendations of the Advisory Panel, as appropriate; and"
+        hash "4c6da4ffed390393156d18e6a0ff9895b53be56c86e35ce31b297866bdbe184b"
+      }
+      provision "/us/usc/t15/s7502/a/4" paragraph {
+        num "4" "(4)"
+        content "promote access to and early application of the technologies, innovations, and expertise derived from Program activities to agency missions and systems across the Federal Government, and to United States industry, including startup companies."
+        hash "ad725f64984f123907cbbc540d9a2fc3ef8e3ed73097d5414dff5f134a327245"
+      }
+      hash "8143ac5df67a90cfbca8740bc4c741054fdb293e730c45b6d2bbd95e3c67b7b4"
+    }
+    provision "/us/usc/t15/s7502/b" subsection {
+      num "b" "(b)"
+      heading "Funding"
+      content "The National Nanotechnology Coordination Office shall be funded through interagency funding in accordance with " ["section 631 of Public Law 108–7" -> "/us/pl/108/7/s631"] "."
+      hash "709659a24ac028d89bba2fa4d770720f5b76898d7a88f2d153387e67fdb201d3"
+    }
+    provision "/us/usc/t15/s7502/c" subsection {
+      num "c" "(c)"
+      heading "Report"
+      chapeau "Within 90 days after December 3, 2003, the Director of the Office of Science and Technology Policy shall report to the Senate Committee on Commerce, Science, and Transportation, and the House of Representatives Committee on Science on the funding of the National Nanotechnology Coordination Office. The report shall include—"
+      provision "/us/usc/t15/s7502/c/1" paragraph {
+        num "1" "(1)"
+        content "the amount of funding required to adequately fund the Office;"
+        hash "793bfea924eacc2b92ffff03b2b1bb856f0f4a44d081ee049075256989e64d85"
+      }
+      provision "/us/usc/t15/s7502/c/2" paragraph {
+        num "2" "(2)"
+        content "the adequacy of existing mechanisms to fund this Office; and"
+        hash "b1d702e705eb8501ae90d5f9e0fbad88bd4ba0493982994e43e2a2978bcce526"
+      }
+      provision "/us/usc/t15/s7502/c/3" paragraph {
+        num "3" "(3)"
+        content "the actions taken by the Director to ensure stable funding of this Office."
+        hash "eb574a12327736930763157fdfb30770446efa3ccae37ca709c2c879ec00158e"
+      }
+      hash "6d98c3aa65b436ab909a44a753e29219ad6b6d2d0fcf57f479fc5995ba247e20"
+    }
+    hash "097ce57e224ccadf3b039c0628a3fb19631545ef53d352fe51ff41bec03b32cc"
+  }
+  credit "(" ["Pub. L. 108–153, § 3" -> "/us/pl/108/153/s3"] ", Dec. 3, 2003, " ["117 Stat. 1926" -> "/us/stat/117/1926"] ".)"
+  note "/us/usc/t15/s7502/note/editorialNotes/pl.108.7/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 631 of Public Law 108–7" -> "/us/pl/108/7/s631"] ", referred to in subsec. (b), is " ["section 631 of Pub. L. 108–7" -> "/us/pl/108/7/s631"] ", div. J, title VI, Feb. 20, 2003, " ["117 Stat. 471" -> "/us/stat/117/471"] ", which is not classified to the Code."
+    hash "fe2e4f53f5196be7bbb96c4ad2deaaf06ea1646b98f0b9950954cad018a08114"
+  }
+  note "/us/usc/t15/s7502/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011."
+    hash "f65b516cd36f3f6a1e0ff467e7507cf17d6c88f83dcc2aef7a146886053948ba"
+  }
+  layers {
+    operative "097ce57e224ccadf3b039c0628a3fb19631545ef53d352fe51ff41bec03b32cc"
+    enacted "e203ebf97fb80d0fba6cf0ac32e6ccd78c3a60c3486f2c86da15ddf10ade336c"
+    editorial "1a4ef483018c17a5108017ed036d056289ae5ff120827537f5dbc6002c004691"
+  }
+}

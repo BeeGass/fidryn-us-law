@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t16/s7901" {
+  within "/us/usc/t16/ch98/schI"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7901" section {
+    num "7901" "§ 7901."
+    heading "Congressional declaration of national policy"
+    provision "/us/usc/t16/s7901/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Congress declares that it is the policy of the United States that Federal departments and agencies, in accordance with the missions of the departments and agencies, Executive Orders 12962 and 13443 (60 Fed. Reg. 30769 (June 7, 1995); 72 Fed. Reg. 46537 (August 16, 2007)), and applicable law, shall—"
+      provision "/us/usc/t16/s7901/a/1" paragraph {
+        num "1" "(1)"
+        content "facilitate the expansion and enhancement of hunting, fishing, and recreational shooting opportunities on Federal land, in consultation with the Wildlife and Hunting Heritage Conservation Council, the Sport Fishing and Boating Partnership Council, State and Tribal fish and wildlife agencies, and the public;"
+        hash "a87a02dd31df2c56236c20127ad550be7a716696d6777043ad11896a1c3aceac"
+      }
+      provision "/us/usc/t16/s7901/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "conserve and enhance aquatic systems and the management of game species and the habitat of those species on Federal land, including through hunting and fishing, in a manner that respects—"
+        provision "/us/usc/t16/s7901/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "State management authority over wildlife resources; and"
+          hash "25c4f9370fdfce1f5d499f7a2059968458399caa6e41e1eef057d59bfb79b206"
+        }
+        provision "/us/usc/t16/s7901/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "private property rights; and"
+          hash "e6a8400218a2940f3546610154d62b3641199e2e9a8c63e43211dacc604f86ea"
+        }
+        hash "e30dd06af3c019412871246c683c05109fdbfa8af23902503204bb66c8f6d2c7"
+      }
+      provision "/us/usc/t16/s7901/a/3" paragraph {
+        num "3" "(3)"
+        content "consider hunting, fishing, and recreational shooting opportunities as part of all Federal plans for land, resource, and travel management."
+        hash "710c1547104bac850dbde229035209daee5b37452a820860bf14d249ac95687f"
+      }
+      hash "5770484264f5fbbba74e4934d061f8c40f45c69a65eb9a5bc112d824de372cc6"
+    }
+    provision "/us/usc/t16/s7901/b" subsection {
+      num "b" "(b)"
+      heading "Exclusion"
+      content "In this title," mark "1" 1 " the term “fishing” does not include commercial fishing in which fish are harvested, either in whole or in part, that are intended to enter commerce through sale."
+      hash "0913d9d3c5713ca7c051e86e932498cf2a348e8ea24af9ec2c272df5a90dac81"
+    }
+    hash "11a3c511ad74b5bcd013d2c4d3c9f401928f0c26936135502ed11b8fbaa4b30f"
+  }
+  credit "(" ["Pub. L. 116–9, title IV, § 4001" -> "/us/pl/116/9/tIV/s4001"] ", Mar. 12, 2019, " ["133 Stat. 756" -> "/us/stat/133/756"] ".)"
+  note "/us/usc/t16/s7901/note/editorialNotes/pl.116.9/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Executive Order 12962, referred to in subsec. (a), is Ex. Ord. No. 12962, June 7, 1995, 60 F.R. 30769, which is set out as a note under " ["section 1801 of this title" -> "/us/usc/t16/s1801"] "."
+    p "Executive Order 13443, referred to in subsec. (a), is Ex. Ord. No. 13443, Aug. 16, 2007, 72 F.R. 46537, which is set out as a note under " ["section 661 of this title" -> "/us/usc/t16/s661"] "."
+    p "This title, referred to in subsec. (b), means title IV of " ["Pub. L. 116–9" -> "/us/pl/116/9"] ", Mar. 12, 2019, " ["133 Stat. 756" -> "/us/stat/133/756"] ", which enacted this chapter and amended " ["section 704 of this title" -> "/us/usc/t16/s704"] ", " ["section 504 of Title 5" -> "/us/usc/t5/s504"] ", Government Organization and Employees, " ["section 2412 of Title 28" -> "/us/usc/t28/s2412"] ", Judiciary and Judicial Procedure, and " ["section 1304 of Title 31" -> "/us/usc/t31/s1304"] ", Money and Finance. For complete classification of title IV to the Code, see Tables."
+    hash "a6bec7988b1c5aaeb2755ba7bcb03f53b15dba5535fbf2050fb6f272a9498922"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t16/s7901/b" {
+    term "fishing"
+    kind does_not_include
+    words "In this title"
+    region "/us/usc/t16"
+    basis restated
+    see_note "/us/usc/t16/s7901/note/editorialNotes/pl.116.9/references-in-text"
+  }
+  layers {
+    operative "11a3c511ad74b5bcd013d2c4d3c9f401928f0c26936135502ed11b8fbaa4b30f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bd87688ec2c097382c2136f965c7a6cc710697671aa669c186b121d04422cd46"
+  }
+}

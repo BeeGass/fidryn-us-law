@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s104b" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s104b" section {
+    num "104b" "§ 104b."
+    heading "Transferred"
+    status transferred
+    hash "1ad418f1e6a75d0e81aa739aa8d8f84b1114c83c73fe813dbbdd2b6039795211"
+  }
+  note "/us/usc/t2/s104b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 104b was editorially reclassified as " ["section 5535 of this title" -> "/us/usc/t2/s5535"] "."
+    hash "b2d7130c45ee1c23e4d9d2c85069b7da60feaf174f40a06cb39f3d8bff27e487"
+  }
+  note "/us/usc/t2/s104b/note/statutoryNotes/pl.105.275/reporting-payments-made-to-witnesses-before-committee-on-sta" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Reporting Payments Made to Witnesses Before Committee on Standards of Official Conduct"
+    p ["Pub. L. 105–275, title I, § 105" -> "/us/pl/105/275/tI/s105"] ", Oct. 21, 1998, " ["112 Stat. 2439" -> "/us/stat/112/2439"] ", which related to reporting payments made to witnesses before Committee on Standards of Official Conduct, was editorially reclassified as " ["section 4713 of this title" -> "/us/usc/t2/s4713"] "."
+    hash "f08ad9e95660dca01f3f2d6a6397c3cf8d21aac370b8d591dfdf65ff86ab9268"
+  }
+  layers {
+    operative "1ad418f1e6a75d0e81aa739aa8d8f84b1114c83c73fe813dbbdd2b6039795211"
+    enacted "b0a1bf83937eff5e02013f8170cacda67a4c87866c3bd30485abb5b001e317f9"
+    editorial "c5dc5e09d9f1e08ea8a174f4a81249c4fa7409fae681319f2007fe8db588ae96"
+  }
+}

@@ -1,0 +1,129 @@
+edition 2
+module "/us/usc/t10/s12521" {
+  within "/us/usc/t10/stE/ptII/ch1214"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12521" section {
+    num "12521" "§ 12521."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t10/s12521/1" paragraph {
+      num "1" "(1)"
+      content "The term “insurance program” means the Ready Reserve Mobilization Income Insurance Program established under " ["section 12522 of this title" -> "/us/usc/t10/s12522"] "."
+      hash "1ac2e314a0f9571a6dc52debeec51bd9c98032bf0258dd86cfc3a1ca81acce0e"
+    }
+    provision "/us/usc/t10/s12521/2" paragraph {
+      num "2" "(2)"
+      chapeau "The term “covered service” means active duty performed by a member of a reserve component under an order to active duty for a period of more than 30 days which specifies that the member’s service—"
+      provision "/us/usc/t10/s12521/2/A" subparagraph {
+        num "A" "(A)"
+        content "is in support of an operational mission for which members of the reserve components have been ordered to active duty without their consent; or"
+        hash "49e24af234ff6adaea7742a2b6751396f3731019b2784676328a09a0ceef3bcc"
+      }
+      provision "/us/usc/t10/s12521/2/B" subparagraph {
+        num "B" "(B)"
+        content "is in support of forces activated during a period of war declared by Congress or a period of national emergency declared by the President or Congress."
+        hash "1fa67340dd4da291b4164a9c37e36bce8f7bffe5601840ffec3e434e72abad95"
+      }
+      hash "5b8a7ca3d030d7408d32833fed7868f6110defa3602fe61ffdbded0fa1b05a91"
+    }
+    provision "/us/usc/t10/s12521/3" paragraph {
+      num "3" "(3)"
+      content "The term “insured member” means a member of the Ready Reserve who is enrolled for coverage under the insurance program in accordance with " ["section 12524 of this title" -> "/us/usc/t10/s12524"] "."
+      hash "233621781008b72cbfec63dca2165756c6392e63f52efb4195a24f01e62cbd78"
+    }
+    provision "/us/usc/t10/s12521/4" paragraph {
+      num "4" "(4)"
+      content "The term “Secretary” means the Secretary of Defense."
+      hash "bedb7946ce319ea499343e663b6310adab1bfcef1adb3e8276100ce1b2cec45f"
+    }
+    provision "/us/usc/t10/s12521/5" paragraph {
+      num "5" "(5)"
+      content "The term “Department” means the Department of Defense."
+      hash "a4e38f94efd7ce05ea97ae21816bc885ce91496e8f881643a382477ce52fc1de"
+    }
+    provision "/us/usc/t10/s12521/6" paragraph {
+      num "6" "(6)"
+      content "The term “Board of Actuaries” means the Department of Defense Board of Actuaries under " ["section 183 of this title" -> "/us/usc/t10/s183"] "."
+      hash "b43aca4b212fea9f0c86eed8df5d3afc1b3c45679d38fd4322858a3498b0841a"
+    }
+    provision "/us/usc/t10/s12521/7" paragraph {
+      num "7" "(7)"
+      content "The term “Fund” means the Reserve Mobilization Income Insurance Fund established by " ["section 12528(a) of this title" -> "/us/usc/t10/s12528/a"] "."
+      hash "65ef65c27fb55ead2ea7e4e6ff53f5d1e222ebdf85e58828ae3f185d9280f415"
+    }
+    hash "bbbb7bd307d1e9f582ed7b3eabf91b476ed1eeae9442b76a2ae7b5645768fb5c"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title V, § 512(a)(1)" -> "/us/pl/104/106/dA/tV/s512/a/1"] ", Feb. 10, 1996, " ["110 Stat. 299" -> "/us/stat/110/299"] "; amended " ["Pub. L. 110–181, div. A, title IX, § 906(c)(4)" -> "/us/pl/110/181/dA/tIX/s906/c/4"] ", Jan. 28, 2008, " ["122 Stat. 277" -> "/us/stat/122/277"] ".)"
+  note "/us/usc/t10/s12521/note/editorialNotes/pl.110.181/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2008—Par. (6). " ["Pub. L. 110–181" -> "/us/pl/110/181"] " substituted “Department of Defense Board of Actuaries under " ["section 183 of this title" -> "/us/usc/t10/s183"] "” for “Department of Defense Education Benefits Board of Actuaries referred to in " ["section 2006(e)(1) of this title" -> "/us/usc/t10/s2006/e/1"] "”."
+    hash "011466c14c3da86f88c28e21f6dc20d449a411466e0dd4fa020a453b0720604d"
+  }
+  note "/us/usc/t10/s12521/note/statutoryNotes/pl.104.106/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 104–106, div. A, title V, § 512(b)" -> "/us/pl/104/106/dA/tV/s512/b"] ", Feb. 10, 1996, " ["110 Stat. 305" -> "/us/stat/110/305"] ", provided that:"
+    quoted "/us/pl/104/106/dA/tV/s512/b" {
+      p "“The insurance program provided for in chapter 1214 of title 10, United States Code, as added by subsection (a), and the requirement for deductions and contributions for that program shall take effect on September 30, 1996, or on any earlier date declared by the Secretary and published in the Federal Register.”"
+    }
+    hash "7e18508864c0702297018f28a07cc48633f23959056252cc9b8cee61c3e9fdb1"
+  }
+  definition "/us/usc/t10/s12521/1" {
+    term "insurance program"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  definition "/us/usc/t10/s12521/2" {
+    term "covered service"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  definition "/us/usc/t10/s12521/3" {
+    term "insured member"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  definition "/us/usc/t10/s12521/4" {
+    term "Secretary"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  definition "/us/usc/t10/s12521/5" {
+    term "Department"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  definition "/us/usc/t10/s12521/6" {
+    term "Board of Actuaries"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  definition "/us/usc/t10/s12521/7" {
+    term "Fund"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1214"
+    basis enacted
+  }
+  layers {
+    operative "bbbb7bd307d1e9f582ed7b3eabf91b476ed1eeae9442b76a2ae7b5645768fb5c"
+    enacted "66ac62de8fabb56713f1af3c5b95da7ccf9522b5dff1a1b2034f9fa307af400d"
+    editorial "8af2de3575cdd5b89779f4fb6503b6df63f72e57ab061667f648ea31eb272e32"
+  }
+}

@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t33/s2502" {
+  within "/us/usc/t33/ch38"
+  source "usc33.xml"
+  positive_law false
+  provision "/us/usc/t33/s2502" section {
+    num "2502" "§ 2502."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter:"
+    provision "/us/usc/t33/s2502/1" paragraph {
+      num "1" "(1)"
+      heading "Potentially infectious medical waste"
+      content "The term “potentially infectious medical waste” includes isolation wastes; infectious agents; human blood and blood products; pathological wastes; sharps; body parts; contaminated bedding; surgical wastes; and other disposable medical equipment and material that may pose a risk to the public health, welfare or the marine environment."
+      hash "8e997f04e95b7bbff04d32cf17a86721b88d22b76083d639d6f37edd4a8a5219"
+    }
+    provision "/us/usc/t33/s2502/2" paragraph {
+      num "2" "(2)"
+      heading "Public vessel"
+      content "The term “public vessel” means a vessel of any type whatsoever (including hydrofoils, air-cushion vehicles, submersibles, floating craft whether propelled or not, and fixed or floating platforms) that is owned, or demise chartered, and operated by the United States Government, and is not engaged in commercial service."
+      hash "0710231bd4a1acdcdb88972883b093195ccb3c5361966a345fa5edc3a3e3fabd"
+    }
+    hash "616453acca49b23e5bf0d6aa20bab88a754de56ea10939b567305234194c57e4"
+  }
+  credit "(" ["Pub. L. 100–688, title III, § 3103" -> "/us/pl/100/688/tIII/s3103"] ", Nov. 18, 1988, " ["102 Stat. 4152" -> "/us/stat/102/4152"] ".)"
+  definition "/us/usc/t33/s2502/1" {
+    term "potentially infectious medical waste"
+    kind includes
+    words "For the purposes of this chapter"
+    region "/us/usc/t33/ch38"
+    basis restated
+  }
+  definition "/us/usc/t33/s2502/2" {
+    term "public vessel"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t33/ch38"
+    basis restated
+  }
+  layers {
+    operative "616453acca49b23e5bf0d6aa20bab88a754de56ea10939b567305234194c57e4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "62e9941a727fbbb25e151f44af084adb79ca5539711a43b3a029bf1826894ef0"
+  }
+}

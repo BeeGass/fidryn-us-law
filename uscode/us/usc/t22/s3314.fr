@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t22/s3314" {
+  within "/us/usc/t22/ch48"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s3314" section {
+    num "3314" "§ 3314."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t22/s3314/1" paragraph {
+      num "1" "(1)"
+      content "the term “laws of the United States” includes any statute, rule, regulation, ordinance, order, or judicial rule of decision of the United States or any political subdivision thereof; and"
+      hash "cbe201729b3e687629198e34ced2b06085c0b1f6bda7d38a2ec48a77e28bbcc4"
+    }
+    provision "/us/usc/t22/s3314/2" paragraph {
+      num "2" "(2)"
+      content "the term “Taiwan” includes, as the context may require, the islands of Taiwan and the Pescadores, the people on those islands, corporations and other entities and associations created or organized under the laws applied on those islands, and the governing authorities on Taiwan recognized by the United States as the Republic of China prior to January 1, 1979, and any successor governing authorities (including political subdivisions, agencies, and instrumentalities thereof)."
+      hash "594cf44b84d9258fe723e307231b7f3dd50aa79fdbdc7f283189da8c24f865dd"
+    }
+    hash "f973857621f2d61ea0a2f0f2a058eb4ba32179bc0b3af336e59048df0073fe4e"
+  }
+  credit "(" ["Pub. L. 96–8, § 15" -> "/us/pl/96/8/s15"] ", Apr. 10, 1979, " ["93 Stat. 20" -> "/us/stat/93/20"] ".)"
+  note "/us/usc/t22/s3314/note/statutoryNotes/pl.96.8/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective as of January 1, 1979, see " ["section 18 of Pub. L. 96–8" -> "/us/pl/96/8/s18"] ", set out as a note under " ["section 3301 of this title" -> "/us/usc/t22/s3301"] "."
+    hash "0dc6ce8bc89fe6ae9e4c1966b16312e98c33e8b09389d08d25362ab27aa8d057"
+  }
+  definition "/us/usc/t22/s3314/1" {
+    term "laws of the United States"
+    kind includes
+    words "For purposes of this chapter"
+    region "/us/usc/t22/ch48"
+    basis restated
+  }
+  definition "/us/usc/t22/s3314/2" {
+    term "Taiwan"
+    kind includes
+    words "For purposes of this chapter"
+    region "/us/usc/t22/ch48"
+    basis restated
+  }
+  layers {
+    operative "f973857621f2d61ea0a2f0f2a058eb4ba32179bc0b3af336e59048df0073fe4e"
+    enacted "5b7c8730eae95c4fb6ccc55bfc469755f55f7f6227e044c9cfde862e7d2f1639"
+    editorial "b750f62406590722fa6cad8b0ef195ae7eb0921af737fa6a940e78aafa5f047a"
+  }
+}

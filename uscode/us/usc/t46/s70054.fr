@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t46/s70054" {
+  within "/us/usc/t46/stVII/ch700/schVI"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s70054" section {
+    num "70054" "§ 70054."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t46/s70054/1" paragraph {
+      num "1" "(1)"
+      heading "United states.—"
+      content "The term “United States” includes all territory and waters, continental or insular, subject to the jurisdiction of the United States."
+      hash "d6f34a23ca9305cd1391d16461ec5d5b50f74bf34633c25ca992f063e247b6fa"
+    }
+    provision "/us/usc/t46/s70054/2" paragraph {
+      num "2" "(2)"
+      heading "Territorial waters.—"
+      content "The term “territorial waters of the United States” includes all waters of the territorial sea of the United States as described in Presidential Proclamation 5928 of December 27, 1988."
+      hash "a238d019896f714e8b4ef449d4fdc8c8f576d924927ae190d81dd26311a58cfe"
+    }
+    hash "6bf03b19ded383f09932d6dfa8f468c7ffe640bb7e9c855e5a12e7486c46cf70"
+  }
+  credit "(Added " ["Pub. L. 115–282, title IV, § 407(a)" -> "/us/pl/115/282/tIV/s407/a"] ", Dec. 4, 2018, " ["132 Stat. 4266" -> "/us/stat/132/4266"] ".)"
+  note "/us/usc/t46/s70054/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Presidential Proclamation Number 5928, referred to in par. (2), is Proc. No. 5928, Dec. 27, 1988, 54 F.R. 777, which is set out as a note under " ["section 1331 of Title 43" -> "/us/usc/t43/s1331"] ", Public Lands."
+    hash "a27601fbcd236d4fdae8e124a4f9aee629dabd05ea4c86892aceafa93bb46d0e"
+  }
+  definition "/us/usc/t46/s70054/1" {
+    term "United States"
+    kind includes
+    words "In this subchapter"
+    region "/us/usc/t46/stVII/ch700/schVI"
+    basis enacted
+  }
+  definition "/us/usc/t46/s70054/2" {
+    term "territorial waters of the United States"
+    kind includes
+    words "In this subchapter"
+    region "/us/usc/t46/stVII/ch700/schVI"
+    basis enacted
+  }
+  layers {
+    operative "6bf03b19ded383f09932d6dfa8f468c7ffe640bb7e9c855e5a12e7486c46cf70"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fd66997f91bf96efbbd49c8504c1a7f34679e55339dec0bbd55a263262e59cf7"
+  }
+}

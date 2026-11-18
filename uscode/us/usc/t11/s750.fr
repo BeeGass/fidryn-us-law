@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t11/s750" {
+  within "/us/usc/t11/ch7/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s750" section {
+    num "750" "§ 750."
+    heading "Distribution of securities"
+    content "The trustee may not distribute a security except under " ["section 751 of this title" -> "/us/usc/t11/s751"] "."
+    hash "b948149c3f89beb128b23f4dbe3d8050ded88482845f0612c5d777fffc422d15"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2614" -> "/us/stat/92/2614"] ".)"
+  note "/us/usc/t11/s750/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s750/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 750 forbids the trustee from distributing a security other than a customer name security. The term “distribution” refers to a distribution to customers in satisfaction of net equity claims and is not intended to preclude the trustee from liquidating securities under proposed " ["11 U.S.C. 748" -> "/us/usc/t11/s748"] "."
+    hash "d2465d398785fee7c84c12f279a96f9db67d20a717c94c7544e59fc164d3d625"
+  }
+  layers {
+    operative "b948149c3f89beb128b23f4dbe3d8050ded88482845f0612c5d777fffc422d15"
+    enacted "c7ce87289599b6e10542d5521567b2dfc0bf82816259b4be3cc14207cb6edfaa"
+    editorial "dd42b47059efa171d277363ea7c048f132f11d35c8396ca37c17acdaa790ec99"
+  }
+}

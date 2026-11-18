@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t18/s1924" {
+  within "/us/usc/t18/ptI/ch93"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1924" section {
+    num "1924" "§ 1924."
+    heading "Unauthorized removal and retention of classified documents or material"
+    provision "/us/usc/t18/s1924/a" subsection {
+      num "a" "(a)"
+      content "Whoever, being an officer, employee, contractor, or consultant of the United States, and, by virtue of his office, employment, position, or contract, becomes possessed of documents or materials containing classified information of the United States, knowingly removes such documents or materials without authority and with the intent to retain such documents or materials at an unauthorized location shall be fined under this title or imprisoned for not more than five years, or both."
+      hash "88abdb3e7ae81e09ba5387ffd07954a42fed57cbdb2b07c5e1d0c8b1b8713f24"
+    }
+    provision "/us/usc/t18/s1924/b" subsection {
+      num "b" "(b)"
+      content "For purposes of this section, the provision of documents and materials to the Congress shall not constitute an offense under subsection (a)."
+      hash "6e6343341d034bb2fd0d6bf29f24922630e7d81ad6b03959e8fc63aebfb79ee2"
+    }
+    provision "/us/usc/t18/s1924/c" subsection {
+      num "c" "(c)"
+      content "In this section, the term “classified information of the United States” means information originated, owned, or possessed by the United States Government concerning the national defense or foreign relations of the United States that has been determined pursuant to law or Executive order to require protection against unauthorized disclosure in the interests of national security."
+      hash "b818bc14f2ec4991fa005f64601f9e10950c2cff108626b61d48dea8df2a97a7"
+    }
+    hash "7066941838004cc2b1952cd3595a4ee6c6fb758566655b8c35be5143a8f15c92"
+  }
+  credit "(Added " ["Pub. L. 103–359, title VIII, § 808(a)" -> "/us/pl/103/359/tVIII/s808/a"] ", Oct. 14, 1994, " ["108 Stat. 3453" -> "/us/stat/108/3453"] "; amended " ["Pub. L. 107–273, div. B, title IV, § 4002(d)(1)(C)(i)" -> "/us/pl/107/273/dB/tIV/s4002/d/1/C/i"] ", Nov. 2, 2002, " ["116 Stat. 1809" -> "/us/stat/116/1809"] "; " ["Pub. L. 115–118, title II, § 202" -> "/us/pl/115/118/tII/s202"] ", Jan. 19, 2018, " ["132 Stat. 19" -> "/us/stat/132/19"] ".)"
+  note "/us/usc/t18/s1924/note/editorialNotes/pl.115.118/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (a). " ["Pub. L. 115–118" -> "/us/pl/115/118"] " substituted “five years” for “one year”."
+    p "2002—Subsec. (a). " ["Pub. L. 107–273" -> "/us/pl/107/273"] " substituted “under this title” for “not more than $1,000,”."
+    hash "212d764606e74c9417273862c2061233320b02cd237ff0ef97cbf7714de0143e"
+  }
+  definition "/us/usc/t18/s1924/c" {
+    term "classified information of the United States"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s1924"
+    basis enacted
+  }
+  layers {
+    operative "7066941838004cc2b1952cd3595a4ee6c6fb758566655b8c35be5143a8f15c92"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "58b9988ceb53578cbe5fd482cba1dc43f4e1b9d600a028e9d659021f707dc4d4"
+  }
+}

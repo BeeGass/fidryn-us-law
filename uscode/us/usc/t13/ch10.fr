@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t13/ch10" {
+  within "/us/usc/t13"
+  source "usc13.xml"
+  positive_law true
+  container "/us/usc/t13/ch10" chapter {
+    num "10" "CHAPTER 10—"
+    heading "EXCHANGE OF CENSUS INFORMATION"
+    member "/us/usc/t13/s401"
+    member "/us/usc/t13/s402"
+    hash "47651e8b3a275e68e65003d1d3944f6ff2a53f944b7614d55a97cf5695a3d4db"
+  }
+  note "/us/usc/t13/ch10/note/editorialNotes/pl.107.347/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—" ["Pub. L. 107–347, title V, § 526(b)(2)" -> "/us/pl/107/347/tV/s526/b/2"] ", Dec. 17, 2002, " ["116 Stat. 2970" -> "/us/stat/116/2970"] ", added item 402."
+    hash "d0a284ccd42f0b9c01d1e6b0892ce6c1f1531b891c2388356d9578a603a118b5"
+  }
+  layers {
+    operative "47651e8b3a275e68e65003d1d3944f6ff2a53f944b7614d55a97cf5695a3d4db"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "daf56fe280f52a488e15cd95ee533494354134278c2b09d5d32b34355ebe1d56"
+  }
+}

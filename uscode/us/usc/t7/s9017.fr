@@ -1,0 +1,525 @@
+edition 2
+module "/us/usc/t7/s9017" {
+  within "/us/usc/t7/ch115/schI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s9017" section {
+    num "9017" "§ 9017."
+    heading "Agriculture risk coverage"
+    provision "/us/usc/t7/s9017/a" subsection {
+      num "a" "(a)"
+      heading "Agriculture risk coverage payments"
+      chapeau "If all of the producers on a farm make the election under " ["section 9015(a) of this title" -> "/us/usc/t7/s9015/a"] " to obtain agriculture risk coverage, the Secretary shall make agriculture risk coverage payments (beginning with the 2019 crop year, based on the physical location of the farm) to producers on the farm if the Secretary determines that, for any of the 2014 through 2018 crop years or the 2019 through 2031 crop years, as applicable—"
+      provision "/us/usc/t7/s9017/a/1" paragraph {
+        num "1" "(1)"
+        content "the actual crop revenue determined under subsection (b) for the crop year; is less than"
+        hash "2c228ac272af34780272cbac71c526f260041928812adc8fcfad9df82a8e97a1"
+      }
+      provision "/us/usc/t7/s9017/a/2" paragraph {
+        num "2" "(2)"
+        content "the agriculture risk coverage guarantee determined under subsection (c) for the crop year."
+        hash "ad9cbd078af7486da46b324388f861694f2da598c3d1982d23df73c32e67b3fe"
+      }
+      hash "2b02dccb6a0dc7038c61e58b611c097927f8599de661c6a5492c22876f946a84"
+    }
+    provision "/us/usc/t7/s9017/b" subsection {
+      num "b" "(b)"
+      heading "Actual crop revenue"
+      provision "/us/usc/t7/s9017/b/1" paragraph {
+        num "1" "(1)"
+        heading "County coverage"
+        chapeau "In the case of county coverage, the amount of the actual crop revenue for a county for a crop year of a covered commodity shall be equal to the product obtained by multiplying—"
+        provision "/us/usc/t7/s9017/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "the actual average county yield per planted acre for the covered commodity, as determined by the Secretary; and"
+          hash "2ca7901760f99ae97323dbe2092206dc5051a7f69b04531e82a356237acee492"
+        }
+        provision "/us/usc/t7/s9017/b/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "the higher of—"
+          provision "/us/usc/t7/s9017/b/1/B/i" clause {
+            num "i" "(i)"
+            content "the national average market price received by producers during the 12-month marketing year for the covered commodity, as determined by the Secretary; or"
+            hash "096663654a493925f6fd4dbe4eab4359138f3984ce31d548e34c12960ef97dd7"
+          }
+          provision "/us/usc/t7/s9017/b/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "the national average loan rate for a marketing assistance loan for the covered commodity in effect for such crop year under subchapter II."
+            hash "d66bc6230830912edc73c45382a73159de95368c3f63e0428cccddad1e81ceb7"
+          }
+          hash "d9f6f4c240a0e72394bfaa4f600d06af2a84b89dd3603fe71bf6e502b1bcdf1b"
+        }
+        hash "263d405be8255eb11ea3ef75997de99cb8d4d140aa877307698fc307c68e94f3"
+      }
+      provision "/us/usc/t7/s9017/b/2" paragraph {
+        num "2" "(2)"
+        heading "Individual coverage"
+        chapeau "In the case of individual coverage, the amount of the actual crop revenue for a producer on a farm for a crop year shall be based on the producer’s share of all covered commodities planted on all farms for which individual coverage has been selected and in which the producer has an interest, to be determined by the Secretary as follows:"
+        provision "/us/usc/t7/s9017/b/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "For each covered commodity, the product obtained by multiplying—"
+          provision "/us/usc/t7/s9017/b/2/A/i" clause {
+            num "i" "(i)"
+            content "the total production of the covered commodity on such farms, as determined by the Secretary; and"
+            hash "8bb1f4184c59985713cc12e10b8997d7f6a38ec065442a71ed395a99dec37713"
+          }
+          provision "/us/usc/t7/s9017/b/2/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "the higher of—"
+            provision "/us/usc/t7/s9017/b/2/A/ii/I" subclause {
+              num "I" "(I)"
+              content "the national average market price received by producers during the 12-month marketing year, as determined by the Secretary; or"
+              hash "923b7ad05e48c86b6c1e7516a4d299df641aba85e16b9e8beb26947eff80385f"
+            }
+            provision "/us/usc/t7/s9017/b/2/A/ii/II" subclause {
+              num "II" "(II)"
+              content "the national average loan rate for a marketing assistance loan for the covered commodity in effect for such crop year under subchapter II."
+              hash "82ebf31dd011f42a608a30017787cf139c579bb128bfcbfd09fe9006e7e54cbc"
+            }
+            hash "8f7bbaf252eb92c18052ce0b1154f511306eab145f98460b91f5265911975daf"
+          }
+          hash "28a7df22ae6a186a38631ce71816e64e78393e831bddb83ef8a7303d69a7ed1d"
+        }
+        provision "/us/usc/t7/s9017/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "The sum of the amounts determined under subparagraph (A) for all covered commodities on such farms."
+          hash "5d785040bcd1909a827fb8116f88e758b0bd1010577c8d5859c315de87c799d2"
+        }
+        provision "/us/usc/t7/s9017/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "The quotient obtained by dividing the amount determined under subparagraph (B) by the total planted acres of all covered commodities on such farms."
+          hash "43be0f2294e4db5059ec49d925f409bab8e9ff8d55e54841b701f9af998b43fa"
+        }
+        hash "1bfe1f73ee97523cd1e89a47ffa212fac373503e1dbe67bf3e4734ad20e47de0"
+      }
+      hash "644dc55674db8bfeb64d3153a83d2ce1540c8317eab62c542dbeb16dd9659b88"
+    }
+    provision "/us/usc/t7/s9017/c" subsection {
+      num "c" "(c)"
+      heading "Agriculture risk coverage guarantee"
+      provision "/us/usc/t7/s9017/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The agriculture risk coverage guarantee for a crop year for a covered commodity shall equal 86 percent of the benchmark revenue for each of the 2014 through 2024 crop years and 90 percent of the benchmark revenue for each of the 2025 through 2031 crop years."
+        hash "8a1cf6ae03ca8bea91202e1110f603d5dc5bcbdc095d61482e0c18ef1e03bde3"
+      }
+      provision "/us/usc/t7/s9017/c/2" paragraph {
+        num "2" "(2)"
+        heading "Benchmark revenue for county coverage"
+        chapeau "In the case of county coverage, the benchmark revenue shall be the product obtained by multiplying—"
+        provision "/us/usc/t7/s9017/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "subject to paragraphs (4) and (5), the average historical county yield as determined by the Secretary for the most recent 5 crop years, excluding each of the crop years with the highest and lowest yields; and"
+          hash "89f0a986e9dc0abf1f90509f5e5b1114494e7e8b263cbffc761899d279ad208a"
+        }
+        provision "/us/usc/t7/s9017/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "subject to paragraph (6), the national average market price received by producers during the 12-month marketing year for the most recent 5 crop years, excluding each of the crop years with the highest and lowest prices."
+          hash "d56ea12b5237a9e9afc1cf2b9796da48c3e3971117c6c4fe6d0c3c716e23c311"
+        }
+        hash "9526990a5f36493fc36a4f3ed55a9c5a9229a0364a645a7bb12238d430426c5d"
+      }
+      provision "/us/usc/t7/s9017/c/3" paragraph {
+        num "3" "(3)"
+        heading "Benchmark revenue for individual coverage"
+        chapeau "In the case of individual coverage, the benchmark revenue for a producer on a farm for a crop year shall be based on the producer’s share of all covered commodities planted on all farms for which individual coverage has been selected and in which the producer has an interest, to be determined by the Secretary as follows:"
+        provision "/us/usc/t7/s9017/c/3/A" subparagraph {
+          num "A" "(A)"
+          chapeau "For each covered commodity for each of the most recent 5 crop years, the product obtained by multiplying—"
+          provision "/us/usc/t7/s9017/c/3/A/i" clause {
+            num "i" "(i)"
+            content "subject to paragraph (4), the yield per planted acre for the covered commodity on such farms, as determined by the Secretary; by"
+            hash "10ebf9639737428025354805119d8fa57bb866787efdc5aeee3930a86d16f171"
+          }
+          provision "/us/usc/t7/s9017/c/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "subject to paragraph (6), the national average market price received by producers during the 12-month marketing year."
+            hash "6779a5e8fa49a7094f5518d7c71aef7ffb3aeaa57377d67e87278853f0676e6c"
+          }
+          hash "09006ad37b29a434238674612af3b5d75d3ad60649d40366e40312a46330f0c2"
+        }
+        provision "/us/usc/t7/s9017/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "For each covered commodity, the average of the revenues determined under subparagraph (A) for the most recent 5 crop years, excluding each of the crop years with the highest and lowest revenues."
+          hash "11cb1f684745e0c6441f2ed7949fd9e2e932db43b33fcf2f24b7ad616594719f"
+        }
+        provision "/us/usc/t7/s9017/c/3/C" subparagraph {
+          num "C" "(C)"
+          content "For each of the 2014 through 2031 crop years, the sum of the amounts determined under subparagraph (B) for all covered commodities on such farms, but adjusted to reflect the ratio between the total number of acres planted on such farms to a covered commodity and the total acres of all covered commodities planted on such farms."
+          hash "424da2fdde9b0f13c51a257a17a7a1bb8255447643aa087d8c8fb46df956d228"
+        }
+        hash "5cea7418ee4ed24a76ced4dbe5f774eb2cbdac740990a3052182745b80e6aafe"
+      }
+      provision "/us/usc/t7/s9017/c/4" paragraph {
+        num "4" "(4)"
+        heading "Yield conditions"
+        provision "/us/usc/t7/s9017/c/4/A" subparagraph {
+          num "A" "(A)"
+          heading "2014 through 2018 crop years"
+          content "Effective for the 2014 through 2018 crop years, if the yield per planted acre for the covered commodity or historical county yield per planted acre for the covered commodity for any of the 5 most recent crop years, as determined by the Secretary, is less than 70 percent of the transitional yield, as determined by the Secretary, the amounts used for any of those years in paragraph (2)(A) or (3)(A)(i) shall be 70 percent of the transitional yield."
+          hash "1637767990a129ae44a5d0737eff9574ce66bd01be21c602cc87ff842141261b"
+        }
+        provision "/us/usc/t7/s9017/c/4/B" subparagraph {
+          num "B" "(B)"
+          heading "2019 through 2031 crop years"
+          content "Effective for the 2019 through 2031 crop years, if the yield per planted acre for the covered commodity or historical county yield per planted acre for the covered commodity for any of the 5 most recent crop years, as determined by the Secretary, is less than 80 percent of the transitional yield, as determined by the Secretary, the amounts used for any of those years in paragraph (2)(A) or (3)(A)(i) shall be 80 percent of the transitional yield."
+          hash "9d26604670748a61c990d3fcd084686a161c45fe2cc1c6079cf8c11ff57461fe"
+        }
+        hash "b4cf05f3dbe767810d63be2300aa267d46c550e3e6b444199f4e0baea0a7cccd"
+      }
+      provision "/us/usc/t7/s9017/c/5" paragraph {
+        num "5" "(5)"
+        heading "Trend-adjusted yield"
+        content "The Secretary shall calculate and use a trend-adjusted yield factor to adjust the yield determined under paragraph (2)(A) and subsection (b)(1)(A), taking into consideration, but not exceeding, the trend-adjusted yield factor that is used to increase yield history under the endorsement under the Federal Crop Insurance Act (" ["7 U.S.C. 1501" -> "/us/usc/t7/s1501"] " et seq.) for that crop and county."
+        hash "531038621642dc54a33526d1387f2675be868e049176b887e8a498ce14674816"
+      }
+      provision "/us/usc/t7/s9017/c/6" paragraph {
+        num "6" "(6)"
+        heading "Low national average market price"
+        provision "/us/usc/t7/s9017/c/6/A" subparagraph {
+          num "A" "(A)"
+          heading "Reference price"
+          content "For the 2014 through 2018 crop years, if the national average market price received by producers during the 12-month marketing year for any of the 5 most recent crop years is lower than the reference price for the covered commodity, the Secretary shall use the reference price for any of those years for the amounts in paragraph (2)(B) or (3)(A)(ii)."
+          hash "5f4ab4c23001cf2897d0ef42c81d71d5f0b3e534ffe47960658b56ca061e52b7"
+        }
+        provision "/us/usc/t7/s9017/c/6/B" subparagraph {
+          num "B" "(B)"
+          heading "Effective reference price"
+          content "For the 2019 through 2031 crop years, if the national average market price received by producers during the 12-month marketing year for any of the 5 most recent crop years is lower than the effective reference price for the covered commodity, the Secretary shall use the effective reference price for any of those years for the amounts in paragraph (2)(B) or (3)(A)(ii)."
+          hash "fb111ca9dab6f94d6958cabc3fd7455cf382f5e6e708f25c4c51e6d6a950450c"
+        }
+        hash "02ad85eb38e8a6cd4898695ea418921d81fa187f0bd7725a9a0f938c98adbe51"
+      }
+      hash "37818c026f689c8923fe2989a6af2ea61b5d9c7c6b631cfa49de05f8c24e191e"
+    }
+    provision "/us/usc/t7/s9017/d" subsection {
+      num "d" "(d)"
+      heading "Payment rate"
+      provision "/us/usc/t7/s9017/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The payment rate for a covered commodity, in the case of county coverage, or a farm, in the case of individual coverage, shall be equal to the lesser of—"
+        provision "/us/usc/t7/s9017/d/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "the amount that—"
+          provision "/us/usc/t7/s9017/d/1/A/i" clause {
+            num "i" "(i)"
+            content "the agriculture risk coverage guarantee for the crop year applicable under subsection (c); exceeds"
+            hash "7e8a4877d1eb9a75ce1663615dd8b9c6763cbb751807f26c03f6ea1bedcc70ed"
+          }
+          provision "/us/usc/t7/s9017/d/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the actual crop revenue for the crop year applicable under subsection (b); or"
+            hash "66b2f354b7c557acc02c0d4b4e34faf02d0b1b324db63ad6a16b9815a35318f8"
+          }
+          hash "2e6858b11707716bbc9214e9e1a55f602a681f7b101a3529e176be9d508c46b6"
+        }
+        provision "/us/usc/t7/s9017/d/1/B" subparagraph {
+          num "B" "(B)"
+          provision "/us/usc/t7/s9017/d/1/B/i" clause {
+            num "i" "(i)"
+            content "for each of the 2014 through 2024 crop years, 10 percent of the benchmark revenue for the crop year applicable under subsection (c); and"
+            hash "ecc7daf9a0a556eaf9414a833ee757f0f03e02546dab93129306af05df8daa96"
+          }
+          provision "/us/usc/t7/s9017/d/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "for each of the 2025 through 2031 crop years, 12 percent of the benchmark revenue for the crop year applicable under subsection (c)."
+            hash "5da44639f04c1d5b92f9e65ddfaefdb6693839632ca048527ef3f759714ab981"
+          }
+          hash "818848700349e535d71bef13b0adc3bfc5d51b3272526a04e0ce653763464cdf"
+        }
+        hash "d98127d32741a5cd5d68d34e721e76d83bca043398776688229406a1ea749a6c"
+      }
+      provision "/us/usc/t7/s9017/d/2" paragraph {
+        num "2" "(2)"
+        heading "Announcement"
+        content "Not later than 30 days after the end of each applicable 12-month marketing year for each covered commodity, the Secretary shall publish the payment rate determined under paragraph (1) for each county."
+        hash "2b1622477b99502b9463c9cc24613209ee500a9bedc8942bb9eb0790ff9ed0bd"
+      }
+      hash "770a31e738adf8fdf637cc13b571820131832184fa07caa255907249aa54ae55"
+    }
+    provision "/us/usc/t7/s9017/e" subsection {
+      num "e" "(e)"
+      heading "Payment amount"
+      chapeau "If agriculture risk coverage payments are required to be paid for any of the 2014 through 2031 crop years, the amount of the agriculture risk coverage payment for the crop year shall be determined by multiplying—"
+      provision "/us/usc/t7/s9017/e/1" paragraph {
+        num "1" "(1)"
+        content "the payment rate determined under subsection (d); and"
+        hash "0138f845fa710cbe19568e25a640cf879c60b1286dbc114b9b0c9df49c212034"
+      }
+      provision "/us/usc/t7/s9017/e/2" paragraph {
+        num "2" "(2)"
+        content "the payment acres determined under " ["section 9014 of this title" -> "/us/usc/t7/s9014"] "."
+        hash "b05aa6e9305ec4db6d739742e54ecf44e587a517d47ded11b12e9cb177f16e98"
+      }
+      hash "0275b0833ba5954fd7550b0433ce6696848b4df210fee81838e48a5c841e6222"
+    }
+    provision "/us/usc/t7/s9017/f" subsection {
+      num "f" "(f)"
+      heading "Time for payments"
+      content "If the Secretary determines that agriculture risk coverage payments are required to be provided for the covered commodity, payments shall be made beginning October 1, or as soon as practicable thereafter, after the end of the applicable marketing year for the covered commodity."
+      hash "68efe21951abe9f90518e2deeb04e4d617574031c7b2af6b8ed053311de2a8e9"
+    }
+    provision "/us/usc/t7/s9017/g" subsection {
+      num "g" "(g)"
+      heading "Additional duties of the Secretary"
+      chapeau "In providing agriculture risk coverage, the Secretary shall—"
+      provision "/us/usc/t7/s9017/g/1" paragraph {
+        num "1" "(1)"
+        content "to the maximum extent practicable, use all available information and analysis, including data mining, to check for anomalies in the determination of agriculture risk coverage payments;"
+        hash "17ec36ba0760302b221426942400f67a7cab76477379d8aa238845d22cfa2565"
+      }
+      provision "/us/usc/t7/s9017/g/2" paragraph {
+        num "2" "(2)"
+        content "calculate a separate actual crop revenue and agriculture risk coverage guarantee for irrigated and nonirrigated covered commodities;"
+        hash "2ea57eaf9b6e29239362d98e4626c67cc3c05be45df2e14bfb44c2abdea6502d"
+      }
+      provision "/us/usc/t7/s9017/g/3" paragraph {
+        num "3" "(3)"
+        content "in the case of individual coverage, assign an average yield for a farm on the basis of the yield history of representative farms in the State, region, or crop reporting district, as determined by the Secretary, if the Secretary determines that the farm has planted acreage in a quantity that is insufficient to calculate a representative average yield for the farm;"
+        hash "a400eb404a1cac3cd467c9ce19763f72e1ea45978e47e28f231eb6f27dcb7488"
+      }
+      provision "/us/usc/t7/s9017/g/4" paragraph {
+        num "4" "(4)"
+        chapeau "effective for the 2014 through 2018 crop years, in the case of county coverage, assign an actual or benchmark county yield for each planted acre for the crop year for the covered commodity on the basis of the yield history of representative farms in the State, region, or crop reporting district, as determined by the Secretary, if—"
+        provision "/us/usc/t7/s9017/g/4/A" subparagraph {
+          num "A" "(A)"
+          content "the Secretary cannot establish the actual or benchmark county yield for each planted acre for a crop year for a covered commodity in the county in accordance with subsection (b)(1) or (c)(2); or"
+          hash "ec3bc1839468dcf51baa86629b05cb4d9d1d9893383f09d3f5dbdc40102a9917"
+        }
+        provision "/us/usc/t7/s9017/g/4/B" subparagraph {
+          num "B" "(B)"
+          content "the yield determined under subsection (b)(1) or (c)(2) is an unrepresentative average yield for the county, as determined by the Secretary; and"
+          hash "7802d8708a695997accb048e9550cc2041f13ebd6d2fd60f0e9f75fae6587a7e"
+        }
+        hash "6c6c43a25f8e9d65d01ff398bfda6058f08a8f4b31de39d82268285659518aef"
+      }
+      provision "/us/usc/t7/s9017/g/5" paragraph {
+        num "5" "(5)"
+        chapeau "effective for the 2019 through 2031 crop years, in the case of county coverage, assign an actual or benchmark county yield for each planted acre for the crop year for the covered commodity—"
+        provision "/us/usc/t7/s9017/g/5/A" subparagraph {
+          num "A" "(A)"
+          content "for a county for which county data collected by the Risk Management Agency are sufficient for the Secretary to offer a county-wide insurance product, using the actual average county yield determined by the Risk Management Agency; or"
+          hash "8e55d759f5a1df6d07d4b2d0e3ac84f16e80a458208633f7f0237f3b4a0d386f"
+        }
+        provision "/us/usc/t7/s9017/g/5/B" subparagraph {
+          num "B" "(B)"
+          chapeau "for a county not described in subparagraph (A), using—"
+          provision "/us/usc/t7/s9017/g/5/B/i" clause {
+            num "i" "(i)"
+            content "other sources of yield information, as determined by the Secretary; or"
+            hash "a0a61ef22accdfda4a341c5c8e59fbcce4d60a3b8c62713fe69205c35f790b61"
+          }
+          provision "/us/usc/t7/s9017/g/5/B/ii" clause {
+            num "ii" "(ii)"
+            content "the yield history of representative farms in the State, region, or crop reporting district, as determined by the Secretary."
+            hash "2c2f8afdf4a3951aeb019dd5f705348332d95e46411db7c96e46339650c5bccc"
+          }
+          hash "6a5ed2ec117b22653432b1622f3b016c379fc737b4184ed1bd3f0b23f0a73eab"
+        }
+        hash "8bc797dbfc35a824803aa8fac00fc09fbf78b698454fc6b12f9904384f31444d"
+      }
+      hash "a68aa9af35696b10077c76aa7ddc03e88928c8714181abb8753f29777dd1a9aa"
+    }
+    provision "/us/usc/t7/s9017/h" subsection {
+      num "h" "(h)"
+      heading "Publications"
+      provision "/us/usc/t7/s9017/h/1" paragraph {
+        num "1" "(1)"
+        heading "County guarantee"
+        provision "/us/usc/t7/s9017/h/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "For each crop year for a covered commodity, the Secretary shall publish information describing, for that crop year for the covered commodity in each county—"
+          provision "/us/usc/t7/s9017/h/1/A/i" clause {
+            num "i" "(i)"
+            content "the agriculture risk coverage guarantee for county coverage determined under subsection (c)(1);"
+            hash "956b9989aeb7fcc42d2588f0b48027b3c455794fb514c55aac9a4e56ae3c62ba"
+          }
+          provision "/us/usc/t7/s9017/h/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the average historical county yield determined under subsection (c)(2)(A); and"
+            hash "67d7121e630ad95f2dff82be8d16a7515220d2b3157aa9f6a290c0d613868e6e"
+          }
+          provision "/us/usc/t7/s9017/h/1/A/iii" clause {
+            num "iii" "(iii)"
+            content "the national average market price determined under subsection (c)(2)(B)."
+            hash "d44166ba6181e6db790c68f329568b14e2b6ca1f1983c70b2236f4516288d20f"
+          }
+          hash "7f5709d54684e17a3fb49c8e25b04ca6e17fc7b5201761727226d549fc168e16"
+        }
+        provision "/us/usc/t7/s9017/h/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Timing"
+          provision "/us/usc/t7/s9017/h/1/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "Except as provided in clauses (ii) and (iii), not later than 30 days after the end of each applicable 12-month marketing year, the Secretary shall publish the information described in subparagraph (A)."
+            hash "97b9b0930afde6e426a2a191e47d25b72dfbf65021aa5a62feca9817131a0de1"
+          }
+          provision "/us/usc/t7/s9017/h/1/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Insufficient data"
+            chapeau "In the case of a covered commodity, such as temperate japonica rice, for which the Secretary cannot determine the national average market price for the most recent 12-month marketing year by the date described in clause (i) due to insufficient reporting of timely pricing data by 1 or more nongovernmental entities, including a marketing cooperative for the covered commodity, as soon as practicable after the pricing data are made available, the Secretary shall publish information describing—"
+            provision "/us/usc/t7/s9017/h/1/B/ii/I" subclause {
+              num "I" "(I)"
+              content "the agriculture risk coverage guarantee under subparagraph (A)(i); and"
+              hash "12a84de5b17b6de881ba8719ec5fade106bc63c614fa2d14ebd6f226772f65f9"
+            }
+            provision "/us/usc/t7/s9017/h/1/B/ii/II" subclause {
+              num "II" "(II)"
+              content "the national average market price under subparagraph (A)(iii)."
+              hash "b3dc585dc97e8a57b20695a9c150931acb384be1288a321accb4852a210d677f"
+            }
+            hash "d1a6bf260264518b4b9216eaec6e7af07bcd71cc2043ffd38c6bc77521974b30"
+          }
+          provision "/us/usc/t7/s9017/h/1/B/iii" clause {
+            num "iii" "(iii)"
+            heading "Transition"
+            content "Not later than 60 days after December 20, 2018, the Secretary shall publish the information described in clauses (i) and (ii) of subparagraph (A) for the 2018 crop year."
+            hash "8ad5957000784036c94778174c6d7d5088ec8b34712412ae53c37b28187a016d"
+          }
+          hash "ce280404c998ee1ea4ade8eac549d9731272711461d6055d9dee3b400cda6c53"
+        }
+        hash "0b3b9de3e764aff6e8d992ca1909e3cec02519330ba1310e466870f4cf5cb581"
+      }
+      provision "/us/usc/t7/s9017/h/2" paragraph {
+        num "2" "(2)"
+        heading "Actual average county yield"
+        content "As soon as practicable after each crop year, the Secretary shall determine and publish each actual average county yield for each covered commodity, as determined under subsection (b)(1)(A)."
+        hash "42b2709f1c64ea8cd7f596039cf00611f09f38ac5f8a1598f49ea4be55a36f1d"
+      }
+      provision "/us/usc/t7/s9017/h/3" paragraph {
+        num "3" "(3)"
+        heading "Data sources for county yields"
+        chapeau "For the 2018 crop year and each crop year thereafter, the Secretary shall make publicly available information describing, for the most recent crop year—"
+        provision "/us/usc/t7/s9017/h/3/A" subparagraph {
+          num "A" "(A)"
+          chapeau "the sources of data used to calculate county yields under subsection (c)(2)(A) for each covered commodity—"
+          provision "/us/usc/t7/s9017/h/3/A/i" clause {
+            num "i" "(i)"
+            content "by county; and"
+            hash "bb46f0466ff458c7d73c3eeaf47286dbda7ae21f29be25b9320f3371959f524e"
+          }
+          provision "/us/usc/t7/s9017/h/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "nationally; and"
+            hash "47560c123880c0ff900745c83e1455b73f788afa6e6405dd37a2d4efaf81b796"
+          }
+          hash "eac5b6e0a74a3287fed88749ebd701f9955dd147f3c032ba98755fb45aa2f18b"
+        }
+        provision "/us/usc/t7/s9017/h/3/B" subparagraph {
+          num "B" "(B)"
+          content "the number and outcome of occurrences in which the Farm Service Agency reviewed, changed, or determined not to change a source of data used to calculate county yields under subsection (c)(2)(A)."
+          hash "8b47eac8180985eb6f1b0e1941cf0ff87ecfd4020a2de3e85c8247fcb01385dc"
+        }
+        hash "765c8561cb25578952dfe6dca1d3cc2bc7e7040c10633d5e6d2df557d1ef2dbc"
+      }
+      hash "2e677017151ceffb95de42c051a85a4aeba9485a60c30731c2d143d836948e9f"
+    }
+    provision "/us/usc/t7/s9017/i" subsection {
+      num "i" "(i)"
+      heading "Administrative units"
+      provision "/us/usc/t7/s9017/i/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "For purposes of agriculture risk coverage payments in the case of county coverage, a county may be divided into not greater than 2 administrative units in accordance with this subsection."
+        hash "c11bf0c1051209d165f9c05936cb3beeae1abcc426c6ee22bbc1d5116d91c3d4"
+      }
+      provision "/us/usc/t7/s9017/i/2" paragraph {
+        num "2" "(2)"
+        heading "Eligible counties"
+        chapeau "A county that may be divided into administrative units under this subsection is a county that—"
+        provision "/us/usc/t7/s9017/i/2/A" subparagraph {
+          num "A" "(A)"
+          content "is larger than 1,400 square miles; and"
+          hash "da1800db727ffe76692eb4653d43ada5c6e0492c993feee095a0c2c7b8844224"
+        }
+        provision "/us/usc/t7/s9017/i/2/B" subparagraph {
+          num "B" "(B)"
+          content "contains more than 190,000 base acres."
+          hash "0abb0c44c636fc1f4c238281e300686542653a78c19563a475523d39e2b16aa0"
+        }
+        hash "fcc5e4460f9a3bc106859e76e50a2563ebe4b3266d96e0cf8f4d2b485074c9ad"
+      }
+      provision "/us/usc/t7/s9017/i/3" paragraph {
+        num "3" "(3)"
+        heading "Elections"
+        content "Before making any agriculture risk coverage payments for the 2019 crop year, the Farm Service Agency State committee, in consultation with the Farm Service Agency county or area committee of a county described in paragraph (2), may make a 1-time election to divide the county into administrative units under this subsection along a boundary that better reflects differences in weather patterns, soil types, or other factors."
+        hash "40e33d2992b845c09da70773b10da0ebceb5c47ed8d000ab2e8add3a5d65b4e3"
+      }
+      provision "/us/usc/t7/s9017/i/4" paragraph {
+        num "4" "(4)"
+        heading "Limitation"
+        chapeau "The Secretary shall—"
+        provision "/us/usc/t7/s9017/i/4/A" subparagraph {
+          num "A" "(A)"
+          content "limit the number of counties that may be divided into administrative units under paragraph (3) to 25 counties; and"
+          hash "801838a048e017d7b1f70d9fd10cdc921102db18cf04c8bf28788153c5731813"
+        }
+        provision "/us/usc/t7/s9017/i/4/B" subparagraph {
+          num "B" "(B)"
+          content "give preference to the division of counties that have greater variation in climate, soils, and expected productivity between the proposed administrative units."
+          hash "8b2f76fd3de237be5fd3d4c6c434742e7ed5d763b5d8f9de2c4ac11dae65f76c"
+        }
+        hash "7df0c3b62610d45d1ea332ed2807a58e97a0fb82887b26d34db4fdec95889145"
+      }
+      provision "/us/usc/t7/s9017/i/5" paragraph {
+        num "5" "(5)"
+        heading "Administration"
+        content "For purposes of providing agriculture risk coverage payments in the case of county coverage, the Secretary shall consider an administrative unit elected under paragraph (3) to be a county for the 2019 through 2031 crop years."
+        hash "1a87839c73040009a982fa055b632d044412dbcb5c1985ff6b4f8b75a5412119"
+      }
+      hash "0ed5998be587fcdd479d9f36a468a9d4bc5260735118083f7bd657a46eeea8ae"
+    }
+    hash "de911397ec4ffb9996b4458189d15ebb04a16d758294773a0ed191e2fdc68c00"
+  }
+  credit "(" ["Pub. L. 113–79, title I, § 1117" -> "/us/pl/113/79/tI/s1117"] ", Feb. 7, 2014, " ["128 Stat. 669" -> "/us/stat/128/669"] "; " ["Pub. L. 115–334, title I, § 1107" -> "/us/pl/115/334/tI/s1107"] ", Dec. 20, 2018, " ["132 Stat. 4505" -> "/us/stat/132/4505"] "; " ["Pub. L. 119–21, title I, § 10305" -> "/us/pl/119/21/tI/s10305"] ", July 4, 2025, " ["139 Stat. 90" -> "/us/stat/139/90"] ".)"
+  note "/us/usc/t7/s9017/note/editorialNotes/act.1938-02-16.ch30/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Federal Crop Insurance Act, referred to in subsec. (c)(5), is subtitle A of title V of " ["act Feb. 16, 1938, ch. 30" -> "/us/act/1938-02-16/ch30"] ", " ["52 Stat. 72" -> "/us/stat/52/72"] ", which is classified generally to subchapter I (§ 1501 et seq.) of chapter 36 of this title. For complete classification of this Act to the Code, see " ["section 1501 of this title" -> "/us/usc/t7/s1501"] " and Tables."
+    hash "ff4e22546c35d8b729ebd42cfe1c5c9d8f09c91696135f8e9f1e17f7dc5aa1e8"
+  }
+  note "/us/usc/t7/s9017/note/editorialNotes/pl.113.79/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Provisions of law applicable to a covered commodity for the 2024 crop year pursuant to title I of " ["Pub. L. 113–79" -> "/us/pl/113/79"] " applicable to the 2025 crop year for that covered commodity, see " ["section 4101(c)(1) of Pub. L. 118–158" -> "/us/pl/118/158/s4101/c/1"] ", set out in an Extension of Agricultural Programs note under " ["section 9001 of this title" -> "/us/usc/t7/s9001"] "."
+    p "Provisions of law applicable to a covered commodity for the 2023 crop year pursuant to title I of " ["Pub. L. 113–79" -> "/us/pl/113/79"] " applicable to the 2024 crop year for that covered commodity, see " ["section 102(c)(1) of Pub. L. 118–22" -> "/us/pl/118/22/s102/c/1"] ", set out in an Extension of Agricultural Programs note under " ["section 9001 of this title" -> "/us/usc/t7/s9001"] "."
+    hash "4419d0df68470c7b75da58837c8f9d16112f1a7c9df8b0ab521573c48b3b1a8f"
+  }
+  note "/us/usc/t7/s9017/note/editorialNotes/pl.119.21/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–21, § 10305(1)" -> "/us/pl/119/21/s10305/1"] ", substituted “2031” for “2023” in introductory provisions."
+    p "Subsec. (c)(1). " ["Pub. L. 119–21, § 10305(2)(A)" -> "/us/pl/119/21/s10305/2/A"] ", inserted “for each of the 2014 through 2024 crop years and 90 percent of the benchmark revenue for each of the 2025 through 2031 crop years” before period at end."
+    p "Subsec. (c)(3)(C). " ["Pub. L. 119–21, § 10305(2)(B)" -> "/us/pl/119/21/s10305/2/B"] ", substituted “2031” for “2023”."
+    p "Subsec. (c)(4)(B). " ["Pub. L. 119–21, § 10305(2)(B)" -> "/us/pl/119/21/s10305/2/B"] ", (C), substituted “2031” for “2023” in heading and text."
+    p "Subsec. (c)(6)(B). " ["Pub. L. 119–21, § 10305(2)(B)" -> "/us/pl/119/21/s10305/2/B"] ", substituted “2031” for “2023”."
+    p "Subsec. (d)(1)(B). " ["Pub. L. 119–21, § 10305(3)" -> "/us/pl/119/21/s10305/3"] ", added subpar. (B) and struck out former subpar. (B) which read as follows: “10 percent of the benchmark revenue for the crop year applicable under subsection (c).”"
+    p "Subsecs. (e), (g)(5), (i)(5). " ["Pub. L. 119–21, § 10305(4)" -> "/us/pl/119/21/s10305/4"] ", substituted “2031” for “2023”."
+    p "2018—Subsec. (a). " ["Pub. L. 115–334, § 1107(1)" -> "/us/pl/115/334/s1107/1"] ", in introductory provisions, inserted “(beginning with the 2019 crop year, based on the physical location of the farm)” after “payments” and “or the 2019 through 2023 crop years, as applicable” after “the 2014 through 2018 crop years”."
+    p "Subsec. (c)(2)(A). " ["Pub. L. 115–334, § 1107(2)(A)(i)" -> "/us/pl/115/334/s1107/2/A/i"] ", substituted “paragraphs (4) and (5)” for “paragraph (4)”."
+    p "Subsec. (c)(2)(B). " ["Pub. L. 115–334, § 1107(2)(A)(ii)" -> "/us/pl/115/334/s1107/2/A/ii"] ", substituted “paragraph (6)” for “paragraph (5)”."
+    p "Subsec. (c)(3)(A)(ii). " ["Pub. L. 115–334, § 1107(2)(B)(i)" -> "/us/pl/115/334/s1107/2/B/i"] ", substituted “paragraph (6)” for “paragraph (5)”."
+    p "Subsec. (c)(3)(C). " ["Pub. L. 115–334, § 1107(2)(B)(ii)" -> "/us/pl/115/334/s1107/2/B/ii"] ", substituted “2023” for “2018”."
+    p "Subsec. (c)(4). " ["Pub. L. 115–334, § 1107(2)(C)" -> "/us/pl/115/334/s1107/2/C"] ", designated existing provisions as subpar. (A), inserted heading, substituted “Effective for the 2014 through 2018 crop years, if” for “If”, and added subpar. (B)."
+    p "Subsec. (c)(5). " ["Pub. L. 115–334, § 1107(2)(E)" -> "/us/pl/115/334/s1107/2/E"] ", added par. (5). Former par. (5) redesignated (6)."
+    p "Subsec. (c)(6). " ["Pub. L. 115–334, § 1107(2)(D)" -> "/us/pl/115/334/s1107/2/D"] ", (F), redesignated par. (5) as (6), substituted “Low national average market price” for “Reference price” in par. heading, designated existing provisions as subpar. (A), inserted subpar. heading, substituted “For the 2014 through 2018 crop years, if the national average market price” for “If the national average market price”, and added subpar. (B)."
+    p "Subsec. (d). " ["Pub. L. 115–334, § 1107(3)" -> "/us/pl/115/334/s1107/3"] ", designated existing provisions as par. (1) and inserted heading, redesignated former par. (1) and subpars. (A) and (B) thereof as subpar. (A) and cls. (i) and (ii) thereof, respectively, redesignated former par. (2) as subpar. (B), realigned margins, and added par. (2)."
+    p "Subsec. (e). " ["Pub. L. 115–334, § 1107(4)" -> "/us/pl/115/334/s1107/4"] ", substituted “2023” for “2018” in introductory provisions."
+    p "Subsec. (g)(2). " ["Pub. L. 115–334, § 1107(5)(A)" -> "/us/pl/115/334/s1107/5/A"] ", struck out “to the maximum extent practicable,” before “calculate”."
+    p "Subsec. (g)(4). " ["Pub. L. 115–334, § 1107(5)(C)" -> "/us/pl/115/334/s1107/5/C"] ", inserted “effective for the 2014 through 2018 crop years,” before “in the case of” in introductory provisions and substituted “; and” for period at end."
+    p "Subsec. (g)(5). " ["Pub. L. 115–334, § 1107(5)(B)" -> "/us/pl/115/334/s1107/5/B"] ", (D), added par. (5)."
+    p "Subsecs. (h), (i). " ["Pub. L. 115–334, § 1107(6)" -> "/us/pl/115/334/s1107/6"] ", added subsecs. (h) and (i)."
+    hash "608e7a7cd89543613b8fd69c9e119cd2bcbfc2c6aa646fecb22433c6d28bc428"
+  }
+  layers {
+    operative "de911397ec4ffb9996b4458189d15ebb04a16d758294773a0ed191e2fdc68c00"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0af8a38c0b76bfe77e01a750d3686dfd0d7d6722e7d8f1108463289475b7c6ce"
+  }
+}

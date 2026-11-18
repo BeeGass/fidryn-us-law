@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t5/s803" {
+  within "/us/usc/t5/ptI/ch8"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s803" section {
+    num "803" "§ 803."
+    heading "Special rule on statutory, regulatory, and judicial deadlines"
+    provision "/us/usc/t5/s803/a" subsection {
+      num "a" "(a)"
+      content "In the case of any deadline for, relating to, or involving any rule which does not take effect (or the effectiveness of which is terminated) because of enactment of a joint resolution under section 802, that deadline is extended until the date 1 year after the date of enactment of the joint resolution. Nothing in this subsection shall be construed to affect a deadline merely by reason of the postponement of a rule’s effective date under section 801(a)."
+      hash "84abf98a893933b55d29aee3f2c78112358960b93b588388a8ece3ef2374d043"
+    }
+    provision "/us/usc/t5/s803/b" subsection {
+      num "b" "(b)"
+      content "The term “deadline” means any date certain for fulfilling any obligation or exercising any authority established by or under any Federal statute or regulation, or by or under any court order implementing any Federal statute or regulation."
+      hash "a08cbc31c3bd4a0a1c5b7efa3309cc577bea23b215fdb104734ff6afd5e5dd44"
+    }
+    hash "b68d66787acb52a87dd3980ce4a4a0eca6a9bdb3ef18385ddc9f01b8c21b673f"
+  }
+  credit "(Added " ["Pub. L. 104–121, title II, § 251" -> "/us/pl/104/121/tII/s251"] ", Mar. 29, 1996, " ["110 Stat. 873" -> "/us/stat/110/873"] ".)"
+  definition "/us/usc/t5/s803/b" {
+    term "deadline"
+    kind means
+    words unstated
+    basis unresolved
+  }
+  layers {
+    operative "b68d66787acb52a87dd3980ce4a4a0eca6a9bdb3ef18385ddc9f01b8c21b673f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c95b0c58cc9687330322213eb3205fab4405fa6b92c35fc9a34381f8de9c8741"
+  }
+}

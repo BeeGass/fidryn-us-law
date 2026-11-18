@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t15/s6611" {
+  within "/us/usc/t15/ch92"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s6611" section {
+    num "6611" "§ 6611."
+    heading "Damages in tort claims"
+    provision "/us/usc/t15/s6611/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "A party to a Y2K action making a tort claim, other than a claim of intentional tort arising independent of a contract, may not recover damages for economic loss unless—"
+      provision "/us/usc/t15/s6611/a/1" paragraph {
+        num "1" "(1)"
+        content "the recovery of such losses is provided for in a contract to which the party seeking to recover such losses is a party; or"
+        hash "29280b112a8980d9b84438edf80b8f295e0ff0b8fc373842a2da2142d78ca0e7"
+      }
+      provision "/us/usc/t15/s6611/a/2" paragraph {
+        num "2" "(2)"
+        content "such losses result directly from damage to tangible personal or real property caused by the Y2K failure involved in the action (other than damage to property that is the subject of the contract between the parties to the Y2K action or, in the event there is no contract between the parties, other than damage caused only to the property that experienced the Y2K failure),"
+        hash "270890c915d190fecbb1f649af80447785553ab70f56612c5c8a5243045b28d7"
+      }
+      continuation "and such damages are permitted under applicable Federal or State law."
+      hash "a091c8a4a661b36d86dd58bafe71085c4097663ec80830d2b14fb7c46724538d"
+    }
+    provision "/us/usc/t15/s6611/b" subsection {
+      num "b" "(b)"
+      heading "Economic loss"
+      chapeau "For purposes of this section only, and except as otherwise specifically provided in a valid and enforceable written contract between the plaintiff and the defendant in a Y2K action, the term “economic loss” means amounts awarded to compensate an injured party for any loss, and includes amounts awarded for damages such as—"
+      provision "/us/usc/t15/s6611/b/1" paragraph {
+        num "1" "(1)"
+        content "lost profits or sales;"
+        hash "25a604d3c56275d6f72bad6a607fba95c0437366a5d8093bc1b15302e634ff17"
+      }
+      provision "/us/usc/t15/s6611/b/2" paragraph {
+        num "2" "(2)"
+        content "business interruption;"
+        hash "ff0f9d97de31c0a9f96b210775eafc8b4db72ca1a3b1133adab73fc27bbcc84c"
+      }
+      provision "/us/usc/t15/s6611/b/3" paragraph {
+        num "3" "(3)"
+        content "losses indirectly suffered as a result of the defendant’s wrongful act or omission;"
+        hash "a97f42808bb08b318ab5359fa5b0f7f1469bc10d10790e8584080867b276133c"
+      }
+      provision "/us/usc/t15/s6611/b/4" paragraph {
+        num "4" "(4)"
+        content "losses that arise because of the claims of third parties;"
+        hash "c7ea03a1d7af78d0a49f3ea18689ebff9e1c65ecc88f98e9da9d6f6b2f2405e5"
+      }
+      provision "/us/usc/t15/s6611/b/5" paragraph {
+        num "5" "(5)"
+        content "losses that must be pled as special damages; and"
+        hash "9edeed37ad654453ac4e3e157952023627483fa4314d72619d6b00e8a9b71a89"
+      }
+      provision "/us/usc/t15/s6611/b/6" paragraph {
+        num "6" "(6)"
+        content "consequential damages (as defined in the Uniform Commercial Code or analogous State commercial law)."
+        hash "e2fe1cc4f2792e7fc8e7b8a4d3597745be9c8a6468b369fcea21c0b9f13c4207"
+      }
+      hash "1a359e044f20718cf95554a11682a48abc68dea524a7008a3a361e93e087573c"
+    }
+    provision "/us/usc/t15/s6611/c" subsection {
+      num "c" "(c)"
+      heading "Certain other actions"
+      content "A person liable for damages, whether by settlement or judgment, in a civil action to which this chapter does not apply because of " ["section 6603(c) of this title" -> "/us/usc/t15/s6603/c"] " whose liability, in whole or in part, is the result of a Y2K failure may, notwithstanding any other provision of this chapter, pursue any remedy otherwise available under Federal or State law against the person responsible for that Y2K failure to the extent of recovering the amount of those damages."
+      hash "87b72a7ac3955d669aa2bb9942ccb0fb121c3e55da87fd5ae061fc7e132aff3a"
+    }
+    hash "ed9ee5c4cfd49f6e1d01665fef79f8d85407d04c3042a104c3f44b168ab8e91c"
+  }
+  credit "(" ["Pub. L. 106–37, § 12" -> "/us/pl/106/37/s12"] ", July 20, 1999, " ["113 Stat. 199" -> "/us/stat/113/199"] ".)"
+  definition "/us/usc/t15/s6611/b" {
+    term "economic loss"
+    kind means
+    words "For purposes of this section only, and except as otherwise specifically provided in a valid and enforceable written contract between the plaintiff and the defendant in a Y2K action"
+    basis unresolved
+  }
+  layers {
+    operative "ed9ee5c4cfd49f6e1d01665fef79f8d85407d04c3042a104c3f44b168ab8e91c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "91df795336405b3b2292dff09efcdb086ba7172d019adcd42d09965bb1ced206"
+  }
+}

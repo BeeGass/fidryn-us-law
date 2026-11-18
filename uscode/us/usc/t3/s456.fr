@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t3/s456" {
+  within "/us/usc/t3/ch5/schIII"
+  source "usc03.xml"
+  positive_law true
+  provision "/us/usc/t3/s456" section {
+    num "456" "§ 456."
+    heading "Confidentiality"
+    provision "/us/usc/t3/s456/a" subsection {
+      num "a" "(a)"
+      heading "Counseling.—"
+      content "All counseling under section 452 shall be strictly confidential, except that, with the consent of the covered employee, the employing office may be notified."
+      hash "01143c247ca4112ba968aeed97e7fe6ab9daf658acf9901127e2d9c7c7e119f8"
+    }
+    provision "/us/usc/t3/s456/b" subsection {
+      num "b" "(b)"
+      heading "Mediation.—"
+      content "All mediation under section 452 shall be strictly confidential."
+      hash "2caff2dc8c3b249517fb6af648e0a22160ce964bd1fb183eee1948ceca73156d"
+    }
+    hash "0d76e26ccea5638cedb3c1bda0100da6af29be21562afce662f3a93e328cbf5d"
+  }
+  credit "(Added " ["Pub. L. 104–331, § 2(a)" -> "/us/pl/104/331/s2/a"] ", Oct. 26, 1996, " ["110 Stat. 4068" -> "/us/stat/110/4068"] ".)"
+  layers {
+    operative "0d76e26ccea5638cedb3c1bda0100da6af29be21562afce662f3a93e328cbf5d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "252a6b06d0c15a8a109640f0c3cc91014b32983f647d44dc22a55c8df8a0acca"
+  }
+}

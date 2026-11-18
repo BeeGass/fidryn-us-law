@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t2/s130i" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s130i" section {
+    num "130i" "§ 130i."
+    heading "Repealed. " ["Pub. L. 112–74, div. G, title I, § 105(1)" -> "/us/pl/112/74/dG/tI/s105/1"] ", Dec. 23, 2011, " ["125 Stat. 1123" -> "/us/stat/125/1123"]
+    status repealed
+    hash "ce9312fc05828e6a1502768b3a56ac1f2fbc23651877cbd5dac5129a143b9c1f"
+  }
+  note "/us/usc/t2/s130i/note/ungrouped/pl.107.117/noheading" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section, " ["Pub. L. 107–117, div. B, § 905" -> "/us/pl/107/117/dB/s905"] ", Jan. 10, 2002, " ["115 Stat. 2318" -> "/us/stat/115/2318"] ", established House of Representatives Office of Emergency Planning, Preparedness, and Operations."
+    hash "2dc1c42720da93885b1c8638196ff98364e9c2bbeadf7e477df50551212815cd"
+  }
+  note "/us/usc/t2/s130i/note/statutoryNotes/pl.112.74/transfer-of-house-emergency-planning-preparedness-and-operat" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Transfer of House Emergency Planning, Preparedness, and Operations Functions to Sergeant at Arms"
+    p ["Pub. L. 112–74, div. G, title I, § 105" -> "/us/pl/112/74/dG/tI/s105"] ", Dec. 23, 2011, " ["125 Stat. 1123" -> "/us/stat/125/1123"] ", provided that:"
+    quoted "/us/pl/112/74/dG/tI/s105" {
+      p "“Effective February 1, 2010—"
+      level paragraph {
+        num "1" "“(1)"
+        content "section 905 of the Emergency Supplemental Act, 2002 (" ["2 U.S.C. 130i" -> "/us/usc/t2/s130i"] ") is repealed; and"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "the functions and responsibilities of the Office of Emergency Planning, Preparedness and Operations under section 905 of such Act are transferred and assigned to the Sergeant at Arms of the House of Representatives.”"
+      }
+    }
+    hash "3641c14a2791e24f2cb33bf7cb4aac4a397d22c737f3fb45b7a66fb3dceaadf0"
+  }
+  layers {
+    operative "ce9312fc05828e6a1502768b3a56ac1f2fbc23651877cbd5dac5129a143b9c1f"
+    enacted "348e9e15377da60d1681d872850f0e0359454111de25aef293014fd71d538473"
+    editorial "4e8dc0d17f7b8fec592aab459b9f736e7fc2f6e8963ab9110f88bef13ece924e"
+  }
+}
