@@ -217,8 +217,18 @@ module "/us/usc/t38/s1720K" {
     provision "/us/usc/t38/s1720K/n" subsection {
       num "n" "(n)"
       heading "Authorization of Appropriations.—"
-      content "There is authorized to be appropriated to the Secretary, for each of fiscal years 2025 and 2026, $10,000,000 to carry out this section."
-      hash "eb1bd81c260959b4d82e012f14b2d9cd49470fc2d05441a8127a9d717a011247"
+      chapeau "There is authorized to be appropriated to the Secretary to carry out this section, for—"
+      provision "/us/usc/t38/s1720K/n/1" paragraph {
+        num "1" "(1)"
+        content "each of fiscal years 2025 and 2026, $10,000,000; and"
+        hash "a39f1cd07a3d5eccc255cffeafe52d720631632defc65216fcadaeabc83c7b47"
+      }
+      provision "/us/usc/t38/s1720K/n/2" paragraph {
+        num "2" "(2)"
+        content "the period beginning on October 1, 2026, and ending on December 11, 2026, $1,972,603.." mark "1" 1
+        hash "63985f39200c0d9d856cb5e548405ac2f8b990059c08df1314f78060cdc5d2b5"
+      }
+      hash "ffe6593ff4ac5c310bfd7f0bb3bc6d039d18b8cb7293291e01b4899599d078a7"
     }
     provision "/us/usc/t38/s1720K/o" subsection {
       num "o" "(o)"
@@ -241,9 +251,19 @@ module "/us/usc/t38/s1720K" {
       }
       hash "6b9a19d90ad92ad66acdebaa227dfd4308b963fa0deac8d39ef12b91bcf7c12e"
     }
-    hash "74bafb590aca0677ae1d2eac48170b90822146f17bc77939bae00565c16cc695"
+    hash "c60cef605b81e306ffa20fdbaa2c67217cb12e11ff417cee82c23507b3265552"
   }
-  credit "(Added " ["Pub. L. 118–210, title I, § 122" -> "/us/pl/118/210/tI/s122"] ", Jan. 2, 2025, " ["138 Stat. 2724" -> "/us/stat/138/2724"] ".)"
+  credit "(Added " ["Pub. L. 118–210, title I, § 122" -> "/us/pl/118/210/tI/s122"] ", Jan. 2, 2025, " ["138 Stat. 2724" -> "/us/stat/138/2724"] "; amended " ["Pub. L. 119–103, div. D, title I, § 4105" -> "/us/pl/119/103/dD/tI/s4105"] ", Sept. 2, 2026, " ["140 Stat. 1006" -> "/us/stat/140/1006"] ".)"
+  note "/us/usc/t38/s1720K/note/editorialNotes/pl.119.103/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2026—Subsec. (n). " ["Pub. L. 119–103" -> "/us/pl/119/103"] " substituted “to carry out this section, for—” for “, for each of fiscal years 2025 and 2026, $10,000,000 to carry out this section” and added pars. (1) and (2)."
+    hash "d7bef4369fe1d4d9e565c2fb18915276349aaac960327566085be78bd72ae756"
+  }
+  footnote 1 "1" {
+    p "So in original. The second period probably should not appear."
+  }
   definition "/us/usc/t38/s1720K/o/1" {
     term "caregiver"
     term "family caregiver"
@@ -268,8 +288,8 @@ module "/us/usc/t38/s1720K" {
     basis enacted
   }
   layers {
-    operative "74bafb590aca0677ae1d2eac48170b90822146f17bc77939bae00565c16cc695"
+    operative "c60cef605b81e306ffa20fdbaa2c67217cb12e11ff417cee82c23507b3265552"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "7f2e18a245dedbfe2e6a5cd57089451d2488aa5b66ca919c9872c75f5b282c26"
+    editorial "beccea7eb37b9b7867703c09fe39149007a9448bae83c7cb0d30265970fc2003"
   }
 }
