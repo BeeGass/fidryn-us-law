@@ -35,15 +35,35 @@ module "/us/usc/t42/s12745" {
         }
         provision "/us/usc/t42/s12745/a/1/E" subparagraph {
           num "E" "(E)"
-          content "will remain affordable, according to binding commitments satisfactory to the Secretary, for the remaining useful life of the property, as determined by the Secretary, without regard to the term of the mortgage or to transfer of ownership, or for such other period that the Secretary determines is the longest feasible period of time consistent with sound economics and the purposes of this Act, except upon a foreclosure by a lender (or upon other transfer in lieu of foreclosure) if such action (i) recognizes any contractual or legal rights of public agencies, nonprofit sponsors, or others to take actions that would avoid termination of low-income affordability in the case of foreclosure or transfer in lieu of foreclosure, and (ii) is not for the purpose of avoiding low income affordability restrictions, as determined by the Secretary; and"
-          hash "183ce0533ba2d8674405ff1d10e29112f14ab715d458e843d5d038c32a758510"
+          chapeau "will remain affordable, according to binding commitments satisfactory to the Secretary, for the remaining useful life of the property, as determined by the Secretary, without regard to the term of the mortgage or to transfer of ownership, or for such other period that the Secretary determines is the longest feasible period of time consistent with sound economics and the purposes of this Act, except—"
+          provision "/us/usc/t42/s12745/a/1/E/i" clause {
+            num "i" "(i)"
+            chapeau "upon a foreclosure by a lender (or upon other transfer in lieu of foreclosure) if such action—"
+            provision "/us/usc/t42/s12745/a/1/E/i/I" subclause {
+              num "I" "(I)"
+              content "recognizes any contractual or legal rights of public agencies, nonprofit sponsors, or others to take actions that would avoid termination of low-income affordability in the case of foreclosure or transfer in lieu of foreclosure; and"
+              hash "e60f49d62ad2961006ed8823c93d5894ebe8c3cbe37592c87078b2b35fe7edeb"
+            }
+            provision "/us/usc/t42/s12745/a/1/E/i/II" subclause {
+              num "II" "(II)"
+              content "is not for the purpose of avoiding low-income affordability restrictions, as determined by the Secretary; or"
+              hash "f2e1b6b2e4706897cf5578e5fcca10dfa4065943ca4188a6e7893c8b559e3a4d"
+            }
+            hash "c957ce492d4d84c8d28e772a10908a2ae1584abfa3dfe71241fe392b6b4b0f5d"
+          }
+          provision "/us/usc/t42/s12745/a/1/E/ii" clause {
+            num "ii" "(ii)"
+            content "where existing affordable housing is no longer financially viable due to unforeseen acts or occurrences beyond the reasonable contemplation or control of the participating jurisdiction in which the affordable housing is located or the owner of the affordable housing that significantly impact the financial or physical condition of the affordable housing, as determined by the Secretary; and"
+            hash "c8c514a1eca04a3b73d3049857a4d74c309e1d8cfa5607b2e4cacfdd14cb7e07"
+          }
+          hash "eea1a4430b15c61acfd94bc1235d2411c1cd7c356fae840174085815f96a02eb"
         }
         provision "/us/usc/t42/s12745/a/1/F" subparagraph {
           num "F" "(F)"
           content "if newly constructed, meets the energy efficiency standards promulgated by the Secretary in accordance with " ["section 12709 of this title" -> "/us/usc/t42/s12709"] "."
           hash "131b6f49f29b78afb03260e3d8233abda07b5f892258c24b7617690002d5e084"
         }
-        hash "658dc527870a4c78192341c46c97a53f47f85d2dbc9b66bb2d308741b35e720f"
+        hash "11b5998a1d28bbfb1a2641cbbd000ce3162deb79c71ae5edf4bfe0543d96bb52"
       }
       provision "/us/usc/t42/s12745/a/2" paragraph {
         num "2" "(2)"
@@ -96,77 +116,231 @@ module "/us/usc/t42/s12745" {
         provision "/us/usc/t42/s12745/a/6/B" subparagraph {
           num "B" "(B)"
           heading "Eligible families"
-          content "A family described in this subparagraph is a family that consists of at least one elderly person (who is the head of household) and one or more of such person’s grand" mark "2" 2 " children, great grandchildren, great nieces, great nephews, or great great grandchildren (as defined by the Secretary), but does not include any parent of such grandchildren, great grandchildren, great nieces, great nephews, or great great grandchildren. Such term includes any such grandchildren, great grandchildren, great nieces, great nephews, or great great grandchildren who have been legally adopted by such elderly person."
-          hash "115df1b0a89646e6c91abd0ec4fe27f10a641d595ee6332374a4824172404753"
+          content "A family described in this subparagraph is a family that consists of at least one elderly person (who is the head of household) and one or more of such person’s grandchildren, great grandchildren, great nieces, great nephews, or great great grandchildren (as defined by the Secretary), but does not include any parent of such grandchildren, great grandchildren, great nieces, great nephews, or great great grandchildren. Such term includes any such grandchildren, great grandchildren, great nieces, great nephews, or great great grandchildren who have been legally adopted by such elderly person."
+          hash "4c409998f61654c809e4b25acb28746aafa375e01f1bbaa33af7f1be37120275"
         }
-        hash "6a52ed380a67fee4dd87557dcd673b904ebba68d9844e18f47cb8c678cb88ad0"
+        hash "c8f34035785eb8d046f7ddc478fcda9f8b1c79c5a7b51ccce93f5fb64d4b40df"
       }
-      hash "f1520959dfe9808b1bcca7f304c73d1f0f957b147158ffc073e370f392254a1d"
+      provision "/us/usc/t42/s12745/a/7" paragraph {
+        num "7" "(7)"
+        heading "Qualification exception"
+        chapeau "Notwithstanding paragraph (1)(A), a rental unit shall be considered to qualify as affordable housing under this subchapter if—"
+        provision "/us/usc/t42/s12745/a/7/A" subparagraph {
+          num "A" "(A)"
+          content "the unit is occupied by a tenant receiving tenant-based rental assistance under " ["section 1437f of this title" -> "/us/usc/t42/s1437f"] ";"
+          hash "bc99600a9147a2385793402c6299019e904140f1aafc97857a3e148f24518afd"
+        }
+        provision "/us/usc/t42/s12745/a/7/B" subparagraph {
+          num "B" "(B)"
+          content "the contribution of the tenant toward rent does not exceed the amount permitted under the assistance described in subparagraph (A); and"
+          hash "dfd611e7db44ea61e39506f1b36e05f7053e06db26b1dcc87bd142608c8765e9"
+        }
+        provision "/us/usc/t42/s12745/a/7/C" subparagraph {
+          num "C" "(C)"
+          content "the total rent for the unit does not exceed the amount approved by the public housing agency administering the assistance described in subparagraph (A)."
+          hash "2e623d27d2b45976f565cb2018891a45425c661b68acd0bd0edfad1b59d08c9a"
+        }
+        hash "e09e67e3730c0b0aeba3c36a4a573126eadaab33ec7c11a9a74b3a0266dbbf88"
+      }
+      hash "03e77bc3fbb95c11576042b057026dceb48b9aa6585afc01e41b5f902a1367cf"
     }
     provision "/us/usc/t42/s12745/b" subsection {
       num "b" "(b)"
       heading "Homeownership"
-      chapeau "Housing that is for homeownership shall qualify as affordable housing under this subchapter only if the housing—"
       provision "/us/usc/t42/s12745/b/1" paragraph {
         num "1" "(1)"
-        content "has an initial purchase price that does not exceed 95 percent of the median purchase price for the area, as determined by the Secretary with such adjustments for differences in structure, including whether the housing is single-family or multifamily, and for new and old housing as the Secretary determines to be appropriate;"
-        hash "e2bc93bfb899e799eefb9496a9f44abdd8f9b9c9208de68a1894cc98a58377c5"
+        heading "Qualification"
+        chapeau "Housing that is for home-ownership shall qualify as affordable housing under this subchapter only if the housing—"
+        provision "/us/usc/t42/s12745/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "has an initial purchase price" mark "2" 2 " that does not exceed 110 percent of the median purchase price" mark "2" 2 " for the area, as determined by the Secretary with such adjustments for differences in structure, including whether the housing is single-family or multifamily, and for new and old housing as the Secretary determines to be appropriate;"
+          hash "114025e5048e3a8e27a136ae6b4210fd8b1ff1e83afe03d5dd67b032ec48dbbb"
+        }
+        provision "/us/usc/t42/s12745/b/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "is the principal residence of an owner with a family income that does not exceed 100 percent of the median family income of the area as determined by the Secretary with adjustments for smaller and larger families—"
+          provision "/us/usc/t42/s12745/b/1/B/i" clause {
+            num "i" "(i)"
+            content "in the case of a contract to purchase existing housing, at the time of purchase;"
+            hash "18cb31ccf53d6779f1b30bc330e11f9baee3ee17dd2875e0dd7bf407cd2edb7a"
+          }
+          provision "/us/usc/t42/s12745/b/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "in the case of a lease-purchase agreement for existing housing or for housing to be constructed, at the time the agreement is signed; or"
+            hash "5954ce3fd8c5b4d2de3b358d8c7b28f79abcf14ad139c1c9e25d6add6d71a6d5"
+          }
+          provision "/us/usc/t42/s12745/b/1/B/iii" clause {
+            num "iii" "(iii)"
+            content "in the case of a contract to purchase housing to be constructed, at the time the contract is signed;"
+            hash "a6eee745d8d0dcbcd679fa083481293875b78d4035170c45f36f4f2724bb4131"
+          }
+          hash "796a6679f9dfb025b8da4c10d097e56e20b367b78ac150207f6f1f9594a46bfb"
+        }
+        provision "/us/usc/t42/s12745/b/1/C" subparagraph {
+          num "C" "(C)"
+          chapeau "is subject to resale restrictions that are established by the participating jurisdiction and determined by the Secretary to be appropriate to—"
+          provision "/us/usc/t42/s12745/b/1/C/i" clause {
+            num "i" "(i)"
+            chapeau "allow for subsequent purchase of the property only by persons who meet the qualifications specified under paragraph (2)," mark "3" 3 " at a price which will—"
+            provision "/us/usc/t42/s12745/b/1/C/i/I" subclause {
+              num "I" "(I)"
+              content "provide the owner with a fair return on investment, including any improvements, and"
+              hash "82ef357bf43f10dd44cffa7c8007c9da923af1b32b88aca0b56b9f8d8b8dca7d"
+            }
+            provision "/us/usc/t42/s12745/b/1/C/i/II" subclause {
+              num "II" "(II)"
+              content "ensure that the housing will remain affordable to a reasonable range of home-buyers with a household income that does not exceed 100 percent of the median family income of the area, as determined by the Secretary with adjustments for smaller and larger families;"
+              hash "696cb458b8dfda295ec659e0727e642d2d5bbabb90c2d0f4e2cbf80fabe6ff9f"
+            }
+            hash "236d0d63dabf40c47c631ffb085bf9258b990c779b220cabbf7973a632d4d0d3"
+          }
+          provision "/us/usc/t42/s12745/b/1/C/ii" clause {
+            num "ii" "(ii)"
+            content "recapture the investment provided under this subchapter in order to assist other persons in accordance with the requirements of this subchapter, except where there are no net proceeds or where the net proceeds are insufficient to repay the full amount of the assistance; or"
+            hash "6113a139ca148d9d69880942fa362592835333df4d2a65a8419c44056f52d315"
+          }
+          provision "/us/usc/t42/s12745/b/1/C/iii" clause {
+            num "iii" "(iii)"
+            content "maintain long-term affordability through a shared equity ownership model, a community land trust, a limited equity cooperative, a community development corporation, or other mechanism approved by the Secretary, that preserves affordability for future eligible home-buyers and ensures compliance with the purposes of this subchapter, including through the use of purchase options, rights of first refusal, or other preemptive rights to purchase housing;"
+            hash "f8f0fd18b390e2da354dd9b9abd904025056d7ebd3d3568eccb79858bff10f44"
+          }
+          hash "448fd841034d075dea1fe550d8e64045f615d9d1140c739329fb4c6cf911833f"
+        }
+        provision "/us/usc/t42/s12745/b/1/D" subparagraph {
+          num "D" "(D)"
+          content "if newly constructed, meets the energy efficiency standards promulgated by the Secretary in accordance with " ["section 12709 of this title" -> "/us/usc/t42/s12709"] "; and"
+          hash "0bd57abde7f894aa9aefbd7321a3f1e630c63272a47fa4d66b9325f034f923b5"
+        }
+        provision "/us/usc/t42/s12745/b/1/E" subparagraph {
+          num "E" "(E)"
+          chapeau "is subject to restrictions that are established by the participating jurisdiction and determined by the Secretary to be appropriate, including with respect to the useful life of the property, to—"
+          provision "/us/usc/t42/s12745/b/1/E/i" clause {
+            num "i" "(i)"
+            chapeau "require that any subsequent purchase of the property be—"
+            provision "/us/usc/t42/s12745/b/1/E/i/I" subclause {
+              num "I" "(I)"
+              content "only by a person who meets the qualifications specified under subparagraph (B); and"
+              hash "187943886fc2e9146f9b617576098be5b03b0b12491927c15f31f5deff6c58fe"
+            }
+            provision "/us/usc/t42/s12745/b/1/E/i/II" subclause {
+              num "II" "(II)"
+              content "at a price that is determined by a formula or method established by the participating jurisdiction that provides the owner with a reasonable return on investment, which may include a percentage of the cost of any improvements; or"
+              hash "a57dd98f035a66d5d32741a480c8a1580783d50aa3bf0f0a52311b0926e9a2fd"
+            }
+            hash "54e3be0a0aed46366a58c52f3d338defc4025cd3c2add8435c548ec5803ecdab"
+          }
+          provision "/us/usc/t42/s12745/b/1/E/ii" clause {
+            num "ii" "(ii)"
+            content "recapture the investment provided under this subchapter in order to assist other persons in accordance with the requirements of this subchapter, except where there are no net proceeds or where the net proceeds are insufficient to repay the full amount of the assistance."
+            hash "a415532b249994244d4886d20e451fda41b21a1e233054c9524e2bc2c3d84521"
+          }
+          hash "3326983ae53ec36c76b713cb881ed5fce92d404f2bf00b4ddd8a4e5a476fe50c"
+        }
+        hash "b186751998150c1f931483565ea2e69e753144347e533f2b872a85735af4a59f"
       }
       provision "/us/usc/t42/s12745/b/2" paragraph {
         num "2" "(2)"
-        chapeau "is the principal residence of an owner whose family qualifies as a low-income family—"
+        heading "Purchase by community land trust or cooperative housing corporation"
+        chapeau "Notwithstanding subparagraph (C)(i) of paragraph (1) and under terms determined by the Secretary, the Secretary may permit a participating jurisdiction to allow a community land trust, housing cooperative, or a community development corporation that used assistance provided under this part for the development of housing that meets the criteria under paragraph (1), to acquire the housing—"
         provision "/us/usc/t42/s12745/b/2/A" subparagraph {
           num "A" "(A)"
-          content "in the case of a contract to purchase existing housing, at the time of purchase;"
-          hash "870ea929f6e21835626290b88dada1b941d2a18e8374430b8ee8767429e7d719"
+          content "in accordance with the terms of the preemptive purchase option, lease, covenant on the land, or other similar legal instrument of the community land trust or housing cooperative when the terms and rights in the preemptive purchase option, lease, covenant, or legal instrument are and remain subject to the requirements of this subchapter;"
+          hash "12acd4bbfa31e82f4f0ee450e21e7c4714b8db30539712ecb809dcef27d93d58"
         }
         provision "/us/usc/t42/s12745/b/2/B" subparagraph {
           num "B" "(B)"
-          content "in the case of a lease-purchase agreement for existing housing or for housing to be constructed, at the time the agreement is signed; or"
-          hash "29bc23501c49881d8aed48b0ad69a17959aae0191efbe0f7657f12823d9b9da3"
+          chapeau "when the purchase is for—"
+          provision "/us/usc/t42/s12745/b/2/B/i" clause {
+            num "i" "(i)"
+            chapeau "the purpose of—"
+            provision "/us/usc/t42/s12745/b/2/B/i/I" subclause {
+              num "I" "(I)"
+              content "entering into the chain of title;"
+              hash "e9a1951a98b3f7c384c61555377813409bfcf9d2eea85142cda8d57e45ab78fb"
+            }
+            provision "/us/usc/t42/s12745/b/2/B/i/II" subclause {
+              num "II" "(II)"
+              content "enabling a purchase by a person who meets the qualifications specified under paragraph (1)(B) and is on a waitlist maintained by the community land trust or housing cooperative, subject to enforcement by the participating jurisdiction of all applicable requirements of this subchapter, as determined by the Secretary;"
+              hash "9579466a8f5e4b3e17cc4f1b30346e268b2225d6990e226adc319e28cdf354d6"
+            }
+            provision "/us/usc/t42/s12745/b/2/B/i/III" subclause {
+              num "III" "(III)"
+              content "performing necessary rehabilitation and improvements; or"
+              hash "a0c8e18ced42263e961da3bd9d54d286261ece75dc306829c60ac7bf3edf9393"
+            }
+            provision "/us/usc/t42/s12745/b/2/B/i/IV" subclause {
+              num "IV" "(IV)"
+              content "adding a subsidy to preserve affordability, which may be from Federal or non-Federal sources; or"
+              hash "21797f443c5222732cf0b0651c0b83f662b1957b7034b672b1e511b6b4573d13"
+            }
+            hash "3dcd6deee3873e8479e441d7505caf0b7f1bb0575c53a7f1bbd6d7377de9d63f"
+          }
+          provision "/us/usc/t42/s12745/b/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "another purpose determined appropriate by the Secretary; and"
+            hash "348b878bae29097d101ccafe25f7a54fccbe5f72042847380d26f34a971d2905"
+          }
+          hash "0e452946b44156c8ab93dc3caf5796c3b02c1756434ed564ae537af664f1b22f"
         }
         provision "/us/usc/t42/s12745/b/2/C" subparagraph {
           num "C" "(C)"
-          content "in the case of a contract to purchase housing to be constructed, at the time the contract is signed;"
-          hash "0ee53f4339f9a5796a8954b0d132813b4f3f0cefa5d5dbe114c1e0f110747b0b"
+          content "if, within a reasonable period of time after the applicable purpose under subparagraph (B) of this paragraph is fulfilled, as determined by the Secretary, the housing is then sold to a person who meets the qualifications specified under paragraph (1)(B)."
+          hash "e3e3deed6ae425abf845f2571735b7f4bdea8eb1584c132a93f7de406076090e"
         }
-        hash "885f0b1827b15d6b3e4721f058cffbfc86c7bf0c315ec6d291e411e184275ddf"
+        hash "5eb328e8888442d0118db784d93cfbb8412250f4f46cca73c6e6eb15d83eb200"
       }
-      provision "/us/usc/t42/s12745/b/3" paragraph {
-        num "3" "(3)"
-        chapeau "is subject to resale restrictions that are established by the participating jurisdiction and determined by the Secretary to be appropriate to—"
-        provision "/us/usc/t42/s12745/b/3/A" subparagraph {
-          num "A" "(A)"
-          chapeau "allow for subsequent purchase of the property only by persons who meet the qualifications specified under paragraph (2), at a price which will—"
-          provision "/us/usc/t42/s12745/b/3/A/i" clause {
-            num "i" "(i)"
-            content "provide the owner with a fair return on investment, including any improvements, and"
-            hash "c09ec48dc36821f295f8d3848f8e8e9e45c0fc4863aaff10c35f1ed5a9684268"
-          }
-          provision "/us/usc/t42/s12745/b/3/A/ii" clause {
-            num "ii" "(ii)"
-            content "ensure that the housing will remain affordable to a reasonable range of low-income homebuyers; or"
-            hash "e6119019e557a62de0a9838f76883fc13580638faccf68e7df414948a95c02e9"
-          }
-          hash "364d41e8838f7a2c7e43e415d955c074a18275372d667b6c0060190cf19ff564"
-        }
-        provision "/us/usc/t42/s12745/b/3/B" subparagraph {
-          num "B" "(B)"
-          content "recapture the investment provided under this subchapter in order to assist other persons in accordance with the requirements of this subchapter, except where there are no net proceeds or where the net proceeds are insufficient to repay the full amount of the assistance; and"
-          hash "88cdb778b72077c82bd9aa22009276ecd07e8ffbcfdb856e618fb8a377d456a0"
-        }
-        hash "968c65563a472ce7f75b562d8fd6ad418a82fd5379086522da7b6905236399f3"
-      }
-      provision "/us/usc/t42/s12745/b/4" paragraph {
-        num "4" "(4)"
-        content "if newly constructed, meets the energy efficiency standards promulgated by the Secretary in accordance with " ["section 12709 of this title" -> "/us/usc/t42/s12709"] "."
-        hash "339c96478e7d0d75c3295d7e90a0d18631ae894520c418a8def0de928cc32fea"
-      }
-      hash "f3612ef5cbd8c555b9c97bee5d903e2365b921db0252c04ad46a4f454c8a0f6f"
+      hash "c700438b384592099d4618a2399dd5109046b2a228def607d4373a921c51ba21"
     }
-    hash "0848bf4fcfb72fc89e0a1d703c727b9292038a6cce3de33ee78b791a8be081ed"
+    provision "/us/usc/t42/s12745/c" subsection {
+      num "c" "(c)"
+      heading "Qualification exceptions for home-ownership"
+      provision "/us/usc/t42/s12745/c/1" paragraph {
+        num "1" "(1)"
+        heading "Military members"
+        chapeau "A participating jurisdiction, in accordance with terms established by the Secretary, may suspend or waive the income qualifications described in subsection (b)(1)(B) with respect to housing that otherwise meets the criteria described in subsection (b)(1) if the owner of the housing—"
+        provision "/us/usc/t42/s12745/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "is a member of a regular component of the armed forces or a member of the National Guard on full-time National Guard duty, active Guard and Reserve duty, or inactive-duty training (as those terms are defined in " ["section 101 of title 10" -> "/us/usc/t10/s101"] "); and"
+          hash "87f77970eb19c72bc341102a17ee08ad686c212d91d43191dd9903f0b1a52731"
+        }
+        provision "/us/usc/t42/s12745/c/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "has received—"
+          provision "/us/usc/t42/s12745/c/1/B/i" clause {
+            num "i" "(i)"
+            content "temporary duty orders to deploy with a military unit or military orders to deploy as an individual acting in support of a military operation, to a location that is not within a reasonable distance from the housing, as determined by the Secretary, for a period of not less than 90 days; or"
+            hash "4a2adfdf53f74a8db65989c19267bd8530dbddbf08f6e92d7fe4f2faabfe3fdd"
+          }
+          provision "/us/usc/t42/s12745/c/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "orders for a permanent change of station."
+            hash "6eeabec879d9b27afc921c146a4ebedc2d48b9e6e93433915ec694a6ee95ab27"
+          }
+          hash "f6e3a7c4bb7d4e806206618de4ba93ec7b5898fc4da5f132fc55f7e15977dff2"
+        }
+        hash "bccf1aeeccf6ba79bef9483b984719624a8b228860468b73ee4158bd0f2378d9"
+      }
+      provision "/us/usc/t42/s12745/c/2" paragraph {
+        num "2" "(2)"
+        heading "Heirs and beneficiaries of deceased owners"
+        chapeau "Housing that meets the criteria described in subsection (b)(1)(C) prior to the death of an owner of such housing shall continue to qualify as affordable housing under this subchapter if—"
+        provision "/us/usc/t42/s12745/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "the housing is the principal residence of an heir or beneficiary of the deceased owner, as defined by the Secretary; and"
+          hash "381b12b636d39cbe42c370758a5cf3904609a816aab8649fc477f455d0460ba4"
+        }
+        provision "/us/usc/t42/s12745/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "the heir or beneficiary, in accordance with terms established by the Secretary, assumes the duties and obligations of the deceased owner with respect to funds provided under this subchapter."
+          hash "2412ce2badd8a1041fbb59c2dd8ed4733858c296d8acf31a8c83e8d3b2b974c5"
+        }
+        hash "36b5410b54e59237bd934b8afa8f57386b4b5578f6027e88c3457a384894c6ee"
+      }
+      hash "85d2bb8a1e57952d4d4dbe81a9e8870bef844ba193a5db7694e77bef1f2430f5"
+    }
+    hash "e61576bbbabe9719cab69f10eb69c07df23c004ce205a2797fa36b1176f181f8"
   }
-  credit "(" ["Pub. L. 101–625, title II, § 215" -> "/us/pl/101/625/tII/s215"] ", Nov. 28, 1990, " ["104 Stat. 4101" -> "/us/stat/104/4101"] "; " ["Pub. L. 102–550, title II" -> "/us/pl/102/550/tII"] ", §§ 208, 209, Oct. 28, 1992, " ["106 Stat. 3754" -> "/us/stat/106/3754"] "; " ["Pub. L. 103–233, title II, § 203" -> "/us/pl/103/233/tII/s203"] ", Apr. 11, 1994, " ["108 Stat. 364" -> "/us/stat/108/364"] "; " ["Pub. L. 105–276, title V, § 599B(b)" -> "/us/pl/105/276/tV/s599B/b"] ", Oct. 21, 1998, " ["112 Stat. 2660" -> "/us/stat/112/2660"] "; " ["Pub. L. 106–569, title IX, § 904" -> "/us/pl/106/569/tIX/s904"] ", Dec. 27, 2000, " ["114 Stat. 3027" -> "/us/stat/114/3027"] ".)"
+  credit "(" ["Pub. L. 101–625, title II, § 215" -> "/us/pl/101/625/tII/s215"] ", Nov. 28, 1990, " ["104 Stat. 4101" -> "/us/stat/104/4101"] "; " ["Pub. L. 102–550, title II" -> "/us/pl/102/550/tII"] ", §§ 208, 209, Oct. 28, 1992, " ["106 Stat. 3754" -> "/us/stat/106/3754"] "; " ["Pub. L. 103–233, title II, § 203" -> "/us/pl/103/233/tII/s203"] ", Apr. 11, 1994, " ["108 Stat. 364" -> "/us/stat/108/364"] "; " ["Pub. L. 105–276, title V, § 599B(b)" -> "/us/pl/105/276/tV/s599B/b"] ", Oct. 21, 1998, " ["112 Stat. 2660" -> "/us/stat/112/2660"] "; " ["Pub. L. 106–569, title IX, § 904" -> "/us/pl/106/569/tIX/s904"] ", Dec. 27, 2000, " ["114 Stat. 3027" -> "/us/stat/114/3027"] "; " ["Pub. L. 119–101, title V, § 501(g)" -> "/us/pl/119/101/tV/s501/g"] ", (h), (p), (v)(8), July 11, 2026, " ["140 Stat. 908" -> "/us/stat/140/908"] ", 913, 917.)"
   note "/us/usc/t42/s12745/note/editorialNotes/pl.101.625/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -174,10 +348,24 @@ module "/us/usc/t42/s12745" {
     p "This Act, referred to in subsec. (a)(1)(E), (3), is " ["Pub. L. 101–625" -> "/us/pl/101/625"] ", Nov. 28, 1990, " ["104 Stat. 4079" -> "/us/stat/104/4079"] ", known as the Cranston-Gonzalez National Affordable Housing Act. For complete classification of this Act to the Code, see Short Title note set out under " ["section 12701 of this title" -> "/us/usc/t42/s12701"] " and Tables."
     hash "b47735d849c4bc6fe9128c6e5e5ffc5d708ba93e76e7d867a7e6356d5b8666c6"
   }
-  note "/us/usc/t42/s12745/note/editorialNotes/pl.106.569/amendments" editorial {
+  note "/us/usc/t42/s12745/note/editorialNotes/pl.119.101/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(1)(E). " ["Pub. L. 119–101, § 501(p)" -> "/us/pl/119/101/s501/p"] ", which directed the substitution of “except—” and cls. (i) and (ii) for “except upon a foreclosure by a lender (or upon other transfer in lieu of foreclosure) if such action (i) recognizes any contractual or legal rights of public agencies, nonprofit sponsors, or others to take actions that would avoid termination of low-income affordability in the case of foreclosure or transfer in lieu of foreclosure, and (ii) is not for the purpose of avoiding low-income affordability restrictions, as determined by the Secretary; and”, was executed by making the substitution for text containing “avoiding low income” instead of “avoiding low-income”, to reflect the probable intent of Congress."
+    p "Subsec. (a)(6)(B). " ["Pub. L. 119–101, § 501(v)(8)" -> "/us/pl/119/101/s501/v/8"] ", substituted “person’s grandchildren” for “person’s grand children”."
+    p "Subsec. (a)(7). " ["Pub. L. 119–101, § 501(g)" -> "/us/pl/119/101/s501/g"] ", added par. (7)."
+    p "Subsec. (b). " ["Pub. L. 119–101, § 501(h)(1)(C)" -> "/us/pl/119/101/s501/h/1/C"] ", (D), (F), designated existing provisions as par. (1), inserted heading, redesignated former pars. (1) to (4) as subpars. (A) to (D), respectively, of par. (1), realigned margins, and added par. (2)."
+    p "Subsec. (b)(1). " ["Pub. L. 119–101, § 501(h)(1)(D)" -> "/us/pl/119/101/s501/h/1/D"] ", which directed substitution of “Housing that is for home-ownership” for “Housing that is for home-ownership” in introductory provisions, was executed by making the substitution for “Housing that is for homeownership”, to reflect the probable intent of Congress."
+    p "Subsec. (b)(1)(A). " ["Pub. L. 119–101, § 501(h)(1)(E)(i)(II)" -> "/us/pl/119/101/s501/h/1/E/i/II"] ", which directed the insertion of “(defined as the amount borrowed by the homebuyer to purchase the home, or the estimated value after rehabilitation, which may be adjusted to account for the limits on future value imposed by the resale restriction)” after “purchase price”, was not executed because the phrase “purchase price” appeared twice in subpar. (A), and amendment did not specify which phrase was intended."
+    p ["Pub. L. 119–101, § 501(h)(1)(E)(i)(I)" -> "/us/pl/119/101/s501/h/1/E/i/I"] ", substituted “110 percent” for “95 percent”."
+    p "Subsec. (b)(1)(B). " ["Pub. L. 119–101, § 501(h)(1)(E)(ii)" -> "/us/pl/119/101/s501/h/1/E/ii"] ", substituted “with a family income that does not exceed 100 percent of the median family income of the area as determined by the Secretary with adjustments for smaller and larger families” for “whose family qualifies as a low-income family” in introductory provisions."
+    p ["Pub. L. 119–101, § 501(h)(1)(A)" -> "/us/pl/119/101/s501/h/1/A"] ", redesignated subpars. (A) to (C) of former par. (2) as cls. (i) to (iii), respectively, of par. (1)(B) and realigned margins."
+    p "Subsec. (b)(1)(C). " ["Pub. L. 119–101, § 501(h)(1)(B)" -> "/us/pl/119/101/s501/h/1/B"] ", redesignated subpars. (A) and (B) of former par. (3) as cls. (i) and (ii), respectively, of par. (1)(C), redesignated cls. (i) and (ii) of former par. (3)(A) as subcls. (I) and (II), respectively, of par. (1)(C)(i), and realigned margins."
+    p "Subsec. (b)(1)(C)(i)(II). " ["Pub. L. 119–101, § 501(h)(1)(E)(iii)(I)(aa)" -> "/us/pl/119/101/s501/h/1/E/iii/I/aa"] ", which directed the substitution of “home-buyers with a household income that does not exceed 100 percent of the median family income of the area, as determined by the Secretary with adjustments for smaller and larger families” for “low-income home-buyers”, was executed by making the substitution for “low-income homebuyers”, to reflect the probable intent of Congress."
+    p "Subsec. (b)(1)(C)(iii). " ["Pub. L. 119–101, § 501(h)(1)(E)(iii)(I)(bb)" -> "/us/pl/119/101/s501/h/1/E/iii/I/bb"] "–(III), added cl. (iii)."
+    p "Subsec. (b)(1)(E). " ["Pub. L. 119–101, § 501(h)(1)(E)(iv)" -> "/us/pl/119/101/s501/h/1/E/iv"] ", (v), added subpar. (E)."
+    p "Subsec. (c). " ["Pub. L. 119–101, § 501(h)(2)" -> "/us/pl/119/101/s501/h/2"] ", added subsec. (c)."
     p "2000—Subsec. (a)(6). " ["Pub. L. 106–569" -> "/us/pl/106/569"] " added par. (6)."
     p "1998—Subsec. (b)(2). " ["Pub. L. 105–276" -> "/us/pl/105/276"] " amended par. (2) generally. Prior to amendment, par. (2) read as follows: “is the principal residence of an owner whose family qualifies as a low-income family at the time of purchase;”."
     p "1994—Subsec. (b)(3). " ["Pub. L. 103–233, § 203(a)" -> "/us/pl/103/233/s203/a"] ", redesignated par. (4) as (3) and struck out former par. (3) which read as follows: “is made available for initial purchase only to first-time homebuyers;”."
@@ -191,7 +379,7 @@ module "/us/usc/t42/s12745" {
     p "“(B) at a price consistent with guidelines that are established by the participating jurisdiction and determined by the Secretary to be appropriate—"
     p "“(i) to provide the owner with a fair return on investment, including any improvements, and"
     p "“(ii) to ensure that the housing will remain affordable to a reasonable range of low income homebuyers; and”."
-    hash "c0f79a039e41cb0b5e39419de8e4cb7a9d3e73987df355c3fae849dfbd77e3a5"
+    hash "891e86f09be590d0027de1382774a67c514d2aa1a06c1c266afeabe8f52fc801"
   }
   note "/us/usc/t42/s12745/note/statutoryNotes/pl.105.276/effective-date-of-1998-amendment" enacted {
     group statutoryNotes
@@ -220,19 +408,22 @@ module "/us/usc/t42/s12745" {
     heading "HOME Investment Partnerships Program"
     p ["Pub. L. 114–113, div. L, title II" -> "/us/pl/114/113/dL/tII"] ", Dec. 18, 2015, " ["129 Stat. 2878" -> "/us/stat/129/2878"] ", provided in part:"
     quoted "/us/pl/114/113/dL/tII" {
-      p "“That with respect to funds made available under this heading [home investment partnerships program, see " ["129 Stat. 2878" -> "/us/stat/129/2878"] "] pursuant to such Act [probably means title II of " ["Pub. L. 101–625" -> "/us/pl/101/625"] "] and funds provided in prior and subsequent appropriations acts that were or are used by community land trusts for the development of affordable homeownership housing pursuant to section 215(b) of such Act [" ["42 U.S.C. 12745(b)" -> "/us/usc/t42/s12745/b"] "], such community land trusts, notwithstanding section 215(b)(3)(A) of such Act [" ["42 U.S.C. 12745(b)(3)(A)" -> "/us/usc/t42/s12745/b/3/A"] "], may hold and exercise purchase options, rights of first refusal or other preemptive rights to purchase the housing to preserve affordability, including but not limited to the right to purchase the housing in lieu of foreclosure”."
+      p "“That with respect to funds made available under this heading [home investment partnerships program, see " ["129 Stat. 2878" -> "/us/stat/129/2878"] "] pursuant to such Act [probably means title II of " ["Pub. L. 101–625" -> "/us/pl/101/625"] "] and funds provided in prior and subsequent appropriations acts that were or are used by community land trusts for the development of affordable homeownership housing pursuant to section 215(b) of such Act [" ["42 U.S.C. 12745(b)" -> "/us/usc/t42/s12745/b"] "], such community land trusts, notwithstanding section 215(b)(3)(A) [now 215(b)(1)(C)(i)] of such Act [" ["42 U.S.C. 12745(b)(1)(C)(i)" -> "/us/usc/t42/s12745/b/1/C/i"] "], may hold and exercise purchase options, rights of first refusal or other preemptive rights to purchase the housing to preserve affordability, including but not limited to the right to purchase the housing in lieu of foreclosure”."
     }
-    hash "94c92180a62ab3e9f6d561718310050f021c8201788936bd9761094abaef4988"
+    hash "1b2b322ab113f97e234d5581bcb04ad1c9cdbd139a9f9c841b75b7ce5e64ed7d"
   }
   footnote 1 "1" {
     p "So in original."
   }
   footnote 2 "2" {
-    p "So in original. Probably should be “grandchildren”."
+    p "See 2026 Amendment note below."
+  }
+  footnote 3 "3" {
+    p "So in original. Probably should be “subparagraph (B),”."
   }
   layers {
-    operative "0848bf4fcfb72fc89e0a1d703c727b9292038a6cce3de33ee78b791a8be081ed"
-    enacted "1b2ce9f83803d2bb631da4a6f0f0ed7884dcd45d1934538a3f4c6e0ea2f72ce4"
-    editorial "e7ca39ce818465520d1caba5b6395a52e89efd6eccffdb3940c598f88b1e3fa1"
+    operative "e61576bbbabe9719cab69f10eb69c07df23c004ce205a2797fa36b1176f181f8"
+    enacted "8366bbee814a178ce9537866a4e79b602ffccb604feb5cee954274663a29e60f"
+    editorial "4629116bf769edab36e9cf33ba244d37803dc580fcaca944e486b57edff822e1"
   }
 }

@@ -16,8 +16,17 @@ module "/us/usc/t42/s1472" {
       }
       provision "/us/usc/t42/s1472/a/2" paragraph {
         num "2" "(2)"
-        content "The Secretary may extend the period of any loan made under this section if the Secretary determines that such extension is necessary to permit the making of such loan to any person whose income does not exceed 60 per centum of the median income for the area and who would otherwise be denied such loan because the payments required under a shorter period would exceed the financial capacity of such person. The aggregate period for which any loan may be extended under this paragraph may not exceed 5 years."
-        hash "13840f79d5c2735c2506a81c92cdd5fe76135232eaa86617f3c61bb86f3e0757"
+        provision "/us/usc/t42/s1472/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "The Secretary may extend the period of any loan made under this section if the Secretary determines that such extension is necessary to permit the making of such loan to any person whose income does not exceed 60 per centum of the median income for the area and who would otherwise be denied such loan because the payments required under a shorter period would exceed the financial capacity of such person. The aggregate period for which any loan may be extended under this subparagraph may not exceed 5 years."
+          hash "68f059a7578ac2a78136150b8977d4fc3a07c2326e64690400ea4c2a8e9bf18f"
+        }
+        provision "/us/usc/t42/s1472/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "The Secretary may refinance or modify the period of any loan, including any refinanced loan, made under this section in accordance with terms and conditions as the Secretary shall prescribe, but in no event shall the total term of the loan from the date of the refinance or modification exceed 40 years."
+          hash "b06f9c00e878ecc7011d79f8ef219b6f6482ae3077a96fcef354df4097f5db05"
+        }
+        hash "907f388218d99989323c42139c660ddb44826f3942aa0f3a5b5d54325b72845a"
       }
       provision "/us/usc/t42/s1472/a/3" paragraph {
         num "3" "(3)"
@@ -68,7 +77,7 @@ module "/us/usc/t42/s1472" {
         }
         hash "1569ca3bb55e489fc3967ce218fcb7d7d0aca72ef3ea8e6d24faba80e5806234"
       }
-      hash "ab5f94ad6ec03acc86dc669722ecc0d44e3e61733253036543951c7a514349af"
+      hash "b018750f6888b32795a160511a4240305242bfdb644bcdc5d7f16684b1a3bfb4"
     }
     provision "/us/usc/t42/s1472/b" subsection {
       num "b" "(b)"
@@ -534,23 +543,70 @@ module "/us/usc/t42/s1472" {
       provision "/us/usc/t42/s1472/h/4" paragraph {
         num "4" "(4)"
         heading "Eligible housing"
-        chapeau "Loans may be guaranteed pursuant to this subsection only if the loan is used to acquire or construct a single-family residence that is—"
         provision "/us/usc/t42/s1472/h/4/A" subparagraph {
           num "A" "(A)"
-          content "to be used as the principal residence of the borrower;"
-          hash "cc90581ab1d1206a0d1c2c08780fa480d44a2e3896e4545f42fe38c1c08dea5e"
+          heading "Definition"
+          chapeau "In this paragraph, the term “accessory dwelling unit” means a single, habitable living unit—"
+          provision "/us/usc/t42/s1472/h/4/A/i" clause {
+            num "i" "(i)"
+            content "with means of separate ingress and egress;"
+            hash "42fc4107a8c3dfeb7a44d8a267af05041fc1061fa6a150a131331045a2280c0c"
+          }
+          provision "/us/usc/t42/s1472/h/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "that is usually subordinate in size;"
+            hash "89869227b74a9e121f217edcc87f78f31e612a0d869db0104090999789b311b8"
+          }
+          provision "/us/usc/t42/s1472/h/4/A/iii" clause {
+            num "iii" "(iii)"
+            content "that can be added to, created within, or detached from a primary 1-unit, single-family dwelling; and"
+            hash "e3102317e64c0f8d11588b0b7982a6f295237f4808474a3d28e5e8b875725f25"
+          }
+          provision "/us/usc/t42/s1472/h/4/A/iv" clause {
+            num "iv" "(iv)"
+            content "in combination with a primary 1-unit, single-family dwelling, constitutes a single interest in real estate."
+            hash "f8dbbcb25ed30a8c8972f486e544a6d9da028744f34ba0f51ee52249c573669a"
+          }
+          hash "1de6081f869bbdfb98c154ce6219847eeaf555217cfa18714ead7b9beece026e"
         }
         provision "/us/usc/t42/s1472/h/4/B" subparagraph {
           num "B" "(B)"
-          content "eligible for assistance under this section, section 203(b) of the National Housing Act [" ["12 U.S.C. 1709(b)" -> "/us/usc/t12/s1709/b"] "], or chapter 37 of title 38; and"
-          hash "1c8f119f48a51720345694de1e6e4acf6bd427dd64e362759aa2506cc59dc834"
+          heading "Single-family requirement"
+          chapeau "Loans may be guaranteed pursuant to this subsection only if the loan is used to acquire or construct a single-family residence that is—"
+          provision "/us/usc/t42/s1472/h/4/B/i" clause {
+            num "i" "(i)"
+            content "to be used as the principal residence of the borrower;"
+            hash "2decd2533b2178a58f2c709460b7c77b5a8267e5b1ad6c1b7deb87099531c9f0"
+          }
+          provision "/us/usc/t42/s1472/h/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "eligible for assistance under this section, section 203(b) of the National Housing Act [" ["12 U.S.C. 1709(b)" -> "/us/usc/t12/s1709/b"] "], or chapter 37 of title 38; and"
+            hash "b74df29382a332fcccbdbd131fa03e288df738c6250dc6908f82198417e63049"
+          }
+          provision "/us/usc/t42/s1472/h/4/B/iii" clause {
+            num "iii" "(iii)"
+            content "located in a rural area."
+            hash "7f37c64d0b65b89f20cd1cf20bbf41a8cce7dfc9c1fb3f4ef2275e54d53dbe38"
+          }
+          hash "4861d14d775cf780a386c0f444b81fea98293de07cccf0969a49fe9f224c24dd"
         }
         provision "/us/usc/t42/s1472/h/4/C" subparagraph {
           num "C" "(C)"
-          content "located in a rural area."
-          hash "a525b3d7d27736967541b2fecb4f7b72d6d2d1d27f37096e644685c612c21ab8"
+          heading "Rule of construction"
+          chapeau "Nothing in this paragraph shall be construed to prohibit the leasing of an accessory dwelling unit or the use of rental income derived from such a lease to qualify for a loan guaranteed under this subsection—"
+          provision "/us/usc/t42/s1472/h/4/C/i" clause {
+            num "i" "(i)"
+            content "after July 11, 2026; and"
+            hash "1d573eb526d7954ac2da78015a88a3406a08b4e30c018f9b0b6cffd233dc6d39"
+          }
+          provision "/us/usc/t42/s1472/h/4/C/ii" clause {
+            num "ii" "(ii)"
+            content "if the property that is the subject of the loan was constructed before July 11, 2026."
+            hash "9b1f1811dcd16700504d432e23e65d199fd3d3c8f5e4408b048cb79f7a62e421"
+          }
+          hash "d8eb8ded8e31d863469a363e05acf72abd004d7cb2cac458e2b64b41bb1667b5"
         }
-        hash "f1592c818b3ff75b689e240dc1c42751029193a17b160a9287de9c71b5f86a16"
+        hash "f3438733db2aa330ce90ef233a9381054f51e131c5fe37dede32bcb9ea5e2ffe"
       }
       provision "/us/usc/t42/s1472/h/5" paragraph {
         num "5" "(5)"
@@ -628,9 +684,9 @@ module "/us/usc/t42/s1472" {
       }
       provision "/us/usc/t42/s1472/h/10" paragraph {
         num "10" "(10)"
-        heading "Nonassumption"
-        content "Notwithstanding the transfer of property for which a guaranteed loan under this subsection was made, the borrower of a guaranteed loan under this subsection may not be relieved of liability with respect to the loan."
-        hash "1eaf9c00f6c3be5584e4bdbc34cc579f87d32683cf732dd2ec0c8facbf42d391"
+        heading "Transfer and assumption"
+        content "Upon the transfer of property for which a guaranteed loan under this subsection was made, and the assumption of the guaranteed loan by an approved eligible borrower, the original borrower of a guaranteed loan under this subsection shall be relieved of liability with respect to the loan."
+        hash "122d4a88f37005764fa20b945edea3807026c931a35bfe9bc64f89ace0962df7"
       }
       provision "/us/usc/t42/s1472/h/11" paragraph {
         num "11" "(11)"
@@ -774,59 +830,76 @@ module "/us/usc/t42/s1472" {
       }
       provision "/us/usc/t42/s1472/h/16" paragraph {
         num "16" "(16)"
-        heading "Definitions"
-        chapeau "For purposes of this subsection:"
+        heading "Fee"
         provision "/us/usc/t42/s1472/h/16/A" subparagraph {
           num "A" "(A)"
+          heading "In general"
+          content "The mortgagee may charge an assuming borrower a reasonable and customary processing fee for an assumption request made under this subsection."
+          hash "d49e6870331033f4e8e8e9519695f561eb277b17c57d2c91cb25fc4c00513a70"
+        }
+        provision "/us/usc/t42/s1472/h/16/B" subparagraph {
+          num "B" "(B)"
+          heading "Maximum fee"
+          content "The Secretary shall set a maximum allowable fee described in subparagraph (A), which may be indexed for inflation."
+          hash "24ca6a93da28427cadaf82e754018bf3d3c475e9547c15072a592148153cf884"
+        }
+        hash "f513fe38b0e873176c0d09af731ee82c6ab89c4e1514fb55586e038a8e8708d7"
+      }
+      provision "/us/usc/t42/s1472/h/17" paragraph {
+        num "17" "(17)"
+        heading mark "3" 3 "Definitions"
+        chapeau "For purposes of this subsection:"
+        provision "/us/usc/t42/s1472/h/17/A" subparagraph {
+          num "A" "(A)"
           chapeau "The term “displaced homemaker” means an individual who—"
-          provision "/us/usc/t42/s1472/h/16/A/i" clause {
+          provision "/us/usc/t42/s1472/h/17/A/i" clause {
             num "i" "(i)"
             content "is an adult;"
             hash "02ea0d8f1f7860072576f0314dc343567462056245ee267946c1848fc5ccff36"
           }
-          provision "/us/usc/t42/s1472/h/16/A/ii" clause {
+          provision "/us/usc/t42/s1472/h/17/A/ii" clause {
             num "ii" "(ii)"
             content "has not worked full-time full-year in the labor force for a number of years but has, during such years, worked primarily without remuneration to care for the home and family; and"
             hash "1c54789c8a86f027284853cea0f2429d61db1e57daa844fb53490d2bad43cdae"
           }
-          provision "/us/usc/t42/s1472/h/16/A/iii" clause {
+          provision "/us/usc/t42/s1472/h/17/A/iii" clause {
             num "iii" "(iii)"
             content "is unemployed or underemployed and is experiencing difficulty in obtaining or upgrading employment."
             hash "69cf2f1b311a5570f923c754aefdb0a0864b11015c108f72e249026bc684c45b"
           }
           hash "a615373c228e018ddce0ca74222bcdac6c3b55b6fb9f72c7436c350a2850509a"
         }
-        provision "/us/usc/t42/s1472/h/16/B" subparagraph {
+        provision "/us/usc/t42/s1472/h/17/B" subparagraph {
           num "B" "(B)"
           chapeau "The term “first-time homebuyer” means any individual who (and whose spouse) has had no present ownership in a principal residence during the 3-year period ending on the date of purchase of the property acquired with a guaranteed loan under this subsection except that—"
-          provision "/us/usc/t42/s1472/h/16/B/i" clause {
+          provision "/us/usc/t42/s1472/h/17/B/i" clause {
             num "i" "(i)"
             content "any individual who is a displaced homemaker may not be excluded from consideration as a first-time homebuyer under this subparagraph on the basis that the individual, while a homemaker, owned a home with his or her spouse or resided in a home owned by the spouse; and"
             hash "015962ae7aefaed2e9a0568b4e8d49dcb1c2d5671b248139115272bbd5eec216"
           }
-          provision "/us/usc/t42/s1472/h/16/B/ii" clause {
+          provision "/us/usc/t42/s1472/h/17/B/ii" clause {
             num "ii" "(ii)"
             content "any individual who is a single parent may not be excluded from consideration as a first-time homebuyer under this subparagraph on the basis that the individual, while married, owned a home with his or her spouse or resided in a home owned by the spouse."
             hash "eb89156e2cf55fa8374d9b13fe0e485deb21c16e107ecf0698012a62a5fcb1d1"
           }
           hash "b222d297a0f2cd314439f9d5fbcad5362fc673c28cf6bb67b31bb4033dfc32b5"
         }
-        provision "/us/usc/t42/s1472/h/16/C" subparagraph {
+        provision "/us/usc/t42/s1472/h/17/C" subparagraph {
           num "C" "(C)"
           chapeau "The term “single parent” means an individual who—"
-          provision "/us/usc/t42/s1472/h/16/C/i" clause {
+          provision "/us/usc/t42/s1472/h/17/C/i" clause {
             num "i" "(i)"
             content "is unmarried or legally separated from a spouse; and"
             hash "56629667bba137869a5d5ca0612f157d163b960941dafd612d65891ea258f7be"
           }
-          provision "/us/usc/t42/s1472/h/16/C/ii" clause {
+          provision "/us/usc/t42/s1472/h/17/C/ii" clause {
             num "ii" "(ii)"
-            provision "/us/usc/t42/s1472/h/16/C/ii/I" subclause {
+            provision "/us/usc/t42/s1472/h/17/C/ii/I" subclause {
               num "I" "(I)"
               content "has 1 or more minor children for whom the individual has custody or joint custody; or"
               hash "7beb689a1e96acf17f8600cf16d1ff58a5e0857ed644ac61031275b29fcd294a"
             }
-            provision "/us/usc/t42/s1472/h/16/C/ii/II" subclause {
+            provision "/us/usc/t42/s1472/h/17/C/ii/II" subclause {
               num "II" "(II)"
               content "is pregnant."
               hash "500692e1a4b2d7276d7989c250c7d0fa109c1ce26b4df50396b35ad032caaa7a"
@@ -835,53 +908,53 @@ module "/us/usc/t42/s1472" {
           }
           hash "c8af580f8e2bf2f34f413399e9531a94c7faa58cffd416d72ac1fc9347840e67"
         }
-        provision "/us/usc/t42/s1472/h/16/D" subparagraph {
+        provision "/us/usc/t42/s1472/h/17/D" subparagraph {
           num "D" "(D)"
           content "The term “State” means the States of the United States, the Commonwealth of Puerto Rico, the District of Columbia, the Commonwealth of the Northern Mariana Islands, Guam, the Virgin Islands, American Samoa, the Trust Territories of the Pacific, and any other possession of the United States."
           hash "74d024176aa739972f210ca50f748cd3713b3070b0f7334522b1ed38591d5862"
         }
-        hash "bb67dbe2b8d1d5673cfbb67bcf5130478093dd0314df08615042b4a141b09ede"
+        hash "759052c36884b174ca32d4e7e4ed6adc2a5bf268bc66d485221dade54be7fd4b"
       }
-      provision "/us/usc/t42/s1472/h/17" paragraph {
+      provision "/us/usc/t42/s1472/h/17~2" paragraph {
         num "17" "(17)"
-        heading "Guarantees for refinancing loans"
-        provision "/us/usc/t42/s1472/h/17/A" subparagraph {
+        heading sup "3" " Guarantees for refinancing loans"
+        provision "/us/usc/t42/s1472/h/17~2/A" subparagraph {
           num "A" "(A)"
           heading "In general"
           content "Upon the request of the borrower, the Secretary shall, to the extent provided in appropriation Acts and subject to subparagraph (F), guarantee a loan that is made to refinance an existing loan that is made under this section or guaranteed under this subsection, and that the Secretary determines complies with the requirements of this paragraph."
           hash "5dca9d548a0d60f0b702e70eaed62050b727c6b0c9754d0b0e49b623dcc198ea"
         }
-        provision "/us/usc/t42/s1472/h/17/B" subparagraph {
+        provision "/us/usc/t42/s1472/h/17~2/B" subparagraph {
           num "B" "(B)"
           heading "Interest rate"
           content "To be eligible for a guarantee under this paragraph, the refinancing loan shall have a rate of interest that is fixed over the term of the loan and does not exceed the interest rate of the loan being refinanced."
           hash "1e32b478708a1c95a33c9bfb67bb1e8c796de9a38895a85d41f6fbcc3530f76b"
         }
-        provision "/us/usc/t42/s1472/h/17/C" subparagraph {
+        provision "/us/usc/t42/s1472/h/17~2/C" subparagraph {
           num "C" "(C)"
           heading "Security"
           content "To be eligible for a guarantee under this paragraph, the refinancing loan shall be secured by the same single-family residence as was the loan being refinanced, which shall be owned by the borrower and occupied by the borrower as the principal residence of the borrower."
           hash "d13c844f93641354991ddb4855597fabe1f7f53e91c96f606334d579543b6d45"
         }
-        provision "/us/usc/t42/s1472/h/17/D" subparagraph {
+        provision "/us/usc/t42/s1472/h/17~2/D" subparagraph {
           num "D" "(D)"
           heading "Amount"
           content "To be eligible for a guarantee under this paragraph, the principal obligation under the refinancing loan shall not exceed an amount equal to the sum of the balance of the loan being refinanced and such closing costs as may be authorized by the Secretary, which shall include a discount not exceeding 200 basis points and an origination fee not exceeding such amount as the Secretary shall prescribe."
           hash "37633a725b7cf0198d1c648b7cc7e84ebdd2329f4e2adc76fcdf92a0a3c5ad2d"
         }
-        provision "/us/usc/t42/s1472/h/17/E" subparagraph {
+        provision "/us/usc/t42/s1472/h/17~2/E" subparagraph {
           num "E" "(E)"
           heading "Other requirements"
           content "The provisions of the last sentence of paragraph (2) and paragraphs (3), (6), (7)(A), (8), (10), (13), and (14) shall apply to loans guaranteed under this paragraph, and no other provisions of paragraphs (2) through (15) shall apply to such loans."
           hash "64ddce611f1dc4ccf8c918b7914ae452b6c7bbb57bf3f1bb0e06237b4ff6c95f"
         }
-        provision "/us/usc/t42/s1472/h/17/F" subparagraph {
+        provision "/us/usc/t42/s1472/h/17~2/F" subparagraph {
           num "F" "(F)"
           heading "Authority to establish limitation"
           content "The Secretary may establish limitations on the number of loans guaranteed under this paragraph, which shall be based on market conditions and other factors as the Secretary considers appropriate."
           hash "0031635cc3c127d4b257c32f02dabc7da74b9d6bf8d9238de5e211b14584ae47"
         }
-        hash "f779edfbfb86a93d33c8cbcc371bd4bfcaedf0b24c7b868b990ab02efa4a4db4"
+        hash "68d3a317d96814c98b9964ac9ac899c1ddb80c918b693158b7d15b74353f0d96"
       }
       provision "/us/usc/t42/s1472/h/18" paragraph {
         num "18" "(18)"
@@ -889,7 +962,7 @@ module "/us/usc/t42/s1472" {
         content "The Secretary may delegate, in part or in full, the Secretary’s authority to approve and execute binding Rural Housing Service loan guarantees pursuant to this subsection to certain preferred lenders, in accordance with standards established by the Secretary."
         hash "6801432fcbc6c986fcc93f3b3e4c3a8e319ae14f61c32a3c290ae694be4573b3"
       }
-      hash "0da36c6805a2c2efb82683a6580e96c02e0983543be0b2a9685f9def9bdf5a14"
+      hash "8489c30ca441b9969c8518dfd6de39d62126016e037b981eb45b6b356e5e25be"
     }
     provision "/us/usc/t42/s1472/i" subsection {
       num "i" "(i)"
@@ -908,9 +981,9 @@ module "/us/usc/t42/s1472" {
       }
       hash "e24e53e599eb7fc8882c9003121ee9da2ac520cedf9c3969fcd25324047cbf2e"
     }
-    hash "690a36acf5c2227e530bbf5df84b4db90892ae8bbabdf87ac6e28a68e6ba9078"
+    hash "dd080e36aa79e3d953f693862b81138f61123355f4c332d0aada2efa886d7752"
   }
-  credit "(" ["July 15, 1949, ch. 338" -> "/us/act/1949-07-15/ch338"] ", title V, § 502, " ["63 Stat. 433" -> "/us/stat/63/433"] "; " ["Pub. L. 87–70, title VIII, § 801(b)" -> "/us/pl/87/70/tVIII/s801/b"] ", June 30, 1961, " ["75 Stat. 186" -> "/us/stat/75/186"] "; " ["Pub. L. 87–723, § 4(a)(2)" -> "/us/pl/87/723/s4/a/2"] ", Sept. 28, 1962, " ["76 Stat. 671" -> "/us/stat/76/671"] "; " ["Pub. L. 89–117, title X, § 1002" -> "/us/pl/89/117/tX/s1002"] ", Aug. 10, 1965, " ["79 Stat. 497" -> "/us/stat/79/497"] "; " ["Pub. L. 89–754, title VIII, § 802" -> "/us/pl/89/754/tVIII/s802"] ", Nov. 3, 1966, " ["80 Stat. 1282" -> "/us/stat/80/1282"] "; " ["Pub. L. 93–383, title V, § 505(b)" -> "/us/pl/93/383/tV/s505/b"] ", Aug. 22, 1974, " ["88 Stat. 693" -> "/us/stat/88/693"] "; " ["Pub. L. 95–128, title V, § 502(a)" -> "/us/pl/95/128/tV/s502/a"] ", Oct. 12, 1977, " ["91 Stat. 1139" -> "/us/stat/91/1139"] "; " ["Pub. L. 96–153, title V, § 503" -> "/us/pl/96/153/tV/s503"] ", Dec. 21, 1979, " ["93 Stat. 1134" -> "/us/stat/93/1134"] "; " ["Pub. L. 96–399, title V, § 514(a)" -> "/us/pl/96/399/tV/s514/a"] ", Oct. 8, 1980, " ["94 Stat. 1671" -> "/us/stat/94/1671"] "; " ["Pub. L. 98–181, title I" -> "/us/pl/98/181/tI"] " [title V, § 503(a), (d)], Nov. 30, 1983, " ["97 Stat. 1240" -> "/us/stat/97/1240"] ", 1241; " ["Pub. L. 98–479, title I, § 105(b)(1)" -> "/us/pl/98/479/tI/s105/b/1"] ", Oct. 17, 1984, " ["98 Stat. 2226" -> "/us/stat/98/2226"] "; " ["Pub. L. 100–242, title II, § 241" -> "/us/pl/100/242/tII/s241"] ", title III, § 314, Feb. 5, 1988, " ["101 Stat. 1886" -> "/us/stat/101/1886"] ", 1897; " ["Pub. L. 100–628, title X, § 1028" -> "/us/pl/100/628/tX/s1028"] ", Nov. 7, 1988, " ["102 Stat. 3271" -> "/us/stat/102/3271"] "; " ["Pub. L. 101–235, title II, § 206" -> "/us/pl/101/235/tII/s206"] ", Dec. 15, 1989, " ["103 Stat. 2041" -> "/us/stat/103/2041"] "; " ["Pub. L. 101–625, title VII" -> "/us/pl/101/625/tVII"] ", §§ 704(a), 705(a), 706(b), 719(b), Nov. 28, 1990, " ["104 Stat. 4283" -> "/us/stat/104/4283"] ", 4284, 4297; " ["Pub. L. 102–142, title VII, § 743(b)" -> "/us/pl/102/142/tVII/s743/b"] ", Oct. 28, 1991, " ["105 Stat. 915" -> "/us/stat/105/915"] "; " ["Pub. L. 102–550, title VII" -> "/us/pl/102/550/tVII"] ", §§ 701(g), 702(a), 703, 704, 712(a), (b), Oct. 28, 1992, " ["106 Stat. 3834" -> "/us/stat/106/3834"] ", 3835, 3841; " ["Pub. L. 104–180, title VII, § 734(c)(3)(A)" -> "/us/pl/104/180/tVII/s734/c/3/A"] ", (B), Aug. 6, 1996, " ["110 Stat. 1602" -> "/us/stat/110/1602"] "; " ["Pub. L. 105–276, title V, § 599C(e)(2)(A)" -> "/us/pl/105/276/tV/s599C/e/2/A"] ", (f), Oct. 21, 1998, " ["112 Stat. 2662" -> "/us/stat/112/2662"] ", 2663; " ["Pub. L. 106–569, title VII, § 701" -> "/us/pl/106/569/tVII/s701"] ", Dec. 27, 2000, " ["114 Stat. 3013" -> "/us/stat/114/3013"] "; " ["Pub. L. 108–285, § 3(b)" -> "/us/pl/108/285/s3/b"] ", (c), Aug. 2, 2004, " ["118 Stat. 917" -> "/us/stat/118/917"] ", 918; " ["Pub. L. 108–447, div. A, title VII, § 726(b)" -> "/us/pl/108/447/dA/tVII/s726/b"] ", Dec. 8, 2004, " ["118 Stat. 2842" -> "/us/stat/118/2842"] "; " ["Pub. L. 111–22, div. A, title I, § 101(a)" -> "/us/pl/111/22/dA/tI/s101/a"] ", (b), May 20, 2009, " ["123 Stat. 1633" -> "/us/stat/123/1633"] ", 1635; " ["Pub. L. 111–212, title I, § 102(a)" -> "/us/pl/111/212/tI/s102/a"] ", July 29, 2010, " ["124 Stat. 2303" -> "/us/stat/124/2303"] "; " ["Pub. L. 114–201, title II" -> "/us/pl/114/201/tII"] ", §§ 201, 202, July 29, 2016, " ["130 Stat. 805" -> "/us/stat/130/805"] "; " ["Pub. L. 115–141, div. A, title VII, § 758" -> "/us/pl/115/141/dA/tVII/s758"] ", Mar. 23, 2018, " ["132 Stat. 395" -> "/us/stat/132/395"] ".)"
+  credit "(" ["July 15, 1949, ch. 338" -> "/us/act/1949-07-15/ch338"] ", title V, § 502, " ["63 Stat. 433" -> "/us/stat/63/433"] "; " ["Pub. L. 87–70, title VIII, § 801(b)" -> "/us/pl/87/70/tVIII/s801/b"] ", June 30, 1961, " ["75 Stat. 186" -> "/us/stat/75/186"] "; " ["Pub. L. 87–723, § 4(a)(2)" -> "/us/pl/87/723/s4/a/2"] ", Sept. 28, 1962, " ["76 Stat. 671" -> "/us/stat/76/671"] "; " ["Pub. L. 89–117, title X, § 1002" -> "/us/pl/89/117/tX/s1002"] ", Aug. 10, 1965, " ["79 Stat. 497" -> "/us/stat/79/497"] "; " ["Pub. L. 89–754, title VIII, § 802" -> "/us/pl/89/754/tVIII/s802"] ", Nov. 3, 1966, " ["80 Stat. 1282" -> "/us/stat/80/1282"] "; " ["Pub. L. 93–383, title V, § 505(b)" -> "/us/pl/93/383/tV/s505/b"] ", Aug. 22, 1974, " ["88 Stat. 693" -> "/us/stat/88/693"] "; " ["Pub. L. 95–128, title V, § 502(a)" -> "/us/pl/95/128/tV/s502/a"] ", Oct. 12, 1977, " ["91 Stat. 1139" -> "/us/stat/91/1139"] "; " ["Pub. L. 96–153, title V, § 503" -> "/us/pl/96/153/tV/s503"] ", Dec. 21, 1979, " ["93 Stat. 1134" -> "/us/stat/93/1134"] "; " ["Pub. L. 96–399, title V, § 514(a)" -> "/us/pl/96/399/tV/s514/a"] ", Oct. 8, 1980, " ["94 Stat. 1671" -> "/us/stat/94/1671"] "; " ["Pub. L. 98–181, title I" -> "/us/pl/98/181/tI"] " [title V, § 503(a), (d)], Nov. 30, 1983, " ["97 Stat. 1240" -> "/us/stat/97/1240"] ", 1241; " ["Pub. L. 98–479, title I, § 105(b)(1)" -> "/us/pl/98/479/tI/s105/b/1"] ", Oct. 17, 1984, " ["98 Stat. 2226" -> "/us/stat/98/2226"] "; " ["Pub. L. 100–242, title II, § 241" -> "/us/pl/100/242/tII/s241"] ", title III, § 314, Feb. 5, 1988, " ["101 Stat. 1886" -> "/us/stat/101/1886"] ", 1897; " ["Pub. L. 100–628, title X, § 1028" -> "/us/pl/100/628/tX/s1028"] ", Nov. 7, 1988, " ["102 Stat. 3271" -> "/us/stat/102/3271"] "; " ["Pub. L. 101–235, title II, § 206" -> "/us/pl/101/235/tII/s206"] ", Dec. 15, 1989, " ["103 Stat. 2041" -> "/us/stat/103/2041"] "; " ["Pub. L. 101–625, title VII" -> "/us/pl/101/625/tVII"] ", §§ 704(a), 705(a), 706(b), 719(b), Nov. 28, 1990, " ["104 Stat. 4283" -> "/us/stat/104/4283"] ", 4284, 4297; " ["Pub. L. 102–142, title VII, § 743(b)" -> "/us/pl/102/142/tVII/s743/b"] ", Oct. 28, 1991, " ["105 Stat. 915" -> "/us/stat/105/915"] "; " ["Pub. L. 102–550, title VII" -> "/us/pl/102/550/tVII"] ", §§ 701(g), 702(a), 703, 704, 712(a), (b), Oct. 28, 1992, " ["106 Stat. 3834" -> "/us/stat/106/3834"] ", 3835, 3841; " ["Pub. L. 104–180, title VII, § 734(c)(3)(A)" -> "/us/pl/104/180/tVII/s734/c/3/A"] ", (B), Aug. 6, 1996, " ["110 Stat. 1602" -> "/us/stat/110/1602"] "; " ["Pub. L. 105–276, title V, § 599C(e)(2)(A)" -> "/us/pl/105/276/tV/s599C/e/2/A"] ", (f), Oct. 21, 1998, " ["112 Stat. 2662" -> "/us/stat/112/2662"] ", 2663; " ["Pub. L. 106–569, title VII, § 701" -> "/us/pl/106/569/tVII/s701"] ", Dec. 27, 2000, " ["114 Stat. 3013" -> "/us/stat/114/3013"] "; " ["Pub. L. 108–285, § 3(b)" -> "/us/pl/108/285/s3/b"] ", (c), Aug. 2, 2004, " ["118 Stat. 917" -> "/us/stat/118/917"] ", 918; " ["Pub. L. 108–447, div. A, title VII, § 726(b)" -> "/us/pl/108/447/dA/tVII/s726/b"] ", Dec. 8, 2004, " ["118 Stat. 2842" -> "/us/stat/118/2842"] "; " ["Pub. L. 111–22, div. A, title I, § 101(a)" -> "/us/pl/111/22/dA/tI/s101/a"] ", (b), May 20, 2009, " ["123 Stat. 1633" -> "/us/stat/123/1633"] ", 1635; " ["Pub. L. 111–212, title I, § 102(a)" -> "/us/pl/111/212/tI/s102/a"] ", July 29, 2010, " ["124 Stat. 2303" -> "/us/stat/124/2303"] "; " ["Pub. L. 114–201, title II" -> "/us/pl/114/201/tII"] ", §§ 201, 202, July 29, 2016, " ["130 Stat. 805" -> "/us/stat/130/805"] "; " ["Pub. L. 115–141, div. A, title VII, § 758" -> "/us/pl/115/141/dA/tVII/s758"] ", Mar. 23, 2018, " ["132 Stat. 395" -> "/us/stat/132/395"] "; " ["Pub. L. 119–101, title V, § 502" -> "/us/pl/119/101/tV/s502"] "(o)(1), (p), (r), July 11, 2026, " ["140 Stat. 926" -> "/us/stat/140/926"] ", 927.)"
   note "/us/usc/t42/s1472/note/editorialNotes/pl.106.569/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -922,10 +995,14 @@ module "/us/usc/t42/s1472" {
     p "This chapter, referred to in subsec. (h)(15)(A), appearing in the original is unidentifiable because title V of act July 15, 1949, does not contain chapters."
     hash "8615469ea9fa8b7a4f0a52cb7d96980d31e45053aa2b29af177b410419c983da"
   }
-  note "/us/usc/t42/s1472/note/editorialNotes/pl.115.141/amendments" editorial {
+  note "/us/usc/t42/s1472/note/editorialNotes/pl.119.101/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(2). " ["Pub. L. 119–101, § 502" -> "/us/pl/119/101/s502"] "(o)(1), designated existing provisions as subpar. (A), substituted “subparagraph” for “paragraph”, and added subpar. (B)."
+    p "Subsec. (h)(4). " ["Pub. L. 119–101, § 502(r)" -> "/us/pl/119/101/s502/r"] ", added subpar. (A), designated existing provisions as subpar. (B) and inserted heading, redesignated former subpars. (A) to (C) as cls. (i) to (iii), respectively, of subpar. (B), and realigned margins."
+    p "Subsec. (h)(10). " ["Pub. L. 119–101, § 502(p)(1)" -> "/us/pl/119/101/s502/p/1"] ", added par. (10) and struck out former par. (10). Prior to amendment, text read as follows: “Notwithstanding the transfer of property for which a guaranteed loan under this subsection was made, the borrower of a guaranteed loan under this subsection may not be relieved of liability with respect to the loan.”"
+    p "Subsec. (h)(16), (17). " ["Pub. L. 119–101, § 502(p)(2)" -> "/us/pl/119/101/s502/p/2"] ", (3), added par. (16) and redesignated former par. (16), relating to definitions, as (17)."
     p "2018—Subsec. (i)(1). " ["Pub. L. 115–141" -> "/us/pl/115/141"] " added par. (1) and struck out former par. (1). Prior to amendment, text read as follows: “The Secretary may assess and collect a fee for a lender to access the automated underwriting systems of the Department in connection with such lender’s participation in the single family loan program under this section and only in an amount necessary to cover the costs of information technology enhancements, improvements, maintenance, and development for automated underwriting systems used in connection with the single family loan program under this section, except that such fee shall not exceed $50 per loan.”"
     p "2016—Subsec. (h)(18). " ["Pub. L. 114–201, § 201" -> "/us/pl/114/201/s201"] ", added par. (18)."
     p "Subsec. (i). " ["Pub. L. 114–201, § 202" -> "/us/pl/114/201/s202"] ", added subsec. (i)."
@@ -991,7 +1068,17 @@ module "/us/usc/t42/s1472" {
     p "1965—Subsec. (a). " ["Pub. L. 89–117" -> "/us/pl/89/117"] " increased to 5 per centum the interest rate in the case of applicants described in clauses (1) and (2) of " ["section 1471(a) of this title" -> "/us/usc/t42/s1471/a"] " and also authorized the Secretary to charge fees on loans made or insured under this subchapter."
     p "1962—Subsec. (a). " ["Pub. L. 87–723" -> "/us/pl/87/723"] " authorized the Secretary to accept, in the case of applicant’s who are elderly persons, the personal liability of any person with adequate repayment ability who will cosign the applicant’s note to compensate for any deficiency in the applicant’s repayment ability."
     p "1961—Subsec. (b)(1). " ["Pub. L. 87–70" -> "/us/pl/87/70"] " substituted “or such other security” for “and such additional security”."
-    hash "12ba3d5ca1f1da8603fd66c664893adfd866c5b3300ad26651596f1c3664e384"
+    hash "a5583f3368a73f7d7da87f530107aa7656b3d28db62a2dbb495c951c6daa04b0"
+  }
+  note "/us/usc/t42/s1472/note/statutoryNotes/stat.140.926/effective-date-of-2026-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2026 Amendment"
+    p ["Pub. L. 119–101, title V, § 502" -> "/us/pl/119/101/tV/s502"] "(o)(2), July 11, 2026, " ["140 Stat. 926" -> "/us/stat/140/926"] ", provided that:"
+    quoted "/us/stat/140/926" {
+      p "“The amendment made under paragraph (1) [amending this section] shall apply with respect to loans made under section 502 of the Housing Act of 1949 (" ["42 U.S.C. 1472" -> "/us/usc/t42/s1472"] ") before, on, or after the date of enactment of this Act [July 11, 2026].”"
+    }
+    hash "f0940f9b22eb417323836e6b3ad533f61d24e25a2ba1b46188938e176658c112"
   }
   note "/us/usc/t42/s1472/note/statutoryNotes/pl.105.276/effective-date-of-1998-amendment" enacted {
     group statutoryNotes
@@ -1057,6 +1144,58 @@ module "/us/usc/t42/s1472" {
       }
     }
     hash "aeda2800b062cccbd3387cba306ebc3f43a6466ade0593371d487f19695d20fc"
+  }
+  note "/us/usc/t42/s1472/note/statutoryNotes/pl.119.101/application-review" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Application Review"
+    p ["Pub. L. 119–101, title V, § 502(s)" -> "/us/pl/119/101/tV/s502/s"] ", July 11, 2026, " ["140 Stat. 927" -> "/us/stat/140/927"] ", provided that:"
+    quoted "/us/pl/119/101/tV/s502/s" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "Sense of congress.—"
+        chapeau "It is the sense of Congress, not later than 90 days after the date on which the Secretary of Agriculture receives an application for a loan, grant, or combined loan and grant under section 502 or 504 of the Housing Act of 1949 (" ["42 U.S.C. 1472" -> "/us/usc/t42/s1472"] ", 1474), the Secretary of Agriculture should—"
+        level subparagraph {
+          num "A" "“(A)"
+          content "review the application;"
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          content "complete the underwriting;"
+        }
+        level subparagraph {
+          num "C" "“(C)"
+          content "make a determination of eligibility with respect to the application; and"
+        }
+        level subparagraph {
+          num "D" "“(D)"
+          content "notify the applicant of determination."
+        }
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Report.—"
+        level subparagraph {
+          num "A" "“(A)"
+          heading "In general.—"
+          chapeau "Not later than 90 days after the date of enactment of this Act [July 11, 2026], and annually thereafter until the date described in subparagraph (B), the Secretary of Agriculture shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives a report—"
+          level clause {
+            num "i" "“(i)"
+            content "detailing the timeliness of eligibility determinations and final determinations with respect to applications under sections 502 and 504 of the Housing Act of 1949 (" ["42 U.S.C. 1472" -> "/us/usc/t42/s1472"] ", 1474), including justifications for any eligibility determinations taking longer than 90 days; and"
+          }
+          level clause {
+            num "ii" "“(ii)"
+            content "that includes recommendations to shorten the timeline for notifications of eligibility determinations described in clause (i) to not more than 90 days."
+          }
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          heading "Date described.—"
+          content "The date described in this subparagraph is the date on which, during the preceding 5-year period, the Secretary of Agriculture provides each eligibility determination described in subparagraph (A) during the 90-day period beginning on the date on which each application is received.”"
+        }
+      }
+    }
+    hash "a81df372acf6eef05a7a29d0070779dd9ddd129b9c4652710bd7a63c4095d69c"
   }
   note "/us/usc/t42/s1472/note/statutoryNotes/pl.111.22/procedure" enacted {
     group statutoryNotes
@@ -1224,6 +1363,9 @@ module "/us/usc/t42/s1472" {
   footnote 2 "2" {
     p "So in original. Probably should be subsection “(h)(8)”."
   }
+  footnote 3 "3" {
+    p "So in original. Two pars. (17) have been enacted."
+  }
   definition "/us/usc/t42/s1472/a/3/B" {
     term "community land trust"
     kind means
@@ -1245,28 +1387,35 @@ module "/us/usc/t42/s1472" {
     region "/us/usc/t42/s1472/c/5"
     basis restated
   }
-  definition "/us/usc/t42/s1472/h/16/A" {
+  definition "/us/usc/t42/s1472/h/4/A" {
+    term "accessory dwelling unit"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t42/s1472/h/4"
+    basis restated
+  }
+  definition "/us/usc/t42/s1472/h/17/A" {
     term "displaced homemaker"
     kind means
     words "For purposes of this subsection"
     region "/us/usc/t42/s1472/h"
     basis restated
   }
-  definition "/us/usc/t42/s1472/h/16/B" {
+  definition "/us/usc/t42/s1472/h/17/B" {
     term "first-time homebuyer"
     kind means
     words "For purposes of this subsection"
     region "/us/usc/t42/s1472/h"
     basis restated
   }
-  definition "/us/usc/t42/s1472/h/16/C" {
+  definition "/us/usc/t42/s1472/h/17/C" {
     term "single parent"
     kind means
     words "For purposes of this subsection"
     region "/us/usc/t42/s1472/h"
     basis restated
   }
-  definition "/us/usc/t42/s1472/h/16/D" {
+  definition "/us/usc/t42/s1472/h/17/D" {
     term "State"
     kind means
     words "For purposes of this subsection"
@@ -1274,8 +1423,8 @@ module "/us/usc/t42/s1472" {
     basis restated
   }
   layers {
-    operative "690a36acf5c2227e530bbf5df84b4db90892ae8bbabdf87ac6e28a68e6ba9078"
-    enacted "f8a52c5d49654d6d937ae8a7c9f25322b3ad3d339ca062b3ddf5e014b8ad0e3c"
-    editorial "87541ce1a8e6fedf9c14d74a90a22dbcc779c22ba248e9ec2335885ec8c340a2"
+    operative "dd080e36aa79e3d953f693862b81138f61123355f4c332d0aada2efa886d7752"
+    enacted "1365d0c3b39a8ea46d110f9d420502f8eac8de4861bd8c0ee3bc7b61a29da9dc"
+    editorial "e94dd21625547f73a9670b94f65cf21a06e2ddbc8515c5e9325dbaadc43ff4d1"
   }
 }

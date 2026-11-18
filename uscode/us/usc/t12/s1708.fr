@@ -87,7 +87,23 @@ module "/us/usc/t12/s1708" {
         }
         hash "3be9288ab4db3fdb64103ecbaeaa9aa498ed1be27acc9f42fe2352165aa8f461"
       }
-      hash "5faf64c658db0f734d003162a8cd8dfffe664cd1aecba21bd658e1db6295e675"
+      provision "/us/usc/t12/s1708/a/8" paragraph {
+        num "8" "(8)"
+        heading "Other required reporting"
+        chapeau "The Secretary shall—"
+        provision "/us/usc/t12/s1708/a/8/A" subparagraph {
+          num "A" "(A)"
+          content "submit to Congress monthly reports on the capital ratio required under " ["section 1711(f)(2) of this title" -> "/us/usc/t12/s1711/f/2"] "; and"
+          hash "a8a6e92575553983482806de773d089eb0b3c54bd7f36fd4656c42eb1dfc30dd"
+        }
+        provision "/us/usc/t12/s1708/a/8/B" subparagraph {
+          num "B" "(B)"
+          content "notify Congress as soon as practicable after the Fund falls below the capital ratio required under " ["section 1711(f)(2) of this title" -> "/us/usc/t12/s1711/f/2"] "."
+          hash "bd0c99855d0a658f8ad2efa62f4302e28bac001be124c6e60f039b383c4528d0"
+        }
+        hash "e75428652763781f811988ee39470dfaaff3bb6e6dbdda741dd1701374e35036"
+      }
+      hash "9a27dc00b2f10447553c45dd9feb523f1fbf7437c63dc5c3e86837a2ba0374df"
     }
     provision "/us/usc/t12/s1708/b" subsection {
       num "b" "(b)"
@@ -611,27 +627,32 @@ module "/us/usc/t12/s1708" {
         chapeau "Beginning on July 30, 2008, any appraiser chosen or approved to conduct appraisals for mortgages under this subchapter shall—"
         provision "/us/usc/t12/s1708/g/5/A" subparagraph {
           num "A" "(A)"
-          chapeau "be certified—"
-          provision "/us/usc/t12/s1708/g/5/A/i" clause {
-            num "i" "(i)"
-            content "by the State in which the property to be appraised is located; or"
-            hash "90473b86ee68dea3696d9986463371d74f3f8696f801515fea01c28c8989b376"
-          }
-          provision "/us/usc/t12/s1708/g/5/A/ii" clause {
-            num "ii" "(ii)"
-            content "by a nationally recognized professional appraisal organization; and"
-            hash "bc984de7be265b4eec0425ffa7b5b44e51624cd49c5493bb7bbe23ca98ef8edf"
-          }
-          hash "db339f36e7912123a026e5b2a5d86eae2d5906328efb4eaed21d8c94b540323e"
+          content "be certified or licensed by the State in which the property to be appraised is located, except that a Federal employee who has as their primary duty conducting appraisal-related activities and who chooses to become a State-licensed or certified real estate appraiser need only to be licensed or certified in 1 State or territory to perform appraisals on mortgages insured by the Federal Housing Administration in all States and territories;"
+          hash "65285ec16b0d5e5a68c5d2810cbcd3c30bcdf7076bd22ab8d8cbc4ac8078734f"
         }
         provision "/us/usc/t12/s1708/g/5/B" subparagraph {
           num "B" "(B)"
-          content "have demonstrated verifiable education in the appraisal requirements established by the Federal Housing Administration under this subsection."
-          hash "cd4772eb7f689a392fec3a81c1dc4c95afdc44e749a5cac386f8ddb08c0faf9c"
+          content "meet the requirements under the competency rule set forth in the Uniform Standards of Professional Appraisal Practice before accepting an assignment; and"
+          hash "605fe69bd01de40a67c2d165a336e46d3c747d11e28b4aac2e1a37126ade2163"
         }
-        hash "abc04f77f60e5cb8313ad3cbd2fc85ab0a660acf9f1b1f4b98a6ad0e0a6e4d56"
+        provision "/us/usc/t12/s1708/g/5/C" subparagraph {
+          num "C" "(C)"
+          chapeau "have demonstrated verifiable education in the appraisal requirements established by the Federal Housing Administration under this subsection, which shall include the completion of a course or seminar that educates appraisers on those appraisal requirements, which shall be provided by—"
+          provision "/us/usc/t12/s1708/g/5/C/i" clause {
+            num "i" "(i)"
+            content "the Federal Housing Administration; or"
+            hash "3886ee3f2755db3246988b43c3507d169a85e446ca1a16c2a0431848a53c3ccd"
+          }
+          provision "/us/usc/t12/s1708/g/5/C/ii" clause {
+            num "ii" "(ii)"
+            content "a third party, if the course is approved by the Secretary or a State appraiser certifying or licensing agency."
+            hash "5834eeaefacb241421556661e2545920c8cfe57449d4fbd5d26253a8a9228c5b"
+          }
+          hash "2b650af3e02f031cb3811b8cfef7d85604fbf29400f59f97dce0f3b8c4801c63"
+        }
+        hash "b2e6e5e22ced1d559a23e1dd5fc85281be07e6c94fb4071bb13fe6fe2793232b"
       }
-      hash "c655574ebfe5f2cd1f03f635e19548b4eb82b314e4afde630c82c0807bd09089"
+      hash "7a8eb11ddbe41a75b3741522466c831ef911597b24fe5625b326dc3d0be155d4"
     }
     provision "/us/usc/t12/s1708/h" subsection {
       num "h" "(h)"
@@ -649,9 +670,9 @@ module "/us/usc/t12/s1708" {
       }
       hash "dd7782d21f94dd6c7f50ce0ce427390b616d91663c4147897e7e5467bad0e59d"
     }
-    hash "b17f478d554c006b183cdabe1e9933fc305f5759841185f8ce5f886e1076acb9"
+    hash "0778cecc8a45cebec3aa7d9bd480150275d4046dc3be6b245bf7c9e327d783ad"
   }
-  credit "(" ["June 27, 1934, ch. 847" -> "/us/act/1934-06-27/ch847"] ", title II, § 202, " ["48 Stat. 1248" -> "/us/stat/48/1248"] "; " ["Feb. 3, 1938, ch. 13, § 3" -> "/us/act/1938-02-03/ch13/s3"] ", " ["52 Stat. 10" -> "/us/stat/52/10"] "; " ["June 3, 1939, ch. 175, § 5" -> "/us/act/1939-06-03/ch175/s5"] ", " ["53 Stat. 805" -> "/us/stat/53/805"] "; " ["Apr. 20, 1950, ch. 94" -> "/us/act/1950-04-20/ch94"] ", title I, § 122, " ["64 Stat. 59" -> "/us/stat/64/59"] "; " ["Pub. L. 90–19, § 1(a)(3)" -> "/us/pl/90/19/s1/a/3"] ", May 25, 1967, " ["81 Stat. 17" -> "/us/stat/81/17"] "; " ["Pub. L. 101–235, title I, § 142" -> "/us/pl/101/235/tI/s142"] ", Dec. 15, 1989, " ["103 Stat. 2030" -> "/us/stat/103/2030"] "; " ["Pub. L. 101–625, title III, § 322" -> "/us/pl/101/625/tIII/s322"] ", Nov. 28, 1990, " ["104 Stat. 4134" -> "/us/stat/104/4134"] "; " ["Pub. L. 102–550, title V" -> "/us/pl/102/550/tV"] ", §§ 502, 518, 519, Oct. 28, 1992, " ["106 Stat. 3778" -> "/us/stat/106/3778"] ", 3792; " ["Pub. L. 105–65, title V, § 551" -> "/us/pl/105/65/tV/s551"] ", Oct. 27, 1997, " ["111 Stat. 1412" -> "/us/stat/111/1412"] "; " ["Pub. L. 106–377, § 1(a)(1) [title II, § 209(c)]" -> "/us/pl/106/377/s1/a/1/tII/s209/c"] ", Oct. 27, 2000, " ["114 Stat. 1441" -> "/us/stat/114/1441"] ", 1441A–25; " ["Pub. L. 110–289, div. A, title IV, § 1404" -> "/us/pl/110/289/dA/tIV/s1404"] ", div. B, title I, §§ 2116(1), (3), 2118(a), July 30, 2008, " ["122 Stat. 2810" -> "/us/stat/122/2810"] ", 2832, 2833; " ["Pub. L. 111–22, div. A, title II, § 203(a)" -> "/us/pl/111/22/dA/tII/s203/a"] ", (b), May 20, 2009, " ["123 Stat. 1643" -> "/us/stat/123/1643"] "; " ["Pub. L. 111–203, title III, § 373" -> "/us/pl/111/203/tIII/s373"] ", July 21, 2010, " ["124 Stat. 1566" -> "/us/stat/124/1566"] "; " ["Pub. L. 117–286, § 4(a)(54)" -> "/us/pl/117/286/s4/a/54"] ", Dec. 27, 2022, " ["136 Stat. 4311" -> "/us/stat/136/4311"] ".)"
+  credit "(" ["June 27, 1934, ch. 847" -> "/us/act/1934-06-27/ch847"] ", title II, § 202, " ["48 Stat. 1248" -> "/us/stat/48/1248"] "; " ["Feb. 3, 1938, ch. 13, § 3" -> "/us/act/1938-02-03/ch13/s3"] ", " ["52 Stat. 10" -> "/us/stat/52/10"] "; " ["June 3, 1939, ch. 175, § 5" -> "/us/act/1939-06-03/ch175/s5"] ", " ["53 Stat. 805" -> "/us/stat/53/805"] "; " ["Apr. 20, 1950, ch. 94" -> "/us/act/1950-04-20/ch94"] ", title I, § 122, " ["64 Stat. 59" -> "/us/stat/64/59"] "; " ["Pub. L. 90–19, § 1(a)(3)" -> "/us/pl/90/19/s1/a/3"] ", May 25, 1967, " ["81 Stat. 17" -> "/us/stat/81/17"] "; " ["Pub. L. 101–235, title I, § 142" -> "/us/pl/101/235/tI/s142"] ", Dec. 15, 1989, " ["103 Stat. 2030" -> "/us/stat/103/2030"] "; " ["Pub. L. 101–625, title III, § 322" -> "/us/pl/101/625/tIII/s322"] ", Nov. 28, 1990, " ["104 Stat. 4134" -> "/us/stat/104/4134"] "; " ["Pub. L. 102–550, title V" -> "/us/pl/102/550/tV"] ", §§ 502, 518, 519, Oct. 28, 1992, " ["106 Stat. 3778" -> "/us/stat/106/3778"] ", 3792; " ["Pub. L. 105–65, title V, § 551" -> "/us/pl/105/65/tV/s551"] ", Oct. 27, 1997, " ["111 Stat. 1412" -> "/us/stat/111/1412"] "; " ["Pub. L. 106–377, § 1(a)(1) [title II, § 209(c)]" -> "/us/pl/106/377/s1/a/1/tII/s209/c"] ", Oct. 27, 2000, " ["114 Stat. 1441" -> "/us/stat/114/1441"] ", 1441A–25; " ["Pub. L. 110–289, div. A, title IV, § 1404" -> "/us/pl/110/289/dA/tIV/s1404"] ", div. B, title I, §§ 2116(1), (3), 2118(a), July 30, 2008, " ["122 Stat. 2810" -> "/us/stat/122/2810"] ", 2832, 2833; " ["Pub. L. 111–22, div. A, title II, § 203(a)" -> "/us/pl/111/22/dA/tII/s203/a"] ", (b), May 20, 2009, " ["123 Stat. 1643" -> "/us/stat/123/1643"] "; " ["Pub. L. 111–203, title III, § 373" -> "/us/pl/111/203/tIII/s373"] ", July 21, 2010, " ["124 Stat. 1566" -> "/us/stat/124/1566"] "; " ["Pub. L. 117–286, § 4(a)(54)" -> "/us/pl/117/286/s4/a/54"] ", Dec. 27, 2022, " ["136 Stat. 4311" -> "/us/stat/136/4311"] "; " ["Pub. L. 119–101, title IV, § 403(a)(1)(A)" -> "/us/pl/119/101/tIV/s403/a/1/A"] ", title VII, § 702, July 11, 2026, " ["140 Stat. 898" -> "/us/stat/140/898"] ", 955.)"
   note "/us/usc/t12/s1708/note/editorialNotes/pl.93.344/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -673,10 +694,16 @@ module "/us/usc/t12/s1708" {
     p ["Section 1709(s) of this title" -> "/us/usc/t12/s1709/s"] ", which was transferred and redesignated as subsec. (e) of this section by " ["Pub. L. 110–289, div. B, title I, § 2116(3)" -> "/us/pl/110/289/dB/tI/s2116/3"] ", July 30, 2008, " ["122 Stat. 2832" -> "/us/stat/122/2832"] ", was based on " ["act June 27, 1934, ch. 847, title II, § 203(s)" -> "/us/act/1934-06-27/ch847/tII/s203/s"] ", as added " ["Pub. L. 101–235, title I, § 135" -> "/us/pl/101/235/tI/s135"] ", Dec. 15, 1989, " ["103 Stat. 2028" -> "/us/stat/103/2028"] "; amended " ["Pub. L. 108–386, § 8(b)" -> "/us/pl/108/386/s8/b"] ", Oct. 30, 2004, " ["118 Stat. 2231" -> "/us/stat/118/2231"] "; " ["Pub. L. 110–289, div. B, title I, § 2116(2)" -> "/us/pl/110/289/dB/tI/s2116/2"] ", July 30, 2008, " ["122 Stat. 2832" -> "/us/stat/122/2832"] "."
     hash "4b8de93ad9725fbd0d4e761343e34b95f8f5fd6a8132462afb0716a0a4a319b2"
   }
-  note "/us/usc/t12/s1708/note/editorialNotes/pl.117.286/amendments" editorial {
+  note "/us/usc/t12/s1708/note/editorialNotes/pl.119.101/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(8). " ["Pub. L. 119–101, § 702" -> "/us/pl/119/101/s702"] ", added par. (8)."
+    p "Subsec. (g)(5). " ["Pub. L. 119–101, § 403(a)(1)(A)" -> "/us/pl/119/101/s403/a/1/A"] ", realigned margins, added subpars. (A) to (C), and struck out former subpars. (A) and (B) which read as follows:"
+    p "“(A) be certified—"
+    p "“(i) by the State in which the property to be appraised is located; or"
+    p "“(ii) by a nationally recognized professional appraisal organization; and"
+    p "“(B) have demonstrated verifiable education in the appraisal requirements established by the Federal Housing Administration under this subsection.”"
     p "2022—Subsec. (b). " ["Pub. L. 117–286, § 4(a)(54)(A)" -> "/us/pl/117/286/s4/a/54/A"] ", substituted “chapter 10 of title 5.” for “the Federal Advisory Committee Act.” in introductory provisions."
     p "Subsec. (b)(10). " ["Pub. L. 117–286, § 4(a)(54)(B)" -> "/us/pl/117/286/s4/a/54/B"] ", substituted “" ["section 1006 of title 5" -> "/us/usc/t5/s1006"] ",” for “Section 7 of the Federal Advisory Committee Act,”."
     p "2010—Subsec. (f)(5). " ["Pub. L. 111–203, § 373(1)" -> "/us/pl/111/203/s373/1"] ", added par. (5) and struck out former par. (5) which read as follows: “if the mortgagee is a national bank, or a subsidiary or affiliate of such a bank, the Comptroller of the Currency;”."
@@ -708,7 +735,7 @@ module "/us/usc/t12/s1708" {
     p "1950—Act Apr. 20, 1950, substituted “Commissioner” for “Administrator” wherever appearing."
     p "1939—Act June 3, 1939, substituted “created” for “create”."
     p "1938—Act Feb. 3, 1938, inserted “with respect to mortgages insured under " ["section 1709 of this title" -> "/us/usc/t12/s1709"] "”."
-    hash "4d14a93670f9cbbe123a3172aad645c44253feee0803ef4fb0083ece9b319647"
+    hash "2c4505a4a722686997416c1b93ca442750950e96734e8399901d65854781150a"
   }
   note "/us/usc/t12/s1708/note/statutoryNotes/pl.104.14/change-of-name" enacted {
     group statutoryNotes
@@ -723,6 +750,178 @@ module "/us/usc/t12/s1708" {
     heading "Effective Date of 2010 Amendment"
     p "Amendment by " ["Pub. L. 111–203" -> "/us/pl/111/203"] " effective on the transfer date, see " ["section 351 of Pub. L. 111–203" -> "/us/pl/111/203/s351"] ", set out as a note under " ["section 906 of Title 2" -> "/us/usc/t2/s906"] ", The Congress."
     hash "3f23292e86544ede49ab0f6ad92f8d351df30a7882f20f3e2be570af8a61b46f"
+  }
+  note "/us/usc/t12/s1708/note/statutoryNotes/pl.119.101/implementation-of-amendment-by-pub-l-119-101" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Implementation of Amendment by " ["Pub. L. 119–101" -> "/us/pl/119/101"]
+    p ["Pub. L. 119–101, title IV, § 403(a)(3)" -> "/us/pl/119/101/tIV/s403/a/3"] ", July 11, 2026, " ["140 Stat. 899" -> "/us/stat/140/899"] ", provided that:"
+    quoted "/us/pl/119/101/tIV/s403/a/3" {
+      p "“Not later than the 240 days after the date of enactment of this Act [July 11, 2026], the Secretary of Housing and Urban Development shall issue a mortgagee letter or guidance that—"
+      level subparagraph {
+        num "A" "“(A)"
+        content "implements the amendments made by paragraph (1) [amending this section];"
+      }
+      level subparagraph {
+        num "B" "“(B)"
+        chapeau "clearly sets forth all of the specific requirements under section 202(g)(5) of the National Housing Act (" ["12 U.S.C. 1708(g)(5)" -> "/us/usc/t12/s1708/g/5"] "), as amended by paragraph (1), for approval to conduct appraisals on property secured by a mortgage to be insured by the Federal Housing Administration, which shall include—"
+        level clause {
+          num "i" "“(i)"
+          content "providing that, before the effective date of the mortgagee letter or guidance, compliance with the requirements under subparagraphs (A), (B), and (C) of such section 202(g)(5), as amended by paragraph (1), shall be considered to fulfill the requirements under such subparagraphs; and"
+        }
+        level clause {
+          num "ii" "“(ii)"
+          content "providing a method for appraisers to demonstrate such prior compliance; and"
+        }
+      }
+      level subparagraph {
+        num "C" "“(C)"
+        content "takes effect not later than the date that is 180 days after the date on which the Secretary issues the mortgagee letter or guidance.”"
+      }
+    }
+    hash "b7f806d5456b7a3373f5178996d06ae84a0b2344fcabb53ad5a661b3a2aede1a"
+  }
+  note "/us/usc/t12/s1708/note/statutoryNotes/pl.119.101/fha-small-dollar-mortgages" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "FHA Small-Dollar Mortgages"
+    p ["Pub. L. 119–101, title I, § 105" -> "/us/pl/119/101/tI/s105"] ", July 11, 2026, " ["140 Stat. 852" -> "/us/stat/140/852"] ", provided that:"
+    quoted "/us/pl/119/101/tI/s105" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        chapeau "Not later than 1 year after the date of the enactment of this section [July 11, 2026], the Secretary of Housing and Urban Development, acting through the Federal Housing Commissioner, may establish a pilot program to increase access to small-dollar mortgages for mortgagors, which may include—"
+        level paragraph {
+          num "1" "“(1)"
+          content "authorizing direct payments to mortgagees to incentivize the origination of small-dollar mortgages;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "adjusting terms and costs imposed by the Federal Housing Administration with respect to small-dollar mortgages;"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          chapeau "providing direct grants for mortgagors who obtain small-dollar mortgages to cover costs associated with—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "down payments;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "closing costs;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "appraisals; and"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "title insurance;"
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "conducting outreach to potential mortgagors about the availability of small-dollar mortgages; and"
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "providing technical assistance for mortgagees that originate small-dollar mortgages."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Report.—"
+        chapeau "Beginning not later than 1 year after the establishment of the pilot program under subsection (a) and ending 1 year after the sunset of the pilot program, the Federal Housing Commissioner shall submit to Congress an annual report that—"
+        level paragraph {
+          num "1" "“(1)"
+          content "tracks and evaluates the outcomes of small-dollar mortgages originated by mortgagees as a result of support provided under subsection (a);"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "analyzes risks of the pilot program to the solvency of the Mutual Mortgage Insurance Fund;"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          chapeau "includes data with respect to—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "the number of small-dollar mortgages originated in the 10-year period preceding the date of enactment of this section, including small-dollar mortgages insured or guaranteed by the Federal Government and small-dollar mortgages not insured by the Federal Government;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "the original principal balance of each small-dollar mortgage identified under subparagraph (A);"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "demographic information about the mortgagors associated with each such small-dollar mortgages; and"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "the number and type of mortgagees that offer small-dollar mortgages;"
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "provides a description of the fixed costs that are associated with mortgages and the impact of such costs on the ability of lenders to earn a market rate return on small-dollar mortgages; and"
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "includes analysis, by regions of the United States, including rural regions, that identifies regions with the greatest need for, and the highest likelihood of, the origination of small-dollar mortgages and regions that could benefit the most from increased availability of small-dollar mortgages."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Sunset.—"
+        content "The pilot program established under subsection (a) shall terminate on the date that is 4 years after the date on which the pilot program is established under subsection (a)."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Expiration of Authority.—"
+        content "After the expiration of the 3-year period beginning on the date of enactment of this section, neither the Federal Housing Commissioner nor the Secretary of Housing and Urban Development may newly establish a pilot program to increase access to small-dollar mortgages for mortgagors."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Small-dollar Mortgage Defined.—"
+        chapeau "The term ‘small-dollar mortgage’ means a mortgage that—"
+        level paragraph {
+          num "1" "“(1)"
+          content "has an original principal balance of $100,000 or less; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "is secured by a 1- to 4-unit property that is the principal residence of the mortgagor.”"
+        }
+      }
+    }
+    hash "b4495af557a4a4837dfb6534cc4f361da426540a8695e7d3a2b81eed91ef8236"
+  }
+  note "/us/usc/t12/s1708/note/statutoryNotes/pl.119.101/application-of-certification-or-licensing-appraisal-standard" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Application of Certification or Licensing Appraisal Standards"
+    p ["Pub. L. 119–101, title IV, § 403(a)(1)(B)" -> "/us/pl/119/101/tIV/s403/a/1/B"] ", July 11, 2026, " ["140 Stat. 899" -> "/us/stat/140/899"] ", provided that:"
+    quoted "/us/pl/119/101/tIV/s403/a/1/B" {
+      p "“Subparagraph (C) of section 202(g)(5) of the National Housing Act (" ["12 U.S.C. 1708(g)(5)" -> "/us/usc/t12/s1708/g/5"] "), as added by subparagraph (A), shall not apply with respect to any certified appraiser approved by the Federal Housing Administration to conduct appraisals on property securing a mortgage to be insured by the Federal Housing Administration on or before the effective date described in paragraph (3)(C) [of " ["section 403(a) of Pub. L. 119–101" -> "/us/pl/119/101/s403/a"] ", set out above].”"
+    }
+    hash "9cdffd3ef1930e2428c0b4588fbbd3ddac28414d481048acd5a77b0490884951"
+  }
+  note "/us/usc/t12/s1708/note/statutoryNotes/pl.119.101/compliance-with-verifiable-education-and-competency-requirem" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Compliance with Verifiable Education and Competency Requirements"
+    p ["Pub. L. 119–101, title IV, § 403(a)(2)" -> "/us/pl/119/101/tIV/s403/a/2"] ", July 11, 2026, " ["140 Stat. 899" -> "/us/stat/140/899"] ", provided that:"
+    quoted "/us/pl/119/101/tIV/s403/a/2" {
+      p "“On and after the effective date described in paragraph (3)(C) [of " ["section 403(a) of Pub. L. 119–101" -> "/us/pl/119/101/s403/a"] ", set out above], no appraiser may conduct an appraisal on a property securing a mortgage to be insured by the Federal Housing Administration unless—"
+      level subparagraph {
+        num "A" "“(A)"
+        content "the appraiser is in compliance with the requirements of subparagraphs (A) and (B) of section 202(g)(5) of the National Housing Act (" ["12 U.S.C. 1708(g)(5)" -> "/us/usc/t12/s1708/g/5"] "), as amended by paragraph (1); and"
+      }
+      level subparagraph {
+        num "B" "“(B)"
+        content "if the appraiser was not approved by the Federal Housing Administration to conduct appraisals on mortgages insured by the Federal Housing Administration before the date on which the mortgagee letter or guidance takes effect under paragraph (3)(C), the appraiser is in compliance with subparagraph (C) of such section 202(g)(5).”"
+      }
+    }
+    hash "e25d188c2305751316250eaabe5fbfc13b935d0e775295923630429f869902e0"
   }
   note "/us/usc/t12/s1708/note/statutoryNotes/pl.111.22/expanded-review-of-fha-mortgagee-applicants-and-newly-approv" enacted {
     group statutoryNotes
@@ -773,8 +972,8 @@ module "/us/usc/t12/s1708" {
     basis restated
   }
   layers {
-    operative "b17f478d554c006b183cdabe1e9933fc305f5759841185f8ce5f886e1076acb9"
-    enacted "c683210f17ceb8dc9c2edeb7837d9d80a4e84d0a11824ed5b93e676386f4278b"
-    editorial "4e4a47df0e18e68961aaceb616bd70fa7fa57bb21f69cab1559ce4f0573d4be3"
+    operative "0778cecc8a45cebec3aa7d9bd480150275d4046dc3be6b245bf7c9e327d783ad"
+    enacted "c59e1cf3ca5db824b3c4cfb251bfede19f54b1ce72dbe6d66324ef4c835285e9"
+    editorial "3d8b95e5115b69e9aa365a1632870477741631073de7d52007f901d434b0bfed"
   }
 }

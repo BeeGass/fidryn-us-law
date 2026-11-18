@@ -118,17 +118,34 @@ module "/us/usc/t12/s3350" {
       }
       hash "249760e14985519dddd6b4a516dbc05d45ef783254b33875cfe575ae39692a84"
     }
-    hash "4ea02bdf92e0756fbf03632b0c4feca79605601895ba4afb8aee45d028114986"
+    provision "/us/usc/t12/s3350/12" paragraph {
+      num "12" "(12)"
+      heading "State credentialed trainee appraiser"
+      chapeau "The term “State credentialed trainee appraiser” means an individual who—"
+      provision "/us/usc/t12/s3350/12/A" subparagraph {
+        num "A" "(A)"
+        content "meets the minimum criteria established by the Appraiser Qualification Board for a trainee appraiser credential; and"
+        hash "584cbddf36196dd5749165bc8116736212055a4bd0c336d245697be989aa03ca"
+      }
+      provision "/us/usc/t12/s3350/12/B" subparagraph {
+        num "B" "(B)"
+        content "is credentialed by a State appraiser certifying and licensing agency."
+        hash "7e08a493595db074cdafde438d153b9985922eb0f0a0983daa8ebb2df4a1cf2d"
+      }
+      hash "ec607f8fa7d943c6e0b4560b23c3638625ad4f1c235cef889bc357ebc87cf9cb"
+    }
+    hash "00368d98ed7ca1451d63e9f7261cbc7cd4241dc6d04f0533373257f6c9a71361"
   }
-  credit "(" ["Pub. L. 101–73, title XI, § 1121" -> "/us/pl/101/73/tXI/s1121"] ", Aug. 9, 1989, " ["103 Stat. 517" -> "/us/stat/103/517"] "; " ["Pub. L. 111–203, title XIV, § 1473(f)(4)" -> "/us/pl/111/203/tXIV/s1473/f/4"] ", (t)(2), (3), July 21, 2010, " ["124 Stat. 2193" -> "/us/stat/124/2193"] ", 2199.)"
-  note "/us/usc/t12/s3350/note/editorialNotes/pl.111.203/amendments" editorial {
+  credit "(" ["Pub. L. 101–73, title XI, § 1121" -> "/us/pl/101/73/tXI/s1121"] ", Aug. 9, 1989, " ["103 Stat. 517" -> "/us/stat/103/517"] "; " ["Pub. L. 111–203, title XIV, § 1473(f)(4)" -> "/us/pl/111/203/tXIV/s1473/f/4"] ", (t)(2), (3), July 21, 2010, " ["124 Stat. 2193" -> "/us/stat/124/2193"] ", 2199; " ["Pub. L. 119–101, title IV, § 403(c)(4)" -> "/us/pl/119/101/tIV/s403/c/4"] ", July 11, 2026, " ["140 Stat. 901" -> "/us/stat/140/901"] ".)"
+  note "/us/usc/t12/s3350/note/editorialNotes/pl.119.101/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Par. (12). " ["Pub. L. 119–101" -> "/us/pl/119/101"] " added par. (12)."
     p "2010—Par. (6). " ["Pub. L. 111–203, § 1473(t)(2)" -> "/us/pl/111/203/s1473/t/2"] ", substituted “Corporation,” for “Corporations,”."
     p "Par. (8). " ["Pub. L. 111–203, § 1473(t)(3)" -> "/us/pl/111/203/s1473/t/3"] ", substituted “Council” for “council”."
     p "Par. (11). " ["Pub. L. 111–203, § 1473(f)(4)" -> "/us/pl/111/203/s1473/f/4"] ", added par. (11)."
-    hash "5f184d20dd458804817d7a3ea460b7e888ddc123339b0db460b806bd49a03976"
+    hash "20584103714d6bb64f0611c04546bec36d0952d3d4964b336d9d16d380b86dc0"
   }
   note "/us/usc/t12/s3350/note/statutoryNotes/pl.111.203/effective-date-of-2010-amendment" enacted {
     group statutoryNotes
@@ -209,9 +226,16 @@ module "/us/usc/t12/s3350" {
     region "/us/usc/t12/ch34A"
     basis restated
   }
+  definition "/us/usc/t12/s3350/12" {
+    term "State credentialed trainee appraiser"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t12/ch34A"
+    basis restated
+  }
   layers {
-    operative "4ea02bdf92e0756fbf03632b0c4feca79605601895ba4afb8aee45d028114986"
+    operative "00368d98ed7ca1451d63e9f7261cbc7cd4241dc6d04f0533373257f6c9a71361"
     enacted "9e2cbcad4ca8483ef454db3ae093030a43a5314cdebabab2d09523f45d739b4a"
-    editorial "887803ff5779aebcfdc7c5b27fe45bd7a92802805c93dc83dfc75bd08fe3ce41"
+    editorial "dd8050cf10f24cb9c7c153ff4687195ec36caf50f05bb4f35aa115e9edaa65cc"
   }
 }
