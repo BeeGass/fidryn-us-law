@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s420" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s420" section {
+    num "420" "§ 420."
+    heading "Transferred"
+    status transferred
+    hash "371d4e0cec52e8f89b54ddb2cc75f063e231000a2c57f721eecc9083aa753a5c"
+  }
+  note "/us/usc/t7/s420/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 420 was editorially reclassified as " ["section 2217a of this title" -> "/us/usc/t7/s2217a"] "."
+    hash "b2d8dc387c2af21cb4009f1aea81e3d1cdde6abd5237e2d9a4f26ab4c556763c"
+  }
+  layers {
+    operative "371d4e0cec52e8f89b54ddb2cc75f063e231000a2c57f721eecc9083aa753a5c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8c859c6a1039c5635fa8538d585f9f36be1b3a8ba060d5844202b5839d47690f"
+  }
+}

@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t10/s4661" {
+  within "/us/usc/t10/stA/ptV/sptH/ch363"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s4661" section {
+    num "4661" "§ 4661."
+    heading "Prohibition on certain procurements from the Xinjiang Uyghur Autonomous Region"
+    provision "/us/usc/t10/s4661/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition on the Availability of Funds for Certain Procurements From XUAR.—"
+      content "None of the funds authorized to be appropriated by a national defense authorization Act or any other Act, or otherwise made available for any fiscal year for the Department of Defense, may be obligated or expended to knowingly procure any products mined, produced, or manufactured wholly or in part by forced labor from XUAR or from an entity that has used labor from within or transferred from XUAR as part of a “poverty alleviation” or “pairing assistance” program."
+      hash "e359f3a17197b76f2d7a0cc3270749cccbc0e28d8853d15b18cd99d9ba39bf5b"
+    }
+    provision "/us/usc/t10/s4661/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      content "In this section, the terms “forced labor” and “XUAR” have the meanings given, respectively, in " ["section 2496 of this title" -> "/us/usc/t10/s2496"] "."
+      hash "c4dfaa93476b612509d37ebf860887ef0930a9ab0f3e766c6f7987018f8be57f"
+    }
+    hash "5be7e9e9e95d84c24ca3d5be1e0c1acc4ad2982ccb9fdf96b5c69dcfb092b6fc"
+  }
+  credit "(Added " ["Pub. L. 117–263, div. A, title VIII, § 855(b)" -> "/us/pl/117/263/dA/tVIII/s855/b"] ", Dec. 23, 2022, " ["136 Stat. 2723" -> "/us/stat/136/2723"] ".)"
+  note "/us/usc/t10/s4661/note/statutoryNotes/pl.117.263/policy-required" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Policy Required"
+    p ["Pub. L. 117–263, div. A, title VIII, § 855(d)" -> "/us/pl/117/263/dA/tVIII/s855/d"] ", Dec. 23, 2022, " ["136 Stat. 2723" -> "/us/stat/136/2723"] ", provided that:"
+    quoted "/us/pl/117/263/dA/tVIII/s855/d" {
+      p "“Not later than 180 days after the date of the enactment of this Act [Dec. 23, 2022], the Secretary of Defense shall issue a policy to require that an offeror or awardee of a Department of Defense contract shall make a good faith effort to determine that forced labor from XUAR, as described in " ["section 4661 of title 10" -> "/us/usc/t10/s4661"] ", United States Code (as amended by subsection (b)), will not be used in the performance of such contract.”"
+    }
+    hash "faf60a6e180998e9dc082b4571e1eadd228646318747564fb10a27ba4a854b03"
+  }
+  definition "/us/usc/t10/s4661/b" {
+    term "forced labor"
+    term "XUAR"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s4661"
+    basis enacted
+    borrowed_from "/us/usc/t10/s2496"
+  }
+  layers {
+    operative "5be7e9e9e95d84c24ca3d5be1e0c1acc4ad2982ccb9fdf96b5c69dcfb092b6fc"
+    enacted "bfdddcf3b9965b306aba70e1af6bf7620658dda6ae7663b8030adae7fa3942fa"
+    editorial "70f6b6f1bae8fe76009c70c0cc542ebe39abdf928b473efefae57fa15c6af330"
+  }
+}

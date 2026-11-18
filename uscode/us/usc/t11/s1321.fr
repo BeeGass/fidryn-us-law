@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t11/s1321" {
+  within "/us/usc/t11/ch13/schII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1321" section {
+    num "1321" "§ 1321."
+    heading "Filing of plan"
+    content "The debtor shall file a plan."
+    hash "f19c0d62775e989d304a2328b85496aa51e5e4da960c51d2e51ab8a7e9165e51"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2648" -> "/us/stat/92/2648"] ".)"
+  note "/us/usc/t11/s1321/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s1321/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Chapter 13 contemplates the filing of a plan only by the debtor."
+    hash "cfe8b31c0bbada2ba0f0f26cef243d9045ba15e22d0557a775cc1e90333509bd"
+  }
+  layers {
+    operative "f19c0d62775e989d304a2328b85496aa51e5e4da960c51d2e51ab8a7e9165e51"
+    enacted "28c3f2ada6853cf97fc5bdfc039637af4b5dbef03346f3e3a85f43b1c8ecb31e"
+    editorial "e3077a5f0965ed739e94acef5e3b4854aa60b0d1bb2f3244042cfa50d390f7d2"
+  }
+}

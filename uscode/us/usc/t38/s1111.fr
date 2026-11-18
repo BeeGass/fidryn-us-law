@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t38/s1111" {
+  within "/us/usc/t38/ptII/ch11/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1111" section {
+    num "1111" "§ 1111."
+    heading "Presumption of sound condition"
+    content "For the purposes of " ["section 1110 of this title" -> "/us/usc/t38/s1110"] ", every veteran shall be taken to have been in sound condition when examined, accepted, and enrolled for service, except as to defects, infirmities, or disorders noted at the time of the examination, acceptance, and enrollment, or where clear and unmistakable evidence demonstrates that the injury or disease existed before acceptance and enrollment and was not aggravated by such service."
+    hash "37b1b8e5e3d0cd6cee62568acb36d3071c30d261e088b68f530b7a30763cd2c2"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1119" -> "/us/stat/72/1119"] ", § 311; renumbered § 1111 and amended " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", (c)(1), Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] ".)"
+  note "/us/usc/t38/s1111/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", renumbered " ["section 311 of this title" -> "/us/usc/t38/s311"] " as this section."
+    p ["Pub. L. 102–83, § 5(c)(1)" -> "/us/pl/102/83/s5/c/1"] ", substituted “1110” for “310”."
+    hash "66d6f9bfe34d320e282a161a05ea5c8c1f7569479ea09afada7caff7517a84dd"
+  }
+  layers {
+    operative "37b1b8e5e3d0cd6cee62568acb36d3071c30d261e088b68f530b7a30763cd2c2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "938c0872beca4fa8e8baeccc5e7c3e7b7ff758521eb62a20e51193142a872e86"
+  }
+}

@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t12/s4146" {
+  within "/us/usc/t12/ch42/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4146" section {
+    num "4146" "§ 4146."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t12/s4146/1" paragraph {
+      num "1" "(1)"
+      chapeau "the term “community-based nonprofit housing developer” means a nonprofit community development corporation that—"
+      provision "/us/usc/t12/s4146/1/A" subparagraph {
+        num "A" "(A)"
+        content "has been classified by the Internal Revenue Service as an exempt organization under " ["section 501(c)(3) of title 26" -> "/us/usc/t26/s501/c/3"] ";"
+        hash "f05936a5897a00685441be3ad9000c05b836a254b42ee6d0764480f9521609c8"
+      }
+      provision "/us/usc/t12/s4146/1/B" subparagraph {
+        num "B" "(B)"
+        content "has been in existence for at least 2 years prior to the date of the grant application;"
+        hash "4d91fa3a4f639595883bacf56e55e346ee311d73067a8ca56462460cc8db004c"
+      }
+      provision "/us/usc/t12/s4146/1/C" subparagraph {
+        num "C" "(C)"
+        content "has a record of service to low- and moderate-income people in the community in which the project is located;"
+        hash "a99e3f05a0ce75b30a4e9f31d7151dc9c40da57acfadd23f0336bcb0ddd82718"
+      }
+      provision "/us/usc/t12/s4146/1/D" subparagraph {
+        num "D" "(D)"
+        content "is organized at the neighborhood, city, county or multi-county level; and"
+        hash "c6f9bcce123c1f4f4842a8844881367044ae44d7eae8de4489181307625ff582"
+      }
+      provision "/us/usc/t12/s4146/1/E" subparagraph {
+        num "E" "(E)"
+        content "in the case of a corporation acquiring eligible housing under subchapter I of this chapter, agrees to form a purchaser entity that conforms to the definition of a community-based nonprofit organization under such subchapter and agrees to use its best efforts to secure majority tenant consent to the acquisition of the project for which grant assistance is requested; and"
+        hash "f6c587c891f684f73cd3f245c9710e22c1006052e2658525e1074c0604038dd1"
+      }
+      hash "d2b5f7f95dcc542758c62cfdc7eec678b1b48e4df50f61d2f7ba2c539f98d683"
+    }
+    provision "/us/usc/t12/s4146/2" paragraph {
+      num "2" "(2)"
+      content "the terms “eligible low-income housing”, “nonprofit organization”, “owner”, and “resident council” have the meanings given such terms in " ["section 4119 of this title" -> "/us/usc/t12/s4119"] "."
+      hash "4389f4b071840628f6a1fec8c359258b041e3b362d1c921d9f6283af0943ade4"
+    }
+    hash "328294b8b3af5bce4439d5821d53977e21edd724f483b2e58de6360290e7491e"
+  }
+  credit "(" ["Pub. L. 100–242, title II, § 256" -> "/us/pl/100/242/tII/s256"] ", as added " ["Pub. L. 102–550, title III, § 312" -> "/us/pl/102/550/tIII/s312"] ", Oct. 28, 1992, " ["106 Stat. 3769" -> "/us/stat/106/3769"] ".)"
+  definition "/us/usc/t12/s4146/1" {
+    term "community-based nonprofit housing developer"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch42/schII"
+    basis restated
+  }
+  definition "/us/usc/t12/s4146/2" {
+    term "eligible low-income housing"
+    term "nonprofit organization"
+    term "owner"
+    term "resident council"
+    kind borrowed
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch42/schII"
+    basis restated
+    borrowed_from "/us/usc/t12/s4119"
+  }
+  layers {
+    operative "328294b8b3af5bce4439d5821d53977e21edd724f483b2e58de6360290e7491e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a380aec41bbe72093fc08d1f6c7819e0b45a5cdb776e9899b58488b8457af0b1"
+  }
+}

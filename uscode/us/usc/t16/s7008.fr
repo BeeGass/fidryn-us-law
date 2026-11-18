@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t16/s7008" {
+  within "/us/usc/t16/ch89"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7008" section {
+    num "7008" "§ 7008."
+    heading "Administrative matters"
+    provision "/us/usc/t16/s7008/a" subsection {
+      num "a" "(a)"
+      heading "Employment status"
+      content "Individuals appointed under section 7002, 7003, 7004, or 7005 of this title, other than officers or employees of the United States Government, shall not be considered to be Federal employees while performing such service, except for purposes of injury compensation or tort claims liability as provided in chapter 81 of title 5 and chapter 171 of title 28."
+      hash "3f7d7f008b232b02fd8b650dea8cfd44534c2efdfdbe3605b2c90f596a35f819"
+    }
+    provision "/us/usc/t16/s7008/b" subsection {
+      num "b" "(b)"
+      heading "Compensation"
+      provision "/us/usc/t16/s7008/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Except as provided in paragraph (2), an individual appointed under this chapter shall receive no compensation for the individual’s service as a representative, alternate representative, scientific expert, or advisory panel member under this chapter."
+        hash "c09b102afb6ce4be6605b398026ac1ed125c6a7f765c49575df9fce6c6561ec8"
+      }
+      provision "/us/usc/t16/s7008/b/2" paragraph {
+        num "2" "(2)"
+        heading "Scientific review group"
+        content "Notwithstanding paragraph (1), the Secretary may employ and fix the compensation of an individual appointed under " ["section 7003(a) of this title" -> "/us/usc/t16/s7003/a"] " to serve as a scientific expert on the scientific review group who is not employed by the United States Government, a State government, or an Indian tribal government in accordance with " ["section 3109 of title 5" -> "/us/usc/t5/s3109"] "."
+        hash "808d03593c03c4f40f3497190d70d87ade44464bbd07b3d4d7252c583a4980c8"
+      }
+      hash "99bac7dca0408eb5e700af95e8cc03a33ea2715935ae35fe0e478e2a96f2d538"
+    }
+    provision "/us/usc/t16/s7008/c" subsection {
+      num "c" "(c)"
+      heading "Travel expenses"
+      content "Except as provided in subsection (d), the Secretary shall pay the necessary travel expenses of individuals appointed under this chapter in accordance with the Federal Travel Regulations and sections 5701, 5702, 5704 through 5708, and 5731 of title 5."
+      hash "db8281ae5e1a03304e91d429e8300b09ccb8064ed9595509889c5a5e75054110"
+    }
+    provision "/us/usc/t16/s7008/d" subsection {
+      num "d" "(d)"
+      heading "Joint appointees"
+      chapeau "With respect to the 2 independent members of the scientific review group and the 2 public advisors to the scientific review group jointly appointed under " ["section 7003(c) of this title" -> "/us/usc/t16/s7003/c"] ", and the 1 independent member to the joint technical committee jointly appointed under " ["section 7004(b) of this title" -> "/us/usc/t16/s7004/b"] ", the Secretary may pay up to 50 percent of—"
+      provision "/us/usc/t16/s7008/d/1" paragraph {
+        num "1" "(1)"
+        content "any compensation paid to such individuals; and"
+        hash "48a490692e9657314f8749636fd46f4e78890ea4116cac84390ba9516ed9e31a"
+      }
+      provision "/us/usc/t16/s7008/d/2" paragraph {
+        num "2" "(2)"
+        content "the necessary travel expenses of such individuals."
+        hash "f55d6e9a74ad04386f7001de7c520dde738a591f28ffa07d9fa024c6c9f71da4"
+      }
+      hash "9014549c56fbff11609bdc1e6154754f114b8f2429b8e1e7b64a0c294928558a"
+    }
+    hash "82642f40252189f570dc9bf29d50fbf8df6a51b649cdb1f3029876649ee7e583"
+  }
+  credit "(" ["Pub. L. 109–479, title VI, § 609" -> "/us/pl/109/479/tVI/s609"] ", Jan. 12, 2007, " ["120 Stat. 3647" -> "/us/stat/120/3647"] "; " ["Pub. L. 111–348, title III, § 302(b)" -> "/us/pl/111/348/tIII/s302/b"] ", Jan. 4, 2011, " ["124 Stat. 3672" -> "/us/stat/124/3672"] ".)"
+  note "/us/usc/t16/s7008/note/editorialNotes/pl.111.348/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2011—Subsec. (a). " ["Pub. L. 111–348" -> "/us/pl/111/348"] " amended subsec. (a) generally. Prior to amendment, text read as follows: “Individuals appointed under section 7002, 7003, 7004, or 7005 of this title who are serving as such Commissioners, other than officers or employees of the United States Government, shall be considered to be Federal employees while performing such service, only for purposes of—"
+    p "“(1) injury compensation under chapter 81 of title 5;"
+    p "“(2) requirements concerning ethics, conflicts of interest, and corruption as provided under title 18; and"
+    p "“(3) any other criminal or civil statute or regulation governing the conduct of Federal employees.”"
+    hash "f6df807b88c6cde4370200aeae5b1f47c28781c282f056f7791a9ebb18475f80"
+  }
+  layers {
+    operative "82642f40252189f570dc9bf29d50fbf8df6a51b649cdb1f3029876649ee7e583"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ef127b184ab94b797960654983c9579dc740415d812b49de8cb49b7b1bb961b2"
+  }
+}

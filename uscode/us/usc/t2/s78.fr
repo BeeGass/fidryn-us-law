@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s78" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s78" section {
+    num "78" "§ 78."
+    heading "Transferred"
+    status transferred
+    hash "9efdc289141ce2556fbbe87b2b9daa489ac5456b5aa93910d32b314f949f09e9"
+  }
+  note "/us/usc/t2/s78/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 78 was editorially reclassified as " ["section 5604 of this title" -> "/us/usc/t2/s5604"] "."
+    hash "75975ca64d383e74ba9c505d715a94b409123371dd9d25afe638b9df98c5615d"
+  }
+  note "/us/usc/t2/s78/note/statutoryNotes/pl.104.53/law-enforcement-authority-of-sergeant-at-arms" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Law Enforcement Authority of Sergeant at Arms"
+    p ["Pub. L. 104–53, title III, § 313" -> "/us/pl/104/53/tIII/s313"] ", Nov. 19, 1995, " ["109 Stat. 538" -> "/us/stat/109/538"] ", which related to the law enforcement authority of the Sergeant at Arms, was editorially reclassified as " ["section 5605 of this title" -> "/us/usc/t2/s5605"] "."
+    hash "806dabdedf9525c002d578af9dbe3a23af9c1db29681b270797c902556286058"
+  }
+  layers {
+    operative "9efdc289141ce2556fbbe87b2b9daa489ac5456b5aa93910d32b314f949f09e9"
+    enacted "9cc9887ee3ee9cea8205e9e74e4072438898ceffbab53bec993b3a1b71e8d157"
+    editorial "b9d2d34489d0a8ebaae5e49369e7cf48afea2cb9c944ceea77a90fc4d3a504ac"
+  }
+}

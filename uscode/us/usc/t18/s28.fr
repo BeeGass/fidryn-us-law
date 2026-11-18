@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t18/s28" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s28" section {
+    num "28" "§ 28."
+    heading "Human trafficking defense"
+    provision "/us/usc/t18/s28/a" subsection {
+      num "a" "(a)"
+      heading "Definitions.—"
+      chapeau "In this section—"
+      provision "/us/usc/t18/s28/a/1" paragraph {
+        num "1" "(1)"
+        content "the term “covered Federal offense” means a level A offense or level B offense, as those terms are defined in section 3771A; and"
+        hash "ab93b63442c5b0b4e0dd0554abb8a9bb889c774337a03068ec4a842d73d5fcca"
+      }
+      provision "/us/usc/t18/s28/a/2" paragraph {
+        num "2" "(2)"
+        content "the term “victim of trafficking” has the meaning given the term in section 103 of the Trafficking Victims Protection Act of 2000 (" ["22 U.S.C. 7102" -> "/us/usc/t22/s7102"] ")."
+        hash "e23fdfc4d375fb09ad04092248329e5417208edbcc06cbee80e56ca80f7e8d4f"
+      }
+      hash "54cb79574b7a3431833f5a064e081b8ac07e69805d83146845e9b9e75a65ea3b"
+    }
+    provision "/us/usc/t18/s28/b" subsection {
+      num "b" "(b)"
+      heading "Duress.—"
+      content "In a prosecution for a covered Federal offense, a defendant may establish duress by demonstrating that the defendant was a victim of trafficking at the time at which the defendant committed the offense."
+      hash "e2de6599aab73ca1b5d2b6d72b92e38dd087437e081427de1980415d1706fde2"
+    }
+    provision "/us/usc/t18/s28/c" subsection {
+      num "c" "(c)"
+      heading "Record or Proceeding Under Seal.—"
+      content "In any proceeding in which a defense under subsection (b) is raised, any record or part of the proceeding related to the defense shall, on motion, be placed under seal until such time as a conviction is entered for the offense."
+      hash "dcf024a197cce45209ba4e31deb3fcbcabdf91f1444c0b06104057802b7b73c8"
+    }
+    provision "/us/usc/t18/s28/d" subsection {
+      num "d" "(d)"
+      heading "Post-Conviction Relief.—"
+      content "A failure to assert, or failed assertion of, a defense under subsection (b) by an individual who is convicted of a covered Federal offense may not preclude the individual from asserting as a mitigating factor, at sentencing or in a proceeding for any post-conviction relief, that at the time of the commission of the offense, the defendant was a victim of trafficking and committed the offense under duress."
+      hash "0c1897f201c22305e709f2daab660a5ff5711708e0815f75076762b8515611c3"
+    }
+    provision "/us/usc/t18/s28/e" subsection {
+      num "e" "(e)"
+      heading "Federal Aid.—"
+      content "A failure to assert, or failed assertion of, a defense under subsection (b) by an individual who is convicted of a covered Federal offense may not be used for the purpose of disqualifying the individual from participating in any federally funded program that aids victims of trafficking."
+      hash "bf18286f3ec996bd1a895f5e4754a626322c4f36d326ad2537791768801bc2af"
+    }
+    hash "1430def811b09627c26d2b96f56f41e40001fddfc35655b1a1e7a50e81105535"
+  }
+  credit "(Added " ["Pub. L. 119–73, § 6(a)" -> "/us/pl/119/73/s6/a"] ", Jan. 23, 2026, " ["139 Stat. 2009" -> "/us/stat/139/2009"] ".)"
+  note "/us/usc/t18/s28/note/statutoryNotes/pl.119.73/rule-of-construction" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rule of Construction"
+    p ["Pub. L. 119–73, § 8" -> "/us/pl/119/73/s8"] ", Jan. 23, 2026, " ["139 Stat. 2010" -> "/us/stat/139/2010"] ", provided that:"
+    quoted "/us/pl/119/73/s8" {
+      p "“Nothing in this Act [see Short Title of 2026 Amendment note set out under " ["section 1 of this title" -> "/us/usc/t18/s1"] "], or the amendments made by this Act, may be construed to conflict with any of the crime victims’ rights described in " ["section 3771 of title 18" -> "/us/usc/t18/s3771"] ", United States Code.”"
+    }
+    hash "e5eeb5e552d45ade6a217c03cab86c049885163650f5d421f5598b8721ca7e25"
+  }
+  definition "/us/usc/t18/s28/a/1" {
+    term "covered Federal offense"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s28"
+    basis enacted
+  }
+  definition "/us/usc/t18/s28/a/2" {
+    term "victim of trafficking"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t18/s28"
+    basis enacted
+    borrowed_from "/us/usc/t22/s7102"
+  }
+  layers {
+    operative "1430def811b09627c26d2b96f56f41e40001fddfc35655b1a1e7a50e81105535"
+    enacted "20f28c0ac3f84cff829ae6af80f59c92128d730d94f7505acf32de786776f321"
+    editorial "57da9f4b9e5bfced69e0fec3151dc42f164718f4adb2891124629d9fd92c0b50"
+  }
+}

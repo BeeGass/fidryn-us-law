@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t5/s9901" {
+  within "/us/usc/t5/ptIII/sptI/ch99"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s9901" section {
+    num "9901" "§ 9901."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t5/s9901/1" paragraph {
+      num "1" "(1)"
+      content "the term “Director” means the Director of the Office of Personnel Management; and"
+      hash "88744265a7038c4ba2d39f7f6b141689c34bf40c3b77cad02421750391a553b8"
+    }
+    provision "/us/usc/t5/s9901/2" paragraph {
+      num "2" "(2)"
+      content "the term “Secretary” means the Secretary of Defense."
+      hash "dc5aa50b58491e6b53a4ee94cd6634dfdea3ab895ede211488556a12a5abccf1"
+    }
+    hash "bb4f2192f45cb8da523996526e8547daaa221c00046a1926cac7e206d11f8325"
+  }
+  credit "(Added " ["Pub. L. 108–136, div. A, title XI, § 1101(a)(1)" -> "/us/pl/108/136/dA/tXI/s1101/a/1"] ", Nov. 24, 2003, " ["117 Stat. 1621" -> "/us/stat/117/1621"] ".)"
+  note "/us/usc/t5/s9901/note/statutoryNotes/pl.108.136/impact-on-department-of-defense-civilian-personnel" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Impact on Department of Defense Civilian Personnel"
+    p ["Pub. L. 108–136, div. A, title XI, § 1101(b)" -> "/us/pl/108/136/dA/tXI/s1101/b"] ", Nov. 24, 2003, " ["117 Stat. 1633" -> "/us/stat/117/1633"] ", provided that:"
+    quoted "/us/pl/108/136/dA/tXI/s1101/b" {
+      level paragraph {
+        num "1" "“(1)"
+        content "Any exercise of authority under chapter 99 of such title [this chapter] (as added by subsection (a)), including under any system established under such chapter, shall be in conformance with the requirements of this subsection."
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "No other provision of this Act [see Tables for classification] or of any amendment made by this Act may be construed or applied in a manner so as to limit, supersede, or otherwise affect the provisions of this section [enacting this chapter], except to the extent that it does so by specific reference to this section.”"
+      }
+    }
+    hash "7b935b08241718e81174b8dd523c27a22104d347054d5dcfbb0dad439dd51246"
+  }
+  definition "/us/usc/t5/s9901/1" {
+    term "Director"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch99"
+    basis enacted
+  }
+  definition "/us/usc/t5/s9901/2" {
+    term "Secretary"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch99"
+    basis enacted
+  }
+  layers {
+    operative "bb4f2192f45cb8da523996526e8547daaa221c00046a1926cac7e206d11f8325"
+    enacted "71e08895479a4bc68489417fef87b39fe086a42db44a23d2adb7a814d36e4758"
+    editorial "7254d2696b179a1282f5ec929bbc5ce55a6015a1d3e9c9eba8346ffb859247be"
+  }
+}

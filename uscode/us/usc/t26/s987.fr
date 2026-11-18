@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t26/s987" {
+  within "/us/usc/t26/stA/ch1/schN/ptIII/sptJ"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s987" section {
+    num "987" "§ 987."
+    heading "Branch transactions"
+    chapeau "In the case of any taxpayer having 1 or more qualified business units with a functional currency other than the dollar, taxable income of such taxpayer shall be determined—"
+    provision "/us/usc/t26/s987/1" paragraph {
+      num "1" "(1)"
+      content "by computing the taxable income or loss separately for each such unit in its functional currency,"
+      hash "4fda403abbe396803528c4ca58e9bcf712a36f70760f8655b861375dbcb7e391"
+    }
+    provision "/us/usc/t26/s987/2" paragraph {
+      num "2" "(2)"
+      content "by translating the income or loss separately computed under paragraph (1) at the appropriate exchange rate, and"
+      hash "03001bbdd90425cf7b1450c4e67fd860d511976e0deab8ea10ca9f58009ded32"
+    }
+    provision "/us/usc/t26/s987/3" paragraph {
+      num "3" "(3)"
+      chapeau "by making proper adjustments (as prescribed by the Secretary) for transfers of property between qualified business units of the taxpayer having different functional currencies, including—"
+      provision "/us/usc/t26/s987/3/A" subparagraph {
+        num "A" "(A)"
+        content "treating post-1986 remittances from each such unit as made on a pro rata basis out of post-1986 accumulated earnings, and"
+        hash "863b17c79b2a89050ec918a36a13a7e56f3f103ee74c0d1703c7872348b421b9"
+      }
+      provision "/us/usc/t26/s987/3/B" subparagraph {
+        num "B" "(B)"
+        content "treating gain or loss determined under this paragraph as ordinary income or loss, respectively, and sourcing such gain or loss by reference to the source of the income giving rise to post-1986 accumulated earnings."
+        hash "ee89694bd0d63c042d7a8907ef1b77760e41f19f6b567a333cc78e53dd6f90fa"
+      }
+      hash "16c3abc6664b70e1df6855ef9ba588278627a2c066b8ebcfccce1b96e783cab8"
+    }
+    hash "b910c200f0fdb317c197d55e2f37e814b7f04955103d93cdd784bdfcbc850330"
+  }
+  credit "(Added " ["Pub. L. 99–514, title XII, § 1261(a)" -> "/us/pl/99/514/tXII/s1261/a"] ", Oct. 22, 1986, " ["100 Stat. 2586" -> "/us/stat/100/2586"] "; amended " ["Pub. L. 100–647, title I, § 1012(v)(1)(B)" -> "/us/pl/100/647/tI/s1012/v/1/B"] ", Nov. 10, 1988, " ["102 Stat. 3528" -> "/us/stat/102/3528"] ".)"
+  note "/us/usc/t26/s987/note/editorialNotes/pl.100.647/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—Par. (4). " ["Pub. L. 100–647" -> "/us/pl/100/647"] " struck out par. (4) which provided for translation of foreign income taxes paid by each qualified business unit of the taxpayer in the same manner as provided under section 986(b)."
+    hash "ec7009650ee5f1d1e36e713b1cc1ae6b0b6a24d09273f5a554df168c0f96ccbb"
+  }
+  note "/us/usc/t26/s987/note/statutoryNotes/pl.100.647/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p "Amendment by " ["Pub. L. 100–647" -> "/us/pl/100/647"] " effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", to which such amendment relates, see " ["section 1019(a) of Pub. L. 100–647" -> "/us/pl/100/647/s1019/a"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "24d93af6b2e64bff540eabad2e859e9bf975d750b631b3a2060904a93ad7b935"
+  }
+  note "/us/usc/t26/s987/note/statutoryNotes/pl.99.514/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to taxable years beginning after Dec. 31, 1986, with certain exceptions and qualifications, see " ["section 1261(e) of Pub. L. 99–514" -> "/us/pl/99/514/s1261/e"] ", set out as a note under " ["section 985 of this title" -> "/us/usc/t26/s985"] "."
+    hash "ea66a91c079d3212793cafccac6706e52a4dec05115b1fbab1ae1ee707cc219b"
+  }
+  layers {
+    operative "b910c200f0fdb317c197d55e2f37e814b7f04955103d93cdd784bdfcbc850330"
+    enacted "8a33c519c0318df48b8d4e463c4f6cfd38a3e232ddc61532bcf52d41ecd5f572"
+    editorial "303619c6923bb63bdea31262acb09ed5cb30e185f34776a5d5d638be8b663de3"
+  }
+}

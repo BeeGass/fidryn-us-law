@@ -1,0 +1,112 @@
+edition 2
+module "/us/usc/t31/s7701" {
+  within "/us/usc/t31/stV/ch77"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s7701" section {
+    num "7701" "§ 7701."
+    heading "Taxpayer identifying number"
+    provision "/us/usc/t31/s7701/a" subsection {
+      num "a" "(a)"
+      chapeau "In this section—"
+      provision "/us/usc/t31/s7701/a/1" paragraph {
+        num "1" "(1)"
+        content "“included Federal loan program” has the same meaning given that term in section 6103(l)(3)(C) of the Internal Revenue Code of 1986 (" ["26 U.S.C. 6103" -> "/us/usc/t26/s6103"] "(l)(3)(C))."
+        hash "7cda0caca5812ab07370665d1eafed1b045c9b4d09b74f713c1eefb3d61eef0b"
+      }
+      provision "/us/usc/t31/s7701/a/2" paragraph {
+        num "2" "(2)"
+        content "“taxpayer identifying number” means the identifying number required under section 6109 of the Internal Revenue Code of 1986 (" ["26 U.S.C. 6109" -> "/us/usc/t26/s6109"] ")."
+        hash "4a5b02895a9bbaef5f941116dc96b4da76ed18f9bd4c5c7f0ac86897449f2466"
+      }
+      hash "982dc86bc094e1a6867cc93db87003e5c2fe1b2db352efcec2fe9a3fb9baa635"
+    }
+    provision "/us/usc/t31/s7701/b" subsection {
+      num "b" "(b)"
+      content "The head of an agency administering an included Federal loan program shall require a person applying for a loan under the program to provide that person’s taxpayer identifying number."
+      hash "fc07594a0e779e69400da9e96180264de39966b38498018aa4cf4e382ce6fcb6"
+    }
+    provision "/us/usc/t31/s7701/c" subsection {
+      num "c" "(c)"
+      provision "/us/usc/t31/s7701/c/1" paragraph {
+        num "1" "(1)"
+        content "The head of each Federal agency shall require each person doing business with that agency to furnish to that agency such person’s taxpayer identifying number."
+        hash "653e0c53a9fc1a4358789927e67c0e265516f525ba42d5537e68c9113d3396e4"
+      }
+      provision "/us/usc/t31/s7701/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "For purposes of this subsection, a person shall be considered to be doing business with a Federal agency if the person is—"
+        provision "/us/usc/t31/s7701/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "a lender or servicer in a Federal guaranteed or insured loan program administered by the agency;"
+          hash "36d9f78fc7c56d7a05dc995549421bd48f535b1ff87d4d664712482072a24d09"
+        }
+        provision "/us/usc/t31/s7701/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "an applicant for, or recipient of, a Federal license, permit, right-of-way, grant, or benefit payment administered by the agency or insurance administered by the agency;"
+          hash "a4b6f3258614faf2255972a84f744bbfc61da1a76aef2ad52a8433321d66d659"
+        }
+        provision "/us/usc/t31/s7701/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "a contractor of the agency;"
+          hash "bdca9352ab8ce29643716b2611a0214e288609e13a532f3c8cf7c5c09e509fc5"
+        }
+        provision "/us/usc/t31/s7701/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "assessed a fine, fee, royalty or penalty by the agency; and"
+          hash "2fe0e7422353090e536755e5ebf4a4403ca93ecee2900ab8cdb8e75eaad90150"
+        }
+        provision "/us/usc/t31/s7701/c/2/E" subparagraph {
+          num "E" "(E)"
+          content "in a relationship with the agency that may give rise to a receivable due to that agency, such as a partner of a borrower in or a guarantor of a Federal direct or insured loan administered by the agency."
+          hash "6484386b58b77c2ea4652afe31cb6c69ad760f3774b010cc23ed196775c9b9d7"
+        }
+        hash "62f2b68b6bfbd3f5a514c2888b606f34726f2b6783ba3a32149e4625e6ee160b"
+      }
+      provision "/us/usc/t31/s7701/c/3" paragraph {
+        num "3" "(3)"
+        content "Each agency shall disclose to a person required to furnish a taxpayer identifying number under this subsection its intent to use such number for purposes of collecting and reporting on any delinquent amounts arising out of such person’s relationship with the Government."
+        hash "884715cbab38e45d33bb9a478c5e84d524a62b2f7ad1ae9f0d0e3a0e2ea05089"
+      }
+      provision "/us/usc/t31/s7701/c/4" paragraph {
+        num "4" "(4)"
+        content "For purposes of this subsection, a person shall not be treated as doing business with a Federal agency solely by reason of being a debtor under third party claims of the United States. The preceding sentence shall not apply to a debtor owing claims resulting from petroleum pricing violations or owing claims resulting from Federal loan or loan guarantee/insurance programs."
+        hash "2c34d4176d0776778219f153b4bb3893b81470cca7d8de8ee91a40baa205e154"
+      }
+      hash "88e6f0f57dd97cdfa296dd5437fad01fe77b4ec85b141ed53e09b4e41cdaf864"
+    }
+    provision "/us/usc/t31/s7701/d" subsection {
+      num "d" "(d)"
+      content "Notwithstanding " ["section 552a(b) of title 5" -> "/us/usc/t5/s552a/b"] ", United States Code, creditor agencies to which a delinquent claim is owed, and their agents, may match their debtor records with Department of Health and Human Services, and Department of Labor records to obtain names (including names of employees), name controls, names of employers, taxpayer identifying numbers, addresses (including addresses of employers), and dates of birth. The preceding sentence shall apply to the disclosure of taxpayer identifying numbers only if such disclosure is not otherwise prohibited by section 6103 of the Internal Revenue Code of 1986. The Department of Health and Human Services, and the Department of Labor shall release that information to creditor agencies and may charge reasonable fees sufficient to pay the costs associated with that release."
+      hash "576376f172f0b5897d9e3007cc05c6a35aefad9b2541092c76d4c00153d4e2fc"
+    }
+    hash "0642830944e3d4fef143a1ac8620eaabbe5cc1c8646237b9e99250c829321266"
+  }
+  credit "(Added " ["Pub. L. 103–272, § 4(f)(1)(Y)(i)" -> "/us/pl/103/272/s4/f/1/Y/i"] ", July 5, 1994, " ["108 Stat. 1363" -> "/us/stat/108/1363"] "; amended " ["Pub. L. 104–134, title III, § 31001(i)(1)" -> "/us/pl/104/134/tIII/s31001/i/1"] ", Apr. 26, 1996, " ["110 Stat. 1321–364" -> "/us/stat/110/1321-364"] ".)"
+  note "/us/usc/t31/s7701/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 6103 of the Internal Revenue Code of 1986, referred to in subsecs. (a)(1) and (d), is classified to " ["section 6103 of Title 26" -> "/us/usc/t26/s6103"] ", Internal Revenue Code."
+    hash "2e6a1521f2cf8ab20d2c186be21391fce8e2fa161b1ebbb040a3c34d2e908e68"
+  }
+  note "/us/usc/t31/s7701/note/editorialNotes/pl.104.134/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—Subsecs. (c), (d). " ["Pub. L. 104–134" -> "/us/pl/104/134"] " added subsecs. (c) and (d)."
+    hash "692287cfe174d352d46ec941a3d29cc5cddd1ab6854eb77e8dca9aaa158de3c0"
+  }
+  definition "/us/usc/t31/s7701/a/2" {
+    term "taxpayer identifying number"
+    kind means
+    words "In this section"
+    region "/us/usc/t31/s7701"
+    basis enacted
+  }
+  layers {
+    operative "0642830944e3d4fef143a1ac8620eaabbe5cc1c8646237b9e99250c829321266"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9422aff8855826bfa4c2b35a0038a248f596cb644874e7d52f4681d5e98c9027"
+  }
+}

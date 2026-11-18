@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t43/s390nn" {
+  within "/us/usc/t43/ch12/schI–A"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s390nn" section {
+    num "390nn" "§ 390nn."
+    heading "Trusts"
+    provision "/us/usc/t43/s390nn/a" subsection {
+      num "a" "(a)"
+      content "The ownership and full cost pricing limitations of this subchapter and the ownership limitations provided in any other provision of Federal reclamation law shall not apply to lands in a district which are held by an individual or corporate trustee in a fiduciary capacity for a beneficiary or beneficiaries whose interests in the lands served do not exceed the ownership and pricing limitations imposed by Federal reclamation law, including this subchapter."
+      hash "47f1ddf682d6ef21aa03dd64363575cc0b1627e990b83b61e309dd1f1a73e950"
+    }
+    provision "/us/usc/t43/s390nn/b" subsection {
+      num "b" "(b)"
+      chapeau "Lands placed in a revocable trust shall be attributable to the grantor if—"
+      provision "/us/usc/t43/s390nn/b/1" paragraph {
+        num "1" "(1)"
+        content "the trust is revocable at the discretion of the grantor and revocation results in the title to such lands reverting either directly or indirectly to the grantor; or"
+        hash "afe943b021e5d5b74db4b10134f8c993d39d6f4859b4b5e9083a6238d0f87972"
+      }
+      provision "/us/usc/t43/s390nn/b/2" paragraph {
+        num "2" "(2)"
+        content "the trust is revoked or terminated by its terms upon the expiration of a specified period of time and the revocation or termination results in the title to such lands reverting either directly or indirectly to the grantor."
+        hash "a4c1fcb0b35ac1e37567394521216bdb6ce2bdb8ae4bda22edece0e8d0ecee67"
+      }
+      hash "15a0affbbc9053b03152199bfe5c82cec95776d0474481d3349d2547aec4122e"
+    }
+    hash "83b403f9c0955d2caf39119e04d5cd91a626f770ab4f51ff54587d2c5c6b00ae"
+  }
+  credit "(" ["Pub. L. 97–293, title II, § 214" -> "/us/pl/97/293/tII/s214"] ", Oct. 12, 1982, " ["96 Stat. 1270" -> "/us/stat/96/1270"] "; " ["Pub. L. 100–203, title V, § 5302(b)" -> "/us/pl/100/203/tV/s5302/b"] ", Dec. 22, 1987, " ["101 Stat. 1330–269" -> "/us/stat/101/1330-269"] ".)"
+  note "/us/usc/t43/s390nn/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Federal reclamation law, referred to in subsec. (a), is defined in " ["section 390aa of this title" -> "/us/usc/t43/s390aa"] "."
+    hash "d0226b8fa7c444844b5f67a0d8a8ddd4a7a68dd9c0e18da56629e154a8db3afe"
+  }
+  note "/us/usc/t43/s390nn/note/editorialNotes/pl.100.203/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1987—" ["Pub. L. 100–203" -> "/us/pl/100/203"] " designated existing provisions as subsec. (a) and added subsec. (b)."
+    hash "c8eeedb9537680ee50115a781f40b053e3dedcafab455236c12b92f356718d35"
+  }
+  layers {
+    operative "83b403f9c0955d2caf39119e04d5cd91a626f770ab4f51ff54587d2c5c6b00ae"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fa358304bd58969e7fc574d4b6dfb83c85b72362481609b95f4bbf6d1ed37acb"
+  }
+}

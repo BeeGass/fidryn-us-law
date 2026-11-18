@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t22/s9681" {
+  within "/us/usc/t22/ch103/schVI"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s9681" section {
+    num "9681" "§ 9681."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t22/s9681/1" paragraph {
+      num "1" "(1)"
+      heading "Agency"
+      content "The term “agency” includes any entity, organizational unit, program, or function."
+      hash "702d49b9ced8d24cd85a72f8d23aedcc216adc1f7ea5e3cd141ef248771301a8"
+    }
+    provision "/us/usc/t22/s9681/2" paragraph {
+      num "2" "(2)"
+      heading "Transition period"
+      chapeau "The term “transition period” means the period—"
+      provision "/us/usc/t22/s9681/2/A" subparagraph {
+        num "A" "(A)"
+        content "beginning on October 5, 2018; and"
+        hash "fc0704b1e96af4f58702c6c310bc3817f117f49d64f5cf78e5dd068d07e3ac8e"
+      }
+      provision "/us/usc/t22/s9681/2/B" subparagraph {
+        num "B" "(B)"
+        content "ending on the effective date of the reorganization plan required by " ["section 9682(e) of this title" -> "/us/usc/t22/s9682/e"] "."
+        hash "00ea908e43580f8b59959712e642fbe8c9a5dc7fe09f6a29f833ea179c75c5c5"
+      }
+      hash "fa4fa72eadc49df762a4f96309175a66ff511bb10c4763dcec93b8e454ead633"
+    }
+    hash "a56ac795194ba5f6ddc4548291827f27c18ba647a8951097cd74343fe7d33f64"
+  }
+  credit "(" ["Pub. L. 115–254, div. F, title VI, § 1461" -> "/us/pl/115/254/dF/tVI/s1461"] ", Oct. 5, 2018, " ["132 Stat. 3510" -> "/us/stat/132/3510"] ".)"
+  note "/us/usc/t22/s9681/note/editorialNotes/pl.115.254/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this title”, meaning title VI (§§ 1461–1470) of div. F of " ["Pub. L. 115–254" -> "/us/pl/115/254"] ", Oct. 5, 2018, " ["132 Stat. 3510" -> "/us/stat/132/3510"] ", which is classified principally to this subchapter and which repealed title IV of chapter 2 of part I of the Foreign Assistance Act of 1961 (" ["22 U.S.C. 2191" -> "/us/usc/t22/s2191"] " et seq.), other than subsections (g), (l), (m), and (n) of section 237 thereof (" ["22 U.S.C. 2197(g)" -> "/us/usc/t22/s2197/g"] ", (l), (m), (n)), among other amendments. For complete classification of title VI to the Code, see Tables."
+    hash "6cb4c100e654d00edf5f0a4afab2b9bfbf53670b3a69a9817a28f719a4e646c4"
+  }
+  definition "/us/usc/t22/s9681/1" {
+    term "agency"
+    kind includes
+    words "In this subchapter"
+    region "/us/usc/t22/ch103/schVI"
+    basis restated
+    see_note "/us/usc/t22/s9681/note/editorialNotes/pl.115.254/references-in-text"
+  }
+  definition "/us/usc/t22/s9681/2" {
+    term "transition period"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t22/ch103/schVI"
+    basis restated
+    see_note "/us/usc/t22/s9681/note/editorialNotes/pl.115.254/references-in-text"
+  }
+  layers {
+    operative "a56ac795194ba5f6ddc4548291827f27c18ba647a8951097cd74343fe7d33f64"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a0435e1fb17853dc88824ef48ce6f9ded2dcf06f0dbf76432240770bd942a143"
+  }
+}

@@ -1,0 +1,23 @@
+edition 2
+module "/us/usc/t2/s123" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s123" section {
+    num "123" "§ 123."
+    heading "Repealed. " ["June 27, 1956, ch. 453, § 105(m)" -> "/us/act/1956-06-27/ch453/s105/m"] ", " ["70 Stat. 372" -> "/us/stat/70/372"]
+    status repealed
+    hash "32fa9bc96e36d3e91a609a16291543202000c24ec8eca01589d547ce6cad1809"
+  }
+  note "/us/usc/t2/s123/note/ungrouped/act.1953-08-07.ch341/noheading" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section, " ["act Aug. 7, 1953, ch. 341" -> "/us/act/1953-08-07/ch341"] ", " ["67 Stat. 439" -> "/us/stat/67/439"] ", established a joint Senate and House Recording Facility revolving fund, provided for the disposition of monies, and required the coordinator of the Facility to give a penal bond."
+    hash "2414c5d53db80a5379540ea2ced332e17b912db2b7034408ff74fc45ea361a60"
+  }
+  layers {
+    operative "32fa9bc96e36d3e91a609a16291543202000c24ec8eca01589d547ce6cad1809"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "517478a35f5b717ab6b237a42854cfa31d4baf31e6f5afee687510d48594dbc4"
+  }
+}

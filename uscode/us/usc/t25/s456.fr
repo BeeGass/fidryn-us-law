@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s456" {
+  within "/us/usc/t25/ch14/schII/ptB"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s456" section {
+    num "456" "§ 456."
+    heading "Transferred"
+    status transferred
+    hash "7c8811e8dc6ed2329b6714cf0ee29fe7c3ca383c2e8e46241afe908d879c6360"
+  }
+  note "/us/usc/t25/s456/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 456 was editorially reclassified as " ["section 5346 of this title" -> "/us/usc/t25/s5346"] "."
+    hash "11cb88b966f6d9346e00ca92d40b4d0256cc85e6dac0cc4b48cd9df6a8175b56"
+  }
+  layers {
+    operative "7c8811e8dc6ed2329b6714cf0ee29fe7c3ca383c2e8e46241afe908d879c6360"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8a0a82677668ce07f21430021c1a775bb68c2cf9982284de06b9c48629ee5a85"
+  }
+}

@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t39/ptIII" {
+  within "/us/usc/t39"
+  source "usc39.xml"
+  positive_law true
+  container "/us/usc/t39/ptIII" part {
+    num "III" "PART III—"
+    heading "MODERNIZATION AND FISCAL ADMINISTRATION"
+    member "/us/usc/t39/ptIII/ch20"
+    member "/us/usc/t39/ptIII/ch22"
+    member "/us/usc/t39/ptIII/ch24"
+    member "/us/usc/t39/ptIII/ch26"
+    member "/us/usc/t39/ptIII/ch28"
+    member "/us/usc/t39/ptIII/ch29"
+    hash "9a2ba7697897be3b28ae3c12a76c90764753862f207c0d6add8d538eb7fa10f2"
+  }
+  note "/us/usc/t39/ptIII/note/editorialNotes/pl.114.318/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2016—" ["Pub. L. 114–318, § 4(b)" -> "/us/pl/114/318/s4/b"] ", Dec. 16, 2016, " ["130 Stat. 1614" -> "/us/stat/130/1614"] ", added item for chapter 29."
+    p "2006—" ["Pub. L. 109–435, title X, § 1010(g)(2)" -> "/us/pl/109/435/tX/s1010/g/2"] ", Dec. 20, 2006, " ["120 Stat. 3262" -> "/us/stat/120/3262"] ", substituted “Strategic Planning and Performance Management” for “Strategic planning and performance management” in item for chapter 28."
+    p "1993—" ["Pub. L. 103–62, § 11(c)" -> "/us/pl/103/62/s11/c"] ", Aug. 3, 1993, " ["107 Stat. 296" -> "/us/stat/107/296"] ", added item for chapter 28."
+    hash "1c84855379c9ac067ae29118e14c2ea13df2ce770eeb28dd01e9b209d484629d"
+  }
+  layers {
+    operative "9a2ba7697897be3b28ae3c12a76c90764753862f207c0d6add8d538eb7fa10f2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a18fefa7fd09c18920cbf32afbc30028f138ccda61d871aad238f880c117a071"
+  }
+}

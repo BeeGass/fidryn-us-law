@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t12/s5004" {
+  within "/us/usc/t12/ch50"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5004" section {
+    num "5004" "§ 5004."
+    heading "Substitute check warranties"
+    chapeau "A bank that transfers, presents, or returns a substitute check and receives consideration for the check warrants, as a matter of law, to the transferee, any subsequent collecting or returning bank, the depositary bank, the drawee, the drawer, the payee, the depositor, and any endorser (regardless of whether the warrantee receives the substitute check or another paper or electronic form of the substitute check or original check) that—"
+    provision "/us/usc/t12/s5004/1" paragraph {
+      num "1" "(1)"
+      content "the substitute check meets all the requirements for legal equivalence under " ["section 5003(b) of this title" -> "/us/usc/t12/s5003/b"] "; and"
+      hash "dfcf4b2f7abfc4ebe1824eba6bf02417cacd4ddeb8a20552207510aafc459080"
+    }
+    provision "/us/usc/t12/s5004/2" paragraph {
+      num "2" "(2)"
+      content "no depositary bank, drawee, drawer, or endorser will receive presentment or return of the substitute check, the original check, or a copy or other paper or electronic version of the substitute check or original check such that the bank, drawee, drawer, or endorser will be asked to make a payment based on a check that the bank, drawee, drawer, or endorser has already paid."
+      hash "dbd8607cd1a3f08734709762546d9764af95903fb849fbd86cc73853a8fd3cd3"
+    }
+    hash "7c4ba1a6c9f52b1e12f267ae0cdf6e9e6b0cb10eebce8af499607dc97489d75f"
+  }
+  credit "(" ["Pub. L. 108–100, § 5" -> "/us/pl/108/100/s5"] ", Oct. 28, 2003, " ["117 Stat. 1181" -> "/us/stat/117/1181"] ".)"
+  note "/us/usc/t12/s5004/note/statutoryNotes/pl.108.100/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective at the end of the 12-month period beginning on Oct. 28, 2003, see " ["section 20 of Pub. L. 108–100" -> "/us/pl/108/100/s20"] ", set out as a note under " ["section 5001 of this title" -> "/us/usc/t12/s5001"] "."
+    hash "52bdce42008fa5f39e8b555ff3d052e80f5834aa39a0f70165f912797d7d5852"
+  }
+  layers {
+    operative "7c4ba1a6c9f52b1e12f267ae0cdf6e9e6b0cb10eebce8af499607dc97489d75f"
+    enacted "fbc1212769b44f6f85154815a7d664e831a39dc9f8de2d1b55232e00ff3ad8a5"
+    editorial "d0bdba94ea7dfbab2dff2163c2b8db2ed4d9a98ae5ae9e535de4d9a574edd6f3"
+  }
+}

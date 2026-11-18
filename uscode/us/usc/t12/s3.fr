@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t12/s3" {
+  within "/us/usc/t12/ch1"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3" section {
+    num "3" "§ 3."
+    heading "Oath of Comptroller"
+    content "The Comptroller of the Currency shall, within fifteen days from the time of notice of his appointment, take and subscribe the oath of office."
+    hash "18757d0556032dcc8d231a968dbb3d9a3dd080d71bc5442f8c2e8332a15f1288"
+  }
+  credit "(R.S. § 326; " ["Pub. L. 86–251, § 1(d)" -> "/us/pl/86/251/s1/d"] ", Sept. 9, 1959, " ["73 Stat. 488" -> "/us/stat/73/488"] "; " ["Pub. L. 92–310, title II, § 223(a)" -> "/us/pl/92/310/tII/s223/a"] ", June 6, 1972, " ["86 Stat. 206" -> "/us/stat/86/206"] ".)"
+  note "/us/usc/t12/s3/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 326 derived from " ["act June 3, 1864, ch. 106, § 1" -> "/us/act/1864-06-03/ch106/s1"] ", " ["13 Stat. 99" -> "/us/stat/13/99"] ", which was the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "861fe103a5b9e3f5eb8be48a578857a950a2e16961618de55ddc1b95c8b2f272"
+  }
+  note "/us/usc/t12/s3/note/editorialNotes/pl.92.310/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1972—" ["Pub. L. 92–310" -> "/us/pl/92/310"] " struck out provisions which required the Comptroller to give a bond in the sum of $250,000."
+    p "1959—" ["Pub. L. 86–251" -> "/us/pl/86/251"] " increased the surety bond requirement from $100,000 to $250,000."
+    hash "1a543d25cdde971acb537583d338e6cb96979086b732c7adf623acb825ff00ed"
+  }
+  layers {
+    operative "18757d0556032dcc8d231a968dbb3d9a3dd080d71bc5442f8c2e8332a15f1288"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a5563c5ddd720c99a468e150c4fd64147fb2f27928ed251568892f3068ef16a4"
+  }
+}

@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t16/s7153" {
+  within "/us/usc/t16/ch90/schIV"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7153" section {
+    num "7153" "§ 7153."
+    heading "Treatment of funds and revenues"
+    provision "/us/usc/t16/s7153/a" subsection {
+      num "a" "(a)"
+      heading "Relation to other appropriations"
+      content "Funds made available under " ["section 7152 of this title" -> "/us/usc/t16/s7152"] " and funds made available to a Secretary concerned under " ["section 7126 of this title" -> "/us/usc/t16/s7126"] " shall be in addition to any other annual appropriations for the Forest Service and the Bureau of Land Management."
+      hash "fa2ae8471ed1c53e90e1fd534f150fab47f33be8d27e65f111f9ef301bb752f1"
+    }
+    provision "/us/usc/t16/s7153/b" subsection {
+      num "b" "(b)"
+      heading "Deposit of revenues and other funds"
+      content "All revenues generated from projects pursuant to subchapter II, including any interest accrued from the revenues, shall be deposited in the Treasury of the United States."
+      hash "66d8efaaa80da9a8ba860fafee6d1f5d6f7238f5c178981371a995c733084622"
+    }
+    hash "9a7bc7df420365a9fcc3ca2c50e47ac278e639278ae8cbeeb8bc827042a1001e"
+  }
+  credit "(" ["Pub. L. 106–393, title IV, § 403" -> "/us/pl/106/393/tIV/s403"] ", as added " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3910" -> "/us/stat/122/3910"] ".)"
+  note "/us/usc/t16/s7153/note/editorialNotes/pl.106.393/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 403 of Pub. L. 106–393" -> "/us/pl/106/393/s403"] " was set out in a note under " ["section 500 of this title" -> "/us/usc/t16/s500"] " prior to repeal by " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3893" -> "/us/stat/122/3893"] "."
+    hash "0dbc34221643d6567091486bd6f52608b690ecc2da5e81c322875aea0988a2f3"
+  }
+  layers {
+    operative "9a7bc7df420365a9fcc3ca2c50e47ac278e639278ae8cbeeb8bc827042a1001e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "43abe452c02c7c681fcb24a5eab57c65e8c155652c5f142b7ddd1a08499bd07c"
+  }
+}

@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t42/s1004" {
+  within "/us/usc/t42/ch7/schVIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s1004" section {
+    num "1004" "§ 1004."
+    heading "Disqualifications"
+    provision "/us/usc/t42/s1004/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Notwithstanding " ["section 1002 of this title" -> "/us/usc/t42/s1002"] ", an individual may not be a qualified individual for any month—"
+      provision "/us/usc/t42/s1004/a/1" paragraph {
+        num "1" "(1)"
+        content "that begins after the month in which the Commissioner of Social Security is notified by the Attorney General that the individual has been removed from the United States pursuant to section 1227(a) or 1182(a)(6)(A) of title 8 and before the month in which the individual is lawfully admitted to the United States for permanent residence;"
+        hash "637d588f5a5b785118a4103d2966a7cbeee0c0db520c5b0b93bb2a99241b80cd"
+      }
+      provision "/us/usc/t42/s1004/a/2" paragraph {
+        num "2" "(2)"
+        content "during any part of which the individual is fleeing to avoid prosecution, or custody or confinement after conviction, under the laws of the United States or the jurisdiction within the United States from which the person has fled, for a crime, or an attempt to commit a crime, that is a felony under the laws of the place from which the individual has fled, or, in jurisdictions that do not define crimes as felonies, is punishable by death or imprisonment for a term exceeding 1 year regardless of the actual sentence imposed;"
+        hash "8060eaa31b9d3efb351d2a064a4b32d2e5ca19f2bd425288b55efb33f2363690"
+      }
+      provision "/us/usc/t42/s1004/a/3" paragraph {
+        num "3" "(3)"
+        content "during any part of which the individual violates a condition of probation or parole imposed under Federal or State law; or"
+        hash "58022b2675b00f9a0b2ec3b7fe0511aedca39f38222043bfa4b700c81ac4f96c"
+      }
+      provision "/us/usc/t42/s1004/a/4" paragraph {
+        num "4" "(4)"
+        content "during which the individual resides in a foreign country and is not a citizen or national of the United States if payments for such month to individuals residing in such country are withheld by the Treasury Department under " ["section 3329 of title 31" -> "/us/usc/t31/s3329"] "."
+        hash "8e8901e56f6e119c68bb42799c1fbea050cd6a8a9901e64c4bfafc92d11b093b"
+      }
+      hash "1d8428c5319da27c4b7fe5806e9713f990256f2c4fdf26aaf01e9909a8df5766"
+    }
+    provision "/us/usc/t42/s1004/b" subsection {
+      num "b" "(b)"
+      heading "Requirement for Attorney General"
+      content "For the purpose of carrying out subsection (a)(1), the Attorney General shall notify the Commissioner of Social Security as soon as practicable after the removal of any individual under section 1227(a) or 1182(a)(6)(A) of title 8."
+      hash "e8a2684c5197b8f481d7998d6f929c377cb17e994501bded3567722bac592302"
+    }
+    hash "92692d673f64fa660ca633d7c01b9a4d2030d3bbc2c592b7febf62d858903828"
+  }
+  credit "(" ["Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", title VIII, § 804, as added " ["Pub. L. 106–169, title II, § 251(a)" -> "/us/pl/106/169/tII/s251/a"] ", Dec. 14, 1999, " ["113 Stat. 1845" -> "/us/stat/113/1845"] "; amended " ["Pub. L. 108–203, title II, § 203(c)" -> "/us/pl/108/203/tII/s203/c"] ", Mar. 2, 2004, " ["118 Stat. 511" -> "/us/stat/118/511"] ".)"
+  note "/us/usc/t42/s1004/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "For prior provisions, see note set out under " ["section 1001 of this title" -> "/us/usc/t42/s1001"] "."
+    hash "479bfd3f86c4459b95f224dfec072864b3fcecb55b5ed458bd90eed6245b21a9"
+  }
+  note "/us/usc/t42/s1004/note/editorialNotes/pl.108.203/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—Subsec. (a)(2). " ["Pub. L. 108–203" -> "/us/pl/108/203"] " substituted “or, in jurisdictions that do not define crimes as felonies, is punishable by death or imprisonment for a term exceeding 1 year regardless of the actual sentence imposed” for “or which, in the case of the State of New Jersey, is a high misdemeanor under the laws of such State”."
+    hash "84b5fc2eb0ec0cd9d75221b5cd516529c133cb76e172501a16622342fdda445d"
+  }
+  note "/us/usc/t42/s1004/note/statutoryNotes/pl.108.203/effective-date-of-2004-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2004 Amendment"
+    p "Amendment by " ["Pub. L. 108–203" -> "/us/pl/108/203"] " effective on the first day of the first month that begins on or after the date that is 9 months after Mar. 2, 2004, see " ["section 203(d) of Pub. L. 108–203" -> "/us/pl/108/203/s203/d"] ", set out as a note under " ["section 402 of this title" -> "/us/usc/t42/s402"] "."
+    hash "f214508e14ef3cd703efdfce825005f884a48fbe214931110ec814619d8abdc8"
+  }
+  layers {
+    operative "92692d673f64fa660ca633d7c01b9a4d2030d3bbc2c592b7febf62d858903828"
+    enacted "28ef2c0ef0ebdbf281c79a69a1215c9ad49e98881169aed08ed5a321c909551c"
+    editorial "3ae52239a50f6ea037e5785f6f3f12d4e7c5e28a289336d2a43ad286974594ff"
+  }
+}

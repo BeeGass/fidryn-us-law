@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t10/s919" {
+  within "/us/usc/t10/stA/ptII/ch47/schX"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s919" section {
+    num "919" "§ 919."
+    heading "Art. 119. Manslaughter"
+    provision "/us/usc/t10/s919/a" subsection {
+      num "a" "(a)"
+      content "Any person subject to this chapter who, with an intent to kill or inflict great bodily harm, unlawfully kills a human being in the heat of sudden passion caused by adequate provocation is guilty of voluntary manslaughter and shall be punished as a court-martial may direct."
+      hash "1b5dd3b3170f989730457948c8de1d64a968aa25dc3d1448161c0a00dcfab09b"
+    }
+    provision "/us/usc/t10/s919/b" subsection {
+      num "b" "(b)"
+      chapeau "Any person subject to this chapter who, without an intent to kill or inflict great bodily harm, unlawfully kills a human being—"
+      provision "/us/usc/t10/s919/b/1" paragraph {
+        num "1" "(1)"
+        content "by culpable negligence; or"
+        hash "27a55fc396656e387aefb93c3b21b5de5530714d2d222c311f405750adbbe3bf"
+      }
+      provision "/us/usc/t10/s919/b/2" paragraph {
+        num "2" "(2)"
+        content "while perpetrating or attempting to perpetrate an offense, other than those named in clause (4) of " ["section 918 of this title" -> "/us/usc/t10/s918"] " (article 118), directly affecting the person;"
+        hash "d06f5f76ca671f5ffd78883784ee5b3001d40887f28f053b8d46fd310624e912"
+      }
+      continuation "is guilty of involuntary manslaughter and shall be punished as a court-martial may direct."
+      hash "5eea1cb3562c1018fe70935190f61ecb60994bb3c1234b77e8c409dfba20c17b"
+    }
+    hash "4a346014bb437a94ce005de57b73631dcff94ec622d6367c4ceec1df641bb7d6"
+  }
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 73" -> "/us/stat/70A/73"] ".)"
+  note "/us/usc/t10/s919/note/ungrouped/nolaw/h.438eb2674649e6db" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td {
+          p "919(a)"
+          p "919(b)"
+        }
+        td {
+          p "50:713(a)."
+          p "50:713(b)."
+        }
+        td "May 5, 1950, ch. 169, § 1 (Art. 119), 64 Stat. 140."
+      }
+    }
+    p "The word “named” is substituted for the word “specified”."
+    hash "438eb2674649e6db8b95a93d4e5fa399ad98f6b39fc97547a13e5f41549d8086"
+  }
+  layers {
+    operative "4a346014bb437a94ce005de57b73631dcff94ec622d6367c4ceec1df641bb7d6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9bc3a29c97390fecce1dba77285c1e933dc83be969a973de214314804528a314"
+  }
+}

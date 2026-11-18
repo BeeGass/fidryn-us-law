@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t10/s775" {
+  within "/us/usc/t10/stA/ptII/ch45"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s775" section {
+    num "775" "§ 775."
+    heading "Issue of uniform without charge"
+    provision "/us/usc/t10/s775/a" subsection {
+      num "a" "(a)"
+      heading "Issue of Uniform.—"
+      chapeau "The Secretary concerned may issue a uniform, without charge, to any of the following members:"
+      provision "/us/usc/t10/s775/a/1" paragraph {
+        num "1" "(1)"
+        content "A member who is being repatriated after being held as a prisoner of war."
+        hash "25afc44d68aff124bea7623daf69059cc76931f483cfd32f47823cb1c2f3853d"
+      }
+      provision "/us/usc/t10/s775/a/2" paragraph {
+        num "2" "(2)"
+        content "A member who is being treated at or released from a medical treatment facility as a consequence of being wounded or injured during military hostilities."
+        hash "e0bb82c543b4f94611722f4fee025e46089bd1288eb0d9ab55de89bd3eaa4e70"
+      }
+      provision "/us/usc/t10/s775/a/3" paragraph {
+        num "3" "(3)"
+        content "A member who, as a result of the member’s duties, has unique uniform requirements."
+        hash "c194e1864e5b915e040eb5a360e79f1e0304ab4c430c2bce40fc0e8abdf567e7"
+      }
+      provision "/us/usc/t10/s775/a/4" paragraph {
+        num "4" "(4)"
+        content "Any other member, if the Secretary concerned determines, under exceptional circumstances, that the issue of the uniform to that member would significantly benefit the morale and welfare of the member and be advantageous to the armed force concerned."
+        hash "17075c1cad523d9513741c083935e6a13a054541a070fb9c64c9b604a81c10d5"
+      }
+      hash "5fc9b4d71d03d1b74d5a4d607d07013a557f9059a7188d5f7b6620811cbe214a"
+    }
+    provision "/us/usc/t10/s775/b" subsection {
+      num "b" "(b)"
+      heading "Retention of Uniform as a Personal Item.—"
+      content "Notwithstanding " ["section 771a of this title" -> "/us/usc/t10/s771a"] ", a uniform issued to a member under this section may be retained by the member as a personal item."
+      hash "5b9521499b4eaa68a06d239a93c888092363a270a635f2ce5d0ed19a7361f903"
+    }
+    hash "5acdc51b5cfd429d9b1a407767865ec76fcb3331e420bc103e68904d8470a393"
+  }
+  credit "(Added " ["Pub. L. 102–484, div. A, title III, § 377(a)(2)" -> "/us/pl/102/484/dA/tIII/s377/a/2"] ", Oct. 23, 1992, " ["106 Stat. 2386" -> "/us/stat/106/2386"] ".)"
+  note "/us/usc/t10/s775/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 775 was renumbered " ["section 776 of this title" -> "/us/usc/t10/s776"] "."
+    hash "74ec2b6e85f3001257b8f099df549e4bfb8a98af98f01974514ed0a980b4808d"
+  }
+  layers {
+    operative "5acdc51b5cfd429d9b1a407767865ec76fcb3331e420bc103e68904d8470a393"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7c935a48182eae187c00e5b7dd5f27f89e3c130c9a60a76ec558f393ff55ebee"
+  }
+}

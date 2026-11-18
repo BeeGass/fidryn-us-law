@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t22/s3146" {
+  within "/us/usc/t22/ch46A"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s3146" section {
+    num "3146" "§ 3146."
+    heading "Definitions"
+    chapeau "For purposes of this Act—"
+    provision "/us/usc/t22/s3146/1" paragraph {
+      num "1" "(1)"
+      content "the terms “foreign”, “direct investment”, “international investment”, “United States”, “business enterprise”, “foreign person”, and “United States person” have the meanings given those terms in " ["section 3102 of this title" -> "/us/usc/t22/s3102"] "; and"
+      hash "c4a118eb9b87f23f45a3526a369b97ffa3c2f1f6dbc8509f530107a251d34767"
+    }
+    provision "/us/usc/t22/s3146/2" paragraph {
+      num "2" "(2)"
+      content "the term “foreign direct investment in the United States” means direct investment by foreign persons in any business enterprise that is a United States person."
+      hash "71920912eec8a77dd8cf75b11a09d57de1cbb16a511da356531658db45d74d22"
+    }
+    hash "6145c4ef1927fa0b830931150c32a5c116aca34d7ce5b48ac8db648a7a46a59d"
+  }
+  credit "(" ["Pub. L. 101–533, § 10" -> "/us/pl/101/533/s10"] ", Nov. 7, 1990, " ["104 Stat. 2351" -> "/us/stat/104/2351"] ".)"
+  note "/us/usc/t22/s3146/note/editorialNotes/pl.101.533/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This Act, referred to in text, is " ["Pub. L. 101–533" -> "/us/pl/101/533"] ", Nov. 7, 1990, " ["104 Stat. 2344" -> "/us/stat/104/2344"] ", known as the Foreign Direct Investment and International Financial Data Improvements Act of 1990, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 3141 of this title" -> "/us/usc/t22/s3141"] " and Tables."
+    hash "2ba88ac30397127a7a78994456a86737eb2a6a990c6bb577d769bf45523f77e8"
+  }
+  definition "/us/usc/t22/s3146/1" {
+    term "foreign"
+    term "direct investment"
+    term "international investment"
+    term "United States"
+    term "business enterprise"
+    term "foreign person"
+    term "United States person"
+    kind borrowed
+    words "For purposes of this Act"
+    basis unresolved
+    borrowed_from "/us/usc/t22/s3102"
+  }
+  definition "/us/usc/t22/s3146/2" {
+    term "foreign direct investment in the United States"
+    kind means
+    words "For purposes of this Act"
+    basis unresolved
+  }
+  layers {
+    operative "6145c4ef1927fa0b830931150c32a5c116aca34d7ce5b48ac8db648a7a46a59d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9e65c5ef5025838ce59279b06d5618de10d7433e8ee232f4e91e752b12f81345"
+  }
+}

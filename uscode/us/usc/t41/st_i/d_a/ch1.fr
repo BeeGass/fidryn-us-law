@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t41/stI/dA/ch1" {
+  within "/us/usc/t41/stI/dA"
+  source "usc41.xml"
+  positive_law true
+  container "/us/usc/t41/stI/dA/ch1" chapter {
+    num "1" "CHAPTER 1—"
+    heading "DEFINITIONS"
+    member "/us/usc/t41/stI/dA/ch1/schI"
+    member "/us/usc/t41/stI/dA/ch1/schII"
+    member "/us/usc/t41/stI/dA/ch1/schIII"
+    hash "93eebdcdecbebd714c94498dcc01c02ad16bdc68fbef5774e6cc006a5247258f"
+  }
+  note "/us/usc/t41/stI/dA/ch1/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232, div. A, title VIII, § 836(a)(3)" -> "/us/pl/115/232/dA/tVIII/s836/a/3"] ", Aug. 13, 2018, " ["132 Stat. 1860" -> "/us/stat/132/1860"] ", substituted “Commercial product” for “Commercial item” in item 103 and added item 103a."
+    hash "f58038f3c349ed993427706b655eb3fa8312b556e6314ac61d9c6a69f9291e33"
+  }
+  layers {
+    operative "93eebdcdecbebd714c94498dcc01c02ad16bdc68fbef5774e6cc006a5247258f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bbaed45dfb7159615ebf7651134f92cc109d673f003b8fa15dfb149555e6fe93"
+  }
+}

@@ -1,0 +1,295 @@
+edition 2
+module "/us/usc/t18a/courtRules/Crim/rule45" {
+  within "/us/usc/t18a/courtRules/Crim/tIX"
+  source "usc18a.xml"
+  positive_law false
+  provision "/us/usc/t18a/courtRules/Crim/rule45" courtRule {
+    num "45" "Rule 45."
+    heading "Computing and Extending Time"
+    provision "/us/usc/t18a/courtRules/Crim/rule45/a" subsection {
+      num "a" "(a)"
+      heading "Computing Time."
+      chapeau "The following rules apply in computing any time period specified in these rules, in any local rule or court order, or in any statute that does not specify a method of computing time."
+      provision "/us/usc/t18a/courtRules/Crim/rule45/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "Period Stated in Days or a Longer Unit. When the period is stated in days or a longer unit of time:"
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "exclude the day of the event that triggers the period;"
+          hash "a15e5426807c7aaf610b9adc399ddcc7c6d2431988f2a05b44f8c773eeee1d36"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "count every day, including intermediate Saturdays, Sundays, and legal holidays; and"
+          hash "e50af44a0c070297bdb54980178346ac3c140f91c64668261ffb099cb11f9107"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "include the last day of the period, but if the last day is a Saturday, Sunday, or legal holiday, the period continues to run until the end of the next day that is not a Saturday, Sunday, or legal holiday."
+          hash "9028e71cff927e98a91fe727fb9554503d95255de8c22efa7cdb3620adccfb4d"
+        }
+        hash "0ae249efffc5f7f7054df8d57fb4369085b94faa5d61a33749022c9c3ce348fe"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule45/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "Period Stated in Hours. When the period is stated in hours:"
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "begin counting immediately on the occurrence of the event that triggers the period;"
+          hash "ccc9d1df29f4d1da02116cd3dabb3a56066d85f8a69f4e4dee589fe79cc0cb91"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "count every hour, including hours during intermediate Saturdays, Sundays, and legal holidays; and"
+          hash "c974a7f9126ec0d1e8dfb5bcb3642348e86dfc0edaf6109d96d27d472c637934"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/2/C" subparagraph {
+          num "C" "(C)"
+          content "if the period would end on a Saturday, Sunday, or legal holiday, the period continues to run until the same time on the next day that is not a Saturday, Sunday, or legal holiday."
+          hash "5000821a8695f3d329bc4e9c4b994a4c0dc4fa7314c82f1056321b2cb835ecd6"
+        }
+        hash "87277d88252c59756b0401eb33972b583797402ce0e56f8d3887a17bacf35b58"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule45/a/3" paragraph {
+        num "3" "(3)"
+        chapeau "Inaccessibility of the Clerk’s Office. Unless the court orders otherwise, if the clerk’s office is inaccessible:"
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "on the last day for filing under Rule 45(a)(1), then the time for filing is extended to the first accessible day that is not a Saturday, Sunday, or legal holiday; or"
+          hash "f21cb4580bb1408a083c5d2626e232554046041eae01b6165bb267821a1a4bb2"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "during the last hour for filing under Rule 45(a)(2), then the time for filing is extended to the same time on the first accessible day that is not a Saturday, Sunday, or legal holiday."
+          hash "560b5a3ff1e8d04bf2c360115adcf69fc99b94a8d95630e6a68cf387c5b6d4ce"
+        }
+        hash "f941424b65c0795fe16f0ace3f9d3fc63cb5431b6f589e8b182a832ef4aa3376"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule45/a/4" paragraph {
+        num "4" "(4)"
+        chapeau "“Last Day” Defined. Unless a different time is set by a statute, local rule, or court order, the last day ends:"
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/4/A" subparagraph {
+          num "A" "(A)"
+          content "for electronic filing, at midnight in the court’s time zone; and"
+          hash "cef44b195e4883874aa997fc746aab56e099fa431cabc29e45eb0b0f33f2fb9b"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/4/B" subparagraph {
+          num "B" "(B)"
+          content "for filing by other means, when the clerk’s office is scheduled to close."
+          hash "46a060de3a2a6f797fdf7f9b7b2cef9e6eb5585886311d740f45806638a0b732"
+        }
+        hash "10ccf47918f82905701da6682dc3ed8f8459183ba1049a52b5667e72ff77e8e6"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule45/a/5" paragraph {
+        num "5" "(5)"
+        content "“Next Day” Defined. The “next day” is determined by continuing to count forward when the period is measured after an event and backward when measured before an event."
+        hash "56287b3e762473f71ecd854b3cf37fccf339b6db654021cbf457fc990d1b743c"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule45/a/6" paragraph {
+        num "6" "(6)"
+        chapeau "“Legal Holiday” Defined. “Legal holiday” means:"
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/6/A" subparagraph {
+          num "A" "(A)"
+          content "the day set aside by statute for observing New Year’s Day, Martin Luther King Jr.’s Birthday, Washington’s Birthday, Memorial Day, Juneteenth National Independence Day, Independence Day, Labor Day, Columbus Day, Veterans’ Day, Thanksgiving Day, or Christmas Day;"
+          hash "e7317a98826f32b5bec3c40e61ff0756c49a1be6c99ce52fd27b281929d48b3b"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/6/B" subparagraph {
+          num "B" "(B)"
+          content "any day declared a holiday by the President or Congress; and"
+          hash "43c0626da9d7a4ff018cfb9ebe667b9f17b779f98a8e292df7d22d7d50399a93"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/a/6/C" subparagraph {
+          num "C" "(C)"
+          content "for periods that are measured after an event, any other day declared a holiday by the state where the district court is located."
+          hash "34e2f11db4e7beaadc4272af8d71b096e14c238ee84f3c8d0bf4614c28335e24"
+        }
+        hash "aca7932ecf4c3dfc032da0a99287e57794975cd95dec9907315c6ef974104bb1"
+      }
+      hash "4ceef33ef665ca1c934cabfe9cfbcfec657dc0aaaecd69ac7e4163c3d7b22556"
+    }
+    provision "/us/usc/t18a/courtRules/Crim/rule45/b" subsection {
+      num "b" "(b)"
+      heading "Extending Time."
+      provision "/us/usc/t18a/courtRules/Crim/rule45/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "In General. When an act must or may be done within a specified period, the court on its own may extend the time, or for good cause may do so on a party’s motion made:"
+        provision "/us/usc/t18a/courtRules/Crim/rule45/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "before the originally prescribed or previously extended time expires; or"
+          hash "d4efb066d0ab4aeffb8d37f1e21ef7634613e40f588de7d4312eccadb8dd3b8f"
+        }
+        provision "/us/usc/t18a/courtRules/Crim/rule45/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "after the time expires if the party failed to act because of excusable neglect."
+          hash "cbadc5014c1dfd397e86da03173a3e364f1f23b4719deb9680069ddb3bdeadee"
+        }
+        hash "15e8677d66e10d368b2240d5ef54a98fd53b2fed847c18425f861146f12682be"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule45/b/2" paragraph {
+        num "2" "(2)"
+        content "Exception. The court may not extend the time to take any action under Rule 35, except as stated in that rule."
+        hash "2d16a2cde302fa891916089fab165846f4552ae65544e20612abd9a403e119e2"
+      }
+      hash "c2c4ee61fa15498928bfd322a12d008e6bff00d175ab0413f6460f91dfaab3b9"
+    }
+    provision "/us/usc/t18a/courtRules/Crim/rule45/c" subsection {
+      num "c" "(c)"
+      heading "Additional Time After Certain Kinds of Service."
+      content "Whenever a party must or may act within a specified time after being served and service is made under Rule 49(a)(4)(C), (D), and (E), 3 days are added after the period would otherwise expire under subdivision (a)."
+      hash "3e66712c65260812ac8f5cf6270d530c10397cabdad82e4e4e5b0c21c2d9e2ec"
+    }
+    hash "558bc191173e8f6eb1b09d102e557c6c28483b1adf99000ab160a783891e81bf"
+  }
+  credit "(As amended Feb. 28, 1966, eff. July 1, 1966; Dec. 4, 1967, eff. July 1, 1968; Mar. 1, 1971, eff. July 1, 1971; Apr. 28, 1982, eff. Aug. 1, 1982; Apr. 29, 1985, eff. Aug. 1, 1985; Mar. 9, 1987, eff. Aug. 1, 1987; Apr. 29, 2002, eff. Dec. 1, 2002; Apr. 25, 2005, eff. Dec. 1, 2005; Apr. 30, 2007, eff. Dec. 1, 2007; Apr. 23, 2008, eff. Dec. 1, 2008; Mar. 26, 2009, eff. Dec. 1, 2009; Apr. 28, 2016, eff. Dec. 1, 2016; Apr. 26, 2018, eff. Dec. 1, 2018; Apr. 24, 2023, eff. Dec. 1, 2023.)"
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1944" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1944"
+    p "The rule is in substance the same as Rule 6 of the Federal Rules of Civil Procedure [28 U.S.C., Appendix]. It seems desirable that matters covered by this rule should be regulated in the same manner for civil and criminal cases, in order to preclude possibility of confusion."
+    p "Note to Subdivision (a). This rule supersedes the method of computing time prescribed by Rule 13 of the Criminal Appeals Rules, promulgated on May 7, 1934, 292 U.S. 661."
+    p "Note to Subdivision (c). This rule abolishes the expiration of a term of court as a time limitation for the taking of any step in a criminal proceeding, as is done for civil cases by Rule 6(c) of the Federal Rules of Civil Procedure [28 U.S.C., Appendix]. In view of the fact that the duration of terms of court varies among the several districts and the further fact that the length of time for the taking of any step limited by a term of court depends on the stage within the term when the time begins to run, specific time limitations have been substituted for the taking of any step which previously had to be taken within the term of court."
+    p "Note to Subdivision (d). Cf. Rule 47 (Motions) and Rule 49 (Service and filing of papers)."
+    hash "735fbae3a8053662ad6b094b2fa690b89de698c624ce44b2e72db05cb9e87b41"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1966-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1966 Amendment"
+    p "Subdivision (a).—This amendment conforms the subdivision with the amendments made effective on July 1, 1963, to the comparable provision in Civil Rule 6(a). The only major change is to treat Saturdays as legal holidays for the purpose of computing time."
+    p "Subdivision (b).—The amendment conforms the subdivision to the amendments made effective in 1948 to the comparable provision in Civil Rule 6(b). One of these conforming changes, substituting the words “extend the time” for the words “enlarge the period” clarifies the ambiguity which gave rise to the decision in United States v. Robinson, 361 U.S. 220 (1960). The amendment also, in connection with the amendments to Rules 29 and 37, makes it clear that the only circumstances under which extensions can be granted under Rules 29, 33, 34, 35, 37(a)(2) and 39(c) are those stated in them."
+    p "Subdivision (c).—Subdivision (c) of Rule 45 is rescinded as unnecessary in view of the 1963 amendment to 28 U.S.C. § 138 eliminating terms of court."
+    hash "bffa7b8dff8f1614a03b394b2919cabb1f0f01105b5f6a274be6f951a036270c"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1968-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1968 Amendment"
+    p "The amendment eliminates inappropriate references to Rules 37 and 39 which are to be abrogated."
+    hash "8bebe738657bce11b524662eee848020eb8c4520f16acaa3e38cde89cba11e6d"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1971-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1971 Amendment"
+    p "The amendment adds Columbus Day to the list of legal holidays to conform the subdivision to the Act of June 28, 1968, " ["82 Stat. 250" -> "/us/stat/82/250"] ", which constituted Columbus Day a legal holiday effective after January 1, 1971."
+    p "The Act, which amended Title 5, U.S.C., § 6103(a), changes the day on which certain holidays are to be observed. Washington’s Birthday, Memorial Day and Veterans Day are to be observed on the third Monday in February, the last Monday in May and the fourth Monday in October, respectively, rather than, as heretofore, on February 22, May 30, and November 11, respectively. Columbus Day is to be observed on the second Monday in October. New Year’s Day, Independence Day, Thanksgiving Day and Christmas continue to be observed on the traditional days."
+    hash "189f7da902971ff9c1b407db705df97e9962f69c8c0d78d94865fa96e14d7313"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1982-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1982 Amendment"
+    p "The amendment to subdivision (a) takes account of the fact that on rare occasion severe weather conditions or other circumstances beyond control will make it impossible to meet a filing deadline under Rule 45(a). Illustrative is an incident which occurred in Columbus, Ohio during the “great blizzard of 1978,” in which weather conditions deteriorated to the point where personnel in the clerk’s office found it virtually impossible to reach the courthouse, and where the GSA Building Manager found it necessary to close and secure the entire building. The amendment covers that situation and also similar situations in which weather or other conditions made the clerk’s office, though open, not readily accessible to the lawyer. Whether the clerk’s office was in fact “inaccessible” on a given date is to be determined by the district court. Some state time computation statutes contain language somewhat similar to that in the amendment; see, e.g., Md.Code Ann. art. 94, § 2."
+    hash "ba9db82935a859784932999892f00a36ac4971ff48e08add03ee44e49eda3ff1"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1985-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1985 Amendment"
+    p "The rule is amended to extend the exclusion of intermediate Saturdays, Sundays, and legal holidays to the computation of time periods less than 11 days. Under the current version of the Rule, parties bringing motions under rules with 10-day periods could have as few as 5 working days to prepare their motions. This change corresponds to the change being made in the comparable provision in Fed.R.Civ.P. 6(a)."
+    p "The Birthday of Martin Luther King, Jr., which becomes a legal holiday effective January 1986, has been added to the list of legal holidays enumerated in the Rule."
+    hash "877abcb84e65af7f540501e7229773f9d1ea3a31868cfd4aa2187ab92614fec0"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1987-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1987 Amendment"
+    p "The amendments are technical. No substantive change is intended."
+    hash "81ab3b812ae767b34f3b77953e9d6c7c26e41c25f77225480ef2f137e2dcaf3b"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2002-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2002 Amendment"
+    p "The language of Rule 45 has been amended as part of the general restyling of the Criminal Rules to make them more easily understood and to make style and terminology consistent throughout the rules. These changes are intended to be stylistic only."
+    p "The additional three days provided by Rule 45(c) is extended to the means of service authorized by the new paragraph (D) added to Rule 5(b) of the Federal Rules of Civil Procedure, including—with the consent of the person served—service by electronic means. The means of service authorized in civil actions apply to criminal cases under Rule 49(b)."
+    p "Rule 45(d), which governs the timing of written motions and affidavits, has been moved to Rule 47."
+    hash "1af90b8dd53d6ce7312cdd12fbec6cf5ed93d3228e5a87b5658ecc2f742f2ae9"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2005-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2005 Amendment"
+    p "Rule 45(b) has been amended to conform to amendments to Rules 29, 33, and 34, which have been amended to remove the requirement that the court must act within the seven-day period specified in each of those rules if it sets another time for filing a motion under those rules."
+    p "Currently, Rules 29(c)(1), 33(b)(2), and 34(b) require the defendant to move for relief under those rules within the seven-day periods specified in those rules or within some other time set by the court in an order issued during that same seven-day period. Courts have held that the seven-day rule is jurisdictional. Thus, for example, if a defendant files a request for an extension of time to file a motion for a judgment of acquittal or a motion for new trial within the seven-day period, the court must rule on that motion or request within the same seven-day period. If for some reason the court does not rule on the request for an extension of time within the seven days, the court loses jurisdiction to act on the underlying substantive motion. See, e.g., United States v. Smith, 331 U.S. 469, 473–474 (1947) (rejecting argument that trial court had power to grant new trial on its own motion after expiration of time in Rule 33); United States v. Marquez, 291 F.3d 23, 27–28 (D.C. Cir. 2002) (citing language of Rule 33, and holding that “district court forfeited the power to act when it failed to . . . fix a new time for filing a motion for a new trial within seven days of the verdict”)."
+    p "Rule 45(b)(2) currently specifies that a court may not extend the time for taking action under Rules 29, 33, or 34, except as provided in those rules."
+    p "Assuming that the current provisions in Rules 29, 33, and 34 were intended to promote finality, there is nothing to prevent the court from granting the defendant a significant extension of time, under those rules, as long as it does so within the seven-day period. Thus, the Committee believed that those rules should be amended to be consistent with all of the other timing requirements in the rules, which do not force the court to rule on a motion to extend the time for filing, within a particular period of time or lose jurisdiction to do so. The change to Rule 45(b)(2) is thus a conforming amendment."
+    p "The defendant is still required to file motions under Rules 29, 33, and 34 within the seven-day period specified in those rules. The defendant, however, may consistently with Rule 45, seek an extension of time to file the underlying motion as long as the defendant does so within the seven-day period. But the court itself is not required to act on that motion within any particular time. Further, under Rule 45(b)(1)(B), if for some reason the defendant fails to file the underlying motion within the specified time, the court may nonetheless consider that untimely motion if the court determines that the failure to file it on time was the result of excusable neglect."
+    p "Changes Made After Publication and Comment. The Committee made no substantive changes to Rule 45 following publication."
+    hash "bdd28b787ecb440d001d0bafc1082cb002d272c974c668eb4021ad5bfc122219"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2007-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2007 Amendment"
+    p "Subdivision (c). Rule 45(c) is amended to remove any doubt as to the method for extending the time to respond after service by mail, leaving with the clerk of court, electronic means, or other means consented to by the party served. This amendment parallels the change in Federal Rule of Civil Procedure 6(e). Three days are added after the prescribed period otherwise expires under Rule 45(a). Intermediate Saturdays, Sundays, and legal holidays are included in counting these added three days. If the third day is a Saturday, Sunday, or legal holiday, the last day to act is the next day that is not a Saturday, Sunday, or legal holiday. The effect of invoking the day that the rule would otherwise expire under Rule 45(a) can be illustrated by assuming that the thirtieth day of a thirty-day period is a Saturday. Under Rule 45(a) the period expires on the next day that is not a Sunday or legal holiday. If the following Monday is a legal holiday, under Rule 45(a) the period expires on Tuesday. Three days are then added—Wednesday, Thursday, and Friday as the third and final day to act unless that is a legal holiday. If the prescribed period ends on a Friday, the three added days are Saturday, Sunday, and Monday, which is the third and final day to act unless it is a legal holiday. If Monday is a legal holiday, the next day that is not a legal holiday is the third and final day to act."
+    p "Application of Rule 45(c) to a period that is less than eleven days can be illustrated by a paper that is served by mailing on a Friday. If ten days are allowed to respond, intermediate Saturdays, Sundays, and legal holidays are excluded in determining when the period expires under Rule 45(a). If there is no legal holiday, the period expires on the Friday two weeks after the paper was mailed. The three added Rule 45(c) days are Saturday, Sunday, and Monday, which is the third and final day to act unless it is a legal holiday. If Monday is a legal holiday, the next day that is not a legal holiday is the final day to act."
+    p "Changes Made to Proposed Amendment Released for Public Comment. No change was made in the rule as published for public comment."
+    hash "0fbf08462747b365d28d940b6438a8cedde94b00836ae826f33c6f9434ae91ed"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2008-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2008 Amendment"
+    p "This amendment revises the cross references to Civil Rule 5, which have been renumbered as part of a general restyling of the Federal Rules of Civil Procedure. No substantive change is intended."
+    hash "a493e881d330b684cd5ae994ef01bacc7c88803778aefad8f7348a6cd4cc4782"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2009-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2009 Amendment"
+    p "Subdivision (a). Subdivision (a) has been amended to simplify and clarify the provisions that describe how deadlines are computed. Subdivision (a) governs the computation of any time period found in a statute that does not specify a method of computing time, a Federal Rule of Criminal Procedure, a local rule, or a court order. In accordance with Rule 57(a)(1), a local rule may not direct that a deadline be computed in a manner inconsistent with subdivision (a). In making these time computation rules applicable to statutory time periods, subdivision (a) is consistent with Civil Rule 6(a). It is also consistent with the language of Rule 45 prior to restyling, when the rule applied to “computing any period of time.” Although the restyled Rule 45(a) referred only to time periods “specified in these rules, any local rule, or any court order,” some courts nonetheless applied the restyled Rule 45(a) when computing various statutory periods."
+    p "The time-computation provisions of subdivision (a) apply only when a time period must be computed. They do not apply when a fixed time to act is set. The amendments thus carry forward the approach taken in Violette v. P.A. Days, Inc., 427 F.3d 1015, 1016 (6th Cir. 2005) (holding that Civil Rule 6(a) “does not apply to situations where the court has established a specific calendar day as a deadline”), and reject the contrary holding of In re American Healthcare Management, Inc., 900 F.2d 827, 832 (5th Cir. 1990) (holding that Bankruptcy Rule 9006(a) governs treatment of a date-certain deadline set by court order). If, for example, the date for filing is “no later than November 1, 2007,” subdivision (a) does not govern. But if a filing is required to be made “within 10 days” or “within 72 hours,” subdivision (a) describes how that deadline is computed."
+    p "Subdivision (a) does not apply when computing a time period set by a statute if the statute specifies a method of computing time. See, e.g., 18 U.S.C. § 3142(d) (excluding Saturdays, Sundays, and holidays from 10 day period). In addition, because the time period in Rule 46(h) is derived from 18 U.S.C. §§ 3142(d) and 3144, the Committee concluded that Rule 45(a) should not be applied to Rule 46(h)."
+    p "Subdivision (a)(1). New subdivision (a)(1) addresses the computation of time periods that are stated in days. It also applies to time periods that are stated in weeks, months, or years. See, e.g., Rule 35(b)(1). Subdivision (a)(1)(B)’s directive to “count every day” is relevant only if the period is stated in days (not weeks, months or years)."
+    p "Under former Rule 45(a), a period of 11 days or more was computed differently than a period of less than 11 days. Intermediate Saturdays, Sundays, and legal holidays were included in computing the longer periods, but excluded in computing the shorter periods. Former Rule 45(a) thus made computing deadlines unnecessarily complicated and led to counterintuitive results. For example, a 10-day period and a 14-day period that started on the same day usually ended on the same day—and the 10-day period not infrequently ended later than the 14-day period. See Miltimore Sales, Inc. v. Int’1 Rectifier, Inc., 412 F.3d 685, 686 (6th Cir. 2005)."
+    p "Under new subdivision (a)(1), all deadlines stated in days (no matter the length) are computed in the same way. The day of the event that triggers the deadline is not counted. All other days—including intermediate Saturdays, Sundays, and legal holidays—are counted, with only one exception: if the period ends on a Saturday, Sunday, or legal holiday, then the deadline falls on the next day that is not a Saturday, Sunday, or legal holiday. An illustration is provided below in the discussion of subdivision (a)(5). Subdivision (a)(3) addresses filing deadlines that expire on a day when the clerk’s office is inaccessible."
+    p "Where subdivision (a) formerly referred to the “act, event, or default” that triggers the deadline, the new subdivision (a) refers simply to the “event” that triggers the deadline; this change in terminology is adopted for brevity and simplicity, and is not intended to change the meaning."
+    p "Periods previously expressed as less than 11 days will be shortened as a practical matter by the decision to count intermediate Saturdays, Sundays, and legal holidays in computing all periods. Many of those periods have been lengthened to compensate for the change. See, e.g., Rules 29(c)(1), 33(b)(2), 34, and 35(a)."
+    p "Most of the 10-day periods were adjusted to meet the change in computation method by setting 14 days as the new period. A 14-day period corresponds to the most frequent result of a 10-day period under the former computation method—two Saturdays and two Sundays were excluded, giving 14 days in all. A 14-day period has an additional advantage. The final day falls on the same day of the week as the event that triggered the period—the 14th day after a Monday, for example, is a Monday. This advantage of using weeklong periods led to adopting 7-day periods to replace some of the periods set at less than 10 days, and 21-day periods to replace 20-day periods. Thirty-day and longer periods, however, were generally retained without change."
+    p "Subdivision (a)(2). New subdivision (a)(2) addresses the computation of time periods that are stated in hours. No such deadline currently appears in the Federal Rules of Criminal Procedure. But some statutes contain deadlines stated in hours, as do some court orders issued in expedited proceedings."
+    p "Under subdivision (a)(2), a deadline stated in hours starts to run immediately on the occurrence of the event that triggers the deadline. The deadline generally ends when the time expires. If, however, the time period expires at a specific time (say, 2:17 p.m.) on a Saturday, Sunday, or legal holiday, then the deadline is extended to the same time (2:17 p.m.) on the next day that is not a Saturday, Sunday, or legal holiday. Periods stated in hours are not to be “rounded up” to the next whole hour. Subdivision (a)(3) addresses situations when the clerk’s office is inaccessible during the last hour before a filing deadline expires."
+    p "Subdivision (a)(2)(B) directs that every hour be counted. Thus, for example, a 72-hour period that commences at 10:23 a.m. on Friday, November 2, 2007, will run until 9:23 a.m. on Monday, November 5; the discrepancy in start and end times in this example results from the intervening shift from daylight saving time to standard time."
+    p "Subdivision (a)(3). When determining the last day of a filing period stated in days or a longer unit of time, a day on which the clerk’s office is not accessible because of the weather or another reason is treated like a Saturday, Sunday, or legal holiday. When determining the end of a filing period stated in hours, if the clerk’s office is inaccessible during the last hour of the filing period computed under subdivision (a)(2) then the period is extended to the same time on the next day that is not a weekend, holiday or day when the clerk’s office is inaccessible."
+    p "Subdivision (a)(3)’s extensions apply “[u]nless the court orders otherwise.” In some circumstances, the court might not wish a period of inaccessibility to trigger a full 24-hour extension; in those instances, the court can specify a briefer extension."
+    p "The text of the rule no longer refers to “weather or other conditions” as the reason for the inaccessibility of the clerk’s office. The reference to “weather” was deleted from the text to underscore that inaccessibility can occur for reasons unrelated to weather, such as an outage of the electronic filing system. Weather can still be a reason for inaccessibility of the clerk’s office. The rule does not attempt to define inaccessibility. Rather, the concept will continue to develop through caselaw, see, e.g., William G. Phelps, When Is Office of Clerk of Court Inaccessible Due to Weather or Other Conditions for Purpose of Computing Time Period for Filing Papers under Rule 6(a) of Federal Rules of Civil Procedure, 135 A.L.R. Fed. 259 (1996) (collecting cases). In addition, many local provisions address inaccessibility for purposes of electronic filing, see, e.g., D. Kan. Rule CR49.11 (“A Filing User whose filing is made untimely as the result of a technical failure may seek appropriate relief from the court.”)."
+    p "Subdivision (a)(4). New subdivision (a)(4) defines the end of the last day of a period for purposes of subdivision (a)(1). Subdivision (a)(4) does not apply in computing periods stated in hours under subdivision (a)(2), and does not apply if a different time is set by a statute, local rule, or order in the case. A local rule may, for example, address the problems that might arise if a single district has clerk’s offices in different time zones, or provide that papers filed in a drop box after the normal hours of the clerk’s office are filed as of the day that is date-stamped on the papers by a device in the drop box."
+    p "28 U.S.C. § 452 provides that “[a]ll courts of the United States shall be deemed always open for the purpose of filing proper papers, issuing and returning process, and making motions and orders.” A corresponding provision exists in Rule 56(a). Some courts have held that these provisions permit an after-hours filing by handing the papers to an appropriate official. See, e.g., Casalduc v. Diaz, 117 F.2d 915, 917 (1st Cir. 1941). Subdivision (a)(4) does not address the effect of the statute on the question of after-hours filing; instead, the rule is designed to deal with filings in the ordinary course without regard to Section 452."
+    p "Subdivision (a)(5). New subdivision (a)(5) defines the “next” day for purposes of subdivisions (a)(1)(C) and (a)(2)(C). The Federal Rules of Criminal Procedure contain both forward-looking time periods and backward-looking time periods. A forward-looking time period requires something to be done within a period of time after an event. See, e.g., Rule 35(a) (stating that a court may correct an arithmetic or technical error in a sentence “[w]ithin 14 days after sentencing”). A backward-looking time period requires something to be done within a period of time before an event. See, e.g., Rule 47(c) (stating that a party must serve a written motion “at least 7 days before the hearing date”). In determining what is the “next” day for purposes of subdivisions (a)(1)(C) and (a)(2)(C), one should continue counting in the same direction—that is, forward when computing a forward-looking period and backward when computing a backward-looking period. If, for example, a filing is due within 10 days after an event, and the tenth day falls on Saturday, September 1, 2007, then the filing is due on Tuesday, September 4, 2007 (Monday, September 3, is Labor Day). But if a filing is due 10 days before an event, and the tenth day falls on Saturday, September 1, then the filing is due on Friday, August 31. If the clerk’s office is inaccessible on August 31, then subdivision (a)(3) extends the filing deadline forward to the next accessible day that is not a Saturday, Sunday, or legal holiday—no earlier than Tuesday, September 4."
+    p "Subdivision (a)(6). New subdivision (a)(6) defines “legal holiday” for purposes of the Federal Rules of Criminal Procedure, including the time-computation provisions of subdivision (a). Subdivision (a)(6) continues to include within the definition of “legal holiday” days that are declared a holiday by the President or Congress."
+    p "For forward-counted periods—i.e., periods that are measured after an event—subdivision (a)(6)(C) includes certain state holidays within the definition of legal holidays. However, state legal holidays are not recognized in computing backward-counted periods. For both forward- and backward-counted periods, the rule thus protects those who may be unsure of the effect of state holidays. For forward-counted deadlines, treating state holidays the same as federal holidays extends the deadline. Thus, someone who thought that the federal courts might be closed on a state holiday would be safeguarded against an inadvertent late filing. In contrast, for backward-counted deadlines, not giving state holidays the treatment of federal holidays allows filing on the state holiday itself rather than the day before. Take, for example, Monday, April 21, 2008 (Patriot’s Day, a legal holiday in the relevant state). If a filing is due 14 days after an event, and the fourteenth day is April 21, then the filing is due on Tuesday, April 22 because Monday, April 21 counts as a legal holiday. But if a filing is due 14 days before an event, and the fourteenth day is April 21, the filing is due on Monday, April 21; the fact that April 21 is a state holiday does not make April 21 a legal holiday for purposes of computing this backward-counted deadline. But note that if the clerk’s office is inaccessible on Monday, April 21, then subdivision (a)(3) extends the April 21 filing deadline forward to the next accessible day that is not a Saturday, Sunday or legal holiday—no earlier than Tuesday, April 22."
+    p "Changes Made to Proposed Amendment Released for Public Comment. The Standing Committee changed Rule 45(a)(6) to exclude state holidays from the definition of “legal holiday” for purposes of computing backward-counted periods; conforming changes were made to the Committee Note to subdivision (a)(6)."
+    hash "fc5bd4d4396a5c8d0b6e56a9a3fdcd5afca3c29c349d32d84353db6130ccc129"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2016-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2016 Amendment"
+    p "Subdivision (c). Rule 45(c) and Rule 6(d) of the Federal Rules of Civil Procedure contain parallel provisions providing additional time for actions after certain modes of service, identifying those modes by reference to Civil Rule 5(b)(2). Rule 45(c)—like Civil Rule 6(d)—is amended to remove service by electronic means under Rule 5(b)(2)(E) from the forms of service that allow 3 added days to act after being served. The amendment also adds clarifying parentheticals identifying the forms of service for which 3 days will still be added."
+    p "Civil Rule 5 was amended in 2001 to allow service by electronic means with the consent of the person served, and a parallel amendment to Rule 45(c) was adopted in 2002. Although electronic transmission seemed virtually instantaneous even then, electronic service was included in the modes of service that allow 3 added days to act after being served. There were concerns that the transmission might be delayed for some time, and particular concerns that incompatible systems might make it difficult or impossible to open attachments. Those concerns have been substantially alleviated by advances in technology and widespread skill in using electronic transmission."
+    p "A parallel reason for allowing the 3 added days was that electronic service was authorized only with the consent of the person to be served. Concerns about the reliability of electronic transmission might have led to refusals of consent; the 3 added days were calculated to alleviate these concerns."
+    p "Diminution of the concerns that prompted the decision to allow the 3 added days for electronic transmission is not the only reason for discarding this indulgence. Many rules have been changed to ease the task of computing time by adopting 7-, 14-, 21-, and 28-day periods that allow “day-of-the-week” counting. Adding 3 days at the end complicated the counting, and increased the occasions for further complication by invoking the provisions that apply when the last day is a Saturday, Sunday, or legal holiday."
+    p "Eliminating Rule 5(b) subparagraph (2)(E) from the modes of service that allow 3 added days means that the 3 added days cannot be retained by consenting to service by electronic means. Consent to electronic service in registering for electronic case filing, for example, does not count as consent to service “by any other means of delivery” under subparagraph (F)."
+    p "Electronic service after business hours, or just before or during a weekend or holiday, may result in a practical reduction in the time available to respond. Extensions of time may be warranted to prevent prejudice."
+    hash "121f7a8f8d9713fd29eb319d42df30e94cef4fc27d0ef084e9d1ec1592465449"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/nolaw/committee-notes-on-rules-2018-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2018 Amendment"
+    p "Rule 49 previously required service and filing in a “manner provided” in the Civil Rules, and the time counting provisions in Criminal Rule 45(c) referred to certain means of service under Civil Rule 5. A contemporaneous amendment moves the instructions for filing and service in criminal cases from Civil Rule 5 into Criminal Rule 49. This amendment revises the cross references in Rule 45(c) to reflect this change."
+    hash "51ffe511a3e0a435d6b69f75b55ee6e7df482235cbcd169aa62ffa4df3f4764e"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule45/note/ungrouped/pl.117.17/committee-notes-on-rules-2023-amendment" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2023 Amendment"
+    p "The amendment adds “Juneteenth National Independence Day” to the list of legal holidays. See Juneteenth National Independence Day Act, " ["P.L. 117–17" -> "/us/pl/117/17"] " (2021) (amending 5 U.S.C. § 6103(a))."
+    hash "531da9eed429d05914a4793fce95e37dc2f6bccf01a6f16e1c81e0d406eccaee"
+  }
+  layers {
+    operative "558bc191173e8f6eb1b09d102e557c6c28483b1adf99000ab160a783891e81bf"
+    enacted "0520fe00fa360fec946ac36931814876140ddda33bc5a033468f40901085553b"
+    editorial "35e101ba06d65198ef954d2d25f0b78a610a3411269643778ee59d26863b3711"
+  }
+}

@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t3/s7" {
+  within "/us/usc/t3/ch1"
+  source "usc03.xml"
+  positive_law true
+  provision "/us/usc/t3/s7" section {
+    num "7" "§ 7."
+    heading "Meeting and vote of electors"
+    content "The electors of President and Vice President of each State shall meet and give their votes on the first Tuesday after the second Wednesday in December next following their appointment at such place in each State in accordance with the laws of the State enacted prior to election day."
+    hash "e9a529deae650c9646cf1aa5e2f5f33794e6a43ec80d7847259693057bdb8469"
+  }
+  credit "(" ["June 25, 1948, ch. 644" -> "/us/act/1948-06-25/ch644"] ", " ["62 Stat. 673" -> "/us/stat/62/673"] "; " ["Pub. L. 117–328, div. P, title I, § 106(a)" -> "/us/pl/117/328/dP/tI/s106/a"] ", Dec. 29, 2022, " ["136 Stat. 5236" -> "/us/stat/136/5236"] ".)"
+  note "/us/usc/t3/s7/note/editorialNotes/pl.117.328/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—" ["Pub. L. 117–328" -> "/us/pl/117/328"] " substituted “Tuesday” for “Monday” and “in accordance with the laws of the State enacted prior to election day” for “as the legislature of such State shall direct”."
+    hash "9e3895bf3b99480760433a89726e6ea026e7befc57c5d237eaf0c5ebebff8985"
+  }
+  note "/us/usc/t3/s7/note/editorialNotes/nolaw/constitutional-provisions" editorial {
+    group editorialNotes
+    topic "miscellaneous"
+    heading "Constitutional Provisions"
+    p "Day of voting by electors, see Const. Art. II, § 1, cl. 3."
+    p "Voting by electors, see Const. Amend. XII."
+    hash "f51d4aad41af8374b4f0e1d02cb0f0cddec23c056398b834038fef09ee6713ba"
+  }
+  layers {
+    operative "e9a529deae650c9646cf1aa5e2f5f33794e6a43ec80d7847259693057bdb8469"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "20718720e53072d6b16aed449b40da918256c439b2aa871dce70fe3bf7c10772"
+  }
+}

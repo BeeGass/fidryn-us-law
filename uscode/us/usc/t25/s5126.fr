@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t25/s5126" {
+  within "/us/usc/t25/ch45"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s5126" section {
+    num "5126" "§ 5126."
+    heading "Mandatory application of sections 5102 and 5124"
+    chapeau "Notwithstanding " ["section 5125 of this title" -> "/us/usc/t25/s5125"] ", sections 5102 and 5124 of this title shall apply to—"
+    provision "/us/usc/t25/s5126/1" paragraph {
+      num "1" "(1)"
+      content "all Indian tribes,"
+      hash "6380c453691f732c253dfbad802564b298766eb26bbc7e7ce6821b67be864648"
+    }
+    provision "/us/usc/t25/s5126/2" paragraph {
+      num "2" "(2)"
+      content "all lands held in trust by the United States for Indians, and"
+      hash "93adf95c2855e6cae9e8a8c450b23ce30d53e8b66cb4049aeb60f8b5fc07636c"
+    }
+    provision "/us/usc/t25/s5126/3" paragraph {
+      num "3" "(3)"
+      content "all lands owned by Indians that are subject to a restriction imposed by the United States on alienation of the rights of the Indians in the lands."
+      hash "2d619116b557e5bf02cc31ec37f42e8ad8b249675cea62e33f51d9008db04dcf"
+    }
+    hash "7a470491e9d15123570e9473c8fbdfae71c5de7c542e91ce14d3a40612585a3d"
+  }
+  credit "(" ["Pub. L. 101–301, § 3(a)" -> "/us/pl/101/301/s3/a"] ", May 24, 1990, " ["104 Stat. 207" -> "/us/stat/104/207"] ".)"
+  note "/us/usc/t25/s5126/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 478–1 of this title" -> "/us/usc/t25/s478–1"] " prior to editorial reclassification and renumbering as this section."
+    hash "fd5b6a2d4d778d0e69c09631b4b41744d21871d6c2cdeffd02299c5506df1d12"
+  }
+  layers {
+    operative "7a470491e9d15123570e9473c8fbdfae71c5de7c542e91ce14d3a40612585a3d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ec77a690dde2f8554ecdb138061d9e7e5a53cfb4bf889051336e0eed8ec815bc"
+  }
+}

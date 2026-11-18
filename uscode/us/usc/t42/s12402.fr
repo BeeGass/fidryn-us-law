@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t42/s12402" {
+  within "/us/usc/t42/ch128"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s12402" section {
+    num "12402" "§ 12402."
+    heading "Report to Congress"
+    provision "/us/usc/t42/s12402/a" subsection {
+      num "a" "(a)"
+      content "Not later than January 1, 1999, the Secretary shall transmit to Congress a detailed report on the status and progress of the programs authorized under this chapter."
+      hash "936b6dcb00c9a6d3884c3905c0ee9d5925e1e42440fc690033a6187bdabcec8d"
+    }
+    provision "/us/usc/t42/s12402/b" subsection {
+      num "b" "(b)"
+      chapeau "A report under subsection (a) shall include, in addition to any views and recommendations of the Secretary—"
+      provision "/us/usc/t42/s12402/b/1" paragraph {
+        num "1" "(1)"
+        content "an analysis of the effectiveness of the programs authorized under this chapter, to be prepared and submitted to the Secretary by the Hydrogen Technical Advisory Panel established under " ["section 12407 of this title" -> "/us/usc/t42/s12407"] "; and"
+        hash "7da6732cfe4ee65396e51a9b763633e4c23449bd7a1118ea9938e3601a0769ac"
+      }
+      provision "/us/usc/t42/s12402/b/2" paragraph {
+        num "2" "(2)"
+        content "recommendations of the Hydrogen Technical Advisory Panel for any improvements in the program that are needed, including recommendations for additional legislation."
+        hash "abf6efcf89d51034539780e350c311d589e88dac5a0419155a0dbce43a61b9e8"
+      }
+      hash "9fe505705a5c680fa76fe17689bb2de7b2bed01e9a463effeb3fda051fc061b2"
+    }
+    hash "ed14eb5a8cfb7c5d7b27fbdb5fd37f4c7f7a1de12e8da395be1523e3a6704a00"
+  }
+  credit "(" ["Pub. L. 101–566, § 103" -> "/us/pl/101/566/s103"] ", Nov. 15, 1990, " ["104 Stat. 2797" -> "/us/stat/104/2797"] "; " ["Pub. L. 104–271, title I, § 102(a)" -> "/us/pl/104/271/tI/s102/a"] ", Oct. 9, 1996, " ["110 Stat. 3304" -> "/us/stat/110/3304"] ".)"
+  note "/us/usc/t42/s12402/note/editorialNotes/pl.104.271/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—" ["Pub. L. 104–271" -> "/us/pl/104/271"] " amended section generally, substituting provisions requiring report to Congress on chapter programs by Jan. 1, 1999, for provisions regarding preparation and contents of comprehensive 5-year program management plan for research and development activities and comprehensive large-scale hydrogen demonstration plan with respect to section 12404 demonstrations."
+    hash "278b1037f0d21aed09022ec96d7b4c7447cf9b53a97844f745ac80a9546d122d"
+  }
+  layers {
+    operative "ed14eb5a8cfb7c5d7b27fbdb5fd37f4c7f7a1de12e8da395be1523e3a6704a00"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3e1841cf2dc783cf7576390923417cbff97f36eefe6e178800fe9e5cd72729b0"
+  }
+}

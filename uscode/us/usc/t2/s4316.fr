@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t2/s4316" {
+  within "/us/usc/t2/ch43/schII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s4316" section {
+    num "4316" "§ 4316."
+    heading "Allowances for compensation of interns in House committee offices"
+    provision "/us/usc/t2/s4316/a" subsection {
+      num "a" "(a)"
+      heading "Establishment of allowances"
+      chapeau "There are established for the House of Representatives the following allowances:"
+      provision "/us/usc/t2/s4316/a/1" paragraph {
+        num "1" "(1)"
+        content "An allowance which shall be available for the compensation of interns who serve in offices of a standing, special, or select committee of the House (other than the Committee on Appropriations)."
+        hash "481ba8502ef01f13790383f863fd50fdf97fb29d27ef32bed8c8fb2908585414"
+      }
+      provision "/us/usc/t2/s4316/a/2" paragraph {
+        num "2" "(2)"
+        content "An allowance which shall be available for the compensation of interns who serve in offices of the Committee on Appropriations."
+        hash "32fb6e4b4091cbc4041de9f32eb9072f65f5f49c10c7465a6c214e3292377345"
+      }
+      hash "7bdfa71305dcfb5c50add0908a72c6e02b09fcd31b78853eaab19c614e7d8458"
+    }
+    provision "/us/usc/t2/s4316/b" subsection {
+      num "b" "(b)"
+      heading "Benefit exclusion"
+      content ["Section 5321(b) of this title" -> "/us/usc/t2/s5321/b"] " shall apply with respect to an intern who is compensated under an allowance under this section in the same manner as such section applies with respect to an intern who is compensated under the Members’ Representational Allowance."
+      hash "553c706f332f6c318ef2ba46af0fca5f28d26e38326b2776b21994b0e463290a"
+    }
+    provision "/us/usc/t2/s4316/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      content "In this section, the term “intern”, with respect to a committee of the House, has the meaning given such term with respect to a Member of the House of Representatives in " ["section 5321(c)(2) of this title" -> "/us/usc/t2/s5321/c/2"] "."
+      hash "83a4dec0d3a5da7c498b91252651d36baf72838783dc4eb50e6cda6293ba0737"
+    }
+    provision "/us/usc/t2/s4316/d" subsection {
+      num "d" "(d)"
+      heading "Omitted"
+      hash "197436ff840bc1e84d14634f5ffb4531276e4e283fb2b9a59c44189ae0872c95"
+    }
+    provision "/us/usc/t2/s4316/e" subsection {
+      num "e" "(e)"
+      heading "Authorization of appropriations"
+      content "There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2022 and each succeeding fiscal year."
+      hash "74334f045d475ad80d6f659378fcb1211708a604c47ad80b0ed8fb68850709e2"
+    }
+    hash "49200814c0933ea2bccc103a2d9691705c878827de97c741afd1de16ad5b7d39"
+  }
+  credit "(" ["Pub. L. 117–103, div. I, title I, § 113" -> "/us/pl/117/103/dI/tI/s113"] ", Mar. 15, 2022, " ["136 Stat. 510" -> "/us/stat/136/510"] ".)"
+  note "/us/usc/t2/s4316/note/editorialNotes/pl.117.103/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of " ["section 113 of div. I of Pub. L. 117–103" -> "/us/pl/117/103/dI/s113"] ". Subsec. (d) of " ["section 113 of div. I of Pub. L. 117–103" -> "/us/pl/117/103/dI/s113"] " amended " ["section 5507 of this title" -> "/us/usc/t2/s5507"] "."
+    hash "dc0a7305dac18397ee6554cc2b52e5e3ec37a7dbc163e943ea6f6787e551aeb8"
+  }
+  definition "/us/usc/t2/s4316/c" {
+    term "intern"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t2/s4316"
+    basis restated
+    borrowed_from "/us/usc/t2/s5321/c/2"
+  }
+  layers {
+    operative "49200814c0933ea2bccc103a2d9691705c878827de97c741afd1de16ad5b7d39"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7a990e04a0e921750846ad752260286b70763489021cb5282a7cd02a64126c2d"
+  }
+}

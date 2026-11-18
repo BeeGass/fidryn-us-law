@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t21/s149" {
+  within "/us/usc/t21/ch4/schIV"
+  source "usc21.xml"
+  positive_law false
+  provision "/us/usc/t21/s149" section {
+    num "149" "§ 149."
+    heading "Definitions"
+    chapeau "When used in this subchapter—"
+    provision "/us/usc/t21/s149/a" subsection {
+      num "a" "(a)"
+      content "The term “person” means an individual, partnership, association, or corporation."
+      hash "5733c8b2db706281a5ca58fef6b35e0e9d57ef55b84664c95ab7973553cd27ee"
+    }
+    provision "/us/usc/t21/s149/b" subsection {
+      num "b" "(b)"
+      content "The term “United States” means the fifty States and the District of Columbia."
+      hash "59f79157044f0473af4da5edcc78adef0fe4dc984eaeba5a8f181cc306483cd3"
+    }
+    hash "4a5fadfe5a2dd07fc4763e484878667e4f6ab7d2a04ca0635587d8fd70f132b2"
+  }
+  credit "(" ["Feb. 15, 1927, ch. 155, § 9" -> "/us/act/1927-02-15/ch155/s9"] ", " ["44 Stat. 1103" -> "/us/stat/44/1103"] "; " ["Pub. L. 86–70, § 19" -> "/us/pl/86/70/s19"] ", June 25, 1959, " ["73 Stat. 145" -> "/us/stat/73/145"] "; " ["Pub. L. 86–624, § 15" -> "/us/pl/86/624/s15"] ", July 12, 1960, " ["74 Stat. 415" -> "/us/stat/74/415"] ".)"
+  note "/us/usc/t21/s149/note/editorialNotes/pl.86.624/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1960—Subsec. (b). " ["Pub. L. 86–624" -> "/us/pl/86/624"] " substituted “means the fifty States and the District of Columbia” for “means continental United States, including Alaska”."
+    p "1959—Subsec. (b). " ["Pub. L. 86–70" -> "/us/pl/86/70"] " inserted “, including Alaska” after “continental United States”."
+    hash "05dca4c8a52d378634a44daca5a08dd92603a1f93b88303433ca442b52a14704"
+  }
+  definition "/us/usc/t21/s149/a" {
+    term "person"
+    kind means
+    words "When used in this subchapter"
+    region "/us/usc/t21/ch4/schIV"
+    basis restated
+  }
+  definition "/us/usc/t21/s149/b" {
+    term "United States"
+    kind means
+    words "When used in this subchapter"
+    region "/us/usc/t21/ch4/schIV"
+    basis restated
+  }
+  layers {
+    operative "4a5fadfe5a2dd07fc4763e484878667e4f6ab7d2a04ca0635587d8fd70f132b2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d46174c072e01c834d4419fd9c7eed207b994e873278e095f173500ecd284f42"
+  }
+}

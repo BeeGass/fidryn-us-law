@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t9/s13" {
+  within "/us/usc/t9/ch1"
+  source "usc09.xml"
+  positive_law true
+  provision "/us/usc/t9/s13" section {
+    num "13" "§ 13."
+    heading "Papers filed with order on motions; judgment; docketing; force and effect; enforcement"
+    chapeau "The party moving for an order confirming, modifying, or correcting an award shall, at the time such order is filed with the clerk for the entry of judgment thereon, also file the following papers with the clerk:"
+    provision "/us/usc/t9/s13/a" subsection {
+      num "a" "(a)"
+      content "The agreement; the selection or appointment, if any, of an additional arbitrator or umpire; and each written extension of the time, if any, within which to make the award."
+      hash "a50f91f5db6c1a59b7b964d4bf631541f9a1087eb0d63f429b7c14f47a3eb972"
+    }
+    provision "/us/usc/t9/s13/b" subsection {
+      num "b" "(b)"
+      content "The award."
+      hash "9df0fa170286bec61fb9338429f2b5db00962d513f81a681e46868750653c742"
+    }
+    provision "/us/usc/t9/s13/c" subsection {
+      num "c" "(c)"
+      content {
+        p "Each notice, affidavit, or other paper used upon an application to confirm, modify, or correct the award, and a copy of each order of the court upon such an application."
+        p "The judgment shall be docketed as if it was rendered in an action."
+        p "The judgment so entered shall have the same force and effect, in all respects, as, and be subject to all the provisions of law relating to, a judgment in an action; and it may be enforced as if it had been rendered in an action in the court in which it is entered."
+      }
+      hash "0ef5b30e5d427ae314c5916637e306b9121cca6886a7e5a382b825db1be0a8ed"
+    }
+    hash "741c0624849b6a53157dfed4b0d6eda5159165bb256b1acd1a61e25c0b9215f4"
+  }
+  credit "(" ["July 30, 1947, ch. 392" -> "/us/act/1947-07-30/ch392"] ", " ["61 Stat. 673" -> "/us/stat/61/673"] ".)"
+  note "/us/usc/t9/s13/note/ungrouped/act.1925-02-12.ch213/derivation" enacted {
+    group ungrouped
+    topic "derivation"
+    heading "Derivation"
+    p ["Act Feb. 12, 1925, ch. 213, § 13" -> "/us/act/1925-02-12/ch213/s13"] ", " ["43 Stat. 886" -> "/us/stat/43/886"] "."
+    hash "a8f6b22ab0cf2c22737d5ef43c5b53d56a3fb801b33d907cf240b3918ad33d31"
+  }
+  layers {
+    operative "741c0624849b6a53157dfed4b0d6eda5159165bb256b1acd1a61e25c0b9215f4"
+    enacted "6fda76eaf4d2bd2a4ba55550641d2ebb1128752e36e484dd11ba7b1b00a99d25"
+    editorial "f255543ab4619dd6cd4b549bf85613bc0702309ca46f5a42944e4cfca1f0754d"
+  }
+}

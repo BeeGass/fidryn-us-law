@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t5/s6385" {
+  within "/us/usc/t5/ptIII/sptE/ch63/schV"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s6385" section {
+    num "6385" "§ 6385."
+    heading "Prohibition of coercion"
+    provision "/us/usc/t5/s6385/a" subsection {
+      num "a" "(a)"
+      content "An employee shall not directly or indirectly intimidate, threaten, or coerce, or attempt to intimidate, threaten, or coerce, any other employee for the purpose of interfering with the exercise of any rights which such other employee may have under this subchapter."
+      hash "e41a601dc1965fedc79529c3bd98a43d2f66951358e4e183279ead886655ade4"
+    }
+    provision "/us/usc/t5/s6385/b" subsection {
+      num "b" "(b)"
+      chapeau "For the purpose of this section—"
+      provision "/us/usc/t5/s6385/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “intimidate, threaten, or coerce” includes promising to confer or conferring any benefit (such as appointment, promotion, or compensation), or taking or threatening to take any reprisal (such as deprivation of appointment, promotion, or compensation); and"
+        hash "eae21852bea30b0c291fba831b669c28079dd8a017a83378595f2cdb7a3b614c"
+      }
+      provision "/us/usc/t5/s6385/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “employee” means any “employee”, as defined by section 2105."
+        hash "057c3ab3f013247a822caee4f5073157e2ce5261009e5bf2ba432840c3d8f73f"
+      }
+      hash "93e421331908ce33375c98b63146826824f032d9374039c2f3f739b6b3666602"
+    }
+    hash "96f2044ad713078394141a07df811cf0d98a2d65ff7df7d4cb1b6467654db32c"
+  }
+  credit "(Added " ["Pub. L. 103–3, title II, § 201(a)(1)" -> "/us/pl/103/3/tII/s201/a/1"] ", Feb. 5, 1993, " ["107 Stat. 22" -> "/us/stat/107/22"] ".)"
+  note "/us/usc/t5/s6385/note/statutoryNotes/pl.103.3/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 6 months after Feb. 5, 1993, see " ["section 405(b)(1) of Pub. L. 103–3" -> "/us/pl/103/3/s405/b/1"] ", set out as a note under " ["section 2601 of Title 29" -> "/us/usc/t29/s2601"] ", Labor."
+    hash "64685de94ff7a8054d928fb00d049be0ff63ce0f79bde37132650cabba144c09"
+  }
+  definition "/us/usc/t5/s6385/b/1" {
+    term "intimidate, threaten, or coerce"
+    kind includes
+    words "For the purpose of this section"
+    region "/us/usc/t5/s6385"
+    basis enacted
+  }
+  definition "/us/usc/t5/s6385/b/2" {
+    term "employee"
+    kind means
+    words "For the purpose of this section"
+    region "/us/usc/t5/s6385"
+    basis enacted
+  }
+  layers {
+    operative "96f2044ad713078394141a07df811cf0d98a2d65ff7df7d4cb1b6467654db32c"
+    enacted "7b972ccfe4dbf66645df7afa6ae001e60629740433000f1d72dffa7e47aabfa6"
+    editorial "2e7d3f1e3f5e6d6d935fc7d9c2c65a8c54723fa04cf613ee7078016cf63a8a87"
+  }
+}

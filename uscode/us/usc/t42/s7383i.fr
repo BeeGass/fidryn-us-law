@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t42/s7383i" {
+  within "/us/usc/t42/ch84/schXV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7383i" section {
+    num "7383i" "§ 7383i."
+    heading "Definitions of national laboratory and nuclear weapons production facility"
+    chapeau "For purposes of this subchapter:"
+    provision "/us/usc/t42/s7383i/1" paragraph {
+      num "1" "(1)"
+      chapeau "The term “national laboratory” means any of the following:"
+      provision "/us/usc/t42/s7383i/1/A" subparagraph {
+        num "A" "(A)"
+        content "The Lawrence Livermore National Laboratory, Livermore, California."
+        hash "3d4a0963b52fbe5877a9e129fd6119ec27797cfab29dee744f8db099bd171c14"
+      }
+      provision "/us/usc/t42/s7383i/1/B" subparagraph {
+        num "B" "(B)"
+        content "The Los Alamos National Laboratory, Los Alamos, New Mexico."
+        hash "cffb8ce86a1a22c53472d1fb6e2034c1221cdf71367f66c4b9e7be62c0a567ac"
+      }
+      provision "/us/usc/t42/s7383i/1/C" subparagraph {
+        num "C" "(C)"
+        content "The Sandia National Laboratories, Albuquerque, New Mexico and Livermore, California."
+        hash "a24fc2ce717d56d18fc1912fe27504a3b2ad887ba355cbf555e00d2d32e23b21"
+      }
+      hash "d2057e2b7a11247688cdeb91c84edd5dca91c0833972ef043f356eccbe2d9979"
+    }
+    provision "/us/usc/t42/s7383i/2" paragraph {
+      num "2" "(2)"
+      chapeau "The term “nuclear weapons production facility” means any of the following:"
+      provision "/us/usc/t42/s7383i/2/A" subparagraph {
+        num "A" "(A)"
+        content "The Kansas City Plant, Kansas City, Missouri."
+        hash "6124b403363e277df18e19ef462bec5f61a33210695be2dd58ae4b29ad92fa4e"
+      }
+      provision "/us/usc/t42/s7383i/2/B" subparagraph {
+        num "B" "(B)"
+        content "The Pantex Plant, Amarillo, Texas."
+        hash "4ea51781cf39c756e6c77623f98e28e7441ff8b03b7d61f2632ce91619ebe3ee"
+      }
+      provision "/us/usc/t42/s7383i/2/C" subparagraph {
+        num "C" "(C)"
+        content "The Y–12 Plant, Oak Ridge, Tennessee."
+        hash "2cffef4745acf9d10125499a8ff05a2ba70e7eeb51a8a80c72e6482eab20e209"
+      }
+      provision "/us/usc/t42/s7383i/2/D" subparagraph {
+        num "D" "(D)"
+        content "The tritium operations at the Savannah River Site, Aiken, South Carolina."
+        hash "7848a2586a6f8805321b7a7cd5ec502bddbcc2e4e7f695e28c68c8ddde308b10"
+      }
+      provision "/us/usc/t42/s7383i/2/E" subparagraph {
+        num "E" "(E)"
+        content "The Nevada Test Site, Nevada."
+        hash "49b0ac507c294d4b376a00319e66b782cbbd2261040caccca800c293dc323444"
+      }
+      hash "075443b2ffbda4ffe73d74f7b18c54ed05b1c9be4b8c2a186b2651ff1cf8b8ff"
+    }
+    hash "3fb1384626e858070f86abbc4dfed81a96d0b16d5f112f351927b2d07c2b444a"
+  }
+  credit "(" ["Pub. L. 106–65, div. C, title XXXI, § 3155" -> "/us/pl/106/65/dC/tXXXI/s3155"] ", Oct. 5, 1999, " ["113 Stat. 942" -> "/us/stat/113/942"] ".)"
+  note "/us/usc/t42/s7383i/note/editorialNotes/pl.106.65/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle D of title XXXI of div. C of " ["Pub. L. 106–65" -> "/us/pl/106/65"] ", Oct. 5, 1999, " ["113 Stat. 931" -> "/us/stat/113/931"] ", which is classified principally to this subchapter. For complete classification of subtitle D to the Code, see Short Title note set out under " ["section 7383 of this title" -> "/us/usc/t42/s7383"] " and Tables."
+    hash "1fbb5fbeb14d524d56a8153b13fe5bb77a35eb1e0948b6b60b70fbe706c08f78"
+  }
+  definition "/us/usc/t42/s7383i/1" {
+    term "national laboratory"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch84/schXV"
+    basis restated
+    see_note "/us/usc/t42/s7383i/note/editorialNotes/pl.106.65/references-in-text"
+  }
+  definition "/us/usc/t42/s7383i/2" {
+    term "nuclear weapons production facility"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch84/schXV"
+    basis restated
+    see_note "/us/usc/t42/s7383i/note/editorialNotes/pl.106.65/references-in-text"
+  }
+  layers {
+    operative "3fb1384626e858070f86abbc4dfed81a96d0b16d5f112f351927b2d07c2b444a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4726ea1c712e4f787565506cbe27849d84e5ff51fe7497669e8c10ac6f83cc2c"
+  }
+}

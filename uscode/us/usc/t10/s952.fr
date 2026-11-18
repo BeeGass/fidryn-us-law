@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t10/s952" {
+  within "/us/usc/t10/stA/ptII/ch48"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s952" section {
+    num "952" "§ 952."
+    heading "Parole"
+    provision "/us/usc/t10/s952/a" subsection {
+      num "a" "(a)"
+      content "The Secretary concerned may provide a system of parole for offenders who are confined in military correctional facilities and who were at the time of commission of their offenses subject to the authority of that Secretary."
+      hash "db60e50b16ff552eb31f9d1fda8c32ff72d4dd20790d164bda43baada192d822"
+    }
+    provision "/us/usc/t10/s952/b" subsection {
+      num "b" "(b)"
+      content "In a case in which parole for an offender serving a sentence of confinement for life is denied, only the President or the Secretary concerned may grant the offender parole on appeal of that denial. The authority to grant parole on appeal in such a case may not be delegated."
+      hash "09c93c0aef1a02535d7f405404d4fc91c673849f34639856fcbf243d860d1095"
+    }
+    hash "9c619ea5c44443841af1b45cda491a3d270480c9741522eb94a6b89b7f4a9d42"
+  }
+  credit "(Added " ["Pub. L. 90–377, § 1" -> "/us/pl/90/377/s1"] ", July 5, 1968, " ["82 Stat. 287" -> "/us/stat/82/287"] "; amended " ["Pub. L. 105–85, div. A, title V, § 582(a)" -> "/us/pl/105/85/dA/tV/s582/a"] ", Nov. 18, 1997, " ["111 Stat. 1760" -> "/us/stat/111/1760"] ".)"
+  note "/us/usc/t10/s952/note/editorialNotes/pl.105.85/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1997—" ["Pub. L. 105–85" -> "/us/pl/105/85"] " designated existing provisions as subsec. (a) and added subsec. (b)."
+    hash "04f41663ef8cb2128380ca38a18f4bebea0ece0e170c995ada9fc63731fad35d"
+  }
+  note "/us/usc/t10/s952/note/statutoryNotes/pl.105.85/effective-date-of-1997-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1997 Amendment"
+    p ["Pub. L. 105–85, div. A, title V, § 582(b)" -> "/us/pl/105/85/dA/tV/s582/b"] ", Nov. 18, 1997, " ["111 Stat. 1760" -> "/us/stat/111/1760"] ", provided that:"
+    quoted "/us/pl/105/85/dA/tV/s582/b" {
+      p "“Subsection (b) of " ["section 952 of title 10" -> "/us/usc/t10/s952"] ", United States Code (as added by subsection (a)), shall apply only with respect to any decision to deny parole made after the date of the enactment of this Act [Nov. 18, 1997].”"
+    }
+    hash "3384d298ae41fa36e827b02112169355d1e0ea814657f95be7a9c22917f6e08e"
+  }
+  layers {
+    operative "9c619ea5c44443841af1b45cda491a3d270480c9741522eb94a6b89b7f4a9d42"
+    enacted "490eae822230fe3b44781adc116e8b90c4346d973bc11b9aa5523a55aa874638"
+    editorial "89eb50f71882a1e3876480b3695e676540d5a5457e45c9ef00829f5baec2bff4"
+  }
+}

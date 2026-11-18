@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t12/s3765" {
+  within "/us/usc/t12/ch38A"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3765" section {
+    num "3765" "§ 3765."
+    heading "Effect of sale"
+    chapeau "A sale, made and conducted as prescribed in this chapter to a bona fide purchaser, shall bar all claims upon, or with respect to, the property sold, for each of the following persons:"
+    provision "/us/usc/t12/s3765/1" paragraph {
+      num "1" "(1)"
+      heading "Notice recipients"
+      content "Any person to whom the notice of default and foreclosure sale was mailed as provided in this chapter, and the heir, devisee, executor, administrator, successor, or assignee claiming under any such person."
+      hash "dbd8911af7bafd0d6c9bda49cf6cd25aeb797dabd8cc5d71873619c136ac8431"
+    }
+    provision "/us/usc/t12/s3765/2" paragraph {
+      num "2" "(2)"
+      heading "Subordinate claimants with knowledge"
+      content "Any person claiming any interest in the property subordinate to that of the mortgage, if such person had actual knowledge of the foreclosure sale."
+      hash "ae84f201c527513dcf9552eefa91b4890545441fbaf92589482a96a582ae7d8a"
+    }
+    provision "/us/usc/t12/s3765/3" paragraph {
+      num "3" "(3)"
+      heading "Nonrecorded claimants"
+      content "Any person claiming any interest in the property, whose assignment, mortgage, or other conveyance was not duly recorded or filed in the proper place for recording or filing, or whose judgment or decree was not duly docketed or filed in the proper place for docketing or filing, before the date on which the notice of the foreclosure sale was first served by publication, as required by " ["section 3758(3) of this title" -> "/us/usc/t12/s3758/3"] ", and the executor, administrator, or assignee of such a person."
+      hash "516919f381879d1e99bf334a1c6083d50a815621d2f06061f9b917bf73c532ce"
+    }
+    provision "/us/usc/t12/s3765/4" paragraph {
+      num "4" "(4)"
+      heading "Other persons"
+      content "Any person claiming an interest in the property under a statutory lien or encumbrance created subsequent to the recording or filing of the mortgage being foreclosed, and attaching to the title or interest of any person designated in any of the foregoing paragraphs."
+      hash "c8240e03d8b9d5794297da8a08bc2c02df0bc39198678a86386821116b3a893c"
+    }
+    hash "dbd22659ae964f2f0b3752f94452190bdddd6190462f6baa3e9d1e18c4dd46d7"
+  }
+  credit "(" ["Pub. L. 103–327, title II" -> "/us/pl/103/327/tII"] ", Sept. 28, 1994, " ["108 Stat. 2316" -> "/us/stat/108/2316"] ".)"
+  note "/us/usc/t12/s3765/note/editorialNotes/pl.103.327/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is based on section 816 of title VIII of S. 2281, One Hundred Third Congress, as reported July 13, 1994, which was enacted into law by " ["Pub. L. 103–327" -> "/us/pl/103/327"] "."
+    hash "950d995d53097480c5f4da765db191401485e74a0be7369adb003efd19f3fc34"
+  }
+  layers {
+    operative "dbd22659ae964f2f0b3752f94452190bdddd6190462f6baa3e9d1e18c4dd46d7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4e3df98798c136940c70f58c612e57ce20f20cd349d8fb445bd9fd6d9e3934db"
+  }
+}

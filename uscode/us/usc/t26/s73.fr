@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t26/s73" {
+  within "/us/usc/t26/stA/ch1/schB/ptII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s73" section {
+    num "73" "§ 73."
+    heading "Services of child"
+    provision "/us/usc/t26/s73/a" subsection {
+      num "a" "(a)"
+      heading "Treatment of amounts received"
+      content "Amounts received in respect of the services of a child shall be included in his gross income and not in the gross income of the parent, even though such amounts are not received by the child."
+      hash "1ed647716d14901962b2933763e32416ade43e3583625fd405d5fd4073a3d1c0"
+    }
+    provision "/us/usc/t26/s73/b" subsection {
+      num "b" "(b)"
+      heading "Treatment of expenditures"
+      content "All expenditures by the parent or the child attributable to amounts which are includible in the gross income of the child (and not of the parent) solely by reason of subsection (a) shall be treated as paid or incurred by the child."
+      hash "d54072b48b4b698d688aadb3ae841c5a4dec1132813cd890329c4878966709b7"
+    }
+    provision "/us/usc/t26/s73/c" subsection {
+      num "c" "(c)"
+      heading "Parent defined"
+      content "For purposes of this section, the term “parent” includes an individual who is entitled to the services of a child by reason of having parental rights and duties in respect of the child."
+      hash "0ab11a1936671021dccea7b9131d3ce26b0da808bc585b68bacbafd82b97c2f2"
+    }
+    provision "/us/usc/t26/s73/d" subsection {
+      num "d" "(d)"
+      heading "Cross reference"
+      content "For assessment of tax against parent in certain cases, see section 6201(c)."
+      hash "8f4b051719cb88c55faf58c4b83408071e81c2eba275d48651114507839b9b10"
+    }
+    hash "e47e55314e38bde889564967afad080b19c31b87b889817c17331158518ab8e1"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 24" -> "/us/stat/68A/24"] ".)"
+  definition "/us/usc/t26/s73/c" {
+    term "parent"
+    kind includes
+    words "For purposes of this section"
+    region "/us/usc/t26/s73"
+    basis restated
+  }
+  layers {
+    operative "e47e55314e38bde889564967afad080b19c31b87b889817c17331158518ab8e1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b8823a15d3711e7b9cb68c1a72832e58447170d16c587d1b78bfeda2c2d90eae"
+  }
+}

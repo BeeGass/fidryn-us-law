@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s475" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s475" section {
+    num "475" "§ 475."
+    heading "Transferred"
+    status transferred
+    hash "509baf5df17a51f056548cf00f73720c5235c8562f017831409dfcfce2ec6149"
+  }
+  note "/us/usc/t25/s475/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 475 was editorially reclassified as " ["section 5121 of this title" -> "/us/usc/t25/s5121"] "."
+    hash "18955e182fe20b68e11fbd857a9f82961cbe27db9f533e1a2d64b9ec4c6e2a12"
+  }
+  layers {
+    operative "509baf5df17a51f056548cf00f73720c5235c8562f017831409dfcfce2ec6149"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "022fb6ab50eb847265f585fbc0d49c57570d829c5bce5911fd0c83231d8d5fe3"
+  }
+}

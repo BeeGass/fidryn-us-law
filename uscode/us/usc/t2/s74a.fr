@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s74a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s74a" section {
+    num "74a" "§ 74a."
+    heading "Transferred"
+    status transferred
+    hash "843c3098e633a94570c6f4a327cbd876ce44ffb0dd4ce0bb943e45703487e9d1"
+  }
+  note "/us/usc/t2/s74a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 74a was editorially reclassified as " ["section 5101 of this title" -> "/us/usc/t2/s5101"] "."
+    hash "94d1f85aa7b8926764cc7da0dd5325ce065034ae52f2901c9d2e8f28de0ea9fc"
+  }
+  layers {
+    operative "843c3098e633a94570c6f4a327cbd876ce44ffb0dd4ce0bb943e45703487e9d1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3ceab1a69a3ef9d5e71e85e821009a2f3da8b02d69a4b6fcdfa376b08c1ab2e7"
+  }
+}

@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t16/ch1/schXLV" {
+  within "/us/usc/t16/ch1"
+  source "usc16.xml"
+  positive_law false
+  container "/us/usc/t16/ch1/schXLV" subchapter {
+    num "XLV" "SUBCHAPTER XLV—"
+    heading "BRYCE CANYON NATIONAL PARK"
+    member "/us/usc/t16/s401"
+    member "/us/usc/t16/s402"
+    member "/us/usc/t16/s402a"
+    member "/us/usc/t16/s402b"
+    member "/us/usc/t16/s402c"
+    member "/us/usc/t16/s402d"
+    member "/us/usc/t16/s402e"
+    member "/us/usc/t16/s402f"
+    member "/us/usc/t16/s402g"
+    hash "abd06d741c541d343a63797bdb25b5276a963282a1da24a8e4a3010d2e59b426"
+  }
+  note "/us/usc/t16/ch1/schXLV/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Utah National Park changed to Bryce Canyon National Park, see " ["section 402a of this title" -> "/us/usc/t16/s402a"] "."
+    hash "becaad148f418e87a071cd7fefaf2fa6b4a64f2b33b2744eb7e412d68d9fb9c9"
+  }
+  layers {
+    operative "abd06d741c541d343a63797bdb25b5276a963282a1da24a8e4a3010d2e59b426"
+    enacted "b70d8665c24f15f16a5401824e5337f9ebea207ed045ee3aceffef5f88a5df2b"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

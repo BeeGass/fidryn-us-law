@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t10/s435" {
+  within "/us/usc/t10/stA/ptI/ch21/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s435" section {
+    num "435" "§ 435."
+    heading "Limitations"
+    provision "/us/usc/t10/s435/a" subsection {
+      num "a" "(a)"
+      heading "Lawful Activities.—"
+      content "Nothing in this subchapter authorizes the conduct of any intelligence activity that is not otherwise authorized by law or Executive order."
+      hash "eee58b87c8580b82a5e869d7aa52a1d30d5bd9e5af5b08e038626eac7e3c7efb"
+    }
+    provision "/us/usc/t10/s435/b" subsection {
+      num "b" "(b)"
+      heading "Domestic Activities.—"
+      content "Personnel conducting commercial activity authorized by this subchapter may only engage in those activities in the United States to the extent necessary to support intelligence activities abroad."
+      hash "0c4b001f8d129563d2d5a841bb0a61d40ab97c3520e839e3c73e1850e7a89013"
+    }
+    provision "/us/usc/t10/s435/c" subsection {
+      num "c" "(c)"
+      heading "Providing Goods and Services to the Department of Defense.—"
+      content "Commercial activity may not be undertaken within the United States for the purpose of providing goods and services to the Department of Defense, other than as may be necessary to provide security for the activities subject to this subchapter."
+      hash "5a2e300819ce3ba97605537cd1cfff3979b6805f081b54612f41db6ba9b6ff9d"
+    }
+    provision "/us/usc/t10/s435/d" subsection {
+      num "d" "(d)"
+      heading "Notice to United States Persons.—"
+      provision "/us/usc/t10/s435/d/1" paragraph {
+        num "1" "(1)"
+        content "In carrying out a commercial activity authorized under this subchapter, the Secretary of Defense may not permit an entity engaged in such activity to employ a United States person in an operational, managerial, or supervisory position, and may not assign or detail a United States person to perform operational, managerial, or supervisory duties for such an entity, unless that person is informed in advance of the intelligence security purpose of that activity."
+        hash "ee4234b28b8b5cf0f868a2f738aea39099efbe1f34e4d33500374798f116e50e"
+      }
+      provision "/us/usc/t10/s435/d/2" paragraph {
+        num "2" "(2)"
+        content "In this subsection, the term “United States person” means an individual who is a citizen of the United States or an alien lawfully admitted to the United States for permanent residence."
+        hash "beb32c9534cd4adeeca8c5b8969a3560374789ea37873562a157e5ac2f313732"
+      }
+      hash "1ba4fb1c2060c67ea7b237b495f1b5e84dbe4b1917f11b41ae54bed655c6ef29"
+    }
+    hash "ea5ee88235ea98d2940fc848061378c1a3eca71a71fb05fe730777389de7e8e0"
+  }
+  credit "(Added " ["Pub. L. 102–88, title V, § 504(a)(2)" -> "/us/pl/102/88/tV/s504/a/2"] ", Aug. 14, 1991, " ["105 Stat. 439" -> "/us/stat/105/439"] ".)"
+  definition "/us/usc/t10/s435/d/2" {
+    term "United States person"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t10/s435/d"
+    basis enacted
+  }
+  layers {
+    operative "ea5ee88235ea98d2940fc848061378c1a3eca71a71fb05fe730777389de7e8e0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c041615f0fea11e0c61aeff24c32d7323d9f5d4976b7c8699a3008c70028f27f"
+  }
+}

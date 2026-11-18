@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t18/s1166" {
+  within "/us/usc/t18/ptI/ch53"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1166" section {
+    num "1166" "§ 1166."
+    heading "Gambling in Indian country"
+    provision "/us/usc/t18/s1166/a" subsection {
+      num "a" "(a)"
+      content "Subject to subsection (c), for purposes of Federal law, all State laws pertaining to the licensing, regulation, or prohibition of gambling, including but not limited to criminal sanctions applicable thereto, shall apply in Indian country in the same manner and to the same extent as such laws apply elsewhere in the State."
+      hash "3144f5efaae22c0538fa05a411500bb26512b05e49933a6d8b6ec640988629bb"
+    }
+    provision "/us/usc/t18/s1166/b" subsection {
+      num "b" "(b)"
+      content "Whoever in Indian country is guilty of any act or omission involving gambling, whether or not conducted or sanctioned by an Indian tribe, which, although not made punishable by any enactment of Congress, would be punishable if committed or omitted within the jurisdiction of the State in which the act or omission occurred, under the laws governing the licensing, regulation, or prohibition of gambling in force at the time of such act or omission, shall be guilty of a like offense and subject to a like punishment."
+      hash "5a352bf64f208435cfb356faa55690de8451e237388267d70704c5d348d5cb64"
+    }
+    provision "/us/usc/t18/s1166/c" subsection {
+      num "c" "(c)"
+      chapeau "For the purpose of this section, the term “gambling” does not include—"
+      provision "/us/usc/t18/s1166/c/1" paragraph {
+        num "1" "(1)"
+        content "class I gaming or class II gaming regulated by the Indian Gaming Regulatory Act, or"
+        hash "4353016351b88a9b25de42af0d7f0cd3da2f4ab52df4f24c54ee46b5128ed11e"
+      }
+      provision "/us/usc/t18/s1166/c/2" paragraph {
+        num "2" "(2)"
+        content "class III gaming conducted under a Tribal-State compact approved by the Secretary of the Interior under section 11(d)(8) of the Indian Gaming Regulatory Act that is in effect."
+        hash "0f7ffa8611d17cbd2ee0479bd6058a018f5cfae1be222bc65a14f96038d88c57"
+      }
+      hash "3048fa8241aba2e369d0ee058b1affe226e9393ac9011d5d6bf3ff8664476caf"
+    }
+    provision "/us/usc/t18/s1166/d" subsection {
+      num "d" "(d)"
+      content "The United States shall have exclusive jurisdiction over criminal prosecutions of violations of State gambling laws that are made applicable under this section to Indian country, unless an Indian tribe pursuant to a Tribal-State compact approved by the Secretary of the Interior under section 11(d)(8) of the Indian Gaming Regulatory Act, or under any other provision of Federal law, has consented to the transfer to the State of criminal jurisdiction with respect to gambling on the lands of the Indian tribe."
+      hash "8fb8191f8c3d9c56333aba8c795535f52fcace165931f0e45a34b84f04b3ab00"
+    }
+    hash "b8ac081c4bb81fdf441495c537eb620786b8ca48fdc253119d1430acab1d9fff"
+  }
+  credit "(Added " ["Pub. L. 100–497, § 23" -> "/us/pl/100/497/s23"] ", Oct. 17, 1988, " ["102 Stat. 2487" -> "/us/stat/102/2487"] ".)"
+  note "/us/usc/t18/s1166/note/editorialNotes/pl.100.497/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Indian Gaming Regulatory Act, referred to in subsec. (c), is " ["Pub. L. 100–497" -> "/us/pl/100/497"] ", Oct. 17, 1988, " ["102 Stat. 2467" -> "/us/stat/102/2467"] ", which enacted sections 1166 to 1168 of this title and chapter 25 (§ 2701 et seq.) of Title 25, Indians. Section 11(d)(8) of such Act is classified to " ["section 2710(d)(8) of Title 25" -> "/us/usc/t25/s2710/d/8"] ". For complete classification of this Act to the Code, see Short Title note set out under " ["section 2701 of Title 25" -> "/us/usc/t25/s2701"] " and Tables."
+    hash "c1502c9d4b1443295d0214704ea7f7cbe56b302c6f9f619bedeac2c0bf37f145"
+  }
+  definition "/us/usc/t18/s1166/c" {
+    term "gambling"
+    kind does_not_include
+    words "For the purpose of this section"
+    region "/us/usc/t18/s1166"
+    basis enacted
+  }
+  layers {
+    operative "b8ac081c4bb81fdf441495c537eb620786b8ca48fdc253119d1430acab1d9fff"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c23c36ce94b4fce6265ef1fb1d15b7398848dd3db9cc68da7472817c1e5280be"
+  }
+}

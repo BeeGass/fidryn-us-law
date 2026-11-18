@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t12/s5614" {
+  within "/us/usc/t12/ch53/schVI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5614" section {
+    num "5614" "§ 5614."
+    heading "Exercise of Federal Reserve authority"
+    provision "/us/usc/t12/s5614/1" paragraph {
+      num "1" "(1)"
+      heading "No decisions by Federal reserve bank presidents"
+      content "No provision of subchapter I relating to the authority of the Board of Governors shall be construed as conferring any decision-making authority on presidents of Federal reserve banks."
+      hash "c9c1fe7f2e7e6380a9c3e0c82d118e576a78160c3e8ec4dc84b608c8377fa07d"
+    }
+    provision "/us/usc/t12/s5614/2" paragraph {
+      num "2" "(2)"
+      heading "Voting decisions by Board"
+      content "The Board of Governors shall not delegate the authority to make any voting decision that the Board of Governors is authorized or required to make under subchapter I of this chapter in contravention of " ["section 248(k) of this title" -> "/us/usc/t12/s248/k"] "."
+      hash "810b2e5eaf19c72fff83658f90d7761373d5a388c2c08697a4d122d25afa345e"
+    }
+    hash "61db40036872e625c606a32aac1397c25eeeadbaea04a4103524a26b529b93b8"
+  }
+  credit "(" ["Pub. L. 111–203, title XI, § 1108(d)" -> "/us/pl/111/203/tXI/s1108/d"] ", July 21, 2010, " ["124 Stat. 2127" -> "/us/stat/124/2127"] ".)"
+  note "/us/usc/t12/s5614/note/editorialNotes/pl.111.203/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Subchapter I, referred to in text, was in the original “title I”, meaning title I of " ["Pub. L. 111–203" -> "/us/pl/111/203"] ", July 21, 2010, " ["124 Stat. 1391" -> "/us/stat/124/1391"] ", known as the Financial Stability Act of 2010, which is classified principally to subchapter I (§ 5311 et seq.) of this chapter. For complete classification of title I to the Code, see Short Title note set out under " ["section 5301 of this title" -> "/us/usc/t12/s5301"] " and Tables."
+    hash "6cb9f15ed43cc45fc57250a2f3cada2b0fb343d713de4a621eeb142235cb4a79"
+  }
+  layers {
+    operative "61db40036872e625c606a32aac1397c25eeeadbaea04a4103524a26b529b93b8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7e2f57bf118e1141a0724b5491883a2945ad9cac1991f4939c415f5cf212b7ba"
+  }
+}

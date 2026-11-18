@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t10/s1076f" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1076f" section {
+    num "1076f" "§ 1076f."
+    heading "TRICARE program: extension of coverage for certain members of the National Guard and dependents during certain disaster response duty"
+    provision "/us/usc/t10/s1076f/a" subsection {
+      num "a" "(a)"
+      heading "Extended Coverage.—"
+      content "During a period in which a member of the National Guard is performing disaster response duty, the member may be treated as being on active duty for a period of more than 30 days for purposes of the eligibility of the member and dependents of the member for health care benefits under the TRICARE program if such period immediately follows a period in which the member served on full-time National Guard duty under " ["section 502(f) of title 32" -> "/us/usc/t32/s502/f"] ", including pursuant to chapter 9 of such title, unless the Governor of the State (or, with respect to the District of Columbia, the mayor of the District of Columbia) determines that such extended eligibility is not in the best interest of the member or the State."
+      hash "02ee57895fa20f34ac9d8ab3ab1ffaf044bbe3253af94850a5874dda556ff4d5"
+    }
+    provision "/us/usc/t10/s1076f/b" subsection {
+      num "b" "(b)"
+      heading "Contribution by State.—"
+      provision "/us/usc/t10/s1076f/b/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary shall charge a State for the costs of providing coverage under the TRICARE program to members of the National Guard of the State and the dependents of the members pursuant to subsection (a). Such charges shall be paid from the funds of the State or from any other non-Federal funds."
+        hash "9d9bc55655d549042fb06b8f7f851825504691f7f6f5657b77bd172152828995"
+      }
+      provision "/us/usc/t10/s1076f/b/2" paragraph {
+        num "2" "(2)"
+        content "Any amounts received by the Secretary under paragraph (1) shall be credited to the appropriation available for the Defense Health Program Account under " ["section 1100 of this title" -> "/us/usc/t10/s1100"] ", shall be merged with sums in such Account that are available for the fiscal year in which collected, and shall be available under subsection (b) of such section, including to carry out subsection (a) of this section."
+        hash "a7c41887206ccd6624b3de42d024fa0cce8d957539722e66ad4bbe0587db688e"
+      }
+      hash "5c0212d613fefa09b5e36607d341f2eb6e05aa8403bc104b1643c59c71264354"
+    }
+    provision "/us/usc/t10/s1076f/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1076f/c/1" paragraph {
+        num "1" "(1)"
+        content "The term “disaster response duty” means duty performed by a member of the National Guard in State status pursuant to an emergency declaration by the Governor of the State (or, with respect to the District of Columbia, the mayor of the District of Columbia) in response to a disaster or in preparation for an imminent disaster."
+        hash "91b4f0d4d35ed078c0dbf587c5e3e8e9faf0c8a372b5514549216d5338b4f4a9"
+      }
+      provision "/us/usc/t10/s1076f/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “State” means each of the several States, the District of Columbia, the Commonwealth of Puerto Rico, and any territory or possession of the United States."
+        hash "1e49bab43ab27b737566b111d27685f615324cdf2b8dc04f1ff2ddcbd2d49234"
+      }
+      hash "72f072c1f8995d4edfe0fcdd6dc4c36a2e6997e0edf9989e6028859cf2de816f"
+    }
+    hash "bb20e1ede16a2c04fa09d9205cece9b0946e1f1252d03c443991e589fc5e8979"
+  }
+  credit "(Added " ["Pub. L. 114–328, div. A, title VII, § 711(a)" -> "/us/pl/114/328/dA/tVII/s711/a"] ", Dec. 23, 2016, " ["130 Stat. 2213" -> "/us/stat/130/2213"] ".)"
+  definition "/us/usc/t10/s1076f/c/1" {
+    term "disaster response duty"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1076f"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1076f/c/2" {
+    term "State"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1076f"
+    basis enacted
+  }
+  layers {
+    operative "bb20e1ede16a2c04fa09d9205cece9b0946e1f1252d03c443991e589fc5e8979"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ce1b1cfd3963a03dbcb9ee068f06dd6cd6b805c2c0cfd58e438667028f273f22"
+  }
+}

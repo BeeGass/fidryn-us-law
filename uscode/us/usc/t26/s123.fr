@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t26/s123" {
+  within "/us/usc/t26/stA/ch1/schB/ptIII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s123" section {
+    num "123" "§ 123."
+    heading "Amounts received under insurance contracts for certain living expenses"
+    provision "/us/usc/t26/s123/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "In the case of an individual whose principal residence is damaged or destroyed by fire, storm, or other casualty, or who is denied access to his principal residence by governmental authorities because of the occurrence or threat of occurrence of such a casualty, gross income does not include amounts received by such individual under an insurance contract which are paid to compensate or reimburse such individual for living expenses incurred for himself and members of his household resulting from the loss of use or occupancy of such residence."
+      hash "58acbd73e8e0c631c5662390b85ae049244ddc181c9fec420a6a631dff7b1ff3"
+    }
+    provision "/us/usc/t26/s123/b" subsection {
+      num "b" "(b)"
+      heading "Limitation"
+      chapeau "Subsection (a) shall apply to amounts received by the taxpayer for living expenses incurred during any period only to the extent the amounts received do not exceed the amount by which—"
+      provision "/us/usc/t26/s123/b/1" paragraph {
+        num "1" "(1)"
+        content "the actual living expenses incurred during such period for himself and members of his household resulting from the loss of use or occupancy of their residence, exceed"
+        hash "24114e25c8972b5d1ebf7d7de17f204ed3acf7f3aee5f9c6ab49860ba8daa96d"
+      }
+      provision "/us/usc/t26/s123/b/2" paragraph {
+        num "2" "(2)"
+        content "the normal living expenses which would have been incurred for himself and members of his household during such period."
+        hash "d8a933757c9f3b436bf0210491036c467ae28bbc707801220328743a173ff6b7"
+      }
+      hash "e1ffea1a622345c8db0ff8145ec055d702454ed83423a3ab1979aead4980d9ba"
+    }
+    hash "15ab51e6f6e7bcbd468b5abc729727cc5901f4380ba95410a6cb06954731f857"
+  }
+  credit "(Added " ["Pub. L. 91–172, title IX, § 901(a)" -> "/us/pl/91/172/tIX/s901/a"] ", Dec. 30, 1969, " ["83 Stat. 709" -> "/us/stat/83/709"] ".)"
+  note "/us/usc/t26/s123/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 123 was renumbered " ["section 140 of this title" -> "/us/usc/t26/s140"] "."
+    hash "b47bea601cf1199dbfda4450732c56f8a249dd6f467250fe1fbe5aa8b7013d8d"
+  }
+  note "/us/usc/t26/s123/note/statutoryNotes/pl.91.172/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 91–172, title IX, § 901(c)" -> "/us/pl/91/172/tIX/s901/c"] ", Dec. 30, 1969, " ["83 Stat. 709" -> "/us/stat/83/709"] ", provided that:"
+    quoted "/us/pl/91/172/tIX/s901/c" {
+      p "“The amendments made by this section [enacting this section] shall apply with respect to amounts received on or after January 1, 1969.”"
+    }
+    hash "391840d1813185bf35e18c8ba74f90d2405caad9bf5eaea80b4f6b99fed5b8df"
+  }
+  layers {
+    operative "15ab51e6f6e7bcbd468b5abc729727cc5901f4380ba95410a6cb06954731f857"
+    enacted "a2a93da480b39330397b7160c0c595d6de964591e3e7b247bbb00085a52c6cce"
+    editorial "071ca79aa10a5bf26c846161404de904a8384a523f21ff7c7329b40f79a5c3da"
+  }
+}

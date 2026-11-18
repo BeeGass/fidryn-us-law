@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t42/s9212" {
+  within "/us/usc/t42/ch100"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s9212" section {
+    num "9212" "§ 9212."
+    heading "General provisions"
+    provision "/us/usc/t42/s9212/a" subsection {
+      num "a" "(a)"
+      heading "Additional projects or activities"
+      content "Nothing in this chapter shall be construed as preventing the Secretary from undertaking projects or activities in addition to those specified in this chapter if such projects or activities appropriately further the purposes set forth in this subsection." mark "1" 1
+      hash "147cd451be81a6cfc51bc730c1d6f29a7abbb67d07997cc7584ba4641165ad87"
+    }
+    provision "/us/usc/t42/s9212/b" subsection {
+      num "b" "(b)"
+      heading "Application to States, territories and possessions"
+      content "This chapter applies to each of the several States, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands and the territories and possessions of the United States including the Trust Territory of the Pacific Islands."
+      hash "943ae41401a93cfe0510a1e0c0423f493fd59ff49c28ce12f4f89b188aed2674"
+    }
+    hash "fd544126e1baa9fa907e9ad923549056d0c154a7fc26b2c9a46502acfc37d902"
+  }
+  credit "(" ["Pub. L. 96–345, § 13" -> "/us/pl/96/345/s13"] ", Sept. 8, 1980, " ["94 Stat. 1146" -> "/us/stat/94/1146"] ".)"
+  note "/us/usc/t42/s9212/note/execDoc/nolaw/termination-of-trust-territory-of-the-pacific-islands" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Termination of Trust Territory of the Pacific Islands"
+    p "For termination of Trust Territory of the Pacific Islands, see note set out preceding " ["section 1681 of Title 48" -> "/us/usc/t48/s1681"] ", Territories and Insular Possessions."
+    hash "13c26c34cc723970871fea0d8283f19aab4574150b901e328016103b83c6ed6b"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “chapter.”"
+  }
+  layers {
+    operative "fd544126e1baa9fa907e9ad923549056d0c154a7fc26b2c9a46502acfc37d902"
+    enacted "b6999dafeb16a9a2dc75ada0379c416759b6fa03340908a90d30f6b4691684d7"
+    editorial "249c5b0f0c873f228f9347daa1661d1c35c6c6fb859fd8050d6b92b5b67f1ad8"
+  }
+}

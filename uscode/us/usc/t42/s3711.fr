@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t42/s3711" {
+  within "/us/usc/t42/ch46/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s3711" section {
+    num "3711" "§ 3711."
+    heading "Transferred"
+    status transferred
+    hash "a8ea358457e22744cd08e42b73de6ad1dba23bc768149b02b2892a461310eab7"
+  }
+  note "/us/usc/t42/s3711/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 3711 was editorially reclassified as " ["section 10101 of Title 34" -> "/us/usc/t34/s10101"] ", Crime Control and Law Enforcement."
+    hash "4f797a4b22f12971ec67f487edbeb2af846b25a246478b072448cb51e2a16e47"
+  }
+  note "/us/usc/t42/s3711/note/statutoryNotes/pl.103.322/short-title-of-1994-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 1994 Amendment"
+    p ["Pub. L. 103–322, title XXXII, § 320701" -> "/us/pl/103/322/tXXXII/s320701"] ", Sept. 13, 1994, " ["108 Stat. 2121" -> "/us/stat/108/2121"] ", provided that subtitle G of title XXXII of " ["Pub. L. 103–322" -> "/us/pl/103/322"] ", which amended former " ["section 3760 of this title" -> "/us/usc/t42/s3760"] " and enacted provisions formerly set out as a note under former " ["section 3760 of this title" -> "/us/usc/t42/s3760"] ", could be cited as the “Safer Streets and Neighborhoods Act of 1994”."
+    hash "961011cd5827c327b55eb9292b392514bd515e6d0bb93ac0a11d7428530fb923"
+  }
+  layers {
+    operative "a8ea358457e22744cd08e42b73de6ad1dba23bc768149b02b2892a461310eab7"
+    enacted "0644f143004aa963036545f6472868f458b3225d9dfcc0f27ea00ca4b69b7d96"
+    editorial "04a9cef1b192ae616c3dc3d1d5d4638d05a1911f24b6952897eeceb72ae3bbba"
+  }
+}

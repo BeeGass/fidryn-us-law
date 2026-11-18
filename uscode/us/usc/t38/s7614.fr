@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t38/s7614" {
+  within "/us/usc/t38/ptV/ch76/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7614" section {
+    num "7614" "§ 7614."
+    heading "Part-time students"
+    chapeau "In the case of a participant who is a part-time student—"
+    provision "/us/usc/t38/s7614/1" paragraph {
+      num "1" "(1)"
+      content "the maximum amount of the stipend payable to the participant shall be reduced in accordance with the proportion that the number of credit hours carried by such participant bears to the number of credit hours required to be carried by a full-time student in the course of education or training being pursued by the participant;"
+      hash "e6225c3a03e1c3438305c697d48c1bb361ec5424bcd5794d9fe11320ac42dcb8"
+    }
+    provision "/us/usc/t38/s7614/2" paragraph {
+      num "2" "(2)"
+      content "a stipend may not be paid for any month during which the participant is not actually attending the course of training in which the participant is enrolled; and"
+      hash "12559a586c5fb1424eff224b06a93e98bfb5e277626bb777e8ba0604bbb771cf"
+    }
+    provision "/us/usc/t38/s7614/3" paragraph {
+      num "3" "(3)"
+      content "the Secretary may extend the period for which a scholarship may be awarded to the participant to a maximum of six school years if the Secretary determines that the extension would be in the best interest of the United States."
+      hash "287d3e3a18f2e88d723f53fdf3282d10780a3f104e901282d91e51409181d96b"
+    }
+    hash "e72965cf48a046d053bb9484458bfa9266ddd5137307acb0b290d3a5e7f83197"
+  }
+  credit "(Added " ["Pub. L. 100–322, title II, § 216(b)" -> "/us/pl/100/322/tII/s216/b"] ", May 20, 1988, " ["102 Stat. 522" -> "/us/stat/102/522"] ", § 4314; renumbered § 7614, " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; amended " ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] ", 405.)"
+  note "/us/usc/t38/s7614/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4314 of this title" -> "/us/usc/t38/s4314"] " as this section."
+    p "Par. (3). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Secretary” for “Administrator” in two places."
+    hash "d93fec62a550c3edaff7d45995d5539fa7e1ef69a527e00e532e703e2ec3c265"
+  }
+  layers {
+    operative "e72965cf48a046d053bb9484458bfa9266ddd5137307acb0b290d3a5e7f83197"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0ee39f9330be32316354555a62dff631866450c32b9a884f7a0a1f6d4a27ac1b"
+  }
+}

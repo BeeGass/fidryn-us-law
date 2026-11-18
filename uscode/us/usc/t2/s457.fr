@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s457" {
+  within "/us/usc/t2/ch14/schII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s457" section {
+    num "457" "§ 457."
+    heading "Transferred"
+    status transferred
+    hash "78dbe8f78d55c284a2736d395af6703cc488790b220c449f86986d7d9c0f760c"
+  }
+  note "/us/usc/t2/s457/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 457 was editorially reclassified as " ["section 30146 of Title 52" -> "/us/usc/t52/s30146"] ", Voting and Elections."
+    hash "1b90636663b3a60619fc336feeb6eebd2ee31b7a5b61f6edb1ad188bd836d6c5"
+  }
+  layers {
+    operative "78dbe8f78d55c284a2736d395af6703cc488790b220c449f86986d7d9c0f760c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8d372d53623f3aab6ec44cc4afad61d5eb9bcafda8a5ebc2408e0b1769ef52f5"
+  }
+}

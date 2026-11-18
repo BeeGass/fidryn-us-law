@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t12/s4613" {
+  within "/us/usc/t12/ch46/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4613" section {
+    num "4613" "§ 4613."
+    heading "Critical capital levels"
+    provision "/us/usc/t12/s4613/a" subsection {
+      num "a" "(a)"
+      heading "Enterprises"
+      chapeau "For purposes of this subchapter, the critical capital level for each enterprise shall be the sum of—"
+      provision "/us/usc/t12/s4613/a/1" paragraph {
+        num "1" "(1)"
+        content "1.25 percent of the aggregate on-balance sheet assets of the enterprise, as determined in accordance with generally accepted accounting principles;"
+        hash "d9df9eb806ee8dfd0bc49976966d3e1d223bc1f30cf7200d29fce8facf9d79fa"
+      }
+      provision "/us/usc/t12/s4613/a/2" paragraph {
+        num "2" "(2)"
+        content "0.25 percent of the unpaid principal balance of outstanding mortgage-backed securities and substantially equivalent instruments issued or guaranteed by the enterprise that are not included in paragraph (1); and"
+        hash "bfe51e7e50513ad20b5929d9b662bfdb54c147baf95f5c32b8da419b384dda2d"
+      }
+      provision "/us/usc/t12/s4613/a/3" paragraph {
+        num "3" "(3)"
+        content "0.25 percent of other off-balance sheet obligations of the enterprise not included in paragraph (2) (excluding commitments in excess of 50 percent of the average dollar amount of the commitments outstanding each quarter over the preceding 4 quarters), except that the Director shall adjust such percentage to reflect differences in the credit risk of such obligations in relation to the instruments included in paragraph (2)."
+        hash "f90d5060bf2ddff38cd82974e5a48059085234b791b0117baf92aaf86e8bb4a9"
+      }
+      hash "563e3abd0743036b92c976f778d65608f3874a52e4d10445ddcb0313e3cf02c0"
+    }
+    provision "/us/usc/t12/s4613/b" subsection {
+      num "b" "(b)"
+      heading "Federal Home Loan Banks"
+      provision "/us/usc/t12/s4613/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "For purposes of this subchapter, the critical capital level for each Federal Home Loan Bank shall be such amount of capital as the Director shall, by regulation, require."
+        hash "7c01a0f1a4abcf443ffc90a3a89f2b1e87fb7e5e197941332bd98f5e4061d563"
+      }
+      provision "/us/usc/t12/s4613/b/2" paragraph {
+        num "2" "(2)"
+        heading "Consideration of other critical capital levels"
+        content "In establishing the critical capital level under paragraph (1) for the Federal Home Loan Banks, the Director shall take due consideration of the critical capital level established under subsection (a) for the enterprises, with such modifications as the Director determines to be appropriate to reflect the difference in operations between the banks and the enterprises."
+        hash "d09a03bb9aff086c6ffdd3d15f7fa0418f6f9dd60925c2299f97fe0a242a6233"
+      }
+      hash "a85b560ba4e1b265748ff8ee0b844a2596e4d05299888645e78a37b1800f50eb"
+    }
+    hash "e9e833e9545b84cd968a897fec03e22c613152a524ab6d306febf9ffc47a6a2d"
+  }
+  credit "(" ["Pub. L. 102–550, title XIII, § 1363" -> "/us/pl/102/550/tXIII/s1363"] ", Oct. 28, 1992, " ["106 Stat. 3976" -> "/us/stat/106/3976"] "; " ["Pub. L. 110–289, div. A, title I, § 1141(a)" -> "/us/pl/110/289/dA/tI/s1141/a"] ", July 30, 2008, " ["122 Stat. 2730" -> "/us/stat/122/2730"] ".)"
+  note "/us/usc/t12/s4613/note/editorialNotes/pl.110.289/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2008—" ["Pub. L. 110–289" -> "/us/pl/110/289"] " designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
+    hash "57335a55c1da7fd151de8e534db22b8676609838d941afeb3bb812237ef0301e"
+  }
+  note "/us/usc/t12/s4613/note/statutoryNotes/pl.110.289/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 110–289, div. A, title I, § 1141(b)" -> "/us/pl/110/289/dA/tI/s1141/b"] ", July 30, 2008, " ["122 Stat. 2730" -> "/us/stat/122/2730"] ", provided that:"
+    quoted "/us/pl/110/289/dA/tI/s1141/b" {
+      p "“Not later than the expiration of the 180-day period beginning on the date of enactment of this Act [July 30, 2008], the Director of the Federal Housing Finance Agency shall issue regulations pursuant to section 1363(b) of the Federal Housing Enterprises Financial Safety and Soundness Act of 1992 [" ["12 U.S.C. 4613(b)" -> "/us/usc/t12/s4613/b"] "] (as added by this section) establishing the critical capital level under such section.”"
+    }
+    hash "56fa15561a13ca1a658cdd89bccdaa25b42dd4592df57f1b60ca2c0ccf814f16"
+  }
+  layers {
+    operative "e9e833e9545b84cd968a897fec03e22c613152a524ab6d306febf9ffc47a6a2d"
+    enacted "854e94f9dde30c880468cf4b509f5175e518c36d5bc3384633e121d62c109d9a"
+    editorial "3f8f8adccaeb2ea0d743672856b69a50d3b66b37e591aa0d7fbff133121e66b8"
+  }
+}

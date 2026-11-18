@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t37/ch9" {
+  within "/us/usc/t37"
+  source "usc37.xml"
+  positive_law true
+  container "/us/usc/t37/ch9" chapter {
+    num "9" "CHAPTER 9—"
+    heading "LEAVE"
+    member "/us/usc/t37/s501"
+    member "/us/usc/t37/s502"
+    member "/us/usc/t37/s503"
+    member "/us/usc/t37/s504"
+    hash "19c9a671f9f7a2519199dfaef0cfa393101b8166063bc29cf238c59f6be69163"
+  }
+  note "/us/usc/t37/ch9/note/editorialNotes/pl.101.510/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1990—" ["Pub. L. 101–510, div. A, title XIV, § 1484(f)(1)" -> "/us/pl/101/510/dA/tXIV/s1484/f/1"] ", Nov. 5, 1990, " ["104 Stat. 1717" -> "/us/stat/104/1717"] ", revised chapter heading so as to appear in all capital letters."
+    hash "1e83a888cc73b7a8c638954a2cb0601ee2ba1f9ee76a53b65c5d15d47f8f522d"
+  }
+  layers {
+    operative "19c9a671f9f7a2519199dfaef0cfa393101b8166063bc29cf238c59f6be69163"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "02f4659d02a10088f55f3bcdb3d06eff06705ccdf3dd1b6e7d20edbbad903618"
+  }
+}

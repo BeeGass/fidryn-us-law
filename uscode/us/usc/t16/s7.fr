@@ -1,0 +1,23 @@
+edition 2
+module "/us/usc/t16/s7" {
+  within "/us/usc/t16/ch1/schI"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7" section {
+    num "7" "§ 7."
+    heading "Repealed. " ["Oct. 31, 1951, ch. 654, § 1(35)" -> "/us/act/1951-10-31/ch654/s1/35"] ", " ["65 Stat. 702" -> "/us/stat/65/702"]
+    status repealed
+    hash "ab0303d5e87f33f3af88656b738dcdff133709f9a72bf6f2387f746fdece1630"
+  }
+  note "/us/usc/t16/s7/note/ungrouped/act.1923-01-24.ch42/noheading" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section, " ["act Jan. 24, 1923, ch. 42" -> "/us/act/1923-01-24/ch42"] ", " ["42 Stat. 1215" -> "/us/stat/42/1215"] ", related to purchase of supplies or services for National Park Service."
+    hash "bcbcd4b3c0989029f2f1caa3ec493c180fcccc0634f34a00e7a767255c75557a"
+  }
+  layers {
+    operative "ab0303d5e87f33f3af88656b738dcdff133709f9a72bf6f2387f746fdece1630"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a41cd14999d98a7c2bf0f95ea868797e2188931bd3419d8e4ecc7790c194a9ec"
+  }
+}

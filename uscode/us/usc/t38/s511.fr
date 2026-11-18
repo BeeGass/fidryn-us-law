@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t38/s511" {
+  within "/us/usc/t38/ptI/ch5/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s511" section {
+    num "511" "§ 511."
+    heading "Decisions of the Secretary; finality"
+    provision "/us/usc/t38/s511/a" subsection {
+      num "a" "(a)"
+      content "The Secretary shall decide all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits by the Secretary to veterans or the dependents or survivors of veterans. Subject to subsection (b), the decision of the Secretary as to any such question shall be final and conclusive and may not be reviewed by any other official or by any court, whether by an action in the nature of mandamus or otherwise."
+      hash "be84e1699268a41d88b4b9b540984f0e1cf7066191a60e131df72dc2a8427991"
+    }
+    provision "/us/usc/t38/s511/b" subsection {
+      num "b" "(b)"
+      chapeau "The second sentence of subsection (a) does not apply to—"
+      provision "/us/usc/t38/s511/b/1" paragraph {
+        num "1" "(1)"
+        content "matters subject to " ["section 502 of this title" -> "/us/usc/t38/s502"] ";"
+        hash "b4d5e1c31f7b8b011d477005461eefa7cd7262596889900b8eb14e1105ac7f92"
+      }
+      provision "/us/usc/t38/s511/b/2" paragraph {
+        num "2" "(2)"
+        content "matters covered by sections 1975 and 1984 of this title;"
+        hash "5d9ffd5b79163a7abb7e0478c1de83c3a31b02d206a65a4a87b0134db5ba6c39"
+      }
+      provision "/us/usc/t38/s511/b/3" paragraph {
+        num "3" "(3)"
+        content "matters arising under chapter 37 of this title; and"
+        hash "71df7a29dda36c590aa3b50dc22d0020203e1a6ca5fc1d2630e8456e798ba9f9"
+      }
+      provision "/us/usc/t38/s511/b/4" paragraph {
+        num "4" "(4)"
+        content "matters covered by chapter 72 of this title."
+        hash "d1f04d65e20ca1a1f94b24745017ce01905ae0a131d57892a2cc69062b974bcb"
+      }
+      hash "146ed855f407fb2ca6c2d255b5a2ef08bb19ce4acab1eff088cee57dbc6d9e72"
+    }
+    hash "998114e12e6e6bc67bcf1ced37d43ebf62c556578f6aed68f0e304b7fcc26aac"
+  }
+  credit "(Added " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] ", Aug. 6, 1991, " ["105 Stat. 388" -> "/us/stat/105/388"] ".)"
+  note "/us/usc/t38/s511/note/editorialNotes/pl.102.83/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior section 511 was renumbered " ["section 1511 of this title" -> "/us/usc/t38/s1511"] "."
+    p "Provisions similar to those in this section were contained in " ["section 211(a) of this title" -> "/us/usc/t38/s211/a"] " prior to repeal by " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] "."
+    hash "99b948ff4e80376e00e560b15f5c739d44ad09d6bb35a786a825f4728cb643b5"
+  }
+  note "/us/usc/t38/s511/note/courtRules/nolaw/federal-rules-of-civil-procedure" enacted {
+    group courtRules
+    topic "miscellaneous"
+    heading "Federal Rules of Civil Procedure"
+    p "Writ of mandamus abolished in United States district courts, but relief available by appropriate action or motion, see rule 81, Title 28, Appendix, Judiciary and Judicial Procedure."
+    hash "61e7ce5342151fb50cbd8708c657626d977ab98ea00c2d6a964fdda4a3c53f02"
+  }
+  layers {
+    operative "998114e12e6e6bc67bcf1ced37d43ebf62c556578f6aed68f0e304b7fcc26aac"
+    enacted "53ecc244a6c69b4989765018e0eb44bc0eb3aab2754ace7b5bed1faa71516198"
+    editorial "a196402aaf2c46f7fef54f4531930ba352529686dca7840392e4dc341b0f2aa0"
+  }
+}

@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t12/s5910" {
+  within "/us/usc/t12/ch56"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5910" section {
+    num "5910" "§ 5910."
+    heading "Treatment of payment stablecoin issuers in insolvency proceedings"
+    chapeau "Subject to " ["section 507(e) of title 11" -> "/us/usc/t11/s507/e"] ", as added by subsection (d), in any insolvency proceeding of a permitted payment stablecoin issuer under Federal or State law, including any proceeding under that title and any insolvency proceeding administered by a State payment stablecoin regulator with respect to a permitted payment stablecoin issuer—"
+    provision "/us/usc/t12/s5910/1" paragraph {
+      num "1" "(1)"
+      content "the claim of a person holding payment stablecoins issued by the permitted payment stablecoin issuer shall have priority, on a ratable basis with the claims of other persons holding such payment stablecoins, over the claims of the permitted payment stablecoin issuer and any other holder of claims against the permitted payment stablecoin issuer, with respect to required payment stablecoin reserves;"
+      hash "10f1bd1e85e25523161a3e0b53b4b7f42616a8dbc0b3428f67a8816d766bd3a3"
+    }
+    provision "/us/usc/t12/s5910/2" paragraph {
+      num "2" "(2)"
+      content "notwithstanding any other provision of law, including the definition of “claim” under " ["section 101(5) of title 11" -> "/us/usc/t11/s101/5"] ", any person holding a payment stablecoin issued by the permitted payment stablecoin issuer shall be deemed to hold a claim; and"
+      hash "611f2a0a6656eb25031b36a4b158909c612a5f16f0d41b78e8dd02cb6188de10"
+    }
+    provision "/us/usc/t12/s5910/3" paragraph {
+      num "3" "(3)"
+      content "the priority under paragraph (1) shall not apply to claims other than those arising directly from the holding of payment stablecoins."
+      hash "d870d3c55ec3a01be867fa3be16aa47f9e573f098a1b87476c615f51588abdf0"
+    }
+    hash "fe819ed73b0b4c29b45740ff31000f438ece48fd6ed812c3c769106a2570f4ca"
+  }
+  credit "(" ["Pub. L. 119–27, § 11(a)" -> "/us/pl/119/27/s11/a"] ", July 18, 2025, " ["139 Stat. 457" -> "/us/stat/139/457"] ".)"
+  note "/us/usc/t12/s5910/note/ungrouped/nolaw/delayed-effective-date-of-section" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Delayed Effective Date of Section"
+    p "For delayed effective date of section, see Effective Date note below."
+    hash "d9ba060525b23e74a165a9481dac6454b7bcae515e73d02ca95c33452d04007d"
+  }
+  note "/us/usc/t12/s5910/note/editorialNotes/pl.119.27/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Subsection (d), referred to in introductory provisions, means subsec. (d) of " ["section 11 of Pub. L. 119–27" -> "/us/pl/119/27/s11"] "."
+    hash "51b9a4afd788e0e771a073b9ab12f63981b194c29f723be11c955094a15aae46"
+  }
+  note "/us/usc/t12/s5910/note/statutoryNotes/pl.119.27/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the earlier of the date that is 18 months after July 18, 2025, or the date that is 120 days after the date on which the primary Federal payment stablecoin regulators issue any final regulations implementing " ["Pub. L. 119–27" -> "/us/pl/119/27"] ", see " ["section 20 of Pub. L. 119–27" -> "/us/pl/119/27/s20"] ", set out as a note under " ["section 5901 of this title" -> "/us/usc/t12/s5901"] "."
+    hash "fb873d2be005f411e9d7d15a7aab4d829db50a1e9a25c9303f4939affb1e9a11"
+  }
+  layers {
+    operative "fe819ed73b0b4c29b45740ff31000f438ece48fd6ed812c3c769106a2570f4ca"
+    enacted "ec14d36d1bc72be98e1e19697088e4ae727a505a80451e8c04a54343c31ee86b"
+    editorial "21cf7d5aa468f26d8d1a27765fc6b43f34607f5a9241a18ca556d67879e6e307"
+  }
+}

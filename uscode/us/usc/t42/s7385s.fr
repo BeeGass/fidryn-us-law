@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t42/s7385s" {
+  within "/us/usc/t42/ch84/schXVI/ptE"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7385s" section {
+    num "7385s" "§ 7385s."
+    heading "Definitions"
+    chapeau "In this part:"
+    provision "/us/usc/t42/s7385s/1" paragraph {
+      num "1" "(1)"
+      content "The term “covered DOE contractor employee” means any Department of Energy contractor employee determined under " ["section 7385s–4 of this title" -> "/us/usc/t42/s7385s–4"] " to have contracted a covered illness through exposure at a Department of Energy facility."
+      hash "79f4aa2703fe54bffb4cbde01d6194a5a77c052f21e04a686d05a302da850f2d"
+    }
+    provision "/us/usc/t42/s7385s/2" paragraph {
+      num "2" "(2)"
+      content "The term “covered illness” means an illness or death resulting from exposure to a toxic substance."
+      hash "5193db21573ce623fcc0e554127dce61e73370f8085940eea5785305d6cae36c"
+    }
+    provision "/us/usc/t42/s7385s/3" paragraph {
+      num "3" "(3)"
+      content "The term “Secretary” means the Secretary of Labor."
+      hash "924d1ac1cd8999fcd111bebf0882ce504d03fe508a58e52fc8b5b72a656630de"
+    }
+    hash "8f2fc58f380972441aaa4103a55f62c2973ad0c253440e944212f8f68859ebb7"
+  }
+  credit "(" ["Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3671]" -> "/us/pl/106/398/s1/dC/tXXXVI/s3671"] ", as added " ["Pub. L. 108–375, div. C, title XXXI, § 3161" -> "/us/pl/108/375/dC/tXXXI/s3161"] ", Oct. 28, 2004, " ["118 Stat. 2178" -> "/us/stat/118/2178"] ".)"
+  definition "/us/usc/t42/s7385s/1" {
+    term "covered DOE contractor employee"
+    kind means
+    words "In this part"
+    region "/us/usc/t42/ch84/schXVI/ptE"
+    basis restated
+  }
+  definition "/us/usc/t42/s7385s/2" {
+    term "covered illness"
+    kind means
+    words "In this part"
+    region "/us/usc/t42/ch84/schXVI/ptE"
+    basis restated
+  }
+  definition "/us/usc/t42/s7385s/3" {
+    term "Secretary"
+    kind means
+    words "In this part"
+    region "/us/usc/t42/ch84/schXVI/ptE"
+    basis restated
+  }
+  layers {
+    operative "8f2fc58f380972441aaa4103a55f62c2973ad0c253440e944212f8f68859ebb7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1eed1a75ef6ebbb33372914079465c98da27b946dd7528b2e1197b746e1b8143"
+  }
+}

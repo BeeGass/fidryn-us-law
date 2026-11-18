@@ -1,0 +1,189 @@
+edition 2
+module "/us/usc/t6/s681d" {
+  within "/us/usc/t6/ch1/schXVIII/ptD"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s681d" section {
+    num "681d" "§ 681d."
+    heading "Noncompliance with required reporting"
+    provision "/us/usc/t6/s681d/a" subsection {
+      num "a" "(a)"
+      heading "Purpose"
+      content "In the event that a covered entity that is required to submit a report under " ["section 681b(a) of this title" -> "/us/usc/t6/s681b/a"] " fails to comply with the requirement to report, the Director may obtain information about the cyber incident or ransom payment by engaging the covered entity directly to request information about the cyber incident or ransom payment, and if the Director is unable to obtain information through such engagement, by issuing a subpoena to the covered entity, pursuant to subsection (c), to gather information sufficient to determine whether a covered cyber incident or ransom payment has occurred."
+      hash "b94771b3b07b4cee1c1e6cff35706899d09778b31a7e31fab6e1d2b759dbc050"
+    }
+    provision "/us/usc/t6/s681d/b" subsection {
+      num "b" "(b)"
+      heading "Initial request for information"
+      provision "/us/usc/t6/s681d/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "If the Director has reason to believe, whether through public reporting or other information in the possession of the Federal Government, including through analysis performed pursuant to paragraph (1) or (2) of " ["section 681a(a) of this title" -> "/us/usc/t6/s681a/a"] ", that a covered entity has experienced a covered cyber incident or made a ransom payment but failed to report such cyber incident or payment to the Agency in accordance with " ["section 681b(a) of this title" -> "/us/usc/t6/s681b/a"] ", the Director may request additional information from the covered entity to confirm whether or not a covered cyber incident or ransom payment has occurred."
+        hash "8bd478a5bc35f1fb1eee299d2cbd669dc55b3db145c65f8eb8ae53f378385303"
+      }
+      provision "/us/usc/t6/s681d/b/2" paragraph {
+        num "2" "(2)"
+        heading "Treatment"
+        content "Information provided to the Agency in response to a request under paragraph (1) shall be treated as if it was submitted through the reporting procedures established in " ["section 681b of this title" -> "/us/usc/t6/s681b"] mark "1" 1 " including that " ["section 681e of this title" -> "/us/usc/t6/s681e"] " shall apply to such information in the same manner and to the same extent to information submitted in response to requests under paragraph (1) as it applies to information submitted under " ["section 681b of this title" -> "/us/usc/t6/s681b"] "."
+        hash "354280e9f3598a9b7c50ff07cf0b5dd18dc1e672e02b15322f7082f94ebee4b6"
+      }
+      hash "1ae26909e36b1980f16865c2e6ee4b7adc4ef3a922b257cd1c08b5ff780e073b"
+    }
+    provision "/us/usc/t6/s681d/c" subsection {
+      num "c" "(c)"
+      heading "Enforcement"
+      provision "/us/usc/t6/s681d/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "If, after the date that is 72 hours from the date on which the Director made the request for information in subsection (b), the Director has received no response from the covered entity from which such information was requested, or received an inadequate response, the Director may issue to such covered entity a subpoena to compel disclosure of information the Director deems necessary to determine whether a covered cyber incident or ransom payment has occurred and obtain the information required to be reported pursuant to " ["section 681b of this title" -> "/us/usc/t6/s681b"] " and any implementing regulations, and assess potential impacts to national security, economic security, or public health and safety."
+        hash "acaccc54cbe071f4ca41c514120798cecff2a7e192152684f5cafe67ed51a246"
+      }
+      provision "/us/usc/t6/s681d/c/2" paragraph {
+        num "2" "(2)"
+        heading "Civil action"
+        provision "/us/usc/t6/s681d/c/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "If a covered entity fails to comply with a subpoena, the Director may refer the matter to the Attorney General to bring a civil action in a district court of the United States to enforce such subpoena."
+          hash "4768471616b083d4fc20b61c31a609b253af9fa0cb501f561cc7f8192eb508c8"
+        }
+        provision "/us/usc/t6/s681d/c/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Venue"
+          content "An action under this paragraph may be brought in the judicial district in which the covered entity against which the action is brought resides, is found, or does business."
+          hash "1ea93723f6c7f2cedd7cb8bdc5216a3d3bb1a65f6b80b3e567899dd8c04035c3"
+        }
+        provision "/us/usc/t6/s681d/c/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Contempt of court"
+          content "A court may punish a failure to comply with a subpoena issued under this subsection as contempt of court."
+          hash "c4bedaeaf739299589b27b9aa1aa6a7380d59acddc7d175a04b1f590ee63a0bc"
+        }
+        hash "5f4993b9ef8bfc8f54ded3b4864835c7f1d93d69c10b35d8cbcd908d7032be10"
+      }
+      provision "/us/usc/t6/s681d/c/3" paragraph {
+        num "3" "(3)"
+        heading "Non-delegation"
+        content "The authority of the Director to issue a subpoena under this subsection may not be delegated."
+        hash "19f95f23173272a44dce9104d487f044f039da109c921b41f9d4c61fb975ad13"
+      }
+      provision "/us/usc/t6/s681d/c/4" paragraph {
+        num "4" "(4)"
+        heading "Authentication"
+        provision "/us/usc/t6/s681d/c/4/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Any subpoena issued electronically pursuant to this subsection shall be authenticated with a cryptographic digital signature of an authorized representative of the Agency, or other comparable successor technology, that allows the Agency to demonstrate that such subpoena was issued by the Agency and has not been altered or modified since such issuance."
+          hash "dfd1baf8d5a094cfc81d3f49f9964bcbb57432f29a4e5ff0093011a5f539516c"
+        }
+        provision "/us/usc/t6/s681d/c/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Invalid if not authenticated"
+          content "Any subpoena issued electronically pursuant to this subsection that is not authenticated in accordance with subparagraph (A) shall not be considered to be valid by the recipient of such subpoena."
+          hash "2ee881c2f78a774a65ed1999f0af83455384947dee59eabde4d03b9802e3d431"
+        }
+        hash "ed1206ccd41b09cdd2a30f09d98d5a54e0d28cf2f7dc7aa71bb60d982e88777a"
+      }
+      hash "7a80a0de3b11af47fd7d50af2652f33d52909030ebe100c3ffd0d58dffa460ed"
+    }
+    provision "/us/usc/t6/s681d/d" subsection {
+      num "d" "(d)"
+      heading "Provision of certain information to Attorney General"
+      provision "/us/usc/t6/s681d/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Notwithstanding " ["section 681e(a)(5) of this title" -> "/us/usc/t6/s681e/a/5"] " and paragraph (b)(2) of this section, if the Director determines, based on the information provided in response to a subpoena issued pursuant to subsection (c), that the facts relating to the cyber incident or ransom payment at issue may constitute grounds for a regulatory enforcement action or criminal prosecution, the Director may provide such information to the Attorney General or the head of the appropriate Federal regulatory agency, who may use such information for a regulatory enforcement action or criminal prosecution."
+        hash "08225f4c025950d3f801f16287d75657e550714fe79546cd5ac4c720a7558536"
+      }
+      provision "/us/usc/t6/s681d/d/2" paragraph {
+        num "2" "(2)"
+        heading "Consultation"
+        content "The Director may consult with the Attorney General or the head of the appropriate Federal regulatory agency when making the determination under paragraph (1)."
+        hash "687a674835fc0daf4ef056aa63750580a0952c8b39a4ecac2c07aec8abc08726"
+      }
+      hash "c9555850fa7e5d7f3c206b7579e4aebd970b870ba94187462c631eaae09a727b"
+    }
+    provision "/us/usc/t6/s681d/e" subsection {
+      num "e" "(e)"
+      heading "Considerations"
+      chapeau "When determining whether to exercise the authorities provided under this section, the Director shall take into consideration—"
+      provision "/us/usc/t6/s681d/e/1" paragraph {
+        num "1" "(1)"
+        content "the complexity in determining if a covered cyber incident has occurred; and"
+        hash "a99487fd740f7071619908fd67b5c9acf0ef203e14b250d3d479328cf2fe9dbf"
+      }
+      provision "/us/usc/t6/s681d/e/2" paragraph {
+        num "2" "(2)"
+        content "prior interaction with the Agency or awareness of the covered entity of the policies and procedures of the Agency for reporting covered cyber incidents and ransom payments."
+        hash "000d8ffab13e070da0b151100e94ef0ee17c60e08275293d3c4d541b74efa157"
+      }
+      hash "b0ae4712068871fe4cd23cc32fde9050f746de6bb957d4e09d912f159139dcdb"
+    }
+    provision "/us/usc/t6/s681d/f" subsection {
+      num "f" "(f)"
+      heading "Exclusions"
+      content "This section shall not apply to a State, local, Tribal, or territorial government entity."
+      hash "df9093abe82114a84fd6bbd0ee781cafed958abe755d9595a70fd37c7c95d5c3"
+    }
+    provision "/us/usc/t6/s681d/g" subsection {
+      num "g" "(g)"
+      heading "Report to Congress"
+      chapeau "The Director shall submit to Congress an annual report on the number of times the Director—"
+      provision "/us/usc/t6/s681d/g/1" paragraph {
+        num "1" "(1)"
+        content "issued an initial request for information pursuant to subsection (b);"
+        hash "c884b58f2638d0a588af13b784b2bedae49cba742eea89caab76638f8e1b9ed9"
+      }
+      provision "/us/usc/t6/s681d/g/2" paragraph {
+        num "2" "(2)"
+        content "issued a subpoena pursuant to subsection (c); or"
+        hash "8fb0620c02f1c88c9746938dc19ab9d73a0aef121f48441ba4181fbeb388b98c"
+      }
+      provision "/us/usc/t6/s681d/g/3" paragraph {
+        num "3" "(3)"
+        content "referred a matter to the Attorney General for a civil action pursuant to subsection (c)(2)."
+        hash "9ee0a762490cef2b85858c13c8bef2b5301829ef5624c6eb19ec11cafbbbc06c"
+      }
+      hash "cbe7b59a23b8f95819d79fcb3b7efd0215dcc26dccdd755b91837d5a7f87713a"
+    }
+    provision "/us/usc/t6/s681d/h" subsection {
+      num "h" "(h)"
+      heading "Publication of the annual report"
+      chapeau "The Director shall publish a version of the annual report required under subsection (g) on the website of the Agency, which shall include, at a minimum, the number of times the Director—"
+      provision "/us/usc/t6/s681d/h/1" paragraph {
+        num "1" "(1)"
+        content "issued an initial request for information pursuant to subsection (b); or"
+        hash "cfc374562df753db46463575c433b1b65e940152bc07fe01df63840e33ad5b00"
+      }
+      provision "/us/usc/t6/s681d/h/2" paragraph {
+        num "2" "(2)"
+        content "issued a subpoena pursuant to subsection (c)."
+        hash "7f382445a9b63b51c5fce3fa7eb3ca982da0ee1ecebc610e47cea8cf4777623d"
+      }
+      hash "30831694b5fab1b9fcecbd15ff1421bab5593c2e39c5d0484449e387e8ea69c1"
+    }
+    provision "/us/usc/t6/s681d/i" subsection {
+      num "i" "(i)"
+      heading "Anonymization of reports"
+      content "The Director shall ensure any victim information contained in a report required to be published under subsection (h) be anonymized before the report is published."
+      hash "407be362f315f96812072479ef983b04c940f5423c12cf557c441fda978b93bc"
+    }
+    hash "e98667646bea03db582c10e8f89dc303f0164e9827633c996a10a9ebab813088"
+  }
+  credit "(" ["Pub. L. 107–296, title XXII, § 2244" -> "/us/pl/107/296/tXXII/s2244"] ", as added " ["Pub. L. 117–103, div. Y, § 103(a)(2)" -> "/us/pl/117/103/dY/s103/a/2"] ", Mar. 15, 2022, " ["136 Stat. 1049" -> "/us/stat/136/1049"] "; amended " ["Pub. L. 117–263, div. G, title LXXI, § 7143(e)(2)" -> "/us/pl/117/263/dG/tLXXI/s7143/e/2"] ", Dec. 23, 2022, " ["136 Stat. 3664" -> "/us/stat/136/3664"] ".)"
+  note "/us/usc/t6/s681d/note/editorialNotes/pl.117.263/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—Subsec. (b)(2). " ["Pub. L. 117–263" -> "/us/pl/117/263"] " inserted “including that " ["section 681e of this title" -> "/us/usc/t6/s681e"] " shall apply to such information in the same manner and to the same extent to information submitted in response to requests under paragraph (1) as it applies to information submitted under " ["section 681b of this title" -> "/us/usc/t6/s681b"] "” after “" ["section 681b of this title" -> "/us/usc/t6/s681b"] "”."
+    hash "9f072a722e23c58891e47ab70e6045d81e0113a7125dde5ceba6967d9bfddb7f"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be followed by a comma."
+  }
+  layers {
+    operative "e98667646bea03db582c10e8f89dc303f0164e9827633c996a10a9ebab813088"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ab6d0f415f289d4290ee6241e9c9f988fb02b657927afb30a3f81ba9eda1b658"
+  }
+}

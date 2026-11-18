@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t12/s5613" {
+  within "/us/usc/t12/ch53/schVI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5613" section {
+    num "5613" "§ 5613."
+    heading "Additional related matters"
+    provision "/us/usc/t12/s5613/a" subsection {
+      num "a" "(a)"
+      heading "Suspension of parallel Federal Deposit Insurance Act authority"
+      content "Effective upon July 21, 2010, the Corporation may not exercise its authority under " ["section 1823(c)(4)(G)(i) of this title" -> "/us/usc/t12/s1823/c/4/G/i"] " to establish any widely available debt guarantee program for which " ["section 5612 of this title" -> "/us/usc/t12/s5612"] " would provide authority."
+      hash "66562a09078f7d6615519ed5b083d627e98959a3889575766c2408faca00c1c0"
+    }
+    provision "/us/usc/t12/s5613/b" subsection {
+      num "b" "(b)"
+      heading "Omitted"
+      hash "dcf301ee79ea36226b306bafb753f4b79e42eb92ff9357f9f6634851aae82f3a"
+    }
+    provision "/us/usc/t12/s5613/c" subsection {
+      num "c" "(c)"
+      heading "Effect of default on an FDIC guarantee"
+      chapeau "If an insured depository institution or depository institution holding company (as those terms are defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] ") participating in a program under " ["section 5612 of this title" -> "/us/usc/t12/s5612"] ", or any participant in a debt guarantee program established pursuant to " ["section 1823(c)(4)(G)(i) of this title" -> "/us/usc/t12/s1823/c/4/G/i"] " defaults on any obligation guaranteed by the Corporation after July 21, 2010, the Corporation shall—"
+      provision "/us/usc/t12/s5613/c/1" paragraph {
+        num "1" "(1)"
+        content "appoint itself as receiver for the insured depository institution that defaults; and"
+        hash "42deeea8912cf4c4e30bc157ebf9b60b2f5d65a9a7d651e1ab8141214707e053"
+      }
+      provision "/us/usc/t12/s5613/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "with respect to any other participating company that is not an insured depository institution that defaults—"
+        provision "/us/usc/t12/s5613/c/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "require—"
+          provision "/us/usc/t12/s5613/c/2/A/i" clause {
+            num "i" "(i)"
+            content "consideration of whether a determination shall be made, as provided in " ["section 5383 of this title" -> "/us/usc/t12/s5383"] " to resolve the company under " ["section 5382 of this title" -> "/us/usc/t12/s5382"] "; and"
+            hash "96a52545459b6a89a9dd5102fa123cc3d6a4482f486c14afc0aba139eaf468b2"
+          }
+          provision "/us/usc/t12/s5613/c/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "the company to file a petition for bankruptcy under " ["section 301 of title 11" -> "/us/usc/t11/s301"] " if the Corporation is not appointed receiver pursuant to " ["section 5382 of this title" -> "/us/usc/t12/s5382"] " within 30 days of the date of default; or"
+            hash "cd43dfc0462b763db54f00bd2a8924e820d986d48c361c722108a8a05c1a96c1"
+          }
+          hash "187ba38a4c328d5969f8dff56d7ba2ae4d66869ce60a1165373c59aa80cb2096"
+        }
+        provision "/us/usc/t12/s5613/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "file a petition for involuntary bankruptcy on behalf of the company under " ["section 303 of title 11" -> "/us/usc/t11/s303"] "."
+          hash "50d8a4998dfb7d7e69a3504211c6238977ffb27b095dd81dc50979cecde9ed5a"
+        }
+        hash "1a48d55f32b1437b96750c0617cb38a6f88c013afa41d49e78ec4749ce7b3885"
+      }
+      hash "fe7bad78d29cbd32d5273ae62fc81857af630699727d4888bdbe2278a5af0bd6"
+    }
+    hash "305c226b6a50104e919bd2deca59c1a4a4113dd03a1c1eb726997cb23341edfc"
+  }
+  credit "(" ["Pub. L. 111–203, title XI, § 1106" -> "/us/pl/111/203/tXI/s1106"] ", July 21, 2010, " ["124 Stat. 2125" -> "/us/stat/124/2125"] ".)"
+  note "/us/usc/t12/s5613/note/editorialNotes/pl.111.203/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of " ["section 1106 of Pub. L. 111–203" -> "/us/pl/111/203/s1106"] ". Subsec. (b) of " ["section 1106 of Pub. L. 111–203" -> "/us/pl/111/203/s1106"] " amended " ["section 1823 of this title" -> "/us/usc/t12/s1823"] "."
+    hash "c3d34af2801a45f58b1b5eea43fc6fc39102545a71b94308d47d4e7d66f721a2"
+  }
+  layers {
+    operative "305c226b6a50104e919bd2deca59c1a4a4113dd03a1c1eb726997cb23341edfc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "afe4eff532e8291eaaea5c8b8d3a78dc4fa481027bc464869e443c13adc07d36"
+  }
+}

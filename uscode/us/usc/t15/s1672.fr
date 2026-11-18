@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t15/s1672" {
+  within "/us/usc/t15/ch41/schII"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s1672" section {
+    num "1672" "§ 1672."
+    heading "Definitions"
+    chapeau "For the purposes of this subchapter:"
+    provision "/us/usc/t15/s1672/a" subsection {
+      num "a" "(a)"
+      content "The term “earnings” means compensation paid or payable for personal services, whether denominated as wages, salary, commission, bonus, or otherwise, and includes periodic payments pursuant to a pension or retirement program."
+      hash "c6890eeaec4dbc127529deb96b97ed473d3198c797f849fb0838a0a8b83d7e27"
+    }
+    provision "/us/usc/t15/s1672/b" subsection {
+      num "b" "(b)"
+      content "The term “disposable earnings” means that part of the earnings of any individual remaining after the deduction from those earnings of any amounts required by law to be withheld."
+      hash "60e696295fa2d96be97511244e5cc389321f01ac10045a655f60138882871bef"
+    }
+    provision "/us/usc/t15/s1672/c" subsection {
+      num "c" "(c)"
+      content "The term “garnishment” means any legal or equitable procedure through which the earnings of any individual are required to be withheld for payment of any debt."
+      hash "32497eb4518f0c33522d1f70c5b547c9bac96d9c701255885a03b57449b167af"
+    }
+    hash "bea1a96b1b76f214dda5792941756363d2870d0b768ee2cd4cf41420d2454de3"
+  }
+  credit "(" ["Pub. L. 90–321, title III, § 302" -> "/us/pl/90/321/tIII/s302"] ", May 29, 1968, " ["82 Stat. 163" -> "/us/stat/82/163"] ".)"
+  definition "/us/usc/t15/s1672/a" {
+    term "earnings"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t15/ch41/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s1672/b" {
+    term "disposable earnings"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t15/ch41/schII"
+    basis restated
+  }
+  definition "/us/usc/t15/s1672/c" {
+    term "garnishment"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t15/ch41/schII"
+    basis restated
+  }
+  layers {
+    operative "bea1a96b1b76f214dda5792941756363d2870d0b768ee2cd4cf41420d2454de3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "44312b4c6cac2895107eaf96a6c5d8b8dea7fb3a62042eca4a9346e3bec3ff39"
+  }
+}

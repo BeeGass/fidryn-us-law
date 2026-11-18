@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t38/ptI" {
+  within "/us/usc/t38"
+  source "usc38.xml"
+  positive_law true
+  container "/us/usc/t38/ptI" part {
+    num "I" "PART I—"
+    heading "GENERAL PROVISIONS"
+    member "/us/usc/t38/ptI/ch1"
+    member "/us/usc/t38/ptI/ch3"
+    member "/us/usc/t38/ptI/ch5"
+    member "/us/usc/t38/ptI/ch7"
+    member "/us/usc/t38/ptI/ch9"
+    hash "e0263db59d921bfe30b8ccbbd64402f65f05424f9894069178b7c7ac7a45d33e"
+  }
+  note "/us/usc/t38/ptI/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83, § 2(d)(2)" -> "/us/pl/102/83/s2/d/2"] ", Aug. 6, 1991, " ["105 Stat. 402" -> "/us/stat/105/402"] ", substituted “Department of Veterans Affairs . . . 301” for “Veterans’ Administration; Officers and Employees . . . 201” in item for chapter 3 and added items for chapters 5, 7, and 9."
+    hash "1081043c3648ae6657a298be3ff7ce0b69210c0759d73d6cbdf34c5e8349530b"
+  }
+  layers {
+    operative "e0263db59d921bfe30b8ccbbd64402f65f05424f9894069178b7c7ac7a45d33e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "298254128d4f10c16f85a6bd2dd33aad72d760224c628662595bc28d2848b4fe"
+  }
+}

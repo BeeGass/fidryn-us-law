@@ -1,0 +1,99 @@
+edition 2
+module "/us/usc/t10/s988" {
+  within "/us/usc/t10/stA/ptII/ch49"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s988" section {
+    num "988" "§ 988."
+    heading "Prohibition on ownership or trading of stocks in certain companies by certain officials of the Department of Defense"
+    provision "/us/usc/t10/s988/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition.—"
+      content "Except as provided in subsection (b), a covered official of the Department of Defense may not own or purchase publicly traded stock of a company if that company is one of the 10 entities awarded the most amount of contract funds by the Department of Defense in a fiscal year during the five preceding fiscal years."
+      hash "8fae16d4a66dc0ffc0bb15b33cb21e8601dcf5ff69ad53da9da2bf32b7be9a38"
+    }
+    provision "/us/usc/t10/s988/b" subsection {
+      num "b" "(b)"
+      heading "Exceptions.—"
+      chapeau "This section shall not apply to the purchase or ownership of a publicly traded stock of a company otherwise described in subsection (a) as follows:"
+      provision "/us/usc/t10/s988/b/1" paragraph {
+        num "1" "(1)"
+        content "If the aggregate market value of the holdings of the covered official, and the spouse and minor children of the covered official, in the stock of that company, both before and after purchase (in the case of a purchase), does not exceed the de minimis threshold established in section 2640.202(a)(2) of title 5, Code of Federal Regulations."
+        hash "bfd982db9d2e9ad4c6143455b437e8743cd4eb1e7fec553d50a7dcda8aa29a15"
+      }
+      provision "/us/usc/t10/s988/b/2" paragraph {
+        num "2" "(2)"
+        content "If the stock is purchased and owned as part of an Excepted Investment Fund or mutual fund."
+        hash "dc50d6660f664a8e071157e86f230584017fc8b1dadae546cc8acfe9490578ab"
+      }
+      hash "662bee36e10a5b7b8767688e307cb5374fb28d6600b79a6833b4beaaa6e077e4"
+    }
+    provision "/us/usc/t10/s988/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s988/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “covered official of the Department of Defense” means any of the following:"
+        provision "/us/usc/t10/s988/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "A civilian appointed to a position in the Department of Defense by the President, by and with the advice and consent of the Senate."
+          hash "57d0a31541056944f155f1999aba20f9c5dba5bf927259edac168100d37b2fc9"
+        }
+        provision "/us/usc/t10/s988/c/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "If serving in a key acquisition position (as designated by the Secretary of Defense or the Secretary concerned for purposes of this section), the following:"
+          provision "/us/usc/t10/s988/c/1/B/i" clause {
+            num "i" "(i)"
+            content "A member of the armed forces in a grade above O–6."
+            hash "71e5a0184acbc6d808f085347b74ecabd8d18997cfa90b6c69eb7c1fa60caba6"
+          }
+          provision "/us/usc/t10/s988/c/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "A civilian officer or employee in a Senior Executive Service, Senior-Level, or Scientific or Professional position."
+            hash "2d12fb171d8a796a8d8e35a05599a0f2e26251ba406586e90e361bbf02f13d07"
+          }
+          hash "b6b2984f57350df7abd7a7b3592c37959d983e54c75857be0a0686dc9d2571b2"
+        }
+        hash "366e23dc1b156978d4f3bdb52d5dbbe2f36baa371967473824fdc53080cbb3be"
+      }
+      provision "/us/usc/t10/s988/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “Excepted Investment Fund” means a widely-held investment fund described in section 102(f)(8) of the Ethics in Government Act of 1978 (5 U.S.C. App.)." mark "1" 1
+        hash "6163954b48579a0729be479285dadcca7a0462866fd00736d00bcb95d0c6e81b"
+      }
+      hash "d0023ccfd1c420a9476854f7861eaa156d574aaf8d08ccd46b579537e7dcae84"
+    }
+    hash "1de495b42c3368639e31cd52a7a11177b3e2393c8b746ddc70227510ca0da4bc"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title IX, § 921(a)" -> "/us/pl/116/92/dA/tIX/s921/a"] ", Dec. 20, 2019, " ["133 Stat. 1560" -> "/us/stat/133/1560"] ".)"
+  note "/us/usc/t10/s988/note/editorialNotes/pl.95.521/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 102(f)(8) of the Ethics in Government Act of 1978, referred to in subsec. (c)(2), is " ["section 102(f)(8) of Pub. L. 95–521" -> "/us/pl/95/521/s102/f/8"] ", which was set out in the Appendix to Title 5, Government Organization and Employees, and was repealed and restated as " ["section 13104(f)(8) of Title 5" -> "/us/usc/t5/s13104/f/8"] " by " ["Pub. L. 117–286" -> "/us/pl/117/286"] ", §§ 3(c), (7), Dec. 27, 2022, " ["136 Stat. 4284" -> "/us/stat/136/4284"] ", 4361."
+    hash "0a05814537a09b04d7041e25199304c552e820e811525f229aea8ee371f2f2fe"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t10/s988/c/1" {
+    term "covered official of the Department of Defense"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s988"
+    basis enacted
+  }
+  definition "/us/usc/t10/s988/c/2" {
+    term "Excepted Investment Fund"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s988"
+    basis enacted
+  }
+  layers {
+    operative "1de495b42c3368639e31cd52a7a11177b3e2393c8b746ddc70227510ca0da4bc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f7d188a1703064c8e23ae5b032014f40f9de6d9bd6df76e308e20eef6f4cfd62"
+  }
+}

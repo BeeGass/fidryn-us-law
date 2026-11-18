@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t15/s9092" {
+  within "/us/usc/t15/ch116/schIII/ptC"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s9092" section {
+    num "9092" "§ 9092."
+    heading "Pandemic relief for aviation workers"
+    provision "/us/usc/t15/s9092/a" subsection {
+      num "a" "(a)"
+      heading "Financial assistance for employee wages, salaries, and benefits"
+      chapeau "Notwithstanding any other provision of law, to preserve aviation jobs and compensate air carrier industry workers, the Secretary shall provide financial assistance that shall exclusively be used for the continuation of payment of employee wages, salaries, and benefits to—"
+      provision "/us/usc/t15/s9092/a/1" paragraph {
+        num "1" "(1)"
+        content "passenger air carriers, in an aggregate amount up to $15,000,000,000; and"
+        hash "09167bf4cc461237f0e0a8fb4b31b92b3ef136494fb3bbe3a61d21aa6e1378cb"
+      }
+      provision "/us/usc/t15/s9092/a/2" paragraph {
+        num "2" "(2)"
+        content "contractors, in an aggregate amount up to $1,000,000,000."
+        hash "1774a949b0a741beb13d59a9cf5bf8426c36a7840456c208c81fddd6683dae84"
+      }
+      hash "9c36386598c53c78b5c710b3feed14d70f398798d9e755553754312a2ccd3461"
+    }
+    provision "/us/usc/t15/s9092/b" subsection {
+      num "b" "(b)"
+      heading "Administrative expenses"
+      content "Notwithstanding any other provision of law, the Secretary may use funds made available under " ["section 9072(b) of this title" -> "/us/usc/t15/s9072/b"] " for costs and administrative expenses associated with providing financial assistance under this part."
+      hash "659e6addc397df7bef37760aaa31d727758fccb9b20e595cd7e68ad8c8781228"
+    }
+    hash "ca16bc7eca8fe5e2e6b8f035122baa70bcf98e0f5651ecfcbbbcd186190a3f3a"
+  }
+  credit "(" ["Pub. L. 116–260, div. N, title IV, § 402" -> "/us/pl/116/260/dN/tIV/s402"] ", Dec. 27, 2020, " ["134 Stat. 2053" -> "/us/stat/134/2053"] ".)"
+  note "/us/usc/t15/s9092/note/editorialNotes/pl.116.260/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This part, referred to in subsec. (b), was in the original “this subtitle”, meaning subtitle A (§§ 401–412) of title IV of div. N of " ["Pub. L. 116–260" -> "/us/pl/116/260"] ", Dec. 27, 2020, " ["134 Stat. 2052" -> "/us/stat/134/2052"] ", which enacted this part and amended sections 9041, 9071, and 9074 of this title. For complete classification of subtitle A to the Code, see Tables."
+    hash "1952ef887c6efdd8f3cef37e691903c44d548e435d07c2fc608d5406377013cf"
+  }
+  note "/us/usc/t15/s9092/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Economic Aid to Hard-Hit Small Businesses, Nonprofits, and Venues Act, and also as part of the Consolidated Appropriations Act, 2021, and not as part of the CARES Act which in part comprises this chapter."
+    hash "bf68db707e9b77c91ae129a8c50b6f47ad3d1d26e9f1f08084671076c27f9de0"
+  }
+  layers {
+    operative "ca16bc7eca8fe5e2e6b8f035122baa70bcf98e0f5651ecfcbbbcd186190a3f3a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "14fa92d8548288daabd364c870588a1a0c45168a3354b62e67f8c5cd6df72cd3"
+  }
+}

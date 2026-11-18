@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t18/s2321" {
+  within "/us/usc/t18/ptI/ch113"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s2321" section {
+    num "2321" "§ 2321."
+    heading "Trafficking in certain motor vehicles or motor vehicle parts"
+    provision "/us/usc/t18/s2321/a" subsection {
+      num "a" "(a)"
+      content "Whoever buys, receives, possesses, or obtains control of, with intent to sell or otherwise dispose of, a motor vehicle or motor vehicle part, knowing that an identification number for such motor vehicle or part has been removed, obliterated, tampered with, or altered, shall be fined under this title or imprisoned not more than ten years, or both."
+      hash "f1a5bec7a3fdeefe35f356e86da619d7e86ac8e2872dc7a8bfaa9445a3eb61db"
+    }
+    provision "/us/usc/t18/s2321/b" subsection {
+      num "b" "(b)"
+      chapeau "Subsection (a) does not apply if the removal, obliteration, tampering, or alteration—"
+      provision "/us/usc/t18/s2321/b/1" paragraph {
+        num "1" "(1)"
+        content "is caused by collision or fire; or"
+        hash "3e81b3afb1916d1a5b5a8a3b1be3101f807a1937624ce013e31a24116d845063"
+      }
+      provision "/us/usc/t18/s2321/b/2" paragraph {
+        num "2" "(2)"
+        content "is not a violation of " ["section 511 of this title" -> "/us/usc/t18/s511"] "."
+        hash "c0c8904d6f99cfdd70a3b4b6218f8addd2c3c17de5e6328e29ca229aa01e2ac2"
+      }
+      hash "9e150ba57b58c0e8cf0de3d6d27935d2d87361b784157ebc5f022d96a66c7184"
+    }
+    provision "/us/usc/t18/s2321/c" subsection {
+      num "c" "(c)"
+      content "As used in this section, the terms “identification number” and “motor vehicle” have the meaning given those terms in " ["section 511 of this title" -> "/us/usc/t18/s511"] "."
+      hash "baba4e87353fe6843e6ea697bb7274a25ee9c7e8efe2ed3882409bae031ff272"
+    }
+    hash "67258583531d59808c7770a69031b28c5ab2ab48b0b91d070d185f151091b412"
+  }
+  credit "(Added " ["Pub. L. 98–547, title II, § 204(a)" -> "/us/pl/98/547/tII/s204/a"] ", Oct. 25, 1984, " ["98 Stat. 2770" -> "/us/stat/98/2770"] ", § 2320; renumbered § 2321, " ["Pub. L. 99–646, § 42(a)" -> "/us/pl/99/646/s42/a"] ", Nov. 10, 1986, " ["100 Stat. 3601" -> "/us/stat/100/3601"] "; amended " ["Pub. L. 103–322, title XXXIII, § 330016(1)(N)" -> "/us/pl/103/322/tXXXIII/s330016/1/N"] ", Sept. 13, 1994, " ["108 Stat. 2148" -> "/us/stat/108/2148"] ".)"
+  note "/us/usc/t18/s2321/note/editorialNotes/pl.103.322/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—Subsec. (a). " ["Pub. L. 103–322" -> "/us/pl/103/322"] " substituted “fined under this title” for “fined not more than $20,000”."
+    hash "0f370cfaa1103041b458fc4946d08af4c2e76ba3a29eba84edcfe2be52d4d49d"
+  }
+  definition "/us/usc/t18/s2321/c" {
+    term "identification number"
+    term "motor vehicle"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t18/s2321"
+    basis enacted
+    borrowed_from "/us/usc/t18/s511"
+  }
+  layers {
+    operative "67258583531d59808c7770a69031b28c5ab2ab48b0b91d070d185f151091b412"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "46bd75eb408f2156118bf8f7c64db8f0335122860e767d73df55d459bff91456"
+  }
+}

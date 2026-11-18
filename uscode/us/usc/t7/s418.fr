@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s418" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s418" section {
+    num "418" "§ 418."
+    heading "Transferred"
+    status transferred
+    hash "db96f199d56e5c6981de22819404c00d7ee21230255cf060c618d054e6aee24a"
+  }
+  note "/us/usc/t7/s418/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 418 was editorially reclassified as " ["section 2207c of this title" -> "/us/usc/t7/s2207c"] "."
+    hash "f31780102a568e46abb4df723ce126b3cde136176106a397e54865f075ff3060"
+  }
+  layers {
+    operative "db96f199d56e5c6981de22819404c00d7ee21230255cf060c618d054e6aee24a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3c93138f6d5849c43f60ad6d3a1b708032059ad274ec8c0a6c62e8b004b99fcb"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s451" {
+  within "/us/usc/t25/ch14/schII/ptB"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s451" section {
+    num "451" "§ 451."
+    heading "Transferred"
+    status transferred
+    hash "eb86d6854bbdff5d1b55b3054245d5b220c9697de5cdd19def2a2edac5a50a9f"
+  }
+  note "/us/usc/t25/s451/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 451 was editorially reclassified as " ["section 5341 of this title" -> "/us/usc/t25/s5341"] "."
+    hash "fd32abafec3b9b86d3088dc2b75b781ed3b11f74d6dc2dc98e7bbc93d7f4769d"
+  }
+  layers {
+    operative "eb86d6854bbdff5d1b55b3054245d5b220c9697de5cdd19def2a2edac5a50a9f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d5246cd16e7ba40c7d48f1f11e813493bd375616e9344e4c0eacddb7a1ed8d56"
+  }
+}

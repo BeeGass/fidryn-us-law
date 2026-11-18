@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t16/s7912" {
+  within "/us/usc/t16/ch98/schII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7912" section {
+    num "7912" "§ 7912."
+    heading "Federal land open to hunting, fishing, and recreational shooting"
+    provision "/us/usc/t16/s7912/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Subject to subsection (b), Federal land shall be open to hunting, fishing, and recreational shooting, in accordance with applicable law, unless the Secretary concerned closes an area in accordance with " ["section 7913 of this title" -> "/us/usc/t16/s7913"] "."
+      hash "79c23cc8259b7e42fa460de15dfbef27fde8b2c9885b33a601c62b6717a66320"
+    }
+    provision "/us/usc/t16/s7912/b" subsection {
+      num "b" "(b)"
+      heading "Effect of part"
+      content "Nothing in this subchapter opens to hunting, fishing, or recreational shooting any land that is not open to those activities as of March 12, 2019."
+      hash "a07bf16269f2909cc3a5071a3f50ae089d3663f18aeebeeb3a97da0b9f33f926"
+    }
+    hash "ddc24637ea5d32ecac0b5e6e9e09eb73c58917909e640be95784ce08fd48e481"
+  }
+  credit "(" ["Pub. L. 116–9, title IV, § 4102" -> "/us/pl/116/9/tIV/s4102"] ", Mar. 12, 2019, " ["133 Stat. 757" -> "/us/stat/133/757"] ".)"
+  layers {
+    operative "ddc24637ea5d32ecac0b5e6e9e09eb73c58917909e640be95784ce08fd48e481"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7fa98a0334c21a7f2d70d02ee696a94e8c4188cd80fa1598887ecab097805b4f"
+  }
+}

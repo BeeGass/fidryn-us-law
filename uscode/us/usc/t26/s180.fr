@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t26/s180" {
+  within "/us/usc/t26/stA/ch1/schB/ptVI"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s180" section {
+    num "180" "§ 180."
+    heading "Expenditures by farmers for fertilizer, etc."
+    provision "/us/usc/t26/s180/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "A taxpayer engaged in the business of farming may elect to treat as expenses which are not chargeable to capital account expenditures (otherwise chargeable to capital account) which are paid or incurred by him during the taxable year for the purchase or acquisition of fertilizer, lime, ground limestone, marl, or other materials to enrich, neutralize, or condition land used in farming, or for the application of such materials to such land. The expenditures so treated shall be allowed as a deduction."
+      hash "e9e6aa7e02025ff96a03a69a8356553f0ec6034858c88385fb89c6773a19c8e0"
+    }
+    provision "/us/usc/t26/s180/b" subsection {
+      num "b" "(b)"
+      heading "Land used in farming"
+      content "For purposes of subsection (a), the term “land used in farming” means land used (before or simultaneously with the expenditures described in subsection (a)) by the taxpayer or his tenant for the production of crops, fruits, or other agricultural products or for the sustenance of livestock."
+      hash "54cd5a4cc50e890e11e5462927544b93024aead9e76bcab235c7af6d15914b9b"
+    }
+    provision "/us/usc/t26/s180/c" subsection {
+      num "c" "(c)"
+      heading "Election"
+      content "The election under subsection (a) for any taxable year shall be made within the time prescribed by law (including extensions thereof) for filing the return for such taxable year. Such election shall be made in such manner as the Secretary may by regulations prescribe. Such election may not be revoked except with the consent of the Secretary."
+      hash "e7608777392486fe81c9f7b75fb8cce908a518336bdbf61b109c55acbc2efc87"
+    }
+    hash "3a5afbe69363e99c72477aef2e59d8f1ee889cfb6ffc154583c84c96e49841b7"
+  }
+  credit "(Added " ["Pub. L. 86–779, § 6(a)" -> "/us/pl/86/779/s6/a"] ", Sept. 14, 1960, " ["74 Stat. 1001" -> "/us/stat/74/1001"] "; amended " ["Pub. L. 94–455, title XIX, § 1906(b)(13)(A)" -> "/us/pl/94/455/tXIX/s1906/b/13/A"] ", Oct. 4, 1976, " ["90 Stat. 1834" -> "/us/stat/90/1834"] ".)"
+  note "/us/usc/t26/s180/note/editorialNotes/pl.94.455/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—Subsec. (c). " ["Pub. L. 94–455" -> "/us/pl/94/455"] " struck out “or his delegate” after “Secretary”."
+    hash "29383194aee99454900615102a363c34d121ff4931ea139733c89e286b8dd058"
+  }
+  note "/us/usc/t26/s180/note/statutoryNotes/pl.86.779/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 86–779, § 6(d)" -> "/us/pl/86/779/s6/d"] ", Sept. 14, 1960, " ["74 Stat. 1001" -> "/us/stat/74/1001"] ", provided that:"
+    quoted "/us/pl/86/779/s6/d" {
+      p "“The amendments made by subsections (a), (b), and (c) [enacting this section and amending " ["section 263 of this title" -> "/us/usc/t26/s263"] "] shall apply to taxable years beginning after December 31, 1959.”"
+    }
+    hash "71825d1ca36fb1aa5f2c5b9ae7d07dbe14e79df5581bf427ac661f756cc19716"
+  }
+  definition "/us/usc/t26/s180/b" {
+    term "land used in farming"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "3a5afbe69363e99c72477aef2e59d8f1ee889cfb6ffc154583c84c96e49841b7"
+    enacted "d1ae41a15cbadd7a5a57afc8c9d492ef016878c071a00707b156555c8276b366"
+    editorial "81a319b190e5fe4f04ff435189107272f2b8fc2f7d19ed58d0ba11a6025409f7"
+  }
+}

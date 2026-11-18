@@ -1,0 +1,100 @@
+edition 2
+module "/us/usc/t15/s6312" {
+  within "/us/usc/t15/ch89"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s6312" section {
+    num "6312" "§ 6312."
+    heading "Professional boxing matches conducted on Indian reservations"
+    provision "/us/usc/t15/s6312/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "For purposes of this section, the following definitions shall apply:"
+      provision "/us/usc/t15/s6312/a/1" paragraph {
+        num "1" "(1)"
+        heading "Indian tribe"
+        content "The term “Indian tribe” has the same meaning as in " ["section 5304(e) of title 25" -> "/us/usc/t25/s5304/e"] "."
+        hash "8bffb9e8dc216332f7ea41119e9e897ad21c4c6a4c72b4c27b3c08c1f9797584"
+      }
+      provision "/us/usc/t15/s6312/a/2" paragraph {
+        num "2" "(2)"
+        heading "Reservation"
+        content "The term “reservation” means the geographically defined area over which a tribal organization exercises governmental jurisdiction."
+        hash "e59b0d599fbe7b8649e905a858e2e348a832cc004fdc45e23aae875599091d9b"
+      }
+      provision "/us/usc/t15/s6312/a/3" paragraph {
+        num "3" "(3)"
+        heading "Tribal organization"
+        content "The term “tribal organization” has the same meaning as in section 5304(l) of title 25."
+        hash "e4e1d8b5ac77ab1eb6cac7291130c4119f4ec42bc3d10e4f29b968e6fc6c5355"
+      }
+      hash "c9fd3b883a6b0493f1c48d9f2020f71197de9dae1c99ea4fb8ddf27a1ed22a3d"
+    }
+    provision "/us/usc/t15/s6312/b" subsection {
+      num "b" "(b)"
+      heading "Requirements"
+      provision "/us/usc/t15/s6312/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Notwithstanding any other provision of law, a tribal organization of an Indian tribe may, upon the initiative of the tribal organization—"
+        provision "/us/usc/t15/s6312/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "regulate professional boxing matches held within the reservation under the jurisdiction of that tribal organization; and"
+          hash "9db07c9b81af972f7cc2fb8a7aede64c14eb4ab116de366ade9086bbaff6bb0f"
+        }
+        provision "/us/usc/t15/s6312/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "carry out that regulation or enter into a contract with a boxing commission to carry out that regulation."
+          hash "ead8e071d58bcadb0e15dd6e1ac65069a58fd685c79c0189bc93c6fc0df3ca3b"
+        }
+        hash "0137f65cfb053ea0f209bfeede723ecb110613bf2ac950735857d40274e15013"
+      }
+      provision "/us/usc/t15/s6312/b/2" paragraph {
+        num "2" "(2)"
+        heading "Standards and licensing"
+        chapeau "If a tribal organization regulates professional boxing matches pursuant to paragraph (1), the tribal organization shall, by tribal ordinance or resolution, establish and provide for the implementation of health and safety standards, licensing requirements, and other requirements relating to the conduct of professional boxing matches that are at least as restrictive as—"
+        provision "/us/usc/t15/s6312/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the otherwise applicable standards and requirements of a State in which the reservation is located; or"
+          hash "955dbe111e25098102da24410afdb5b2eb4e7554fb6884744abbcf4c3c2bc869"
+        }
+        provision "/us/usc/t15/s6312/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the most recently published version of the recommended regulatory guidelines certified and published by the Association of Boxing Commissions."
+          hash "01b62af806313790aa4382f79d620cc7a4cfd074210a43f112bf92128d115de7"
+        }
+        hash "f5e99fef1389bf03e6b7b85d5dcd295c1b52149a314e5b357adb2cb7bca51cf5"
+      }
+      hash "e30b824c801cd37ebb2bee66ea311d3564e215eca2698225a2088378e79cc8c7"
+    }
+    hash "996b7beb5c9794433c33e1ec63989fc4bae4c5cb2b1c8911475815c8d0bfca13"
+  }
+  credit "(" ["Pub. L. 104–272, § 21" -> "/us/pl/104/272/s21"] ", formerly § 13, Oct. 9, 1996, " ["110 Stat. 3313" -> "/us/stat/110/3313"] "; renumbered § 21, " ["Pub. L. 106–210, § 4(1)" -> "/us/pl/106/210/s4/1"] ", May 26, 2000, " ["114 Stat. 322" -> "/us/stat/114/322"] ".)"
+  note "/us/usc/t15/s6312/note/statutoryNotes/pl.104.272/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 1, 1997, see " ["section 23 of Pub. L. 104–272" -> "/us/pl/104/272/s23"] ", set out as a note under " ["section 6301 of this title" -> "/us/usc/t15/s6301"] "."
+    hash "b03ef1351f1aa255a0fdb2e3c1c96e6107adb0c9bc0152c242beba5b7c2db2ed"
+  }
+  definition "/us/usc/t15/s6312/a/1" {
+    term "Indian tribe"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t15/s6312"
+    basis restated
+    borrowed_from "/us/usc/t25/s5304/e"
+  }
+  definition "/us/usc/t15/s6312/a/2" {
+    term "reservation"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t15/s6312"
+    basis restated
+  }
+  layers {
+    operative "996b7beb5c9794433c33e1ec63989fc4bae4c5cb2b1c8911475815c8d0bfca13"
+    enacted "53279bef581b4a8dd0d1c4371a3b8aa857f256685a01db8d7dd7a03b0e1a0726"
+    editorial "2a3259fa377f8a8ec1fb8afa5e3c41aed361ce3d8dddfd804e73ee18f14553ee"
+  }
+}

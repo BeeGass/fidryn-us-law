@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t12/s4306" {
+  within "/us/usc/t12/ch44"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4306" section {
+    num "4306" "§ 4306."
+    heading "Payment of interest"
+    provision "/us/usc/t12/s4306/a" subsection {
+      num "a" "(a)"
+      heading "Calculated on full amount of principal"
+      content "Interest on an interest-bearing account at any depository institution shall be calculated by such institution on the full amount of principal in the account for each day of the stated calculation period at the rate or rates of interest disclosed pursuant to this chapter."
+      hash "5f197ada8cbe92ac2da6438421829f40c83fcbd556bc45d4c4cfc96879f1e445"
+    }
+    provision "/us/usc/t12/s4306/b" subsection {
+      num "b" "(b)"
+      heading "No particular method of compounding interest required"
+      content "Subsection (a) shall not be construed as prohibiting or requiring the use of any particular method of compounding or crediting of interest."
+      hash "67737a156144a9b7dc2f965cb4142422be7b8eeea496add0e0cfe435135a2f3b"
+    }
+    provision "/us/usc/t12/s4306/c" subsection {
+      num "c" "(c)"
+      heading "Date by which interest must accrue"
+      content "Interest on accounts that are subject to this chapter shall begin to accrue not later than the business day specified for interest-bearing accounts in " ["section 4005 of this title" -> "/us/usc/t12/s4005"] ", subject to subsections (b) and (c) of such section."
+      hash "41ea3cb3712ae75c531baae094c488e4c5a4828ecfbbf0d9ff9787f245ddd6d9"
+    }
+    hash "f478708d682ec43356a6c43dbe967c9755f1315ca5892cc2f4098aa54fa50eb6"
+  }
+  credit "(" ["Pub. L. 102–242, title II, § 267" -> "/us/pl/102/242/tII/s267"] ", Dec. 19, 1991, " ["105 Stat. 2338" -> "/us/stat/105/2338"] "; " ["Pub. L. 102–550, title XVI, § 1604(e)(2)(B)" -> "/us/pl/102/550/tXVI/s1604/e/2/B"] ", (C), Oct. 28, 1992, " ["106 Stat. 4084" -> "/us/stat/106/4084"] ".)"
+  note "/us/usc/t12/s4306/note/editorialNotes/pl.102.550/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1992—Subsecs. (a), (c). " ["Pub. L. 102–550" -> "/us/pl/102/550"] " made technical amendment to references to “this chapter” to reflect correction of corresponding provision of original act."
+    hash "03b858bdbd90e50e0fdd7ad90e500ce1631d7b6e0f0fe5a991cd9c6eee0e96e2"
+  }
+  note "/us/usc/t12/s4306/note/statutoryNotes/pl.102.550/effective-date-of-1992-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1992 Amendment"
+    p "Amendment by " ["Pub. L. 102–550" -> "/us/pl/102/550"] " effective as if included in the Federal Deposit Insurance Corporation Improvement Act of 1991, " ["Pub. L. 102–242" -> "/us/pl/102/242"] ", as of Dec. 19, 1991, see " ["section 1609(a) of Pub. L. 102–550" -> "/us/pl/102/550/s1609/a"] ", set out as a note under " ["section 191 of this title" -> "/us/usc/t12/s191"] "."
+    hash "13729845dd06c70a1ecc1bc4b4360b648be8bde3739146c9737f0ef23e88b2ad"
+  }
+  layers {
+    operative "f478708d682ec43356a6c43dbe967c9755f1315ca5892cc2f4098aa54fa50eb6"
+    enacted "9f99200ddfa97749e2795974476e2018672e1a4fafa382fd67f4dda793265be5"
+    editorial "26db2c8c598a6b9c97a371abdbd3e6d19af93c9f32cb323eefb76c74d73f1c15"
+  }
+}

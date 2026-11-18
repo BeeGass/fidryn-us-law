@@ -1,0 +1,113 @@
+edition 2
+module "/us/usc/t10/s709" {
+  within "/us/usc/t10/stA/ptII/ch40"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s709" section {
+    num "709" "§ 709."
+    heading "Emergency leave of absence"
+    provision "/us/usc/t10/s709/a" subsection {
+      num "a" "(a)"
+      heading "Emergency Leave of Absence.—"
+      content "The Secretary concerned may grant a member of the armed forces emergency leave of absence for a qualifying emergency."
+      hash "eac6a8c7c8229a2a4edb7b130fb00f80442bafdf5d8bb52291a8ebec03c3a44b"
+    }
+    provision "/us/usc/t10/s709/b" subsection {
+      num "b" "(b)"
+      heading "Limitations.—"
+      chapeau "An emergency leave of absence under this section—"
+      provision "/us/usc/t10/s709/b/1" paragraph {
+        num "1" "(1)"
+        content "may be granted only once for any member;"
+        hash "18df24ec3796345dbb2c65ce23983bda1386aa1d79ab4130244b1aa7abc4c2c6"
+      }
+      provision "/us/usc/t10/s709/b/2" paragraph {
+        num "2" "(2)"
+        content "may be granted only to prevent the member from entering unearned leave status or excess leave status; and"
+        hash "ae11f1f25116f5ac1a99f01590705375aaea73b3010a0cb77a89bc73bfc67d8b"
+      }
+      provision "/us/usc/t10/s709/b/3" paragraph {
+        num "3" "(3)"
+        content "may not extend for a period of more than 14 days."
+        hash "906c0e63f11f2ced35ce4eec4c3100ea4de540cfb957a14320afa918bb00ace8"
+      }
+      hash "c65035cfcd4e18566544545e74984c6257a59cfb7f9b8fe2a6c812cac30ce9d9"
+    }
+    provision "/us/usc/t10/s709/c" subsection {
+      num "c" "(c)"
+      heading "Qualifying Emergency.—"
+      chapeau "In this section, the term “qualifying emergency”, with respect to a member of the armed forces, means a circumstance that—"
+      provision "/us/usc/t10/s709/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "is due to—"
+        provision "/us/usc/t10/s709/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "a medical condition of a member of the immediate family of the member; or"
+          hash "a567b60a5e01cbec0e6a4cadf9748df4add54e8b2849f1a9ee987d21dfd9fa62"
+        }
+        provision "/us/usc/t10/s709/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "any other hardship that the Secretary concerned determines appropriate for purposes of this section; and"
+          hash "7a1a3ac0a5c9918324255e179d1b53394b92d8c769103581290009a4ca443eeb"
+        }
+        hash "514514b0edf857f13bec7119f8747d1c90ad5f1298297aa392468581ac76d3b1"
+      }
+      provision "/us/usc/t10/s709/c/2" paragraph {
+        num "2" "(2)"
+        content "is verified to the Secretary’s satisfaction based upon information or opinion from a source in addition to the member that the Secretary considers to be objective and reliable."
+        hash "1354ef4a0bbf00782fb557167aa7f8d78c4f563efc179c5ed6d83bdfdadaa8b6"
+      }
+      hash "70a827ee38f796278da8225f9988ddb22472440674a361fb9fda76433fb7fb17"
+    }
+    provision "/us/usc/t10/s709/d" subsection {
+      num "d" "(d)"
+      heading "Military Department Regulations.—"
+      content "Regulations prescribed under this section by the Secretaries of the military department shall be as uniform as practicable and shall be subject to approval by the Secretary of Defense."
+      hash "4ab24be8ced14e8f5f8cfeee258af4cc67d5061894e09df97875149b6c612b0b"
+    }
+    provision "/us/usc/t10/s709/e" subsection {
+      num "e" "(e)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s709/e/1" paragraph {
+        num "1" "(1)"
+        content "The term “unearned leave status” means leave approved to be used by a member of the armed forces that exceeds the amount of leave credit that has been accrued as a result of the member’s active service and that has not been previously used by the member."
+        hash "9e8db24e83ce644f52ff7490f60f9599625ded433910a2f34c4216cf7338b6d3"
+      }
+      provision "/us/usc/t10/s709/e/2" paragraph {
+        num "2" "(2)"
+        content "The term “excess leave status” means leave approved to be used by a member of the armed forces that is unearned leave for which a member is unable to accrue leave credit during the member’s current term of service before the member’s separation."
+        hash "34cd15a240907113e15b11eb85f3092f4a44a4921c8ecc4d3d55acbcf98943c4"
+      }
+      hash "0236113fe7d6903b6f6e19e92e3bf238d7650ada44ca589ee1389b256503e4c8"
+    }
+    hash "bdbe944594c8f5af09d60d8c58722f4f66ed9fcb19ef471da123109c147fb3bc"
+  }
+  credit "(Added " ["Pub. L. 107–314, div. A, title V, § 572(a)" -> "/us/pl/107/314/dA/tV/s572/a"] ", Dec. 2, 2002, " ["116 Stat. 2557" -> "/us/stat/116/2557"] ".)"
+  definition "/us/usc/t10/s709/c" {
+    term "qualifying emergency"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s709"
+    basis enacted
+  }
+  definition "/us/usc/t10/s709/e/1" {
+    term "unearned leave status"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s709"
+    basis enacted
+  }
+  definition "/us/usc/t10/s709/e/2" {
+    term "excess leave status"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s709"
+    basis enacted
+  }
+  layers {
+    operative "bdbe944594c8f5af09d60d8c58722f4f66ed9fcb19ef471da123109c147fb3bc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "11e5dc1128e6b595a7c75724cdd6d11cb5cbd216ca1c907d4f62786955b2c428"
+  }
+}

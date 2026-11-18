@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t47/s1404" {
+  within "/us/usc/t47/ch13"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s1404" section {
+    num "1404" "§ 1404."
+    heading "National security restrictions on use of funds and auction participation"
+    provision "/us/usc/t47/s1404/a" subsection {
+      num "a" "(a)"
+      heading "Use of funds"
+      content "No funds made available by subchapter II or III may be used to make payments under a contract to a person described in subsection (c)."
+      hash "8c7554618825581f52878c1d5b0a692dbd1c88f016d73082abeb5f44b1612634"
+    }
+    provision "/us/usc/t47/s1404/b" subsection {
+      num "b" "(b)"
+      heading "Auction participation"
+      chapeau "A person described in subsection (c) may not participate in a system of competitive bidding under " ["section 309(j) of this title" -> "/us/usc/t47/s309/j"] "—"
+      provision "/us/usc/t47/s1404/b/1" paragraph {
+        num "1" "(1)"
+        content "that is required to be conducted by this chapter; or"
+        hash "2f02afebf1af7f29b221c1fa1fab8e3f8c6abb166ff9c4e4ef87f02b9c3fa62e"
+      }
+      provision "/us/usc/t47/s1404/b/2" paragraph {
+        num "2" "(2)"
+        content "in which any spectrum usage rights for which licenses are being assigned were made available under clause (i) of subparagraph (G) of paragraph (8) of such section, as added by section 6402."
+        hash "d218426cbfe881a597438ad7f36ad97d597504c468bd52874696fd9e1097f569"
+      }
+      hash "31ed02434e9156a9c107acf9e257953d39e9b49866f8c1ee32bd7d7163f00a16"
+    }
+    provision "/us/usc/t47/s1404/c" subsection {
+      num "c" "(c)"
+      heading "Person described"
+      content "A person described in this subsection is a person who has been, for reasons of national security, barred by any agency of the Federal Government from bidding on a contract, participating in an auction, or receiving a grant."
+      hash "df9309a0748602aa61f7c1ebaa5659106fdf1a8d6656b761f401a1795fba1947"
+    }
+    hash "3aeab5a12e37b19fcec0f459437e1f1864903dce434f6240211c7ab5d82bcccc"
+  }
+  credit "(" ["Pub. L. 112–96, title VI, § 6004" -> "/us/pl/112/96/tVI/s6004"] ", Feb. 22, 2012, " ["126 Stat. 205" -> "/us/stat/126/205"] ".)"
+  note "/us/usc/t47/s1404/note/editorialNotes/pl.112.96/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 6402, referred to in subsec. (b)(2), is " ["section 6402 of Pub. L. 112–96" -> "/us/pl/112/96/s6402"] ", which amended " ["section 309 of this title" -> "/us/usc/t47/s309"] "."
+    hash "a242ca6fddddebe275be55a7542bdd6f4fc2d8bd9b30747b14fc1bb19e76819c"
+  }
+  layers {
+    operative "3aeab5a12e37b19fcec0f459437e1f1864903dce434f6240211c7ab5d82bcccc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "996f787a1e8787699832a90ca6b829c94289f246cf518c21c6d51d6f4feff0ae"
+  }
+}

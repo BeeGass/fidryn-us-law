@@ -1,0 +1,359 @@
+edition 2
+module "/us/usc/t26/s221" {
+  within "/us/usc/t26/stA/ch1/schB/ptVII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s221" section {
+    num "221" "§ 221."
+    heading "Interest on education loans"
+    provision "/us/usc/t26/s221/a" subsection {
+      num "a" "(a)"
+      heading "Allowance of deduction"
+      content "In the case of an individual, there shall be allowed as a deduction for the taxable year an amount equal to the interest paid by the taxpayer during the taxable year on any qualified education loan."
+      hash "ca61a1497d8470282f9dea08a45d59f5fbaa202163f50d5f85a35d4874edc8ad"
+    }
+    provision "/us/usc/t26/s221/b" subsection {
+      num "b" "(b)"
+      heading "Maximum deduction"
+      provision "/us/usc/t26/s221/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Except as provided in paragraph (2), the deduction allowed by subsection (a) for the taxable year shall not exceed $2,500."
+        hash "b0534a35f529189df7d1d7a03ac95a69fe4ba5dddc9bc8b19f50046a3ff8e50f"
+      }
+      provision "/us/usc/t26/s221/b/2" paragraph {
+        num "2" "(2)"
+        heading "Limitation based on modified adjusted gross income"
+        provision "/us/usc/t26/s221/b/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "The amount which would (but for this paragraph) be allowable as a deduction under this section shall be reduced (but not below zero) by the amount determined under subparagraph (B)."
+          hash "d970e40eed1dacce022808abf4b6e9c93f517e03fdf9c8b68934155ce5860290"
+        }
+        provision "/us/usc/t26/s221/b/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Amount of reduction"
+          chapeau "The amount determined under this subparagraph is the amount which bears the same ratio to the amount which would be so taken into account as—"
+          provision "/us/usc/t26/s221/b/2/B/i" clause {
+            num "i" "(i)"
+            chapeau "the excess of—"
+            provision "/us/usc/t26/s221/b/2/B/i/I" subclause {
+              num "I" "(I)"
+              content "the taxpayer’s modified adjusted gross income for such taxable year, over"
+              hash "48af8ab54e514e7994ef8eaf97f439a8d4473c0dec895265b85a7c5898aa8237"
+            }
+            provision "/us/usc/t26/s221/b/2/B/i/II" subclause {
+              num "II" "(II)"
+              content "$50,000 ($100,000 in the case of a joint return), bears to"
+              hash "f23f316eb7df7c0078d51b3ab7e9770eaa95e8f8f11fb24451e5d348cb0c0080"
+            }
+            hash "62204332dc1a0512605f7106ebf4db0cae22a0213ff5b0e52fe19bf8861fdb29"
+          }
+          provision "/us/usc/t26/s221/b/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "$15,000 ($30,000 in the case of a joint return)."
+            hash "b1dcae3c80cfe2e9b0bf81d9b2ef4ea4fda5f74902eedc8b2bf812ae1513eb53"
+          }
+          hash "86ff948bed8599d747c620f458bde31d96edb18cbf3fbb1989b492ff6cbd3e93"
+        }
+        provision "/us/usc/t26/s221/b/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Modified adjusted gross income"
+          chapeau "The term “modified adjusted gross income” means adjusted gross income determined—"
+          provision "/us/usc/t26/s221/b/2/C/i" clause {
+            num "i" "(i)"
+            content "without regard to this section and sections 85(c)" mark "1" 1 " 911, 931, and 933, and"
+            hash "59955b66e4bab51ca013290598d15fcaceb44d941bd0c9c4c82924ea080c7fe4"
+          }
+          provision "/us/usc/t26/s221/b/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "after application of sections 86, 135, 137, 219, and 469."
+            hash "38debac1251b2dcdb113b600fba874ef9a39408904d5ebf615a67215902251ae"
+          }
+          hash "c7b24fd24ff5b3670c4552f76b26777d2b14d4f153be2f467ad2b14adceea0db"
+        }
+        hash "1511a16bf2b81663012db6632df05820ac43367016f203e62559fe9c3330b916"
+      }
+      hash "2dfae4ec96d74929aa35c5903b30790490c7e238aabc05360c86d575ee2752cc"
+    }
+    provision "/us/usc/t26/s221/c" subsection {
+      num "c" "(c)"
+      heading "Dependents not eligible for deduction"
+      content "No deduction shall be allowed by this section to an individual for the taxable year if a deduction under section 151 with respect to such individual is allowed to another taxpayer for the taxable year beginning in the calendar year in which such individual’s taxable year begins."
+      hash "13cfd3ee49d69fb1e495f6c29628da184ccc14a012d0b1dbca8a07073d5433e9"
+    }
+    provision "/us/usc/t26/s221/d" subsection {
+      num "d" "(d)"
+      heading "Definitions"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s221/d/1" paragraph {
+        num "1" "(1)"
+        heading "Qualified education loan"
+        chapeau "The term “qualified education loan” means any indebtedness incurred by the taxpayer solely to pay qualified higher education expenses—"
+        provision "/us/usc/t26/s221/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "which are incurred on behalf of the taxpayer, the taxpayer’s spouse, or any dependent of the taxpayer as of the time the indebtedness was incurred,"
+          hash "3aee6acfa4aec2a78d4aae30a0caa6a574b4ee00aeae685219ade1766029affc"
+        }
+        provision "/us/usc/t26/s221/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "which are paid or incurred within a reasonable period of time before or after the indebtedness is incurred, and"
+          hash "fabfb82ba19974a7a5fe068c47c5004fc8e4ae9cc0463de67eede712b22a1942"
+        }
+        provision "/us/usc/t26/s221/d/1/C" subparagraph {
+          num "C" "(C)"
+          content "which are attributable to education furnished during a period during which the recipient was an eligible student."
+          hash "0a40dc7b9386979c278af031530e02c9ff9a07acf988ea9ef99d51324acc2777"
+        }
+        continuation "Such term includes indebtedness used to refinance indebtedness which qualifies as a qualified education loan. The term “qualified education loan” shall not include any indebtedness owed to a person who is related (within the meaning of section 267(b) or 707(b)(1)) to the taxpayer or to any person by reason of a loan under any qualified employer plan (as defined in section 72(p)(4)) or under any contract referred to in section 72(p)(5)."
+        hash "a55b1debccd7ecd9c09ce1d0a6f46c4abf55e8179d58334e68c6db935c1c8d2b"
+      }
+      provision "/us/usc/t26/s221/d/2" paragraph {
+        num "2" "(2)"
+        heading "Qualified higher education expenses"
+        chapeau "The term “qualified higher education expenses” means the cost of attendance (as defined in section 472 of the Higher Education Act of 1965, " ["20 U.S.C. 1087" -> "/us/usc/t20/s1087"] "ll, as in effect on the day before the date of the enactment of the Taxpayer Relief Act of 1997) at an eligible educational institution, reduced by the sum of—"
+        provision "/us/usc/t26/s221/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "the amount excluded from gross income under section 127, 135, 529, or 530 by reason of such expenses, and"
+          hash "37d9ac9af0760e6cd467f3e73295ca6e064d6610760dd64355d4a8b80c173f5e"
+        }
+        provision "/us/usc/t26/s221/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "the amount of any scholarship, allowance, or payment described in section 25A(g)(2)."
+          hash "7924f9fc23adaa95240d966b3424a0ebcefa067a95174f006ff8f79dbbdb6640"
+        }
+        continuation "For purposes of the preceding sentence, the term “eligible educational institution” has the same meaning given such term by section 25A(f)(2), except that such term shall also include an institution conducting an internship or residency program leading to a degree or certificate awarded by an institution of higher education, a hospital, or a health care facility which offers postgraduate training."
+        hash "e4b0e1e18a40280feda472581d38266418fdbdcce71dde2530ae0ad1b3fc3c5f"
+      }
+      provision "/us/usc/t26/s221/d/3" paragraph {
+        num "3" "(3)"
+        heading "Eligible student"
+        content "The term “eligible student” has the meaning given such term by section 25A(b)(3)."
+        hash "1777c6685b389268ac3e1872144e51c0030a7997f033bcfb95e1a58441323c29"
+      }
+      provision "/us/usc/t26/s221/d/4" paragraph {
+        num "4" "(4)"
+        heading "Dependent"
+        content "The term “dependent” has the meaning given such term by section 152 (determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof)."
+        hash "c20e1f0009f5dcc8f68294d9b28fdc699d1b018c7657b2fea29297611a27b34b"
+      }
+      hash "f050afbb3b233a31f7db6ececc123e0bb7223e7cc262c694300a11b8a4e7e630"
+    }
+    provision "/us/usc/t26/s221/e" subsection {
+      num "e" "(e)"
+      heading "Special rules"
+      provision "/us/usc/t26/s221/e/1" paragraph {
+        num "1" "(1)"
+        heading "Denial of double benefit"
+        content "No deduction shall be allowed under this section for any amount for which a deduction is allowable under any other provision of this chapter, or for which an exclusion is allowable under section 127 to the taxpayer by reason of the payment by the taxpayer’s employer of any indebtedness on a qualified education loan of the taxpayer. The deduction otherwise allowable under subsection (a) (prior to the application of subsection (b)) to the taxpayer for any taxable year shall be reduced (but not below zero) by so much of the distributions treated as a qualified higher education expense under section 529(c)(9) with respect to loans of the taxpayer as would be includible in gross income under section 529(c)(3)(A) for such taxable year but for such treatment."
+        hash "eb8bd680c0a06cb6548e559553b7a68c15da9dd8b647ad159de1b7575c4eea99"
+      }
+      provision "/us/usc/t26/s221/e/2" paragraph {
+        num "2" "(2)"
+        heading "Married couples must file joint return"
+        content "If the taxpayer is married at the close of the taxable year, the deduction shall be allowed under subsection (a) only if the taxpayer and the taxpayer’s spouse file a joint return for the taxable year."
+        hash "37655362c05717c7b11a2c238cb0f2a51eb932de4d8b93264e0f523e33d25e19"
+      }
+      provision "/us/usc/t26/s221/e/3" paragraph {
+        num "3" "(3)"
+        heading "Marital status"
+        content "Marital status shall be determined in accordance with section 7703."
+        hash "f1ec02c2f2d3c16ff3f96ddff9fff4e473a2f2e0b79393196a2c785b68aef8ad"
+      }
+      hash "6d9a0b4769e51ce886d9d06c105bf385fc9988c42e7bfda43bbecde7e3fbc3dc"
+    }
+    provision "/us/usc/t26/s221/f" subsection {
+      num "f" "(f)"
+      heading "Inflation adjustments"
+      provision "/us/usc/t26/s221/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "In the case of a taxable year beginning after 2002, the $50,000 and $100,000 amounts in subsection (b)(2) shall each be increased by an amount equal to—"
+        provision "/us/usc/t26/s221/f/1/A" subparagraph {
+          num "A" "(A)"
+          content "such dollar amount, multiplied by"
+          hash "d059a006fa9651e6f511ac16c920e6f451099bcee34005851bc95451328f0558"
+        }
+        provision "/us/usc/t26/s221/f/1/B" subparagraph {
+          num "B" "(B)"
+          content "the cost-of-living adjustment determined under section 1(f)(3) for the calendar year in which the taxable year begins, determined by substituting “calendar year 2001” for “calendar year 2016” in subparagraph (A)(ii) thereof."
+          hash "048f156d569aa05e69f3571ae8105ed183eb4d2376bf59658516c82b85e84d29"
+        }
+        hash "2c8df0d76ca6a419c4bbbbc94c8df0e9209edc8c2710b17d46ad0eaa0284d30b"
+      }
+      provision "/us/usc/t26/s221/f/2" paragraph {
+        num "2" "(2)"
+        heading "Rounding"
+        content "If any amount as adjusted under paragraph (1) is not a multiple of $5,000, such amount shall be rounded to the next lowest multiple of $5,000."
+        hash "a744a07162c420db69d71e990fb2b4bebc37c7cadf5912b85e918b725ee8c7a9"
+      }
+      hash "a3b9c239571ba4e9822016d6ae8f5eafe9b0a82f5ff5a7b5e9001589869c5682"
+    }
+    hash "8d5b0c6378f58e9668df818e1f5d67b9129ef8ea83b3e4d3df1ca645cef1e3ad"
+  }
+  credit "(Added " ["Pub. L. 105–34, title II, § 202(a)" -> "/us/pl/105/34/tII/s202/a"] ", Aug. 5, 1997, " ["111 Stat. 806" -> "/us/stat/111/806"] "; amended " ["Pub. L. 105–206, title VI, § 6004(b)" -> "/us/pl/105/206/tVI/s6004/b"] ", July 22, 1998, " ["112 Stat. 792" -> "/us/stat/112/792"] "; " ["Pub. L. 105–277, div. J, title IV, § 4003(a)(2)(A)" -> "/us/pl/105/277/dJ/tIV/s4003/a/2/A"] ", (3), Oct. 21, 1998, " ["112 Stat. 2681–908" -> "/us/stat/112/2681-908"] "; " ["Pub. L. 107–16, title IV" -> "/us/pl/107/16/tIV"] ", §§ 402(b)(2)(B), 412(a)(1), (b)(1), (2), 431(c)(2), June 7, 2001, " ["115 Stat. 62–64" -> "/us/stat/115/62-64"] ", 68; " ["Pub. L. 108–311, title II, § 207(20)" -> "/us/pl/108/311/tII/s207/20"] ", title IV, § 408(b)(5), Oct. 4, 2004, " ["118 Stat. 1178" -> "/us/stat/118/1178"] ", 1192; " ["Pub. L. 108–357, title I, § 102(d)(2)" -> "/us/pl/108/357/tI/s102/d/2"] ", Oct. 22, 2004, " ["118 Stat. 1428" -> "/us/stat/118/1428"] "; " ["Pub. L. 109–135, title IV, § 412(t)" -> "/us/pl/109/135/tIV/s412/t"] ", Dec. 21, 2005, " ["119 Stat. 2638" -> "/us/stat/119/2638"] "; " ["Pub. L. 113–295, div. A, title II, § 221(a)(40)" -> "/us/pl/113/295/dA/tII/s221/a/40"] ", Dec. 19, 2014, " ["128 Stat. 4043" -> "/us/stat/128/4043"] "; " ["Pub. L. 115–97, title I" -> "/us/pl/115/97/tI"] ", §§ 11002(d)(1)(U), 13305(b)(1), Dec. 22, 2017, " ["131 Stat. 2060" -> "/us/stat/131/2060"] ", 2126; " ["Pub. L. 116–94, div. O, title III, § 302(b)(2)" -> "/us/pl/116/94/dO/tIII/s302/b/2"] ", Dec. 20, 2019, " ["133 Stat. 3176" -> "/us/stat/133/3176"] "; " ["Pub. L. 116–136, div. A, title II, § 2206(b)" -> "/us/pl/116/136/dA/tII/s2206/b"] ", Mar. 27, 2020, " ["134 Stat. 347" -> "/us/stat/134/347"] "; " ["Pub. L. 116–260, div. EE, title I, § 104(b)(2)(G)" -> "/us/pl/116/260/dEE/tI/s104/b/2/G"] ", Dec. 27, 2020, " ["134 Stat. 3041" -> "/us/stat/134/3041"] "; " ["Pub. L. 117–2, title IX, § 9042(b)(6)" -> "/us/pl/117/2/tIX/s9042/b/6"] ", Mar. 11, 2021, " ["135 Stat. 122" -> "/us/stat/135/122"] ".)"
+  note "/us/usc/t26/s221/note/ungrouped/nolaw/inflation-adjusted-items-for-certain-years" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Inflation Adjusted Items for Certain Years"
+    p "For inflation adjustment of certain items in this section, see Revenue Procedures listed in a table under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "d6d5516f71473e2c68805fff2b0ce6084e360586241fa5164e09d304f767d950"
+  }
+  note "/us/usc/t26/s221/note/editorialNotes/pl.105.34/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of the Taxpayer Relief Act of 1997, referred to in subsec. (d)(2), is the date of enactment of " ["Pub. L. 105–34" -> "/us/pl/105/34"] ", which was approved Aug. 5, 1997."
+    hash "a4804470c5bd10243cc15392d670b627c7e2e33e5e861831be38ccf8526e7b03"
+  }
+  note "/us/usc/t26/s221/note/editorialNotes/pl.97.34/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 221 was renumbered " ["section 226 of this title" -> "/us/usc/t26/s226"] "."
+    p "Another prior section 221, added " ["Pub. L. 97–34, title I, § 103(a)" -> "/us/pl/97/34/tI/s103/a"] ", Aug. 13, 1981, " ["95 Stat. 187" -> "/us/stat/95/187"] "; amended " ["Pub. L. 97–448, title III, § 305(d)(4)" -> "/us/pl/97/448/tIII/s305/d/4"] ", Jan. 12, 1983, " ["96 Stat. 2400" -> "/us/stat/96/2400"] ", related to deduction for two-earner married couples, prior to repeal by " ["Pub. L. 99–514, title I, § 131(a)" -> "/us/pl/99/514/tI/s131/a"] ", Oct. 22, 1986, " ["100 Stat. 2113" -> "/us/stat/100/2113"] ", applicable to taxable years beginning after Dec. 31, 1986."
+    hash "481fc56ce5d28fb06cce35caf6e3607d80fb21247ce7f90708afd643addb516f"
+  }
+  note "/us/usc/t26/s221/note/editorialNotes/pl.117.2/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (b)(2)(C)(i). " ["Pub. L. 117–2" -> "/us/pl/117/2"] " inserted “85(c)” before “911”."
+    p "2020—Subsec. (b)(2)(C)(i). " ["Pub. L. 116–260" -> "/us/pl/116/260"] " struck out “222,” after “and sections”."
+    p "Subsec. (e)(1). " ["Pub. L. 116–136" -> "/us/pl/116/136"] " inserted “, or for which an exclusion is allowable under section 127 to the taxpayer by reason of the payment by the taxpayer’s employer of any indebtedness on a qualified education loan of the taxpayer” after “provision of this chapter”."
+    p "2019—Subsec. (e)(1). " ["Pub. L. 116–94" -> "/us/pl/116/94"] " inserted at end: “The deduction otherwise allowable under subsection (a) (prior to the application of subsection (b)) to the taxpayer for any taxable year shall be reduced (but not below zero) by so much of the distributions treated as a qualified higher education expense under section 529(c)(9) with respect to loans of the taxpayer as would be includible in gross income under section 529(c)(3)(A) for such taxable year but for such treatment.”"
+    p "2017—Subsec. (b)(2)(C)(i). " ["Pub. L. 115–97, § 13305(b)(1)" -> "/us/pl/115/97/s13305/b/1"] ", struck out “199,” after “and sections”."
+    p "Subsec. (f)(1)(B). " ["Pub. L. 115–97, § 11002(d)(1)(U)" -> "/us/pl/115/97/s11002/d/1/U"] ", substituted “for ‘calendar year 2016’ in subparagraph (A)(ii)” for “for ‘calendar year 1992’ in subparagraph (B)”."
+    p "2014—Subsec. (b)(1). " ["Pub. L. 113–295" -> "/us/pl/113/295"] " substituted “shall not exceed $2,500.” for “shall not exceed the amount determined in accordance with the following table:” and table of amounts for taxable years 1998 to 2001 and thereafter."
+    p "2005—Subsec. (d)(2). " ["Pub. L. 109–135" -> "/us/pl/109/135"] " substituted “the Taxpayer Relief Act of 1997” for “this Act”."
+    p "2004—Subsec. (b)(2)(C)(i). " ["Pub. L. 108–357" -> "/us/pl/108/357"] " inserted “199,” before “222”."
+    p "Subsec. (d)(4). " ["Pub. L. 108–311, § 207(20)" -> "/us/pl/108/311/s207/20"] ", inserted “(determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof)” after “section 152”."
+    p "Subsec. (f)(1). " ["Pub. L. 108–311, § 408(b)(5)" -> "/us/pl/108/311/s408/b/5"] ", amended directory language of " ["Pub. L. 107–16, § 412(b)(2)" -> "/us/pl/107/16/s412/b/2"] ". See 2001 Amendment note below."
+    p "2001—Subsec. (b)(2)(B)(i), (ii). " ["Pub. L. 107–16, § 412(b)(1)" -> "/us/pl/107/16/s412/b/1"] ", amended cls. (i) and (ii) generally. Prior to amendment, cls. (i) and (ii) read as follows:"
+    p "“(i) the excess of—"
+    p "“(I) the taxpayer’s modified adjusted gross income for such taxable year, over"
+    p "“(II) $40,000 ($60,000 in the case of a joint return), bears to"
+    p "“(ii) $15,000.”"
+    p "Subsec. (b)(2)(C)(i). " ["Pub. L. 107–16, § 431(c)(2)" -> "/us/pl/107/16/s431/c/2"] ", inserted “222,” before “911”."
+    p "Subsec. (d). " ["Pub. L. 107–16, § 412(a)(1)" -> "/us/pl/107/16/s412/a/1"] ", redesignated subsec. (e) as (d), and struck out heading and text of former subsec. (d). Text read as follows: “A deduction shall be allowed under this section only with respect to interest paid on any qualified education loan during the first 60 months (whether or not consecutive) in which interest payments are required. For purposes of this paragraph, any loan and all refinancings of such loan shall be treated as 1 loan. Such 60 months shall be determined in the manner prescribed by the Secretary in the case of multiple loans which are refinanced by, or serviced as, a single loan and in the case of loans incurred before the date of the enactment of this section.”"
+    p "Subsec. (e). " ["Pub. L. 107–16, § 412(a)(1)" -> "/us/pl/107/16/s412/a/1"] ", redesignated subsec. (f) as (e). Former subsec. (e) redesignated (d)."
+    p "Subsec. (e)(2)(A). " ["Pub. L. 107–16, § 402(b)(2)(B)" -> "/us/pl/107/16/s402/b/2/B"] ", inserted “529,” after “135,”."
+    p "Subsec. (f). " ["Pub. L. 107–16, § 412(a)(1)" -> "/us/pl/107/16/s412/a/1"] ", redesignated subsec. (g) as (f). Former subsec. (f) redesignated (e)."
+    p "Subsec. (f)(1). " ["Pub. L. 107–16, § 412(b)(2)" -> "/us/pl/107/16/s412/b/2"] ", as amended by " ["Pub. L. 108–311, § 408(b)(5)" -> "/us/pl/108/311/s408/b/5"] ", substituted “$50,000 and $100,000 amounts” for “$40,000 and $60,000 amounts”."
+    p "Subsec. (g). " ["Pub. L. 107–16, § 412(a)(1)" -> "/us/pl/107/16/s412/a/1"] ", redesignated subsec. (g) as (f)."
+    p "1998—Subsec. (b)(2)(C). " ["Pub. L. 105–277, § 4003(a)(2)(A)(iii)" -> "/us/pl/105/277/s4003/a/2/A/iii"] ", struck out concluding provisions which read as follows: “For purposes of sections 86, 135, 137, 219, and 469, adjusted gross income shall be determined without regard to the deduction allowed under this section.”"
+    p "Subsec. (b)(2)(C)(i). " ["Pub. L. 105–277, § 4003(a)(2)(A)(i)" -> "/us/pl/105/277/s4003/a/2/A/i"] ", struck out “135, 137,” after “sections”."
+    p "Subsec. (b)(2)(C)(ii). " ["Pub. L. 105–277, § 4003(a)(2)(A)(ii)" -> "/us/pl/105/277/s4003/a/2/A/ii"] ", inserted “135, 137,” after “sections 86,”."
+    p "Subsec. (d). " ["Pub. L. 105–206, § 6004(b)(2)" -> "/us/pl/105/206/s6004/b/2"] ", inserted at end “Such 60 months shall be determined in the manner prescribed by the Secretary in the case of multiple loans which are refinanced by, or serviced as, a single loan and in the case of loans incurred before the date of the enactment of this section.”"
+    p "Subsec. (e)(1). " ["Pub. L. 105–277, § 4003(a)(3)" -> "/us/pl/105/277/s4003/a/3"] ", inserted before period at end “or to any person by reason of a loan under any qualified employer plan (as defined in section 72(p)(4)) or under any contract referred to in section 72(p)(5)”."
+    p ["Pub. L. 105–206, § 6004(b)(1)" -> "/us/pl/105/206/s6004/b/1"] ", inserted “by the taxpayer solely” after “incurred” in introductory provisions."
+    hash "1bacaeb39b0edd93c557817d0d5f45d71c7751d7476f13ef0ee56f437abb66e7"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.117.2/effective-date-of-2021-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by " ["Pub. L. 117–2" -> "/us/pl/117/2"] " applicable to taxable years beginning after Dec. 31, 2019, see " ["section 9042(c) of Pub. L. 117–2" -> "/us/pl/117/2/s9042/c"] ", set out as a note under " ["section 74 of this title" -> "/us/usc/t26/s74"] "."
+    hash "cc6c59a6960839859188201790b7a247082381f1b568df46b213774953062bff"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.116.260/effective-date-of-2020-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2020 Amendment"
+    p "Amendment by " ["Pub. L. 116–260" -> "/us/pl/116/260"] " applicable to taxable years beginning after Dec. 31, 2020, see " ["section 104(c) of div. EE of Pub. L. 116–260" -> "/us/pl/116/260/dEE/s104/c"] ", set out as a note under " ["section 25A of this title" -> "/us/usc/t26/s25A"] "."
+    p "Amendment by " ["Pub. L. 116–136" -> "/us/pl/116/136"] " applicable to payments made after Mar. 27, 2020, see " ["section 2206(c) of Pub. L. 116–136" -> "/us/pl/116/136/s2206/c"] ", set out as a note under " ["section 127 of this title" -> "/us/usc/t26/s127"] "."
+    hash "be96a688bc9400772969f0350354e2a7bb69885083fb9ac0e837041b5288904a"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.116.94/effective-date-of-2019-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2019 Amendment"
+    p ["Pub. L. 116–94, div. O, title III, § 302(c)" -> "/us/pl/116/94/dO/tIII/s302/c"] ", Dec. 20, 2019, " ["133 Stat. 3176" -> "/us/stat/133/3176"] ", provided that:"
+    quoted "/us/pl/116/94/dO/tIII/s302/c" {
+      p "“The amendments made by this section [amending this section and " ["section 529 of this title" -> "/us/usc/t26/s529"] "] shall apply to distributions made after December 31, 2018.”"
+    }
+    hash "7eb7c5c109bf81740455ab13764074b093bc2af309ab7c4cea2607e57e8e21e4"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.115.97/effective-date-of-2017-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2017 Amendment"
+    p "Amendment by " ["section 11002(d)(1)(U) of Pub. L. 115–97" -> "/us/pl/115/97/s11002/d/1/U"] " applicable to taxable years beginning after Dec. 31, 2017, see " ["section 11002(e) of Pub. L. 115–97" -> "/us/pl/115/97/s11002/e"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    p "Amendment by " ["section 13305(b)(1) of Pub. L. 115–97" -> "/us/pl/115/97/s13305/b/1"] " applicable to taxable years beginning after Dec. 31, 2017, except as provided by transition rule, see " ["section 13305(c) of Pub. L. 115–97" -> "/us/pl/115/97/s13305/c"] ", set out as a note under " ["section 74 of this title" -> "/us/usc/t26/s74"] "."
+    hash "f7c1912137c820520318d6bfd969527b365c148d5e81605049d0c2cbabca8417"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.113.295/effective-date-of-2014-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2014 Amendment"
+    p "Amendment by " ["Pub. L. 113–295" -> "/us/pl/113/295"] " effective Dec. 19, 2014, subject to a savings provision, see " ["section 221(b) of Pub. L. 113–295" -> "/us/pl/113/295/s221/b"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "e6d4e912fee5b45ed8db1047dd3d0df3288011bf664fb593548376ee977f78bf"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.108.357/effective-date-of-2004-amendments" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2004 Amendments"
+    p "Amendment by " ["Pub. L. 108–357" -> "/us/pl/108/357"] " applicable to taxable years beginning after Dec. 31, 2004, see " ["section 102(e) of Pub. L. 108–357" -> "/us/pl/108/357/s102/e"] ", set out as a note under " ["section 56 of this title" -> "/us/usc/t26/s56"] "."
+    p "Amendment by " ["section 207(20) of Pub. L. 108–311" -> "/us/pl/108/311/s207/20"] " applicable to taxable years beginning after Dec. 31, 2004, see " ["section 208 of Pub. L. 108–311" -> "/us/pl/108/311/s208"] ", set out as a note under " ["section 2 of this title" -> "/us/usc/t26/s2"] "."
+    hash "f4f093f4921a217780bb6b5331f34a0decc72063237642b77676a1407d98dc49"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.107.16/effective-date-of-2001-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2001 Amendment"
+    p "Amendment by " ["section 402(b)(2)(B) of Pub. L. 107–16" -> "/us/pl/107/16/s402/b/2/B"] " applicable to taxable years beginning after Dec. 31, 2001, see " ["section 402(h) of Pub. L. 107–16" -> "/us/pl/107/16/s402/h"] ", set out as a note under " ["section 72 of this title" -> "/us/usc/t26/s72"] "."
+    p ["Pub. L. 107–16, title IV, § 412(a)(3)" -> "/us/pl/107/16/tIV/s412/a/3"] ", June 7, 2001, " ["115 Stat. 64" -> "/us/stat/115/64"] ", provided that:"
+    quoted "/us/pl/107/16/tIV/s412/a/3" {
+      p "“The amendments made by this subsection [amending this section and " ["section 6050S of this title" -> "/us/usc/t26/s6050S"] "] shall apply with respect to any loan interest paid after December 31, 2001, in taxable years ending after such date.”"
+    }
+    p ["Pub. L. 107–16, title IV, § 412(b)(3)" -> "/us/pl/107/16/tIV/s412/b/3"] ", June 7, 2001, " ["115 Stat. 64" -> "/us/stat/115/64"] ", provided that:"
+    quoted "/us/pl/107/16/tIV/s412/b/3" {
+      p "“The amendments made by this subsection [amending this section] shall apply to taxable years ending after December 31, 2001.”"
+    }
+    p "Amendment by " ["section 431(c)(2) of Pub. L. 107–16" -> "/us/pl/107/16/s431/c/2"] " applicable to payments made in taxable years beginning after Dec. 31, 2001, see " ["section 431(d) of Pub. L. 107–16" -> "/us/pl/107/16/s431/d"] ", set out as a note under " ["section 62 of this title" -> "/us/usc/t26/s62"] "."
+    hash "9f1d05d4c9bd13907e9b3fbda84cfb9a80e2bd5e617adb6aac62c7a0725629a4"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.105.277/effective-date-of-1998-amendments" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1998 Amendments"
+    p "Amendment by " ["Pub. L. 105–277" -> "/us/pl/105/277"] " effective as if included in the provision of the Taxpayer Relief Act of 1997, " ["Pub. L. 105–34" -> "/us/pl/105/34"] ", to which such amendment relates, see section 4003(l) of " ["Pub. L. 105–277" -> "/us/pl/105/277"] ", set out as a note under " ["section 86 of this title" -> "/us/usc/t26/s86"] "."
+    p "Amendment by " ["Pub. L. 105–206" -> "/us/pl/105/206"] " effective, except as otherwise provided, as if included in the provisions of the Taxpayer Relief Act of 1997, " ["Pub. L. 105–34" -> "/us/pl/105/34"] ", to which such amendment relates, see " ["section 6024 of Pub. L. 105–206" -> "/us/pl/105/206/s6024"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "7e19f8def22e2f47bb97f3cacc7aba9e052c852b014e4221fb3411bbee0eeff3"
+  }
+  note "/us/usc/t26/s221/note/statutoryNotes/pl.105.34/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to any qualified education loan (as defined in subsec. (e)(1) of this section) incurred on, before, or after Aug. 5, 1997, but only with respect to any loan interest payment due and paid after Dec. 31, 1997, and to the portion of the 60-month period referred to in subsec. (d) of this section after Dec. 31, 1997, see " ["section 202(e) of Pub. L. 105–34" -> "/us/pl/105/34/s202/e"] ", set out as an Effective Date of 1997 Amendment note under " ["section 62 of this title" -> "/us/usc/t26/s62"] "."
+    hash "a373874f9fbf0b500ffcf866d0fa685fc8ddc37ba0119457e51be8c4780c4f11"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be followed by a comma."
+  }
+  definition "/us/usc/t26/s221/b/2/C" {
+    term "modified adjusted gross income"
+    kind means
+    words unstated
+    basis unresolved
+  }
+  definition "/us/usc/t26/s221/d/1" {
+    term "qualified education loan"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s221"
+    basis restated
+  }
+  definition "/us/usc/t26/s221/d/2" {
+    term "qualified higher education expenses"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s221"
+    basis restated
+  }
+  layers {
+    operative "8d5b0c6378f58e9668df818e1f5d67b9129ef8ea83b3e4d3df1ca645cef1e3ad"
+    enacted "27fe729ce23df91a270dda22b828eb5a29ed46ac5fd1acd79d47868df0a9c271"
+    editorial "ccf620f6a39d0ab1a4d1e804dbb257565a864cdfe1b6f563e92fbc3a80434eed"
+  }
+}

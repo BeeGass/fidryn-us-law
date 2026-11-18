@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t10/s7019" {
+  within "/us/usc/t10/stB/ptI/ch703"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s7019" section {
+    num "7019" "§ 7019."
+    heading "General Counsel"
+    provision "/us/usc/t10/s7019/a" subsection {
+      num "a" "(a)"
+      content "There is a General Counsel of the Department of the Army, appointed from civilian life by the President, by and with the advice and consent of the Senate."
+      hash "f01da1fc53ee04140c25dfb4f1fa1dc8e0bdbd82f9702156bc758e2f95f42a80"
+    }
+    provision "/us/usc/t10/s7019/b" subsection {
+      num "b" "(b)"
+      content "The General Counsel shall perform such functions as the Secretary of the Army may prescribe."
+      hash "3880795bb3faf52dc1ce0251a00d5383a0f2dbb5480585fef035b17d5f3f844e"
+    }
+    hash "eda76166bf05540bf56438f56b5a0d5c0ea427bb3bc93d2a871c5c6de9c47674"
+  }
+  credit "(Added " ["Pub. L. 99–433, title V, § 501(a)(7)" -> "/us/pl/99/433/tV/s501/a/7"] ", Oct. 1, 1986, " ["100 Stat. 1038" -> "/us/stat/100/1038"] ", § 3019; amended " ["Pub. L. 100–456, div. A, title VII, § 703(a)" -> "/us/pl/100/456/dA/tVII/s703/a"] ", Sept. 29, 1988, " ["102 Stat. 1996" -> "/us/stat/102/1996"] "; renumbered § 7019, " ["Pub. L. 115–232, div. A, title VIII, § 808(a)" -> "/us/pl/115/232/dA/tVIII/s808/a"] ", Aug. 13, 2018, " ["132 Stat. 1838" -> "/us/stat/132/1838"] ".)"
+  note "/us/usc/t10/s7019/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 3019 of this title" -> "/us/usc/t10/s3019"] " as this section."
+    p "1988—Subsec. (a). " ["Pub. L. 100–456" -> "/us/pl/100/456"] " inserted “, by and with the advice and consent of the Senate” before period at end."
+    hash "e6dc6e0b70cdfcb37694c47763a5a2dac5d8ca6c48809d2c6f98835358277912"
+  }
+  note "/us/usc/t10/s7019/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  note "/us/usc/t10/s7019/note/statutoryNotes/pl.100.456/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p ["Pub. L. 100–456, div. A, title VII, § 703(c)" -> "/us/pl/100/456/dA/tVII/s703/c"] ", Sept. 29, 1988, " ["102 Stat. 1996" -> "/us/stat/102/1996"] ", provided that:"
+    quoted "/us/pl/100/456/dA/tVII/s703/c" {
+      p "“The amendments made by this section [amending this section and sections 5019 and 8019 of this title] shall apply to appointments made under sections 3019, 5019, and 8019 [now 7019, 8019, and 9019], respectively, of title 10, United States Code, on and after the date of the enactment of this Act [Sept. 29, 1988].”"
+    }
+    hash "ce58b5f27aaf1a167b740331ddcb298b5eeae94484906981a14813d91457dc76"
+  }
+  layers {
+    operative "eda76166bf05540bf56438f56b5a0d5c0ea427bb3bc93d2a871c5c6de9c47674"
+    enacted "6e36c90c107e7a2cda7efc67e3073ac26882ee48fccd085420b39851eb1b0c64"
+    editorial "274a9ce8fabd8766b6b2e809fb8b5b689190196980400b7e19c93134a76a335d"
+  }
+}

@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t38/s7805" {
+  within "/us/usc/t38/ptV/ch78"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7805" section {
+    num "7805" "§ 7805."
+    heading "Revolving fund"
+    content "The revolving fund shall be deposited in a checking account with the Treasury of the United States. Such amounts thereof as the Secretary may determine to be necessary to establish and maintain operating accounts for the various canteens may be deposited in checking accounts or other interest-bearing accounts in other depositaries selected by the Secretary."
+    hash "0615aaff26877e214f98fc57952dd9ba911e17ea1dcf1418ebc7af7033933dbb"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1250" -> "/us/stat/72/1250"] ", § 4205; " ["Pub. L. 100–322, title IV, § 414(a)(1)" -> "/us/pl/100/322/tIV/s414/a/1"] ", May 20, 1988, " ["102 Stat. 549" -> "/us/stat/102/549"] "; renumbered § 7805 and amended " ["Pub. L. 102–40, title IV, § 402(a)" -> "/us/pl/102/40/tIV/s402/a"] ", (b)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; " ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] ", 405.)"
+  note "/us/usc/t38/s7805/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4205 of this title" -> "/us/usc/t38/s4205"] " as this section."
+    p ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Secretary” for “Administrator” in two places."
+    p "1988—" ["Pub. L. 100–322" -> "/us/pl/100/322"] " inserted “or other interest-bearing accounts” after “checking accounts”."
+    hash "4a419c57ed3c2040f4cfaa9d4f4e1c030fcaf6c32a4d2953392cb34ad0405824"
+  }
+  layers {
+    operative "0615aaff26877e214f98fc57952dd9ba911e17ea1dcf1418ebc7af7033933dbb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7bbaab91c3e08367d6a2930ffd2b49e681f5b116b5a218ee728cdcc0d79e79af"
+  }
+}

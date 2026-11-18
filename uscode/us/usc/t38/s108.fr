@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t38/s108" {
+  within "/us/usc/t38/ptI/ch1"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s108" section {
+    num "108" "§ 108."
+    heading "Seven-year absence presumption of death"
+    provision "/us/usc/t38/s108/a" subsection {
+      num "a" "(a)"
+      content "No State law providing for presumption of death shall be applicable to claims for benefits under laws administered by the Secretary."
+      hash "8e11a9fa78dfe4cc4e778f23cb073d02801e6777d99588957127d27038ac9ae4"
+    }
+    provision "/us/usc/t38/s108/b" subsection {
+      num "b" "(b)"
+      content "If evidence satisfactory to the Secretary is submitted establishing the continued and unexplained absence of any individual from that individual’s home and family for seven or more years, and establishing that after diligent search no evidence of that individual’s existence after the date of disappearance has been found or received, the death of such individual as of the date of the expiration of such period shall be considered as sufficiently proved."
+      hash "2824ee21226fe6b6a0f8c428248af43a03a085bd696416f115069ed1232ee0f5"
+    }
+    provision "/us/usc/t38/s108/c" subsection {
+      num "c" "(c)"
+      content "Except in a suit brought pursuant to " ["section 1984 of this title" -> "/us/usc/t38/s1984"] ", the finding of death made by the Secretary shall be final and conclusive."
+      hash "ef3e0596afde97e8c895eb4310d1be2925c441ee034379a6864bb66422576107"
+    }
+    hash "2ac291bdc07a6a688a5bdc664b441363b6ab72945a308cbd016597be383f069a"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1112" -> "/us/stat/72/1112"] "; " ["Pub. L. 99–576, title VII, § 701(7)" -> "/us/pl/99/576/tVII/s701/7"] ", Oct. 28, 1986, " ["100 Stat. 3291" -> "/us/stat/100/3291"] "; " ["Pub. L. 102–83" -> "/us/pl/102/83"] ", §§ 4(a)(1), (b)(1), (2)(E), 5(c)(1), Aug. 6, 1991, " ["105 Stat. 403–406" -> "/us/stat/105/403-406"] ".)"
+  note "/us/usc/t38/s108/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—Subsec. (a). " ["Pub. L. 102–83, § 4(a)(1)" -> "/us/pl/102/83/s4/a/1"] ", substituted “administered by the Secretary” for “administered by the Veterans’ Administration”."
+    p "Subsec. (b). " ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), substituted “Secretary” for “Administrator”."
+    p "Subsec. (c). " ["Pub. L. 102–83, § 5(c)(1)" -> "/us/pl/102/83/s5/c/1"] ", substituted “1984” for “784”."
+    p ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), substituted “Secretary” for “Administrator”."
+    p "1986—Subsec. (b). " ["Pub. L. 99–576" -> "/us/pl/99/576"] " substituted “that individual’s” for “his” in two places."
+    hash "f286f6592adb3d4861d34ccfb2ae04bd464f7f1e557a5340fc0f2eb06be4854f"
+  }
+  layers {
+    operative "2ac291bdc07a6a688a5bdc664b441363b6ab72945a308cbd016597be383f069a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bbb9b0f9266b1b995528ec2c297c274ac05ef83122b39e8a968bababbc1e62ca"
+  }
+}

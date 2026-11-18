@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s508" {
+  within "/us/usc/t25/ch14/schVIII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s508" section {
+    num "508" "§ 508."
+    heading "Transferred"
+    status transferred
+    hash "4a51cde860041622fde64129204885dd0c6d039a1538a9bfb950bd0d8adc904e"
+  }
+  note "/us/usc/t25/s508/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 508 was editorially reclassified as " ["section 5208 of this title" -> "/us/usc/t25/s5208"] "."
+    hash "7d557fb00e7e9f7f341df5cc4928897c1fc8dbe716f7fb1ecec5a421a4fd05ec"
+  }
+  layers {
+    operative "4a51cde860041622fde64129204885dd0c6d039a1538a9bfb950bd0d8adc904e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b943f002177db5d3f4d743becbe5fadce253f97f3196f2230972a5307789b320"
+  }
+}

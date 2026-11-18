@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t18/s3510" {
+  within "/us/usc/t18/ptII/ch223"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s3510" section {
+    num "3510" "§ 3510."
+    heading "Rights of victims to attend and observe trial"
+    provision "/us/usc/t18/s3510/a" subsection {
+      num "a" "(a)"
+      heading "Non-Capital Cases.—"
+      content "Notwithstanding any statute, rule, or other provision of law, a United States district court shall not order any victim of an offense excluded from the trial of a defendant accused of that offense because such victim may, during the sentencing hearing, make a statement or present any information in relation to the sentence."
+      hash "4102fdc38be86b6a130a1e016289a5ba987eb711d77f0a65f1b61eddf7aa913b"
+    }
+    provision "/us/usc/t18/s3510/b" subsection {
+      num "b" "(b)"
+      heading "Capital Cases.—"
+      content "Notwithstanding any statute, rule, or other provision of law, a United States district court shall not order any victim of an offense excluded from the trial of a defendant accused of that offense because such victim may, during the sentencing hearing, testify as to the effect of the offense on the victim and the victim’s family or as to any other factor for which notice is required under section 3593(a)."
+      hash "31bb00276a3d37a8a0a055d1a62c7fe4313e80055ae244fa78fedf7045ad1b98"
+    }
+    provision "/us/usc/t18/s3510/c" subsection {
+      num "c" "(c)"
+      heading "Definition.—"
+      content "As used in this section, the term “victim” includes all persons defined as victims in section 503(e)(2) of the Victims’ Rights and Restitution Act of 1990."
+      hash "5faa87d8c8ba1af750cbcd0814aa8190c9fc15ee5d0eaefd040e27caff3a36b9"
+    }
+    hash "fc6309c5bf19748011812e616c2bd4e57eeda1accb396b2ff43b007081dfe3c0"
+  }
+  credit "(Added " ["Pub. L. 105–6, § 2(a)" -> "/us/pl/105/6/s2/a"] ", Mar. 19, 1997, " ["111 Stat. 12" -> "/us/stat/111/12"] ".)"
+  note "/us/usc/t18/s3510/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 503(e)(2) of the Victims’ Rights and Restitution Act of 1990, referred to in subsec. (c), is classified to " ["section 20141(e)(2) of Title 34" -> "/us/usc/t34/s20141/e/2"] ", Crime Control and Law Enforcement."
+    hash "3a85c25dca61448aaa54d420f732f0721709fd856b160625849fd0f26930fefd"
+  }
+  note "/us/usc/t18/s3510/note/statutoryNotes/pl.105.6/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 105–6, § 2(d)" -> "/us/pl/105/6/s2/d"] ", Mar. 19, 1997, " ["111 Stat. 13" -> "/us/stat/111/13"] ", provided that:"
+    quoted "/us/pl/105/6/s2/d" {
+      p "“The amendments made by this section [enacting this section and amending " ["section 3593 of this title" -> "/us/usc/t18/s3593"] "] shall apply in cases pending on the date of the enactment of this Act [Mar. 19, 1997].”"
+    }
+    hash "7cfb6847105895f86f65e1f39c3b4fb9d82325aa14ce37f8e658a4d15fcd17de"
+  }
+  definition "/us/usc/t18/s3510/c" {
+    term "victim"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t18/s3510"
+    basis enacted
+  }
+  layers {
+    operative "fc6309c5bf19748011812e616c2bd4e57eeda1accb396b2ff43b007081dfe3c0"
+    enacted "18e49a757f26fadfa3715c6280d6ac7b9f0b38832e5b50c7c940b985bc006be7"
+    editorial "dd9043b9778f6f8ce6653977013a511140dbfbc852f79cb6c5b84c530e2dbb7c"
+  }
+}

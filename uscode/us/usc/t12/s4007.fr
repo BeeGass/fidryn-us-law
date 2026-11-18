@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t12/s4007" {
+  within "/us/usc/t12/ch41"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4007" section {
+    num "4007" "§ 4007."
+    heading "Effect on State law"
+    provision "/us/usc/t12/s4007/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Any law or regulation of any State in effect on September 1, 1989, which requires that funds deposited or received for deposit in an account at a depository institution chartered by such State be made available for withdrawal in a shorter period of time than the period of time provided in this chapter or in regulations prescribed by the Board under this chapter (as in effect on September 1, 1989) shall—"
+      provision "/us/usc/t12/s4007/a/1" paragraph {
+        num "1" "(1)"
+        content "supersede the provisions of this chapter and any regulations by the Board to the extent such provisions relate to the time by which funds deposited or received for deposit in an account shall be available for withdrawal; and"
+        hash "c9accda476f1f03d352857b206aef1cb7800abaf884e5478ad4bca17e0e6e499"
+      }
+      provision "/us/usc/t12/s4007/a/2" paragraph {
+        num "2" "(2)"
+        content "apply to all federally insured depository institutions located within such State."
+        hash "ba0fbf38075268736b663dccb6868bfd506783cb112c7139b095438632785241"
+      }
+      hash "ff5a37d5435197cbea291996d59c71dac06501825dc4bc3b856c1ef3d9aa2adb"
+    }
+    provision "/us/usc/t12/s4007/b" subsection {
+      num "b" "(b)"
+      heading "Override of certain State laws"
+      content "Except as provided in subsection (a), this chapter and regulations prescribed under this chapter shall supersede any provision of the law of any State, including the Uniform Commercial Code as in effect in such State, which is inconsistent with this chapter or such regulations."
+      hash "5c8c49ac60711de3e3c997a77feaa0db19634dd3d38bf86552d00f01d5ba5994"
+    }
+    hash "eea66e5cb68bb1574a9913c6461732c3457004259b492b3b48ae01a5d8a91ccf"
+  }
+  credit "(" ["Pub. L. 100–86, title VI, § 608" -> "/us/pl/100/86/tVI/s608"] ", Aug. 10, 1987, " ["101 Stat. 647" -> "/us/stat/101/647"] ".)"
+  layers {
+    operative "eea66e5cb68bb1574a9913c6461732c3457004259b492b3b48ae01a5d8a91ccf"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7bf1b3fabba81ccba5b321299d91ab5cf21f020a9f0d10bba1873fc1fb0b17c8"
+  }
+}

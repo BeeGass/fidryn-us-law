@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t10/s2213" {
+  within "/us/usc/t10/stA/ptIV/ch131"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2213" section {
+    num "2213" "[§ 2213."
+    heading "Renumbered § 3070]"
+    status renumbered
+    hash "84dc4d8b8f2bdeaacccf61e1aad09bd058596a9e46fd9b3527a9c524caacf650"
+  }
+  note "/us/usc/t10/s2213/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 2213 was renumbered " ["section 2350c of this title" -> "/us/usc/t10/s2350c"] "."
+    hash "13065eb4823a99d21db1c0759b9d6b76bd300603e65aab6b5003179383c4391a"
+  }
+  layers {
+    operative "84dc4d8b8f2bdeaacccf61e1aad09bd058596a9e46fd9b3527a9c524caacf650"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ba40da9698d946ce2a66718f9745115b4329a4e53c6b7d3120969314f8f3964d"
+  }
+}

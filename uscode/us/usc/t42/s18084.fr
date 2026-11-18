@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t42/s18084" {
+  within "/us/usc/t42/ch157/schIV/ptB"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s18084" section {
+    num "18084" "§ 18084."
+    heading "Premium tax credit and cost-sharing reduction payments disregarded for Federal and federally-assisted programs"
+    chapeau "For purposes of determining the eligibility of any individual for benefits or assistance, or the amount or extent of benefits or assistance, under any Federal program or under any State or local program financed in whole or in part with Federal funds—"
+    provision "/us/usc/t42/s18084/1" paragraph {
+      num "1" "(1)"
+      content "any credit or refund allowed or made to any individual by reason of " ["section 36B of title 26" -> "/us/usc/t26/s36B"] " (as added by section 1401)" mark "1" 1 " shall not be taken into account as income and shall not be taken into account as resources for the month of receipt and the following 2 months; and"
+      hash "7170f30a6545d5d5655ed7fed9b235078b3b6894800a2204b9f891e7b40c8ead"
+    }
+    provision "/us/usc/t42/s18084/2" paragraph {
+      num "2" "(2)"
+      content "any cost-sharing reduction payment or advance payment of the credit allowed under such section 36B that is made under section 18071 or 18082 of this title shall be treated as made to the qualified health plan in which an individual is enrolled and not to that individual."
+      hash "061e0afb875ec4ebf5bfaa7de66b810b23d64a2206cb72cd2519850c77e6dbb9"
+    }
+    hash "9c5b847d0923546fe2e331a3d541f9b9c24ed649395faec31305bccdff02c563"
+  }
+  credit "(" ["Pub. L. 111–148, title I, § 1415" -> "/us/pl/111/148/tI/s1415"] ", Mar. 23, 2010, " ["124 Stat. 237" -> "/us/stat/124/237"] ".)"
+  note "/us/usc/t42/s18084/note/editorialNotes/pl.111.148/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 1401, referred to in par. (1), means " ["section 1401 of Pub. L. 111–148" -> "/us/pl/111/148/s1401"] "."
+    hash "4ce6cac40c59ed203f8d18ab30a6cdb27c1b388b1b341c6cb13f809c646da266"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  layers {
+    operative "9c5b847d0923546fe2e331a3d541f9b9c24ed649395faec31305bccdff02c563"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0e5a16e202592dceecf99247dcf3228b881d8a3abde486d8070e763c9d9bed8b"
+  }
+}

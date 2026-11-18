@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t42/s7261" {
+  within "/us/usc/t42/ch84/schVI/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7261" section {
+    num "7261" "§ 7261."
+    heading "Acquisition of copyrights, patents, etc."
+    chapeau "The Secretary is authorized to acquire any of the following described rights if the property acquired thereby is for use by or for, or useful to, the Department:"
+    provision "/us/usc/t42/s7261/1" paragraph {
+      num "1" "(1)"
+      content "copyrights, patents, and applications for patents, designs, processes, and manufacturing data;"
+      hash "e1fbf641734bffd204fe52f100f390f175da88577c0bda5f5a0c7cf7e4d40855"
+    }
+    provision "/us/usc/t42/s7261/2" paragraph {
+      num "2" "(2)"
+      content "licenses under copyrights, patents, and applications for patents; and"
+      hash "81b4a5a473b71664a94e675bc0957bed14a463dd3fe0b34763df32693898f1a8"
+    }
+    provision "/us/usc/t42/s7261/3" paragraph {
+      num "3" "(3)"
+      content "releases, before suit is brought, for past infringement of patents or copyrights."
+      hash "0f2ed1b504d6f2cc7813172eb53937621597472893d946e724422a281c81c9b3"
+    }
+    hash "100976140b29cdef6a6a128f1892d0b5772090602a1f008de536044e6f783e6d"
+  }
+  credit "(" ["Pub. L. 95–91, title VI, § 651" -> "/us/pl/95/91/tVI/s651"] ", Aug. 4, 1977, " ["91 Stat. 601" -> "/us/stat/91/601"] ".)"
+  layers {
+    operative "100976140b29cdef6a6a128f1892d0b5772090602a1f008de536044e6f783e6d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a924bf13fc515ee811c05db9f535658f461d4915b65366572551782479981358"
+  }
+}

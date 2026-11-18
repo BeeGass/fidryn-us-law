@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t38/s1835" {
+  within "/us/usc/t38/ptII/ch18/schIV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1835" section {
+    num "1835" "§ 1835."
+    heading "Advisory council"
+    provision "/us/usc/t38/s1835/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary shall establish an advisory council on health care and benefits for covered children."
+      hash "86c01d235f68fbe290349687b3b4f24cb591edc6cbd4be55a906fd58fc0e3292"
+    }
+    provision "/us/usc/t38/s1835/b" subsection {
+      num "b" "(b)"
+      heading "Membership.—"
+      content "The advisory council established under subsection (a) shall be composed of Federal employees."
+      hash "fd68dbd54dfb93682d64f4717a5d6b66b254599b795c80122b884c0658ea386d"
+    }
+    provision "/us/usc/t38/s1835/c" subsection {
+      num "c" "(c)"
+      heading "Duties.—"
+      content "The advisory council established under subsection (a) shall solicit feedback from covered children and covered veterans on the health care and benefits provided under this chapter and communicate such feedback to the Secretary."
+      hash "adf0c1d241bb6334f1991785eab05e472f194203d8a15c8f731852bf88b7b8a3"
+    }
+    hash "b8efdd9f6fd4910891139748cd7546a7ab1002034a8d74c404b37b56dea0ce47"
+  }
+  credit "(Added " ["Pub. L. 118–18, § 1(b)" -> "/us/pl/118/18/s1/b"] ", Oct. 6, 2023, " ["137 Stat. 103" -> "/us/stat/137/103"] ".)"
+  note "/us/usc/t38/s1835/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1835 was renumbered " ["section 2041 of this title" -> "/us/usc/t38/s2041"] "."
+    hash "4587b735609867a0a51632f0cea5751146133300daf54e2383cccafffd5d2f47"
+  }
+  note "/us/usc/t38/s1835/note/statutoryNotes/pl.118.18/deadline-for-establishment-of-advisory-council" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Deadline for Establishment of Advisory Council"
+    p ["Pub. L. 118–18, § 1(d)(1)" -> "/us/pl/118/18/s1/d/1"] ", Oct. 6, 2023, " ["137 Stat. 104" -> "/us/stat/137/104"] ", provided that:"
+    quoted "/us/pl/118/18/s1/d/1" {
+      p "“Not later than 270 days after the date of the enactment of this Act [Oct. 6, 2023], the Secretary of Veterans Affairs shall establish the advisory council required under " ["section 1835 of title 38" -> "/us/usc/t38/s1835"] ", United States Code, as added by subsection (b).”"
+    }
+    hash "755c584ef7657dfce3979539c3c1f69db46078f26695e984a50bc809b1ee8b30"
+  }
+  layers {
+    operative "b8efdd9f6fd4910891139748cd7546a7ab1002034a8d74c404b37b56dea0ce47"
+    enacted "003dd06b5a6605002f4244d1576fa71d4301228d898dda4c0d2bedde8a03b0de"
+    editorial "d9149017ff23fd34d63af7df037b59a672c7f72f988c4438e67730a03560f574"
+  }
+}

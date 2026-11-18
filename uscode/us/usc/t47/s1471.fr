@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t47/s1471" {
+  within "/us/usc/t47/ch13/schV"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s1471" section {
+    num "1471" "§ 1471."
+    heading "Definitions"
+    chapeau "In this subchapter, the following definitions shall apply:"
+    provision "/us/usc/t47/s1471/1" paragraph {
+      num "1" "(1)"
+      heading "9–1–1 services and E9–1–1 services"
+      content "The terms “9–1–1 services” and “E9–1–1 services” shall have the meaning given those terms in " ["section 942 of this title" -> "/us/usc/t47/s942"] "."
+      hash "0cf03127c94e6ecc7f4ed4b1b43d7ff598e31428a4524ecd6dac11cf74e0c418"
+    }
+    provision "/us/usc/t47/s1471/2" paragraph {
+      num "2" "(2)"
+      heading "Multi-line telephone system"
+      content "The term “multi-line telephone system” or “MLTS” means a system comprised of common control units, telephone sets, control hardware and software and adjunct systems, including network and premises based systems, such as Centrex and VoIP, as well as PBX, Hybrid, and Key Telephone Systems (as classified by the Commission under part 68 of title 47, Code of Federal Regulations), and includes systems owned or leased by governmental agencies and non-profit entities, as well as for profit businesses."
+      hash "a1476fb1906df98bdd23928e7edef36a8e80881f45be883ce2beaa291f442657"
+    }
+    provision "/us/usc/t47/s1471/3" paragraph {
+      num "3" "(3)"
+      heading "Office"
+      content "The term “Office” means the 9–1–1 Implementation Coordination Office established under " ["section 942 of this title" -> "/us/usc/t47/s942"] "."
+      hash "0fa7323dbe831935200f016c119d3316f03e92885016b5c1d7a05b7155f85816"
+    }
+    hash "9712fc68ac298d88e540b4638912a0eed543ede9fc627ed8ae74c0d5a718e683"
+  }
+  credit "(" ["Pub. L. 112–96, title VI, § 6502" -> "/us/pl/112/96/tVI/s6502"] ", Feb. 22, 2012, " ["126 Stat. 237" -> "/us/stat/126/237"] ".)"
+  definition "/us/usc/t47/s1471/1" {
+    term "9–1–1 services"
+    term "E9–1–1 services"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t47/ch13/schV"
+    basis restated
+    borrowed_from "/us/usc/t47/s942"
+  }
+  definition "/us/usc/t47/s1471/2" {
+    term "multi-line telephone system"
+    term "MLTS"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t47/ch13/schV"
+    basis restated
+  }
+  definition "/us/usc/t47/s1471/3" {
+    term "Office"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t47/ch13/schV"
+    basis restated
+  }
+  layers {
+    operative "9712fc68ac298d88e540b4638912a0eed543ede9fc627ed8ae74c0d5a718e683"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "35ef3a455472f3ae3704c51ab9f39b0eaa9d3df5ed961dd863fdf6da41464b5a"
+  }
+}

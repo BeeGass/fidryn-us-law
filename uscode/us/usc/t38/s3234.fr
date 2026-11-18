@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t38/s3234" {
+  within "/us/usc/t38/ptIII/ch32/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s3234" section {
+    num "3234" "§ 3234."
+    heading "Tutorial assistance"
+    provision "/us/usc/t38/s3234/a" subsection {
+      num "a" "(a)"
+      content "An individual entitled to benefits under this chapter shall also be entitled to the benefits provided an eligible veteran under " ["section 3492 of this title" -> "/us/usc/t38/s3492"] ", subject to the conditions applicable to an eligible veteran under such section. Any amount paid to an individual under this section shall be in addition to the amount of other benefits paid under this chapter."
+      hash "f221d91a19c9ded423257ca4ddcaa752dc6d2a4ba88f3182bb1575a5c22b61f9"
+    }
+    provision "/us/usc/t38/s3234/b" subsection {
+      num "b" "(b)"
+      content "An individual’s period of entitlement to educational assistance under this chapter shall be charged only with respect to the amount of educational assistance paid to the individual under this section in excess of $600."
+      hash "242c2afdcb146a350d5cdd217d763c1553aae6b0e0eae4cc465b5e5e5f5cb78a"
+    }
+    provision "/us/usc/t38/s3234/c" subsection {
+      num "c" "(c)"
+      content "An individual’s period of entitlement to educational assistance under this chapter shall be charged at the rate of one month for each amount of assistance paid to the individual under this section in excess of $600 that is equal to the amount of monthly educational assistance the individual is otherwise eligible to receive for full-time pursuit of an institutional course under this chapter."
+      hash "cf35c39b4882ecf10b444c330f1870e5e273babbee17163bd25543aeea3ab766"
+    }
+    provision "/us/usc/t38/s3234/d" subsection {
+      num "d" "(d)"
+      chapeau "Payments of benefits under this section shall be made—"
+      provision "/us/usc/t38/s3234/d/1" paragraph {
+        num "1" "(1)"
+        content "in the case of the first $600 of such benefits paid to an individual, from funds appropriated, or otherwise available, to the Department of Veterans Affairs for the payment of readjustment benefits; and"
+        hash "5d3148976cfa03e4ecb018b0f40c82e5f35614fd1c8f952a9d71e5081d858b97"
+      }
+      provision "/us/usc/t38/s3234/d/2" paragraph {
+        num "2" "(2)"
+        content "in the case of payments to an individual for such benefits in excess of $600, from the fund from contributions made to the fund by the veteran and by the Secretary of Defense in the same proportion as these contributions are used to pay other educational assistance to the individual under this chapter."
+        hash "db2eff5c044120c73570582f968c9fcbd923728fa51771c37191b7d66de05ebe"
+      }
+      hash "5ee82d396a5c45b1326a07d6c02a183090177dad1a816cbbf4e322dc19c1b5d1"
+    }
+    hash "2137978e28da89000cd468955af0f19bcce81f8cdfb1342a231a70d53e03ab14"
+  }
+  credit "(Added " ["Pub. L. 100–689, title I, § 107(b)(1)" -> "/us/pl/100/689/tI/s107/b/1"] ", Nov. 18, 1988, " ["102 Stat. 4168" -> "/us/stat/102/4168"] ", § 1634; amended " ["Pub. L. 101–237, title IV, § 423(b)(1)(B)" -> "/us/pl/101/237/tIV/s423/b/1/B"] ", Dec. 18, 1989, " ["103 Stat. 2092" -> "/us/stat/103/2092"] "; renumbered § 3234 and amended " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", (c)(1), Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] ".)"
+  note "/us/usc/t38/s3234/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", renumbered " ["section 1634 of this title" -> "/us/usc/t38/s1634"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 102–83, § 5(c)(1)" -> "/us/pl/102/83/s5/c/1"] ", substituted “3492” for “1692”."
+    p "1989—Subsec. (d)(1). " ["Pub. L. 101–237" -> "/us/pl/101/237"] " substituted “Department of Veterans Affairs” for “Veterans’ Administration”."
+    hash "b69ecf597be5b5dc59c8082ec5e0bd8c9132c5630c6b5d5ff69ba4c22d4f4c17"
+  }
+  layers {
+    operative "2137978e28da89000cd468955af0f19bcce81f8cdfb1342a231a70d53e03ab14"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dfb3b7ab4bb29835ffdc825f33baf3f744c65d8075936f09ba3d24dbf3295cac"
+  }
+}

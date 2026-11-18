@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t11/s1192" {
+  within "/us/usc/t11/ch11/schV"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1192" section {
+    num "1192" "§ 1192."
+    heading "Discharge"
+    chapeau "If the plan of the debtor is confirmed under " ["section 1191(b) of this title" -> "/us/usc/t11/s1191/b"] ", as soon as practicable after completion by the debtor of all payments due within the first 3 years of the plan, or such longer period not to exceed 5 years as the court may fix, unless the court approves a written waiver of discharge executed by the debtor after the order for relief under this chapter, the court shall grant the debtor a discharge of all debts provided in " ["section 1141(d)(1)(A) of this title" -> "/us/usc/t11/s1141/d/1/A"] ", and all other debts allowed under " ["section 503 of this title" -> "/us/usc/t11/s503"] " and provided for in the plan, except any debt—"
+    provision "/us/usc/t11/s1192/1" paragraph {
+      num "1" "(1)"
+      content "on which the last payment is due after the first 3 years of the plan, or such other time not to exceed 5 years fixed by the court; or"
+      hash "3510105d4ee9d3334d1fde3dc342fdab7f70d1aaa250179b25f857485d01aeb7"
+    }
+    provision "/us/usc/t11/s1192/2" paragraph {
+      num "2" "(2)"
+      content "of the kind specified in " ["section 523(a) of this title" -> "/us/usc/t11/s523/a"] "."
+      hash "6b46ef33238bad0a58419ef6d491c693aef7e187facc29aad8d53569ea5c1b87"
+    }
+    hash "34a65a0aef7d5d5724bfe537e30a581ffd23f99a899692e36e5d735524a8dc71"
+  }
+  credit "(Added " ["Pub. L. 116–54, § 2(a)" -> "/us/pl/116/54/s2/a"] ", Aug. 23, 2019, " ["133 Stat. 1083" -> "/us/stat/133/1083"] ".)"
+  note "/us/usc/t11/s1192/note/statutoryNotes/pl.116.54/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Aug. 23, 2019, see " ["section 5 of Pub. L. 116–54" -> "/us/pl/116/54/s5"] ", set out as an Effective Date of 2019 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "b4d742545caf3cd94031d25e46b143f5acea4322397439828d1b840847d20a32"
+  }
+  layers {
+    operative "34a65a0aef7d5d5724bfe537e30a581ffd23f99a899692e36e5d735524a8dc71"
+    enacted "acadbbaf9a0e508532d755dc0cf6e7672aec417c4a880574657a5b832c00d83e"
+    editorial "51e7d345ad4f9002d18047f145c9a85c695f6245e12864cf7599bf7f5173af88"
+  }
+}

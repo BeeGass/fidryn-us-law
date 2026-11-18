@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t2/s43" {
+  alias "/us/usc/t2/s43a"
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s43" section {
+    num "43, 43a" "§§ 43, 43a."
+    heading "Omitted"
+    status omitted
+    hash "51fd72e5b81fc5979f0af6e36ca4b8f3677e81c4732d028f1ab0c64aaa291f93"
+  }
+  note "/us/usc/t2/s43/note/editorialNotes/act.1866-07-28.ch296/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 43, acts " ["July 28, 1866, ch. 296, § 17" -> "/us/act/1866-07-28/ch296/s17"] ", " ["14 Stat. 323" -> "/us/stat/14/323"] "; Aug. 11, 1993, " ["Pub. L. 103–69, title III, § 310(a)" -> "/us/pl/103/69/tIII/s310/a"] ", " ["107 Stat. 712" -> "/us/stat/107/712"] ", provided for Senators to receive mileage for travel to and from regular sessions, and was omitted from the Code in view of the termination of mileage under this section for Senators by " ["section 1(a) of Pub. L. 104–53" -> "/us/pl/104/53/s1/a"] ", set out below."
+    p "Section 43a, acts " ["July 8, 1935, ch. 374" -> "/us/act/1935-07-08/ch374"] ", " ["49 Stat. 459" -> "/us/stat/49/459"] "; Aug. 11, 1993, " ["Pub. L. 103–69, title III, § 310(b)" -> "/us/pl/103/69/tIII/s310/b"] ", " ["107 Stat. 712" -> "/us/stat/107/712"] ", provided for President of Senate to be paid mileage, and was omitted from the Code in view of the termination of mileage under this section for President of Senate by " ["section 1(b) of Pub. L. 104–53" -> "/us/pl/104/53/s1/b"] ", set out below."
+    hash "cd2a5e0703af9ad32d8d700174103600ef38e4992048bade808f7e35f839161f"
+  }
+  note "/us/usc/t2/s43/note/statutoryNotes/pl.104.53/termination-of-mileage-for-senators-and-president-of-senate" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Termination of Mileage for Senators and President of Senate"
+    p ["Pub. L. 104–53, title I, § 1" -> "/us/pl/104/53/tI/s1"] ", Nov. 19, 1995, " ["109 Stat. 517" -> "/us/stat/109/517"] ", provided that:"
+    quoted "/us/pl/104/53/tI/s1" {
+      level subsection {
+        num "a" "“(a)"
+        content "On and after October 1, 1995, no Senator shall receive mileage under " ["section 17 of the Act of July 28, 1866" -> "/us/act/1866-07-28/s17"] " (" ["2 U.S.C. 43" -> "/us/usc/t2/s43"] ")."
+      }
+      level subsection {
+        num "b" "“(b)"
+        content "On and after October 1, 1995, the President of the Senate shall not receive mileage under the first section of the Act of July 8, 1935 (" ["2 U.S.C. 43a" -> "/us/usc/t2/s43a"] ").”"
+      }
+    }
+    hash "68235904c63113967d0f639b171878f243faa60469ce434bcd7e8169038f2d7d"
+  }
+  layers {
+    operative "51fd72e5b81fc5979f0af6e36ca4b8f3677e81c4732d028f1ab0c64aaa291f93"
+    enacted "57b789938f5dd460e2c7941f2444382388c136343c06e59c1abd852dec111151"
+    editorial "1a9dc0e9b8038bf547dfb90e8fa0b29fd9ba98aa18d8afe57feb0562775f48ae"
+  }
+}

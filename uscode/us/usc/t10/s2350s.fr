@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t10/s2350s" {
+  within "/us/usc/t10/stA/ptIV/ch138/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2350s" section {
+    num "2350s" "§ 2350s."
+    heading "Authority to contribute to innovation fund"
+    provision "/us/usc/t10/s2350s/a" subsection {
+      num "a" "(a)"
+      heading "Authority to Contribute to NATO Innovation Fund.—"
+      content "Within amounts authorized by law for such purpose during the five-year period following the date of the enactment of the National Defense Authorization Act for Fiscal Year 2025, the Secretary of Defense may contribute to the NATO Innovation Fund a total amount of no more than $200,000,000."
+      hash "3d0f1706d24403b27d6ead92b84f84e861fef4cadfb520caf5a447c68fa94de5"
+    }
+    provision "/us/usc/t10/s2350s/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2350s/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “NATO” means the North Atlantic Treaty Organization."
+        hash "86226a73863da21dc00139356d0abc5af5f65ba57fef295e49b3d3b930364128"
+      }
+      provision "/us/usc/t10/s2350s/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “NATO Innovation Fund” means the multi-sovereign, investment venture capital fund of NATO that provides secure investment in dual-use, high-impact technology."
+        hash "7f75533b2d6f9a8e8960679c4b84b64987bc64c49cdf4980516d85add5e26a28"
+      }
+      hash "52200ee9abcdafba04e78ed038b9f63cbde45b55e9fdc7be7e6bbe3557c5697f"
+    }
+    hash "a4c23d04ba616b96c62912553d6a39eff36c7548404a679d0b4307c21713aa6c"
+  }
+  credit "(Added " ["Pub. L. 118–159, div. A, title X, § 1051" -> "/us/pl/118/159/dA/tX/s1051"] ", Dec. 23, 2024, " ["138 Stat. 2061" -> "/us/stat/138/2061"] ".)"
+  note "/us/usc/t10/s2350s/note/editorialNotes/pl.118.159/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2025, referred to in subsec. (a), is the date of enactment of " ["Pub. L. 118–159" -> "/us/pl/118/159"] ", which was approved Dec. 23, 2024."
+    hash "00a2a65df569582b14c4850f20fe5bf83f174b26f3498c37cc3376a85ac99550"
+  }
+  definition "/us/usc/t10/s2350s/b/1" {
+    term "NATO"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2350s"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2350s/b/2" {
+    term "NATO Innovation Fund"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2350s"
+    basis enacted
+  }
+  layers {
+    operative "a4c23d04ba616b96c62912553d6a39eff36c7548404a679d0b4307c21713aa6c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f0404615e02efd4ee4adeb550405796cfd926d515720f8186e4b1dcea85906ee"
+  }
+}

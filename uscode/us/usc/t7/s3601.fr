@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t7/s3601" {
+  within "/us/usc/t7/ch67"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s3601" section {
+    num "3601" "§ 3601."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t7/s3601/1" paragraph {
+      num "1" "(1)"
+      content "The term “Agreement” means the International Sugar Agreement, 1977, signed at New York City on December 9, 1977."
+      hash "bd27f1e6ae96ca7feecd235af3daa8c14cb1a69521cdda7949cc2e40e5c0ac12"
+    }
+    provision "/us/usc/t7/s3601/2" paragraph {
+      num "2" "(2)"
+      content "The term “sugar” has the same meaning as is given to such term in paragraph (12) of Article 2 of the Agreement."
+      hash "2db73097299c00ae152d986020fe492f44cda71ab190078ed69d952324a26a15"
+    }
+    provision "/us/usc/t7/s3601/3" paragraph {
+      num "3" "(3)"
+      content "The term “entry” means entry, or withdrawal from warehouse, for consumption in the customs territory of the United States."
+      hash "cdb6645c8807f7722c99b0e1eee02b24282027d129d8853e414d9a23605b2edf"
+    }
+    hash "ef3bdb32a6d28e38254548d4950ff77054106bb5ebeb5a3d28b169c5e6d9af3a"
+  }
+  credit "(" ["Pub. L. 96–236, § 1" -> "/us/pl/96/236/s1"] ", Apr. 22, 1980, " ["94 Stat. 336" -> "/us/stat/94/336"] ".)"
+  definition "/us/usc/t7/s3601/1" {
+    term "Agreement"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t7/ch67"
+    basis restated
+  }
+  definition "/us/usc/t7/s3601/3" {
+    term "entry"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t7/ch67"
+    basis restated
+  }
+  layers {
+    operative "ef3bdb32a6d28e38254548d4950ff77054106bb5ebeb5a3d28b169c5e6d9af3a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dc04a854b4a592e466de456f717632bc0c9e6e624ad386a43cb4a1a44d76dec2"
+  }
+}

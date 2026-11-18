@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s65a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s65a" section {
+    num "65a" "§ 65a."
+    heading "Transferred"
+    status transferred
+    hash "8bcc6049f6318aec51773a0f4512f826f4a8876c004213f511487fe6b1a0f056"
+  }
+  note "/us/usc/t2/s65a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 65a was editorially reclassified as " ["section 6507 of this title" -> "/us/usc/t2/s6507"] "."
+    hash "0a85a34632a2216f13ae5e1a398e376910f23d4e3890da9c6c8e27783a3c2bb6"
+  }
+  layers {
+    operative "8bcc6049f6318aec51773a0f4512f826f4a8876c004213f511487fe6b1a0f056"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d6973ef86f6f999584135b12bb322b5b74c325d2c8ecfca297e5518da24dfcdb"
+  }
+}

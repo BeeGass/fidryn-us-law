@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t21/s2002" {
+  within "/us/usc/t21/ch25/schI"
+  source "usc21.xml"
+  positive_law false
+  provision "/us/usc/t21/s2002" section {
+    num "2002" "§ 2002."
+    heading "Records, audit, and report"
+    provision "/us/usc/t21/s2002/a" subsection {
+      num "a" "(a)"
+      heading "Records"
+      content "The United States Anti-Doping Agency shall keep correct and complete records of account."
+      hash "96808a591042592329c06ff2b451ead49feea6746e4ef50b1250e9c89ff667aa"
+    }
+    provision "/us/usc/t21/s2002/b" subsection {
+      num "b" "(b)"
+      heading "Report"
+      chapeau "The United States Anti-Doping Agency shall submit an annual report to Congress which shall include—"
+      provision "/us/usc/t21/s2002/b/1" paragraph {
+        num "1" "(1)"
+        content "an audit conducted and submitted in accordance with " ["section 10101 of title 36" -> "/us/usc/t36/s10101"] "; and"
+        hash "cdac47b279f2c26a65d427619c29fa1a0797303aad55133b65fac1ffff32dd6b"
+      }
+      provision "/us/usc/t21/s2002/b/2" paragraph {
+        num "2" "(2)"
+        content "a description of the activities of the agency."
+        hash "950f05d68b9cc32063c1f8b385a68650b9ec7d52ddc5945a81fbf0cf771ef15c"
+      }
+      hash "25d419aef57597132ea688cac695c01d803376e8117378e5a7d49279c16ac446"
+    }
+    hash "810bbf1297b1ab8013d5467a55f3c41f44b95cc5359ca00cb22c40f4ec59d136"
+  }
+  credit "(" ["Pub. L. 109–469, title VII, § 702" -> "/us/pl/109/469/tVII/s702"] ", Dec. 29, 2006, " ["120 Stat. 3534" -> "/us/stat/120/3534"] ".)"
+  layers {
+    operative "810bbf1297b1ab8013d5467a55f3c41f44b95cc5359ca00cb22c40f4ec59d136"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "062ae09abc05c3787839cc44d369b2699c023b9dd2801a6c9a8d514d069b2688"
+  }
+}

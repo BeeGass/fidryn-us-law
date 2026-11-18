@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s7316" {
+  within "/us/usc/t7/ch100/schVII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7316" section {
+    num "7316" "§ 7316."
+    heading "Commission procedures"
+    provision "/us/usc/t7/s7316/a" subsection {
+      num "a" "(a)"
+      heading "Meetings"
+      content "The Commission shall meet on a regular basis (as determined by the chairperson) and at the call of the chairperson or a majority of its members."
+      hash "fdaf252956809ddbda8a39472247baef616dce51f157f69b9b0a1add3ac8d739"
+    }
+    provision "/us/usc/t7/s7316/b" subsection {
+      num "b" "(b)"
+      heading "Quorum"
+      content "A majority of the members of the Commission shall constitute a quorum for the transaction of business."
+      hash "323f5148bee7ed6e9680274696112ca9c593187aedab83f3aa36f5cf08dcf375"
+    }
+    hash "feab655c4dc24e8a5c51502688340cde9dc7bb634d8885926ca47bd0e942e75f"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 186" -> "/us/pl/104/127/tI/s186"] ", Apr. 4, 1996, " ["110 Stat. 941" -> "/us/stat/110/941"] ".)"
+  layers {
+    operative "feab655c4dc24e8a5c51502688340cde9dc7bb634d8885926ca47bd0e942e75f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7bf8d8c2869a654ddb8cc9d9f817451b09b3f49cc5646baf962edb2ad99073b1"
+  }
+}

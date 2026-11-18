@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t18/s1368" {
+  within "/us/usc/t18/ptI/ch65"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1368" section {
+    num "1368" "§ 1368."
+    heading "Harming animals used in law enforcement"
+    provision "/us/usc/t18/s1368/a" subsection {
+      num "a" "(a)"
+      content "Whoever willfully and maliciously harms any police animal, or attempts or conspires to do so, shall be fined under this title and imprisoned not more than 1 year. If the offense permanently disables or disfigures the animal, or causes serious bodily injury to or the death of the animal, the maximum term of imprisonment shall be 10 years."
+      hash "53da75529964005317f12e78012e16eb3246586e6be739efd352f36f54764a77"
+    }
+    provision "/us/usc/t18/s1368/b" subsection {
+      num "b" "(b)"
+      content "In this section, the term “police animal” means a dog or horse employed by a Federal agency (whether in the executive, legislative, or judicial branch) for the principal purpose of aiding in the detection of criminal activity, enforcement of laws, or apprehension of criminal offenders."
+      hash "767d1a03846f3bf2dd8dc65c6374eec100e420385672617a8422b1c32ccff505"
+    }
+    hash "39e20d6da824046741474d8b4ba7b28dd51753c64cbfac254f9bd2063b4ba350"
+  }
+  credit "(Added " ["Pub. L. 106–254, § 2(a)" -> "/us/pl/106/254/s2/a"] ", Aug. 2, 2000, " ["114 Stat. 638" -> "/us/stat/114/638"] "; amended " ["Pub. L. 107–273, div. B, title IV, § 4003(a)(4)" -> "/us/pl/107/273/dB/tIV/s4003/a/4"] ", Nov. 2, 2002, " ["116 Stat. 1811" -> "/us/stat/116/1811"] ".)"
+  note "/us/usc/t18/s1368/note/editorialNotes/pl.107.273/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—Subsec. (a). " ["Pub. L. 107–273" -> "/us/pl/107/273"] " inserted “to” after “serious bodily injury”."
+    hash "5b547556e784da3c6b54435c682b7b201a399fb9cffaa31b3937064720691b50"
+  }
+  note "/us/usc/t18/s1368/note/statutoryNotes/pl.106.254/short-title-of-2000-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 2000 Amendment"
+    p ["Pub. L. 106–254, § 1" -> "/us/pl/106/254/s1"] ", Aug. 2, 2000, " ["114 Stat. 638" -> "/us/stat/114/638"] ", provided that:"
+    quoted "/us/pl/106/254/s1" {
+      p "“This Act [enacting this section] may be cited as the ‘Federal Law Enforcement Animal Protection Act of 2000’.”"
+    }
+    hash "c9e53a2a68732a49b3484844444391ab1c0149ed10ed4f3659f33710b141370e"
+  }
+  definition "/us/usc/t18/s1368/b" {
+    term "police animal"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s1368"
+    basis enacted
+  }
+  layers {
+    operative "39e20d6da824046741474d8b4ba7b28dd51753c64cbfac254f9bd2063b4ba350"
+    enacted "cff407bea37bc059e12018426843ba6d42c82e67d48255801f5bb40fd86d4757"
+    editorial "0d7de230beebacb5e15003d296d3d07da2b04ae8074f07d50ab1d41d3dbd41c0"
+  }
+}

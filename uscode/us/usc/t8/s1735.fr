@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t8/s1735" {
+  within "/us/usc/t8/ch15/schIII"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s1735" section {
+    num "1735" "§ 1735."
+    heading "Restriction on issuance of visas to nonimmigrants from countries that are state sponsors of international terrorism"
+    provision "/us/usc/t8/s1735/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "No nonimmigrant visa under " ["section 1101(a)(15) of this title" -> "/us/usc/t8/s1101/a/15"] " shall be issued to any alien from a country that is a state sponsor of international terrorism unless the Secretary of State determines, in consultation with the Attorney General and the heads of other appropriate United States agencies, that such alien does not pose a threat to the safety or national security of the United States. In making a determination under this subsection, the Secretary of State shall apply standards developed by the Secretary of State, in consultation with the Attorney General and the heads of other appropriate United States agencies, that are applicable to the nationals of such states."
+      hash "02950eea7e27b5c0e5d4f9bee250b53feb1bfed9017ec87acb92b8e32c68829f"
+    }
+    provision "/us/usc/t8/s1735/b" subsection {
+      num "b" "(b)"
+      heading "State sponsor of international terrorism defined"
+      provision "/us/usc/t8/s1735/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "In this section, the term “state sponsor of international terrorism” means any country the government of which has been determined by the Secretary of State under any of the laws specified in paragraph (2) to have repeatedly provided support for acts of international terrorism."
+        hash "b72477596b9f39c23a7d26653282f14eec3cf5a0df5304898b8a63da08e3695c"
+      }
+      provision "/us/usc/t8/s1735/b/2" paragraph {
+        num "2" "(2)"
+        heading "Laws under which determinations were made"
+        chapeau "The laws specified in this paragraph are the following:"
+        provision "/us/usc/t8/s1735/b/2/A" subparagraph {
+          num "A" "(A)"
+          content ["Section 4605(j)(1)(A) of title 50" -> "/us/usc/t50/s4605/j/1/A"] " (or successor statute)." mark "1" 1
+          hash "233d5c63eacd31846c257a4bdac1d8ae7df3995a73888329027430cef353289c"
+        }
+        provision "/us/usc/t8/s1735/b/2/B" subparagraph {
+          num "B" "(B)"
+          content ["Section 2780(d) of title 22" -> "/us/usc/t22/s2780/d"] "."
+          hash "05e6ff8d86d372607af339bc6822de5651f618069b0044c064bf407d895d14df"
+        }
+        provision "/us/usc/t8/s1735/b/2/C" subparagraph {
+          num "C" "(C)"
+          content ["Section 2371(a) of title 22" -> "/us/usc/t22/s2371/a"] "."
+          hash "177ed99deccdb07d6fd30b8fa73568a9577d71f24d91d470ffcbd1c9b503b6d4"
+        }
+        hash "02e98c2b08d6e077674213adc554140d67d8fdf52884386c4a7fbc9396de7a21"
+      }
+      hash "dc41f6723caed544095030b94c6ddc94155f843b0c2a1237e98b6873c0195e99"
+    }
+    hash "b95ccc2b45d2c6b62358388eca3dcc4eadc3d9c3fb03ae5ba2bb3aa23b1e53aa"
+  }
+  credit "(" ["Pub. L. 107–173, title III, § 306" -> "/us/pl/107/173/tIII/s306"] ", May 14, 2002, " ["116 Stat. 555" -> "/us/stat/116/555"] ".)"
+  note "/us/usc/t8/s1735/note/editorialNotes/pl.115.232/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 4605(j)(1)(A) of title 50" -> "/us/usc/t50/s4605/j/1/A"] ", referred to in subsec. (b)(2)(A), was repealed by " ["Pub. L. 115–232, div. A, title XVII, § 1766(a)" -> "/us/pl/115/232/dA/tXVII/s1766/a"] ", Aug. 13, 2018, " ["132 Stat. 2232" -> "/us/stat/132/2232"] ". Provisions similar to those in former " ["section 4605(j)(1)(A) of title 50" -> "/us/usc/t50/s4605/j/1/A"] " can be found in " ["section 4813(c)(1)(A)(i) of title 50" -> "/us/usc/t50/s4813/c/1/A/i"] ", as enacted by " ["Pub. L. 115–232" -> "/us/pl/115/232"] "."
+    hash "2cf1f52c425bb55e6fe513b01ed480408fa57c9a27079205724b41630f9cf219"
+  }
+  note "/us/usc/t8/s1735/note/statutoryNotes/nolaw/abolition-of-immigration-and-naturalization-service-and-tran" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Abolition of Immigration and Naturalization Service and Transfer of Functions"
+    p "For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under " ["section 1551 of this title" -> "/us/usc/t8/s1551"] "."
+    hash "bb5f8ed0627cdb04e7d841fdaa19c1759206230c989dfd42757ee345d167d2f1"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t8/s1735/b/1" {
+    term "state sponsor of international terrorism"
+    kind means
+    words "In this section"
+    region "/us/usc/t8/s1735"
+    basis restated
+  }
+  layers {
+    operative "b95ccc2b45d2c6b62358388eca3dcc4eadc3d9c3fb03ae5ba2bb3aa23b1e53aa"
+    enacted "31f97b87b9acdabca4f8398327c171f3dce8539e7665c324029c9e9cc5e51505"
+    editorial "3a16b7127dc61c3a22c807e0938e4d48f275eefe423290ca6d4b6b6bb9193b99"
+  }
+}

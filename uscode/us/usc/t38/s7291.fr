@@ -1,0 +1,111 @@
+edition 2
+module "/us/usc/t38/s7291" {
+  within "/us/usc/t38/ptV/ch72/schIV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7291" section {
+    num "7291" "§ 7291."
+    heading "Date when Court decision becomes final"
+    provision "/us/usc/t38/s7291/a" subsection {
+      num "a" "(a)"
+      chapeau "A decision of the United States Court of Appeals for Veterans Claims shall become final upon the expiration of the time allowed for filing, under " ["section 7292 of this title" -> "/us/usc/t38/s7292"] ", a notice of appeal from such decision, if no such notice is duly filed within such time. If such a notice is filed within such time, such a decision shall become final—"
+      provision "/us/usc/t38/s7291/a/1" paragraph {
+        num "1" "(1)"
+        content "upon the expiration of the time allowed for filing a petition for certiorari with the Supreme Court of the United States, if the decision of the Court of Appeals for Veterans Claims is affirmed or the appeal is dismissed by the United States Court of Appeals for the Federal Circuit and no petition for certiorari is duly filed;"
+        hash "9c1b7f77d5071ff44cc40e34ddb24bcc24f25045c3ac4c84bb5cb8a6d61d52a2"
+      }
+      provision "/us/usc/t38/s7291/a/2" paragraph {
+        num "2" "(2)"
+        content "upon the denial of a petition for certiorari, if the decision of the Court of Appeals for Veterans Claims is affirmed or the appeal is dismissed by the United States Court of Appeals for the Federal Circuit; or"
+        hash "0bae3b1fd67fe960315457e2a3582513f39689f2c9702ef8cc7a476c56161471"
+      }
+      provision "/us/usc/t38/s7291/a/3" paragraph {
+        num "3" "(3)"
+        content "upon the expiration of 30 days from the date of issuance of the mandate of the Supreme Court, if that Court directs that the decision of the Court of Appeals for Veterans Claims be affirmed or the appeal dismissed."
+        hash "00f2e008a619097c7f774e4593610c913e8fa176029632c69f47ded20e907185"
+      }
+      hash "8fa83f65c9f4c0d29667be796e46e7a8a04c7cefbe3688d43b359cce345b527b"
+    }
+    provision "/us/usc/t38/s7291/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t38/s7291/b/1" paragraph {
+        num "1" "(1)"
+        content "If the Supreme Court directs that the decision of the Court of Appeals for Veterans Claims be modified or reversed, the decision of the Court of Appeals for Veterans Claims rendered in accordance with the mandate of the Supreme Court shall become final upon the expiration of 30 days from the time it was rendered, unless within such 30 days either the Secretary or the petitioner has instituted proceedings to have such decision corrected to accord with the mandate, in which event the decision of the Court of Appeals for Veterans Claims shall become final when so corrected."
+        hash "278c5866f96b77d4cc47081022de43fa9db51fe6b3cc54148280a8f145cd5281"
+      }
+      provision "/us/usc/t38/s7291/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "If the decision of the Court of Appeals for Veterans Claims is modified or reversed by the United States Court of Appeals for the Federal Circuit and if—"
+        provision "/us/usc/t38/s7291/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the time allowed for filing a petition for certiorari has expired and no such petition has been duly filed, or"
+          hash "ba052be58a53462c63b5a696ab2685b9a760563bd63f8ab98f6340990edf817e"
+        }
+        provision "/us/usc/t38/s7291/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the petition for certiorari has been denied, or"
+          hash "efb3dd8a26696c966e87f621a7b76e97d8c874883cf9f9e3271b212b90397195"
+        }
+        provision "/us/usc/t38/s7291/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "the decision of the United States Court of Appeals for the Federal Circuit has been affirmed by the Supreme Court,"
+          hash "19c73688d284bcb51f3c61e03264b75d02a93f07fc800ff2d9a1566dd9fc3194"
+        }
+        continuation "then the decision of the Court of Appeals for Veterans Claims rendered in accordance with the mandate of the United States Court of Appeals for the Federal Circuit shall become final upon the expiration of 30 days from the time such decision of the Court of Appeals for Veterans Claims was rendered, unless within such 30 days either the Secretary or the petitioner has instituted proceedings to have such decision corrected so that it will accord with the mandate, in which event the decision of the Court of Appeals for Veterans Claims shall become final when so corrected."
+        hash "1556f0b1243ddd9bdc3f1ca31b3188e11c765601c061ae9144b82447f19de078"
+      }
+      hash "f9f862543588e3f372d145c5a8c6bbb7047486c016831124ed8571a0d691c460"
+    }
+    provision "/us/usc/t38/s7291/c" subsection {
+      num "c" "(c)"
+      chapeau "If the Supreme Court orders a rehearing, or if the case is remanded by the United States Court of Appeals for the Federal Circuit to the Court of Appeals for Veterans Claims for a rehearing, and if—"
+      provision "/us/usc/t38/s7291/c/1" paragraph {
+        num "1" "(1)"
+        content "the time allowed for filing a petition for certiorari has expired and no such petition has been duly filed, or"
+        hash "8fe9409bb0df524bd4d06f96b55ef7d4fcc5768090a5f476880314e44a230ad8"
+      }
+      provision "/us/usc/t38/s7291/c/2" paragraph {
+        num "2" "(2)"
+        content "the petition for certiorari has been denied, or"
+        hash "05e88e28f07cc20addccbb81793bd52815b93456d9122b5df6e9efeb1e4542d5"
+      }
+      provision "/us/usc/t38/s7291/c/3" paragraph {
+        num "3" "(3)"
+        content "the decision of the United States Court of Appeals for the Federal Circuit has been affirmed by the Supreme Court,"
+        hash "1459a16c61b162f2798338ff1c01bf155ef50dba9d5bbf19f70744e3dd1d0fd4"
+      }
+      continuation "then the decision of the Court of Appeals for Veterans Claims rendered upon such rehearing shall become final in the same manner as though no prior decision of the Court of Appeals for Veterans Claims had been rendered."
+      hash "60f3ecb606a4eff81db7ec608f4036dec23f3d8f0183f97710ce1801b4879d08"
+    }
+    provision "/us/usc/t38/s7291/d" subsection {
+      num "d" "(d)"
+      content "As used in this section, the term “mandate”, in case a mandate has been recalled before the expiration of 30 days from the date of issuance thereof, means the final mandate."
+      hash "71b98066b02cef5beb36e85985c79803d216ee503689b1554c3cf4e67f5ce83e"
+    }
+    hash "0c6938fbd646e983e08d7dfc3bf76516ae1ea74f50f5e836ed69a53ecbd43340"
+  }
+  credit "(Added " ["Pub. L. 100–687, div. A, title III, § 301(a)" -> "/us/pl/100/687/dA/tIII/s301/a"] ", Nov. 18, 1988, " ["102 Stat. 4119" -> "/us/stat/102/4119"] ", § 4091; renumbered § 7291 and amended " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239; " ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] ", 405; " ["Pub. L. 105–368, title V, § 512(a)(1)" -> "/us/pl/105/368/tV/s512/a/1"] ", (2)(B), Nov. 11, 1998, " ["112 Stat. 3341" -> "/us/stat/112/3341"] ".)"
+  note "/us/usc/t38/s7291/note/editorialNotes/pl.105.368/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—" ["Pub. L. 105–368, § 512(a)(2)(B)" -> "/us/pl/105/368/s512/a/2/B"] ", substituted “Court decision” for “United States Court of Veterans Appeals decision” in section catchline."
+    p "Subsecs. (a) to (c). " ["Pub. L. 105–368, § 512(a)(1)" -> "/us/pl/105/368/s512/a/1"] ", substituted “Court of Appeals for Veterans Claims” for “Court of Veterans Appeals” wherever appearing."
+    p "1991—" ["Pub. L. 102–40, § 402(b)(1)" -> "/us/pl/102/40/s402/b/1"] ", renumbered " ["section 4091 of this title" -> "/us/usc/t38/s4091"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 102–40, § 402(d)(1)" -> "/us/pl/102/40/s402/d/1"] ", substituted “7292” for “4092” in introductory provisions."
+    p "Subsec. (b). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Secretary” for “Administrator” in pars. (1) and (2)."
+    hash "be8b6e4d01abb499a5a1aa51aab7bc3e57523b959aef7ad306d349b23a4d92ef"
+  }
+  note "/us/usc/t38/s7291/note/statutoryNotes/pl.105.368/effective-date-of-1998-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1998 Amendment"
+    p "Amendment by " ["Pub. L. 105–368" -> "/us/pl/105/368"] " effective on first day of first month beginning more than 90 days after Nov. 11, 1998, see " ["section 513 of Pub. L. 105–368" -> "/us/pl/105/368/s513"] ", set out as a note under " ["section 7251 of this title" -> "/us/usc/t38/s7251"] "."
+    hash "7f4a6f0502c2fd44adffc3484554550d6efe06ff11cf9b4e5429fceb0c72599f"
+  }
+  layers {
+    operative "0c6938fbd646e983e08d7dfc3bf76516ae1ea74f50f5e836ed69a53ecbd43340"
+    enacted "ca1e8caac21e2732c046eff2b21fc7cf651ed909f4d29f5f643ed048e86ab757"
+    editorial "4e23fefefc3dbaa07b76abfc3f67cfb25bf484199ec665022faec3cfe52f6fc4"
+  }
+}

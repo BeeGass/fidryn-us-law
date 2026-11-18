@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t12/s285" {
+  within "/us/usc/t12/ch3/schVI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s285" section {
+    num "285" "§ 285."
+    heading "Nonvoting stock"
+    content "Stock not held by member banks shall not be entitled to voting power."
+    hash "23bbb70695e46c8f09239ca8008503fb3d1e78b7563deba7f2f6da7569e8b2a0"
+  }
+  credit "(" ["Dec. 23, 1913, ch. 6, § 2" -> "/us/act/1913-12-23/ch6/s2"] " (par.), " ["38 Stat. 253" -> "/us/stat/38/253"] ".)"
+  note "/us/usc/t12/s285/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of the eleventh par. of section 2 of act Dec. 23, 1913. For classification of other pars. of section 2 of this Act, see Codification note set out under " ["section 222 of this title" -> "/us/usc/t12/s222"] "."
+    hash "1ff8cfea35086771cbb53fbaada1d8c1acb3fcb055bc0a7b185624012beaf321"
+  }
+  layers {
+    operative "23bbb70695e46c8f09239ca8008503fb3d1e78b7563deba7f2f6da7569e8b2a0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a2c8de06a610d964c8d7859a35d89f6734fae444c60265ff0427fa68c202ccd6"
+  }
+}

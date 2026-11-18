@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t15/s1214" {
+  within "/us/usc/t15/ch26"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s1214" section {
+    num "1214" "§ 1214."
+    heading "“Interstate commerce” defined"
+    content "As used in this chapter, the term “interstate commerce” includes commerce between one State, Territory, possession, the District of Columbia, or the Commonwealth of Puerto Rico and another State, Territory, possession, the District of Columbia, or the Commonwealth of Puerto Rico."
+    hash "fc84b31dbd39ed7f325a1f008edf56265c39d222afc20c66557f505081379e9f"
+  }
+  credit "(" ["Aug. 2, 1956, ch. 890, § 4" -> "/us/act/1956-08-02/ch890/s4"] ", " ["70 Stat. 953" -> "/us/stat/70/953"] ".)"
+  note "/us/usc/t15/s1214/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "Functions of Secretary of Commerce and Federal Trade Commission under this chapter transferred to Consumer Product Safety Commission, see " ["section 2079 of this title" -> "/us/usc/t15/s2079"] "."
+    hash "394115f634918edc5c9066000068ef60d6007154c78c97f96b7d7d5b17cd43fe"
+  }
+  definition "/us/usc/t15/s1214" {
+    term "interstate commerce"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t15/ch26"
+    basis restated
+  }
+  layers {
+    operative "fc84b31dbd39ed7f325a1f008edf56265c39d222afc20c66557f505081379e9f"
+    enacted "232b11b5871c2e76d1f6fa9c6e42cbdf6644ce57059d6a95a48d59f0acf42c80"
+    editorial "4515c992851c652ca5d19c788b958c9333f1ec92fbc7c4c007e7e48df03619e3"
+  }
+}

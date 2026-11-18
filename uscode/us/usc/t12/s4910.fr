@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t12/s4910" {
+  within "/us/usc/t12/ch49"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4910" section {
+    num "4910" "§ 4910."
+    heading "Construction"
+    provision "/us/usc/t12/s4910/a" subsection {
+      num "a" "(a)"
+      heading "PMI not required"
+      content "Nothing in this chapter shall be construed to impose any requirement for private mortgage insurance in connection with a residential mortgage transaction."
+      hash "09c5e3fffb2d79290e2eb11f87462932085bcbbd50ab64031e84f6b59b65d668"
+    }
+    provision "/us/usc/t12/s4910/b" subsection {
+      num "b" "(b)"
+      heading "No preclusion of cancellation or termination agreements"
+      content "Nothing in this chapter shall be construed to preclude cancellation or termination, by agreement between a mortgagor and the holder of the mortgage, of a requirement for private mortgage insurance in connection with a residential mortgage transaction before the cancellation or termination date established by this chapter for the mortgage."
+      hash "90dd0e89b43a3bbeebb6b59b9b09af177efe0cdcdb4b73ef6e2683a75c8436e2"
+    }
+    hash "9902f08c80142b42fc35909cb34f7fbe40c6ab37cb68ff83c0a62b983981b052"
+  }
+  credit "(" ["Pub. L. 105–216, § 11" -> "/us/pl/105/216/s11"] ", July 29, 1998, " ["112 Stat. 908" -> "/us/stat/112/908"] ".)"
+  note "/us/usc/t12/s4910/note/statutoryNotes/pl.105.216/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 1 year after July 29, 1998, see " ["section 13 of Pub. L. 105–216" -> "/us/pl/105/216/s13"] ", set out as a note under " ["section 4901 of this title" -> "/us/usc/t12/s4901"] "."
+    hash "b2fed06544aa984fba4822a466c61335d72bf9bce962fca8bb188e80179f67c3"
+  }
+  layers {
+    operative "9902f08c80142b42fc35909cb34f7fbe40c6ab37cb68ff83c0a62b983981b052"
+    enacted "b2f2bc7e1129dfefc4e3bb169cec4c6b11422b2929351dbcdd5913597953d429"
+    editorial "2a16413615a9de52ace7c1465eeebfed37a2c243d023be721c8768dde30361c4"
+  }
+}

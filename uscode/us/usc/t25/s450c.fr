@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s450c" {
+  within "/us/usc/t25/ch14/schII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s450c" section {
+    num "450c" "§ 450c."
+    heading "Transferred"
+    status transferred
+    hash "0517d065e171bcb540a3374514be3ef4ec73ce9db9ecafe713c9832ef76132e8"
+  }
+  note "/us/usc/t25/s450c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 450c was editorially reclassified as " ["section 5305 of this title" -> "/us/usc/t25/s5305"] "."
+    hash "1554f99e670ae72546c48c0bbcab9c6f0fe0942ba54aad98ae49ad09153884e8"
+  }
+  layers {
+    operative "0517d065e171bcb540a3374514be3ef4ec73ce9db9ecafe713c9832ef76132e8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fe49ce2a20e69cc198afb1bc800cbde652b01fcff43dd8ff31c6be8a67027b38"
+  }
+}

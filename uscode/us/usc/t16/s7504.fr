@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t16/s7504" {
+  within "/us/usc/t16/ch94"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7504" section {
+    num "7504" "§ 7504."
+    heading "Eligible uses"
+    provision "/us/usc/t16/s7504/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Amounts in the Fund may be allocated by the Foundation to support programs and activities intended to better understand and utilize ocean and coastal resources, coastal infrastructure, and ecosystem services provided by natural systems such as coral reefs, including baseline scientific research, ocean observing, and other programs and activities carried out in coordination with Federal and State departments or agencies."
+      hash "40cba4a7055039351f13b891cd53c75519c1d67f5ad446b22b277d8e03f0074f"
+    }
+    provision "/us/usc/t16/s7504/b" subsection {
+      num "b" "(b)"
+      heading "Prohibition on use of funds for litigation or other purposes"
+      chapeau "No funds made available under this chapter may be used to—"
+      provision "/us/usc/t16/s7504/b/1" paragraph {
+        num "1" "(1)"
+        content "fund litigation against the Federal Government; or"
+        hash "b46961f2ff8aa610ce57283f066a601c1efeec0cc480a6dd08b08c7614fdec8c"
+      }
+      provision "/us/usc/t16/s7504/b/2" paragraph {
+        num "2" "(2)"
+        content "fund the creation of national marine monuments and marine protected areas, marine spatial planning, or the National Ocean Policy."
+        hash "53121fe9477f28d57b08ee9588931055dbccbac0228d5303a0bfc5900d080e46"
+      }
+      hash "147cd85434bcafa298b416c60ba6840433bdcad5134a5f66cbca91becca249e1"
+    }
+    hash "4f7e36e59aa2aa25359210e0ba4543de1e36b023bc706ec37c1db4820b8cd1b8"
+  }
+  credit "(" ["Pub. L. 114–113, div. O, title IX, § 905" -> "/us/pl/114/113/dO/tIX/s905"] ", Dec. 18, 2015, " ["129 Stat. 3032" -> "/us/stat/129/3032"] "; " ["Pub. L. 117–263, div. J, title C, § 10001(b)" -> "/us/pl/117/263/dJ/tC/s10001/b"] ", Dec. 23, 2022, " ["136 Stat. 3951" -> "/us/stat/136/3951"] ".)"
+  note "/us/usc/t16/s7504/note/editorialNotes/pl.117.263/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—Subsec. (a). " ["Pub. L. 117–263" -> "/us/pl/117/263"] " substituted “, coastal infrastructure, and ecosystem services provided by natural systems such as coral reefs” for “and coastal infrastructure”."
+    hash "943cdc0490a95a19d65c8b355f49b88f0d30c166c2ecd121b992e8371781a16a"
+  }
+  layers {
+    operative "4f7e36e59aa2aa25359210e0ba4543de1e36b023bc706ec37c1db4820b8cd1b8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4588d806f3dfb9b8a61b4a8cbda6a3066748d99978e84937db8ec28099b99aba"
+  }
+}

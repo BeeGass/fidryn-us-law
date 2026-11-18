@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t52/s21123" {
+  within "/us/usc/t52/stII/ch209/schV"
+  source "usc52.xml"
+  positive_law false
+  provision "/us/usc/t52/s21123" section {
+    num "21123" "§ 21123."
+    heading "Authorization of appropriations"
+    chapeau "In addition to any funds authorized to be appropriated to the Commission under " ["section 20930 of this title" -> "/us/usc/t52/s20930"] ", there are authorized to be appropriated to carry out this subchapter—"
+    provision "/us/usc/t52/s21123/1" paragraph {
+      num "1" "(1)"
+      content "$5,000,000 for fiscal year 2003; and"
+      hash "e722efa810586ae2e6cca51f772a796523f720d7f9f00bb1e0481213f912d658"
+    }
+    provision "/us/usc/t52/s21123/2" paragraph {
+      num "2" "(2)"
+      content "such sums as may be necessary for each succeeding fiscal year."
+      hash "1e960efdf58fc1e8bb05dd86d69707f387d1cf8205e91d19e091ad5ece2c06c8"
+    }
+    hash "07f5fb96c621e5b87c8c18d8284202df36c80085b9388da2d9c05e1384beba0c"
+  }
+  credit "(" ["Pub. L. 107–252, title V, § 503" -> "/us/pl/107/252/tV/s503"] ", Oct. 29, 2002, " ["116 Stat. 1717" -> "/us/stat/116/1717"] ".)"
+  note "/us/usc/t52/s21123/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 15523 of Title 42" -> "/us/usc/t42/s15523"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "4417669034c4a803002f7e7fc9dae4d0bcd0b6163e4430c56cbf735f75794e61"
+  }
+  layers {
+    operative "07f5fb96c621e5b87c8c18d8284202df36c80085b9388da2d9c05e1384beba0c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f629324662e65600ec0375d0a32eeedad3503b8dbb6c359e585455e44c98a614"
+  }
+}

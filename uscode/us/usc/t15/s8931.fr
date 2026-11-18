@@ -1,0 +1,94 @@
+edition 2
+module "/us/usc/t15/s8931" {
+  within "/us/usc/t15/ch115/schIII"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s8931" section {
+    num "8931" "§ 8931."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t15/s8931/1" paragraph {
+      num "1" "(1)"
+      heading "Director"
+      content "The term “Director” means the Director of the United States Geological Survey."
+      hash "bb27ec4922890ab7b257339caa7673bde6d249230658ca7310408c6edb6411ac"
+    }
+    provision "/us/usc/t15/s8931/2" paragraph {
+      num "2" "(2)"
+      heading "Highly fluorinated compound"
+      provision "/us/usc/t15/s8931/2/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        content "The term “highly fluorinated compound” means a perfluoroalkyl substance or a polyfluoroalkyl substance with at least one fully fluorinated carbon atom."
+        hash "dc436946dad2f2a64575c440e58b3db3dcac88c6cffc7e988a54419e2af7194b"
+      }
+      provision "/us/usc/t15/s8931/2/B" subparagraph {
+        num "B" "(B)"
+        heading "Definitions"
+        chapeau "In this paragraph:"
+        provision "/us/usc/t15/s8931/2/B/i" clause {
+          num "i" "(i)"
+          heading "Fully fluorinated carbon atom"
+          content "The term “fully fluorinated carbon atom” means a carbon atom on which all the hydrogen substituents have been replaced by fluorine."
+          hash "fdd63fa4fed957f8bf46c015a8f3d93b7f1c82fd22c79a6ce72fe6142d12bdfc"
+        }
+        provision "/us/usc/t15/s8931/2/B/ii" clause {
+          num "ii" "(ii)"
+          heading "Perfluoroalkyl substance"
+          content "The term “perfluoroalkyl substance” means a chemical of which all of the carbon atoms are fully fluorinated carbon atoms."
+          hash "e5da69a017472822ebd7f6f2b2f62388d409aa6c046d3352e6d7466217498ec4"
+        }
+        provision "/us/usc/t15/s8931/2/B/iii" clause {
+          num "iii" "(iii)"
+          heading "Polyfluoroalkyl substance"
+          content "The term “polyfluoroalkyl substance” means a chemical containing at least one fully fluorinated carbon atom and at least one carbon atom that is not a fully fluorinated carbon atom."
+          hash "839a6fb9b9f1177623c95bb4b635b411b72f00a9a8628f8bbd89998ebbbc919b"
+        }
+        hash "269ab852730821f3e38b166b2d43a0c5c5cf74a6fad254e8ab96b4a54f1a6ec3"
+      }
+      hash "f398aa6aa82d8a4858b1a7356a70c3ba19164c03156978b6199e0d9394c28d2a"
+    }
+    hash "170adb0dc42468db58d4cb4462eeff1d85b3a2f8ce52da63ac1d9c491f4333a9"
+  }
+  credit "(" ["Pub. L. 116–92, div. F, title LXXIII, § 7331" -> "/us/pl/116/92/dF/tLXXIII/s7331"] ", Dec. 20, 2019, " ["133 Stat. 2281" -> "/us/stat/133/2281"] ".)"
+  definition "/us/usc/t15/s8931/1" {
+    term "Director"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t15/ch115/schIII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8931/2/A" {
+    term "highly fluorinated compound"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t15/ch115/schIII"
+    basis restated
+  }
+  definition "/us/usc/t15/s8931/2/B/i" {
+    term "fully fluorinated carbon atom"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t15/s8931/2"
+    basis restated
+  }
+  definition "/us/usc/t15/s8931/2/B/ii" {
+    term "perfluoroalkyl substance"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t15/s8931/2"
+    basis restated
+  }
+  definition "/us/usc/t15/s8931/2/B/iii" {
+    term "polyfluoroalkyl substance"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t15/s8931/2"
+    basis restated
+  }
+  layers {
+    operative "170adb0dc42468db58d4cb4462eeff1d85b3a2f8ce52da63ac1d9c491f4333a9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1128f892f201d38e696f30d62e4399d399461bb9e2a3a4e432fd878e929f4bee"
+  }
+}

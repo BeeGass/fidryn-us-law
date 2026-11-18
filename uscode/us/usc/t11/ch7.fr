@@ -1,0 +1,30 @@
+edition 2
+module "/us/usc/t11/ch7" {
+  within "/us/usc/t11"
+  source "usc11.xml"
+  positive_law true
+  container "/us/usc/t11/ch7" chapter {
+    num "7" "CHAPTER 7—"
+    heading "LIQUIDATION"
+    member "/us/usc/t11/ch7/schI"
+    member "/us/usc/t11/ch7/schII"
+    member "/us/usc/t11/ch7/schIII"
+    member "/us/usc/t11/ch7/schIV"
+    member "/us/usc/t11/ch7/schV"
+    hash "16f0192dc4d2d892c4872c7d3434a58dcfb2fa87fed1960e1eb026b0b4aca37b"
+  }
+  note "/us/usc/t11/ch7/note/editorialNotes/pl.109.8/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2005—" ["Pub. L. 109–8, title I, § 102(k)" -> "/us/pl/109/8/tI/s102/k"] ", title VII, § 719(b)(2), title IX, § 907(p)(2), Apr. 20, 2005, " ["119 Stat. 35" -> "/us/stat/119/35"] ", 133, 182, added items 753 and 767, substituted “Dismissal of a case or conversion to a case under chapter 11 or 13” for “Dismissal” in item 707, and struck out item 728 “Special tax provisions”."
+    p "2000—" ["Pub. L. 106–554, § 1(a)(5) [title I, § 112(d)]" -> "/us/pl/106/554/s1/a/5/tI/s112/d"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–396, added subchapter V heading and items 781 to 784."
+    p "1984—" ["Pub. L. 98–353, title III, § 471" -> "/us/pl/98/353/tIII/s471"] ", July 10, 1984, " ["98 Stat. 380" -> "/us/stat/98/380"] ", substituted “Successor” for “Succesor” in item 703."
+    hash "9e2d9c534c0b00201b7ad4e614d9a91f4b23031cbb4f6dcb43c661a8156ff7a2"
+  }
+  layers {
+    operative "16f0192dc4d2d892c4872c7d3434a58dcfb2fa87fed1960e1eb026b0b4aca37b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cf5a32c732078030fd80c625695faf93491e4d5ebe5d4bfef70b4eecb270a401"
+  }
+}

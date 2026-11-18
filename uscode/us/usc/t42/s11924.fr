@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t42/s11924" {
+  within "/us/usc/t42/ch124/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s11924" section {
+    num "11924" "§ 11924."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter:"
+    provision "/us/usc/t42/s11924/1" paragraph {
+      num "1" "(1)"
+      heading "Controlled substance"
+      content "The term “controlled substance” has the meaning given such term in " ["section 802 of title 21" -> "/us/usc/t21/s802"] "."
+      hash "ae18fc912b123a506411021fde0d06e1366f4b769110e7c038f0840a004a99b5"
+    }
+    provision "/us/usc/t42/s11924/2" paragraph {
+      num "2" "(2)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Housing and Urban Development."
+      hash "569cfc2986e82bd0fc3bb9ca1b81216967d69b050f44aa0f0271ce523f97c521"
+    }
+    hash "aaddf67c38f3ca07cb06282a9f6b112524386fd6a6de32c348d99b944ae0e43d"
+  }
+  credit "(" ["Pub. L. 100–690, title V, § 5145" -> "/us/pl/100/690/tV/s5145"] ", Nov. 18, 1988, " ["102 Stat. 4304" -> "/us/stat/102/4304"] ".)"
+  definition "/us/usc/t42/s11924/1" {
+    term "controlled substance"
+    kind borrowed
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch124/schII"
+    basis restated
+    borrowed_from "/us/usc/t21/s802"
+  }
+  definition "/us/usc/t42/s11924/2" {
+    term "Secretary"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch124/schII"
+    basis restated
+  }
+  layers {
+    operative "aaddf67c38f3ca07cb06282a9f6b112524386fd6a6de32c348d99b944ae0e43d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "70d228d30a6c03d44869e6cb3d2f6b516009715b9607a9765b5c8223672eacf5"
+  }
+}

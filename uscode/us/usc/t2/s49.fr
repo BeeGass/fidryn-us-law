@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s49" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s49" section {
+    num "49" "§ 49."
+    heading "Transferred"
+    status transferred
+    hash "4aff2d6871dac3aab8df60a71895f8c71cc862b4380ee004dd40aecf61902e34"
+  }
+  note "/us/usc/t2/s49/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 49 was editorially reclassified as " ["section 5310 of this title" -> "/us/usc/t2/s5310"] "."
+    hash "b6a26e9f55d2326b210fbb8d36bb92b732239f8e9076ec3b4635397cbf7062ec"
+  }
+  layers {
+    operative "4aff2d6871dac3aab8df60a71895f8c71cc862b4380ee004dd40aecf61902e34"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3ffdd30401e411c57c4be6894c06217ff1b5000995f324977818f936187076ba"
+  }
+}

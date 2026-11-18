@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t2/s4101" {
+  within "/us/usc/t2/ch41/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s4101" section {
+    num "4101" "§ 4101."
+    heading "Authority of officers of Congress over Congressional employees"
+    provision "/us/usc/t2/s4101/a" subsection {
+      num "a" "(a)"
+      heading "Qualifications determinations; removal and discipline"
+      chapeau "Each officer of the Congress having responsibility for the supervision of employees, including employees appointed upon recommendation of Members of Congress, shall have authority—"
+      provision "/us/usc/t2/s4101/a/1" paragraph {
+        num "1" "(1)"
+        content "to determine, before the appointment of any individual as an employee under the supervision of that officer of the Congress, whether that individual possesses the qualifications necessary for the satisfactory performance of the duties and responsibilities to be assigned to him; and"
+        hash "4d59460344a29219cb097d81d7795459c8a11a021ee07702b416dde1660d4ccf"
+      }
+      provision "/us/usc/t2/s4101/a/2" paragraph {
+        num "2" "(2)"
+        content "to remove or otherwise discipline any employee under his supervision."
+        hash "2c2325e517c83387925b3cafbc65821149da1c93b50f3f5c19d7fd7cee7a22b0"
+      }
+      hash "5c359ee884e86d2fc4cb8051f8adecf39037cda906b9c4486715e21abdfeb27e"
+    }
+    provision "/us/usc/t2/s4101/b" subsection {
+      num "b" "(b)"
+      heading "“Officer of the Congress” defined"
+      chapeau "As used in this section, the term “officer of the Congress” means—"
+      provision "/us/usc/t2/s4101/b/1" paragraph {
+        num "1" "(1)"
+        content "an elected officer of the Senate or House of Representatives who is not a Member of the Senate or House; and"
+        hash "02fe5a4e45f5fd00bd1e05d980bed263b726a9504eb0f5c5badaddf033341e29"
+      }
+      provision "/us/usc/t2/s4101/b/2" paragraph {
+        num "2" "(2)"
+        content "The Architect of the Capitol."
+        hash "8b395a8a022f4ca78d647727fa69199de277efdc1cea9b8cf2f6c62a4992afb7"
+      }
+      hash "a711a2d8dd6f0b5414830dfe9135d2330f23b0636a8b5ea36368ef6f473f1ecf"
+    }
+    hash "9e2833be3576e2d8b7a38e0b2b5284b8a5adb5d5578097842a3ac999147f9844"
+  }
+  credit "(" ["Pub. L. 91–510, title IV, § 431" -> "/us/pl/91/510/tIV/s431"] ", Oct. 26, 1970, " ["84 Stat. 1190" -> "/us/stat/84/1190"] ".)"
+  note "/us/usc/t2/s4101/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 60–1 of this title" -> "/us/usc/t2/s60–1"] " prior to editorial reclassification and renumbering as this section."
+    hash "db1dfee8c428325b544b3295896abe90878bc54229eef67a7445011585da24e4"
+  }
+  note "/us/usc/t2/s4101/note/statutoryNotes/pl.91.510/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective immediately prior to noon on Jan. 3, 1971, see " ["section 601(1) of Pub. L. 91–510" -> "/us/pl/91/510/s601/1"] ", set out as an Effective Date of 1970 Amendment note under " ["section 4301 of this title" -> "/us/usc/t2/s4301"] "."
+    hash "3a351aeaa8e447e826bfb3de01d1623dba468a2ee53c5f9bb386b33b68a2725d"
+  }
+  definition "/us/usc/t2/s4101/b" {
+    term "officer of the Congress"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t2/s4101"
+    basis restated
+  }
+  layers {
+    operative "9e2833be3576e2d8b7a38e0b2b5284b8a5adb5d5578097842a3ac999147f9844"
+    enacted "8124d393e5269cf0e727f687fafa73bdbc09c38e4f7c6cff580d538ca9deaacb"
+    editorial "fe4483ac1c6ee0d658c258df9da1747cf621812467aefe612d74051df03ced60"
+  }
+}

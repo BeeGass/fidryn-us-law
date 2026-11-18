@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t6/s590" {
+  within "/us/usc/t6/ch1/schXIV"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s590" section {
+    num "590" "§ 590."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t6/s590/1" paragraph {
+      num "1" "(1)"
+      heading "Assistant Secretary"
+      content "The term “Assistant Secretary” means the Assistant Secretary for the Countering Weapons of Mass Destruction Office."
+      hash "9f05a640340c094ef68c1ac6070a28faaa176ee06d360eaeea2bcc45bb7b6ff4"
+    }
+    provision "/us/usc/t6/s590/2" paragraph {
+      num "2" "(2)"
+      heading "Intelligence community"
+      content "The term “intelligence community” has the meaning given such term in " ["section 3003(4) of title 50" -> "/us/usc/t50/s3003/4"] "."
+      hash "3c3cc87342b617b9382e678ab26db07ad03edef27313f65107af6fdea9ae5812"
+    }
+    provision "/us/usc/t6/s590/3" paragraph {
+      num "3" "(3)"
+      heading "Office"
+      content "The term “Office” means the Countering Weapons of Mass Destruction Office established under " ["section 591(a) of this title" -> "/us/usc/t6/s591/a"] "."
+      hash "2f295c1ec9cc900342dadaff3668af23791f39d1299df607bd2427ef15bd1c13"
+    }
+    provision "/us/usc/t6/s590/4" paragraph {
+      num "4" "(4)"
+      heading "Weapon of mass destruction"
+      content "The term “weapon of mass destruction” has the meaning given the term in " ["section 1801 of title 50" -> "/us/usc/t50/s1801"] "."
+      hash "57b02bd82e77df9845b5ca760733c24c6a34158794d6525a742344f37827768f"
+    }
+    hash "f5276ec9b714941a7010f4fc711624473dbe964a043a09740b9add1e77808304"
+  }
+  credit "(" ["Pub. L. 107–296, title XIX, § 1900" -> "/us/pl/107/296/tXIX/s1900"] ", as added " ["Pub. L. 115–387, § 2(a)(2)" -> "/us/pl/115/387/s2/a/2"] ", Dec. 21, 2018, " ["132 Stat. 5162" -> "/us/stat/132/5162"] ".)"
+  definition "/us/usc/t6/s590/1" {
+    term "Assistant Secretary"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXIV"
+    basis restated
+  }
+  definition "/us/usc/t6/s590/2" {
+    term "intelligence community"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXIV"
+    basis restated
+    borrowed_from "/us/usc/t50/s3003/4"
+  }
+  definition "/us/usc/t6/s590/3" {
+    term "Office"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXIV"
+    basis restated
+  }
+  definition "/us/usc/t6/s590/4" {
+    term "weapon of mass destruction"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXIV"
+    basis restated
+    borrowed_from "/us/usc/t50/s1801"
+  }
+  layers {
+    operative "f5276ec9b714941a7010f4fc711624473dbe964a043a09740b9add1e77808304"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fd1912ce050f0785437da47c9077a0f67e9dafd8f1132dbaf4b0b2e14e3ed6d3"
+  }
+}

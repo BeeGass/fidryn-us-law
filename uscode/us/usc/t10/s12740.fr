@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t10/s12740" {
+  within "/us/usc/t10/stE/ptII/ch1223"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12740" section {
+    num "12740" "§ 12740."
+    heading "Eligibility: denial upon certain punitive discharges or dismissals"
+    chapeau "A person who—"
+    provision "/us/usc/t10/s12740/1" paragraph {
+      num "1" "(1)"
+      content "is convicted of an offense under the Uniform Code of Military Justice (chapter 47 of this title) and whose sentence includes death; or"
+      hash "87db4da411406822162b38a6f4f83ecfa77a18d98bcc7048efefe123c4479e50"
+    }
+    provision "/us/usc/t10/s12740/2" paragraph {
+      num "2" "(2)"
+      content "is separated pursuant to sentence of a court-martial with a dishonorable discharge, a bad conduct discharge, or (in the case of an officer) a dismissal,"
+      hash "65b9197d95728bf08d5c25f9fc1165d395e0102f74a9bc63466f3870a21ed543"
+    }
+    continuation "is not eligible for retired pay under this chapter."
+    hash "33a47abeac1bfdecd6b76dc2fe1ce9b9f987f68dda8f21bb48b129a4edb991dd"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title VI, § 632(a)(1)" -> "/us/pl/104/106/dA/tVI/s632/a/1"] ", Feb. 10, 1996, " ["110 Stat. 365" -> "/us/stat/110/365"] ".)"
+  note "/us/usc/t10/s12740/note/statutoryNotes/pl.104.106/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 104–106, div. A, title VI, § 632(b)" -> "/us/pl/104/106/dA/tVI/s632/b"] ", Feb. 10, 1996, " ["110 Stat. 365" -> "/us/stat/110/365"] ", provided that:"
+    quoted "/us/pl/104/106/dA/tVI/s632/b" {
+      p "“" ["Section 12740 of title 10" -> "/us/usc/t10/s12740"] ", United States Code, as added by subsection (a), shall apply with respect to court-martial sentences adjudged after the date of the enactment of this Act [Feb. 10, 1996].”"
+    }
+    hash "5004aee8af4901860662b43230451d776b9133fe45271db5d69891ba0ea720ab"
+  }
+  layers {
+    operative "33a47abeac1bfdecd6b76dc2fe1ce9b9f987f68dda8f21bb48b129a4edb991dd"
+    enacted "25b97c663de2005b6fa5d609a500cd1321a3f39685ad218fdb24f7883fe0f111"
+    editorial "aa1df75e94625e9aa68448604ae3ddfb17b220af14a7578f73835e04d4f3c98e"
+  }
+}

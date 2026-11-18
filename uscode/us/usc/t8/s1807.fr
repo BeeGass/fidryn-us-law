@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t8/s1807" {
+  within "/us/usc/t8/ch16"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s1807" section {
+    num "1807" "§ 1807."
+    heading "Form I–94 fee"
+    provision "/us/usc/t8/s1807/a" subsection {
+      num "a" "(a)"
+      heading "Fee authorized"
+      content "In addition to any other fee authorized by law, the Secretary of Homeland Security shall require the payment of a fee, equal to the amount specified in subsection (b), by any alien who submits an application for a Form I–94 Arrival/Departure Record."
+      hash "c077783f46c8497f1fe65fcc7b42a139906a0e98e00a6bd89f8bf9ce54f6781e"
+    }
+    provision "/us/usc/t8/s1807/b" subsection {
+      num "b" "(b)"
+      heading "Amount specified"
+      provision "/us/usc/t8/s1807/b/1" paragraph {
+        num "1" "(1)"
+        heading "Initial amount"
+        chapeau "For fiscal year 2025, the amount specified in this section shall be the greater of—"
+        provision "/us/usc/t8/s1807/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "$24; or"
+          hash "79e1fa57903277e2986e442b4f29223b3f0cb43010918011eb79fe42a188a6c6"
+        }
+        provision "/us/usc/t8/s1807/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "such amount as the Secretary of Homeland Security may establish, by rule."
+          hash "1ceadfc480be3ac1765ca0d61115e7ed2ff5af5c11cce9dace3e9292e713aff8"
+        }
+        hash "c434103bb97deec42f6f273bbb5ff3e009034d54bb70727fe6b152240489397a"
+      }
+      provision "/us/usc/t8/s1807/b/2" paragraph {
+        num "2" "(2)"
+        heading "Annual adjustments for inflation"
+        chapeau "During fiscal year 2026, and during each subsequent fiscal year, the amount specified in this section shall be equal to the sum of—"
+        provision "/us/usc/t8/s1807/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the amount of the fee required under this subsection for the most recently concluded fiscal year; and"
+          hash "b714beeedc8bb7d7feed41a37201caef75a99fc74f7f98684081b259c815bfd4"
+        }
+        provision "/us/usc/t8/s1807/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the product resulting from the multiplication of the amount referred to in subparagraph (A) by the percentage (if any) by which the Consumer Price Index for All Urban Consumers for the month of July preceding the date on which such adjustment takes effect exceeds the Consumer Price Index for All Urban Consumers for the same month of the preceding calendar year, rounded down to the nearest dollar."
+          hash "1823273be88c5af16875ac41844d1adb1461ea19c438f90d84ffdfea7a9c60eb"
+        }
+        hash "e41ee6d60287e05fb94c96fafcde5def0a7ee724b666fee5c83e039c7da8796e"
+      }
+      hash "7d8411a6929a590e4b21173513be235add0a05f45d65e4597a719681dac3e870"
+    }
+    provision "/us/usc/t8/s1807/c" subsection {
+      num "c" "(c)"
+      heading "Disposition of Form I–94 fees"
+      chapeau "During each fiscal year—"
+      provision "/us/usc/t8/s1807/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "20 percent of the fees collected pursuant to this section—"
+        provision "/us/usc/t8/s1807/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "shall be deposited into the Land Border Inspection Fee Account in accordance with " ["section 1356(q)(2) of this title" -> "/us/usc/t8/s1356/q/2"] "; and"
+          hash "2d6e27979751df5bc9029b77be21ac44fc90d44a2bc6ce2d4ad4780ba12e77b8"
+        }
+        provision "/us/usc/t8/s1807/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "shall be made available to U.S. Customs and Border Protection to retain and spend without further appropriation for the purpose of processing Form I–94; and"
+          hash "0d6fe0f65ab3a628fce35796b1636af8ec9fbde8fea42b7f055bef6ad6c20bdb"
+        }
+        hash "5690e6668d810e5ad24276919707e8cbc82ce85fef05b4d148a3530089f197ae"
+      }
+      provision "/us/usc/t8/s1807/c/2" paragraph {
+        num "2" "(2)"
+        content "any amounts not deposited into the Land Border Inspection Fee Account pursuant to paragraph (1)(A) shall be deposited in the general fund of the Treasury."
+        hash "0cc928ccc7519a149676b59a38cd8a8db514ceb7d004731f7535124440a7f65a"
+      }
+      hash "bcf02c12218e06b1de2dbaaac6c2f9165be186fcdeb10633735d8ffe31204b2e"
+    }
+    provision "/us/usc/t8/s1807/d" subsection {
+      num "d" "(d)"
+      heading "No fee waiver"
+      content "Fees required to be paid under this section shall not be waived or reduced."
+      hash "d1cf8ffd6a7d248e5683e01028183e4304daebb0f842bd9eac55536f98575160"
+    }
+    hash "0dfadd4e870fd7e36a43aa4ae947e0d43364e950f5433d959fd9fc1d2bf09d8f"
+  }
+  credit "(" ["Pub. L. 119–21, title X, § 100008" -> "/us/pl/119/21/tX/s100008"] ", July 4, 2025, " ["139 Stat. 370" -> "/us/stat/139/370"] ".)"
+  layers {
+    operative "0dfadd4e870fd7e36a43aa4ae947e0d43364e950f5433d959fd9fc1d2bf09d8f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ef48def93da859501ff99b4d60c82cda909f7e744e088ab6d442292cf9cb2535"
+  }
+}

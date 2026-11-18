@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t38/s7806" {
+  within "/us/usc/t38/ptV/ch78"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7806" section {
+    num "7806" "§ 7806."
+    heading "Budget of Service"
+    content "The Service shall prepare annually and submit a budget program as provided for wholly owned Government corporations by chapter 91 of title 31, which shall contain an estimate of the needs of the Service for the ensuing fiscal year including an estimate of the amount required to restore any impairment of the revolving fund resulting from operations of the current fiscal year."
+    hash "0bcab0ff1653d72d40ecf4a409fd103c25cd31aea69c48d66b0b0807fc7e7cd0"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1250" -> "/us/stat/72/1250"] ", § 4206; " ["Pub. L. 97–258, § 3(k)(8)" -> "/us/pl/97/258/s3/k/8"] ", Sept. 13, 1982, " ["96 Stat. 1065" -> "/us/stat/96/1065"] "; " ["Pub. L. 100–322, title IV, § 414(a)(2)" -> "/us/pl/100/322/tIV/s414/a/2"] ", May 20, 1988, " ["102 Stat. 549" -> "/us/stat/102/549"] "; renumbered § 7806 and amended " ["Pub. L. 102–40, title IV, § 402(a)" -> "/us/pl/102/40/tIV/s402/a"] ", (b)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ".)"
+  note "/us/usc/t38/s7806/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4206 of this title" -> "/us/usc/t38/s4206"] " as this section."
+    p "1988—" ["Pub. L. 100–322" -> "/us/pl/100/322"] " struck out at end “Any balance in the revolving fund at the close of the fiscal year in excess of the estimated requirements for the ensuing fiscal year shall be covered into the Treasury as miscellaneous receipts.”"
+    p "1982—" ["Pub. L. 97–258" -> "/us/pl/97/258"] " substituted “corporations by chapter 91 of title 31,” for “corporations by sections 841–869 of title 31,”."
+    hash "00f80ee387b77093410d08b0cc5021439f1bfc1b528fa07487e77af974f39ffe"
+  }
+  layers {
+    operative "0bcab0ff1653d72d40ecf4a409fd103c25cd31aea69c48d66b0b0807fc7e7cd0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c1242d141dc624c6370f390083627f3e27dbe5f0ecd4fe8a806d3d59279eedff"
+  }
+}

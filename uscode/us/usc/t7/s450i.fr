@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s450i" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s450i" section {
+    num "450i" "§ 450i."
+    heading "Transferred"
+    status transferred
+    hash "f00a5fef940c76d95ace7935b191b65b75bc00fe4d0caff7024d5b1276d9c8d0"
+  }
+  note "/us/usc/t7/s450i/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 450i was editorially reclassified as " ["section 3157 of this title" -> "/us/usc/t7/s3157"] "."
+    hash "53a7fc9e250be4bb5cd281ad948c0425f8847071e1cb84037252c72bec0c7e87"
+  }
+  layers {
+    operative "f00a5fef940c76d95ace7935b191b65b75bc00fe4d0caff7024d5b1276d9c8d0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6068039a94aeba46bf7e367eebb69b5d811709fb02e2e6fb011c664f3ef49c92"
+  }
+}

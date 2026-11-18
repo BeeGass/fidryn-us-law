@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s431" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s431" section {
+    num "431" "§ 431."
+    heading "Transferred"
+    status transferred
+    hash "ca85b9cf8fc3026c7bd22154e34b6622fb5f3578df28ef357015350fdf40aa08"
+  }
+  note "/us/usc/t7/s431/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 431 was editorially reclassified as " ["section 626 of Title 21" -> "/us/usc/t21/s626"] ", Food and Drugs."
+    hash "9960fc78595a4fb9b0c591fc247aea08b9599bda8c76ae0becc6a1c6dc204552"
+  }
+  layers {
+    operative "ca85b9cf8fc3026c7bd22154e34b6622fb5f3578df28ef357015350fdf40aa08"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "833ced4b385b91b6ff8e2529bd32a4556a9c79e9f43e766f168fb7819103fac4"
+  }
+}

@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t15/s8101" {
+  within "/us/usc/t15/ch107"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s8101" section {
+    num "8101" "§ 8101."
+    heading "Definition"
+    chapeau "In this Act, the term “United States person” means—"
+    provision "/us/usc/t15/s8101/1" paragraph {
+      num "1" "(1)"
+      content "any United States resident or national,"
+      hash "646e7795f631d1a7348d65f9e45f1131556c1e4e200ee48b41f4389178eb46de"
+    }
+    provision "/us/usc/t15/s8101/2" paragraph {
+      num "2" "(2)"
+      content "any domestic concern (including any permanent domestic establishment of any foreign concern), and"
+      hash "b174a0205edb305465af6e9e63947d0a3072087a4472b57bf07d25c917d6ac70"
+    }
+    provision "/us/usc/t15/s8101/3" paragraph {
+      num "3" "(3)"
+      content "any foreign subsidiary or affiliate (including any permanent foreign establishment) of any domestic concern that is controlled in fact by such domestic concern,"
+      hash "097ff0da6311726add4842ee7e5151ecee8bb33072cb98c13518e1edff698781"
+    }
+    continuation "except that such term does not include an individual who resides outside the United States and is employed by an individual or entity other than an individual or entity described in paragraph (1), (2), or (3)."
+    hash "b795090595c4b9fb9f013d653461d0304fbe2ed9e4c3d23c052df220f8ab7f7a"
+  }
+  credit "(" ["Pub. L. 110–403, § 3" -> "/us/pl/110/403/s3"] ", Oct. 13, 2008, " ["122 Stat. 4257" -> "/us/stat/122/4257"] ".)"
+  note "/us/usc/t15/s8101/note/editorialNotes/pl.110.403/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This Act, referred to in text, is " ["Pub. L. 110–403" -> "/us/pl/110/403"] ", Oct. 13, 2008, " ["122 Stat. 4256" -> "/us/stat/122/4256"] ", known as the Prioritizing Resources and Organization for Intellectual Property Act of 2008, which enacted this chapter and enacted, amended, and repealed numerous other sections and notes in the Code. For complete classification of this Act to the Code, see Short Title note below and Tables."
+    hash "179e2d86e378986f0ba0cfd15d7a790a735367e5a9c8c47a5bc52832c459d932"
+  }
+  note "/us/usc/t15/s8101/note/statutoryNotes/pl.110.403/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 110–403, § 1(a)" -> "/us/pl/110/403/s1/a"] ", Oct. 13, 2008, " ["122 Stat. 4256" -> "/us/stat/122/4256"] ", provided that:"
+    quoted "/us/pl/110/403/s1/a" {
+      p "“This Act [enacting this chapter, " ["section 2323 of Title 18" -> "/us/usc/t18/s2323"] ", Crimes and Criminal Procedure, and sections 3713a to 3713d of Title 42, The Public Health and Welfare, amending sections 1116 and 1117 of this title, sections 109, 111, 115, 119, 122, 411, 412, 503, 506, 601, and 602 of Title 17, Copyrights, sections 1834 and 2318 to 2320 of Title 18, " ["section 1595a of Title 19" -> "/us/usc/t19/s1595a"] ", Customs Duties, and " ["section 3713 of Title 42" -> "/us/usc/t42/s3713"] ", and repealing " ["section 1128 of this title" -> "/us/usc/t15/s1128"] " and " ["section 509 of Title 17" -> "/us/usc/t17/s509"] "] may be cited as the ‘Prioritizing Resources and Organization for Intellectual Property Act of 2008’.”"
+    }
+    hash "30b5b3fbd3cb4e310612ee0648075fa16068f4d77ad543585ef11a246ede16fe"
+  }
+  definition "/us/usc/t15/s8101" {
+    term "United States person"
+    kind means
+    words "In this Act"
+    basis unresolved
+  }
+  layers {
+    operative "b795090595c4b9fb9f013d653461d0304fbe2ed9e4c3d23c052df220f8ab7f7a"
+    enacted "5f9bc300aca92aab2eb08c9a16c87265dd6fafc2924a6ca850e085b4b0b49cf5"
+    editorial "671c46be44b3c05bbc80cf21a93b20257d1f59b5a6cc1024c28e78fa2ac14a39"
+  }
+}

@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t14/stII" {
+  within "/us/usc/t14"
+  source "usc14.xml"
+  positive_law true
+  container "/us/usc/t14/stII" subtitle {
+    num "II" "SUBTITLE II—"
+    heading "PERSONNEL"
+    member "/us/usc/t14/stII/ch19"
+    member "/us/usc/t14/stII/ch21"
+    member "/us/usc/t14/stII/ch23"
+    member "/us/usc/t14/stII/ch25"
+    member "/us/usc/t14/stII/ch27"
+    member "/us/usc/t14/stII/ch29"
+    hash "7327ae62f1652165c18c03236057742a5ddee039963aa8334e639c3b8dcdcf2c"
+  }
+  note "/us/usc/t14/stII/note/ungrouped/pl.115.282/noheading" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    p "2018—" ["Pub. L. 115–282, title I, § 109(a)" -> "/us/pl/115/282/tI/s109/a"] ", Dec. 4, 2018, " ["132 Stat. 4211" -> "/us/stat/132/4211"] ", inserted subtitle II designation and heading and added items for chapters 19 to 29."
+    hash "bf21a2d0a9b52f96cae19266fc6170615b305a704d90ba1d6d726358530c815b"
+  }
+  layers {
+    operative "7327ae62f1652165c18c03236057742a5ddee039963aa8334e639c3b8dcdcf2c"
+    enacted "78d860be90d3a2624e7452eb45220e1f794e9d502327bead717ee57124c1e0ae"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

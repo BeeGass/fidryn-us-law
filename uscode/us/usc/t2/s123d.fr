@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s123d" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s123d" section {
+    num "123d" "§ 123d."
+    heading "Transferred"
+    status transferred
+    hash "0b619740ed9a6e627e1288a4d7902f41ea12eac3baecd313c89efcd44a5f7326"
+  }
+  note "/us/usc/t2/s123d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 123d was editorially reclassified as " ["section 6636 of this title" -> "/us/usc/t2/s6636"] "."
+    hash "7071f83c13c17802038ed2b814fd1f70796dc4edf72b426b6262f1c835fb8af5"
+  }
+  layers {
+    operative "0b619740ed9a6e627e1288a4d7902f41ea12eac3baecd313c89efcd44a5f7326"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1576e247e811b147a6be5a9f809d3195ceb2c6169e849a0089140ed0e81927af"
+  }
+}

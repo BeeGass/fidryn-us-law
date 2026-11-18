@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t28/s1915A" {
+  within "/us/usc/t28/ptV/ch123"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s1915A" section {
+    num "1915A" "§ 1915A."
+    heading "Screening"
+    provision "/us/usc/t28/s1915A/a" subsection {
+      num "a" "(a)"
+      heading "Screening.—"
+      content "The court shall review, before docketing, if feasible or, in any event, as soon as practicable after docketing, a complaint in a civil action in which a prisoner seeks redress from a governmental entity or officer or employee of a governmental entity."
+      hash "521cd3521db941d6f80b7938cd01d79b7503372d3b919dfed0f74e60993ef07d"
+    }
+    provision "/us/usc/t28/s1915A/b" subsection {
+      num "b" "(b)"
+      heading "Grounds for Dismissal.—"
+      chapeau "On review, the court shall identify cognizable claims or dismiss the complaint, or any portion of the complaint, if the complaint—"
+      provision "/us/usc/t28/s1915A/b/1" paragraph {
+        num "1" "(1)"
+        content "is frivolous, malicious, or fails to state a claim upon which relief may be granted; or"
+        hash "a4daca961a67e1b5bc176370124138672807d12f33590671aa3aa6851991c766"
+      }
+      provision "/us/usc/t28/s1915A/b/2" paragraph {
+        num "2" "(2)"
+        content "seeks monetary relief from a defendant who is immune from such relief."
+        hash "868ecf0a7d9ac49c151472ab8a0e29c5d24500001e20b930505dd67ea5aeb50e"
+      }
+      hash "9dacb662e0fc805e7b639e164f73ba7ed0eb41c290dc04e6905ecf104e4ac8e9"
+    }
+    provision "/us/usc/t28/s1915A/c" subsection {
+      num "c" "(c)"
+      heading "Definition.—"
+      content "As used in this section, the term “prisoner” means any person incarcerated or detained in any facility who is accused of, convicted of, sentenced for, or adjudicated delinquent for, violations of criminal law or the terms and conditions of parole, probation, pretrial release, or diversionary program."
+      hash "9cf3467e40765e735271483f3762c5633ab1fcaf8b086975d4bf639f5647617e"
+    }
+    hash "0c5d39e482cb0ba0323940377049375e0b295efc4d50268d1ef6c54e4819120a"
+  }
+  credit "(Added " ["Pub. L. 104–134, title I, § 101[(a)]" -> "/us/pl/104/134/tI/s101"] " [title VIII, § 805(a)], Apr. 26, 1996, " ["110 Stat. 1321" -> "/us/stat/110/1321"] ", 1321–75; renumbered title I, " ["Pub. L. 104–140, § 1(a)" -> "/us/pl/104/140/s1/a"] ", May 2, 1996, " ["110 Stat. 1327" -> "/us/stat/110/1327"] ".)"
+  definition "/us/usc/t28/s1915A/c" {
+    term "prisoner"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t28/s1915A"
+    basis enacted
+  }
+  layers {
+    operative "0c5d39e482cb0ba0323940377049375e0b295efc4d50268d1ef6c54e4819120a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ca6f2fb9f715701ebb62aed0dc484f4138a41953bcc50733388941df0c28e5df"
+  }
+}

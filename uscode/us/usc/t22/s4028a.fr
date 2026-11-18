@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t22/s4028a" {
+  within "/us/usc/t22/ch52/schVII"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s4028a" section {
+    num "4028a" "§ 4028a."
+    heading "Per diem allowance for newly hired members of the Foreign Service"
+    provision "/us/usc/t22/s4028a/a" subsection {
+      num "a" "(a)"
+      heading "Per diem allowance"
+      provision "/us/usc/t22/s4028a/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Except as provided in paragraph (2), any newly hired Foreign Service employee who is in initial orientation training, or any other training expected to last less than 6 months in the Washington, D.C. area before transferring to the employee’s first assignment overseas or domestically outside the Washington, D.C. area shall, for the duration of such training, receive a per diem allowance at the levels prescribed under subchapter I of chapter 57 of title 5."
+        hash "5b820c8798a2fd288b9cfcb3c2c56b2cfb265db8f1087801a999101b5eb4a3fc"
+      }
+      provision "/us/usc/t22/s4028a/a/2" paragraph {
+        num "2" "(2)"
+        heading "Limitation on lodging expenses"
+        chapeau "A newly hired Foreign Service employee may not receive any lodging expenses under the applicable per diem allowance pursuant to paragraph (1) if that employee—"
+        provision "/us/usc/t22/s4028a/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "has a permanent residence in the Washington, D.C., area (not including government-supplied housing during such orientation training or other training); and"
+          hash "4222c460d5204a73fb92e52927a35ac03c826fd350d70769ad0b0c326d87f1d1"
+        }
+        provision "/us/usc/t22/s4028a/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "does not vacate such residence during such orientation training or other training."
+          hash "fc83db095c368fabdabe0bdea4b325945d82a19c27bb90d23a1cae341772d131"
+        }
+        hash "87c70696c2d478cf5a381e14cf3e033ddf33f39478020db1d1b9fe42e940e3e9"
+      }
+      hash "e418edef3185ada4513c6c0f7b9a84933cafc44a339a0ef8a1fb1f0ed3fcad51"
+    }
+    provision "/us/usc/t22/s4028a/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "In this section—"
+      provision "/us/usc/t22/s4028a/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “per diem allowance” has the meaning given such term in " ["section 5701 of title 5" -> "/us/usc/t5/s5701"] "; and"
+        hash "d3b144c27cdd9f8a985a46b922c02f5c3da5d58452ef48f29b48e1fa4b0127d4"
+      }
+      provision "/us/usc/t22/s4028a/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “Washington, D.C., area” means the geographic area within a 50-mile radius of the Washington Monument."
+        hash "8f239fe2bc54707c140a91a903ceff91d032083ee901e97f62c0128ab8c22620"
+      }
+      hash "d39b6b44430072d7b6b13b09788e66423c9a7cfec6c1b2764702c9e9d915a7f9"
+    }
+    hash "29edafecd9de4a69a87d9b85d7f79f696509158bfb6cae58fc96d35afc840f95"
+  }
+  credit "(" ["Pub. L. 118–159, div. G, title LXXI, § 7109" -> "/us/pl/118/159/dG/tLXXI/s7109"] ", Dec. 23, 2024, " ["138 Stat. 2525" -> "/us/stat/138/2525"] ".)"
+  note "/us/usc/t22/s4028a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Department of State Authorization Act for Fiscal Year 2025, and also as part of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025, and not as part of the Foreign Service Act of 1980 which comprises this chapter."
+    hash "42743df3619f0a86aa4bb1ad70e4bd27ec80071e7bd5d1fb049b658a38f7212d"
+  }
+  definition "/us/usc/t22/s4028a/b/1" {
+    term "per diem allowance"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t22/s4028a"
+    basis restated
+    borrowed_from "/us/usc/t5/s5701"
+  }
+  definition "/us/usc/t22/s4028a/b/2" {
+    term "Washington, D.C., area"
+    kind means
+    words "In this section"
+    region "/us/usc/t22/s4028a"
+    basis restated
+  }
+  layers {
+    operative "29edafecd9de4a69a87d9b85d7f79f696509158bfb6cae58fc96d35afc840f95"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b299d973b0559f5360b0c95b4b57b019425f0b0c14986ce67ceda0662806598e"
+  }
+}

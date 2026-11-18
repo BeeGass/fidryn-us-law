@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s66a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s66a" section {
+    num "66a" "§ 66a."
+    heading "Transferred"
+    status transferred
+    hash "440d2d110ace4bfd918c6dae0c1153f4930c13dac3f85cd3e2ef0c226e732abc"
+  }
+  note "/us/usc/t2/s66a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 66a was editorially reclassified as " ["section 4578 of this title" -> "/us/usc/t2/s4578"] "."
+    hash "1087eacf0f2235bb0182ad8b7d36bf6e58fef35ff17182f75e43cec319bb5f38"
+  }
+  layers {
+    operative "440d2d110ace4bfd918c6dae0c1153f4930c13dac3f85cd3e2ef0c226e732abc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "47528d711fa2e403fe87cf34ce2df4fc3207f3cd7d535d69e2d0efbeed147dc7"
+  }
+}

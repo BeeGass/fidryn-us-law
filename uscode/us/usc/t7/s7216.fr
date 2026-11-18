@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t7/s7216" {
+  within "/us/usc/t7/ch100/schII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7216" section {
+    num "7216" "§ 7216."
+    heading "Violations of contract"
+    provision "/us/usc/t7/s7216/a" subsection {
+      num "a" "(a)"
+      heading "Termination of contract for violation"
+      content "Except as provided in subsection (b), if an owner or producer subject to a contract violates a requirement of the contract specified in " ["section 7211(a) of this title" -> "/us/usc/t7/s7211/a"] ", the Secretary shall terminate the contract with respect to the owner or producer on each farm in which the owner or producer has an interest. On the termination, the owner or producer shall forfeit all rights to receive future contract payments on each farm in which the owner or producer has an interest and shall refund to the Secretary all contract payments received by the owner or producer during the period of the violation, together with interest on the contract payments as determined by the Secretary."
+      hash "d18f0c7ef95e9deaa0cb4d899b787940acf0093032616641e64e4078fd0c5e85"
+    }
+    provision "/us/usc/t7/s7216/b" subsection {
+      num "b" "(b)"
+      heading "Refund or adjustment"
+      chapeau "If the Secretary determines that a violation does not warrant termination of the contract under subsection (a), the Secretary may require the owner or producer subject to the contract—"
+      provision "/us/usc/t7/s7216/b/1" paragraph {
+        num "1" "(1)"
+        content "to refund to the Secretary that part of the contract payments received by the owner or producer during the period of the violation, together with interest on the contract payments as determined by the Secretary; or"
+        hash "3e50ad383406f8b4fc119d007bbace3c6b5a5289b8a4253f98ec60b19f961de8"
+      }
+      provision "/us/usc/t7/s7216/b/2" paragraph {
+        num "2" "(2)"
+        content "to accept a reduction in the amount of future contract payments that is proportionate to the severity of the violation, as determined by the Secretary."
+        hash "5eae8d4cb55d79a12e7bd818f73d6daa1e40f0e5af7138847c53130e674d99b6"
+      }
+      hash "a65acc62b9a8a8a20f91690aa3e260dd23b7001c0c9d3703d2418f761a987e98"
+    }
+    provision "/us/usc/t7/s7216/c" subsection {
+      num "c" "(c)"
+      heading "Foreclosure"
+      provision "/us/usc/t7/s7216/c/1" paragraph {
+        num "1" "(1)"
+        heading "Effect of foreclosure"
+        content "An owner or producer subject to a contract may not be required to make repayments to the Secretary of amounts received under the contract if the contract acreage has been foreclosed on and the Secretary determines that forgiving the repayments is appropriate to provide fair and equitable treatment."
+        hash "8842abb4be9e7e103ed50864249d7858d213ce93115382d1ed6488022ce0bd62"
+      }
+      provision "/us/usc/t7/s7216/c/2" paragraph {
+        num "2" "(2)"
+        heading "Resumption of operation"
+        content "This subsection shall not void the responsibilities of the owner or producer under the contract if the owner or producer continues or resumes operation, or control, of the contract acreage. On the resumption of operation or control over the contract acreage by the owner or producer, the provisions of the contract in effect on the date of the foreclosure shall apply."
+        hash "75ce687a7bf75e740aa7029cda49bf9e56a3c7756b6228244439ebed46747f15"
+      }
+      hash "dceb38a409eefa493d2cdddad18b276ca34bb65c45c686a96aed5b89c34335a6"
+    }
+    provision "/us/usc/t7/s7216/d" subsection {
+      num "d" "(d)"
+      heading "Review"
+      content "A determination of the Secretary under this section shall be considered to be an adverse decision for purposes of the availability of administrative review of the determination."
+      hash "ecd8963b417e4d5dd67cbef450bc94aee053f5a02a95345ab54af8ddf92a5173"
+    }
+    hash "2b1f2db2a3ceb91eff8a0659f94ab8ebdbd339d577691c34d35cd53214099163"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 116" -> "/us/pl/104/127/tI/s116"] ", Apr. 4, 1996, " ["110 Stat. 903" -> "/us/stat/110/903"] ".)"
+  layers {
+    operative "2b1f2db2a3ceb91eff8a0659f94ab8ebdbd339d577691c34d35cd53214099163"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0c0748a5359d3e4f9f1de259cdbfd2af071f708fa0ee369f852784f245875c8c"
+  }
+}

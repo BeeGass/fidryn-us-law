@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t42/s1110" {
+  within "/us/usc/t42/ch7/schIX"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s1110" section {
+    num "1110" "§ 1110."
+    heading "Borrowing between Federal accounts"
+    provision "/us/usc/t42/s1110/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Whenever the Secretary of the Treasury (after consultation with the Secretary of Labor) determines that—"
+      provision "/us/usc/t42/s1110/a/1" paragraph {
+        num "1" "(1)"
+        content "the amount in the employment security administration account, Federal unemployment account, or extended unemployment compensation account, is insufficient to meet the anticipated payments from the account,"
+        hash "6292b5769eae66dd44154e5f5244ca9559df74b7c758f122ebf460b3e7ef2214"
+      }
+      provision "/us/usc/t42/s1110/a/2" paragraph {
+        num "2" "(2)"
+        content "such insufficiency may cause such account to borrow from the general fund of the Treasury, and"
+        hash "74d6ef49413ac0ec409212b07b058452579a2de89f5434fb047df7d3ca8756e2"
+      }
+      provision "/us/usc/t42/s1110/a/3" paragraph {
+        num "3" "(3)"
+        content "the amount in any other such account exceeds the amount necessary to meet the anticipated payments from such other account,"
+        hash "80a062c2c17ee5262b13928da12b508bed0ce76ee20b1c631d8062f592487285"
+      }
+      continuation "the Secretary shall transfer to the account referred to in paragraph (1) from the account referred to" mark "1" 1 " paragraph (3) an amount equal to the insufficiency determined under paragraph (1) (or, if less, the excess determined under paragraph (3))."
+      hash "0b0e14c319aca72308ffabe7f92f90eb39e9e583b0d0a64ad91d450bf1639b2e"
+    }
+    provision "/us/usc/t42/s1110/b" subsection {
+      num "b" "(b)"
+      heading "Treatment of advance"
+      chapeau "Any amount transferred under subsection (a)—"
+      provision "/us/usc/t42/s1110/b/1" paragraph {
+        num "1" "(1)"
+        content "shall be treated as a noninterest-bearing repayable advance, and"
+        hash "4dd96f6ac0cd1b548f1ee22f1aa3bb7cf350f546993aaa930749c537c84438ab"
+      }
+      provision "/us/usc/t42/s1110/b/2" paragraph {
+        num "2" "(2)"
+        content "shall not be considered in computing the amount in any account for purposes of the application of sections 1101(f)(2), 1102(b), and 1105(b) of this title."
+        hash "887b25c5dfe67ea484322a9131600a9a68571973a55b09d7329bbc135bcc86d6"
+      }
+      hash "28e67f7573205d4a9324db7fb6cbe1d84efb3b47897823906cd970239b2407c4"
+    }
+    provision "/us/usc/t42/s1110/c" subsection {
+      num "c" "(c)"
+      heading "Repayment"
+      content "Whenever the Secretary of the Treasury (after consultation with the Secretary of Labor) determines that the amount in the account to which an advance is made under subsection (a) exceeds the amount necessary to meet the anticipated payments from the account, the Secretary shall transfer from the account to the account from which the advance was made an amount equal to the lesser of the amount so advanced or such excess."
+      hash "4020fd49c59065e97d5e7bd5e58432d3ee11dbcee03d65bbaaa896a83ae8d7f2"
+    }
+    hash "d0e0ff5d07a4efa804b2a9be681651584821e274a3283af226253120c2b244c0"
+  }
+  credit "(" ["Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", title IX, § 910, as added " ["Pub. L. 102–318, title V, § 531(c)" -> "/us/pl/102/318/tV/s531/c"] ", July 3, 1992, " ["106 Stat. 316" -> "/us/stat/106/316"] ".)"
+  note "/us/usc/t42/s1110/note/editorialNotes/act.1935-08-14.ch531/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1110, " ["act Aug. 14, 1935, ch. 531, title IX, § 910" -> "/us/act/1935-08-14/ch531/tIX/s910"] ", " ["49 Stat. 644" -> "/us/stat/49/644"] ", related to conditions of additional credit allowance. For further details, see Prior Law note set out preceding " ["section 1101 of this title" -> "/us/usc/t42/s1101"] "."
+    hash "042e5bd6e9b5edc4b698f7782e650771b178e3854348be7f0ddcf89f382080b3"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “to in”."
+  }
+  layers {
+    operative "d0e0ff5d07a4efa804b2a9be681651584821e274a3283af226253120c2b244c0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "034b6eea5d63c7733a2eb8f482dca91226e5c98c42b6d64cea9b1d63a111e35d"
+  }
+}

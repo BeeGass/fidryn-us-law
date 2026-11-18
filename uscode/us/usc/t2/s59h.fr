@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s59h" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s59h" section {
+    num "59h" "§ 59h."
+    heading "Transferred"
+    status transferred
+    hash "697c29ec7960014868628d9109015c9e76706eb046260dc3a31b7eb917254a1b"
+  }
+  note "/us/usc/t2/s59h/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 59h was editorially reclassified as " ["section 506 of this title" -> "/us/usc/t2/s506"] "."
+    hash "f9cf15730c9e96f7a2e64c38e7995672ea91aa019d85479a918992371e3aa3f4"
+  }
+  layers {
+    operative "697c29ec7960014868628d9109015c9e76706eb046260dc3a31b7eb917254a1b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "81dd13b8a59485b887df5ecf5f5e4f7a5cfad3c26b07b82fccd016a6bb403dcb"
+  }
+}

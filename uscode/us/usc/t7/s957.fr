@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t7/s957" {
+  within "/us/usc/t7/ch32"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s957" section {
+    num "957" "§ 957."
+    heading "Definitions"
+    chapeau "When used in this chapter—"
+    provision "/us/usc/t7/s957/1" paragraph {
+      num "1" "(1)"
+      content "The term “person” includes individuals, partnerships, corporations, and associations;"
+      hash "a54fcfe25374d1684b5f03dc60157ad590c8e3e078cb7edba6a9f6ae9a56570f"
+    }
+    provision "/us/usc/t7/s957/2" paragraph {
+      num "2" "(2)"
+      content "The term “Secretary” means the Secretary of Agriculture."
+      hash "e7d2dd82f0c4aeb82fc9c8055171a34450785ac7d71df0ac12819c8bc9eb857e"
+    }
+    hash "921b10814e55ba1ac991b7e9c6ff921f6962a2326b6fe4813450fae860fbbc34"
+  }
+  credit "(" ["June 24, 1936, ch. 745, § 7" -> "/us/act/1936-06-24/ch745/s7"] ", " ["49 Stat. 1899" -> "/us/stat/49/1899"] ".)"
+  definition "/us/usc/t7/s957/1" {
+    term "person"
+    kind includes
+    words "When used in this chapter"
+    region "/us/usc/t7/ch32"
+    basis restated
+  }
+  definition "/us/usc/t7/s957/2" {
+    term "Secretary"
+    kind means
+    words "When used in this chapter"
+    region "/us/usc/t7/ch32"
+    basis restated
+  }
+  layers {
+    operative "921b10814e55ba1ac991b7e9c6ff921f6962a2326b6fe4813450fae860fbbc34"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ad1c281a230548374df56ba423b87f217930095608d26c5cd0edce04f0af4cc9"
+  }
+}

@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t11/s1194" {
+  within "/us/usc/t11/ch11/schV"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1194" section {
+    num "1194" "§ 1194."
+    heading "Payments"
+    provision "/us/usc/t11/s1194/a" subsection {
+      num "a" "(a)"
+      heading "Retention and Distribution by Trustee.—"
+      chapeau "Payments and funds received by the trustee shall be retained by the trustee until confirmation or denial of confirmation of a plan. If a plan is confirmed, the trustee shall distribute any such payment in accordance with the plan. If a plan is not confirmed, the trustee shall return any such payments to the debtor after deducting—"
+      provision "/us/usc/t11/s1194/a/1" paragraph {
+        num "1" "(1)"
+        content "any unpaid claim allowed under " ["section 503(b) of this title" -> "/us/usc/t11/s503/b"] ";"
+        hash "c73d265ec24d5ebdb03bfa08caec6ede74d52d9bec43a43480618c9401e62ef7"
+      }
+      provision "/us/usc/t11/s1194/a/2" paragraph {
+        num "2" "(2)"
+        content "any payment made for the purpose of providing adequate protection of an interest in property due to the holder of a secured claim; and"
+        hash "64106bd3f01ae9b38d15b7e6512e100b0e873579fc6c62fdf3ba4fe948232aa3"
+      }
+      provision "/us/usc/t11/s1194/a/3" paragraph {
+        num "3" "(3)"
+        content "any fee owing to the trustee."
+        hash "bf39940a278a1e11e05c19a36b1a36ba5bf84b1f44fad935b49a9be66dfa803b"
+      }
+      hash "c19d3c5419656e28b67f5b2ca2adc6f73fe704e9e376321136f24dc35f1a1531"
+    }
+    provision "/us/usc/t11/s1194/b" subsection {
+      num "b" "(b)"
+      heading "Other Plans.—"
+      content "If a plan is confirmed under " ["section 1191(b) of this title" -> "/us/usc/t11/s1191/b"] ", except as otherwise provided in the plan or in the order confirming the plan, the trustee shall make payments to creditors under the plan."
+      hash "71c568b11a40adabcb2ba29231e6150449a8a752ba14da916921a49fe0d1919b"
+    }
+    provision "/us/usc/t11/s1194/c" subsection {
+      num "c" "(c)"
+      heading "Payments Prior to Confirmation.—"
+      content "Prior to confirmation of a plan, the court, after notice and a hearing, may authorize the trustee to make payments to the holder of a secured claim for the purpose of providing adequate protection of an interest in property."
+      hash "bcfb5d118e0e7f7ce81764ca5d35614bbc1d7f0ab122d3a6dd05482aaf15ab74"
+    }
+    hash "7740abbb67ca02d4381afb4d8efcbbd07071eee0cc8349f98704ee034c626b12"
+  }
+  credit "(Added " ["Pub. L. 116–54, § 2(a)" -> "/us/pl/116/54/s2/a"] ", Aug. 23, 2019, " ["133 Stat. 1084" -> "/us/stat/133/1084"] ".)"
+  note "/us/usc/t11/s1194/note/statutoryNotes/pl.116.54/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Aug. 23, 2019, see " ["section 5 of Pub. L. 116–54" -> "/us/pl/116/54/s5"] ", set out as an Effective Date of 2019 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "b4d742545caf3cd94031d25e46b143f5acea4322397439828d1b840847d20a32"
+  }
+  layers {
+    operative "7740abbb67ca02d4381afb4d8efcbbd07071eee0cc8349f98704ee034c626b12"
+    enacted "cd238649dc1a881bb2331d3dc99a8168571f8957322e31b1791f4cd31952edbf"
+    editorial "7274211094696214f3cb5b49a9539cb9f3f4271a01e34be5aa0df9aa192ed8a5"
+  }
+}

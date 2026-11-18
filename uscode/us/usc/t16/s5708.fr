@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t16/s5708" {
+  within "/us/usc/t16/ch77/schI"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s5708" section {
+    num "5708" "§ 5708."
+    heading "Administrative matters"
+    provision "/us/usc/t16/s5708/a" subsection {
+      num "a" "(a)"
+      heading "Compensation of Panel members"
+      content "Panel members and alternate Panel members who are not State or Federal employees shall receive compensation at the daily rate of GS–15 of the General Schedule when engaged in the actual performance of duties."
+      hash "21b14ed37843d849272766149d1b40ddb0001c7fc3daf4e046309016b64b8c14"
+    }
+    provision "/us/usc/t16/s5708/b" subsection {
+      num "b" "(b)"
+      heading "Travel and other expenses"
+      content "Travel and other necessary expenses shall be paid for all Panel members, alternate Panel members, United States members of the Joint Technical Committee, and members of the Advisory Committee when engaged in the actual performance of duties."
+      hash "37c2161e35ccaeddb0eb83ac04bb8c93bd0c4d2855dc9ec1ea05ba1447f0cacc"
+    }
+    provision "/us/usc/t16/s5708/c" subsection {
+      num "c" "(c)"
+      heading "Status as Federal employees"
+      content "Except for officials of the United States Government, individuals described in subsection (b) shall not be considered to be Federal employees while engaged in the actual performance of duties, except for the purposes of injury compensation or tort claims liability as provided in chapter 81 of title 5 and chapter 71" mark "1" 1 " of title 28."
+      hash "4689248e4078d17b2a7a26fdf0592f06e69ac0349dd15f85e52939a1d23724fe"
+    }
+    hash "562a2980714783d43a859a39ffee213539c32285769876e68247ff8aad705c6a"
+  }
+  credit "(" ["Pub. L. 104–43, title VII, § 709" -> "/us/pl/104/43/tVII/s709"] ", Nov. 3, 1995, " ["109 Stat. 395" -> "/us/stat/109/395"] ".)"
+  note "/us/usc/t16/s5708/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The General Schedule, referred to in subsec. (a), is set out under " ["section 5332 of Title 5" -> "/us/usc/t5/s5332"] ", Government Organization and Employees."
+    hash "34d8d5cd5d33c9dd49ac426d6abc21ee02bbe2f4036dc457e53e6138c04055ab"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be chapter “171”."
+  }
+  layers {
+    operative "562a2980714783d43a859a39ffee213539c32285769876e68247ff8aad705c6a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0580c01844a52b5c81ad5922ba478ed2127fd712aafe5a09086012c37029ac6e"
+  }
+}

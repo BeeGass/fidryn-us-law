@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t42/s18501" {
+  within "/us/usc/t42/ch160"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s18501" section {
+    num "18501" "§ 18501."
+    heading "Exclusion of payments from State eugenics compensation programs from consideration in determining eligibility for, or the amount of, Federal public benefits"
+    provision "/us/usc/t42/s18501/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Notwithstanding any other provision of law, payments made under a State eugenics compensation program shall not be considered as income or resources in determining eligibility for, or the amount of, any Federal public benefit."
+      hash "74dfc61bc21ac232af33db2e63b5c7438abb3cf08dc652222e9f652998125163"
+    }
+    provision "/us/usc/t42/s18501/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "For purposes of this section:"
+      provision "/us/usc/t42/s18501/b/1" paragraph {
+        num "1" "(1)"
+        heading "Federal public benefit"
+        chapeau "The term “Federal public benefit” means—"
+        provision "/us/usc/t42/s18501/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "any grant, contract, loan, professional license, or commercial license provided by an agency of the United States or by appropriated funds of the United States; and"
+          hash "37eb73f01ec53e769ac8fea2f80b82b6570b9179f0bc4143fccc29cc2110ca8d"
+        }
+        provision "/us/usc/t42/s18501/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "any retirement, welfare, health, disability, public or assisted housing, postsecondary education, food assistance, unemployment benefit, or any other similar benefit for which payments or assistance are provided to an individual, household, or family eligibility unit by an agency of the United States or by appropriated funds of the United States."
+          hash "d7999b480cfc268578523d837347e4a0ae39ca28ffc0b1f14add0055d65f5a83"
+        }
+        hash "f8d8ead2072b7332aa37c99b84e8b5dd3e3d374f314d68d02e7270c63da0c394"
+      }
+      provision "/us/usc/t42/s18501/b/2" paragraph {
+        num "2" "(2)"
+        heading "State eugenics compensation program"
+        content "The term “State eugenics compensation program” means a program established by State law that is intended to compensate individuals who were sterilized under the authority of the State."
+        hash "ee799dd703a3425e161f53b6a2ca31f3db1b9db8f9d522f1dad7c04c2e92c9a0"
+      }
+      hash "779027130734b5abdff104d51d39abe45835146c71acd6e06f3327299b9a1adc"
+    }
+    hash "a08b95290447771404282cd8b08987840a1122e463d54d29278f8c20bdd22ef1"
+  }
+  credit "(" ["Pub. L. 114–241, § 2" -> "/us/pl/114/241/s2"] ", Oct. 7, 2016, " ["130 Stat. 976" -> "/us/stat/130/976"] ".)"
+  note "/us/usc/t42/s18501/note/statutoryNotes/pl.114.241/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 114–241, § 1" -> "/us/pl/114/241/s1"] ", Oct. 7, 2016, " ["130 Stat. 976" -> "/us/stat/130/976"] ", provided that:"
+    quoted "/us/pl/114/241/s1" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Treatment of Certain Payments in Eugenics Compensation Act’.”"
+    }
+    hash "05957676aee735eee3347de5c64c2fc821cd119e37870f3d700a0513cffe2d64"
+  }
+  definition "/us/usc/t42/s18501/b/1" {
+    term "Federal public benefit"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t42/s18501"
+    basis restated
+  }
+  definition "/us/usc/t42/s18501/b/2" {
+    term "State eugenics compensation program"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t42/s18501"
+    basis restated
+  }
+  layers {
+    operative "a08b95290447771404282cd8b08987840a1122e463d54d29278f8c20bdd22ef1"
+    enacted "a1e82b7e8647da994e742ffa6f520c114ad0dba9a2ca23531ae169f013da0a61"
+    editorial "cef8efe95a254f28e8b9eec8f83e1bf2825b5e6409f7d85ff2fc927d747f66b6"
+  }
+}

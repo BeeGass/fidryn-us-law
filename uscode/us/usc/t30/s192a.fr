@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t30/s192a" {
+  within "/us/usc/t30/ch3A/schI"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s192a" section {
+    num "192a" "§ 192a."
+    heading "Cancellation or modification of contracts"
+    chapeau "Where, under any existing contract entered into pursuant to the first proviso in the second paragraph of " ["section 192 of this title" -> "/us/usc/t30/s192"] ", any refinery is required to pay a premium price for the purchase of Government royalty oil, such refinery may, at its option, by written notice to the Secretary of the Interior, elect either—"
+    provision "/us/usc/t30/s192a/1" paragraph {
+      num "1" "(1)"
+      content "to terminate such contract, the termination to take place at the end of the calendar month following the month in which such notice is given; or"
+      hash "8ab21bff7a2b2ecc54c38c08f6ef229b77cda69ed1f215a72c0b24cf2c0f1fc9"
+    }
+    provision "/us/usc/t30/s192a/2" paragraph {
+      num "2" "(2)"
+      content "to retain such contract with the modifications, that (a) the price, on and after March 1, 1949, shall be as defined in the contract, without premium payments, (b) any credit thereby resulting from past premium payments shall be added to the refinery’s account, and (c) the Secretary may, at his option, elect to terminate the contract as so modified, such termination to take place at the end of the third calendar month following the month in which written notice thereof is given by the Secretary."
+      hash "652a057e8d6f228834faa4bda06284d39c00c12ec18240046e1f5b10917c4831"
+    }
+    hash "2d4ebec7f1d4d7cd1c28ed93098bda511c9754323a137aec301a3c4d300a2115"
+  }
+  credit "(" ["Sept. 1, 1949, ch. 529, § 1" -> "/us/act/1949-09-01/ch529/s1"] ", " ["63 Stat. 682" -> "/us/stat/63/682"] ".)"
+  note "/us/usc/t30/s192a/note/editorialNotes/act.1920-02-25.ch85/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was not enacted as part of " ["act Feb. 25, 1920, ch. 85" -> "/us/act/1920-02-25/ch85"] ", " ["41 Stat. 437" -> "/us/stat/41/437"] ", known as the Mineral Leasing Act, which comprises this chapter."
+    hash "bcba33daecc4839c0fde93092af7b1f00cba5abb3507ee80bda8d91b45276857"
+  }
+  layers {
+    operative "2d4ebec7f1d4d7cd1c28ed93098bda511c9754323a137aec301a3c4d300a2115"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "20734c432aaaf89ba14f11e7df11c955b1bfbc36a50d2ea4d8f2a9bdf896eb1f"
+  }
+}

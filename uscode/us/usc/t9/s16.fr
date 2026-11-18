@@ -1,0 +1,94 @@
+edition 2
+module "/us/usc/t9/s16" {
+  within "/us/usc/t9/ch1"
+  source "usc09.xml"
+  positive_law true
+  provision "/us/usc/t9/s16" section {
+    num "16" "§ 16."
+    heading "Appeals"
+    provision "/us/usc/t9/s16/a" subsection {
+      num "a" "(a)"
+      chapeau "An appeal may be taken from—"
+      provision "/us/usc/t9/s16/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "an order—"
+        provision "/us/usc/t9/s16/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "refusing a stay of any action under " ["section 3 of this title" -> "/us/usc/t9/s3"] ","
+          hash "540b2969caf7a37fb5538e28444eda592c2f8fd3a46f9fa7ae5f9ede8803d0b4"
+        }
+        provision "/us/usc/t9/s16/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "denying a petition under " ["section 4 of this title" -> "/us/usc/t9/s4"] " to order arbitration to proceed,"
+          hash "6b93081ee48a8f58bf25ddc64f58b1f83f3384bfd2459517d61d90661af2eae6"
+        }
+        provision "/us/usc/t9/s16/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "denying an application under " ["section 206 of this title" -> "/us/usc/t9/s206"] " to compel arbitration,"
+          hash "94e967be5c51408977b38de5505ab6d4ac28c287a618545d93ed09ec8974dde7"
+        }
+        provision "/us/usc/t9/s16/a/1/D" subparagraph {
+          num "D" "(D)"
+          content "confirming or denying confirmation of an award or partial award, or"
+          hash "c74ba2860142567e157e4dc80f5f9690f8d8751ed9cdb0252eebdf3dd42a4f43"
+        }
+        provision "/us/usc/t9/s16/a/1/E" subparagraph {
+          num "E" "(E)"
+          content "modifying, correcting, or vacating an award;"
+          hash "9fedda4b1b25aa61e92b92b0fd9ba927a8cf5133c8de07dd04e36b1475919605"
+        }
+        hash "6cc49e701e3c3910e0f8105f874c09d445137c4166bd16735632f124599e4aca"
+      }
+      provision "/us/usc/t9/s16/a/2" paragraph {
+        num "2" "(2)"
+        content "an interlocutory order granting, continuing, or modifying an injunction against an arbitration that is subject to this title; or"
+        hash "0e6493b5cbb1dcfd28515c85c1776a85a0ba15260e388ebb9fee4f94a94385bf"
+      }
+      provision "/us/usc/t9/s16/a/3" paragraph {
+        num "3" "(3)"
+        content "a final decision with respect to an arbitration that is subject to this title."
+        hash "a87e820fd15f5c8ff8bbf3b262d1324b9c70da322ff96daeabf14c97caf4bf22"
+      }
+      hash "c5ffcad83b0c557d2ae837459e60e392c5e5f82b91553e4d93f9e36a76c964e6"
+    }
+    provision "/us/usc/t9/s16/b" subsection {
+      num "b" "(b)"
+      chapeau "Except as otherwise provided in " ["section 1292(b) of title 28" -> "/us/usc/t28/s1292/b"] ", an appeal may not be taken from an interlocutory order—"
+      provision "/us/usc/t9/s16/b/1" paragraph {
+        num "1" "(1)"
+        content "granting a stay of any action under " ["section 3 of this title" -> "/us/usc/t9/s3"] ";"
+        hash "40dc8eab35465755618687404a7e4a5b67e2450d1e89e2b18575fea9680bf8fe"
+      }
+      provision "/us/usc/t9/s16/b/2" paragraph {
+        num "2" "(2)"
+        content "directing arbitration to proceed under " ["section 4 of this title" -> "/us/usc/t9/s4"] ";"
+        hash "4e624a4914c0636de936bd47106f842e43f05ec17c73c796684cf79eb3b89910"
+      }
+      provision "/us/usc/t9/s16/b/3" paragraph {
+        num "3" "(3)"
+        content "compelling arbitration under " ["section 206 of this title" -> "/us/usc/t9/s206"] "; or"
+        hash "f9cb1f3a1cf990cab74ba060c43061134364cc6e49681035ee459b1d81eb8f61"
+      }
+      provision "/us/usc/t9/s16/b/4" paragraph {
+        num "4" "(4)"
+        content "refusing to enjoin an arbitration that is subject to this title."
+        hash "764dc5e997fc5b726302b480262476bce94565424950d3779cd0924a67c86c1d"
+      }
+      hash "e705e86e81c6c7074a3a7dc6af03176b33cc09fe35cfbec9aae74fd2bc494cc6"
+    }
+    hash "0b1b5c62f55777a0270ef0348115fb5215e2fa09456201bb16f2a7eef2757686"
+  }
+  credit "(Added " ["Pub. L. 100–702, title X, § 1019(a)" -> "/us/pl/100/702/tX/s1019/a"] ", Nov. 19, 1988, " ["102 Stat. 4670" -> "/us/stat/102/4670"] ", § 15; renumbered § 16, " ["Pub. L. 101–650, title III, § 325(a)(1)" -> "/us/pl/101/650/tIII/s325/a/1"] ", Dec. 1, 1990, " ["104 Stat. 5120" -> "/us/stat/104/5120"] ".)"
+  note "/us/usc/t9/s16/note/editorialNotes/pl.101.650/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1990—" ["Pub. L. 101–650" -> "/us/pl/101/650"] " renumbered the second " ["section 15 of this title" -> "/us/usc/t9/s15"] " as this section."
+    hash "6daa0606f2925cf3c346b3e3427609efcf9050f55848c3a5f1081dadace33172"
+  }
+  layers {
+    operative "0b1b5c62f55777a0270ef0348115fb5215e2fa09456201bb16f2a7eef2757686"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fcc45038b1ffe510c09c9b2dbe8435d76b434d7eb7008dd83ccefcd4cc74b242"
+  }
+}

@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t26/s6115" {
+  within "/us/usc/t26/stF/ch61/schB"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s6115" section {
+    num "6115" "§ 6115."
+    heading "Disclosure related to quid pro quo contributions"
+    provision "/us/usc/t26/s6115/a" subsection {
+      num "a" "(a)"
+      heading "Disclosure requirement"
+      chapeau "If an organization described in section 170(c) (other than paragraph (1) thereof) receives a quid pro quo contribution in excess of $75, the organization shall, in connection with the solicitation or receipt of the contribution, provide a written statement which—"
+      provision "/us/usc/t26/s6115/a/1" paragraph {
+        num "1" "(1)"
+        content "informs the donor that the amount of the contribution that is deductible for Federal income tax purposes is limited to the excess of the amount of any money and the value of any property other than money contributed by the donor over the value of the goods or services provided by the organization, and"
+        hash "0e1dd489134b187e0bed3754d7926e23a98188c3385eff83abfa4f6601d33e8f"
+      }
+      provision "/us/usc/t26/s6115/a/2" paragraph {
+        num "2" "(2)"
+        content "provides the donor with a good faith estimate of the value of such goods or services."
+        hash "ff9e613d12f98e0bcc0353c73b73d463432148d4fe00b3b8e2f80adeb0225746"
+      }
+      hash "d4068e5bb2465d830c37e5bd79c45f32057d6230f7a02fc4b1799997e3fb2e1a"
+    }
+    provision "/us/usc/t26/s6115/b" subsection {
+      num "b" "(b)"
+      heading "Quid pro quo contribution"
+      content "For purposes of this section, the term “quid pro quo contribution” means a payment made partly as a contribution and partly in consideration for goods or services provided to the payor by the donee organization. A quid pro quo contribution does not include any payment made to an organization, organized exclusively for religious purposes, in return for which the taxpayer receives solely an intangible religious benefit that generally is not sold in a commercial transaction outside the donative context."
+      hash "37287712dbf787a333a167cccf38b4b19853cf695c1eafad75a40fa654d18acd"
+    }
+    hash "bb3f492e65853586b27e263c2ac8e5b8aee130d20d0708c9679f4469520e6b97"
+  }
+  credit "(Added " ["Pub. L. 103–66, title XIII, § 13173(a)" -> "/us/pl/103/66/tXIII/s13173/a"] ", Aug. 10, 1993, " ["107 Stat. 456" -> "/us/stat/107/456"] ".)"
+  note "/us/usc/t26/s6115/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 6115 was renumbered " ["section 6116 of this title" -> "/us/usc/t26/s6116"] "."
+    hash "b77c487d1e06eeb2cb4a08c622971021ec759b0783d7fdab8afcb999731d2ee2"
+  }
+  note "/us/usc/t26/s6115/note/statutoryNotes/pl.103.66/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 103–66, title XIII, § 13173(d)" -> "/us/pl/103/66/tXIII/s13173/d"] ", Aug. 10, 1993, " ["107 Stat. 457" -> "/us/stat/107/457"] ", provided that:"
+    quoted "/us/pl/103/66/tXIII/s13173/d" {
+      p "“The provisions of this section [enacting this section and " ["section 6714 of this title" -> "/us/usc/t26/s6714"] " and renumbering former section 6115 as 6116 of this title] shall apply to quid pro quo contributions made on or after January 1, 1994.”"
+    }
+    hash "2455ea384bbbe5073cf9c1ed24bfa8927657765cb529cb0775fdf4ad6f1dbb60"
+  }
+  definition "/us/usc/t26/s6115/b" {
+    term "quid pro quo contribution"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s6115"
+    basis restated
+  }
+  layers {
+    operative "bb3f492e65853586b27e263c2ac8e5b8aee130d20d0708c9679f4469520e6b97"
+    enacted "1e516ecd9559c01650074abbc8e795bd233eef88f1a9cfddfd23f3ee6169667c"
+    editorial "0a24204635a58ce82eed775cf1abc546cde6c259acd96e4c4c98b66e8521d51a"
+  }
+}

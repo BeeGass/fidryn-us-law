@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t35/ptIV" {
+  within "/us/usc/t35"
+  source "usc35.xml"
+  positive_law true
+  container "/us/usc/t35/ptIV" part {
+    num "IV" "PART IV—"
+    heading "PATENT COOPERATION TREATY"
+    member "/us/usc/t35/ptIV/ch35"
+    member "/us/usc/t35/ptIV/ch36"
+    member "/us/usc/t35/ptIV/ch37"
+    hash "6a882559c22d0eb34abdc36d8b0501ea468a780d0a5ab29396d14839a3dc77a3"
+  }
+  note "/us/usc/t35/ptIV/note/editorialNotes/pl.94.131/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Analysis of chapters editorially supplied. Part IV added by " ["Pub. L. 94–131" -> "/us/pl/94/131"] " without adding analysis for chapters 35, 36, and 37."
+    p ["Pub. L. 96–517" -> "/us/pl/96/517"] " purported to amend the table of chapters of title 35 by adding after the item for chapter 37 the following:"
+    quoted {
+      p "“38. Patent Rights in Inventions Made with Federal Assistance”"
+    }
+    p ". Title 35 did not contain a table of chapters, and " ["section 6(b) of Pub. L. 96–517" -> "/us/pl/96/517/s6/b"] " and the purported amendment made by it were repealed by " ["Pub. L. 97–256" -> "/us/pl/97/256"] ". See chapter 18 (§ 200 et seq.) of this title."
+    hash "fcab108d47cadeede4a8b05e2fafc843801f96fb79d6e20c111518164385bc93"
+  }
+  layers {
+    operative "6a882559c22d0eb34abdc36d8b0501ea468a780d0a5ab29396d14839a3dc77a3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "311f85a7590287261d5a90998cb42ea4a2dac8c08e996942fe04194308c839bd"
+  }
+}

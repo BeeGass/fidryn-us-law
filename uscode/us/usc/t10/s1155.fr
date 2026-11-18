@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t10/s1155" {
+  within "/us/usc/t10/stA/ptII/ch58"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1155" section {
+    num "1155" "§ 1155."
+    heading "Statement of benefits"
+    provision "/us/usc/t10/s1155/a" subsection {
+      num "a" "(a)"
+      heading "Before Separation.—"
+      chapeau "Not later than 30 days before a member retires, is released, is discharged, or otherwise separates from the armed forces (or as soon as is practicable in the case of an unanticipated separation), the Secretary concerned shall provide that member with a current assessment of all benefits to which that member may be entitled under laws administered by—"
+      provision "/us/usc/t10/s1155/a/1" paragraph {
+        num "1" "(1)"
+        content "the Secretary of Defense; and"
+        hash "d4251f7106bb85dfbdbe18c684864bd3db3880577ff559072de0c5c3fcccbc5d"
+      }
+      provision "/us/usc/t10/s1155/a/2" paragraph {
+        num "2" "(2)"
+        content "the Secretary of Veterans Affairs."
+        hash "9bd0f5279a1f9c1299e8b4c3071ef93d791b0837d6afaecb96eb64f8ae179dd8"
+      }
+      hash "9fad543402fdb7d7dbb5d64530c3c12faa7c41110639881b68aac42779da3d8a"
+    }
+    provision "/us/usc/t10/s1155/b" subsection {
+      num "b" "(b)"
+      heading "Statement for Reserves.—"
+      content "The Secretary concerned shall provide a member of a reserve component with a current assessment of benefits described in subsection (a) upon release of that member from active duty."
+      hash "08d1a0a219fad51bfbdefe491b1cc36014e2841551cca3a1d801e4763299e00b"
+    }
+    hash "8ffb657f6dc6e2ecb06e8230bca75639f6dd6776e97c3b0271825139550feae7"
+  }
+  credit "(Added " ["Pub. L. 115–232, div. A, title V, § 522(a)" -> "/us/pl/115/232/dA/tV/s522/a"] ", Aug. 13, 2018, " ["132 Stat. 1756" -> "/us/stat/132/1756"] ".)"
+  layers {
+    operative "8ffb657f6dc6e2ecb06e8230bca75639f6dd6776e97c3b0271825139550feae7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "781e538e035bdae2cf9dac493bb0f0545a7bf403b833d34543f8ffd57428d5da"
+  }
+}

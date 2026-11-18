@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t38/s1950" {
+  within "/us/usc/t38/ptII/ch19/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1950" section {
+    num "1950" "§ 1950."
+    heading "Payment to estates"
+    content "If no beneficiary of insurance is designated by the insured, either while alive or by last will, or if the designated beneficiary does not survive the insured, then there shall be paid to the estate of the insured the present value of the remaining unpaid monthly installments. If the designated beneficiary survives the insured and dies before receiving all of the installments of insurance payable and applicable, then there shall be paid to the estate of such beneficiary the present value of the remaining unpaid monthly installments. No payments shall be made to any estate which under the laws of the residence of the insured or the beneficiary, as the case may be, would escheat, but same shall escheat to the United States and be credited to the United States Government Life Insurance Fund."
+    hash "54b807c281d2d4378e898a93083c7b4e0c008401f633a67ed6407e17b49c5026"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1160" -> "/us/stat/72/1160"] ", § 750; " ["Pub. L. 99–576, title VII, § 701(31)" -> "/us/pl/99/576/tVII/s701/31"] ", Oct. 28, 1986, " ["100 Stat. 3293" -> "/us/stat/100/3293"] "; renumbered § 1950, " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] ".)"
+  note "/us/usc/t38/s1950/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 750 of this title" -> "/us/usc/t38/s750"] " as this section."
+    p "1986—" ["Pub. L. 99–576" -> "/us/pl/99/576"] " substituted “while alive or by last will” for “in his lifetime or by his last will and testament”."
+    hash "b3d64bab616291aabc98b16bc1c3215682f3aba2d67b2d628612ffafef8df397"
+  }
+  layers {
+    operative "54b807c281d2d4378e898a93083c7b4e0c008401f633a67ed6407e17b49c5026"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "71c86c831888ff272f92e95ffbabdc8e44fd6a98367dfc05b20172e5b32ae5d4"
+  }
+}

@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t26/s7101" {
+  within "/us/usc/t26/stF/ch73"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s7101" section {
+    num "7101" "§ 7101."
+    heading "Form of bonds"
+    chapeau "Whenever, pursuant to the provisions of this title (other than section 7485), or rules or regulations prescribed under authority of this title, a person is required to furnish a bond or security—"
+    provision "/us/usc/t26/s7101/1" paragraph {
+      num "1" "(1)"
+      heading "General rule"
+      content "Such bond or security shall be in such form and with such surety or sureties as may be prescribed by regulations issued by the Secretary."
+      hash "1abe19b11330b6f9e6888b552540af0a0f6243387b52051eefe0dff7cb4ff3ca"
+    }
+    provision "/us/usc/t26/s7101/2" paragraph {
+      num "2" "(2)"
+      heading "United States bonds and notes in lieu of surety bonds"
+      content "The person required to furnish such bond or security may, in lieu thereof, deposit bonds or notes of the United States as provided in " ["section 9303 of title 31" -> "/us/usc/t31/s9303"] ", United States Code."
+      hash "707af525f379acd8d4fad4a8f8d599409041708f78cb9527b037626f92d72177"
+    }
+    hash "c64d109c09b29cba01769c2cf728324e580495c1300267a7965c13a76ac8a9d7"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 847" -> "/us/stat/68A/847"] "; " ["Pub. L. 92–310, title II, § 230(b)" -> "/us/pl/92/310/tII/s230/b"] ", June 6, 1972, " ["86 Stat. 209" -> "/us/stat/86/209"] "; " ["Pub. L. 94–455, title XIX, § 1906(b)(13)(A)" -> "/us/pl/94/455/tXIX/s1906/b/13/A"] ", Oct. 4, 1976, " ["90 Stat. 1834" -> "/us/stat/90/1834"] "; " ["Pub. L. 97–258, § 3(f)(11)" -> "/us/pl/97/258/s3/f/11"] ", Sept. 13, 1982, " ["96 Stat. 1065" -> "/us/stat/96/1065"] ".)"
+  note "/us/usc/t26/s7101/note/editorialNotes/pl.97.258/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1982—Par. (2). " ["Pub. L. 97–258" -> "/us/pl/97/258"] " substituted “" ["section 9303 of title 31" -> "/us/usc/t31/s9303"] ", United States Code” for “" ["6 U.S.C. 15" -> "/us/usc/t6/s15"] "”."
+    p "1976—Par. (2). " ["Pub. L. 94–455" -> "/us/pl/94/455"] " struck out “or his delegate” after “Secretary”."
+    p "1972—" ["Pub. L. 92–310" -> "/us/pl/92/310"] " struck out reference to section 6803(a)(1)."
+    hash "1bc5a56937d929eda524f5b78b70be60564a99dee672599ad81d97caadc80a68"
+  }
+  layers {
+    operative "c64d109c09b29cba01769c2cf728324e580495c1300267a7965c13a76ac8a9d7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "54cc15d033f3952f72cea2bbcacd2013f0bf13ba2fcc7d45fb43ffea3bbecb3f"
+  }
+}

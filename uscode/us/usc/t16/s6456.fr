@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t16/s6456" {
+  within "/us/usc/t16/ch83A/schI"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s6456" section {
+    num "6456" "§ 6456."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t16/s6456/1" paragraph {
+      num "1" "(1)"
+      heading "Appropriate congressional committees"
+      chapeau "The term “appropriate congressional committees” means—"
+      provision "/us/usc/t16/s6456/1/A" subparagraph {
+        num "A" "(A)"
+        content "the Committee on Commerce, Science, and Transportation of the Senate;"
+        hash "3b8a8a53b853e1741e76baa029c4f87098475e37e7d95c0ac250d5affcc87358"
+      }
+      provision "/us/usc/t16/s6456/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Committee on Environment and Public Works of the Senate;"
+        hash "1e0d193d7fe0cbf9866ae771f415cdb48a107884f9cd9361a75b6f376a2fc6e7"
+      }
+      provision "/us/usc/t16/s6456/1/C" subparagraph {
+        num "C" "(C)"
+        content "the Committee on Energy and Natural Resources of the Senate; and"
+        hash "3a7eb5cf1ffbece7c16837be2aa325d763a9ae5882934551a25b097c8de393ee"
+      }
+      provision "/us/usc/t16/s6456/1/D" subparagraph {
+        num "D" "(D)"
+        content "the Committee on Natural Resources of the House of Representatives."
+        hash "ce8fba9ec1d360bd8f6e59c14609e186a73d1b62e31162927391cae34aacc511"
+      }
+      hash "8ef9c3358b41910f5b93c87d1be852ce856f2054cda41c7e802c537cae683851"
+    }
+    provision "/us/usc/t16/s6456/2" paragraph {
+      num "2" "(2)"
+      heading "Conservation, coral, coral reef, etc."
+      content "The terms “conservation”, “coral”, “coral reef”, “coral reef ecosystem”, “covered reef manager”, “covered State”, “Federal reef manager”, “National Coral Reef Resilience Strategy”, “restoration”, “resilience”, and “State” have the meanings given those terms in " ["section 6415 of this title" -> "/us/usc/t16/s6415"] ", as added by this division."
+      hash "ff0c42ccbc6f5e820b770b14c1982b66dd89bb8e58eca32c30773834479a94fc"
+    }
+    hash "ddfba54b687c6d22d5ac3ae5fe2616967459b7131861f16c58a00b98d52c4604"
+  }
+  credit "(" ["Pub. L. 117–263, div. J, title C, § 10016" -> "/us/pl/117/263/dJ/tC/s10016"] ", Dec. 23, 2022, " ["136 Stat. 3954" -> "/us/stat/136/3954"] ".)"
+  note "/us/usc/t16/s6456/note/editorialNotes/pl.117.263/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This division, referred to in par. (2), is div. J of " ["Pub. L. 117–263" -> "/us/pl/117/263"] ", Dec. 23, 2022, " ["136 Stat. 3930" -> "/us/stat/136/3930"] ". For complete classification of div. J to the Code, see Tables."
+    hash "a2b131b836c248c28069d1c4731c544b2e3a11af3b6f9dd8460ecd3ba4a87e3b"
+  }
+  definition "/us/usc/t16/s6456/1" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch83A/schI"
+    basis restated
+  }
+  definition "/us/usc/t16/s6456/2" {
+    term "conservation"
+    term "coral"
+    term "coral reef"
+    term "coral reef ecosystem"
+    term "covered reef manager"
+    term "covered State"
+    term "Federal reef manager"
+    term "National Coral Reef Resilience Strategy"
+    term "restoration"
+    term "resilience"
+    term "State"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t16/ch83A/schI"
+    basis restated
+    borrowed_from "/us/usc/t16/s6415"
+  }
+  layers {
+    operative "ddfba54b687c6d22d5ac3ae5fe2616967459b7131861f16c58a00b98d52c4604"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "583dda6bdc0f9fa1933a6b0e2b59895ec756894f59a81dc9967c3854a39698ca"
+  }
+}

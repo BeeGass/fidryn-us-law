@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t10/s2566" {
+  within "/us/usc/t10/stA/ptIV/ch152"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2566" section {
+    num "2566" "§ 2566."
+    heading "Space and services: provision to military welfare societies"
+    provision "/us/usc/t10/s2566/a" subsection {
+      num "a" "(a)"
+      heading "Authority To Provide Space and Services.—"
+      content "The Secretary concerned may provide, without charge, space and services under the jurisdiction of that Secretary to a military welfare society."
+      hash "f7b4c3cc36e8ee8df8e9d418c594826b1bffe73335ca15f2304df9dbdab86a4c"
+    }
+    provision "/us/usc/t10/s2566/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2566/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “military welfare society” means the following:"
+        provision "/us/usc/t10/s2566/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "The Army Emergency Relief Society."
+          hash "3e1839b2bda0f024a728e9412ac8ddc11d39a58dd6a0d5e365d3968d03b0df4d"
+        }
+        provision "/us/usc/t10/s2566/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "The Navy-Marine Corps Relief Society."
+          hash "55617dba5e843daf0278f6559b6ecd577c34d7b97b46f1f5c2249ce0435392a8"
+        }
+        provision "/us/usc/t10/s2566/b/1/C" subparagraph {
+          num "C" "(C)"
+          content "The Air Force Aid Society, Inc."
+          hash "1aba9e935ae6c92e1d79ec9e5d45ef89914e43c98125a7fa151b9ed6d8724cca"
+        }
+        provision "/us/usc/t10/s2566/b/1/D" subparagraph {
+          num "D" "(D)"
+          content "The Coast Guard Mutual Assistance."
+          hash "0c00a936c02b9aa0664df23d33373fac3be8b5e9d005d3360116a09128232071"
+        }
+        hash "f2940be15832aa00eec585ce40ae24997c0a83930d39c54027357b9e11334014"
+      }
+      provision "/us/usc/t10/s2566/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “services” includes lighting, heating, cooling, electricity, office furniture, office machines and equipment, telephone and other information technology services (including installation of lines and equipment, connectivity, and other associated services), and security systems (including installation and other associated expenses)."
+        hash "64cbcf9068a652c0f1f489a26c1c7243c3b8bf5e93e20671b735d2ab1be31210"
+      }
+      hash "2eed2eb03ae1107014bbd2357202a480817897715a578f93ae0cc717d89e20aa"
+    }
+    hash "a847bba9be957da50484352461cfa3ef851ae52b1e0af41adba0236b2657ae7e"
+  }
+  credit "(Added " ["Pub. L. 107–314, div. A, title X, § 1066(a)" -> "/us/pl/107/314/dA/tX/s1066/a"] ", Dec. 2, 2002, " ["116 Stat. 2656" -> "/us/stat/116/2656"] "; amended " ["Pub. L. 117–81, div. A, title X, § 1043" -> "/us/pl/117/81/dA/tX/s1043"] ", Dec. 27, 2021, " ["135 Stat. 1903" -> "/us/stat/135/1903"] ".)"
+  note "/us/usc/t10/s2566/note/editorialNotes/pl.117.81/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (a). " ["Pub. L. 117–81, § 1043(1)" -> "/us/pl/117/81/s1043/1"] ", substituted “concerned” for “of a military department”."
+    p "Subsec. (b)(1)(D). " ["Pub. L. 117–81, § 1043(2)" -> "/us/pl/117/81/s1043/2"] ", added subpar. (D)."
+    hash "f42d7339a193d1fb04b4264821b6b880b0eb27ccba7340e218256436a866de8a"
+  }
+  definition "/us/usc/t10/s2566/b/1" {
+    term "military welfare society"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2566"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2566/b/2" {
+    term "services"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s2566"
+    basis enacted
+  }
+  layers {
+    operative "a847bba9be957da50484352461cfa3ef851ae52b1e0af41adba0236b2657ae7e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e27b43f3b71d4a075dd4fa86318aadc8a0c89fd6d5cb588987c83dc0a2a0809c"
+  }
+}

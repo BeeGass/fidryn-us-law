@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t9/s301" {
+  within "/us/usc/t9/ch3"
+  source "usc09.xml"
+  positive_law true
+  provision "/us/usc/t9/s301" section {
+    num "301" "§ 301."
+    heading "Enforcement of Convention"
+    content "The Inter-American Convention on International Commercial Arbitration of January 30, 1975, shall be enforced in United States courts in accordance with this chapter."
+    hash "4c0aa3500bc4cf17d936d1f09657f15f960a116a10a3df423ccff2d4e952ee6e"
+  }
+  credit "(Added " ["Pub. L. 101–369, § 1" -> "/us/pl/101/369/s1"] ", Aug. 15, 1990, " ["104 Stat. 448" -> "/us/stat/104/448"] ".)"
+  note "/us/usc/t9/s301/note/statutoryNotes/pl.101.369/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 101–369, § 3" -> "/us/pl/101/369/s3"] ", Aug. 15, 1990, " ["104 Stat. 450" -> "/us/stat/104/450"] ", provided that:"
+    quoted "/us/pl/101/369/s3" {
+      p "“This Act [enacting this chapter] shall take effect upon the entry into force of the Inter-American Convention on International Commercial Arbitration of January 30, 1975, with respect to the United States.”"
+    }
+    p "The Convention entered into force for the United States on Oct. 27, 1990."
+    hash "2e967e50b518b21a6b6577b0d56e36054d86faeb7fd5d4a45fb16a0ce3dd60a0"
+  }
+  layers {
+    operative "4c0aa3500bc4cf17d936d1f09657f15f960a116a10a3df423ccff2d4e952ee6e"
+    enacted "454e666a455284b0125075a365d08d00019192620331e0e50dd97f644b03fe8f"
+    editorial "3d0210b8044fb04fc8173d748960cbf3f1a7af426adf319508635cc4e5f70b77"
+  }
+}

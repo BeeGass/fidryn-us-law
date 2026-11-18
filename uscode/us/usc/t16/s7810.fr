@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t16/s7810" {
+  within "/us/usc/t16/ch97"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7810" section {
+    num "7810" "§ 7810."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t16/s7810/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "There is authorized to be appropriated out of funds made available to the Secretary and the Secretary of State $300,000 for each of fiscal years 2017 through 2021 to carry out this chapter and to pay the United States contribution to the Commission under Article 15 of the South Pacific Fisheries Convention."
+      hash "e4cb8ad6874f0a97bf396a4b8bb3f1fd444b99d01892dc1c7d89cb755d2a5c63"
+    }
+    provision "/us/usc/t16/s7810/b" subsection {
+      num "b" "(b)"
+      heading "International cooperation and assistance"
+      provision "/us/usc/t16/s7810/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Subject to the limits of available appropriations and consistent with applicable law, the Secretary or the Secretary of State may provide appropriate assistance, including grants, to developing nations and international organizations of which such nations are members to assist those nations in meeting their obligations under the South Pacific Fisheries Convention."
+        hash "60aa3b0e23c42cebc29b402e613f26937957e90a9d08fba60632927dc146ce86"
+      }
+      provision "/us/usc/t16/s7810/b/2" paragraph {
+        num "2" "(2)"
+        heading "Transfer of funds"
+        content "Subject to the limits of available appropriations and consistent with other applicable law, the Secretary and the Secretary of State are authorized to transfer funds to any foreign government and any international, non-governmental, or international organization, including the Commission, for purposes of carrying out the international responsibilities under paragraph (1)."
+        hash "b3c7f295b45521b43e2d402c5a6d9c71280adad492bec6756393119658b47a18"
+      }
+      hash "8471baa41b0c649c6fea1b7409f80793438ce21df918d8e4a721ee9c77013450"
+    }
+    hash "faa5b7174b99fef73458fd20e332da7b4d100c41ba0964c3f210bc4b2df3ba85"
+  }
+  credit "(" ["Pub. L. 114–327, title II, § 210" -> "/us/pl/114/327/tII/s210"] ", Dec. 16, 2016, " ["130 Stat. 1993" -> "/us/stat/130/1993"] ".)"
+  layers {
+    operative "faa5b7174b99fef73458fd20e332da7b4d100c41ba0964c3f210bc4b2df3ba85"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "688f095f4947572c6ecc71f1f83aa7d99d11c17a9eef4d4dc9af89814b64e5ea"
+  }
+}

@@ -1,0 +1,780 @@
+edition 2
+module "/us/usc/t12/s5901" {
+  within "/us/usc/t12/ch56"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5901" section {
+    num "5901" "§ 5901."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t12/s5901/1" paragraph {
+      num "1" "(1)"
+      heading "Appropriate Federal banking agency"
+      content "The term “appropriate Federal banking agency” has the meaning given that term in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "."
+      hash "fde9f1c55d88d7ce1dfc37b138b7a1f1b2a9cf9b825544c92b45142fd7542d59"
+    }
+    provision "/us/usc/t12/s5901/2" paragraph {
+      num "2" "(2)"
+      heading "Bank Secrecy Act"
+      chapeau "The term “Bank Secrecy Act” means—"
+      provision "/us/usc/t12/s5901/2/A" subparagraph {
+        num "A" "(A)"
+        content ["section 1829b of this title" -> "/us/usc/t12/s1829b"] ";"
+        hash "a1401063b1e41b0e2e4148d24063a5d031a7e234f52002f528e32e93320475b7"
+      }
+      provision "/us/usc/t12/s5901/2/B" subparagraph {
+        num "B" "(B)"
+        content "chapter 2 of title I of " ["Public Law 91–508" -> "/us/pl/91/508"] " (" ["12 U.S.C. 1951" -> "/us/usc/t12/s1951"] " et seq.); and"
+        hash "05de3d0c970ae30c8262e88e8e9b5346983c012d7d8ab79f9e5457cc507d453c"
+      }
+      provision "/us/usc/t12/s5901/2/C" subparagraph {
+        num "C" "(C)"
+        content "subchapter II of chapter 53 of title 31."
+        hash "607a419a30fd7ea1d7d3fd63bd01e65e686dc02b06a4f73b6aa610ded019d799"
+      }
+      hash "82530156d02ec17c3c89fc9ec1a07da39faffc4b74ccd229d6772dd8599f941c"
+    }
+    provision "/us/usc/t12/s5901/3" paragraph {
+      num "3" "(3)"
+      heading "Board"
+      content "The term “Board” means the Board of Governors of the Federal Reserve System."
+      hash "e00b7f621c71ca63dd6d61108a802f9e0ec2af8e729a2d1b22c174e7d1f67784"
+    }
+    provision "/us/usc/t12/s5901/4" paragraph {
+      num "4" "(4)"
+      heading "Comptroller"
+      content "The term “Comptroller” means the Office of the Comptroller of the Currency."
+      hash "3f713ac99618c93afba46cade2f5d941057dfa2661eee4385b183ac2bb8843e0"
+    }
+    provision "/us/usc/t12/s5901/5" paragraph {
+      num "5" "(5)"
+      heading "Corporation"
+      content "The term “Corporation” means the Federal Deposit Insurance Corporation."
+      hash "8860e12934ecbe9f0c56351061ec41585aef99ca75c8ba7399f70c9650b190b3"
+    }
+    provision "/us/usc/t12/s5901/6" paragraph {
+      num "6" "(6)"
+      heading "Digital asset"
+      content "The term “digital asset” means any digital representation of value that is recorded on a cryptographically secured distributed ledger."
+      hash "43c4c7e3f41ddd46cd6b6a16c30d91f915e8ccbbd4916d56511a715397e3a1c1"
+    }
+    provision "/us/usc/t12/s5901/7" paragraph {
+      num "7" "(7)"
+      heading "Digital asset service provider"
+      chapeau "The term “digital asset service provider”—"
+      provision "/us/usc/t12/s5901/7/A" subparagraph {
+        num "A" "(A)"
+        chapeau "means a person that, for compensation or profit, engages in the business in the United States (including on behalf of customers or users in the United States) of—"
+        provision "/us/usc/t12/s5901/7/A/i" clause {
+          num "i" "(i)"
+          content "exchanging digital assets for monetary value;"
+          hash "43b9b8d2a4879c9212ce1f63ccb6de760248d1add7b2e2b07d77e0725ac8f321"
+        }
+        provision "/us/usc/t12/s5901/7/A/ii" clause {
+          num "ii" "(ii)"
+          content "exchanging digital assets for other digital assets;"
+          hash "80ad061429bc160ab5bc1a7d9cf37c6fba6d9f90cf728e33c49bb3630e372b62"
+        }
+        provision "/us/usc/t12/s5901/7/A/iii" clause {
+          num "iii" "(iii)"
+          content "transferring digital assets to a third party;"
+          hash "92e4bf9e967591285704496a4bedd05c72122125d6d45b654b3c6e9ff136f098"
+        }
+        provision "/us/usc/t12/s5901/7/A/iv" clause {
+          num "iv" "(iv)"
+          content "acting as a digital asset custodian; or"
+          hash "1183181735355e191fd7d2dd5842f2bcd186cccbb5e8442e4f50af9a4a4298e7"
+        }
+        provision "/us/usc/t12/s5901/7/A/v" clause {
+          num "v" "(v)"
+          content "participating in financial services relating to digital asset issuance; and"
+          hash "b62d8438e0e9e6dec067807ddd796d6a90a5afc9efef8889044de8dd48ebf3b7"
+        }
+        hash "e3daccc46f5228fb02a392ac6c1518c77baa9b86212f0789c40e2ef57466a11f"
+      }
+      provision "/us/usc/t12/s5901/7/B" subparagraph {
+        num "B" "(B)"
+        chapeau "does not include—"
+        provision "/us/usc/t12/s5901/7/B/i" clause {
+          num "i" "(i)"
+          content "a distributed ledger protocol;"
+          hash "34a0e80e4afe1e5af7a3543037490c105621895ca6e9b9ab32bf4c116795c360"
+        }
+        provision "/us/usc/t12/s5901/7/B/ii" clause {
+          num "ii" "(ii)"
+          content "developing, operating, or engaging in the business of developing distributed ledger protocols or self-custodial software interfaces;"
+          hash "f00b6b8a15f296647203c941f6e32127c85a2946741cd31c097c5849ccaf6f74"
+        }
+        provision "/us/usc/t12/s5901/7/B/iii" clause {
+          num "iii" "(iii)"
+          content "an immutable and self-custodial software interface;"
+          hash "4be72efdd593ed09b69e7bf0442b18ee95aad43f0dacfd66352ec31057b91229"
+        }
+        provision "/us/usc/t12/s5901/7/B/iv" clause {
+          num "iv" "(iv)"
+          content "developing, operating, or engaging in the business of validating transactions or operating a distributed ledger; or"
+          hash "0997393eaa0a70d987e518bec056795ab2b9bf1e030050234124ece380dafe1a"
+        }
+        provision "/us/usc/t12/s5901/7/B/v" clause {
+          num "v" "(v)"
+          content "participating in a liquidity pool or other similar mechanism for the provisioning of liquidity for peer-to-peer transactions."
+          hash "6caa4357fcdbecf5f1dfb2113110fce8e9834ea43f4432710e2bfd8fdd0e432f"
+        }
+        hash "8f27156b94d7bcad2a31ec3f8ccac9fdb1d00c5c1377d3d33543b8bd13b94ccf"
+      }
+      hash "7d4d2b19d57778f9d7c94b32d7bb9d037b059ac49df1902f1d700b5832f323c8"
+    }
+    provision "/us/usc/t12/s5901/8" paragraph {
+      num "8" "(8)"
+      heading "Distributed ledger"
+      content "The term “distributed ledger” means technology in which data is shared across a network that creates a public digital ledger of verified transactions or information among network participants and cryptography is used to link the data to maintain the integrity of the public ledger and execute other functions."
+      hash "c5d757d9320c941252d1b3e9c10070d7d4158d8cca3cc2bc32b4024c69bc46c9"
+    }
+    provision "/us/usc/t12/s5901/9" paragraph {
+      num "9" "(9)"
+      heading "Distributed ledger protocol"
+      content "The term “distributed ledger protocol” means publicly available and accessible executable software deployed to a distributed ledger, including smart contracts or networks of smart contracts."
+      hash "4bb83d67f192bb703bfd1fac9062aae94cce96ef0f3762edc93ddf3e4e5a8e17"
+    }
+    provision "/us/usc/t12/s5901/10" paragraph {
+      num "10" "(10)"
+      heading "Federal branch"
+      content "The term “Federal branch” has the meaning given that term in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "."
+      hash "1f15dc2ad59b76b6e26195588e9b22b8d9decc5f2a42c35fc8e210756c735073"
+    }
+    provision "/us/usc/t12/s5901/11" paragraph {
+      num "11" "(11)"
+      heading "Federal qualified payment stablecoin issuer"
+      chapeau "The term “Federal qualified payment stablecoin issuer” means—"
+      provision "/us/usc/t12/s5901/11/A" subparagraph {
+        num "A" "(A)"
+        content "a nonbank entity, other than a State qualified payment stablecoin issuer, approved by the Comptroller, pursuant to " ["section 5904 of this title" -> "/us/usc/t12/s5904"] ", to issue payment stablecoins;"
+        hash "c53481b6bdfba577a5d05dc167a4ddf7c4df431fadcdddc018665e6b846d8adb"
+      }
+      provision "/us/usc/t12/s5901/11/B" subparagraph {
+        num "B" "(B)"
+        chapeau "an uninsured national bank—"
+        provision "/us/usc/t12/s5901/11/B/i" clause {
+          num "i" "(i)"
+          content "that is chartered by the Comptroller, pursuant to title LXII of the Revised Statutes; and"
+          hash "3dfd13fddccece44c3e0c2e2e59f6f89fb178a1d947d8844577b3faf82380411"
+        }
+        provision "/us/usc/t12/s5901/11/B/ii" clause {
+          num "ii" "(ii)"
+          content "that is approved by the Comptroller, pursuant to " ["section 5904 of this title" -> "/us/usc/t12/s5904"] ", to issue payment stablecoins; and"
+          hash "d2634dee52a7a052ed029bd084c03edf005bb5106042f2a0b88d9375cde85a05"
+        }
+        hash "9c6aa2e51b054ca5efb077cf3aa6182e89a0082f326270c24b8715a1c744b39a"
+      }
+      provision "/us/usc/t12/s5901/11/C" subparagraph {
+        num "C" "(C)"
+        content "a Federal branch that is approved by the Comptroller, pursuant to " ["section 5904 of this title" -> "/us/usc/t12/s5904"] ", to issue payment stablecoins."
+        hash "f408cdbace779e96273756d3faeb0334e0c332f9b678bca7c386a287bb0a4bd8"
+      }
+      hash "1756aa073b51857a3d11a950e434219e305d56fa4dbb45b9c984f47b24e50a49"
+    }
+    provision "/us/usc/t12/s5901/12" paragraph {
+      num "12" "(12)"
+      heading "Foreign payment stablecoin issuer"
+      chapeau "The term “foreign payment stablecoin issuer” means an issuer of a payment stablecoin that is—"
+      provision "/us/usc/t12/s5901/12/A" subparagraph {
+        num "A" "(A)"
+        content "organized under the laws of or domiciled in a foreign country, a territory of the United States, Puerto Rico, Guam, American Samoa, or the Virgin Islands; and"
+        hash "d260475eaaf5f42acb48087b438265e104297bd759cb36844a4f277b5b1a2250"
+      }
+      provision "/us/usc/t12/s5901/12/B" subparagraph {
+        num "B" "(B)"
+        content "not a permitted payment stablecoin issuer."
+        hash "300316c5447c63a53574312973825a51aab7e21888e65432a26ca17997be322f"
+      }
+      hash "54276ee506b323beca8c930d9c4d1473502bce4bde5dce490332c3f650ce34ee"
+    }
+    provision "/us/usc/t12/s5901/13" paragraph {
+      num "13" "(13)"
+      heading "Institution-affiliated party"
+      content "With respect to a permitted payment stablecoin issuer, the term “institution-affiliated party” means any director, officer, employee, or controlling stockholder of the permitted payment stablecoin issuer."
+      hash "40b40215c18bec18a8d844cd545e66a2cc5075ac2a398facefcc3f946503e1e4"
+    }
+    provision "/us/usc/t12/s5901/14" paragraph {
+      num "14" "(14)"
+      heading "Insured credit union"
+      content "The term “insured credit union” has the meaning given that term in " ["section 1752 of this title" -> "/us/usc/t12/s1752"] "."
+      hash "841aa8ce0a9f445ab93b943764606ecc5b611c7cb0fc045d77fe8501ee8fad1d"
+    }
+    provision "/us/usc/t12/s5901/15" paragraph {
+      num "15" "(15)"
+      heading "Insured depository institution"
+      chapeau "The term “insured depository institution” means—"
+      provision "/us/usc/t12/s5901/15/A" subparagraph {
+        num "A" "(A)"
+        content "an insured depository institution, as defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "; and"
+        hash "6a77aaa4e4ba00ccde69e7c769f909dc4227f6f4e5e35e08ac2778bacba94568"
+      }
+      provision "/us/usc/t12/s5901/15/B" subparagraph {
+        num "B" "(B)"
+        content "an insured credit union."
+        hash "295f4d556cd7d79f059285951aef72a1f547c213e16e79cd9c2e6e81f94d7a7a"
+      }
+      hash "7f01a572e3eb8386a63491eae087a233cd9886624c1a5fde938bc6ef2c5bbf82"
+    }
+    provision "/us/usc/t12/s5901/16" paragraph {
+      num "16" "(16)"
+      heading "Lawful order"
+      chapeau "The term “lawful order” means any final and valid writ, process, order, rule, decree, command, or other requirement issued or promulgated under Federal law, issued by a court of competent jurisdiction or by an authorized Federal agency pursuant to its statutory authority, that—"
+      provision "/us/usc/t12/s5901/16/A" subparagraph {
+        num "A" "(A)"
+        content "requires a person to seize, freeze, burn, or prevent the transfer of payment stablecoins issued by the person;"
+        hash "32645faa48ffc65b7cf522e93a17d5fff1622c0e15a467fa7bb0dc0c89956687"
+      }
+      provision "/us/usc/t12/s5901/16/B" subparagraph {
+        num "B" "(B)"
+        content "specifies the payment stablecoins or accounts subject to blocking with reasonable particularity; and"
+        hash "03047111fba137373f02b4fdad2fb48b7f03eec598ae931c0e5cc6f638308838"
+      }
+      provision "/us/usc/t12/s5901/16/C" subparagraph {
+        num "C" "(C)"
+        content "is subject to judicial or administrative review or appeal as provided by law."
+        hash "2264565e0b34830e5e1dc2b698d1744b3e4f1addcc1b687a2005462b66010872"
+      }
+      hash "5b1a4e60ddef6a11e71da0a1e9a43c1d90b529c024fcb0e5682d4243f4257138"
+    }
+    provision "/us/usc/t12/s5901/17" paragraph {
+      num "17" "(17)"
+      heading "Monetary value"
+      content "The term “monetary value” means a national currency or deposit (as defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] ") denominated in a national currency."
+      hash "81d4b6a81c8175a0c48a6180d2d112bee157051489cf9931a413805f3160a20a"
+    }
+    provision "/us/usc/t12/s5901/18" paragraph {
+      num "18" "(18)"
+      heading "Money"
+      chapeau "The term “money”—"
+      provision "/us/usc/t12/s5901/18/A" subparagraph {
+        num "A" "(A)"
+        content "means a medium of exchange currently authorized or adopted by a domestic or foreign government; and"
+        hash "0d5658af75e65c7694dfb2c8928fcbdced69ec7f41d58fbbbb83719a76ab21d4"
+      }
+      provision "/us/usc/t12/s5901/18/B" subparagraph {
+        num "B" "(B)"
+        content "includes a monetary unit of account established by an intergovernmental organization or by agreement between 2 or more countries."
+        hash "40319c6936d2d32f13e6edb4d467fd22a801dd2ceba63b16b44e2ff83d274c0d"
+      }
+      hash "7b2f7f1defbedd51d455680c77b28d7497e799e311f5022c10c9a3757a7e3b56"
+    }
+    provision "/us/usc/t12/s5901/19" paragraph {
+      num "19" "(19)"
+      heading "National currency"
+      chapeau "The term “national currency” means each of the following:"
+      provision "/us/usc/t12/s5901/19/A" subparagraph {
+        num "A" "(A)"
+        content "A Federal Reserve note (as the term is used in " ["section 411 of this title" -> "/us/usc/t12/s411"] ")."
+        hash "0792d7842811d52740dfc2146c9c8d1021f4629e589617e14f61bff21fb3d233"
+      }
+      provision "/us/usc/t12/s5901/19/B" subparagraph {
+        num "B" "(B)"
+        content "Money standing to the credit of an account with a Federal Reserve Bank."
+        hash "a674a8ba79a14f87863f3df3cebb1694469110b403374ac59f8b4e95198f857e"
+      }
+      provision "/us/usc/t12/s5901/19/C" subparagraph {
+        num "C" "(C)"
+        content "Money issued by a foreign central bank."
+        hash "ad689ff8070e6b25e27c575d1278159485470320e5be549cdc3763368e8e835f"
+      }
+      provision "/us/usc/t12/s5901/19/D" subparagraph {
+        num "D" "(D)"
+        content "Money issued by an intergovernmental organization pursuant to an agreement by 2 or more governments."
+        hash "951d446dc90412458c4ea07867a163275868863191974190cea68d2a6004be3e"
+      }
+      hash "6d6671f16eb6400ff11cbc9dcb6209614d1cab5d4587c7b153b01a604b7f3f30"
+    }
+    provision "/us/usc/t12/s5901/20" paragraph {
+      num "20" "(20)"
+      heading "Nonbank entity"
+      content "The term “nonbank entity” means a person that is not a depository institution or subsidiary of a depository institution."
+      hash "5e1662c4ff832cf36a5393f2dd3c5537dfd88c9d6bb951678d7bf4b3153a3ab4"
+    }
+    provision "/us/usc/t12/s5901/21" paragraph {
+      num "21" "(21)"
+      heading "Offer"
+      content "The term “offer” means to make available for purchase, sale, or exchange."
+      hash "626f0a9cfe618378d5fc7177826a786f70f1c77d606c534d1caa0b0a620b4f52"
+    }
+    provision "/us/usc/t12/s5901/22" paragraph {
+      num "22" "(22)"
+      heading "Payment stablecoin"
+      chapeau "The term “payment stablecoin”—"
+      provision "/us/usc/t12/s5901/22/A" subparagraph {
+        num "A" "(A)"
+        chapeau "means a digital asset—"
+        provision "/us/usc/t12/s5901/22/A/i" clause {
+          num "i" "(i)"
+          content "that is, or is designed to be, used as a means of payment or settlement; and"
+          hash "f2b51d5895570da6a31d1a7eefa3f819476a173fd686f5737b17f834b335d2d7"
+        }
+        provision "/us/usc/t12/s5901/22/A/ii" clause {
+          num "ii" "(ii)"
+          chapeau "the issuer of which—"
+          provision "/us/usc/t12/s5901/22/A/ii/I" subclause {
+            num "I" "(I)"
+            content "is obligated to convert, redeem, or repurchase for a fixed amount of monetary value, not including a digital asset denominated in a fixed amount of monetary value; and"
+            hash "62bbb542328f9866804161e4387182dcc2473d642630f7d3d646f1448dd545e6"
+          }
+          provision "/us/usc/t12/s5901/22/A/ii/II" subclause {
+            num "II" "(II)"
+            content "represents that such issuer will maintain, or create the reasonable expectation that it will maintain, a stable value relative to the value of a fixed amount of monetary value; and"
+            hash "52238ec9054fd3f56b92cf2e5bb3fa62714e85bffb6dbc48c1827da6752aa0f2"
+          }
+          hash "8587cc421fe8253a5e601c551ca704dba4a84d2543702ebdb56d2515f4001083"
+        }
+        hash "5dc3c5b1ca5c2554b17b0067296f6f434a3e06a5b213497ec0132086df18f3e9"
+      }
+      provision "/us/usc/t12/s5901/22/B" subparagraph {
+        num "B" "(B)"
+        chapeau "does not include a digital asset that—"
+        provision "/us/usc/t12/s5901/22/B/i" clause {
+          num "i" "(i)"
+          content "is a national currency;"
+          hash "5acf3eefde2916f5b1a47a0528307d4715cd96c6950fe5f5907ba240c3d482ca"
+        }
+        provision "/us/usc/t12/s5901/22/B/ii" clause {
+          num "ii" "(ii)"
+          content "is a deposit (as defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "), including a deposit recorded using distributed ledger technology; or"
+          hash "b8e96092eda815ca11f9ea6de70a729507bc6dc03011e3b44d80efd9f7f701a5"
+        }
+        provision "/us/usc/t12/s5901/22/B/iii" clause {
+          num "iii" "(iii)"
+          content "is a security, as defined in " ["section 77b of title 15" -> "/us/usc/t15/s77b"] ", " ["section 78c of title 15" -> "/us/usc/t15/s78c"] ", or " ["section 80a–2 of title 15" -> "/us/usc/t15/s80a–2"] ", except that, for the avoidance of doubt, no bond, note, evidence of indebtedness, or investment contract that was issued by a permitted payment stablecoin issuer shall qualify as a security solely by virtue of its satisfying the conditions described in subparagraph (A), consistent with section 17 of this Act."
+          hash "27c615332311038d0afd23e21dd1be129cb8de4c5290948aea952a8deeb4c890"
+        }
+        hash "ce0b0dbb10ec5bd89225f8466abd7aa95fbf52556c135ff17347cd1a3186c668"
+      }
+      hash "79a139d2829d2638026eef11883f771ee040fae8cbc5406af9847130fda07ba6"
+    }
+    provision "/us/usc/t12/s5901/23" paragraph {
+      num "23" "(23)"
+      heading "Permitted payment stablecoin issuer"
+      chapeau "The term “permitted payment stablecoin issuer” means a person formed in the United States that is—"
+      provision "/us/usc/t12/s5901/23/A" subparagraph {
+        num "A" "(A)"
+        content "a subsidiary of an insured depository institution that has been approved to issue payment stablecoins under " ["section 5904 of this title" -> "/us/usc/t12/s5904"] ";"
+        hash "e228f27c990afe80df9ed1bd45e64cfa4eaf77fafff5aeba2ef5e8c536d8156d"
+      }
+      provision "/us/usc/t12/s5901/23/B" subparagraph {
+        num "B" "(B)"
+        content "a Federal qualified payment stablecoin issuer; or"
+        hash "82b31b72a7fff810f417d0a908858f6e3501fd519c122abfe7f4cf0de55ce86d"
+      }
+      provision "/us/usc/t12/s5901/23/C" subparagraph {
+        num "C" "(C)"
+        content "a State qualified payment stablecoin issuer."
+        hash "ae1be9e2f8154c3f7c6cee03ba371a912e6ee691f46e3de5029de501059a10aa"
+      }
+      hash "772afdba18c3fe05f0fdfdf5714826c7fa327268a69c9d79a8f3f4a079220ea3"
+    }
+    provision "/us/usc/t12/s5901/24" paragraph {
+      num "24" "(24)"
+      heading "Person"
+      content "The term “person” means an individual, partnership, company, corporation, association, trust, estate, cooperative organization, or other business entity, incorporated or unincorporated."
+      hash "7645adaabf68b492c6eb8cf9458fee8b0510bfd1b882c27646492372b2b584e2"
+    }
+    provision "/us/usc/t12/s5901/25" paragraph {
+      num "25" "(25)"
+      heading "Primary Federal payment stablecoin regulator"
+      chapeau "The term “primary Federal payment stablecoin regulator” means—"
+      provision "/us/usc/t12/s5901/25/A" subparagraph {
+        num "A" "(A)"
+        content "with respect to a subsidiary of an insured depository institution (other than an insured credit union), the appropriate Federal banking agency of such insured depository institution;"
+        hash "d780475cca073fe1568acedb481fdd27b6b409a287d0119d5209f134780dc9b8"
+      }
+      provision "/us/usc/t12/s5901/25/B" subparagraph {
+        num "B" "(B)"
+        content "with respect to an insured credit union or a subsidiary of an insured credit union, the National Credit Union Administration;"
+        hash "065b3cd7ac87cb9fbf4907d33f04b703d8d98ab96711450d91acc5c66c238203"
+      }
+      provision "/us/usc/t12/s5901/25/C" subparagraph {
+        num "C" "(C)"
+        content "with respect to a State chartered depository institution not specified under subparagraph (A), the Corporation, the Comptroller, or the Board; and"
+        hash "ff4c5877be421bb3cb19a43d9224ca9489728126a3081bb3943ac7173bb6e509"
+      }
+      provision "/us/usc/t12/s5901/25/D" subparagraph {
+        num "D" "(D)"
+        content "with respect to a Federal qualified payment stablecoin issuer, the Comptroller."
+        hash "6fcd80daf82701766324839dc6371c331b4aa279cd6fdee8dd453b18bf2c5d6d"
+      }
+      hash "c68b93729c4fc2e53a3d8bd79949144596cdf7643b257dbc6237a1f9485848b6"
+    }
+    provision "/us/usc/t12/s5901/26" paragraph {
+      num "26" "(26)"
+      heading "Registered public accounting firm"
+      content "The term “registered public accounting firm” has the meaning given that term under " ["section 7201 of title 15" -> "/us/usc/t15/s7201"] "."
+      hash "6384220a7810a1199b76c48fb831fb14bd1e94454ca513d52a1d708b14e94ec9"
+    }
+    provision "/us/usc/t12/s5901/27" paragraph {
+      num "27" "(27)"
+      heading "Stablecoin Certification Review Committee"
+      chapeau "The term “Stablecoin Certification Review Committee” means the committee of that name and having the functions as provided in this chapter—"
+      provision "/us/usc/t12/s5901/27/A" subparagraph {
+        num "A" "(A)"
+        chapeau "of which—"
+        provision "/us/usc/t12/s5901/27/A/i" clause {
+          num "i" "(i)"
+          content "the Secretary of the Treasury shall serve as Chair; and"
+          hash "c3252148991f6ff4edba9fa3e98fbd41395332dd3753128fda7e012c88f8ba48"
+        }
+        provision "/us/usc/t12/s5901/27/A/ii" clause {
+          num "ii" "(ii)"
+          content "the Chair of the Board (or the Vice Chair for Supervision, as delegated by the Chair of the Board), and the Chair of the Corporation shall serve as members; and"
+          hash "58341024f7d8e357e705da757efee097b6af661b2d24abdf10e1032eabf828c2"
+        }
+        hash "07323ed4d1d85c12469cdbf86fca96eff2e76e09fa3f0b0df4f4165642ac3a4c"
+      }
+      provision "/us/usc/t12/s5901/27/B" subparagraph {
+        num "B" "(B)"
+        content "which, unless otherwise specified in this chapter, shall act by ⅔ vote of its members at any meeting called by the Chair or by unanimous written consent."
+        hash "cc14ccfd60246f0e8487e11f586b01f4bccf412fa6aedf8229552652f38bc881"
+      }
+      hash "08f3e775876b73ada115c889cd7fd329c7247655e713c3148de893bc96346762"
+    }
+    provision "/us/usc/t12/s5901/28" paragraph {
+      num "28" "(28)"
+      heading "State"
+      content "The term “State” means each of the several States of the United States, the District of Columbia, and each territory of the United States."
+      hash "cb1bef4d401338479d966b2a94ee4c11946b9a3b0811877cbc64a0116880ed2f"
+    }
+    provision "/us/usc/t12/s5901/29" paragraph {
+      num "29" "(29)"
+      heading "State chartered depository institution"
+      content "The term “State chartered depository institution” has the meaning given the term “State depository institution” in " ["section 1813(c) of this title" -> "/us/usc/t12/s1813/c"] "."
+      hash "627651ef190ce3c0394ad52d985974f66b836ce7b0f59367fc50a457742c417c"
+    }
+    provision "/us/usc/t12/s5901/30" paragraph {
+      num "30" "(30)"
+      heading "State payment stablecoin regulator"
+      content "The term “State payment stablecoin regulator” means a State agency that has primary regulatory and supervisory authority in such State over entities that issue payment stablecoins."
+      hash "b9e1ae40109565c8357d84a8d29be3b9a41fca8a19986e8f4c8a2bb61d45ac97"
+    }
+    provision "/us/usc/t12/s5901/31" paragraph {
+      num "31" "(31)"
+      heading "State qualified payment stablecoin issuer"
+      chapeau "The term “State qualified payment stablecoin issuer” means an entity that—"
+      provision "/us/usc/t12/s5901/31/A" subparagraph {
+        num "A" "(A)"
+        content "is legally established under the laws of a State and approved to issue payment stablecoins by a State payment stablecoin regulator; and"
+        hash "2e573ddc05517e3dd5d831e0f5fc4edf2001d748b16062231fae0a9cfeeeceae"
+      }
+      provision "/us/usc/t12/s5901/31/B" subparagraph {
+        num "B" "(B)"
+        content "is not an uninsured national bank chartered by the Comptroller pursuant to title LXII of the Revised Statutes, a Federal branch, an insured depository institution, or a subsidiary of such national bank, Federal branch, or insured depository institution."
+        hash "e727fe80271ea2e3fe8338e07dc1dcd337fd57110ea4d9ba7f1a79950c522c37"
+      }
+      hash "887cfbbec5505cb1af54bb7d6f9dfae38988c4212ecbbf1aa25b4cc535303ae4"
+    }
+    provision "/us/usc/t12/s5901/32" paragraph {
+      num "32" "(32)"
+      heading "Subsidiary"
+      content "The term “subsidiary” has the meaning given that term in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "."
+      hash "576f9c16401a69d3613b1b34773a18d6bbfc0701ea5b65fea10fcbc76411eda8"
+    }
+    provision "/us/usc/t12/s5901/33" paragraph {
+      num "33" "(33)"
+      heading "Subsidiary of an insured credit union"
+      chapeau "With respect to an insured credit union, the term “subsidiary of an insured credit union” means—"
+      provision "/us/usc/t12/s5901/33/A" subparagraph {
+        num "A" "(A)"
+        content "an organization providing services to the insured credit union that are associated with the routine operations of credit unions, as described in " ["section 1757(7)(I) of this title" -> "/us/usc/t12/s1757/7/I"] ";"
+        hash "5aa181b340d5e603fe85135abf4b5f7b295348f53cfe63b4046cb220a496803b"
+      }
+      provision "/us/usc/t12/s5901/33/B" subparagraph {
+        num "B" "(B)"
+        content "a credit union service organization, as such term is used under part 712 of title 12, Code of Federal Regulations, with respect to which the insured credit union has an ownership interest or to which the insured credit union has extended a loan; and"
+        hash "f84c9dde61483baa7ad9c39ef365b02cbaa6a2c55a1533d1b571224081c8b784"
+      }
+      provision "/us/usc/t12/s5901/33/C" subparagraph {
+        num "C" "(C)"
+        content "a subsidiary of a State chartered insured credit union authorized under State law."
+        hash "34a95d7f64faa9f6395246c5b6a9e9ca4d01d41014186a452cd543e9789bca26"
+      }
+      hash "95d0785742351bec80b06cbff74c1ebeb9549ab9c90f642991941010c2144f55"
+    }
+    hash "f8fa0ca62a59a8d8d708c77ee250110143722fc900a8d6c1b08f2ddf83f80670"
+  }
+  credit "(" ["Pub. L. 119–27, § 2" -> "/us/pl/119/27/s2"] ", July 18, 2025, " ["139 Stat. 419" -> "/us/stat/139/419"] ".)"
+  note "/us/usc/t12/s5901/note/ungrouped/nolaw/delayed-effective-date-of-section" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Delayed Effective Date of Section"
+    p "For delayed effective date of section, see Effective Date note below."
+    hash "d9ba060525b23e74a165a9481dac6454b7bcae515e73d02ca95c33452d04007d"
+  }
+  note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 119–27" -> "/us/pl/119/27"] ", July 18, 2025, " ["139 Stat. 419" -> "/us/stat/139/419"] ", known as the Guiding and Establishing National Innovation for U.S. Stablecoins Act and also as the GENIUS Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out below and Tables."
+    p "Title LXII of the Revised Statutes, referred to in pars. (11)(B)(i) and (31)(B), consists of R.S. §§ 5133 to 5244, which are classified to sections 16, 21, 22 to 24a, 25a, 25b, 26, 27, 29, 35 to 37, 39, 43, 52, 53, 55 to 57, 59 to 62, 66, 71, 72 to 76, 81, 83 to 86, 90, 91, 93, 93a, 94, 141 to 144, 161, 164, 181, 182, 192 to 194, 196, 215c, 481 to 485, 501, 541, 548, and 582 of this title. See, also, sections 8, 333, 334, 475, 656, 709, 1004, and 1005 of Title 18, Crimes and Criminal Procedure. For complete classification of R.S. §§ 5133 to 5244 to the Code, see Tables."
+    p "Section 17 of this Act, referred to in par. (22)(B)(iii), is " ["section 17 of Pub. L. 119–27" -> "/us/pl/119/27/s17"] ", which amended " ["section 1a of Title 7" -> "/us/usc/t7/s1a"] ", Agriculture, and sections 77b, 78c, 78lll, 80a–2, 80a–3, and 80b–2 of Title 15, Commerce and Trade."
+    hash "df3debcf04060e86e8a1a39bc6b84f16a0b870106afe46c94af78a4df7a4de36"
+  }
+  note "/us/usc/t12/s5901/note/statutoryNotes/pl.119.27/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 119–27, § 20" -> "/us/pl/119/27/s20"] ", July 18, 2025, " ["139 Stat. 466" -> "/us/stat/139/466"] ", provided that:"
+    quoted "/us/pl/119/27/s20" {
+      p "“This Act [see Short Title note set out below], and the amendments made by this Act, shall take effect on the earlier of"
+      level paragraph {
+        num "1" "“(1)"
+        content "the date that is 18 months after the date of enactment of this Act [July 18, 2025]; or"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "the date that is 120 days after the date on which the primary Federal payment stablecoin regulators issue any final regulations implementing this Act.”"
+      }
+    }
+    hash "4c21c0662fd31821a97c984b3bef55412634392f998238bcba0bc3877703ac79"
+  }
+  note "/us/usc/t12/s5901/note/statutoryNotes/pl.119.27/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 119–27, § 1" -> "/us/pl/119/27/s1"] ", July 18, 2025, " ["139 Stat. 419" -> "/us/stat/139/419"] ", provided that:"
+    quoted "/us/pl/119/27/s1" {
+      p "“This Act [enacting this chapter, amending " ["section 1 of this title" -> "/us/usc/t12/s1"] ", " ["section 13104 of Title 5" -> "/us/usc/t5/s13104"] ", Government Organization and Employees, " ["section 1a of Title 7" -> "/us/usc/t7/s1a"] ", Agriculture, sections 101, 362, 507, 541, and 1109 of Title 11, Bankruptcy, and sections 77b, 78c, 78lll, 80a–2, 80a–3, 80b–2 of Title 15, Commerce and Trade, and enacting provisions set out as a note under this section] may be cited as the ‘Guiding and Establishing National Innovation for U.S. Stablecoins Act’ or the ‘GENIUS Act’.”"
+    }
+    hash "9e04d8fd984e9093d682a3a6bc017521edbde3470921b78c31c6e7443763c9f1"
+  }
+  definition "/us/usc/t12/s5901/1" {
+    term "appropriate Federal banking agency"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    borrowed_from "/us/usc/t12/s1813"
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/2" {
+    term "Bank Secrecy Act"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/3" {
+    term "Board"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/4" {
+    term "Comptroller"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/5" {
+    term "Corporation"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/6" {
+    term "digital asset"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/8" {
+    term "distributed ledger"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/9" {
+    term "distributed ledger protocol"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/10" {
+    term "Federal branch"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    borrowed_from "/us/usc/t12/s1813"
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/11" {
+    term "Federal qualified payment stablecoin issuer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/12" {
+    term "foreign payment stablecoin issuer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/14" {
+    term "insured credit union"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    borrowed_from "/us/usc/t12/s1752"
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/15" {
+    term "insured depository institution"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/16" {
+    term "lawful order"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/17" {
+    term "monetary value"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/19" {
+    term "national currency"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/20" {
+    term "nonbank entity"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/21" {
+    term "offer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/23" {
+    term "permitted payment stablecoin issuer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/24" {
+    term "person"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/25" {
+    term "primary Federal payment stablecoin regulator"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/26" {
+    term "registered public accounting firm"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    borrowed_from "/us/usc/t15/s7201"
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/27" {
+    term "Stablecoin Certification Review Committee"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/28" {
+    term "State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/29" {
+    term "State chartered depository institution"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    borrowed_from "/us/usc/t12/s1813/c"
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/30" {
+    term "State payment stablecoin regulator"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/31" {
+    term "State qualified payment stablecoin issuer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  definition "/us/usc/t12/s5901/32" {
+    term "subsidiary"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t12/ch56"
+    basis restated
+    borrowed_from "/us/usc/t12/s1813"
+    see_note "/us/usc/t12/s5901/note/editorialNotes/pl.119.27/references-in-text"
+  }
+  layers {
+    operative "f8fa0ca62a59a8d8d708c77ee250110143722fc900a8d6c1b08f2ddf83f80670"
+    enacted "17e1f13b762747f0bb25fc1c5c81c851c4676d21ff5f66abde7756203a25c5e7"
+    editorial "cdc219896e78196bd3e288d25a1926fcac6770cc16d8a7d2a2ea8e4d72302e5c"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s65d" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s65d" section {
+    num "65d" "§ 65d."
+    heading "Transferred"
+    status transferred
+    hash "a3464dacdc0d938dfa02e6a9d130e8a0666f6726c0a182f66abb2db1f1bab4c2"
+  }
+  note "/us/usc/t2/s65d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 65d was editorially reclassified as " ["section 6614 of this title" -> "/us/usc/t2/s6614"] "."
+    hash "6d038f16bd6d2e25cb151627f6296f40fe7ee66362103ab35ad4fa76aa7651ee"
+  }
+  layers {
+    operative "a3464dacdc0d938dfa02e6a9d130e8a0666f6726c0a182f66abb2db1f1bab4c2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6283b6bee82bca39697f988466a5be05c7f5799e01370846938e948630f0580e"
+  }
+}

@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t42/s8271" {
+  within "/us/usc/t42/ch91/schIII/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s8271" section {
+    num "8271" "§ 8271."
+    heading "“Federal facility” and “Secretary” defined"
+    chapeau "For purposes of this part—"
+    provision "/us/usc/t42/s8271/1" paragraph {
+      num "1" "(1)"
+      content "The term “Federal facility” means any building, structure, or fixture or part thereof which is owned by the United States or any Federal agency or which is held by the United States or any Federal agency under a lease-acquisition agreement under which the United States or a Federal agency will receive fee simple title under the terms of such agreement without further negotiation. Such term also applies to facilities related to programs administered by Federal agencies."
+      hash "6e43f98f1acf9a174d61d2cfd84f9b9730198356ec6642ee9cbb8d881e8396fa"
+    }
+    provision "/us/usc/t42/s8271/2" paragraph {
+      num "2" "(2)"
+      content "The term “Secretary” means the Secretary of Energy."
+      hash "66230c4f780dfddc17806e0c38022d0d0657bb016dae48a2b147435973a1c886"
+    }
+    hash "ecb969b0b3afc3bfd4b5ce0f868bc0d6cfb21e1765686d305484c48ff74e2d54"
+  }
+  credit "(" ["Pub. L. 95–619, title V, § 562" -> "/us/pl/95/619/tV/s562"] ", Nov. 9, 1978, " ["92 Stat. 3280" -> "/us/stat/92/3280"] "; " ["Pub. L. 96–294, title IV, § 407(1)" -> "/us/pl/96/294/tIV/s407/1"] ", June 30, 1980, " ["94 Stat. 717" -> "/us/stat/94/717"] ".)"
+  note "/us/usc/t42/s8271/note/editorialNotes/pl.96.294/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1980—Par. (1). " ["Pub. L. 96–294" -> "/us/pl/96/294"] " inserted applicability to facilities related to programs administered by Federal agencies."
+    hash "206c0f4175b2019f7cac7f3df71c019fa07ffb708a249e33e245b2f26a0bcf0f"
+  }
+  note "/us/usc/t42/s8271/note/statutoryNotes/pl.95.619/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p "For short title of this part as the “Federal Photovoltaic Utilization Act”, see " ["section 561 of Pub. L. 95–619" -> "/us/pl/95/619/s561"] ", set out as a note under " ["section 8201 of this title" -> "/us/usc/t42/s8201"] "."
+    hash "d296d3f4c171f90504a4e88b25ae48e805ae944b7d9b988665dc98eef20f189b"
+  }
+  definition "/us/usc/t42/s8271/1" {
+    term "Federal facility"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch91/schIII/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s8271/2" {
+    term "Secretary"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch91/schIII/ptC"
+    basis restated
+  }
+  layers {
+    operative "ecb969b0b3afc3bfd4b5ce0f868bc0d6cfb21e1765686d305484c48ff74e2d54"
+    enacted "40e95640c6ab347e271641154d609288aa9fc7ec8a9da46794f65f5956294543"
+    editorial "fd8132de4b457bf845a9a3f9a919f2a961ad2a77a4f55a61722627583f99bdae"
+  }
+}

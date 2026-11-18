@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t38/s2102B" {
+  within "/us/usc/t38/ptII/ch21"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s2102B" section {
+    num "2102B" "§ 2102B."
+    heading "Adaptations to residences of veterans in rehabilitation programs"
+    provision "/us/usc/t38/s2102B/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Subject to subsections (b) and (c), the Secretary may assist a veteran who is entitled to services and assistance under chapter 31 of this title and is pursuing a rehabilitation program under such chapter in acquiring such adaptations to such veteran’s residence as are determined necessary by the Secretary to accomplish the purposes of such rehabilitation program."
+      hash "2dcc454a6a40209b15b7f927b1e14c4585db2509afcb170c73058ffaa889927a"
+    }
+    provision "/us/usc/t38/s2102B/b" subsection {
+      num "b" "(b)"
+      heading "Amount.—"
+      provision "/us/usc/t38/s2102B/b/1" paragraph {
+        num "1" "(1)"
+        content "The aggregate amount of assistance available to a veteran under subsection (a) may not exceed $77,307. The Secretary may waive this limitation for a veteran if the Secretary determines a waiver is necessary for the rehabilitation program of the veteran."
+        hash "01e21320aa4fb378216d1852edba17a5686bd5498be947cf62d3707fc62b04ff"
+      }
+      provision "/us/usc/t38/s2102B/b/2" paragraph {
+        num "2" "(2)"
+        content "Effective on October 1 of each year (beginning in 2017), the Secretary shall increase the amount described in paragraph (1) by the percentage calculated under " ["section 2102(e)(2) of this title" -> "/us/usc/t38/s2102/e/2"] "."
+        hash "7634f4597e292c38f3bc76b127c9ef4655c018aa526fa848b02c81a1020b7f51"
+      }
+      provision "/us/usc/t38/s2102B/b/3" paragraph {
+        num "3" "(3)"
+        content "Beginning on October 1, 2019, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a biennial report on the use of the waiver authority under paragraph (1)."
+        hash "f8fd1d26f51f63731d3f69129e854479e8e159c5fe86099f83db8f8109c0e93d"
+      }
+      hash "53caa03bd53486aa8b1df8451b92f4a61f88e7dd1122e6853ad9342811206a56"
+    }
+    provision "/us/usc/t38/s2102B/c" subsection {
+      num "c" "(c)"
+      heading "Regulations.—"
+      content "The Secretary shall prescribe such regulations as may be necessary to carry out this section."
+      hash "97fd13d82aac8f6d42b17a33c0a28b8f28dfc3920a8c89efdf5e2c6a3009276d"
+    }
+    provision "/us/usc/t38/s2102B/d" subsection {
+      num "d" "(d)"
+      heading "Rehabilitation Program Defined.—"
+      content "In this section, the term “rehabilitation program” has the meaning given such term in " ["section 3101 of this title" -> "/us/usc/t38/s3101"] "."
+      hash "1eeb0b0415b6d7876d7379f28877308357097fd0ebff723f542b707ff1014969"
+    }
+    hash "d75cecdf0fee66b1634c8d81b34920357ee70b12f7eb2e624d4464f74a51ec7d"
+  }
+  credit "(Added " ["Pub. L. 115–177, § 1(a)" -> "/us/pl/115/177/s1/a"] ", June 1, 2018, " ["132 Stat. 1376" -> "/us/stat/132/1376"] ".)"
+  note "/us/usc/t38/s2102B/note/statutoryNotes/pl.115.177/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 115–177, § 1(b)" -> "/us/pl/115/177/s1/b"] ", June 1, 2018, " ["132 Stat. 1376" -> "/us/stat/132/1376"] ", provided that:"
+    quoted "/us/pl/115/177/s1/b" {
+      p "“The Secretary may provide assistance under section 2102B of such title [meaning title 38, United States Code], as added by subsection (a), in advance of regulations by issuing notice specifying the criteria for the application, approval, and oversight processes relating to the provision of assistance under such section.”"
+    }
+    hash "6957d8dca042ca59767bea4423000918a0b7d2b20c42d753ec360ca59213a120"
+  }
+  definition "/us/usc/t38/s2102B/d" {
+    term "rehabilitation program"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s2102B"
+    basis enacted
+    borrowed_from "/us/usc/t38/s3101"
+  }
+  layers {
+    operative "d75cecdf0fee66b1634c8d81b34920357ee70b12f7eb2e624d4464f74a51ec7d"
+    enacted "76af76cea1eb1c5761f5d0a0f4882f754519a9fc14abf9b9d8314622cb56ae5d"
+    editorial "6aaf65a898873a651ee6b1165c146797d3e8deae5a0aa6050ccd4341848079e7"
+  }
+}

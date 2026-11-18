@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t10/s2265" {
+  within "/us/usc/t10/stA/ptIV/ch134/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2265" section {
+    num "2265" "§ 2265."
+    heading "Access to broadband internet access service for certain members of the armed forces"
+    content "The Secretary of a military department may provide, to a member of the armed forces who resides in military unaccompanied housing (as defined in " ["section 2871 of this title" -> "/us/usc/t10/s2871"] ") within the United States, broadband internet access service, at no cost to such member."
+    hash "e3f94df2758d38aa0e4f35366b910f30744c47214e92b649290c66f85dac6bfa"
+  }
+  credit "(Added " ["Pub. L. 118–159, div. A, title VI, § 651(a)" -> "/us/pl/118/159/dA/tVI/s651/a"] ", Dec. 23, 2024, " ["138 Stat. 1938" -> "/us/stat/138/1938"] ".)"
+  note "/us/usc/t10/s2265/note/statutoryNotes/pl.118.159/guidance" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Guidance"
+    p ["Pub. L. 118–159, div. A, title VI, § 651(b)" -> "/us/pl/118/159/dA/tVI/s651/b"] ", Dec. 23, 2024, " ["138 Stat. 1938" -> "/us/stat/138/1938"] ", provided that:"
+    quoted "/us/pl/118/159/dA/tVI/s651/b" {
+      p "“Not later than 90 days after the date of enactment of this Act [Dec. 23, 2024], the Secretary of Defense shall issue policy and guidance for implementation of " ["section 2265 of title 10" -> "/us/usc/t10/s2265"] ", United States Code, as added by this section, that—"
+      level paragraph {
+        num "1" "“(1)"
+        content "meets or exceeds any speed benchmark established for broadband internet access service by the Federal Communications Commission under section 706 of the Telecommunications Act of 1996 (" ["47 U.S.C. 1302" -> "/us/usc/t47/s1302"] ");"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "maximizes access to such service in individual rooms and spaces; and"
+      }
+      level paragraph {
+        num "3" "“(3)"
+        content "allows reasonable internet access, subject to appropriate restrictions applicable to other internet access provided by the Secretary to members of the Armed Forces.”"
+      }
+    }
+    hash "63df344d30e22cb4d578c51af01a7dbc59c0c05e99685ceeea8d4a26d8bafd03"
+  }
+  layers {
+    operative "e3f94df2758d38aa0e4f35366b910f30744c47214e92b649290c66f85dac6bfa"
+    enacted "67f91aca61f80d27079d838a01a036c7299896e84fddb2ba78fba5381c2b3b28"
+    editorial "78325f07513e55f51a3530ceeaff783a88753086d2af12367d62739093f3d93e"
+  }
+}

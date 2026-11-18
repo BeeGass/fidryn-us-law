@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s130d" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s130d" section {
+    num "130d" "§ 130d."
+    heading "Transferred"
+    status transferred
+    hash "81124cda54124877f78b418b1a80b54b34a011fe37e393a57986c83445ca5283"
+  }
+  note "/us/usc/t2/s130d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 130d was editorially reclassified as " ["section 4554 of this title" -> "/us/usc/t2/s4554"] "."
+    hash "e4f502bb50e5dc674b8c8743b944773c2c18fb895e673b76953ee7e89f804fed"
+  }
+  layers {
+    operative "81124cda54124877f78b418b1a80b54b34a011fe37e393a57986c83445ca5283"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fa24801cf10a4412eb866bd9873e20ea50794e04d64748e05310848179adebce"
+  }
+}

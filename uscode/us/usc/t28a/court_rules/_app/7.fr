@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t28a/courtRules/App/7" {
+  within "/us/usc/t28a/courtRules/App/~level.1"
+  source "usc28a.xml"
+  positive_law false
+  provision "/us/usc/t28a/courtRules/App/7" level {
+    num "7" "Form 7"
+    heading ". Declaration of Inmate Filing"
+    content {
+      p "_______________________"
+      p "[insert name of court; for example,"
+      p "United States District Court for the District of Minnesota]"
+      p "A.B., Plaintiff"
+      p "v."
+      p "W Case No.____"
+      p "C.D., Defendant"
+      p "I am an inmate confined in an institution. Today, ____ [insert date], I am depositing the ____ [insert title of document; for example, “notice of appeal”] in this case in the institution’s internal mail system. First-class postage is being prepaid either by me or by the institution on my behalf."
+      p "I declare under penalty of perjury that the foregoing is true and correct (see 28 U.S.C. § 1746; 18 U.S.C. § 1621)."
+      p "Sign your name here____________"
+      p "Signed on ________[insert date]"
+      p "[Note to inmate filers: If your institution has a system designed for legal mail, you must use that system in order to receive the timing benefit of Fed. R. App. P. 4(c)(1) or Fed. R. App. P. 25(a)(2)(A)(iii).]"
+    }
+    hash "1cb550cb4fd47bdce81d399925ad2c9ad3135f00f1673adb1f43ca12c5799524"
+  }
+  credit "(As added Apr. 28, 2016, eff. Dec. 1, 2016; amended Apr. 26, 2018, eff. Dec. 1, 2018.)"
+  layers {
+    operative "1cb550cb4fd47bdce81d399925ad2c9ad3135f00f1673adb1f43ca12c5799524"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0a17caaa843633c8f13ee2c39dc8fb5701cf9b4a5695c2c7199c8d36aa00faa8"
+  }
+}

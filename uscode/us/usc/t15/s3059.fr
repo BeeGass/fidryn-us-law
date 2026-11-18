@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t15/s3059" {
+  within "/us/usc/t15/ch57A"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s3059" section {
+    num "3059" "§ 3059."
+    heading "Unfair or deceptive acts or practices"
+    chapeau "The sale of a covered horse, or of any other horse in anticipation of its future participation in a covered race, shall be considered an unfair or deceptive act or practice in or affecting commerce under " ["section 45(a) of this title" -> "/us/usc/t15/s45/a"] " if the seller—"
+    provision "/us/usc/t15/s3059/1" paragraph {
+      num "1" "(1)"
+      chapeau "knows or has reason to know the horse has been administered—"
+      provision "/us/usc/t15/s3059/1/A" subparagraph {
+        num "A" "(A)"
+        content "a bisphosphonate prior to the horse’s fourth birthday; or"
+        hash "cb457f2021bb447a779d5c848ee83c07db16359688ba11ba734478fa4a759459"
+      }
+      provision "/us/usc/t15/s3059/1/B" subparagraph {
+        num "B" "(B)"
+        content "any other substance or method the Authority determines has a long-term degrading effect on the soundness of the covered horse; and"
+        hash "6a9b6f9fa96acb1bb689a0ec48d5babcbac223bab654000d6816d9b67f9ace66"
+      }
+      hash "bd296e51f86e1acb84f547d3a45cfbeb8da561b80ddc934b60d1789c4c9bdb35"
+    }
+    provision "/us/usc/t15/s3059/2" paragraph {
+      num "2" "(2)"
+      content "fails to disclose to the buyer the administration of the bisphosphonate or other substance or method described in paragraph (1)(B)."
+      hash "b223ad37f1846a2ee89e653aef62f8393033229018b295b621090b72cc000a76"
+    }
+    hash "ab4f41a319d2b3b7b57f73f4494f6399d9d0eeb7af0ac2ce3eb3bc9e6148aed0"
+  }
+  credit "(" ["Pub. L. 116–260, div. FF, title XII, § 1210" -> "/us/pl/116/260/dFF/tXII/s1210"] ", Dec. 27, 2020, " ["134 Stat. 3274" -> "/us/stat/134/3274"] ".)"
+  layers {
+    operative "ab4f41a319d2b3b7b57f73f4494f6399d9d0eeb7af0ac2ce3eb3bc9e6148aed0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "df44e2733557d746d8faf63ba84b0aca508f7280820690614a7a8ba7372e0a75"
+  }
+}

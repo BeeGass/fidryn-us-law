@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t10/s1587a" {
+  within "/us/usc/t10/stA/ptII/ch81"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1587a" section {
+    num "1587a" "§ 1587a."
+    heading "Employees of nonappropriated fund instrumentalities: senior executive pay levels"
+    provision "/us/usc/t10/s1587a/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "To achieve the objective stated in subsection (b), the Secretary of Defense may regulate the amount of total compensation that is provided for senior executives of nonappropriated fund instrumentalities who, for the fixing of pay by administrative action, are under the jurisdiction of the Secretary of Defense or the Secretary of a military department."
+      hash "c78559ec26acd0ab5f7ce68f02f2a0b073649e0837dc4c9b9198aa871b2310a7"
+    }
+    provision "/us/usc/t10/s1587a/b" subsection {
+      num "b" "(b)"
+      heading "Pay Parity.—"
+      content "The objective of an action taken with respect to the compensation of senior executives under subsection (a) is to provide for parity between the total compensation provided for such senior executives and total compensation that is provided for Department of Defense employees in Senior Executive Service positions or other senior executive positions."
+      hash "e8814b8bfe5913e49a0fb0b4b03ec1df31ea6ad0d3f1dad030d82c1c4351041b"
+    }
+    provision "/us/usc/t10/s1587a/c" subsection {
+      num "c" "(c)"
+      heading "Standards of Comparability.—"
+      content "Subject to subsection (d), the Secretary of Defense shall prescribe the standards of comparison that are to apply in the making of the determinations necessary to achieve the objective stated in subsection (b)."
+      hash "3d1cef7f4184ce4ab8de958cfdb67427b76269ce4aa2bcba7c3149244b369ada"
+    }
+    provision "/us/usc/t10/s1587a/d" subsection {
+      num "d" "(d)"
+      heading "Establishment of Pay Rates.—"
+      content "The Secretary of Defense shall apply subsections (a) and (b) of " ["section 5382 of title 5" -> "/us/usc/t5/s5382"] " in the regulation of compensation under this section."
+      hash "bfe56ab8f3d618db9b88025b3151b6b6462be88851b1e9cd8f68b96b72ef2eed"
+    }
+    provision "/us/usc/t10/s1587a/e" subsection {
+      num "e" "(e)"
+      heading "Relationship to Pay Limitation.—"
+      content "The Secretary of Defense may exercise the authority provided in subsection (a) without regard to " ["section 5373 of title 5" -> "/us/usc/t5/s5373"] "."
+      hash "59673a4e244c5a809709565c4cf225a8e8c43acb410ea77e021ef2de099cf237"
+    }
+    provision "/us/usc/t10/s1587a/f" subsection {
+      num "f" "(f)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1587a/f/1" paragraph {
+        num "1" "(1)"
+        content "The term “compensation” includes rate of basic pay."
+        hash "851259ccde7811d6abb66676e4a6bfe4b1c41af75c763f172b236fa40997a0ee"
+      }
+      provision "/us/usc/t10/s1587a/f/2" paragraph {
+        num "2" "(2)"
+        content "The term “Senior Executive Service position” has the meaning given such term in " ["section 3132 of title 5" -> "/us/usc/t5/s3132"] "."
+        hash "1ca7cc1bd96ae1af5b76ae64bfe5a470306fcb6b6164ed0b595ed414c39ee19e"
+      }
+      hash "0347fdb2ad72f0ae52d8ff7da5df2b4645698eb964f28f05de801130f52f3693"
+    }
+    hash "874b6788cbd081ef204bf05cffa4f0273d56086d1215d8f3e399632f2fd869b2"
+  }
+  credit "(Added " ["Pub. L. 108–375, div. A, title XI, § 1104(a)" -> "/us/pl/108/375/dA/tXI/s1104/a"] ", Oct. 28, 2004, " ["118 Stat. 2073" -> "/us/stat/118/2073"] ".)"
+  definition "/us/usc/t10/s1587a/f/1" {
+    term "compensation"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1587a"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1587a/f/2" {
+    term "Senior Executive Service position"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1587a"
+    basis enacted
+    borrowed_from "/us/usc/t5/s3132"
+  }
+  layers {
+    operative "874b6788cbd081ef204bf05cffa4f0273d56086d1215d8f3e399632f2fd869b2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "390244de8ddb3a9b13be6f7ad8f94939a22148a80150b2e9c11637bc2e89ddfb"
+  }
+}

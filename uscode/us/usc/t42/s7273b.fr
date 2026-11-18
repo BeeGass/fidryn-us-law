@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t42/s7273b" {
+  within "/us/usc/t42/ch84/schVI/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7273b" section {
+    num "7273b" "§ 7273b."
+    heading "Security investigations"
+    provision "/us/usc/t42/s7273b/1" paragraph {
+      num "1" "(1)"
+      chapeau "No funds appropriated to the Department of Energy may be obligated or expended for the conduct of an investigation by the Department of Energy or any other Federal department or agency for purposes of determining whether to grant a security clearance to an individual or a facility unless the Secretary of Energy determines both of the following:"
+      provision "/us/usc/t42/s7273b/1/A" subparagraph {
+        num "A" "(A)"
+        content "That a current, complete investigation file is not available from any other department or agency of the Federal government with respect to that individual or facility."
+        hash "d2807da897945f1a10bd576fe2f34b625548bbfcccf46c72ab2f6d07000c88f0"
+      }
+      provision "/us/usc/t42/s7273b/1/B" subparagraph {
+        num "B" "(B)"
+        content "That no other department or agency of the Federal government is conducting an investigation with respect to that individual or facility that could be used as the basis for determining whether to grant the security clearance."
+        hash "1184810b8a462ac411d83fd39960307e068f5419cea1211274341b0eee20519f"
+      }
+      hash "be21865c6ef190c57aa0349d83d33e701ca8f792250f908e8f43cb1e01c02312"
+    }
+    provision "/us/usc/t42/s7273b/2" paragraph {
+      num "2" "(2)"
+      content "For purposes of paragraph (1)(A), a current investigation file is a file on an investigation that has been conducted within the past five years."
+      hash "f73570c8e85a054cbdbbbd8feae411a8bef1798a47affbaf30af17937f065c7b"
+    }
+    hash "dc6ea13fe35a3b9986c7ab4bfee928f544bcdc7d4b6e4d0b9b9a64f3e857a7e9"
+  }
+  credit "(" ["Pub. L. 101–510, div. C, title XXXI, § 3104(d)" -> "/us/pl/101/510/dC/tXXXI/s3104/d"] ", Nov. 5, 1990, " ["104 Stat. 1828" -> "/us/stat/104/1828"] ".)"
+  note "/us/usc/t42/s7273b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the National Defense Authorization Act for Fiscal Year 1991, and not as part of the Department of Energy Organization Act which comprises this chapter."
+    hash "3cba248c333ad71cf1fd1b94613d5a19e530b35fabc2c16f81d25e66628d4f2e"
+  }
+  layers {
+    operative "dc6ea13fe35a3b9986c7ab4bfee928f544bcdc7d4b6e4d0b9b9a64f3e857a7e9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b32c07b4d8149117d38137e38c1608f3538d466c5b9c094dd70233a98f105afb"
+  }
+}

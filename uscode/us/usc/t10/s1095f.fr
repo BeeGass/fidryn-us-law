@@ -1,0 +1,192 @@
+edition 2
+module "/us/usc/t10/s1095f" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1095f" section {
+    num "1095f" "§ 1095f."
+    heading "TRICARE program: referrals and preauthorizations under TRICARE Prime"
+    provision "/us/usc/t10/s1095f/a" subsection {
+      num "a" "(a)"
+      heading "Referrals.—"
+      provision "/us/usc/t10/s1095f/a/1" paragraph {
+        num "1" "(1)"
+        content "Except as provided by paragraph (2), a beneficiary enrolled in TRICARE Prime shall be required to obtain a referral for care through a designated primary care manager (or other care coordinator) prior to obtaining care under the TRICARE program."
+        hash "36cb570f47ade38cc1d1beca040b1fbdad68cfdc966e615be4eecbdc0513a765"
+      }
+      provision "/us/usc/t10/s1095f/a/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t10/s1095f/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "The Secretary may waive the referral requirement in paragraph (1) in such circumstances as the Secretary may establish for purposes of this subsection."
+          hash "9ed5070f8c2f820bf3c007b7139c7ed140f89ab5b1ac38921477e50a7977962e"
+        }
+        provision "/us/usc/t10/s1095f/a/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "The Secretary shall waive the referral requirement in paragraph (1) in the case of a member of the armed forces serving on active duty who seeks to obtain any of the following kinds of care in a military medical treatment facility:"
+          provision "/us/usc/t10/s1095f/a/2/B/i" clause {
+            num "i" "(i)"
+            content "Physical therapy."
+            hash "7eca10c675b8d07fbb2ff656171c1eb4348b060e8e1b41f0d31a7c25e3463541"
+          }
+          provision "/us/usc/t10/s1095f/a/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "Nutritional."
+            hash "b422c08f310fec0c02b36617a35ee523c00e53be2058501e537881f706952b78"
+          }
+          provision "/us/usc/t10/s1095f/a/2/B/iii" clause {
+            num "iii" "(iii)"
+            content "Audiological."
+            hash "59fd0e64acd8e96222380e26dbee7407a87ceccb6cb6b73a296a3a8b0f7951d1"
+          }
+          provision "/us/usc/t10/s1095f/a/2/B/iv" clause {
+            num "iv" "(iv)"
+            content "Optometric."
+            hash "8fd2591e2ec316fee8eeac26d37c4b45c32c4a82ed47af95f1f22dfc8ad62aab"
+          }
+          provision "/us/usc/t10/s1095f/a/2/B/v" clause {
+            num "v" "(v)"
+            content "Podiatric."
+            hash "abe2d6fa4f0250bdc9c041fb68aa45d9b2ced791d3ffca98791a687c1ef61748"
+          }
+          hash "355e6411696b7349b9487e8c56d6cad03c9ddc991bbb24d1277bcd0129346e64"
+        }
+        hash "78776af5bca02b16cfc9e2fdd7936b825a7de52f01989a1067f572f602cd14b4"
+      }
+      provision "/us/usc/t10/s1095f/a/3" paragraph {
+        num "3" "(3)"
+        content "The cost-sharing amounts for a beneficiary enrolled in TRICARE Prime who does not obtain a referral for care under paragraph (1) (or a waiver pursuant to paragraph (2) for such care) shall be determined under " ["section 1075a(c) of this title" -> "/us/usc/t10/s1075a/c"] "."
+        hash "de29b77a4804a424f3a62dc4cba3edecaa51444c9fa9582738a93b904c2e44a3"
+      }
+      hash "75cd152965072a3c4db81ce6dddf3fee5cc7e982703dcfedf3a529d5b2dead4e"
+    }
+    provision "/us/usc/t10/s1095f/b" subsection {
+      num "b" "(b)"
+      heading "Preauthorization.—"
+      chapeau "A beneficiary enrolled in TRICARE Prime shall be required to obtain preauthorization only with respect to a referral for the following:"
+      provision "/us/usc/t10/s1095f/b/1" paragraph {
+        num "1" "(1)"
+        content "Inpatient hospitalization."
+        hash "695662d311c91df15e0ff8607664af1b050a85151a5eb02343c0caa6795fc233"
+      }
+      provision "/us/usc/t10/s1095f/b/2" paragraph {
+        num "2" "(2)"
+        content "Inpatient care at a skilled nursing facility."
+        hash "170135fae5e9d8d8c923d8a936a12d944f10ea70949ff3647e96394deb7a98fd"
+      }
+      provision "/us/usc/t10/s1095f/b/3" paragraph {
+        num "3" "(3)"
+        content "Inpatient care at a rehabilitation facility."
+        hash "6aa5ccc46f1e5978d396337a94a4ce3f118cf9c56e577083a781f18e8b325fa0"
+      }
+      provision "/us/usc/t10/s1095f/b/4" paragraph {
+        num "4" "(4)"
+        content "Inpatient care at a residential treatment center."
+        hash "ffc8100a452e2c4390f015fac347428ff7677078791d32e87eeb9bf152279a59"
+      }
+      hash "34fddcfbd65dce003ff1cc6f7b6d5a4efb27f3b7ae026de0a3e97671e1928fea"
+    }
+    provision "/us/usc/t10/s1095f/c" subsection {
+      num "c" "(c)"
+      heading "Prohibition Regarding Prior Authorization for Certain Referrals.—"
+      content "The Secretary of Defense shall ensure that no contract for managed care support under the TRICARE program includes any requirement that a managed care support contractor require a primary care or specialty care provider to obtain prior authorization before referring a patient to a specialty care provider that is part of the network of health care providers or institutions of the contractor."
+      hash "fac94daf454604707a9b2f2b961c53762af97f2a4110402ddc19052447735155"
+    }
+    hash "95af2286f8abfddb022ed26f2400586690eda2964b2422171a938b150b94acf3"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title VII, § 728(a)(1)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–189; amended " ["Pub. L. 114–328, div. A, title VII, § 701(c)" -> "/us/pl/114/328/dA/tVII/s701/c"] ", Dec. 23, 2016, " ["130 Stat. 2186" -> "/us/stat/130/2186"] "; " ["Pub. L. 115–91, div. A, title VII, § 739(e)(1)" -> "/us/pl/115/91/dA/tVII/s739/e/1"] ", Dec. 12, 2017, " ["131 Stat. 1447" -> "/us/stat/131/1447"] "; " ["Pub. L. 118–159, div. A, title VII, § 703" -> "/us/pl/118/159/dA/tVII/s703"] ", Dec. 23, 2024, " ["138 Stat. 1942" -> "/us/stat/138/1942"] ".)"
+  note "/us/usc/t10/s1095f/note/editorialNotes/pl.118.159/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—Subsec. (a)(2). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " designated existing provisions as subpar. (A) and added subpar. (B)."
+    p "2017—Subsec. (b)(4). " ["Pub. L. 115–91" -> "/us/pl/115/91"] " added par. (4)."
+    p "2016—" ["Pub. L. 114–328" -> "/us/pl/114/328"] " amended section generally. Prior to amendment, text read as follows: “The Secretary of Defense shall ensure that no contract for managed care support under the TRICARE program includes any requirement that a managed care support contractor require a primary care or specialty care provider to obtain prior authorization before referring a patient to a specialty care provider that is part of the network of health care providers or institutions of the contractor.”"
+    hash "1dbf6d65b9e99ba21510da472afb91f01c6a4a53cd60234d5e8c44b6429dcb55"
+  }
+  note "/us/usc/t10/s1095f/note/statutoryNotes/pl.114.328/effective-date-of-2016-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2016 Amendment"
+    p "Amendment by " ["Pub. L. 114–328" -> "/us/pl/114/328"] " applicable with respect to the provision of health care under the TRICARE program beginning on Jan. 1, 2018, see " ["section 701(k) of Pub. L. 114–328" -> "/us/pl/114/328/s701/k"] ", set out as a note under " ["section 1072 of this title" -> "/us/usc/t10/s1072"] "."
+    hash "ec3da7c54bff4cab33e60ec9497303fafbd63327ab91ffb0c623a95a016ab6e8"
+  }
+  note "/us/usc/t10/s1095f/note/statutoryNotes/pl.106.398/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title VII, § 728(c)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–189, provided that:"
+    quoted "/us/pl/106/398/s1/dA" {
+      p "“" ["Section 1095f of title 10" -> "/us/usc/t10/s1095f"] ", United States Code, as added by subsection (a), shall apply with respect to a TRICARE managed care support contract entered into by the Department of Defense after the date of the enactment of this Act [Oct. 30, 2000].”"
+    }
+    hash "740297f1a649c86b37b29ee17337e0eebb0bcd5bdf445396cd4682f273812257"
+  }
+  note "/us/usc/t10/s1095f/note/statutoryNotes/pl.117.263/streamlining-of-tricare-prime-beneficiary-referral-process" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Streamlining of TRICARE Prime Beneficiary Referral Process"
+    p ["Pub. L. 115–232, div. A, title VII, § 714" -> "/us/pl/115/232/dA/tVII/s714"] ", Aug. 13, 2018, " ["132 Stat. 1812" -> "/us/stat/132/1812"] ", as amended by " ["Pub. L. 117–263, div. A, title VII, § 703(a)" -> "/us/pl/117/263/dA/tVII/s703/a"] ", Dec. 23, 2022, " ["136 Stat. 2647" -> "/us/stat/136/2647"] ", provided that:"
+    quoted "/us/pl/117/263/dA/tVII/s703/a" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        content "The Secretary of Defense shall streamline the process under " ["section 1095f of title 10" -> "/us/usc/t10/s1095f"] ", United States Code, by which beneficiaries enrolled in TRICARE Prime are referred to the civilian provider network for inpatient or outpatient care under the TRICARE program."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Objectives.—"
+        chapeau "In carrying out the requirement in subsection (a), the Secretary shall meet the following objectives:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The referral process shall model best industry practices for referrals from primary care managers to specialty care providers."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The process shall limit administrative requirements for enrolled beneficiaries."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "Beneficiary preferences for communications relating to appointment referrals using state-of-the-art information technology shall be used to expedite the process."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "There shall be effective and efficient processes to determine the availability of appointments at military medical treatment facilities and, when unavailable, to make prompt referrals to network providers under the TRICARE program."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Deadline for Implementation.—"
+        content "The requirement in subsection (a) shall be implemented for referrals under TRICARE Prime in calendar year 2019."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Evaluation and Improvement.—"
+        chapeau "After 2019, the Secretary shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "evaluate the referral process described in subsection (a) not less often than annually; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "make appropriate improvements to the process in light of such evaluations."
+        }
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Improvement of Specialty Care Referrals During Permanent Changes of Station.—"
+        content "In conducting evaluations and improvements under subsection (d) to the referral process described in subsection (a), the Secretary shall ensure beneficiaries enrolled in TRICARE Prime who are undergoing a permanent change of station receive referrals from their primary care manager to such specialty care providers in the new location as the beneficiary may need before undergoing the permanent change of station."
+      }
+      level subsection {
+        num "f" "“(f)"
+        heading "Definitions.—"
+        content "In this section, the terms ‘TRICARE program’ and ‘TRICARE Prime’ have the meaning given such terms in " ["section 1072 of title 10" -> "/us/usc/t10/s1072"] ", United States Code.”"
+      }
+    }
+    hash "0d6bfba7a032d461ec4f16ca9172f8e7316ed283166f09b9685c58a36e1357fa"
+  }
+  layers {
+    operative "95af2286f8abfddb022ed26f2400586690eda2964b2422171a938b150b94acf3"
+    enacted "8caf733dbfa9f93d0b2ea1a5814225ff66f1848958d114bc6f7654a357605667"
+    editorial "7da873a0879af9e06c635c0dd5735ea6e784204d88be56fff511f19c3e722ad3"
+  }
+}

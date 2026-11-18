@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t30/s172" {
+  within "/us/usc/t30/ch3/schIX"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s172" section {
+    num "172" "§ 172."
+    heading "Certain Alabama lands subject to homestead entry"
+    content "All lands designated as agricultural in the reclassification of the public lands of Alabama by the Secretary of the Interior under authority of Act March 27, 1906 (chapter 1347, section 1, Thirty-fourth Statutes, page 88), shall be subject to homestead entry as such."
+    hash "eb44d2314dfccbb3f48d3450af13da535aa9cecf654c45905fcf418686853276"
+  }
+  credit "(" ["Mar. 27, 1906, ch. 1347, § 2" -> "/us/act/1906-03-27/ch1347/s2"] ", " ["34 Stat. 88" -> "/us/stat/34/88"] ".)"
+  note "/us/usc/t30/s172/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Act March 27, 1906 (chapter 1347, section 1, Thirty-fourth Statutes, page 88), referred to in text, is not classified to the Code."
+    hash "de7f00d533400895b7fbc738e2387d5411c073ab9bf81c5796066578eb251b52"
+  }
+  layers {
+    operative "eb44d2314dfccbb3f48d3450af13da535aa9cecf654c45905fcf418686853276"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "76c79a4759e9277ad44cfeb4f99549bc83bf4583a483023c134883bd1ed14fdd"
+  }
+}

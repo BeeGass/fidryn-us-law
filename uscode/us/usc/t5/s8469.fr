@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t5/s8469" {
+  within "/us/usc/t5/ptIII/sptG/ch84/schVI"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s8469" section {
+    num "8469" "§ 8469."
+    heading "Withholding of State income taxes"
+    provision "/us/usc/t5/s8469/a" subsection {
+      num "a" "(a)"
+      content "The Office shall, in accordance with this section, enter into an agreement with any State within 120 days of a request for agreement from the proper State official. The agreement shall provide that the Office shall withhold State income tax in the case of the monthly annuity of any annuitant who voluntarily requests, in writing, such withholding. The amounts withheld during any calendar quarter shall be held in the Fund and disbursed to the States during the month following that calendar quarter."
+      hash "707a244fbf0fecd1edccf0acbec0f8bb91fb42b7fc1df035c4abb10a82a97b70"
+    }
+    provision "/us/usc/t5/s8469/b" subsection {
+      num "b" "(b)"
+      content "An annuitant may have in effect at any time only one request for withholding under this section, and an annuitant may not have more than two such requests in effect during any one calendar year."
+      hash "943564f3d5ade5f043a9da9e4ec48d9d1d9aa0524708ce281687754e27917a6e"
+    }
+    provision "/us/usc/t5/s8469/c" subsection {
+      num "c" "(c)"
+      content "Subject to subsection (b), an annuitant may change the State designated by that annuitant for purposes of having withholdings made, and may request that the withholdings be remitted in accordance with such change. An annuitant also may revoke any request of that annuitant for withholding. Any change in the State designated or revocation is effective on the first day of the month after the month in which the request or the revocation is processed by the Office, but in no event later than on the first day of the second month beginning after the day on which such request or revocation is received by the Office."
+      hash "aea503125c8af262bd61947539812201ccd19cb3a4c4e8d09336e96bdd33c173"
+    }
+    provision "/us/usc/t5/s8469/d" subsection {
+      num "d" "(d)"
+      content "This section does not give the consent of the United States to the application of a statute which imposes more burdensome requirements on the United States than on employers generally, or which subjects the United States or any annuitant to a penalty or liability because of this section. The Office may not accept pay from a State for services performed in withholding State income taxes from annuities. Any amount erroneously withheld from an annuity and paid to a State by the Office shall be repaid by the State in accordance with regulations issued by the Office."
+      hash "69e4a1b11e5312bf4569b7813e2a12bb099d0caa608c5c057b019cebbe86b63b"
+    }
+    provision "/us/usc/t5/s8469/e" subsection {
+      num "e" "(e)"
+      chapeau "For the purpose of this section—"
+      provision "/us/usc/t5/s8469/e/1" paragraph {
+        num "1" "(1)"
+        content "the term “State” means a State, the District of Columbia, or any territory or possession of the United States; and"
+        hash "6910d872f9984023f175bfd68e6444c1f87f8cc599389c105344b205e1975df9"
+      }
+      provision "/us/usc/t5/s8469/e/2" paragraph {
+        num "2" "(2)"
+        content "the term “annuitant” includes a survivor who is receiving an annuity from the Fund."
+        hash "297f0b4f85558e776e45641296a0a0e5811baafa5715de52f537fa14076b9813"
+      }
+      hash "4d9727a147bee19304e080bd31c32ced5234a5f926ae75061d3642445f7c5757"
+    }
+    hash "dd99a52c45ed03731eee496d0b793c0a93b27842984260211f38867f0f51ab0d"
+  }
+  credit "(Added " ["Pub. L. 99–335, title I, § 101(a)" -> "/us/pl/99/335/tI/s101/a"] ", June 6, 1986, " ["100 Stat. 576" -> "/us/stat/100/576"] ".)"
+  definition "/us/usc/t5/s8469/e/1" {
+    term "State"
+    kind means
+    words "For the purpose of this section"
+    region "/us/usc/t5/s8469"
+    basis enacted
+  }
+  definition "/us/usc/t5/s8469/e/2" {
+    term "annuitant"
+    kind includes
+    words "For the purpose of this section"
+    region "/us/usc/t5/s8469"
+    basis enacted
+  }
+  layers {
+    operative "dd99a52c45ed03731eee496d0b793c0a93b27842984260211f38867f0f51ab0d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3c139a661d8d57e6945f8bf925a5202f89f05fb8b086826994c2692af1abbc50"
+  }
+}

@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t18/s117" {
+  within "/us/usc/t18/ptI/ch7"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s117" section {
+    num "117" "§ 117."
+    heading "Domestic assault by an habitual offender"
+    provision "/us/usc/t18/s117/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "Any person who commits a domestic assault within the special maritime and territorial jurisdiction of the United States or Indian country and who has a final conviction on at least 2 separate prior occasions in Federal, State, or Indian tribal court proceedings for offenses that would be, if subject to Federal jurisdiction—"
+      provision "/us/usc/t18/s117/a/1" paragraph {
+        num "1" "(1)"
+        content "any assault, sexual abuse, or serious violent felony against a spouse or intimate partner, or against a child of or in the care of the person committing the domestic assault; or"
+        hash "ce88d5c6d9f4053474aba5857578e2c7fe5cfd7d0b938b8d6a52b972a0d51e85"
+      }
+      provision "/us/usc/t18/s117/a/2" paragraph {
+        num "2" "(2)"
+        content "an offense under chapter 110A,"
+        hash "2fe4f6ad222388bb926ad165d4df582813e91bd91afedaebd462879738148a8a"
+      }
+      continuation "shall be fined under this title, imprisoned for a term of not more than 5 years, or both, except that if substantial bodily injury results from violation under this section, the offender shall be imprisoned for a term of not more than 10 years."
+      hash "8449fb7fb44876e863955739db0ae0bbfaba6ce9a57c836f50b7d3c08b2c3c88"
+    }
+    provision "/us/usc/t18/s117/b" subsection {
+      num "b" "(b)"
+      heading "Domestic Assault Defined.—"
+      content "In this section, the term “domestic assault” means an assault committed by a current or former spouse, parent, child, or guardian of the victim, by a person with whom the victim shares a child in common, by a person who is cohabitating with or has cohabitated with the victim as a spouse, parent, child, or guardian, or by a person similarly situated to a spouse, parent, child, or guardian of the victim."
+      hash "f1c861195d956f9da3378bb0b4ebd6053b9e240d34dc11da12cb4db8890c7e47"
+    }
+    hash "c59fa16c388905af650d4344498432494e63bd9e46088b24acfe53ce88653dcd"
+  }
+  credit "(Added " ["Pub. L. 109–162, title IX, § 909" -> "/us/pl/109/162/tIX/s909"] ", Jan. 5, 2006, " ["119 Stat. 3084" -> "/us/stat/119/3084"] "; amended " ["Pub. L. 113–104, § 3" -> "/us/pl/113/104/s3"] ", May 20, 2014, " ["128 Stat. 1156" -> "/us/stat/128/1156"] ".)"
+  note "/us/usc/t18/s117/note/editorialNotes/pl.113.104/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2014—Subsec. (a)(1). " ["Pub. L. 113–104" -> "/us/pl/113/104"] " inserted “, or against a child of or in the care of the person committing the domestic assault” after “intimate partner”."
+    hash "6802cc908273a93e2c8e6940969e247290769da761659ede7d2fd3b6cf8cdfef"
+  }
+  definition "/us/usc/t18/s117/b" {
+    term "domestic assault"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s117"
+    basis enacted
+  }
+  layers {
+    operative "c59fa16c388905af650d4344498432494e63bd9e46088b24acfe53ce88653dcd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "776c13ef82f019ce6fa6c4871dfb3b72f501b7ba15ccb28e0259f0ddc588e256"
+  }
+}

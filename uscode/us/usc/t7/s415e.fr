@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s415e" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s415e" section {
+    num "415e" "§ 415e."
+    heading "Transferred"
+    status transferred
+    hash "c9ce5b40e4e4924269f68ec9cf288bb9ed3d7606895a028674b91411b9c88d32"
+  }
+  note "/us/usc/t7/s415e/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 415e was editorially reclassified as " ["section 2247a of this title" -> "/us/usc/t7/s2247a"] "."
+    hash "7bc6ccc956b96224ec20a6c9e76421be3de2b2dbeb4a1b258aabadc846d6b990"
+  }
+  layers {
+    operative "c9ce5b40e4e4924269f68ec9cf288bb9ed3d7606895a028674b91411b9c88d32"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ec7b2dba9538bfb73f12e76abd5589eee9e4170ce66f05631ccd53056f330bf9"
+  }
+}

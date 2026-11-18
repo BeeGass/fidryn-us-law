@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t42/s6722" {
+  within "/us/usc/t42/ch80/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s6722" section {
+    num "6722" "§ 6722."
+    heading "Financial assistance"
+    provision "/us/usc/t42/s6722/a" subsection {
+      num "a" "(a)"
+      heading "Payments to State and local governments"
+      content "The Secretary of the Treasury (hereafter in this subchapter referred to as the “Secretary”) shall, in accordance with the provisions of this subchapter, make payments to States and to local governments to coordinate budget-related actions by such governments with Federal Government efforts to stimulate economic recovery."
+      hash "c21fef21e889e071c3883cff5716406af4bf81729964f453d104e242781ea5fb"
+    }
+    provision "/us/usc/t42/s6722/b" subsection {
+      num "b" "(b)"
+      heading "Authorization of appropriations"
+      chapeau "Subject to the provisions of subsections (c) and (d), there are authorized to be appropriated for each of the five succeeding calendar quarters (beginning with the calendar quarter which begins on July 1, 1977) for the purpose of payments under this subchapter—"
+      provision "/us/usc/t42/s6722/b/1" paragraph {
+        num "1" "(1)"
+        content "$125,000,000, plus"
+        hash "3b92c75f84d4c2f04596b83ab1ddcc69ba50c5e6244dfbee7a06edba4e10ad65"
+      }
+      provision "/us/usc/t42/s6722/b/2" paragraph {
+        num "2" "(2)"
+        content "$30,000,000 multiplied by the number of whole one-tenth percentage points by which the rate of seasonally adjusted national unemployment for the most recent calendar quarter which ended three months before the beginning of such quarter exceeded 6 per centum."
+        hash "c23c913bbc83dbe4d2d60e89b42c04d07b4019480a72d80a8c861923a0407c72"
+      }
+      hash "b1933e64ecdefae18548568bcaaaeefacc55d8b6b3cb33c89d65ade80898290d"
+    }
+    provision "/us/usc/t42/s6722/c" subsection {
+      num "c" "(c)"
+      heading "Aggregate authorization"
+      content "In no case shall the aggregate amount authorized to be appropriated under the provisions of subsection (b) for the five successive calendar quarters beginning with the calendar quarter which begins July 1, 1977, exceed $2,250,000,000."
+      hash "b711b4f7517049ac5698082f1634619f3f4c78977f0d4e2e4ab62248ace1584f"
+    }
+    provision "/us/usc/t42/s6722/d" subsection {
+      num "d" "(d)"
+      heading "Termination"
+      chapeau "No amount is authorized to be appropriated under the provisions of subsection (b) for any calendar quarter if—"
+      provision "/us/usc/t42/s6722/d/1" paragraph {
+        num "1" "(1)"
+        content "the average rate of national unemployment during the most recent calendar quarter which ended three months before the beginning of such calendar quarter did not exceed 6 percent, or"
+        hash "d6936d5e56d07a10cc713c0a93ab5d24e311e01742f5531efa1efd65dc238870"
+      }
+      provision "/us/usc/t42/s6722/d/2" paragraph {
+        num "2" "(2)"
+        content "the rate of national unemployment for the last month of the most recent calendar quarter which ended three months before the beginning of such calendar quarter did not exceed 6 percent."
+        hash "7ebfd1d78a679af14c589041e419cfa1a87bf78aa0ef80c3fc65c502fa526478"
+      }
+      hash "1c8845751edfd5c4bd0f1ba52284ff669df6fc4d58cadc16889b581ffe850062"
+    }
+    hash "94e1bc64afc27b8030a80d25b61936f1b448e432ac8db5842454130dc70a13d8"
+  }
+  credit "(" ["Pub. L. 94–369, title II, § 202" -> "/us/pl/94/369/tII/s202"] ", July 22, 1976, " ["90 Stat. 1002" -> "/us/stat/90/1002"] "; " ["Pub. L. 94–447, title II, § 201(1)" -> "/us/pl/94/447/tII/s201/1"] ", Oct. 1, 1976, " ["90 Stat. 1498" -> "/us/stat/90/1498"] "; " ["Pub. L. 95–30, title VI, § 602" -> "/us/pl/95/30/tVI/s602"] ", May 23, 1977, " ["91 Stat. 164" -> "/us/stat/91/164"] ".)"
+  note "/us/usc/t42/s6722/note/editorialNotes/pl.95.30/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1977—Subsec. (b). " ["Pub. L. 95–30, § 602(a)" -> "/us/pl/95/30/s602/a"] ", substituted “July 1, 1977” for “July 1, 1976” in introductory provisions preceding par. (1) and in par. (2) substituted “$30,000,000 multiplied by the number of whole one-tenth” for “$62,500,000 multiplied by the number of one-half” and “such quarter exceeded 6 per centum” for “such calendar quarter exceeded 6 percent”."
+    p "Subsec. (c). " ["Pub. L. 95–30, § 602(b)" -> "/us/pl/95/30/s602/b"] ", substituted “five successive calendar quarters beginning with the calendar quarter which begins July 1, 1977, exceed $2,250,000,000” for “five calendar quarters beginning with the calendar quarter which begins July 1, 1976, exceed $1,250,000,000”."
+    p "1976—Subsec. (d)(1). " ["Pub. L. 94–447" -> "/us/pl/94/447"] " substituted “6 percent, or” for “6 percent, and”."
+    hash "e475393d750ae04931ed7282b472ac8d85aed0331eedd3e93e24db04c5dec7f1"
+  }
+  layers {
+    operative "94e1bc64afc27b8030a80d25b61936f1b448e432ac8db5842454130dc70a13d8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f6dba4f1680e4da1eabe90184b0d35fbc0aaab59dfe59ff65f91a6fd79bb3e58"
+  }
+}

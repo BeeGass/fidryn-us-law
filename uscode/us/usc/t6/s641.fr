@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t6/s641" {
+  within "/us/usc/t6/ch1/schXVII"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s641" section {
+    num "641" "§ 641."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t6/s641/1" paragraph {
+      num "1" "(1)"
+      heading "Department"
+      content "The term “Department” means the Department of Homeland Security."
+      hash "cb913efda249e6de9389fb7af210ba65f558a7e6e6ea246671bd5874a98830b9"
+    }
+    provision "/us/usc/t6/s641/2" paragraph {
+      num "2" "(2)"
+      heading "Human trafficking"
+      content "The term “human trafficking” means an act or practice described in paragraph (9) or (10)" mark "1" 1 " of " ["section 7102 of title 22" -> "/us/usc/t22/s7102"] "."
+      hash "aa2c836787adeda0bcd3c9a50b9de738208d221044aa07585f04af38f39e3cc2"
+    }
+    provision "/us/usc/t6/s641/3" paragraph {
+      num "3" "(3)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Homeland Security."
+      hash "b11e3a240b8796f64921214f6d29bb0c516ca931a360a28be59267215f318d73"
+    }
+    hash "1e8b089e9a417da3ff08fab150c4284d44e980a8557d701ce0f383b6de1a424d"
+  }
+  credit "(" ["Pub. L. 114–22, title IX, § 901" -> "/us/pl/114/22/tIX/s901"] ", May 29, 2015, " ["129 Stat. 264" -> "/us/stat/129/264"] ".)"
+  note "/us/usc/t6/s641/note/editorialNotes/pl.114.22/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this title”, meaning title IX of " ["Pub. L. 114–22" -> "/us/pl/114/22"] ", which is classified principally to this subchapter. For complete classification of title IX to the Code, see Tables."
+    p "Paragraphs (9) and (10) of " ["section 7102 of title 22" -> "/us/usc/t22/s7102"] ", referred to in par. (2), were redesignated pars. (11) and (12), respectively, of " ["section 7102 of title 22" -> "/us/usc/t22/s7102"] " by " ["Pub. L. 115–427, § 2(1)" -> "/us/pl/115/427/s2/1"] ", Jan. 9, 2019, " ["132 Stat. 5503" -> "/us/stat/132/5503"] "."
+    hash "dbb602227cb12d32df99e4208f1aa66c68349bfb210cb0a336dc858f696536dd"
+  }
+  note "/us/usc/t6/s641/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Justice for Victims of Trafficking Act of 2015, and not as part of the Homeland Security Act of 2002 which comprises this chapter."
+    hash "49544801a0cd9c4f5d15d01c6cbacb8bc2286d7231acb152cce4eff369fb7a4a"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t6/s641/1" {
+    term "Department"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXVII"
+    basis restated
+    see_note "/us/usc/t6/s641/note/editorialNotes/pl.114.22/references-in-text"
+  }
+  definition "/us/usc/t6/s641/2" {
+    term "human trafficking"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXVII"
+    basis restated
+    see_note "/us/usc/t6/s641/note/editorialNotes/pl.114.22/references-in-text"
+  }
+  definition "/us/usc/t6/s641/3" {
+    term "Secretary"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schXVII"
+    basis restated
+    see_note "/us/usc/t6/s641/note/editorialNotes/pl.114.22/references-in-text"
+  }
+  layers {
+    operative "1e8b089e9a417da3ff08fab150c4284d44e980a8557d701ce0f383b6de1a424d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "62fd70c8ef398c9aa779c79fb5844572ea569e8351cb2afda6a890ca2635306d"
+  }
+}

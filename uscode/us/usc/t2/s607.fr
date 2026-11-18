@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t2/s607" {
+  within "/us/usc/t2/ch17"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s607" section {
+    num "607" "§ 607."
+    heading "Lump-sum payments for annual leave to separated employees"
+    provision "/us/usc/t2/s607/a" subsection {
+      num "a" "(a)"
+      content "The Director of the Congressional Budget Office shall have the authority to make lump-sum payments to separated employees of the Congressional Budget Office for unused annual leave."
+      hash "71eaa8b71f4965c0b4ceb78117eaecda0547832a3122965d529b813941f1273f"
+    }
+    provision "/us/usc/t2/s607/b" subsection {
+      num "b" "(b)"
+      content "Subsection (a) shall apply with respect to fiscal years beginning after September 30, 1996."
+      hash "3eb9b18de42fb1b5a33ad82153016d4c122d464f74e1795ff4de0c53c8cf00fa"
+    }
+    hash "6c1a393f0f72942ec7a2e0afde97d839b9356627761cc6e230841cd10b3ae039"
+  }
+  credit "(" ["Pub. L. 104–197, title I, § 106" -> "/us/pl/104/197/tI/s106"] ", Sept. 16, 1996, " ["110 Stat. 2404" -> "/us/stat/110/2404"] ".)"
+  note "/us/usc/t2/s607/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Congressional Operations Appropriations Act, 1997, which is title I of the Legislative Branch Appropriations Act, 1997, and not as part of title II of the Congressional Budget and Impoundment Control Act of 1974 which comprises this chapter."
+    hash "eb3f3b20ffb750315065e6ad3d7fd6f89d7b0422b1b9b6c6e549fa331a2903e2"
+  }
+  layers {
+    operative "6c1a393f0f72942ec7a2e0afde97d839b9356627761cc6e230841cd10b3ae039"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cd236961d0cf2ab37e496625cd8f3780ac6eea68af84fff400e4542a3ed2feac"
+  }
+}

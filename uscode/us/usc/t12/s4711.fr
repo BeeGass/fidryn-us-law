@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t12/s4711" {
+  within "/us/usc/t12/ch47/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4711" section {
+    num "4711" "§ 4711."
+    heading "Investment of receipts and proceeds"
+    provision "/us/usc/t12/s4711/a" subsection {
+      num "a" "(a)"
+      heading "Establishment of account"
+      content "Any dividends on equity investments and proceeds from the disposition of investments, deposits, or credit union shares that are received by the Fund as a result of assistance provided pursuant to section 4707 or 4712 of this title, and any fees received pursuant to " ["section 4708(f) of this title" -> "/us/usc/t12/s4708/f"] " shall be deposited and accredited to an account of the Fund in the United States Treasury (hereafter in this section referred to as “the account”) established to carry out the purpose of this subchapter."
+      hash "85c484a5a080d3b3db43cd51fd3bc3ce3f3290c53b90adde44184c9e290d5f56"
+    }
+    provision "/us/usc/t12/s4711/b" subsection {
+      num "b" "(b)"
+      heading "Investments"
+      content "Upon request of the Administrator, the Secretary of the Treasury shall invest amounts deposited in the account in public debt securities with maturities suitable to the needs of the Fund, as determined by the Administrator, and bearing interest at rates determined by the Secretary of the Treasury, comparable to current market yields on outstanding marketable obligations of the United States of similar maturities."
+      hash "5098c51847b73f4c75ff2ca19f001add366a938acb5e473a222601f119644c4a"
+    }
+    provision "/us/usc/t12/s4711/c" subsection {
+      num "c" "(c)"
+      heading "Availability"
+      content "Amounts deposited into the account and interest earned on such amounts pursuant to this section shall be available to the Fund until expended."
+      hash "742ce11e0df27c300cded4ed28fc782570c75d43539f2f0a41b5d77660ecfe55"
+    }
+    hash "67aa8c38b3b42d7415df43d8ea249a857c5ad1bb121014a80d8cc861e1c433a0"
+  }
+  credit "(" ["Pub. L. 103–325, title I, § 112" -> "/us/pl/103/325/tI/s112"] ", Sept. 23, 1994, " ["108 Stat. 2177" -> "/us/stat/108/2177"] ".)"
+  layers {
+    operative "67aa8c38b3b42d7415df43d8ea249a857c5ad1bb121014a80d8cc861e1c433a0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5de72743aca97100543061e8c92bd91864fc16803d60b85c6f4b717cad5c5416"
+  }
+}

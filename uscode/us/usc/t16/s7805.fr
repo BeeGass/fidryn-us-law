@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t16/s7805" {
+  within "/us/usc/t16/ch97"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7805" section {
+    num "7805" "§ 7805."
+    heading "Enforcement"
+    provision "/us/usc/t16/s7805/a" subsection {
+      num "a" "(a)"
+      heading "Responsibility"
+      content "This chapter, and any regulations or permits issued under this chapter, shall be enforced by the Secretary and the Secretary of the department in which the Coast Guard is operating. Such Secretaries shall, and the head of any Federal or State agency that has entered into an agreement with either such Secretary under this section may (if the agreement so provides), authorize officers to enforce this chapter or any regulation promulgated under this chapter. Any officer so authorized may enforce this chapter in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though section 311 of the Magnuson-Stevens Fishery Conservation and Management Act (" ["16 U.S.C. 1861" -> "/us/usc/t16/s1861"] ") were incorporated into and made a part of this chapter."
+      hash "ed810e7df7911e02bfaa5d622d304d6b2af8a9f1cbbd85ba6cfb1c0dca03506a"
+    }
+    provision "/us/usc/t16/s7805/b" subsection {
+      num "b" "(b)"
+      heading "Administration and enforcement"
+      content "The Secretary and the Secretary of the department in which the Coast Guard is operating shall prevent any person from violating this chapter in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though sections 308 through 311 of the Magnuson-Stevens Fishery Conservation and Management Act (" ["16 U.S.C. 1858" -> "/us/usc/t16/s1858"] " through 1861) were incorporated into and made a part of this chapter. Any person that violates this chapter shall be subject to the penalties, and entitled to the privileges and immunities, provided in the Magnuson-Stevens Fishery Conservation and Management Act (" ["16 U.S.C. 1801" -> "/us/usc/t16/s1801"] " et seq.) in the same manner and by the same means as though sections 308 through 311 of that Act (" ["16 U.S.C. 1858" -> "/us/usc/t16/s1858"] " through 1861) were incorporated into and made a part of this chapter."
+      hash "9d5d3071e2639af8a622a4975f187c027b0634793a0474759a86793c0da447b8"
+    }
+    provision "/us/usc/t16/s7805/c" subsection {
+      num "c" "(c)"
+      heading "District court jurisdiction"
+      provision "/us/usc/t16/s7805/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The district courts of the United States shall have jurisdiction over any actions arising under this section."
+        hash "aa154f6f1c220a2e3bb222d4a4abb137a0f08164e39e0cca99a9f9be592aa5d7"
+      }
+      provision "/us/usc/t16/s7805/c/2" paragraph {
+        num "2" "(2)"
+        heading "Hawaii and Pacific insular areas"
+        chapeau "Notwithstanding subsection (b), for the purpose of this section, for Hawaii or any possession of the United States in the Pacific Ocean, the appropriate court is the United States District Court for the District of Hawaii, except that—"
+        provision "/us/usc/t16/s7805/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "in the case of Guam and Wake Island, the appropriate court is the United States District Court for the District of Guam; and"
+          hash "a7df4ced071450e2cda9ab4f435ba959f985cdd471536008334948ab45f2993f"
+        }
+        provision "/us/usc/t16/s7805/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "in the case of the Northern Mariana Islands, the appropriate court is the United States District Court for the District of the Northern Mariana Islands."
+          hash "8b615548ee7fd5221ee5da01ad3226b7b4e235cd7be00bd6920cc4408fbfd08a"
+        }
+        hash "a0c6afa29936ea78f51d13376ef112ce5949902b17ddfede3c8027688b8e1442"
+      }
+      provision "/us/usc/t16/s7805/c/3" paragraph {
+        num "3" "(3)"
+        heading "Construction"
+        content "Each violation shall be a separate offense and the offense is deemed to have been committed not only in the district where the violation first occurred, but also in any other district as authorized by law. Any offenses not committed in any district are subject to the venue provisions of " ["section 3238 of title 18" -> "/us/usc/t18/s3238"] "."
+        hash "a5dbf328834920740943472c8be16b360cdc7739c73521cffbd54154a92591e0"
+      }
+      hash "83bcea4a7585f33e1bd2431cf0c61a4b20c4031694c56a88ef677eb91dcfd74c"
+    }
+    hash "0bd1e9cfb9e88b9fc0c0cbc49b02553eba61b26df235bfa4cbe2af49c4539afa"
+  }
+  credit "(" ["Pub. L. 114–327, title II, § 205" -> "/us/pl/114/327/tII/s205"] ", Dec. 16, 2016, " ["130 Stat. 1990" -> "/us/stat/130/1990"] ".)"
+  note "/us/usc/t16/s7805/note/editorialNotes/pl.94.265/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Magnuson-Stevens Fishery Conservation and Management Act, referred to in subsec. (b), is " ["Pub. L. 94–265" -> "/us/pl/94/265"] ", Apr. 13, 1976, " ["90 Stat. 331" -> "/us/stat/90/331"] ", which is classified principally to chapter 38 (§ 1801 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1801 of this title" -> "/us/usc/t16/s1801"] " and Tables."
+    hash "01b8d2dc926f5d9643bf45ab0e9d3250ce99534d016555d64141d3f8915d78c2"
+  }
+  layers {
+    operative "0bd1e9cfb9e88b9fc0c0cbc49b02553eba61b26df235bfa4cbe2af49c4539afa"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "49de676d6f9f5e22f2e2ff5b1526b7fb5122558e81b4b0efbaf313f7f2641c06"
+  }
+}

@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t14/s5108" {
+  within "/us/usc/t14/stIV/ch51"
+  source "usc14.xml"
+  positive_law true
+  provision "/us/usc/t14/s5108" section {
+    num "5108" "§ 5108."
+    heading "Unfunded priorities list"
+    provision "/us/usc/t14/s5108/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Not later than 60 days after the date on which the President submits to Congress a budget pursuant to " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] ", the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a list of each unfunded priority for the Coast Guard."
+      hash "a9556bafa2a8e1ae2af26db112c6a6821323a01d46405dbaef881c76efc2a1fa"
+    }
+    provision "/us/usc/t14/s5108/b" subsection {
+      num "b" "(b)"
+      heading "Prioritization.—"
+      content "The list required under subsection (a) shall present the unfunded priorities in order from the highest priority to the lowest, as determined by the Commandant."
+      hash "8e8d34946c7180e15bf5a1037f39adcd8583cdae4e0b2bb3950eb02b03d7ef67"
+    }
+    provision "/us/usc/t14/s5108/c" subsection {
+      num "c" "(c)"
+      heading "Unfunded Priority Defined.—"
+      chapeau "In this section, the term “unfunded priority” means a program or mission requirement that—"
+      provision "/us/usc/t14/s5108/c/1" paragraph {
+        num "1" "(1)"
+        content "has not been selected for funding in the applicable proposed budget;"
+        hash "ec400c0a2579c452be4f5a9836c2552cce4804109b5db906193ca71798bab87c"
+      }
+      provision "/us/usc/t14/s5108/c/2" paragraph {
+        num "2" "(2)"
+        content "is necessary to fulfill a requirement associated with an operational need; and"
+        hash "a63481ceda65fa893d516e4e1abf2748c2a192405f9b11c4eed617a2021b034d"
+      }
+      provision "/us/usc/t14/s5108/c/3" paragraph {
+        num "3" "(3)"
+        content "the Commandant would have recommended for inclusion in the applicable proposed budget had additional resources been available or had the requirement emerged before the budget was submitted."
+        hash "c4c88d34f737e81bacd3737f1be55891e8154710f1b6967a909117562c3ee84f"
+      }
+      hash "c207f31bf565fdf5572023b7321b7974ce5b1184733dea2865ade078f58a9345"
+    }
+    hash "de68064ade16f8fbd871798e334c650d1764c7220c445912c6ff31196567d529"
+  }
+  credit "(Added " ["Pub. L. 115–282, title III, § 317(b)" -> "/us/pl/115/282/tIII/s317/b"] ", Dec. 4, 2018, " ["132 Stat. 4251" -> "/us/stat/132/4251"] ".)"
+  definition "/us/usc/t14/s5108/c" {
+    term "unfunded priority"
+    kind means
+    words "In this section"
+    region "/us/usc/t14/s5108"
+    basis enacted
+  }
+  layers {
+    operative "de68064ade16f8fbd871798e334c650d1764c7220c445912c6ff31196567d529"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d4630dc9d15b33e0d58fe1084db6344252e6e9bfa97bfdee77f18249b42637d1"
+  }
+}

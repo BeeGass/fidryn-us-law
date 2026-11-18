@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t26/s212" {
+  within "/us/usc/t26/stA/ch1/schB/ptVII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s212" section {
+    num "212" "§ 212."
+    heading "Expenses for production of income"
+    chapeau "In the case of an individual, there shall be allowed as a deduction all the ordinary and necessary expenses paid or incurred during the taxable year—"
+    provision "/us/usc/t26/s212/1" paragraph {
+      num "1" "(1)"
+      content "for the production or collection of income;"
+      hash "72b2da0308cc90624b2e2d707248e809dd348d05cf1572bdb9f59f959e514a0f"
+    }
+    provision "/us/usc/t26/s212/2" paragraph {
+      num "2" "(2)"
+      content "for the management, conservation, or maintenance of property held for the production of income; or"
+      hash "d50d5377fcf810647157dfdcb04336979b97c6b48c2238c23af9a1c7735711d8"
+    }
+    provision "/us/usc/t26/s212/3" paragraph {
+      num "3" "(3)"
+      content "in connection with the determination, collection, or refund of any tax."
+      hash "6bdfa440382a40aae936d23e9bc37da9223fdff0b8972e1265a64a035448b847"
+    }
+    hash "114dbdecd478477d99ee12c036ff040b529d7f2dc87c8fb373dd94ea009d6d04"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 69" -> "/us/stat/68A/69"] ".)"
+  note "/us/usc/t26/s212/note/statutoryNotes/pl.94.12/denial-of-deduction-for-amounts-paid-or-incurred-on-judgment" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Denial of Deduction for Amounts Paid or Incurred on Judgments in Suits Brought To Recover Price Increases in Purchase of New Principal Residence"
+    p "No deductions to be allowed in computing taxable income for two-thirds of any amount paid or incurred on a judgment entered against any person in a suit brought under " ["section 208(b) of Pub. L. 94–12" -> "/us/pl/94/12/s208/b"] ", see " ["section 208(c) of Pub. L. 94–12" -> "/us/pl/94/12/s208/c"] ", set out as a note under " ["section 44 of this title" -> "/us/usc/t26/s44"] "."
+    hash "c78e3bfee51f64bb5e3cc7beac6c0213ab339496fa38342491e7388ce283f148"
+  }
+  layers {
+    operative "114dbdecd478477d99ee12c036ff040b529d7f2dc87c8fb373dd94ea009d6d04"
+    enacted "d3bd25c04eb261f19cc08723d20992db227ae501f91e2cf5f4fc752ea60540ff"
+    editorial "9edac0f937f3f0f7f4ef90c11310c98d98afb889f4051973577db1ab9aa82e61"
+  }
+}

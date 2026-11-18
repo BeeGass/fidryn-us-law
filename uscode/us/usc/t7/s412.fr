@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s412" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s412" section {
+    num "412" "§ 412."
+    heading "Transferred"
+    status transferred
+    hash "637144cc66152544df9e9a9fbc4d596d233f514902711f03df7f9b4382f853bc"
+  }
+  note "/us/usc/t7/s412/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 412 was transferred to " ["section 476 of this title" -> "/us/usc/t7/s476"] "."
+    hash "66cc9902c6660816ca683f2e36fcd2407f661600ffa224085413aa2d65c7be76"
+  }
+  layers {
+    operative "637144cc66152544df9e9a9fbc4d596d233f514902711f03df7f9b4382f853bc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "38b01640edf21455662eec63b0a76be199ecd56b8408c4dbbd23cd8fdf2ec7aa"
+  }
+}

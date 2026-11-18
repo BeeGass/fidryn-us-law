@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t5/ptI/ch3/schI" {
+  within "/us/usc/t5/ptI/ch3"
+  source "usc05.xml"
+  positive_law true
+  container "/us/usc/t5/ptI/ch3/schI" subchapter {
+    num "I" "SUBCHAPTER I—"
+    heading "GENERAL PROVISIONS"
+    member "/us/usc/t5/s301"
+    member "/us/usc/t5/s302"
+    member "/us/usc/t5/s303"
+    member "/us/usc/t5/s304"
+    member "/us/usc/t5/s305"
+    member "/us/usc/t5/s306"
+    hash "4704c2c25241dacfc57c8459b61f5164adfb559ed3ef28e7eafe19092745eb0d"
+  }
+  note "/us/usc/t5/ptI/ch3/schI/note/editorialNotes/pl.115.435/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2019—" ["Pub. L. 115–435, title I, § 101(a)(1)" -> "/us/pl/115/435/tI/s101/a/1"] ", Jan. 14, 2019, " ["132 Stat. 5529" -> "/us/stat/132/5529"] ", inserted subchapter heading."
+    hash "07175fefe686b5a8694ec943ba1bce3490af30f77d00303beaf8785120e1decb"
+  }
+  layers {
+    operative "4704c2c25241dacfc57c8459b61f5164adfb559ed3ef28e7eafe19092745eb0d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "78df0d82169445e4122db0992972f760ef305b7b55d7bbb4d2c0bcb078df1ecb"
+  }
+}

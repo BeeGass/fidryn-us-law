@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t2/s389" {
+  within "/us/usc/t2/ch12"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s389" section {
+    num "389" "§ 389."
+    heading "Officer and witness fees"
+    provision "/us/usc/t2/s389/a" subsection {
+      num "a" "(a)"
+      content "Each judge, clerk of court, or other officer who issues any subpena or takes a deposition and each person who serves any subpena or other paper herein authorized shall be entitled to receive from the party at whose instance the service shall have been performed such fees as are allowed for similar services in the district courts of the United States."
+      hash "513d59fb8b9eb9bba74eda80d2b709ed52b199cdfc02c9511cb5f2c2fbd6ceab"
+    }
+    provision "/us/usc/t2/s389/b" subsection {
+      num "b" "(b)"
+      content "Witnesses whose depositions are taken shall be entitled to receive from the party at whose instance the witness appeared the same fees and travel allowance paid to witnesses subpenaed to appear before the House of Representatives or its committees."
+      hash "5fcf43277211d54a4f948167af9bc8682fe925311b6a75810d6dc7a0a9793ac7"
+    }
+    hash "789f4dbadeba8990471337be73739200b79870f1149504bd01acebe3f649fdae"
+  }
+  credit "(" ["Pub. L. 91–138, § 10" -> "/us/pl/91/138/s10"] ", Dec. 5, 1969, " ["83 Stat. 288" -> "/us/stat/83/288"] ".)"
+  note "/us/usc/t2/s389/note/statutoryNotes/pl.91.138/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable with respect to any general or special election for Representative in, or Resident Commissioner to, the Congress of the United States occurring after Dec. 5, 1969, see " ["section 19 of Pub. L. 91–138" -> "/us/pl/91/138/s19"] ", set out as a note under " ["section 381 of this title" -> "/us/usc/t2/s381"] "."
+    hash "124e2261e61a66b2c2f3c62d0bd94f5ab4f56e326d3c4412c535f222b89fd7a5"
+  }
+  layers {
+    operative "789f4dbadeba8990471337be73739200b79870f1149504bd01acebe3f649fdae"
+    enacted "199e60a44516fcba5c4984c563a2862ef6471634d1b626236f8185aacac0d006"
+    editorial "55a9c1cca2a49436f101c31aae50482b9254e41802c33edfdd3359fdac5d23eb"
+  }
+}

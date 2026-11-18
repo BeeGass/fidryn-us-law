@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t38/s1513" {
+  within "/us/usc/t38/ptII/ch15/schII/~level.1"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1513" section {
+    num "1513" "§ 1513."
+    heading "Veterans 65 years of age and older"
+    provision "/us/usc/t38/s1513/a" subsection {
+      num "a" "(a)"
+      content "The Secretary shall pay to each veteran of a period of war who is 65 years of age or older and who meets the service requirements of " ["section 1521 of this title" -> "/us/usc/t38/s1521"] " (as prescribed in subsection (j) of that section) pension at the rates prescribed by " ["section 1521 of this title" -> "/us/usc/t38/s1521"] " and under the conditions (other than the permanent and total disability requirement) applicable to pension paid under that section."
+      hash "55e47a49924a515e9dd965ff2c1a8ea679f069d2379056a81ce08c5f98ca23a3"
+    }
+    provision "/us/usc/t38/s1513/b" subsection {
+      num "b" "(b)"
+      content "If a veteran is eligible for pension under both this section and " ["section 1521 of this title" -> "/us/usc/t38/s1521"] ", pension shall be paid to the veteran only under " ["section 1521 of this title" -> "/us/usc/t38/s1521"] "."
+      hash "53a6abaeed1fe5472083a48415378167bb4e7d3e623c4da01fd603601a1453fe"
+    }
+    hash "a0ab292decbe35db5c2639f251d251fc85f3f62cd03bcfb409c4566db2c110a6"
+  }
+  credit "(Added " ["Pub. L. 107–103, title II, § 207(a)(1)" -> "/us/pl/107/103/tII/s207/a/1"] ", Dec. 27, 2001, " ["115 Stat. 991" -> "/us/stat/115/991"] "; amended " ["Pub. L. 109–233, title V, § 503(2)" -> "/us/pl/109/233/tV/s503/2"] ", June 15, 2006, " ["120 Stat. 416" -> "/us/stat/120/416"] ".)"
+  note "/us/usc/t38/s1513/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 1513 to 1520 were renumbered sections 3113 to 3120 of this title, respectively."
+    hash "4b3f17c3231617d6249cddd3bea971037735f5f1d5afa62365abdfe9034cb85c"
+  }
+  note "/us/usc/t38/s1513/note/editorialNotes/pl.109.233/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Subsec. (a). " ["Pub. L. 109–233" -> "/us/pl/109/233"] " inserted “section” after “prescribed by”."
+    hash "249375e88fc9848b95aff8f9f730d0918d8634a0be4de859e557feac4f01a819"
+  }
+  note "/us/usc/t38/s1513/note/statutoryNotes/pl.107.103/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 107–103, title II, § 207(c)" -> "/us/pl/107/103/tII/s207/c"] ", Dec. 27, 2001, " ["115 Stat. 991" -> "/us/stat/115/991"] ", provided that:"
+    quoted "/us/pl/107/103/tII/s207/c" {
+      p "“The amendments made by this section [enacting this section and amending sections 1521 and 1522 of this title] shall take effect as of September 17, 2001.”"
+    }
+    hash "4fc7a790aa8eb155f298b8528976f459295ce36a8a5acf8ad27ac69074e82dfa"
+  }
+  layers {
+    operative "a0ab292decbe35db5c2639f251d251fc85f3f62cd03bcfb409c4566db2c110a6"
+    enacted "a8481bb6c6544096a2b472d7563e57d7b1b4dd41d87b319e064470842f42461b"
+    editorial "f1b14211eac4f975806ada0e263ed90295f5310e13367ed5c187b0c11e58e81e"
+  }
+}

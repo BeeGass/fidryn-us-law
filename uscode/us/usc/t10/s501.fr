@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t10/s501" {
+  within "/us/usc/t10/stA/ptII/ch31"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s501" section {
+    num "501" "§ 501."
+    heading "Definition"
+    content "In this chapter “enlistment” means original enlistment or reenlistment."
+    hash "a032c04003ccc9b8dd55669a89fd6a76d7dd24fc1e9cd29fde6d73b5d126df23"
+  }
+  credit "(Added " ["Pub. L. 90–235, § 2(a)(1)(B)" -> "/us/pl/90/235/s2/a/1/B"] ", Jan. 2, 1968, " ["81 Stat. 753" -> "/us/stat/81/753"] ".)"
+  note "/us/usc/t10/s501/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Another section 501 was renumbered " ["section 500a of this title" -> "/us/usc/t10/s500a"] "."
+    hash "84a4844a0473e1b7c090c267f8efe28855a1387dd3e8ed1ae2b81c8e5dbdaa5c"
+  }
+  note "/us/usc/t10/s501/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 501 was renumbered 502 of this title."
+    hash "bbc4af5ca549d3c94f74e8150a78d5071f65026731ead447b40b44ff61f75552"
+  }
+  layers {
+    operative "a032c04003ccc9b8dd55669a89fd6a76d7dd24fc1e9cd29fde6d73b5d126df23"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0b3477ff9767e222ceb81c604d9a86a4171653dfd51fe1a186870aaf8ddb3abc"
+  }
+}

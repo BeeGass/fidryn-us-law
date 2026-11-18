@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t38/ptII/ch15/schIII" {
+  within "/us/usc/t38/ptII/ch15"
+  source "usc38.xml"
+  positive_law true
+  container "/us/usc/t38/ptII/ch15/schIII" subchapter {
+    num "III" "SUBCHAPTER III—"
+    heading "PENSIONS TO SURVIVING SPOUSES AND CHILDREN"
+    member "/us/usc/t38/ptII/ch15/schIII/~level.1"
+    member "/us/usc/t38/ptII/ch15/schIII/~level.2"
+    member "/us/usc/t38/ptII/ch15/schIII/~level.3"
+    hash "975e3680ec29d3f4fa4a9fd2acb38b372050f7e56568103fe6bbd8dfe8f1fc89"
+  }
+  note "/us/usc/t38/ptII/ch15/schIII/note/editorialNotes/pl.94.169/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1975—" ["Pub. L. 94–169, title I, § 101(2)(G)" -> "/us/pl/94/169/tI/s101/2/G"] ", Dec. 23, 1975, " ["89 Stat. 1014" -> "/us/stat/89/1014"] ", substituted “SURVIVING SPOUSES” for “WIDOWS” in subchapter heading."
+    hash "43d0b6deb1d8521e26f0a3f6935da90eb39abbf69b678031a656be5fabd6714c"
+  }
+  layers {
+    operative "975e3680ec29d3f4fa4a9fd2acb38b372050f7e56568103fe6bbd8dfe8f1fc89"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bb81f0d668645b06501988c5c74da03abf6f5fb54d4491269b1484b003e306f2"
+  }
+}

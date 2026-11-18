@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t10/s1170" {
+  within "/us/usc/t10/stA/ptII/ch59"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1170" section {
+    num "1170" "§ 1170."
+    heading "Regular enlisted members: minority discharge"
+    chapeau "Upon application by the parents or guardian of a regular enlisted member of an armed force to the Secretary concerned within 90 days after the member’s enlistment, the member shall be discharged for his own convenience, with the pay and form of discharge certificate to which his service entitles him, if—"
+    provision "/us/usc/t10/s1170/1" paragraph {
+      num "1" "(1)"
+      content "there is evidence satisfactory to the Secretary concerned that the member is under eighteen years of age; and"
+      hash "4f756543fe263b1ce1515a10b84f02f2e6b71328e58df457a306cf43846f9cfb"
+    }
+    provision "/us/usc/t10/s1170/2" paragraph {
+      num "2" "(2)"
+      content "the member enlisted without the written consent of his parent or guardian."
+      hash "887ebe96389bde5da949dd6b23f17b705066a47940ff6c812731f00ed7e080db"
+    }
+    hash "084e27ef60d97c157f1e55fa7c8ac831381898676d5938d0210a39df797f8a7b"
+  }
+  credit "(Added " ["Pub. L. 90–235, § 3(a)(1)(A)" -> "/us/pl/90/235/s3/a/1/A"] ", Jan. 2, 1968, " ["81 Stat. 757" -> "/us/stat/81/757"] ".)"
+  layers {
+    operative "084e27ef60d97c157f1e55fa7c8ac831381898676d5938d0210a39df797f8a7b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a80380d85887d9c636e30e7b54db9cced56d49e9e87fd30ac0fffde5ca3edcf6"
+  }
+}

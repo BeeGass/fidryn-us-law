@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s411b" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s411b" section {
+    num "411b" "§ 411b."
+    heading "Transferred"
+    status transferred
+    hash "020d4e239e64d0d6ab33f338a820efe2fc4bc66cf57d2e00d5a12917d2569283"
+  }
+  note "/us/usc/t7/s411b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 411b was editorially reclassified as " ["section 590a of this title" -> "/us/usc/t7/s590a"] "."
+    hash "b58d3685f1a0980cd4068036967a3cb7d508f35a3f5b7bc3b633237d192fd6d5"
+  }
+  layers {
+    operative "020d4e239e64d0d6ab33f338a820efe2fc4bc66cf57d2e00d5a12917d2569283"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5d054aa8299e22370c70c7c53b0f4aa185a072613d4875bd37fa6c00bd5cf13a"
+  }
+}

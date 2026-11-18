@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t2/s1975" {
+  within "/us/usc/t2/ch29/schII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1975" section {
+    num "1975" "§ 1975."
+    heading "Overseas travel"
+    provision "/us/usc/t2/s1975/a" subsection {
+      num "a" "(a)"
+      heading "Definition"
+      content "In this section, the term “United States” means each of the several States of the United States, the District of Columbia, and the territories and possessions of the United States."
+      hash "610ca4bf94d041f6653314f7139b0e6a2ae80274b094d8cd7847361b083e1af1"
+    }
+    provision "/us/usc/t2/s1975/b" subsection {
+      num "b" "(b)"
+      heading "In general"
+      chapeau "A member of the Capitol Police may travel outside of the United States if—"
+      provision "/us/usc/t2/s1975/b/1" paragraph {
+        num "1" "(1)"
+        content "that travel is with, or in preparation for, travel of a Senator, including travel of a Senator as part of a congressional delegation;"
+        hash "1d019a43ac2144b7a51a14b76de2c21770452e5d92da191c863060126468f7db"
+      }
+      provision "/us/usc/t2/s1975/b/2" paragraph {
+        num "2" "(2)"
+        content "the member of the Capitol Police is performing security advisory and liaison functions (including advance security liaison preparations) relating to the travel of that Senator; and"
+        hash "2d5e215248cd3e7e6d14fd98c89c4ff6e6ecb8bc51367943ce66bea3cb1a480f"
+      }
+      provision "/us/usc/t2/s1975/b/3" paragraph {
+        num "3" "(3)"
+        content "the Sergeant at Arms and Doorkeeper of the Senate gives prior approval to the travel of the member of the Capitol Police."
+        hash "433b87b8ce273a6c1af46b09eb7e5e43109a560e199456ec7824ed2f18f8855d"
+      }
+      hash "b68da438eb384708392bf275e88516b99141a08fe92c8219b0674447cee4ee08"
+    }
+    provision "/us/usc/t2/s1975/c" subsection {
+      num "c" "(c)"
+      heading "Law enforcement functions"
+      content "Subsection (b) shall not be construed to authorize the performance of law enforcement functions by a member of the Capitol Police in connection with the travel authorized under that subsection."
+      hash "25920c5610e64bb4db8190ab41e4f38265fd3e6ac5279f5438d245a8d1513200"
+    }
+    provision "/us/usc/t2/s1975/d" subsection {
+      num "d" "(d)"
+      heading "Reimbursement"
+      content "The Capitol Police shall be reimbursed for the overtime pay, travel, and related expenses of any member of the Capitol Police who travels under the authority of this section. Any reimbursement under this subsection shall be paid from the account under the heading “sergeant at arms and doorkeeper of the senate” under the heading “Contingent Expenses of the Senate”."
+      hash "599798aa60741d49827bf3368fc4fb30085281ec7a6e6082c30e85891b8e529d"
+    }
+    provision "/us/usc/t2/s1975/e" subsection {
+      num "e" "(e)"
+      heading "Amounts received"
+      content "Any amounts received by the Capitol Police for reimbursements under subsection (d) shall be credited to the accounts established for the general expenses or salaries of the Capitol Police, and shall be available to carry out the purposes of such accounts during the fiscal year in which the amounts are received and the following fiscal year."
+      hash "fe5898be0da192a59a02622d40493464cb0756d782ba64dd1bfb5f1055dbb66b"
+    }
+    provision "/us/usc/t2/s1975/f" subsection {
+      num "f" "(f)"
+      heading "Effective date"
+      content "This section shall apply to fiscal year 2005 and each fiscal year thereafter."
+      hash "d9fc242f6d3b70d57076e7cc8ef159743a2858ef72b994b7ef9318129ad0a683"
+    }
+    hash "11d44d3bcac6ce1152274ec5d2b77fc1fa9fa8b5168ef9aaad48d112280be91d"
+  }
+  credit "(" ["Pub. L. 108–447, div. G, title I, § 12" -> "/us/pl/108/447/dG/tI/s12"] ", Dec. 8, 2004, " ["118 Stat. 3171" -> "/us/stat/118/3171"] ".)"
+  note "/us/usc/t2/s1975/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is from the Legislative Branch Appropriations Act, 2005, which is div. G of the Consolidated Appropriations Act, 2005."
+    hash "b07dc01ba76c4433ce6940bb6746c360414fe9a5400c84767ed9fffe1d5459fe"
+  }
+  definition "/us/usc/t2/s1975/a" {
+    term "United States"
+    kind means
+    words "In this section"
+    region "/us/usc/t2/s1975"
+    basis restated
+  }
+  layers {
+    operative "11d44d3bcac6ce1152274ec5d2b77fc1fa9fa8b5168ef9aaad48d112280be91d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "52ae318638c41caa2c30f7c52f1c1c0ab25e1de9da2c5e479b92f2531e18a2a7"
+  }
+}

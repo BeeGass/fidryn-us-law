@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t38/s1986" {
+  within "/us/usc/t38/ptII/ch19/schIV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1986" section {
+    num "1986" "§ 1986."
+    heading "Deposits in and disbursements from trust funds"
+    content "All cash balances in the United States Government Life Insurance Fund and the National Service Life Insurance Fund on January 1, 1959, together with all moneys thereafter accruing to such funds, including premiums, appropriated moneys, the proceeds of any sales of investments which may be necessary to meet current expenditures, and interest on investments, shall be available for disbursement for meeting all expenditures and making investments authorized to be made from such funds."
+    hash "03dc5e704a51abee2c0f4ab391b13d296883d827364170d7e7963d14ea10e218"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1167" -> "/us/stat/72/1167"] ", § 786; renumbered § 1986, " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] ".)"
+  note "/us/usc/t38/s1986/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 786 of this title" -> "/us/usc/t38/s786"] " as this section."
+    hash "6245f21bd33b7b7e220dd7e8dbd3a997bd7bc8a24da9c8fe5999635a45cfbdbd"
+  }
+  layers {
+    operative "03dc5e704a51abee2c0f4ab391b13d296883d827364170d7e7963d14ea10e218"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "09b4b4128b72dc3e8c532a8ecf63a5fede98482f8bd51e5aca1b0e9ba8240ff5"
+  }
+}

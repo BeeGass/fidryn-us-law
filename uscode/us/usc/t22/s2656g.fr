@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t22/s2656g" {
+  within "/us/usc/t22/ch38"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s2656g" section {
+    num "2656g" "§ 2656g."
+    heading "Report on terrorist assets in United States"
+    provision "/us/usc/t22/s2656g/a" subsection {
+      num "a" "(a)"
+      heading "Reports to Congress"
+      content "Beginning 90 days after October 28, 1991, and every 365 days thereafter, the Secretary of the Treasury, in consultation with the Attorney General and appropriate investigative agencies, shall submit to the Committee on Foreign Relations and the Committee on Finance of the Senate and the Committee on Foreign Affairs and the Committee on Ways and Means of the House of Representatives a report describing the nature and extent of assets held in the United States by terrorist countries and any organization engaged in international terrorism. Each such report shall provide a detailed list and description of specific assets."
+      hash "be9fd0b9f0fbed9525d3e29bfafa0b392c81dcbc5b084d77f283d47c9e66b1d5"
+    }
+    provision "/us/usc/t22/s2656g/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t22/s2656g/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “terrorist countries”, refers to countries designated by the Secretary of State under " ["section 2780(d) of this title" -> "/us/usc/t22/s2780/d"] "; and"
+        hash "e0f71e6255d248ae042659fd716bfe4d48de5635afa6898bdb80209cb8100bbe"
+      }
+      provision "/us/usc/t22/s2656g/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “international terrorism” has the meaning given such term in " ["section 2656f(d) of this title" -> "/us/usc/t22/s2656f/d"] "."
+        hash "6436dce8b7e1d88793cc8b8103122d67a97120e0e058622f4d4f797235ec965e"
+      }
+      hash "6d57ca31f929d7366e1e9474f8d31749a121340ca0aa81d825bfc2c5c35ef304"
+    }
+    hash "028e1414a0e6aab16033488d360b02ea6859ed571a9e59e350cd03bfa47d5db3"
+  }
+  credit "(" ["Pub. L. 102–138, title III, § 304" -> "/us/pl/102/138/tIII/s304"] ", Oct. 28, 1991, " ["105 Stat. 710" -> "/us/stat/105/710"] "; " ["Pub. L. 103–236, title I, § 133(b)(2)" -> "/us/pl/103/236/tI/s133/b/2"] ", Apr. 30, 1994, " ["108 Stat. 396" -> "/us/stat/108/396"] ".)"
+  note "/us/usc/t22/s2656g/note/editorialNotes/pl.103.236/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—Subsec. (a). " ["Pub. L. 103–236" -> "/us/pl/103/236"] " substituted “Secretary of the Treasury, in consultation with the Attorney General and appropriate investigative agencies,” for “Secretary of the Treasury” and inserted at end “Each such report shall provide a detailed list and description of specific assets.”"
+    hash "8dc4858a10693d798be84e0088a74555ce90f7112e79aaba9b1b7e6cdfeb9255"
+  }
+  definition "/us/usc/t22/s2656g/b/2" {
+    term "international terrorism"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t22/s2656g"
+    basis restated
+    borrowed_from "/us/usc/t22/s2656f/d"
+  }
+  layers {
+    operative "028e1414a0e6aab16033488d360b02ea6859ed571a9e59e350cd03bfa47d5db3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "841197a426b9f10b2e38384e3d352a2193acaeca79bdc2ca0793b583e91c51e4"
+  }
+}

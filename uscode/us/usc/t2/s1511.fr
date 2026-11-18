@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t2/s1511" {
+  within "/us/usc/t2/ch25/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1511" section {
+    num "1511" "§ 1511."
+    heading "Cost of regulations"
+    provision "/us/usc/t2/s1511/a" subsection {
+      num "a" "(a)"
+      heading "Sense of Congress"
+      content "It is the sense of the Congress that Federal agencies should review and evaluate planned regulations to ensure that the cost estimates provided by the Congressional Budget Office will be carefully considered as regulations are promulgated."
+      hash "2dc341c6a9053480fd8bab519ee56e15414bb8e5ca4cb5964eba5223a4cee1c9"
+    }
+    provision "/us/usc/t2/s1511/b" subsection {
+      num "b" "(b)"
+      heading "Statement of cost"
+      chapeau "At the request of a committee chairman or ranking minority member, the Director shall, to the extent practicable, prepare a comparison between—"
+      provision "/us/usc/t2/s1511/b/1" paragraph {
+        num "1" "(1)"
+        content "an estimate by the relevant agency, prepared under " ["section 1532 of this title" -> "/us/usc/t2/s1532"] ", of the costs of regulations implementing an Act containing a Federal mandate; and"
+        hash "961f38ed8e3160c06edd89d983ff5075bbba5e5e08084d7ad81db0c44fb85e88"
+      }
+      provision "/us/usc/t2/s1511/b/2" paragraph {
+        num "2" "(2)"
+        content "the cost estimate prepared by the Congressional Budget Office for such Act when it was enacted by the Congress."
+        hash "32a685b6a68c7db231d12d7b9511e44505783049eaef49ac21424d7b61622420"
+      }
+      hash "db921062f64fe5b7a1f8edb6cfcd8fe93b92de0069f985304d8057c313e9890f"
+    }
+    provision "/us/usc/t2/s1511/c" subsection {
+      num "c" "(c)"
+      heading "Cooperation of Office of Management and Budget"
+      content "At the request of the Director of the Congressional Budget Office, the Director of the Office of Management and Budget shall provide data and cost estimates for regulations implementing an Act containing a Federal mandate covered by part B of title IV of the Congressional Budget and Impoundment Control Act of 1974 [" ["2 U.S.C. 658" -> "/us/usc/t2/s658"] " et seq.]."
+      hash "3cfa5eae7d584a3d5784d5ff93a547f7e6b4ad8eb071c09322417c850d3db72c"
+    }
+    hash "f9012c0dfe74a6cbfba4849ae4f1988ea392a7b8575bd9979021e9e97a39c4be"
+  }
+  credit "(" ["Pub. L. 104–4, title I, § 103" -> "/us/pl/104/4/tI/s103"] ", Mar. 22, 1995, " ["109 Stat. 62" -> "/us/stat/109/62"] ".)"
+  note "/us/usc/t2/s1511/note/editorialNotes/pl.93.344/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Congressional Budget and Impoundment Control Act of 1974, referred to in subsec. (c), is " ["Pub. L. 93–344" -> "/us/pl/93/344"] ", July 12, 1974, " ["88 Stat. 297" -> "/us/stat/88/297"] ". Part B of title IV of the Act is classified generally to part B (§ 658 et seq.) of subchapter II of chapter 17A of this title. For complete classification of this Act to the Code, see Short Title note set out under " ["section 621 of this title" -> "/us/usc/t2/s621"] " and Tables."
+    hash "5a219f723453561811bd30650d1fe9ffb5622c4079b47b565ee639f01356c1ed"
+  }
+  note "/us/usc/t2/s1511/note/statutoryNotes/pl.104.4/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 104–4, title I, § 110" -> "/us/pl/104/4/tI/s110"] ", Mar. 22, 1995, " ["109 Stat. 64" -> "/us/stat/109/64"] ", provided that:"
+    quoted "/us/pl/104/4/tI/s110" {
+      p "“This title [enacting this subchapter and sections 658 to 658g of this title and amending sections 602, 632, and 653 of this title] shall take effect on January 1, 1996 or on the date 90 days after appropriations are made available as authorized under section 109 [" ["2 U.S.C. 1516" -> "/us/usc/t2/s1516"] "], whichever is earlier and shall apply to legislation considered on and after such date.”"
+    }
+    hash "fec4ecb4f747770b49a12eef93865ec0ad357f0f326655948fb33de6b1b78462"
+  }
+  layers {
+    operative "f9012c0dfe74a6cbfba4849ae4f1988ea392a7b8575bd9979021e9e97a39c4be"
+    enacted "7c4b10540d5ee4a8a0bb640ec40d2eb5508b8d00845cb85845a75403bc1cc17a"
+    editorial "137fc8eb157b57b1ec5f6b621a81d3fb170e196c0a3a6a9952ad04146d6c6b54"
+  }
+}

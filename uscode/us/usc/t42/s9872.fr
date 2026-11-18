@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t42/s9872" {
+  within "/us/usc/t42/ch105/schIV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s9872" section {
+    num "9872" "§ 9872."
+    heading "Allotments"
+    provision "/us/usc/t42/s9872/a" subsection {
+      num "a" "(a)"
+      content "From the amounts appropriated under " ["section 9871 of this title" -> "/us/usc/t42/s9871"] " for each fiscal year, the Secretary shall allot to each State an amount which bears the same ratio to the total amount appropriated under such section for such fiscal year as the population of the State bears to the population of all States, except that no State may receive less than $50,000 in each fiscal year."
+      hash "8b203b407815a7bac42d37459934434dd283cfac942e948611f0f3eb68707f7f"
+    }
+    provision "/us/usc/t42/s9872/b" subsection {
+      num "b" "(b)"
+      content "For the purpose of the exception contained in subsection (a), the term “State” does not include Guam, American Samoa, the Virgin Islands, the Trust Territory of the Pacific Islands, and the Commonwealth of the Northern Mariana Islands."
+      hash "c13ceac989a2ecec9e5c7b3c5491fa7a119718734fcf7b4a206af3d6c71cf527"
+    }
+    hash "c28343da831f9886eaeaa7bc95aa81b8610ea9a20bd45024c0d5fa6f812dae70"
+  }
+  credit "(" ["Pub. L. 97–35, title VI, § 670B" -> "/us/pl/97/35/tVI/s670B"] ", as added " ["Pub. L. 98–558, title I, § 109" -> "/us/pl/98/558/tI/s109"] ", Oct. 30, 1984, " ["98 Stat. 2880" -> "/us/stat/98/2880"] ".)"
+  note "/us/usc/t42/s9872/note/execDoc/nolaw/termination-of-trust-territory-of-the-pacific-islands" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Termination of Trust Territory of the Pacific Islands"
+    p "For termination of Trust Territory of the Pacific Islands, see note set out preceding " ["section 1681 of Title 48" -> "/us/usc/t48/s1681"] ", Territories and Insular Possessions."
+    hash "13c26c34cc723970871fea0d8283f19aab4574150b901e328016103b83c6ed6b"
+  }
+  definition "/us/usc/t42/s9872/b" {
+    term "State"
+    kind does_not_include
+    words "For the purpose of the exception contained in subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "c28343da831f9886eaeaa7bc95aa81b8610ea9a20bd45024c0d5fa6f812dae70"
+    enacted "8c9662a6416e37ceba44c8b284fc54ad0427eeadf0e4374f98b50888f71f1970"
+    editorial "81f726f63465f217fbdd3d5767f54d58e31bbff67d86ef5109c357c24ac359a1"
+  }
+}

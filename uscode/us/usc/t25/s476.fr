@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s476" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s476" section {
+    num "476" "§ 476."
+    heading "Transferred"
+    status transferred
+    hash "aba0c077dfd71f9a7b953df8a49253e1e3390088a39ca7d4af7d978c6032cb82"
+  }
+  note "/us/usc/t25/s476/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 476 was editorially reclassified as " ["section 5123 of this title" -> "/us/usc/t25/s5123"] "."
+    hash "ce8e23d635d8e47d90cbd8015cb80ffa7fe834cb28e243a45f2e7b6cc4f5dde7"
+  }
+  layers {
+    operative "aba0c077dfd71f9a7b953df8a49253e1e3390088a39ca7d4af7d978c6032cb82"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "98a4706fd38e1383633851d912c18ed79f8cf92b467dba34aaefa87bc225afb8"
+  }
+}

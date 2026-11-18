@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t38/s7114" {
+  within "/us/usc/t38/ptV/ch71"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7114" section {
+    num "7114" "§ 7114."
+    heading "Internship program"
+    content "The Secretary shall establish a competitive internship program of the Board for individuals enrolled in the first or second year of law schools accredited by the American Bar Association."
+    hash "a421ec1fc1fd721a7bc7e64adce34ecec2a06692daa0f9f1e2e87d9e0708140a"
+  }
+  credit "(Added " ["Pub. L. 118–196, § 5(a)" -> "/us/pl/118/196/s5/a"] ", Dec. 23, 2024, " ["138 Stat. 2673" -> "/us/stat/138/2673"] ".)"
+  note "/us/usc/t38/s7114/note/statutoryNotes/pl.118.196/deadline-for-establishing-internship-program" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Deadline for Establishing Internship Program"
+    p ["Pub. L. 118–196, § 5(c)" -> "/us/pl/118/196/s5/c"] ", Dec. 23, 2024, " ["138 Stat. 2673" -> "/us/stat/138/2673"] ", provided that:"
+    quoted "/us/pl/118/196/s5/c" {
+      p "“The Secretary of Veterans Affairs shall establish the internship program required by section 7114 of such title [meaning title 38, United States Code], as added by subsection (a), not later than one year after the date of the enactment of this Act [Dec. 23, 2024].”"
+    }
+    hash "36aa5018765260f3e1051c9cf34bb450f8594266d1174950ac6b30a6c84d2148"
+  }
+  layers {
+    operative "a421ec1fc1fd721a7bc7e64adce34ecec2a06692daa0f9f1e2e87d9e0708140a"
+    enacted "f5d950329bde5720b50c27b20b59789a5b0a241601578a0da016039d1d1e09ea"
+    editorial "25a411f065964692121258a8335cd314139e11c6b2f37016207e1eef3140926a"
+  }
+}

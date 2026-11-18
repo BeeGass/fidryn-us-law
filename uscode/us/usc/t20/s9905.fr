@@ -1,0 +1,104 @@
+edition 2
+module "/us/usc/t20/s9905" {
+  within "/us/usc/t20/ch79"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s9905" section {
+    num "9905" "§ 9905."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t20/s9905/1" paragraph {
+      num "1" "(1)"
+      heading "Field-based course"
+      content "The term “field-based course” means a course of instruction offered by an institution of higher education that includes a requirement that students teach a minimum of 3 lessons or sequences of lessons to elementary or secondary students."
+      hash "4380ff4f94b69df4dd8f8218cd4d7c4304befad1eda07a868ffc8a5af156b280"
+    }
+    provision "/us/usc/t20/s9905/2" paragraph {
+      num "2" "(2)"
+      heading "Institution of higher education"
+      content "The term “institution of higher education” has the meaning given that term by " ["section 1001 of this title" -> "/us/usc/t20/s1001"] "."
+      hash "33595ea7e0217e0e24e4953161bb425a94aa5172e564bed28f20a422a673bb99"
+    }
+    provision "/us/usc/t20/s9905/3" paragraph {
+      num "3" "(3)"
+      heading "Master teacher"
+      chapeau "The term “master teacher” means an individual—"
+      provision "/us/usc/t20/s9905/3/A" subparagraph {
+        num "A" "(A)"
+        content "who has been awarded a master’s or doctoral degree by an institution of higher education;"
+        hash "0ffb6aed8959c9b6e9f1b0071d61651321e502c004124052e525487ec3364a55"
+      }
+      provision "/us/usc/t20/s9905/3/B" subparagraph {
+        num "B" "(B)"
+        content "whose graduate coursework included courses in mathematics, science, computer science, or engineering;"
+        hash "d24a985fc30b63ab9b70390ca0a56f2e9709d7f8acd8a69e0ba0bb433a4fcd51"
+      }
+      provision "/us/usc/t20/s9905/3/C" subparagraph {
+        num "C" "(C)"
+        content "who has at least 3 years teaching experience in K–12 settings; and"
+        hash "78f7498b1b2520ff6b3247e92137516a6da0b7fbdea5f5361cc113d8ed87eefb"
+      }
+      provision "/us/usc/t20/s9905/3/D" subparagraph {
+        num "D" "(D)"
+        content "whose teaching has been recognized for exceptional accomplishments in educating students, or is demonstrated to have resulted in improved student achievement."
+        hash "6981d06769e4ee54beabb50bb3bb13fcb03afb6fcc215be937f968bb22f6c68e"
+      }
+      hash "eb95017e2ca8a43b9772a95cae1e3e09a1cd1ca6013d7a2726783352d80c55c6"
+    }
+    provision "/us/usc/t20/s9905/4" paragraph {
+      num "4" "(4)"
+      heading "Mentor teacher"
+      content "The term “mentor teacher” means an elementary or secondary school classroom teacher who assists with the training of students participating in a field-based course."
+      hash "5734e56c39287592a9f2e4ce0cd8f28ed2d19786ad1ff149891ccdc07e5b6b6b"
+    }
+    provision "/us/usc/t20/s9905/5" paragraph {
+      num "5" "(5)"
+      heading "Director"
+      content "The term “Director” means the Director of the National Science Foundation."
+      hash "25f03fc7de7bc82bcfc7b484ad42d1826a8c71d3578ad58592c9721475aff3c2"
+    }
+    hash "6e9647030da6d9d538c88dd915fde61bd3f6484fa1897e85b792557a4d4baf21"
+  }
+  credit "(" ["Pub. L. 111–358, title V, § 555" -> "/us/pl/111/358/tV/s555"] ", Jan. 4, 2011, " ["124 Stat. 4025" -> "/us/stat/124/4025"] ".)"
+  definition "/us/usc/t20/s9905/1" {
+    term "field-based course"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t20/ch79"
+    basis restated
+  }
+  definition "/us/usc/t20/s9905/2" {
+    term "institution of higher education"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t20/ch79"
+    basis restated
+    borrowed_from "/us/usc/t20/s1001"
+  }
+  definition "/us/usc/t20/s9905/3" {
+    term "master teacher"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t20/ch79"
+    basis restated
+  }
+  definition "/us/usc/t20/s9905/4" {
+    term "mentor teacher"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t20/ch79"
+    basis restated
+  }
+  definition "/us/usc/t20/s9905/5" {
+    term "Director"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t20/ch79"
+    basis restated
+  }
+  layers {
+    operative "6e9647030da6d9d538c88dd915fde61bd3f6484fa1897e85b792557a4d4baf21"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4976c1ff42cb52e994cc1b83cd0936131890bb49607b6dd9045f392b731259f8"
+  }
+}

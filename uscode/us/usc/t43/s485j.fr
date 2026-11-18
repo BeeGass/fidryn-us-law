@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t43/s485j" {
+  within "/us/usc/t43/ch12/schX"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s485j" section {
+    num "485j" "§ 485j."
+    heading "Effect on existing laws"
+    content "The provisions of previous Acts of Congress not inconsistent with the provisions of this subchapter shall remain in full force and effect."
+    hash "bcdf79ba9e9f47df1fad3b12b2033afebbafcacbecf5dbf9bd13f23e6bc564e7"
+  }
+  credit "(" ["Aug. 4, 1939, ch. 418, § 16" -> "/us/act/1939-08-04/ch418/s16"] ", " ["53 Stat. 1198" -> "/us/stat/53/1198"] ".)"
+  note "/us/usc/t43/s485j/note/statutoryNotes/act.1939-08-04.ch418/construction-with-other-laws" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Construction With Other Laws"
+    p ["Act Aug. 4, 1939, ch. 418, § 18" -> "/us/act/1939-08-04/ch418/s18"] ", " ["53 Stat. 1198" -> "/us/stat/53/1198"] ", provided that:"
+    quoted "/us/act/1939-08-04/ch418/s18" {
+      p "“Nothing in this Act [see " ["section 485k of this title" -> "/us/usc/t43/s485k"] "] shall be construed to amend the Boulder Canyon Project Act (" ["45 Stat. 1057" -> "/us/stat/45/1057"] "), as amended [section 617 et seq. of this title].”"
+    }
+    hash "b7416af3885b5ef8fd535b6a8056fbad4a5243bf9e9efbdb40887eca6b79f061"
+  }
+  layers {
+    operative "bcdf79ba9e9f47df1fad3b12b2033afebbafcacbecf5dbf9bd13f23e6bc564e7"
+    enacted "7c0ae96b079ddd8a658b6a24b94844d002c711950434976a9559f3c949839082"
+    editorial "a72ff034d4b596f06d8727ef56d45dbb447e258f3892651f3fc9aa560f5c2634"
+  }
+}

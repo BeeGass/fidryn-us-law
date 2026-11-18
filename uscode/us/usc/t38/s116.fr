@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t38/s116" {
+  within "/us/usc/t38/ptI/ch1"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s116" section {
+    num "116" "§ 116."
+    heading "Reports to Congress: cost information"
+    chapeau "Whenever the Secretary submits to Congress, or any committee of Congress, a report that is required by law or by a joint explanatory statement of a committee of conference of the Congress, the Secretary shall include with the report—"
+    provision "/us/usc/t38/s116/1" paragraph {
+      num "1" "(1)"
+      content "a statement of the cost of preparing the report; and"
+      hash "73a4bf2747e5610127b05f490464352bd31715738a32222033d9407c5b47464c"
+    }
+    provision "/us/usc/t38/s116/2" paragraph {
+      num "2" "(2)"
+      content "a brief explanation of the methodology used in preparing that cost statement."
+      hash "f4a16be44d0754d04b04f1003cc5a061a747e0f57ceae87412e5ca405e8af5cb"
+    }
+    hash "1be9a6b57e879779fe6bf246478708e9cbd85022fe337f4241a1a4a64b7e855a"
+  }
+  credit "(Added " ["Pub. L. 106–419, title IV, § 403(d)(1)(A)" -> "/us/pl/106/419/tIV/s403/d/1/A"] ", Nov. 1, 2000, " ["114 Stat. 1864" -> "/us/stat/114/1864"] ".)"
+  note "/us/usc/t38/s116/note/statutoryNotes/pl.106.419/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 106–419, title IV, § 403(d)(2)" -> "/us/pl/106/419/tIV/s403/d/2"] ", Nov. 1, 2000, " ["114 Stat. 1864" -> "/us/stat/114/1864"] ", provided that:"
+    quoted "/us/pl/106/419/tIV/s403/d/2" {
+      p "“" ["Section 116 of title 38" -> "/us/usc/t38/s116"] ", United States Code, as added by paragraph (1) of this subsection, shall apply with respect to any report submitted by the Secretary of Veterans Affairs after the end of the 90-day period beginning on the date of the enactment of this Act [Nov. 1, 2000].”"
+    }
+    hash "504e8fa4e3ac016b4035ba670922d20a1d3f29072abfbb6cf890723cfd52aa68"
+  }
+  layers {
+    operative "1be9a6b57e879779fe6bf246478708e9cbd85022fe337f4241a1a4a64b7e855a"
+    enacted "e8faa633b8afe6562538eb657358d2fa2e41c5224de7ecd10796af16e5c2efe0"
+    editorial "ac593187e7a7879cd0ed5ee8e317940e4b053298ebbc68481a0931d2798b4d3b"
+  }
+}

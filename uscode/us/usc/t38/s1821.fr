@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t38/s1821" {
+  within "/us/usc/t38/ptII/ch18/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1821" section {
+    num "1821" "§ 1821."
+    heading "Benefits for children of certain Korea service veterans born with spina bifida"
+    provision "/us/usc/t38/s1821/a" subsection {
+      num "a" "(a)"
+      heading "Benefits Authorized.—"
+      content "The Secretary may provide to any child of a veteran of covered service in Korea who is suffering from spina bifida the health care, vocational training and rehabilitation, and monetary allowance required to be paid to a child of a Vietnam veteran who is suffering from spina bifida under subchapter I of this chapter as if such child of a veteran of covered service in Korea were a child of a Vietnam veteran who is suffering from spina bifida under such subchapter."
+      hash "4ddcca9a628f8417538872eef5cde754d7b5c6cc1ada7b96fc04157f99f52692"
+    }
+    provision "/us/usc/t38/s1821/b" subsection {
+      num "b" "(b)"
+      heading "Spina Bifida Conditions Covered.—"
+      content "This section applies with respect to all forms and manifestations of spina bifida, except spina bifida occulta."
+      hash "b6dcb967c36d2d9ae14ba3d40ea4c161a4147fb590e8a9252fbca9358e71d5d5"
+    }
+    provision "/us/usc/t38/s1821/c" subsection {
+      num "c" "(c)"
+      heading "Veteran of Covered Service in Korea.—"
+      chapeau "For purposes of this section, a veteran of covered service in Korea is any individual, without regard to the characterization of that individual’s service, who—"
+      provision "/us/usc/t38/s1821/c/1" paragraph {
+        num "1" "(1)"
+        content "served in the active military, naval, or air service in or near the Korean demilitarized zone (DMZ), as determined by the Secretary in consultation with the Secretary of Defense, during the period beginning on September 1, 1967, and ending on August 31, 1971; and"
+        hash "4e976fe7b96e6ba8fc54bb85c17092a30ae5dae03eab3ef63b90ae65bd104287"
+      }
+      provision "/us/usc/t38/s1821/c/2" paragraph {
+        num "2" "(2)"
+        content "is determined by the Secretary, in consultation with the Secretary of Defense, to have been exposed to a herbicide agent during such service in or near the Korean demilitarized zone."
+        hash "9439e35f3a551f1aaf95559ba580c190006647f2e3c9adc4d03bb50141b09a3c"
+      }
+      hash "57125179edbe19181b05b61cb949c32138de507cbe673af64afdb1391a44f56a"
+    }
+    provision "/us/usc/t38/s1821/d" subsection {
+      num "d" "(d)"
+      heading "Herbicide Agent.—"
+      content "For purposes of this section, the term “herbicide agent” means a chemical in a herbicide used in support of United States and allied military operations in or near the Korean demilitarized zone, as determined by the Secretary in consultation with the Secretary of Defense, during the period beginning on September 1, 1967, and ending on August 31, 1971."
+      hash "009435e3d0fb01c080bee3e6bbc9ff39fafb00741642b7171da9c13b0ec150ae"
+    }
+    hash "2ee7671d73f757555fafecaf2f5d5cdc3ae8edfd3ab67ce63db6abb61d2aff2d"
+  }
+  credit "(Added " ["Pub. L. 108–183, title I, § 102(a)(2)" -> "/us/pl/108/183/tI/s102/a/2"] ", Dec. 16, 2003, " ["117 Stat. 2653" -> "/us/stat/117/2653"] ".)"
+  note "/us/usc/t38/s1821/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1821 was renumbered " ["section 1831 of this title" -> "/us/usc/t38/s1831"] "."
+    p "Another prior section 1821 was renumbered " ["section 3721 of this title" -> "/us/usc/t38/s3721"] "."
+    hash "1b2b857bbf05b04f1d94004ccb2d710eccaccec13b0f672fca8081fbb8535ea1"
+  }
+  definition "/us/usc/t38/s1821/d" {
+    term "herbicide agent"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t38/s1821"
+    basis enacted
+  }
+  layers {
+    operative "2ee7671d73f757555fafecaf2f5d5cdc3ae8edfd3ab67ce63db6abb61d2aff2d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "65d55e36c02d7ecf228e7a3036d08032e7a3c07b6471239d0f57fcde243258df"
+  }
+}

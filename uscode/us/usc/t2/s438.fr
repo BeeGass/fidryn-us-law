@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s438" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s438" section {
+    num "438" "§ 438."
+    heading "Transferred"
+    status transferred
+    hash "3d13ffd7751be7d3f9698d9df2fbbe92905898913d6712bbbd45f39ad5a6a0ac"
+  }
+  note "/us/usc/t2/s438/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 438 was editorially reclassified as " ["section 30111 of Title 52" -> "/us/usc/t52/s30111"] ", Voting and Elections."
+    hash "c36d74e163fa455a486e9f3d198eb328fbd0b854e7e226a96738ffa684ddd17c"
+  }
+  note "/us/usc/t2/s438/note/statutoryNotes/pl.93.443/annual-reports-for-calendar-years-beginning-after-dec-31-197" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Annual Reports for Calendar Years Beginning After Dec. 31, 1972"
+    p ["Pub. L. 93–443, title II, § 209(a)(2)" -> "/us/pl/93/443/tII/s209/a/2"] ", Oct. 15, 1974, " ["88 Stat. 1287" -> "/us/stat/88/1287"] ", provided that notwithstanding a provision of the Federal Election Campaign Act of 1971 requiring an annual report, no such annual report was required with respect to any calendar year beginning after December 31, 1972."
+    hash "fb65255de3501ecf02a31f9ba2b9d46402656f84bf1a1ae98c75a708c8625b69"
+  }
+  layers {
+    operative "3d13ffd7751be7d3f9698d9df2fbbe92905898913d6712bbbd45f39ad5a6a0ac"
+    enacted "4d0f46c521f3845f15dcaf3b04c861c1dc838a61da60d5b9f20c54dec138aab4"
+    editorial "69d64c83ef331e32970e5e60331aeb9a953a20ae27adceef9aa54efb5c6e3b96"
+  }
+}

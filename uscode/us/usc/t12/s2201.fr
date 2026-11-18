@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t12/s2201" {
+  within "/us/usc/t12/ch23/schIV/ptC"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s2201" section {
+    num "2201" "§ 2201."
+    heading "Notice of action on application"
+    provision "/us/usc/t12/s2201/a" subsection {
+      num "a" "(a)"
+      heading "Loan applications"
+      chapeau "Each qualified lender to which a person has applied for a loan shall provide the person with prompt written notice of—"
+      provision "/us/usc/t12/s2201/a/1" paragraph {
+        num "1" "(1)"
+        content "the action on the application;"
+        hash "f9b2aaa390f042cee0c3cb3adb1e065b2499fac2eaad97d6d61a0e84ce5dfecd"
+      }
+      provision "/us/usc/t12/s2201/a/2" paragraph {
+        num "2" "(2)"
+        content "if the loan applied for is reduced or denied, the reasons for such action; and"
+        hash "869493fecf3a64f58075fc53c43c18deefda6f4d0e649b58f6395053c511fcad"
+      }
+      provision "/us/usc/t12/s2201/a/3" paragraph {
+        num "3" "(3)"
+        content "the applicant’s right to review under " ["section 2202 of this title" -> "/us/usc/t12/s2202"] "."
+        hash "33dfa3fbdfb603381857fc4b457af38f89e8774412e3afeddb9b103f94cfdd06"
+      }
+      hash "a8976411a1094c1d50b6da73e074af65be772753264075691d017dd0207f4e67"
+    }
+    provision "/us/usc/t12/s2201/b" subsection {
+      num "b" "(b)"
+      heading "Distressed loans"
+      chapeau "Each qualified lender that has a distressed loan outstanding that is subject to restructuring requirements under this chapter shall provide, in accordance with regulations prescribed by the Farm Credit Administration, the borrower with prompt written notice of—"
+      provision "/us/usc/t12/s2201/b/1" paragraph {
+        num "1" "(1)"
+        content "any action taken with respect to restructuring the loan under " ["section 2202a of this title" -> "/us/usc/t12/s2202a"] ";"
+        hash "bf9a781fcb8b17e76c3b50f969913d07bef86e12ec0246185823859f4de2e236"
+      }
+      provision "/us/usc/t12/s2201/b/2" paragraph {
+        num "2" "(2)"
+        content "if restructuring is denied, the reasons for such action; and"
+        hash "d435cf3ef44dff4e7d65c986ac73877f73895174d11d00c3f6df83e0471d386c"
+      }
+      provision "/us/usc/t12/s2201/b/3" paragraph {
+        num "3" "(3)"
+        content "the borrower’s right to review under " ["section 2202 of this title" -> "/us/usc/t12/s2202"] "."
+        hash "b6be8b246f57202476b61fc99b84a9ac41828b3f019d1f0a95a2b371ce4798d8"
+      }
+      hash "a102e0de04613eb3b64d4b59ff254fdfa1fafc1666f8ec5bd360e7f6f6b48d9e"
+    }
+    hash "cf5fde814307337ef156b98c04c2ca5747dad8ccfb90b9af714d7a5de1d8e656"
+  }
+  credit "(" ["Pub. L. 92–181, title IV, § 4" -> "/us/pl/92/181/tIV/s4"] ".13B, formerly § 4.13, Dec. 10, 1971, " ["85 Stat. 613" -> "/us/stat/85/613"] ", renumbered § 4.13B and amended " ["Pub. L. 99–205, title III" -> "/us/pl/99/205/tIII"] ", §§ 301(a), 302, Dec. 23, 1985, " ["99 Stat. 1707" -> "/us/stat/99/1707"] ", 1708; " ["Pub. L. 100–233, title I, § 105" -> "/us/pl/100/233/tI/s105"] ", Jan. 6, 1988, " ["101 Stat. 1579" -> "/us/stat/101/1579"] ".)"
+  note "/us/usc/t12/s2201/note/editorialNotes/pl.100.233/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—" ["Pub. L. 100–233" -> "/us/pl/100/233"] " amended section generally. Prior to amendment, section read as follows: “Every applicant for a loan from an institution of the System shall be entitled to prompt written notice of action on his application, and, if the loan applied for is reduced or denied, the reason for such action, and of the applicant’s right to review under " ["section 2202 of this title" -> "/us/usc/t12/s2202"] ".”"
+    p "1985—" ["Pub. L. 99–205, § 302" -> "/us/pl/99/205/s302"] ", provided for a “written” notice and for the applicant’s right to review under " ["section 2202 of this title" -> "/us/usc/t12/s2202"] "."
+    hash "80b946526ae99b39b252d7ff16a133d0a19d5963964fd672811b74ed009be5ec"
+  }
+  note "/us/usc/t12/s2201/note/statutoryNotes/pl.99.205/effective-date-of-1985-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1985 Amendment"
+    p "Amendment by " ["Pub. L. 99–205" -> "/us/pl/99/205"] " effective thirty days after Dec. 23, 1985, see " ["section 401 of Pub. L. 99–205" -> "/us/pl/99/205/s401"] ", set out as a note under " ["section 2001 of this title" -> "/us/usc/t12/s2001"] "."
+    hash "3f28d5c4c4d99b32916a7fbefccee894da7704c980202fb9a3ad8c9daf4dc2d1"
+  }
+  layers {
+    operative "cf5fde814307337ef156b98c04c2ca5747dad8ccfb90b9af714d7a5de1d8e656"
+    enacted "cf0faf60717b99ff192e6e18d69897e5c1076387480c9a3407b9aaab7b512acc"
+    editorial "f51be35dec11b350119f19cbfc1fc779ba3415e6730c9ee2b3552afb50419c3d"
+  }
+}

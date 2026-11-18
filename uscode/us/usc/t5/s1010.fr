@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t5/s1010" {
+  within "/us/usc/t5/ptI/ch10"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s1010" section {
+    num "1010" "§ 1010."
+    heading "Availability of transcripts"
+    provision "/us/usc/t5/s1010/a" subsection {
+      num "a" "(a)"
+      heading "Definition of Agency Proceeding.—"
+      content "In this section, the term “agency proceeding” has the meaning given the term in " ["section 551 of this title" -> "/us/usc/t5/s551"] "."
+      hash "92449cf1a39e7bd4bd42e12e0872fbd61d6e222ab579d53b3e539e629ba93c5a"
+    }
+    provision "/us/usc/t5/s1010/b" subsection {
+      num "b" "(b)"
+      heading "Availability.—"
+      content "Agencies and advisory committees shall make available to any person, at actual cost of duplication, copies of transcripts of any agency proceeding or advisory committee meeting."
+      hash "75254016c299d35396bb0a03dc17e962b12a114af9bff390e23b23e1bff19027"
+    }
+    hash "2054962fcd8efa308247bfd54d6c7c7a0f81c68212ccfd376b77efec93c16d27"
+  }
+  credit "(" ["Pub. L. 117–286, § 3(a)" -> "/us/pl/117/286/s3/a"] ", Dec. 27, 2022, " ["136 Stat. 4203" -> "/us/stat/136/4203"] ".)"
+  note "/us/usc/t5/s1010/note/ungrouped/nolaw/h.c588cedf5a338ff3" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "1010"
+        td "5 U.S.C. App. (FACA § 11)"
+        td "Pub. L. 92–463, § 11, Oct. 6, 1972, 86 Stat. 775."
+      }
+    }
+    p "In subsection (b), the words “Except where prohibited by contractual agreements entered into prior to the effective date of this Act [i.e., 90 days after October 6, 1972]” are omitted as obsolete."
+    hash "c588cedf5a338ff367bbfaf176ea0299dab293a385cbb024898543bf2f69a7af"
+  }
+  definition "/us/usc/t5/s1010/a" {
+    term "agency proceeding"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t5/s1010"
+    basis enacted
+    borrowed_from "/us/usc/t5/s551"
+  }
+  layers {
+    operative "2054962fcd8efa308247bfd54d6c7c7a0f81c68212ccfd376b77efec93c16d27"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "01a55b7f509063587cc0b26ec02a0d671e2dc5912a614df1376a9915e000beeb"
+  }
+}

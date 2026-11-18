@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t40/s17101" {
+  within "/us/usc/t40/stVI/ch171"
+  source "usc40.xml"
+  positive_law true
+  provision "/us/usc/t40/s17101" section {
+    num "17101" "§ 17101."
+    heading "Definitions"
+    chapeau "In this chapter, the following definitions apply:"
+    provision "/us/usc/t40/s17101/1" paragraph {
+      num "1" "(1)"
+      heading "Federal government.—"
+      content "The term “Federal Government” includes the government of the District of Columbia."
+      hash "88b6db74442b636f6bb44693e9104f9049e84194dc85a1b844fb28d241deccce"
+    }
+    provision "/us/usc/t40/s17101/2" paragraph {
+      num "2" "(2)"
+      heading "Motor vehicle.—"
+      content "The term “motor vehicle” means a vehicle, self-propelled or drawn by mechanical power, designed for use on the highways principally for the transportation of passengers, except a vehicle designed or used for military field training, combat, or tactical purposes."
+      hash "a060c6c9e1bbf96fa6d6bf55ba9f1f48769de7d78687ca146db882195098ff22"
+    }
+    hash "1b2153140b32785013f7accc6e8ff0be2034f34012c7cb4b83a2c0e546ec20ab"
+  }
+  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1279" -> "/us/stat/116/1279"] ".)"
+  note "/us/usc/t40/s17101/note/ungrouped/nolaw/h.404b0cf2f485fc38" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "17101"
+        td "40:703."
+        td "Pub. L. 88–515, § 3, Aug. 30, 1964, 78 Stat. 696."
+      }
+    }
+    p "In clause (1), the words “the legislative, executive, and judicial branches of the Government of the United States” are omitted as unnecessary."
+    hash "404b0cf2f485fc38ff5306fc356d38dd4a76ac5234325baf9a8af347856eacee"
+  }
+  definition "/us/usc/t40/s17101/1" {
+    term "Federal Government"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t40/stVI/ch171"
+    basis enacted
+  }
+  definition "/us/usc/t40/s17101/2" {
+    term "motor vehicle"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t40/stVI/ch171"
+    basis enacted
+  }
+  layers {
+    operative "1b2153140b32785013f7accc6e8ff0be2034f34012c7cb4b83a2c0e546ec20ab"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e9920b04e3b5dd8661ec22df7519a04337a024cd2680c99e075715689c27328c"
+  }
+}

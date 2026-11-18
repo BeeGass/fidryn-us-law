@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s425" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s425" section {
+    num "425" "§ 425."
+    heading "Transferred"
+    status transferred
+    hash "e7bb7f45802636fe4a2dc35b72fae387a9d6bfe10fff4fead6cbae9b4f2e5934"
+  }
+  note "/us/usc/t7/s425/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 425 was editorially reclassified as " ["section 2122 of this title" -> "/us/usc/t7/s2122"] "."
+    hash "7a7ade6c5f40b3c9f9ef269298472ec7737dc454f9a7910a4805e91d0b5cd3d6"
+  }
+  layers {
+    operative "e7bb7f45802636fe4a2dc35b72fae387a9d6bfe10fff4fead6cbae9b4f2e5934"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a33b632a18cbcd554f1747daa31b93d5c5a2682a16a70650616806875dd53f56"
+  }
+}

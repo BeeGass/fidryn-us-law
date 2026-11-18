@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s5772" {
+  within "/us/usc/t42/ch72/schIV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5772" section {
+    num "5772" "§ 5772."
+    heading "Transferred"
+    status transferred
+    hash "cacce8a8480d10148f526f08ff3a75232439d28244ea68824737afdec9f571a3"
+  }
+  note "/us/usc/t42/s5772/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5772 was editorially reclassified as " ["section 11292 of Title 34" -> "/us/usc/t34/s11292"] ", Crime Control and Law Enforcement."
+    hash "1577d09a056c998e0a34f0661cd66ca3e096f06d0c79b937a378e7945d81bfad"
+  }
+  layers {
+    operative "cacce8a8480d10148f526f08ff3a75232439d28244ea68824737afdec9f571a3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "596b0e1dbfd807870f68dfad1c4f92dd6b692371395957c48aa36a64086791d2"
+  }
+}

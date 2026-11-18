@@ -1,0 +1,85 @@
+edition 2
+module "/us/usc/t38/s1705A" {
+  within "/us/usc/t38/ptII/ch17/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1705A" section {
+    num "1705A" "§ 1705A."
+    heading "Management of health care: information regarding health-plan contracts"
+    provision "/us/usc/t38/s1705A/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      provision "/us/usc/t38/s1705A/a/1" paragraph {
+        num "1" "(1)"
+        content "Any individual who seeks hospital care or medical services under this chapter shall provide to the Secretary such current information as the Secretary may require to identify any health-plan contract under which such individual is covered."
+        hash "bdf0972be7ff2a8194d9c05efb0e3271c689670ac922b67be86636caad8e61e2"
+      }
+      provision "/us/usc/t38/s1705A/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "The information required to be provided to the Secretary under paragraph (1) with respect to a health-plan contract shall include, as applicable, the following:"
+        provision "/us/usc/t38/s1705A/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "The name of the entity providing coverage under the health-plan contract."
+          hash "dc9134e95cddbc26aa3b8cd37ad056b7c6ef9026bc16b143f5d579895a2cc74e"
+        }
+        provision "/us/usc/t38/s1705A/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "If coverage under the health-plan contract is in the name of an individual other than the individual required to provide information under this section, the name of the policy holder of the health-plan contract."
+          hash "e1d10af1ccdf14d11852526067403791087167e7228a1c546440da5339533d53"
+        }
+        provision "/us/usc/t38/s1705A/a/2/C" subparagraph {
+          num "C" "(C)"
+          content "The identification number for the health-plan contract."
+          hash "f592744efa82ec1822ea6be534acc5f4771cd32eb1636843cd9b47fcf3c40849"
+        }
+        provision "/us/usc/t38/s1705A/a/2/D" subparagraph {
+          num "D" "(D)"
+          content "The group code for the health-plan contract."
+          hash "588da2a2318c4d7640be8e93cca0577996599111707b373efb13d542b734b301"
+        }
+        hash "79e0af0b849f63adf20dc6a4c5a5b4c3962079eb5ccc9f4333f5edd8893fb650"
+      }
+      hash "faad9c63ac989e59bcb6295236d599dae139c35fdb8c076fcf7e231fc1ee1d0d"
+    }
+    provision "/us/usc/t38/s1705A/b" subsection {
+      num "b" "(b)"
+      heading "Action To Collect Information.—"
+      content "The Secretary may take such action as the Secretary considers appropriate to collect the information required under subsection (a)."
+      hash "2e967b2dd60ea6eacc0e260df03ad4785b96b2e0a6554eb4f7fb4a663c11859c"
+    }
+    provision "/us/usc/t38/s1705A/c" subsection {
+      num "c" "(c)"
+      heading "Effect on Services From Department.—"
+      content "The Secretary may not deny any services under this chapter to an individual solely due to the fact that the individual fails to provide information required under subsection (a)."
+      hash "e215d2ccf1ffa285c42d46c8af8e40453ecd61912798939076c2501b76e3eb19"
+    }
+    provision "/us/usc/t38/s1705A/d" subsection {
+      num "d" "(d)"
+      heading "Health-Plan Contract Defined.—"
+      content "In this section, the term “health-plan contract” has the meaning given that term in " ["section 1725(h) of this title" -> "/us/usc/t38/s1725/h"] "."
+      hash "1ef56906dfd29096d68449ed42fb9057e4967f6edfc784d4bb4f3e4ceb6330a2"
+    }
+    hash "53ef4fdb94d80b6dfff744382e8bd14aae45e31f27ac90eb03e57f23f9f51fb6"
+  }
+  credit "(Added " ["Pub. L. 114–315, title VI, § 604(a)" -> "/us/pl/114/315/tVI/s604/a"] ", Dec. 16, 2016, " ["130 Stat. 1571" -> "/us/stat/130/1571"] "; amended " ["Pub. L. 117–328, div. U, title I, § 142(c)(1)" -> "/us/pl/117/328/dU/tI/s142/c/1"] ", Dec. 29, 2022, " ["136 Stat. 5424" -> "/us/stat/136/5424"] ".)"
+  note "/us/usc/t38/s1705A/note/editorialNotes/pl.117.328/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—Subsec. (d). " ["Pub. L. 117–328" -> "/us/pl/117/328"] " substituted “section 1725(h)” for “section 1725(f)”."
+    hash "6e6d39aacfbe6184c2c1924dd381774faa249acbef2ae9a4b3f97570adeec67f"
+  }
+  definition "/us/usc/t38/s1705A/d" {
+    term "health-plan contract"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s1705A"
+    basis enacted
+    borrowed_from "/us/usc/t38/s1725/h"
+  }
+  layers {
+    operative "53ef4fdb94d80b6dfff744382e8bd14aae45e31f27ac90eb03e57f23f9f51fb6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7ef532994da27e345b68faca324bc8ef2c4e123b963472467d088a81ad718b2b"
+  }
+}

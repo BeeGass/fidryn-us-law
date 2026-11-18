@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s424" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s424" section {
+    num "424" "§ 424."
+    heading "Transferred"
+    status transferred
+    hash "b7b57879d083d0a3db9d3cb1a22da39c83090e97da1ec017b54d0380e98e1af8"
+  }
+  note "/us/usc/t7/s424/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 424 was editorially reclassified as " ["section 2121 of this title" -> "/us/usc/t7/s2121"] "."
+    hash "d6bdeb604f170400d3acd1642e4284a1210c1a233cbfbbafaf1d274b49ab434a"
+  }
+  layers {
+    operative "b7b57879d083d0a3db9d3cb1a22da39c83090e97da1ec017b54d0380e98e1af8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ab608a40c71b9c0c3ec9cc6f84d7a067d3a43f53da8ae8b7ecdb9c85d90658e0"
+  }
+}

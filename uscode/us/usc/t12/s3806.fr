@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t12/s3806" {
+  within "/us/usc/t12/ch39"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3806" section {
+    num "3806" "§ 3806."
+    heading "Adjustable rate mortgage caps"
+    provision "/us/usc/t12/s3806/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Any adjustable rate mortgage loan originated by a creditor shall include a limitation on the maximum interest rate that may apply during the term of the mortgage loan."
+      hash "c3327d696c9afca8a27befd3c914d02c702ae9db8ca009b3ba101f517a15dea1"
+    }
+    provision "/us/usc/t12/s3806/b" subsection {
+      num "b" "(b)"
+      heading "Regulations"
+      content "The Board of Governors of the Federal Reserve System shall prescribe regulations to carry out the purposes of this section."
+      hash "1488052689acc0d7a4445054b90093b4c676db612e65d415290e6f6d056aaf62"
+    }
+    provision "/us/usc/t12/s3806/c" subsection {
+      num "c" "(c)"
+      heading "Enforcement"
+      content "Any violation of this section shall be treated as a violation of the Truth in Lending Act [" ["15 U.S.C. 1601" -> "/us/usc/t15/s1601"] " et seq.] and shall be subject to administrative enforcement under section 108 [" ["15 U.S.C. 1607" -> "/us/usc/t15/s1607"] "] or civil damages under section 130 [" ["15 U.S.C. 1640" -> "/us/usc/t15/s1640"] "] of such Act, or both."
+      hash "d41d2d501873dea4551f6dfb9140a50cddf9afefa8980b709f7109c6672b787d"
+    }
+    provision "/us/usc/t12/s3806/d" subsection {
+      num "d" "(d)"
+      heading "Definitions"
+      chapeau "For the purpose of this section—"
+      provision "/us/usc/t12/s3806/d/1" paragraph {
+        num "1" "(1)"
+        content "the term “creditor” means a person who regularly extends credit for personal, family, or household purposes; and"
+        hash "da60aff41c0645a2f6a01c2838b38edcc2d209c999a8131d15de13a21bfaad62"
+      }
+      provision "/us/usc/t12/s3806/d/2" paragraph {
+        num "2" "(2)"
+        content "the term “adjustable rate mortgage loan” means any consumer loan secured by a lien on a one- to four-family dwelling unit, including a condominium unit, cooperative housing unit, or mobile home, where the loan is made pursuant to an agreement under which the creditor may, from time to time, adjust the rate of interest."
+        hash "7f34f428ab62732d06edb845859c3c27267a984a9ef2abb0a93d7ae9164d3334"
+      }
+      hash "50e808223383e68c43a5d4624515231994657933393a3441e10eeae6098801e7"
+    }
+    provision "/us/usc/t12/s3806/e" subsection {
+      num "e" "(e)"
+      heading "Effective date"
+      content "This section shall take effect upon the expiration of 120 days after August 10, 1987."
+      hash "4730253bcdf340a5d7af952bcc7e2e2a42ffbf82dad16491766aa4d0ac8a4833"
+    }
+    hash "9692122b36f1f47fda6639601da2f54ad845a12767183aac9361487ed14a8f17"
+  }
+  credit "(" ["Pub. L. 100–86, title XII, § 1204" -> "/us/pl/100/86/tXII/s1204"] ", Aug. 10, 1987, " ["101 Stat. 662" -> "/us/stat/101/662"] "; " ["Pub. L. 102–550, title IX, § 952" -> "/us/pl/102/550/tIX/s952"] ", Oct. 28, 1992, " ["106 Stat. 3893" -> "/us/stat/106/3893"] ".)"
+  note "/us/usc/t12/s3806/note/editorialNotes/pl.90.321/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Truth in Lending Act, referred to in subsec. (c), is title I of " ["Pub. L. 90–321" -> "/us/pl/90/321"] ", May 29, 1968, " ["82 Stat. 146" -> "/us/stat/82/146"] ", which is classified generally to subchapter I (§ 1601 et seq.) of chapter 41 of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1601 of Title 15" -> "/us/usc/t15/s1601"] " and Tables."
+    hash "ceca953e8246664962218f01f7f31901ea8fc217b867195e28ad47d59a92caf1"
+  }
+  note "/us/usc/t12/s3806/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Competitive Equality Banking Act of 1987, and not as part of the Alternative Mortgage Transaction Parity Act of 1982 which comprises this chapter."
+    hash "b871ccf509e29a5b42648b7ee1e56176a8b3d3deace42504e0f1e6dbec0aa59a"
+  }
+  note "/us/usc/t12/s3806/note/editorialNotes/pl.102.550/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1992—Subsec. (d)(2). " ["Pub. L. 102–550" -> "/us/pl/102/550"] " substituted “any consumer loan” for “any loan”."
+    hash "01f0df3da354c220e2a7f5d1e6f4e73bab8ccd0daacfcb54e2e4d9623a7ad588"
+  }
+  definition "/us/usc/t12/s3806/d/1" {
+    term "creditor"
+    kind means
+    words "For the purpose of this section"
+    region "/us/usc/t12/s3806"
+    basis restated
+  }
+  definition "/us/usc/t12/s3806/d/2" {
+    term "adjustable rate mortgage loan"
+    kind means
+    words "For the purpose of this section"
+    region "/us/usc/t12/s3806"
+    basis restated
+  }
+  layers {
+    operative "9692122b36f1f47fda6639601da2f54ad845a12767183aac9361487ed14a8f17"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a65bd215ffb65661b3398a840ff1fae9176343b02e57b49a461e2b43453784ce"
+  }
+}

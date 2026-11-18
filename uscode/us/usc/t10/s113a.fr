@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t10/s113a" {
+  within "/us/usc/t10/stA/ptI/ch2"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s113a" section {
+    num "113a" "§ 113a."
+    heading "Transmission of annual defense authorization request"
+    provision "/us/usc/t10/s113a/a" subsection {
+      num "a" "(a)"
+      heading "Time for Transmittal.—"
+      content "The Secretary of Defense shall transmit to Congress the annual defense authorization request for a fiscal year during the first 30 days after the date on which the President transmits to Congress the budget for that fiscal year pursuant to " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] "."
+      hash "c9b3f0cfa02bb28af63570e2bf4fec1573feed6b7e187e628978ea96da2ba650"
+    }
+    provision "/us/usc/t10/s113a/b" subsection {
+      num "b" "(b)"
+      heading "Defense Authorization Request Defined.—"
+      chapeau "In this section, the term “defense authorization request”, with respect to a fiscal year, means a legislative proposal submitted to Congress for the enactment of the following:"
+      provision "/us/usc/t10/s113a/b/1" paragraph {
+        num "1" "(1)"
+        content "Authorizations of appropriations for that fiscal year, as required by " ["section 114 of this title" -> "/us/usc/t10/s114"] "."
+        hash "e3a06e186de18a0415382950ab678e14475334ce77d14d67e75899e0cfc19439"
+      }
+      provision "/us/usc/t10/s113a/b/2" paragraph {
+        num "2" "(2)"
+        content "Personnel strengths for that fiscal year, as required by " ["section 115 of this title" -> "/us/usc/t10/s115"] "."
+        hash "d9e7ea795f2d2dab8804cb561d6afd11f5c66307385a718e7fab8d287fe862d8"
+      }
+      provision "/us/usc/t10/s113a/b/3" paragraph {
+        num "3" "(3)"
+        content "Authority to carry out military construction projects, as required by " ["section 2802 of this title" -> "/us/usc/t10/s2802"] "."
+        hash "d1cae91d13586459ff5feca8ae84dd9d1eca12da9a5e4b41efb19e9d85cb7912"
+      }
+      provision "/us/usc/t10/s113a/b/4" paragraph {
+        num "4" "(4)"
+        content "Any other matter that is proposed by the Secretary of Defense to be enacted as part of the annual defense authorization bill for that fiscal year."
+        hash "4fd472fbc1a3ad0444fcc3a6baa3bb379c3e51cd69d83cd9197235b95dc91e27"
+      }
+      hash "f25c61c1f1107f0279a49fb050fee66d875ebe547c3e9e5a63fae779d5173185"
+    }
+    hash "920a4437d561a08f592ade07d7815cf47fca589d05db88c867c5ef7343c06506"
+  }
+  credit "(Added " ["Pub. L. 107–314, div. A, title X, § 1061(a)" -> "/us/pl/107/314/dA/tX/s1061/a"] ", Dec. 2, 2002, " ["116 Stat. 2649" -> "/us/stat/116/2649"] "; amended " ["Pub. L. 108–136, div. A, title X, § 1044(a)" -> "/us/pl/108/136/dA/tX/s1044/a"] ", Nov. 24, 2003, " ["117 Stat. 1612" -> "/us/stat/117/1612"] ".)"
+  note "/us/usc/t10/s113a/note/editorialNotes/pl.108.136/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2003—Subsec. (b)(3), (4). " ["Pub. L. 108–136" -> "/us/pl/108/136"] " added par. (3) and redesignated former par. (3) as (4)."
+    hash "15d8aa11911dd57a0992c1dbbd5c5701686aafc486a7b9aa675810c881d43d81"
+  }
+  definition "/us/usc/t10/s113a/b" {
+    term "defense authorization request"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s113a"
+    basis enacted
+  }
+  layers {
+    operative "920a4437d561a08f592ade07d7815cf47fca589d05db88c867c5ef7343c06506"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "faec6986f448c5b917eeb9850396ec4d9f538c8e58a8bc9e495d9ea30363e73d"
+  }
+}

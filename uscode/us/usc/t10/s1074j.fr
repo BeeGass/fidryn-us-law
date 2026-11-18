@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t10/s1074j" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1074j" section {
+    num "1074j" "§ 1074j."
+    heading "Sub-acute care program"
+    provision "/us/usc/t10/s1074j/a" subsection {
+      num "a" "(a)"
+      heading "Establishment.—"
+      content "The Secretary of Defense shall establish an effective, efficient, and integrated sub-acute care benefits program under this chapter (hereinafter referred to in this section as the “program”). Except as otherwise provided in this section, the types of health care authorized under the program shall be the same as those provided under " ["section 1079 of this title" -> "/us/usc/t10/s1079"] ". The Secretary, after consultation with the other administering Secretaries, shall promulgate regulations to carry out this section."
+      hash "43f0bbe95051d8ef0dd9e2fcebc3bcc0fa8fe3a1d5f4a9074a9b02cffbd6734b"
+    }
+    provision "/us/usc/t10/s1074j/b" subsection {
+      num "b" "(b)"
+      heading "Benefits.—"
+      provision "/us/usc/t10/s1074j/b/1" paragraph {
+        num "1" "(1)"
+        content "The program shall include a uniform skilled nursing facility benefit that shall be provided in the manner and under the conditions described in section 1861 (h) and (i) of the Social Security Act (" ["42 U.S.C. 1395x" -> "/us/usc/t42/s1395x"] " (h) and (i)), except that the limitation on the number of days of coverage under section 1812 (a) and (b) of such Act (" ["42 U.S.C. 1395d" -> "/us/usc/t42/s1395d"] " (a) and (b)) shall not be applicable under the program. Skilled nursing facility care for each spell of illness shall continue to be provided for as long as medically necessary and appropriate."
+        hash "f12de5ef302b57f1da4ac010bd63809dd7784a1081e8854f013459b3516d2705"
+      }
+      provision "/us/usc/t10/s1074j/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "In this subsection:"
+        provision "/us/usc/t10/s1074j/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "The term “skilled nursing facility” has the meaning given such term in section 1819(a) of the Social Security Act (" ["42 U.S.C. 1395i–3(a)" -> "/us/usc/t42/s1395i–3/a"] ")."
+          hash "d21b299d0be079513f9af9caba7009dd823c4e77ddf769492d32fe54f9011bf6"
+        }
+        provision "/us/usc/t10/s1074j/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "The term “spell of illness” has the meaning given such term in section 1861(a) of such Act (" ["42 U.S.C. 1395x(a)" -> "/us/usc/t42/s1395x/a"] ")."
+          hash "33ed890ad73a64a240d12b3ffe0f3379c4258df9832fb075d151d277276503f4"
+        }
+        hash "7e727254cab6328c341abf50c417b2c7a33f16e988d47abf52271291f97c91ff"
+      }
+      provision "/us/usc/t10/s1074j/b/3" paragraph {
+        num "3" "(3)"
+        content "The program shall include a comprehensive, part-time or intermittent home health care benefit that shall be provided in the manner and under the conditions described in section 1861(m) of the Social Security Act (" ["42 U.S.C. 1395x(m)" -> "/us/usc/t42/s1395x/m"] ")."
+        hash "f5c982b0d84780b4f5036c7049608030b2e76a9dc12094db4592e48f9c55e3b8"
+      }
+      provision "/us/usc/t10/s1074j/b/4" paragraph {
+        num "4" "(4)"
+        content "The Secretary of Defense may take such actions as are necessary to ensure that there is an effective transition in the furnishing of part-time or intermittent home health care benefits for covered beneficiaries who were receiving such benefits before the establishment of the program under this section. The actions taken under this paragraph may include the continuation of such benefits on an extended basis for such time as the Secretary determines appropriate."
+        hash "7bb7efc78e5aef749408b98e95c2a25a950293ea792af0a0c98b700f97d82b14"
+      }
+      hash "0b908d0c1f60144d27b2d88a6913821c7c11231816d97f1f41b7eb0f5bc7ce40"
+    }
+    hash "f42f36b35a8ad91aa17e9262b548405afdb894b21e41fd3f92ce2d6c4b1ad971"
+  }
+  credit "(Added " ["Pub. L. 107–107, div. A, title VII, § 701(a)(1)" -> "/us/pl/107/107/dA/tVII/s701/a/1"] ", Dec. 28, 2001, " ["115 Stat. 1158" -> "/us/stat/115/1158"] "; amended " ["Pub. L. 108–375, div. A, title VII, § 713" -> "/us/pl/108/375/dA/tVII/s713"] ", Oct. 28, 2004, " ["118 Stat. 1985" -> "/us/stat/118/1985"] ".)"
+  note "/us/usc/t10/s1074j/note/editorialNotes/pl.108.375/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—Subsec. (b)(4). " ["Pub. L. 108–375" -> "/us/pl/108/375"] " added par. (4)."
+    hash "3718070f54f739dabef19d1929fe91793af0a7ce60eaf0d3eba961239ee6aa8a"
+  }
+  definition "/us/usc/t10/s1074j/b/2/A" {
+    term "skilled nursing facility"
+    kind borrowed
+    words "In this subsection"
+    region "/us/usc/t10/s1074j/b"
+    basis enacted
+    borrowed_from "/us/usc/t42/s1395i–3/a"
+  }
+  definition "/us/usc/t10/s1074j/b/2/B" {
+    term "spell of illness"
+    kind borrowed
+    words "In this subsection"
+    region "/us/usc/t10/s1074j/b"
+    basis enacted
+    borrowed_from "/us/usc/t42/s1395x/a"
+  }
+  layers {
+    operative "f42f36b35a8ad91aa17e9262b548405afdb894b21e41fd3f92ce2d6c4b1ad971"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9dd42caa33746a71f65497a063e20f31b7db23ac327df26dcdfb8b978e7e6755"
+  }
+}

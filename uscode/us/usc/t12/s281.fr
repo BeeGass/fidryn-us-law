@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t12/s281" {
+  within "/us/usc/t12/ch3/schVI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s281" section {
+    num "281" "§ 281."
+    heading "Capital"
+    content "No Federal reserve bank shall commence business with a subscribed capital less than $4,000,000."
+    hash "f06c2fefc734daaad146f852d604de1cd4724bd946e7f53c2afee48cefb54469"
+  }
+  credit "(" ["Dec. 23, 1913, ch. 6, § 2" -> "/us/act/1913-12-23/ch6/s2"] " (part), " ["38 Stat. 253" -> "/us/stat/38/253"] ".)"
+  note "/us/usc/t12/s281/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of part of the thirteenth par. of section 2 of act Dec. 23, 1913. Some of the other provisions of the thirteenth par. are classified to " ["section 224 of this title" -> "/us/usc/t12/s224"] ", and some were not included in the Code. For classification of other pars. of section 2 of this Act, see Codification note set out under " ["section 222 of this title" -> "/us/usc/t12/s222"] "."
+    hash "6bc6202d66acafb038b4095a60d33dd3bd180876598942727acf202a894d9a53"
+  }
+  layers {
+    operative "f06c2fefc734daaad146f852d604de1cd4724bd946e7f53c2afee48cefb54469"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "182742a692e8d5d759202e067beaa1172164bea8c0e1d14eea8a890432bddb21"
+  }
+}

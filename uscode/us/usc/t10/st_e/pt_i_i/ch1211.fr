@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t10/stE/ptII/ch1211" {
+  within "/us/usc/t10/stE/ptII"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stE/ptII/ch1211" chapter {
+    num "1211" "CHAPTER 1211—"
+    heading "NATIONAL GUARD MEMBERS IN FEDERAL SERVICE"
+    member "/us/usc/t10/s12401"
+    member "/us/usc/t10/s12402"
+    member "/us/usc/t10/s12403"
+    member "/us/usc/t10/s12404"
+    member "/us/usc/t10/s12405"
+    member "/us/usc/t10/s12406"
+    member "/us/usc/t10/s12407"
+    member "/us/usc/t10/s12408"
+    hash "218df4c72fc1e38d5fe3f642397990dcbcdfe615606b6cd733e5e209f6bd0184"
+  }
+  note "/us/usc/t10/stE/ptII/ch1211/note/editorialNotes/pl.104.106/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—" ["Pub. L. 104–106, div. A, title XV, § 1501(b)(18)(A)" -> "/us/pl/104/106/dA/tXV/s1501/b/18/A"] ", Feb. 10, 1996, " ["110 Stat. 497" -> "/us/stat/110/497"] ", inserted “the” after “Army and Air National Guard of” in items 12401, 12402, 12403, and 12404."
+    hash "b523f081c4e71d4e426e28d36970f4aae870068629db2c868fb8d0a709b90e59"
+  }
+  layers {
+    operative "218df4c72fc1e38d5fe3f642397990dcbcdfe615606b6cd733e5e209f6bd0184"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "79d4f8ae44bb738527723f5f9dcd0d4f9ec22de0e38b0615870f261f8a49ff0f"
+  }
+}

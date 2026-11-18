@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t24/s325" {
+  within "/us/usc/t24/ch9"
+  source "usc24.xml"
+  positive_law false
+  provision "/us/usc/t24/s325" section {
+    num "325" "§ 325."
+    heading "Examination of persons admitted"
+    provision "/us/usc/t24/s325/a" subsection {
+      num "a" "(a)"
+      heading "Time and frequency of examination; discharge"
+      content "Any person admitted to any hospital pursuant to section 322 or " ["section 324 of this title" -> "/us/usc/t24/s324"] " shall, as soon as practicable, but in no event more than five days after the day of such admission, be examined by qualified members of the medical staff of the hospital and, unless found to be in need of hospitalization by reason of mental illness, shall be discharged. Any person found upon such examination to be in need of such hospitalization shall thereafter, as frequently as practicable but not less often than every six months, be reexamined and shall, whenever it is determined that the conditions justifying such hospitalization no longer obtain, be discharged or, if found to be in the best interests of the patient, be conditionally released."
+      hash "d7b3478d85ecdcd89cbe0a26a47c8d6956ea62bfe5e1f585ae8f37e6493c86f5"
+    }
+    provision "/us/usc/t24/s325/b" subsection {
+      num "b" "(b)"
+      heading "Notice to legal guardian, etc."
+      content "Whenever any person is admitted to a hospital pursuant to this chapter, his legal guardian, spouse, or next of kin shall, if known, be immediately notified."
+      hash "b435314422663077741cd78505d16323fa8ec140996863ff5a3a4026511a0f27"
+    }
+    hash "62e8c95c22c97084899ad41898e04b3c837d967488716666e00f56ec46669832"
+  }
+  credit "(" ["Pub. L. 86–571, § 5" -> "/us/pl/86/571/s5"] ", July 5, 1960, " ["74 Stat. 309" -> "/us/stat/74/309"] ".)"
+  layers {
+    operative "62e8c95c22c97084899ad41898e04b3c837d967488716666e00f56ec46669832"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8f88697f9ebd681e02e512b1297bed6ddab62daa2e86d987c80232755dc22d75"
+  }
+}

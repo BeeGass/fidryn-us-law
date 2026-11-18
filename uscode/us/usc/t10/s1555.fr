@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t10/s1555" {
+  within "/us/usc/t10/stA/ptII/ch79"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1555" section {
+    num "1555" "§ 1555."
+    heading "Professional staff"
+    provision "/us/usc/t10/s1555/a" subsection {
+      num "a" "(a)"
+      content "The Secretary of each military department shall assign to the staff of the service review agency of that military department at least one attorney and at least one physician. Such assignments shall be made on a permanent, full-time basis and may be made from members of the armed forces or civilian employees."
+      hash "7a4aa55f32cf81f994fb9299362f34ce9712bfa204f7b0a47b9058d825aeefdd"
+    }
+    provision "/us/usc/t10/s1555/b" subsection {
+      num "b" "(b)"
+      chapeau "Personnel assigned pursuant to subsection (a)—"
+      provision "/us/usc/t10/s1555/b/1" paragraph {
+        num "1" "(1)"
+        content "shall work under the supervision of the director or executive director (as the case may be) of the service review agency; and"
+        hash "3f57b346664163aa54079934890c6442a350f93a9e841d56e2958e3b4f11383e"
+      }
+      provision "/us/usc/t10/s1555/b/2" paragraph {
+        num "2" "(2)"
+        content "shall be assigned duties as advisers to the director or executive director or other staff members on legal and medical matters, respectively, that are being considered by the agency."
+        hash "404aef9a3e26ba808ac917556c2d70ce6a645d234a194748a2d19801780823ea"
+      }
+      hash "166b6f22caf9197d8c05417c47cc9bc117459e65fd8c050e77393cc92dd01b83"
+    }
+    provision "/us/usc/t10/s1555/c" subsection {
+      num "c" "(c)"
+      chapeau "In this section, the term “service review agency” means—"
+      provision "/us/usc/t10/s1555/c/1" paragraph {
+        num "1" "(1)"
+        content "with respect to the Department of the Army, the Army Review Boards Agency;"
+        hash "2030db3bacf1907ce45e5132614bb0206902e5816548b33c4f293c12d609a307"
+      }
+      provision "/us/usc/t10/s1555/c/2" paragraph {
+        num "2" "(2)"
+        content "with respect to the Department of the Navy, the Navy Council of Personnel Boards and the Board for Correction of Naval Records; and"
+        hash "a504125e1e5bf0a40c71d499e9eff7ffb5f55d2ab48e7de6d6e114084de43cc1"
+      }
+      provision "/us/usc/t10/s1555/c/3" paragraph {
+        num "3" "(3)"
+        content "with respect to the Department of the Air Force, the Department of the Air Force Review Boards Agency."
+        hash "7d2897fbd4047249989398af58b495ce548cd0942d6a047b7c8d82bced7cebcf"
+      }
+      hash "f193d2fea044024421ff1e14a42ce652f704e49f5ff46f50c7b6178100d3eddc"
+    }
+    hash "2a5aa62abf050a8af786e02f5860b338eb5583e931e92954655651eefd34b6a6"
+  }
+  credit "(Added " ["Pub. L. 105–261, div. A, title V, § 542(a)(1)" -> "/us/pl/105/261/dA/tV/s542/a/1"] ", Oct. 17, 1998, " ["112 Stat. 2020" -> "/us/stat/112/2020"] "; amended " ["Pub. L. 106–65, div. A, title V, § 582" -> "/us/pl/106/65/dA/tV/s582"] ", Oct. 5, 1999, " ["113 Stat. 634" -> "/us/stat/113/634"] "; " ["Pub. L. 118–31, div. A, title XVII, § 1722(j)(2)(A)" -> "/us/pl/118/31/dA/tXVII/s1722/j/2/A"] ", Dec. 22, 2023, " ["137 Stat. 673" -> "/us/stat/137/673"] ".)"
+  note "/us/usc/t10/s1555/note/editorialNotes/pl.118.31/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2023—Subsec. (c)(3). " ["Pub. L. 118–31" -> "/us/pl/118/31"] " inserted “the Department of” after “Air Force,”."
+    p "1999—Subsec. (c)(2). " ["Pub. L. 106–65" -> "/us/pl/106/65"] " inserted “the Navy Council of Personnel Boards and” after “Department of the Navy,”."
+    hash "707304402e0d4258afcc3a6093cf00b5203dc276a1e2b8188c2a5df713f20a51"
+  }
+  note "/us/usc/t10/s1555/note/statutoryNotes/pl.105.261/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 105–261, div. A, title V, § 542(b)" -> "/us/pl/105/261/dA/tV/s542/b"] ", Oct. 17, 1998, " ["112 Stat. 2020" -> "/us/stat/112/2020"] ", provided that:"
+    quoted "/us/pl/105/261/dA/tV/s542/b" {
+      p "“" ["Section 1555 of title 10" -> "/us/usc/t10/s1555"] ", United States Code, as added by subsection (a), shall take effect 180 days after the date of the enactment of this Act [Oct. 17, 1998].”"
+    }
+    hash "79db61074ac3a41b8bd84415d826fb5fd78ead11b4ae1918061da28204bab6d1"
+  }
+  definition "/us/usc/t10/s1555/c" {
+    term "service review agency"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1555"
+    basis enacted
+  }
+  layers {
+    operative "2a5aa62abf050a8af786e02f5860b338eb5583e931e92954655651eefd34b6a6"
+    enacted "973529bd218a6efd1cdf2e880d22cb239209d65445c4c11430433845b4194c4c"
+    editorial "655ad81c8c23f3b37f8cb069aeb69b278f67fa52f42933b23a130b9119574f3a"
+  }
+}

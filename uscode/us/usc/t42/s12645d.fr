@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t42/s12645d" {
+  within "/us/usc/t42/ch129/schI/dF"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s12645d" section {
+    num "12645d" "§ 12645d."
+    heading "Matching funds for severely economically distressed communities"
+    provision "/us/usc/t42/s12645d/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Notwithstanding any other provision of law, a severely economically distressed community that receives assistance from the Corporation for any program under the national service laws shall not be subject to any requirements to provide matching funds for any such program, and the Federal share of such assistance for such a community may be 100 percent."
+      hash "282c55cac1bfb8d419f037eb91cb78ad5a870712124eec9befff3d5678013aa0"
+    }
+    provision "/us/usc/t42/s12645d/b" subsection {
+      num "b" "(b)"
+      heading "Severely economically distressed community"
+      chapeau "For the purposes of this section, the term “severely economically distressed community” means—"
+      provision "/us/usc/t42/s12645d/b/1" paragraph {
+        num "1" "(1)"
+        content "an area that has a mortgage foreclosure rate, home price decline, and unemployment rate all of which are above the national average for such rates or level, for the most recent 12 months for which satisfactory data are available; or"
+        hash "10891d51e492ebac2286770dd1634e1636c11f1336064a16015ade3c5a3383c0"
+      }
+      provision "/us/usc/t42/s12645d/b/2" paragraph {
+        num "2" "(2)"
+        content "a residential area that lacks basic living necessities, such as water and sewer systems, electricity, paved roads, and safe, sanitary housing."
+        hash "284bf0dac72b62671e50380cf7f9e84cd6930b329874cc3c9f0cc584cb7931e3"
+      }
+      hash "60e96a200c3b34d13aac0330560f2c1f0d418196e049eb67d194b34cf65a7124"
+    }
+    hash "bdc107c07df04beb06d87723326bf1113875fc22f5a54433383ff1fc24ab6776"
+  }
+  credit "(" ["Pub. L. 101–610, title I, § 189A" -> "/us/pl/101/610/tI/s189A"] ", as added " ["Pub. L. 111–13, title I, § 1612" -> "/us/pl/111/13/tI/s1612"] ", Apr. 21, 2009, " ["123 Stat. 1539" -> "/us/stat/123/1539"] ".)"
+  note "/us/usc/t42/s12645d/note/statutoryNotes/pl.111.13/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 2009, see " ["section 6101(a) of Pub. L. 111–13" -> "/us/pl/111/13/s6101/a"] ", set out as an Effective Date of 2009 Amendment note under " ["section 4950 of this title" -> "/us/usc/t42/s4950"] "."
+    hash "a1ad45551ff0375ef66f64eeaaf28bfd5cf11d5843aa1164d59e9245181f8c3f"
+  }
+  definition "/us/usc/t42/s12645d/b" {
+    term "severely economically distressed community"
+    kind means
+    words "For the purposes of this section"
+    region "/us/usc/t42/s12645d"
+    basis restated
+  }
+  layers {
+    operative "bdc107c07df04beb06d87723326bf1113875fc22f5a54433383ff1fc24ab6776"
+    enacted "980f2f1623c81f54562b98277a981191b17006573ff27b6fb1025ea335de491c"
+    editorial "e26a98eca6549b4755a8ff4301eb813a02c5ae9a0de031bed55e9a8a1cc446a4"
+  }
+}

@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t10/s654" {
+  within "/us/usc/t10/stA/ptII/ch37"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s654" section {
+    num "654" "§ 654."
+    heading "Minimum service requirement for certain cyberspace occupational specialties"
+    provision "/us/usc/t10/s654/a" subsection {
+      num "a" "(a)"
+      heading "Cyberspace Operations Officer.—"
+      content "The minimum service obligation for any member who successfully completes training in the armed forces in direct accession to the cyberspace operations officer occupational specialty of the Marine Corps shall be eight years."
+      hash "76dcf80806a87441209861cc1a82732635037ea1ee27a250ef36c3f9b83a1310"
+    }
+    provision "/us/usc/t10/s654/b" subsection {
+      num "b" "(b)"
+      heading "Service Obligation Defined.—"
+      content "In this section, the term “service obligation” means the period of active duty or, in the case of a member of a reserve component who completed cyberspace operations training in an active duty for training status as a member of a reserve component, the period of service in an active status in the Selected Reserve, required to be served after completion of cyberspace operations training."
+      hash "5f5eaed92196961b02e2d84fb7489fef17feba84f0ab63c4d2db7dcf398fa092"
+    }
+    hash "a9ec494233967c2c2dd233f68492cbe29acf626de86bf1b9cfd8981d5a708819"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title V, § 509(b)" -> "/us/pl/118/31/dA/tV/s509/b"] ", Dec. 22, 2023, " ["137 Stat. 243" -> "/us/stat/137/243"] ".)"
+  note "/us/usc/t10/s654/note/editorialNotes/pl.103.160/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 654, added " ["Pub. L. 103–160, div. A, title V, § 571(a)(1)" -> "/us/pl/103/160/dA/tV/s571/a/1"] ", Nov. 30, 1993, " ["107 Stat. 1670" -> "/us/stat/107/1670"] ", related to policy concerning homosexuality in the armed forces, prior to repeal by " ["Pub. L. 111–321, § 2(f)(1)(A)" -> "/us/pl/111/321/s2/f/1/A"] ", Dec. 22, 2010, " ["124 Stat. 3516" -> "/us/stat/124/3516"] "."
+    hash "05cd398e7bbac081c69468ef010f78fdb9622a0f7ba09b2fb820cbf9eec2d40d"
+  }
+  note "/us/usc/t10/s654/note/statutoryNotes/pl.111.321/don-t-ask-don-t-tell-repeal" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Don’t Ask, Don’t Tell Repeal"
+    p ["Pub. L. 111–321" -> "/us/pl/111/321"] ", Dec. 22, 2010, " ["124 Stat. 3515" -> "/us/stat/124/3515"] ", repealed former " ["section 654 of this title" -> "/us/usc/t10/s654"] " effective 60 days after the later of the Secretary of Defense receiving a report, which was released Nov. 30, 2010, and the President transmitting to the congressional defense committees a written certification, which was transmitted July 22, 2011."
+    hash "8dc027715c6a89c91e06020fe33b6d85f493090b2a20e108567e6375f4599199"
+  }
+  definition "/us/usc/t10/s654/b" {
+    term "service obligation"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s654"
+    basis enacted
+  }
+  layers {
+    operative "a9ec494233967c2c2dd233f68492cbe29acf626de86bf1b9cfd8981d5a708819"
+    enacted "a9607e72cc5bf60323b9efa34948b365fa385ecc2240c77ff5a4de0ff618c970"
+    editorial "31e143a9f44e7161ad7f07442132d9b16b54e2896a4cea403c322642020c9abc"
+  }
+}

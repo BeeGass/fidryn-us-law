@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t12/s4301" {
+  within "/us/usc/t12/ch44"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4301" section {
+    num "4301" "§ 4301."
+    heading "Findings and purpose"
+    provision "/us/usc/t12/s4301/a" subsection {
+      num "a" "(a)"
+      heading "Findings"
+      content "The Congress hereby finds that economic stability would be enhanced, competition between depository institutions would be improved, and the ability of the consumer to make informed decisions regarding deposit accounts, and to verify accounts, would be strengthened if there was uniformity in the disclosure of terms and conditions on which interest is paid and fees are assessed in connection with such accounts."
+      hash "b7126dc5edd3e51c9bf3923d164b6f356928a91fd044e48bc0395af5d766a5c3"
+    }
+    provision "/us/usc/t12/s4301/b" subsection {
+      num "b" "(b)"
+      heading "Purpose"
+      chapeau "It is the purpose of this chapter to require the clear and uniform disclosure of—"
+      provision "/us/usc/t12/s4301/b/1" paragraph {
+        num "1" "(1)"
+        content "the rates of interest which are payable on deposit accounts by depository institutions; and"
+        hash "3f6f2f710bc9a7b456150ba9decfb57a76536060db62a843d87fa346f7e586d3"
+      }
+      provision "/us/usc/t12/s4301/b/2" paragraph {
+        num "2" "(2)"
+        content "the fees that are assessable against deposit accounts,"
+        hash "177db09f511724c4767447e4193de49af3044b4bc03e2fa21b91a84d566b4b0d"
+      }
+      continuation "so that consumers can make a meaningful comparison between the competing claims of depository institutions with regard to deposit accounts."
+      hash "f1398dd483b497b40d5a6850147b163608885ce8507637f8e161590ef42cc15b"
+    }
+    hash "e2457dd887dae0d181a0c51c1b120138131025c68109144b782dedf093b6c671"
+  }
+  credit "(" ["Pub. L. 102–242, title II, § 262" -> "/us/pl/102/242/tII/s262"] ", Dec. 19, 1991, " ["105 Stat. 2334" -> "/us/stat/105/2334"] ".)"
+  note "/us/usc/t12/s4301/note/statutoryNotes/pl.102.242/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 102–242, title II, § 261" -> "/us/pl/102/242/tII/s261"] ", Dec. 19, 1991, " ["105 Stat. 2334" -> "/us/stat/105/2334"] ", provided that:"
+    quoted "/us/pl/102/242/tII/s261" {
+      p "“This subtitle [subtitle F (§§ 261–274) of title II of " ["Pub. L. 102–242" -> "/us/pl/102/242"] ", enacting this chapter] may be cited as the ‘Truth in Savings Act’.”"
+    }
+    hash "6b5f625cbdbed227559034f199c60fce34c835ac340bf1efe6fdae07e27fd4de"
+  }
+  note "/us/usc/t12/s4301/note/statutoryNotes/pl.102.242/separability" enacted {
+    group statutoryNotes
+    topic "separability"
+    heading "Separability"
+    p "If any provision of " ["Pub. L. 102–242" -> "/us/pl/102/242"] " or any application of any provision thereof to any person or circumstance is held invalid, the remainder of " ["Pub. L. 102–242" -> "/us/pl/102/242"] " and the application of any remaining provision of such Act to any other person or circumstance not to be affected by such holding, see " ["section 481 of Pub. L. 102–242" -> "/us/pl/102/242/s481"] ", set out as a note under " ["section 1811 of this title" -> "/us/usc/t12/s1811"] "."
+    hash "b4a5abbea0526700efbdb77ac42e89665d787b954e9ef08e998194857bff14a6"
+  }
+  layers {
+    operative "e2457dd887dae0d181a0c51c1b120138131025c68109144b782dedf093b6c671"
+    enacted "a82b8809ab1ef30e15907527ef97186cf694a54bcb5544cd55afb3c613447034"
+    editorial "a8647538560b0fa5119ba7c2ce6dc5e928d7c9f14112621a37632147f1040529"
+  }
+}

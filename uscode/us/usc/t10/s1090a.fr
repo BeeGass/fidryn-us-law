@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t10/s1090a" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1090a" section {
+    num "1090a" "§ 1090a."
+    heading "Identifying and treating eating disorders"
+    provision "/us/usc/t10/s1090a/a" subsection {
+      num "a" "(a)"
+      heading "Identification, Treatment, and Rehabilitation.—"
+      content "The Secretary of Defense, and the Secretary of Homeland Security with respect to the Coast Guard when it is not operating as a service in the Navy, shall prescribe regulations, implement procedures using each practical and available method, and provide necessary facilities to identify, treat, and rehabilitate members of the armed forces who have an eating disorder."
+      hash "b32f32f7a4ce4411566246aff0eaf09eba7870aef713643479b666452b031020"
+    }
+    provision "/us/usc/t10/s1090a/b" subsection {
+      num "b" "(b)"
+      heading "Facilities Available.—"
+      provision "/us/usc/t10/s1090a/b/1" paragraph {
+        num "1" "(1)"
+        content "In this section, the term “necessary facilities” includes facilities that provide the services specified in " ["section 1079(r)(1) of this title" -> "/us/usc/t10/s1079/r/1"] "."
+        hash "9dc3f722d724d88d96847126cab09e7563a8488c2d017d6e931714c8873e4979"
+      }
+      provision "/us/usc/t10/s1090a/b/2" paragraph {
+        num "2" "(2)"
+        content "Consistent with " ["section 1079(r)(1)(B) of this title" -> "/us/usc/t10/s1079/r/1/B"] ", residential services shall be provided to a member pursuant to this section only if the member has a primary diagnosis of an eating disorder and treatment at such facility is medically indicated for treatment of that eating disorder."
+        hash "d6a830e4397627cc20405390e175cfceb162ff2bc1595c221534f7dddd791af6"
+      }
+      hash "94d235caef7d14946d5c8d7ffbe34e33d7ed81d525888657454a381864bac3f0"
+    }
+    provision "/us/usc/t10/s1090a/c" subsection {
+      num "c" "(c)"
+      heading "Eating Disorder Defined.—"
+      content "In this section, the term “eating disorder” has the meaning given that term in " ["section 1079(r) of this title" -> "/us/usc/t10/s1079/r"] "."
+      hash "54d9e2a1e6a895e891cf26e1196c585a480697dd20edf5d0275c8240c001609a"
+    }
+    hash "1a81194290b7c119fc4e25b94111a02fc4631a63fb421bc2e7a47cf57c581063"
+  }
+  credit "(Added " ["Pub. L. 117–81, div. A, title VII, § 701(c)(1)(B)" -> "/us/pl/117/81/dA/tVII/s701/c/1/B"] ", Dec. 27, 2021, " ["135 Stat. 1778" -> "/us/stat/135/1778"] "; amended " ["Pub. L. 118–31, div. A, title XVIII, § 1801(a)(13)" -> "/us/pl/118/31/dA/tXVIII/s1801/a/13"] ", Dec. 22, 2023, " ["137 Stat. 684" -> "/us/stat/137/684"] ".)"
+  note "/us/usc/t10/s1090a/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1090a was renumbered " ["section 1090b of this title" -> "/us/usc/t10/s1090b"] "."
+    hash "ef4106bdb6593447c59c6c37c4a2a0d2474c2059f31767623205abb0f56a56c1"
+  }
+  note "/us/usc/t10/s1090a/note/editorialNotes/pl.118.31/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2023—" ["Pub. L. 118–31" -> "/us/pl/118/31"] " struck out period at end of section catchline."
+    hash "810d86181a01abd40f49aa57dce3467936b564c3f9f14953ace2410f0a5f4aa4"
+  }
+  note "/us/usc/t10/s1090a/note/statutoryNotes/pl.117.81/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 2022, see " ["section 701(d) of Pub. L. 117–81" -> "/us/pl/117/81/s701/d"] ", set out as an Effective Date of 2021 Amendment note under " ["section 1079 of this title" -> "/us/usc/t10/s1079"] "."
+    hash "d02adce448fc562fea90c6a8a5b04586f68b4ebd20977246740f77e8ebf4b939"
+  }
+  definition "/us/usc/t10/s1090a/b/1" {
+    term "necessary facilities"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1090a"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1090a/c" {
+    term "eating disorder"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1090a"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1079/r"
+  }
+  layers {
+    operative "1a81194290b7c119fc4e25b94111a02fc4631a63fb421bc2e7a47cf57c581063"
+    enacted "1fbaa30d391f6eea655e1259eb9ee0bfa42992a19f85bb04819b9b5d2e4e1202"
+    editorial "4e142763469ba27fde87630c8bb234137800b99b717df13c9231428a2c46b6d8"
+  }
+}

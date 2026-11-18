@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t22/s9801" {
+  within "/us/usc/t22/ch105"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s9801" section {
+    num "9801" "§ 9801."
+    heading "Appropriate congressional committees defined"
+    chapeau "In this chapter:"
+    provision "/us/usc/t22/s9801/1" paragraph {
+      num "1" "(1)"
+      heading "Appropriate congressional committees"
+      chapeau "The term “appropriate congressional committees” means—"
+      provision "/us/usc/t22/s9801/1/A" subparagraph {
+        num "A" "(A)"
+        content "the Committee on Foreign Relations and the Committee on Appropriations of the Senate; and"
+        hash "82aada52803760662ef9e4c374745679c5c49c6ae12de088198abb3980e2233c"
+      }
+      provision "/us/usc/t22/s9801/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Committee on Foreign Affairs and the Committee on Appropriations of the House of Representatives."
+        hash "0e58d3c7bb8103bfef5e644bbabb2388a81d1cc0e570c76f4ac2c2c385bbfa9d"
+      }
+      hash "1c1db1204b0a49e082c3f26efddadd85c9414f956d7a23732c0201c4b8d01c53"
+    }
+    provision "/us/usc/t22/s9801/2" paragraph {
+      num "2" "(2)"
+      heading "Relevant Federal department or agency"
+      content "The term “relevant Federal department or agency” means the Department of State, the United States Agency for International Development, the Department of Defense, the Department of" mark "1" 1 " Treasury, and any other Federal department or agency the President determines is relevant to carry out the purposes of this chapter."
+      hash "bec8744759fc21cc005d385bfbd353557023b03d7d6572ccea76693c5388dfe0"
+    }
+    hash "5cdea223c373b3c852a575b870475a9e2a32c393a27b4846fef9cbdcc5e7135e"
+  }
+  credit "(" ["Pub. L. 116–94, div. J, title V, § 502" -> "/us/pl/116/94/dJ/tV/s502"] ", Dec. 20, 2019, " ["133 Stat. 3060" -> "/us/stat/133/3060"] ".)"
+  note "/us/usc/t22/s9801/note/statutoryNotes/pl.116.94/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 116–94, div. J, title V, § 501" -> "/us/pl/116/94/dJ/tV/s501"] ", Dec. 20, 2019, " ["133 Stat. 3060" -> "/us/stat/133/3060"] ", provided that:"
+    quoted "/us/pl/116/94/dJ/tV/s501" {
+      p "“This title [enacting this chapter] may be cited as the ‘Global Fragility Act of 2019’.”"
+    }
+    hash "ea01ddce7a5bada3336e13dd1e8078628a103c37ec75bb31081ee3ce22442ecb"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be followed by “the”."
+  }
+  definition "/us/usc/t22/s9801/1" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch105"
+    basis restated
+  }
+  definition "/us/usc/t22/s9801/2" {
+    term "relevant Federal department or agency"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch105"
+    basis restated
+  }
+  layers {
+    operative "5cdea223c373b3c852a575b870475a9e2a32c393a27b4846fef9cbdcc5e7135e"
+    enacted "d28d558d8393ae03914431f1ed3663f38fb59ae26cc4098cdd33b84435b9b72d"
+    editorial "55ccd99a9f2fcbbcff2c0c5de7038edd7f39709d712cd4d412355599125dec04"
+  }
+}

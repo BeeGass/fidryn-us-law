@@ -1,0 +1,96 @@
+edition 2
+module "/us/usc/t11/s944" {
+  within "/us/usc/t11/ch9/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s944" section {
+    num "944" "§ 944."
+    heading "Effect of confirmation"
+    provision "/us/usc/t11/s944/a" subsection {
+      num "a" "(a)"
+      chapeau "The provisions of a confirmed plan bind the debtor and any creditor, whether or not—"
+      provision "/us/usc/t11/s944/a/1" paragraph {
+        num "1" "(1)"
+        content "a proof of such creditor’s claim is filed or deemed filed under " ["section 501 of this title" -> "/us/usc/t11/s501"] ";"
+        hash "094b31e976e2029d33a2ed22d0b696cad54d834b8f856074419ec63351fed9e3"
+      }
+      provision "/us/usc/t11/s944/a/2" paragraph {
+        num "2" "(2)"
+        content "such claim is allowed under " ["section 502 of this title" -> "/us/usc/t11/s502"] "; or"
+        hash "5bdfca353cbaa5950efe0a648df59ca123bdf674a893c929b663168c277cd7ba"
+      }
+      provision "/us/usc/t11/s944/a/3" paragraph {
+        num "3" "(3)"
+        content "such creditor has accepted the plan."
+        hash "0ca9658a25296f11d8fa3d39cb9117487e88b24fdf647e49961e83f387d5aea4"
+      }
+      hash "c1c5dfabc1d1957afac9917f32b2fe979d42fdfe93164a4adad00a177921c1fb"
+    }
+    provision "/us/usc/t11/s944/b" subsection {
+      num "b" "(b)"
+      chapeau "Except as provided in subsection (c) of this section, the debtor is discharged from all debts as of the time when—"
+      provision "/us/usc/t11/s944/b/1" paragraph {
+        num "1" "(1)"
+        content "the plan is confirmed;"
+        hash "b75370e14e4589ab1fc6bf5e2956d5db0c41912c3f1aa7d262d7aaf2069c6d43"
+      }
+      provision "/us/usc/t11/s944/b/2" paragraph {
+        num "2" "(2)"
+        content "the debtor deposits any consideration to be distributed under the plan with a disbursing agent appointed by the court; and"
+        hash "30519b4246dd47f76fa326f21e916caad1412927a5e7148a1dcf20306e879f37"
+      }
+      provision "/us/usc/t11/s944/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "the court has determined—"
+        provision "/us/usc/t11/s944/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "that any security so deposited will constitute, after distribution, a valid legal obligation of the debtor; and"
+          hash "380a3941e79bb9146e02f45ea1a9a658e1d322ab54f8df5fb1cc5e4ee572ada9"
+        }
+        provision "/us/usc/t11/s944/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "that any provision made to pay or secure payment of such obligation is valid."
+          hash "ec66e6ae3319cf143443db705b4fecbf1f6c59ab7458f5b81ffcd3452912ed6b"
+        }
+        hash "e11bdc336d0b8892863676c09cb13cd9e50716e04a496145d909bd28fa6e3172"
+      }
+      hash "ba050c88153b5b541c193818a35f33157c9217db4db02ab2f24715a53c5e35bd"
+    }
+    provision "/us/usc/t11/s944/c" subsection {
+      num "c" "(c)"
+      chapeau "The debtor is not discharged under subsection (b) of this section from any debt—"
+      provision "/us/usc/t11/s944/c/1" paragraph {
+        num "1" "(1)"
+        content "excepted from discharge by the plan or order confirming the plan; or"
+        hash "dfbb1c9b8d13bb8fb8acd20215b90030dc49255fab600009fe1e70dedce583aa"
+      }
+      provision "/us/usc/t11/s944/c/2" paragraph {
+        num "2" "(2)"
+        content "owed to an entity that, before confirmation of the plan, had neither notice nor actual knowledge of the case."
+        hash "c44ed0f0ae607fa7fb51a18d5f6f54ca3d10ff528ae903b1d8f34e1486e27dfd"
+      }
+      hash "1b32fcb14339b19eba352547d01a3f8d29f93a524bb0647eac8b4d599a12a2e9"
+    }
+    hash "9185d043ab9d65e2741b38e219a39144c4bb7288411643642457eee0cf4d99d8"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2624" -> "/us/stat/92/2624"] ".)"
+  note "/us/usc/t11/s944/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s944/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "[Section 947] Subsection (a) [enacted as section 944(a)] makes the provisions of a confirmed plan binding on the debtor and creditors. It is derived from section 95(a) of chapter 9 [section 415(a) of former title 11]."
+    p "Subsections (b) and (c) [enacted as section 944(b) and (c)] provide for the discharge of a municipality. The discharge is essentially the same as that granted under section 95(b) of the Bankruptcy Act [section 415(b) of former title 11]."
+    hash "1b8d5ce723a92ba60bf7026d74c2b64baad3270e103e75a6278f0f83e3306ea2"
+  }
+  layers {
+    operative "9185d043ab9d65e2741b38e219a39144c4bb7288411643642457eee0cf4d99d8"
+    enacted "da72f8f27475426f6f14ff7ea930f3eadeae492f1123316d6fdd617832b17d26"
+    editorial "2cd33244c80b0ddff2102e4b9137cd6ed02892a2549ac7c62c595edfa0308de4"
+  }
+}

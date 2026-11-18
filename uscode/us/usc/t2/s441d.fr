@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s441d" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s441d" section {
+    num "441d" "§ 441d."
+    heading "Transferred"
+    status transferred
+    hash "9b1a61f6dd6c6b9149f03115f69790618108318a96a57df0275fd281040336ab"
+  }
+  note "/us/usc/t2/s441d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 441d was editorially reclassified as " ["section 30120 of Title 52" -> "/us/usc/t52/s30120"] ", Voting and Elections."
+    hash "8666b8896d974d9364aa9d0f58e120467f6b79ec054af1603f34536f3514aba3"
+  }
+  layers {
+    operative "9b1a61f6dd6c6b9149f03115f69790618108318a96a57df0275fd281040336ab"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cb89f710883e8db559fbd82f309bb8c03e25f47d5f1eb4bda7451edd1f855b6c"
+  }
+}

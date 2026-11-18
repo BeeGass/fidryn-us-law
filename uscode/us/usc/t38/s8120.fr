@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t38/s8120" {
+  within "/us/usc/t38/ptVI/ch81/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s8120" section {
+    num "8120" "§ 8120."
+    heading "Quarterly report on super construction projects"
+    provision "/us/usc/t38/s8120/a" subsection {
+      num "a" "(a)"
+      heading "Quarterly Reports Required.—"
+      chapeau "Not later than 30 days after the last day of each fiscal quarter the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report on the super construction projects carried out by the appropriate non-Department Federal entity described in " ["section 8103(e)(1) of this title" -> "/us/usc/t38/s8103/e/1"] " during such quarter. Each such report shall include, for each such project—"
+      provision "/us/usc/t38/s8120/a/1" paragraph {
+        num "1" "(1)"
+        content "the budgetary and scheduling status of the project, as of the last day of the quarter covered by the report; and"
+        hash "b8fea12383ddee04dfa74befb85cd202d3b2fbc91e9fae394d7d75a98ff64112"
+      }
+      provision "/us/usc/t38/s8120/a/2" paragraph {
+        num "2" "(2)"
+        content "the actual cost and schedule variances of the project, as of such day, compared to the planned cost and schedules for the project."
+        hash "abcccad82bc7572eff37dc4b682e8e454056553b38e2db4f206032842878191d"
+      }
+      hash "7bba8edc8bee39a77eb90458a67f48aba63f89aa17c73e096f35ad4af92317c6"
+    }
+    provision "/us/usc/t38/s8120/b" subsection {
+      num "b" "(b)"
+      heading "Super Construction Project Defined.—"
+      content "In this section, the term “super construction project” has the meaning given such term in " ["section 8103(e)(3) of this title" -> "/us/usc/t38/s8103/e/3"] "."
+      hash "a638d93cd029a1d9198fb60f5afbb0d3138913728ff458d20ab7e578c4926bfb"
+    }
+    hash "edd2962008fca780984132cd80ac36e115e2c1984730d9f53f123ea4c254c097"
+  }
+  credit "(Added " ["Pub. L. 114–315, title VIII, § 801(d)(1)" -> "/us/pl/114/315/tVIII/s801/d/1"] ", Dec. 16, 2016, " ["130 Stat. 1591" -> "/us/stat/130/1591"] ".)"
+  definition "/us/usc/t38/s8120/b" {
+    term "super construction project"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s8120"
+    basis enacted
+    borrowed_from "/us/usc/t38/s8103/e/3"
+  }
+  layers {
+    operative "edd2962008fca780984132cd80ac36e115e2c1984730d9f53f123ea4c254c097"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a724c6da2d989ca90dea97387b434b61ee6f528ed2e860f257982e28b4635dfb"
+  }
+}

@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t42/s8401a" {
+  within "/us/usc/t42/ch92/schVI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s8401a" section {
+    num "8401a" "§ 8401a."
+    heading "“Local government” defined"
+    chapeau "For the purposes of " ["section 8401 of this title" -> "/us/usc/t42/s8401"] ", the term “local government” shall include—"
+    provision "/us/usc/t42/s8401a/1" paragraph {
+      num "1" "(1)"
+      content "any county, parish, city, town, township, village or other general purpose political subdivision of a State with the power to levy taxes and expend Federal, State, and local funds and exercise governmental powers; and"
+      hash "cc23a1cd099fe1373d8cbaa0e98b24cc490d5d6ce7993ce0f6d7df5b180a8fe0"
+    }
+    provision "/us/usc/t42/s8401a/2" paragraph {
+      num "2" "(2)"
+      content "which (in whole or in part) is located in, or has authority over the energy impacted area: Provided further, That such term shall include a public or private nonprofit corporation, or a school, water, sewer, highway, or other public special purpose district, authority, or body, with the concurrence of the Governor: Provided further, That such term shall be applicable to all applications for assistance received since the effective date of " ["section 8401 of this title" -> "/us/usc/t42/s8401"] "."
+      hash "5d433026bc954c61f2fed7341773e02d721360faf427b1baa7d8f0e4e2e3f9af"
+    }
+    hash "20d966ea634f6ac856331f60e1d8b70bba14cfd71e4f4b87dd908eeb07323a71"
+  }
+  credit "(" ["Pub. L. 96–514, title II, § 201" -> "/us/pl/96/514/tII/s201"] ", Dec. 12, 1980, " ["94 Stat. 2975" -> "/us/stat/94/2975"] ".)"
+  note "/us/usc/t42/s8401a/note/editorialNotes/pl.95.620/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "For effective date of " ["section 8401 of this title" -> "/us/usc/t42/s8401"] ", referred to in par. (2), see " ["section 901 of Pub. L. 95–620" -> "/us/pl/95/620/s901"] ", set out as an Effective Date note under " ["section 8301 of this title" -> "/us/usc/t42/s8301"] "."
+    hash "ed1a004b2b3c6a33a5004e9b7ddef0eee55499129aeefa82e3752f772780a69b"
+  }
+  note "/us/usc/t42/s8401a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Department of the Interior and Related Agencies Appropriations Act, 1981, and not as part of the Powerplant and Industrial Fuel Use Act of 1978 which comprises this chapter."
+    hash "7d2a68901ff84e2ad6c359bc4e8107a0058b63568b0bdbf04500f48b811a926e"
+  }
+  definition "/us/usc/t42/s8401a" {
+    term "local government"
+    kind includes
+    words "For the purposes of section 8401 of this title"
+    region "/us/usc/t42/s8401"
+    basis restated
+    see_note "/us/usc/t42/s8401a/note/editorialNotes/pl.95.620/references-in-text"
+  }
+  layers {
+    operative "20d966ea634f6ac856331f60e1d8b70bba14cfd71e4f4b87dd908eeb07323a71"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c2ef2a28911becd41cdf3cdadb81e40687cd0d9658f18c23cd71634a9507f465"
+  }
+}

@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t7/s7283" {
+  within "/us/usc/t7/ch100/schV"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7283" section {
+    num "7283" "§ 7283."
+    heading "Commodity Credit Corporation interest rate"
+    provision "/us/usc/t7/s7283/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Notwithstanding any other provision of law, the monthly Commodity Credit Corporation interest rate applicable to loans provided for agricultural commodities by the Corporation shall be 100 basis points greater than the rate determined under the applicable interest rate formula in effect on October 1, 1995."
+      hash "0afc7115ae13d2a03f5a46ee6aa1927296d9b61d89970277eb1b02307cdea693"
+    }
+    provision "/us/usc/t7/s7283/b" subsection {
+      num "b" "(b)"
+      heading "Sugar"
+      content "For purposes of this section, raw cane sugar, refined beet sugar, and in-process sugar eligible for a loan under " ["section 7272 of this title" -> "/us/usc/t7/s7272"] " shall not be considered an agricultural commodity."
+      hash "3e308d20a58f57652b0ff870126d4a6311db02e0156a77bf83dde0c90078b27c"
+    }
+    hash "3d2235fdce17c8a72cb8e3ede38129c6109dc9a4f803815e9f851f95f7954e11"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 163" -> "/us/pl/104/127/tI/s163"] ", Apr. 4, 1996, " ["110 Stat. 935" -> "/us/stat/110/935"] "; " ["Pub. L. 107–171, title I, § 1401(c)" -> "/us/pl/107/171/tI/s1401/c"] ", May 13, 2002, " ["116 Stat. 187" -> "/us/stat/116/187"] ".)"
+  note "/us/usc/t7/s7283/note/editorialNotes/pl.107.171/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—" ["Pub. L. 107–171" -> "/us/pl/107/171"] " designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
+    hash "522c4d6694d06e5816c64768226d6e6ee878c88beb51705137d3a9a738d58c98"
+  }
+  layers {
+    operative "3d2235fdce17c8a72cb8e3ede38129c6109dc9a4f803815e9f851f95f7954e11"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8490e94558c13f608024dff02e9518bdbe0eefa55d9a67edd558e4d2875f9d75"
+  }
+}

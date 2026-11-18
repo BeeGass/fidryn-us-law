@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t6/s483" {
+  within "/us/usc/t6/ch1/schVIII/ptI"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s483" section {
+    num "483" "§ 483."
+    heading "Report"
+    provision "/us/usc/t6/s483/a" subsection {
+      num "a" "(a)"
+      heading "Report required"
+      content "Not later than 12 months after November 25, 2002, the President shall submit to the congressional committees specified in subsection (b) a report on the implementation of " ["section 482 of this title" -> "/us/usc/t6/s482"] ". The report shall include any recommendations for additional measures or appropriation requests, beyond the requirements of " ["section 482 of this title" -> "/us/usc/t6/s482"] ", to increase the effectiveness of sharing of information between and among Federal, State, and local entities."
+      hash "56453f9d5645a17cbf3f1d71242381930494f94c1aca560b95491977fd64b0af"
+    }
+    provision "/us/usc/t6/s483/b" subsection {
+      num "b" "(b)"
+      heading "Specified congressional committees"
+      chapeau "The congressional committees referred to in subsection (a) are the following committees:"
+      provision "/us/usc/t6/s483/b/1" paragraph {
+        num "1" "(1)"
+        content "The Permanent Select Committee on Intelligence and the Committee on the Judiciary of the House of Representatives."
+        hash "437d9250e43c95c46cd63f43f8dd4562ebc1e799f9394d29cd4f20f4b9a5ceab"
+      }
+      provision "/us/usc/t6/s483/b/2" paragraph {
+        num "2" "(2)"
+        content "The Select Committee on Intelligence and the Committee on the Judiciary of the Senate."
+        hash "a0dce8c356befa0d2dde86ccf9cae4e7ef236967814d3f2778700e994f06a354"
+      }
+      hash "80a0d794e6930d97171291db7f5d8b3fca54c23890148d356a5d9d84dc1282a7"
+    }
+    hash "a6c0895546199398afda1fd217f16a2ade7816918591a1b3c3a5313189af3517"
+  }
+  credit "(" ["Pub. L. 107–296, title VIII, § 893" -> "/us/pl/107/296/tVIII/s893"] ", Nov. 25, 2002, " ["116 Stat. 2255" -> "/us/stat/116/2255"] ".)"
+  note "/us/usc/t6/s483/note/execDoc/nolaw/delegation-of-functions" enacted {
+    group execDoc
+    topic "delegationOfFunctions"
+    heading "Delegation of Functions"
+    p "For assignment of function of President under this section, subject to certain limitations, to Secretary of Homeland Security, see Ex. Ord. No. 13311, § 1(b), July 29, 2003, 68 F.R. 45149, set out as a note under " ["section 482 of this title" -> "/us/usc/t6/s482"] "."
+    hash "e92eb58db11d744c71849f5c937650936e69fb268fd404879e9dae94c5b47c41"
+  }
+  layers {
+    operative "a6c0895546199398afda1fd217f16a2ade7816918591a1b3c3a5313189af3517"
+    enacted "a83f1a6a3ce35fdbc0040abf0fc862d26c61fd2dee2e9f2288178a2b1af7e144"
+    editorial "ddac656386b15f966df6506a91fcc4fb354b8dcc4e9b7c473b7a1e68f773d07b"
+  }
+}

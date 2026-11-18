@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t10/s1133" {
+  within "/us/usc/t10/stA/ptII/ch57"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1133" section {
+    num "1133" "§ 1133."
+    heading "Bronze Star: limitation on persons eligible to receive"
+    chapeau "The decoration known as the “Bronze Star” may only be awarded to a member of a military force who—"
+    provision "/us/usc/t10/s1133/1" paragraph {
+      num "1" "(1)"
+      content "at the time of the events for which the decoration is to be awarded, was serving in a geographic area in which special pay is authorized under section 310 or paragraph (1) or (3) of " ["section 351(a) of title 37" -> "/us/usc/t37/s351/a"] "; or"
+      hash "2a8c3967a7fb7dbd30366d3cc52ecc0eb690ce1703c0f0a2420a67afb54c7ded"
+    }
+    provision "/us/usc/t10/s1133/2" paragraph {
+      num "2" "(2)"
+      content "receives special pay under section 310 or paragraph (1) or (3) of " ["section 351(a) of title 37" -> "/us/usc/t37/s351/a"] " as a result of those events."
+      hash "067c96cbe5408dbf263f916a14fb5d183e62b1e6588576ced40079b87d64e811"
+    }
+    hash "7aa2483a12ea1750556b7ede8f3025f6ef997c5057a3c90a1c9a1ee433f20241"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title V, § 541(a)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–114; amended " ["Pub. L. 111–383, div. A, title V, § 571(a)" -> "/us/pl/111/383/dA/tV/s571/a"] ", Jan. 7, 2011, " ["124 Stat. 4222" -> "/us/stat/124/4222"] ".)"
+  note "/us/usc/t10/s1133/note/editorialNotes/pl.111.383/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2011—" ["Pub. L. 111–383" -> "/us/pl/111/383"] " amended section generally. Prior to amendment, text read as follows: “The decoration known as the ‘Bronze Star’ may only be awarded to a member of the armed forces who is in receipt of special pay under " ["section 310 of title 37" -> "/us/usc/t37/s310"] " at the time of the events for which the decoration is to be awarded or who receives such pay as a result of those events.”"
+    hash "d9c9fb03372ac88b7e1ab65cff8a511026d8044e141804e1bd41eaa50d756a35"
+  }
+  note "/us/usc/t10/s1133/note/statutoryNotes/pl.111.383/effective-date-of-2011-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2011 Amendment"
+    p ["Pub. L. 111–383, div. A, title V, § 571(c)" -> "/us/pl/111/383/dA/tV/s571/c"] ", Jan. 7, 2011, " ["124 Stat. 4223" -> "/us/stat/124/4223"] ", provided that:"
+    quoted "/us/pl/111/383/dA/tV/s571/c" {
+      p "“The amendment made by subsection (a) [amending this section] applies to the award of the Bronze Star after October 30, 2000.”"
+    }
+    hash "e801e0fbb9407fb8cbdc2e6ae5dd38036f6b6a249bc6c68c6313bd1f30464fe2"
+  }
+  layers {
+    operative "7aa2483a12ea1750556b7ede8f3025f6ef997c5057a3c90a1c9a1ee433f20241"
+    enacted "7e05d59ece0aeb855769e34ee7486783877cc3a25c383990fa1e8afc2f2d78ea"
+    editorial "942d79ef824d3308f75a5da44a18d5faf3bda40812d5503dd385f92eadfdc335"
+  }
+}

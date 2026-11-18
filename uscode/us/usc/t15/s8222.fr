@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t15/s8222" {
+  within "/us/usc/t15/ch108/schII"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s8222" section {
+    num "8222" "§ 8222."
+    heading "Regulation of reinsurer solvency"
+    provision "/us/usc/t15/s8222/a" subsection {
+      num "a" "(a)"
+      heading "Domiciliary State regulation"
+      content "If the State of domicile of a reinsurer is an NAIC-accredited State or has financial solvency requirements substantially similar to the requirements necessary for NAIC accreditation, such State shall be solely responsible for regulating the financial solvency of the reinsurer."
+      hash "a9c7100d7252eb047ca2d43982f7cc6ce6665ae3593ad49fe532cccf5ad4f99f"
+    }
+    provision "/us/usc/t15/s8222/b" subsection {
+      num "b" "(b)"
+      heading "Nondomiciliary States"
+      provision "/us/usc/t15/s8222/b/1" paragraph {
+        num "1" "(1)"
+        heading "Limitation on financial information requirements"
+        content "If the State of domicile of a reinsurer is an NAIC-accredited State or has financial solvency requirements substantially similar to the requirements necessary for NAIC accreditation, no other State may require the reinsurer to provide any additional financial information other than the information the reinsurer is required to file with its domiciliary State."
+        hash "7de13ce52997a047550924d47f37b6f368f876b19e997dbd45b5f4ef1b46f863"
+      }
+      provision "/us/usc/t15/s8222/b/2" paragraph {
+        num "2" "(2)"
+        heading "Receipt of information"
+        content "No provision of this section shall be construed as preventing or prohibiting a State that is not the State of domicile of a reinsurer from receiving a copy of any financial statement filed with its domiciliary State."
+        hash "51c70e8665d466e28b0c1e6a8ca2f8088fdaed5236ad55f6f95396ad5d5fde7a"
+      }
+      hash "ef98a82eb0f2058b069beda945dc6452dfd80844bd89ed2b9e4bca1ff2a04093"
+    }
+    hash "5e455c8575b09558f9d39cb0e1d2928a1aeaeaa8e305620492912ed239ec9ddf"
+  }
+  credit "(" ["Pub. L. 111–203, title V, § 532" -> "/us/pl/111/203/tV/s532"] ", July 21, 2010, " ["124 Stat. 1595" -> "/us/stat/124/1595"] ".)"
+  layers {
+    operative "5e455c8575b09558f9d39cb0e1d2928a1aeaeaa8e305620492912ed239ec9ddf"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3c90564890f53037c529f50ba2baab410e90a1da06163f37837a035d5bf4d399"
+  }
+}

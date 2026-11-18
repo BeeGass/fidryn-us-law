@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t31/s1355" {
+  within "/us/usc/t31/stII/ch13/schIII"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s1355" section {
+    num "1355" "§ 1355."
+    heading "Prohibition on use of funds for portraits"
+    provision "/us/usc/t31/s1355/a" subsection {
+      num "a" "(a)"
+      content "No funds appropriated or otherwise made available to the Federal Government may be used to pay for the painting of a portrait of an officer or employee of the Federal Government, including the President, the Vice President, a Member of Congress, the head of an executive agency, or the head of an office of the legislative branch."
+      hash "181e5665c5d6fbef6afa090c60b4c0d805407994a5ea3a88bb287529fd87e9c5"
+    }
+    provision "/us/usc/t31/s1355/b" subsection {
+      num "b" "(b)"
+      chapeau "In this section—"
+      provision "/us/usc/t31/s1355/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “executive agency” has the meaning given the term in " ["section 133 of title 41" -> "/us/usc/t41/s133"] "; and"
+        hash "c03adfb99a07278e45e0d65d80903edbfce52c7f83328c2fa3fcd92b0af7a554"
+      }
+      provision "/us/usc/t31/s1355/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “Member of Congress” includes a Delegate or Resident Commissioner to Congress."
+        hash "3d78f02d194ce54310b071eac85219517b6fa86b7d9fe68bad9f269866963365"
+      }
+      hash "d3d2eaa074e48cbf492442451817ede2c2ed659b7e450db5752867eb1033a846"
+    }
+    hash "2d88fa68572a07a852eb83da0c8cc09f70a91f6f1b4cb91c0c6d5419b63bb490"
+  }
+  credit "(Added " ["Pub. L. 115–158, § 2(a)" -> "/us/pl/115/158/s2/a"] ", Mar. 27, 2018, " ["132 Stat. 1242" -> "/us/stat/132/1242"] ".)"
+  definition "/us/usc/t31/s1355/b/1" {
+    term "executive agency"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t31/s1355"
+    basis enacted
+    borrowed_from "/us/usc/t41/s133"
+  }
+  definition "/us/usc/t31/s1355/b/2" {
+    term "Member of Congress"
+    kind includes
+    words "In this section"
+    region "/us/usc/t31/s1355"
+    basis enacted
+  }
+  layers {
+    operative "2d88fa68572a07a852eb83da0c8cc09f70a91f6f1b4cb91c0c6d5419b63bb490"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "525a9e57fa4473e208b65987bb0c974a6ae5a10982517a4fd5acab4ebfb89a86"
+  }
+}

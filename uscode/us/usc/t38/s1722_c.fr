@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t38/s1722C" {
+  within "/us/usc/t38/ptII/ch17/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1722C" section {
+    num "1722C" "§ 1722C."
+    heading "Copayments: prohibition on collection of copayments for first three mental health care outpatient visits of veterans"
+    provision "/us/usc/t38/s1722C/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition.—"
+      content "Except as provided in subsection (b), notwithstanding " ["section 1710(g) of this title" -> "/us/usc/t38/s1710/g"] " or any other provision of law, the Secretary may not impose or collect a copayment for the first three mental health care outpatient visits of a veteran in a calendar year for which the veteran would otherwise be required to pay a copayment under the laws administered by the Secretary."
+      hash "41fd1c645b968971f8f62ef90a25abddc8caf253b0a73a983b0287fdd16282d4"
+    }
+    provision "/us/usc/t38/s1722C/b" subsection {
+      num "b" "(b)"
+      heading "Copayment for Medications.—"
+      content "The prohibition under subsection (a) shall not apply with respect to the imposition or collection of copayments for medications pursuant to " ["section 1722A of this title" -> "/us/usc/t38/s1722A"] "."
+      hash "215a010a9e2024888c668687d22fe37754fa535a5bb6ca4af84fb3bc6e98845d"
+    }
+    provision "/us/usc/t38/s1722C/c" subsection {
+      num "c" "(c)"
+      heading "Mental Health Care Outpatient Visit Defined.—"
+      content "In this section, the term “mental health care outpatient visit” means an outpatient visit with a qualified mental health professional for the primary purpose of seeking mental health care or treatment for substance abuse disorder."
+      hash "4300e450ecf241863cdd9714b502fdc2c79e8f880c3d01172f1db1f37d11d341"
+    }
+    provision "/us/usc/t38/s1722C/d" subsection {
+      num "d" "(d)"
+      heading "Sunset.—"
+      content "This section shall terminate on the date that is five years after the date of the enactment of the Joseph Maxwell Cleland and Robert Joseph Dole Memorial Veterans Benefits and Health Care Improvement Act of 2022."
+      hash "fe2bfa536d337326da55540bfbaa841725b55ef1a5d954829a1c511b08496e7e"
+    }
+    hash "d933e086a9562638e33b9dc8fd0ca914f6404c845d8d38d90a2220403073a010"
+  }
+  credit "(Added " ["Pub. L. 117–328, div. U, title I, § 193A(a)" -> "/us/pl/117/328/dU/tI/s193A/a"] ", Dec. 29, 2022, " ["136 Stat. 5440" -> "/us/stat/136/5440"] ".)"
+  note "/us/usc/t38/s1722C/note/editorialNotes/pl.117.328/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of the Joseph Maxwell Cleland and Robert Joseph Dole Memorial Veterans Benefits and Health Care Improvement Act of 2022, referred to in subsec. (d), is the date of enactment of " ["Pub. L. 117–328" -> "/us/pl/117/328"] ", which was approved Dec. 29, 2022."
+    hash "6c15a16730a69b104c2c498959632688aec614c60ac10c45e16f0aa84b4eb39c"
+  }
+  note "/us/usc/t38/s1722C/note/statutoryNotes/pl.117.328/effective-date-of-2023-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2023 Amendment"
+    p ["Pub. L. 117–328, div. U, title I, § 193A(b)" -> "/us/pl/117/328/dU/tI/s193A/b"] ", Dec. 29, 2022, " ["136 Stat. 5440" -> "/us/stat/136/5440"] ", provided that:"
+    quoted "/us/pl/117/328/dU/tI/s193A/b" {
+      p "“The amendment made by subsection (a) [enacting this section] shall apply with respect to mental health care outpatient visits occurring on or after the date that is 180 days after the date of the enactment of this Act [Dec. 29, 2022].”"
+    }
+    hash "e151cbe4f968689449299f1c210c97c2288f642a53e5ff3d0feecb62956908ab"
+  }
+  definition "/us/usc/t38/s1722C/c" {
+    term "mental health care outpatient visit"
+    kind means
+    words "In this section"
+    region "/us/usc/t38/s1722C"
+    basis enacted
+  }
+  layers {
+    operative "d933e086a9562638e33b9dc8fd0ca914f6404c845d8d38d90a2220403073a010"
+    enacted "5a198667811e50a774e5f41c7a3e84900937994c93db777aa6086a3548821fd9"
+    editorial "5f34141f924f3970262fee2849d9d9baef03a8de2c90473f2cefdc5eb1181e58"
+  }
+}

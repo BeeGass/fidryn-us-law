@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t31/s5340" {
+  within "/us/usc/t31/stIV/ch53/schIII"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s5340" section {
+    num "5340" "§ 5340."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter, the following definitions shall apply:"
+    provision "/us/usc/t31/s5340/1" paragraph {
+      num "1" "(1)"
+      heading "Department of the treasury law enforcement organizations.—"
+      content "The term “Department of the Treasury law enforcement organizations” has the meaning given to such term in section 9705(o)."
+      hash "1edd78508214ef2efee9c1d0879aaa1f96d9e6f683756083cb11473a06eb63e4"
+    }
+    provision "/us/usc/t31/s5340/2" paragraph {
+      num "2" "(2)"
+      heading "Money laundering and related financial crime.—"
+      chapeau "The term “money laundering and related financial crime”—"
+      provision "/us/usc/t31/s5340/2/A" subparagraph {
+        num "A" "(A)"
+        content "means the movement of illicit cash or cash equivalent proceeds into, out of, or through the United States, or into, out of, or through United States financial institutions, as defined in " ["section 5312 of title 31" -> "/us/usc/t31/s5312"] ", United States Code; or"
+        hash "4a6178e73a78f0c5973cd42edc7e19bee3c6a77214d727a907fcfeb9e529dc2b"
+      }
+      provision "/us/usc/t31/s5340/2/B" subparagraph {
+        num "B" "(B)"
+        content "has the meaning given that term (or the term used for an equivalent offense) under State and local criminal statutes pertaining to the movement of illicit cash or cash equivalent proceeds."
+        hash "e15d8387e82d0c5ea72eaca0a143f927ab2f872203e9248bca5edf2bf6aefa09"
+      }
+      hash "7ed31f529086f657814425b29e7cb0ca8997b89ce28ae581c463f98267f30116"
+    }
+    provision "/us/usc/t31/s5340/3" paragraph {
+      num "3" "(3)"
+      heading "Secretary.—"
+      content "The term “Secretary” means the Secretary of the Treasury."
+      hash "6f40f8ee2ae4e92951c4db20144ffce9ca0f64026cb0b47f79d35154bb3929db"
+    }
+    provision "/us/usc/t31/s5340/4" paragraph {
+      num "4" "(4)"
+      heading "Attorney general.—"
+      content "The term “Attorney General” means the Attorney General of the United States."
+      hash "fbd2aa757217bb9091e936ddd12291b5dea2168f6dd1b76acad1f4374b19dc05"
+    }
+    hash "33fe48a67c0d99dd11bd0c492922d5aa5bf0f2ab747e782b8dccb8f9b98c3880"
+  }
+  credit "(Added " ["Pub. L. 105–310, § 2(a)" -> "/us/pl/105/310/s2/a"] ", Oct. 30, 1998, " ["112 Stat. 2941" -> "/us/stat/112/2941"] "; amended " ["Pub. L. 114–22, title I, § 105(c)(2)(A)(ii)(II)" -> "/us/pl/114/22/tI/s105/c/2/A/ii/II"] ", May 29, 2015, " ["129 Stat. 237" -> "/us/stat/129/237"] ".)"
+  note "/us/usc/t31/s5340/note/editorialNotes/pl.114.22/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2015—Par. (1). " ["Pub. L. 114–22" -> "/us/pl/114/22"] " substituted “section 9705(o)” for “section 9703(p)(1)”."
+    hash "8014440a4567b4180694598355b24573112ac181ace2bf4deeeffc25927dd18c"
+  }
+  definition "/us/usc/t31/s5340/3" {
+    term "Secretary"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t31/stIV/ch53/schIII"
+    basis enacted
+  }
+  definition "/us/usc/t31/s5340/4" {
+    term "Attorney General"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t31/stIV/ch53/schIII"
+    basis enacted
+  }
+  layers {
+    operative "33fe48a67c0d99dd11bd0c492922d5aa5bf0f2ab747e782b8dccb8f9b98c3880"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b64e9c468d08e701081021fdb6a7fd22c623c14e388b2e138cd6e3c1c858499a"
+  }
+}

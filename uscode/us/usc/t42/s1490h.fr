@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t42/s1490h" {
+  within "/us/usc/t42/ch8A/schIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s1490h" section {
+    num "1490h" "§ 1490h."
+    heading "Taxation of property held by Secretary"
+    chapeau "All property subject to a lien held by the United States or the title to which is acquired or held by the Secretary under this subchapter other than property used for administrative purposes shall be subject to taxation by a State, Commonwealth, territory, possession, district, and local political subdivisions in the same manner and to the same extent as other property is taxed: Provided, That no tax shall be imposed or collected on or with respect to any instrument if the tax is based on—"
+    provision "/us/usc/t42/s1490h/1" paragraph {
+      num "1" "(1)"
+      content "the value of any notes or mortgages or other lien instruments held by or transferred to the Secretary;"
+      hash "d8e63259c4ecc2c03a43c7aa210d9e6cc11e1034fbd29351cc831d8bc8032a08"
+    }
+    provision "/us/usc/t42/s1490h/2" paragraph {
+      num "2" "(2)"
+      content "any notes or lien instruments administered under this subchapter which are made, assigned, or held by a person otherwise liable for such tax; or"
+      hash "0c604ed84bdd9632d8de8d3cb5b7e525b4a64fce817e2ca3a2e81904f26a48d4"
+    }
+    provision "/us/usc/t42/s1490h/3" paragraph {
+      num "3" "(3)"
+      content "the value of any property conveyed or transferred to the Secretary, whether as a tax on the instrument, the privilege of conveying or transferring, or the recordation thereof; nor shall the failure to pay or collect any such tax be a ground for refusal to record or file such instruments, or for failure to impart notice, or prevent the enforcement of its provisions in any State or Federal court."
+      hash "8fe8b624caa99b50f283b3049857b4669bc1bda5561abbf8a687738526cfc4da"
+    }
+    hash "e4de4753209bc20c3cff5df86660ab6744015fceaa1c014f2156bd2da9d05f61"
+  }
+  credit "(" ["July 15, 1949, ch. 338" -> "/us/act/1949-07-15/ch338"] ", title V, § 528, as added " ["Pub. L. 95–128, title V, § 512(a)" -> "/us/pl/95/128/tV/s512/a"] ", Oct. 12, 1977, " ["91 Stat. 1142" -> "/us/stat/91/1142"] "; amended " ["Pub. L. 98–479, title II, § 204(c)(3)" -> "/us/pl/98/479/tII/s204/c/3"] ", Oct. 17, 1984, " ["98 Stat. 2233" -> "/us/stat/98/2233"] ".)"
+  note "/us/usc/t42/s1490h/note/editorialNotes/pl.98.479/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1984—" ["Pub. L. 98–479" -> "/us/pl/98/479"] " substituted “property held by Secretary” for “Farmers Home Administration-held property” in section catchline."
+    hash "6cc66db31d764610882dd7ad07327691885e6703a5092c22cfd0400ca93d08db"
+  }
+  note "/us/usc/t42/s1490h/note/statutoryNotes/pl.95.128/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 95–128, title V, § 512(c)" -> "/us/pl/95/128/tV/s512/c"] ", Oct. 12, 1977, " ["91 Stat. 1142" -> "/us/stat/91/1142"] ", provided that:"
+    quoted "/us/pl/95/128/tV/s512/c" {
+      p "“The amendment made by subsection (a) [enacting this section] shall become effective as of January 1, 1977.”"
+    }
+    hash "5b171b6ab841d51f58acb93b2a7f1f2ec037728d6d05d97f5afc562255101ec0"
+  }
+  note "/us/usc/t42/s1490h/note/statutoryNotes/pl.95.128/refund-of-tax-payments-prior-to-october-12-1977-barred-feder" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Refund of Tax Payments Prior to October 12, 1977, Barred; Federal Officers or Employees Not Liable for Such Payments"
+    p ["Pub. L. 95–128, title V, § 512(b)" -> "/us/pl/95/128/tV/s512/b"] ", Oct. 12, 1977, " ["91 Stat. 1142" -> "/us/stat/91/1142"] ", provided that:"
+    quoted "/us/pl/95/128/tV/s512/b" {
+      p "“Notwithstanding any other provision of law, no State, Commonwealth, territory, possession, district, or local political subdivision which has received, prior to the date of enactment of this Act [Oct. 12, 1977], tax payments from the Department of Agriculture based on property held by the Farmers Home Administration shall be liable for, or be obligated to refund, the amount of any such payment, which, if it had been made after the date of enactment of this Act, would have been authorized by the provisions of section 528 of the Housing Act of 1949 [this section], and no officer or employee of the United States shall incur or be under any liability by reason of having made or authorized any such payments.”"
+    }
+    hash "4cf3a237b083f82757b997b14a6d3388e8091ecb8e7bf7dc11bf54d7b963dd25"
+  }
+  layers {
+    operative "e4de4753209bc20c3cff5df86660ab6744015fceaa1c014f2156bd2da9d05f61"
+    enacted "6cf7b431bb5a0950c9f2fcbe667c61b64a068c55f1691043a2486767aaf9026d"
+    editorial "58600a1c4ca5bf52a894d924fc7367dfcb7d0b760f575b3ec036eb5062cebbe8"
+  }
+}

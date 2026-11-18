@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t38/s7299" {
+  within "/us/usc/t38/ptV/ch72/schV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7299" section {
+    num "7299" "§ 7299."
+    heading "Limitation on activities of retired judges"
+    provision "/us/usc/t38/s7299/a" subsection {
+      num "a" "(a)"
+      content "A retired judge of the Court who is recall-eligible under " ["section 7257 of this title" -> "/us/usc/t38/s7257"] " and who in the practice of law represents (or supervises or directs the representation of) a client in making any claim relating to veterans’ benefits against the United States or any agency thereof shall, pursuant to such section, be considered to have declined recall service and be removed from the status of a recall-eligible judge. The pay of such a judge, pursuant to " ["section 7296 of this title" -> "/us/usc/t38/s7296"] ", shall be the pay of the judge at the time of the removal from recall status."
+      hash "499b18611d59cc98a70f2a505ab440d57385335637b93238b3f4f27a620337fb"
+    }
+    provision "/us/usc/t38/s7299/b" subsection {
+      num "b" "(b)"
+      content "A recall-eligible judge shall be considered to be an officer or employee of the United States, but only during periods when the judge is serving in recall status. Any prohibition, limitation, or restriction that would otherwise apply to the activities of a recall-eligible judge shall apply only during periods when the judge is serving in recall status."
+      hash "522e8edb234f20f550924cb9785d35a0c37d6d6dffb717bc78ec263d8795163d"
+    }
+    hash "9fa8b5d9321361472fafe99ffa81b22e64a1a183a718fda37d893449cd1c43d8"
+  }
+  credit "(Added " ["Pub. L. 106–117, title X, § 1024(a)" -> "/us/pl/106/117/tX/s1024/a"] ", Nov. 30, 1999, " ["113 Stat. 1593" -> "/us/stat/113/1593"] ".)"
+  layers {
+    operative "9fa8b5d9321361472fafe99ffa81b22e64a1a183a718fda37d893449cd1c43d8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ef65ce2ebf5fe805353ae00f38a4b412e24fb847bbb4813f09785ba1e37640ff"
+  }
+}

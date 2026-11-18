@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t15/s7408" {
+  within "/us/usc/t15/ch100"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7408" section {
+    num "7408" "§ 7408."
+    heading "National Academy of Sciences study on computer and network security in critical infrastructures"
+    provision "/us/usc/t15/s7408/a" subsection {
+      num "a" "(a)"
+      heading "Study"
+      chapeau "Not later than 3 months after November 27, 2002, the Director of the National Institute of Standards and Technology shall enter into an arrangement with the National Research Council of the National Academy of Sciences to conduct a study of the vulnerabilities of the Nation’s network infrastructure and make recommendations for appropriate improvements. The National Research Council shall—"
+      provision "/us/usc/t15/s7408/a/1" paragraph {
+        num "1" "(1)"
+        content "review existing studies and associated data on the architectural, hardware, and software vulnerabilities and interdependencies in United States critical infrastructure networks;"
+        hash "6d36a2ece8bd2cd321cab957cb4b3cc707966b2c9faeb43308951aea36980a48"
+      }
+      provision "/us/usc/t15/s7408/a/2" paragraph {
+        num "2" "(2)"
+        content "identify and assess gaps in technical capability for robust critical infrastructure network security and make recommendations for research priorities and resource requirements; and"
+        hash "cf100ca7b786c0b6cc5497428d02461f8ba38c0aa2feab277a07aae56564e540"
+      }
+      provision "/us/usc/t15/s7408/a/3" paragraph {
+        num "3" "(3)"
+        content "review any and all other essential elements of computer and network security, including security of industrial process controls, to be determined in the conduct of the study."
+        hash "34c47363696c3480f2522b3c1858224eaf83d2fc4f0fc59a38b10329453a976b"
+      }
+      hash "9968b8baafbf417b2e7022e3b8b0d058f4b563c09b3f57bc814186c27a11b90b"
+    }
+    provision "/us/usc/t15/s7408/b" subsection {
+      num "b" "(b)"
+      heading "Report"
+      content "The Director of the National Institute of Standards and Technology shall transmit a report containing the results of the study and recommendations required by subsection (a) to the Senate Committee on Commerce, Science, and Transportation and the House of Representatives Committee on Science not later than 21 months after November 27, 2002."
+      hash "82c2e110fc26694ee92f4cc98dba746912d097bd72c76d667106ae4a2b9c5038"
+    }
+    provision "/us/usc/t15/s7408/c" subsection {
+      num "c" "(c)"
+      heading "Security"
+      content "The Director of the National Institute of Standards and Technology shall ensure that no information that is classified is included in any publicly released version of the report required by this section."
+      hash "85553dfa22fe39c52fa3154429b1eaaa71ba21d45308f81d936f3b08c313d090"
+    }
+    provision "/us/usc/t15/s7408/d" subsection {
+      num "d" "(d)"
+      heading "Authorization of appropriations"
+      content "There are authorized to be appropriated to the Secretary of Commerce for the National Institute of Standards and Technology for the purposes of carrying out this section, $700,000."
+      hash "73a23f83c1113141ee58bf0c41d6a4402b1ed30b907fd7dcd63ef5925ddf5735"
+    }
+    hash "ab2f844f7e9cbc0a4cc245416fa0649460a64147fd7356ca8b90236ff2641175"
+  }
+  credit "(" ["Pub. L. 107–305, § 12" -> "/us/pl/107/305/s12"] ", Nov. 27, 2002, " ["116 Stat. 2380" -> "/us/stat/116/2380"] ".)"
+  note "/us/usc/t15/s7408/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011."
+    hash "f65b516cd36f3f6a1e0ff467e7507cf17d6c88f83dcc2aef7a146886053948ba"
+  }
+  layers {
+    operative "ab2f844f7e9cbc0a4cc245416fa0649460a64147fd7356ca8b90236ff2641175"
+    enacted "5b28624f4a4dadccb3efa6a95e5d134e520b271c933b7dd9813d7c5202636841"
+    editorial "89b7c38ee867d4f03f3320fa670cbfece291528d561d49c3d77c88911b416885"
+  }
+}

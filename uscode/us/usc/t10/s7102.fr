@@ -1,0 +1,90 @@
+edition 2
+module "/us/usc/t10/s7102" {
+  within "/us/usc/t10/stB/ptII/ch711"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s7102" section {
+    num "7102" "§ 7102."
+    heading "Congressional notification of significant Army force structure changes"
+    provision "/us/usc/t10/s7102/a" subsection {
+      num "a" "(a)"
+      heading "Notification Required.—"
+      content "Except as provided in subsection (c), the Secretary of the Army shall submit to the congressional defense committees written notification of any decision to make a significant change to Army force structure prior to implementing or announcing such change."
+      hash "14daa70591adb7307e039ad9138235afe6a4a514c8d480a715f0a8dbe69249a9"
+    }
+    provision "/us/usc/t10/s7102/b" subsection {
+      num "b" "(b)"
+      heading "Contents.—"
+      chapeau "A notification required under subsection (a) shall include each of the following:"
+      provision "/us/usc/t10/s7102/b/1" paragraph {
+        num "1" "(1)"
+        content "The justification for the planned change."
+        hash "3d19518133cfcd9afb6b3b5cda833bc60fd83ba11963c3c302283789343e9188"
+      }
+      provision "/us/usc/t10/s7102/b/2" paragraph {
+        num "2" "(2)"
+        content "A description of the details of the planned change and timing for implementation."
+        hash "01ea8b52cb271c75fd8610ef745ebad3ee31c51a6fc2d2c407ffc97ca5d46dbe"
+      }
+      provision "/us/usc/t10/s7102/b/3" paragraph {
+        num "3" "(3)"
+        content "A description of the operational implications of the planned change."
+        hash "d3280e966b9234a342444814b82fa07b280573d75dbd89459e8c22b023d17e4a"
+      }
+      provision "/us/usc/t10/s7102/b/4" paragraph {
+        num "4" "(4)"
+        content "The estimated costs of such change."
+        hash "2986206d4815893905403d7ecea1c687d891caf17fe89e1c322d244fefb9919f"
+      }
+      hash "48230377e44a52a9dd15c8baad0eea18746a903f9a224f0023c51e5904e5337e"
+    }
+    provision "/us/usc/t10/s7102/c" subsection {
+      num "c" "(c)"
+      heading "Exception.—"
+      content "The notification requirement under subsection (a) shall not apply if the Secretary of Defense certifies to the congressional defense committees in advance that the planned Army force structure change must be implemented immediately for reasons of military urgency."
+      hash "12f0584604f0d664e35819e297d29ea60c15bcad24e567338182435027a69e9b"
+    }
+    provision "/us/usc/t10/s7102/d" subsection {
+      num "d" "(d)"
+      heading "Definition of Significant Change to Army Force Structure.—"
+      chapeau "In this section, the term “significant change to Army force structure” means—"
+      provision "/us/usc/t10/s7102/d/1" paragraph {
+        num "1" "(1)"
+        content "a change in the number, type, or component of brigade-level organizations or higher-echelon headquarters;"
+        hash "c441c4a55ba4ff7d0b89c513987d361077dd2c8b9cceea319d936cbd9bddf4c3"
+      }
+      provision "/us/usc/t10/s7102/d/2" paragraph {
+        num "2" "(2)"
+        content "a change in the number or component of theater-level capabilities, such as a multi-domain task force, Terminal High Altitude Area Defense, long range fires unit, or headquarters; or"
+        hash "f9de5db21b32002a517482e6ec13e7c86a70b9eebbd460cdb8436274eb69de91"
+      }
+      provision "/us/usc/t10/s7102/d/3" paragraph {
+        num "3" "(3)"
+        content "a permanent or temporary activation or inactivation of an experimental unit or brigade-size or higher task force."
+        hash "935285def4f8878ff686554e1371356f8759b2f3736687ceca9dd5a5351d0838"
+      }
+      hash "f9d583a4fbb5dd09cb8c5c5b8c43e21075648d989531ace4a352b5504c47bfc1"
+    }
+    hash "2327e4804f8eeb845355f73578fdbc0a6fcf1a06d8c8f3103b36220800a791c4"
+  }
+  credit "(Added " ["Pub. L. 117–81, div. A, title X, § 1044(a)(1)" -> "/us/pl/117/81/dA/tX/s1044/a/1"] ", Dec. 27, 2021, " ["135 Stat. 1904" -> "/us/stat/135/1904"] ".)"
+  note "/us/usc/t10/s7102/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 7102 to 7104 were renumbered sections 8592 to 8594 of this title, respectively."
+    hash "582336e64d61e2bef00042f4ab5c508cf590b45ad77a38299a220275930e45b2"
+  }
+  definition "/us/usc/t10/s7102/d" {
+    term "significant change to Army force structure"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s7102"
+    basis enacted
+  }
+  layers {
+    operative "2327e4804f8eeb845355f73578fdbc0a6fcf1a06d8c8f3103b36220800a791c4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9f05d748e3005aa9de64e1248702aba9038a760376f149079795e1fdd71a176c"
+  }
+}

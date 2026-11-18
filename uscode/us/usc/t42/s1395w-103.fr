@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t42/s1395w–103" {
+  within "/us/usc/t42/ch7/schXVIII/ptD/spt1"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s1395w–103" section {
+    num "1395w–103" "§ 1395w–103."
+    heading "Access to a choice of qualified prescription drug coverage"
+    provision "/us/usc/t42/s1395w–103/a" subsection {
+      num "a" "(a)"
+      heading "Assuring access to a choice of coverage"
+      provision "/us/usc/t42/s1395w–103/a/1" paragraph {
+        num "1" "(1)"
+        heading "Choice of at least two plans in each area"
+        content "The Secretary shall ensure that each part D eligible individual has available, consistent with paragraph (2), a choice of enrollment in at least 2 qualifying plans (as defined in paragraph (3)) in the area in which the individual resides, at least one of which is a prescription drug plan. In any such case in which such plans are not available, the part D eligible individual shall be given the opportunity to enroll in a fallback prescription drug plan."
+        hash "016e2c28ad1f2fe30d45907e6d6977d55dc3357a935e8ceb38ab6e6ed430beb3"
+      }
+      provision "/us/usc/t42/s1395w–103/a/2" paragraph {
+        num "2" "(2)"
+        heading "Requirement for different plan sponsors"
+        content "The requirement in paragraph (1) is not satisfied with respect to an area if only one entity offers all the qualifying plans in the area."
+        hash "4f883779c03888224a3daef4cb7e6344722b5c3306096f29fb38410f7a9e998f"
+      }
+      provision "/us/usc/t42/s1395w–103/a/3" paragraph {
+        num "3" "(3)"
+        heading "Qualifying plan defined"
+        chapeau "For purposes of this section, the term “qualifying plan” means—"
+        provision "/us/usc/t42/s1395w–103/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "a prescription drug plan; or"
+          hash "4bc914bd360abe5589192968d6a0e46b189474b4fb1f2e788add17f41b1ea0d3"
+        }
+        provision "/us/usc/t42/s1395w–103/a/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "an MA–PD plan described in " ["section 1395w–21(a)(2)(A)(i) of this title" -> "/us/usc/t42/s1395w–21/a/2/A/i"] " that provides—"
+          provision "/us/usc/t42/s1395w–103/a/3/B/i" clause {
+            num "i" "(i)"
+            content "basic prescription drug coverage; or"
+            hash "b6562038caf809217eb694644a47c9a19ed461543dc38eeac401036295eead27"
+          }
+          provision "/us/usc/t42/s1395w–103/a/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "qualified prescription drug coverage that provides supplemental prescription drug coverage so long as there is no MA monthly supplemental beneficiary premium applied under the plan, due to the application of a credit against such premium of a rebate under " ["section 1395w–24(b)(1)(C) of this title" -> "/us/usc/t42/s1395w–24/b/1/C"] "."
+            hash "588e46319670b43820fa237531c0cc38aa44c9d978dd03f2d2192a07ec81dce0"
+          }
+          hash "be054f95fdbd36d83e4e479a494a3af6057b2a0dd6aa68f81b84f2b8a0e5fb13"
+        }
+        hash "8f9b40e2e951fa858ed7c52e76dd467248621e6d620f1d6c4b238cd512f7d075"
+      }
+      hash "6d1868618e762a5f988d76a4750950120c128d0af90644109d4dc7b4e7a71fd3"
+    }
+    provision "/us/usc/t42/s1395w–103/b" subsection {
+      num "b" "(b)"
+      heading "Flexibility in risk assumed and application of fallback plan"
+      chapeau "In order to ensure access pursuant to subsection (a) in an area—"
+      provision "/us/usc/t42/s1395w–103/b/1" paragraph {
+        num "1" "(1)"
+        content "the Secretary may approve limited risk plans under " ["section 1395w–111(f) of this title" -> "/us/usc/t42/s1395w–111/f"] " for the area; and"
+        hash "4d62c21f31ae53335f72dd96d96be4142306e7dd4b6fae50fee236bc1898c630"
+      }
+      provision "/us/usc/t42/s1395w–103/b/2" paragraph {
+        num "2" "(2)"
+        content "only if such access is still not provided in the area after applying paragraph (1), the Secretary shall provide for the offering of a fallback prescription drug plan for that area under " ["section 1395w–111(g) of this title" -> "/us/usc/t42/s1395w–111/g"] "."
+        hash "eb8b6423ff04b4d9dd8a346a74b4712a40bedf28bb7666e065e2af50e10bd3f0"
+      }
+      hash "56dff2f0dae701368fc7cd3374c8dd17a807159cb83acf60d23ce81f9bc742ce"
+    }
+    hash "fd684b5ff1baf72aa5f26c75a6d38df34a8134479d2cdfc3f2d471dc9b28c01d"
+  }
+  credit "(" ["Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", title XVIII, § 1860D–3, as added " ["Pub. L. 108–173, title I, § 101(a)(2)" -> "/us/pl/108/173/tI/s101/a/2"] ", Dec. 8, 2003, " ["117 Stat. 2081" -> "/us/stat/117/2081"] ".)"
+  definition "/us/usc/t42/s1395w–103/a/3" {
+    term "qualifying plan"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t42/s1395w–103"
+    basis restated
+  }
+  layers {
+    operative "fd684b5ff1baf72aa5f26c75a6d38df34a8134479d2cdfc3f2d471dc9b28c01d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "50a69c1dab8bb50de209aaaceffc06d2620ac3bce4ffb919e029a3a76aba0a95"
+  }
+}

@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t10/s2200j" {
+  within "/us/usc/t10/stA/ptIII/ch113"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2200j" section {
+    num "2200j" "§ 2200j."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t10/s2200j/1" paragraph {
+      num "1" "(1)"
+      content "The term “program” means the Defense Civilian Training Corps program established under section 2200g."
+      hash "89d85bd27e1f66f13880adb6d4771d507d9c8e5cd2c478219d9573182641cdd4"
+    }
+    provision "/us/usc/t10/s2200j/2" paragraph {
+      num "2" "(2)"
+      content "The term “member of the program” means a student at an accredited civilian educational institution who is enrolled in the program."
+      hash "d7d7eb3dad53f49402e815a96f6c202533bc3374c33ab5f1bb5876ece193055c"
+    }
+    hash "063a70ec53e7211b68c9f9ec808f38a22c9e54244fa11525ac0318b48ebf783d"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title VIII, § 860(a)" -> "/us/pl/116/92/dA/tVIII/s860/a"] ", Dec. 20, 2019, " ["133 Stat. 1514" -> "/us/stat/133/1514"] "; amended " ["Pub. L. 116–283, div. A, title X, § 1081(a)(4)(A)" -> "/us/pl/116/283/dA/tX/s1081/a/4/A"] ", Jan. 1, 2021, " ["134 Stat. 3870" -> "/us/stat/134/3870"] ".)"
+  note "/us/usc/t10/s2200j/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—" ["Pub. L. 116–283" -> "/us/pl/116/283"] " substituted “§” for “SEC.” in section designation."
+    hash "1ecbae53275ea64b96f60acbf277c82ef9f9b7a858354765205ef73f28ec383d"
+  }
+  definition "/us/usc/t10/s2200j/1" {
+    term "program"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch113"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2200j/2" {
+    term "member of the program"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch113"
+    basis enacted
+  }
+  layers {
+    operative "063a70ec53e7211b68c9f9ec808f38a22c9e54244fa11525ac0318b48ebf783d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e5d9f47ac2ebf4412b0675adebe3fce92c9c84d259555aefef350dc2127d52fe"
+  }
+}

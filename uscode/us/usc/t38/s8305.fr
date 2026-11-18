@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t38/s8305" {
+  within "/us/usc/t38/ptVI/ch83"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s8305" section {
+    num "8305" "§ 8305."
+    heading "Savings provision"
+    provision "/us/usc/t38/s8305/a" subsection {
+      num "a" "(a)"
+      content "Nothing contained in this chapter shall be construed to repeal or modify any law authorizing the acceptance of devises, bequests, or gifts to the United States for their own use and benefit or for any particular purpose specified by the donors or testators."
+      hash "44db0fe7d65704fd3e8b1c94fc795476080bb47f12a472312895851de471036b"
+    }
+    provision "/us/usc/t38/s8305/b" subsection {
+      num "b" "(b)"
+      content "Whenever the United States receives property and it appears that it is, or shall have been, the intention of the testator or donor that such devise, bequest, or gift be for the benefit of those persons described in " ["section 8301 of this title" -> "/us/usc/t38/s8301"] ", or any particular hospital or other institution operated primarily for their benefit, such property or the proceeds thereof shall be credited to the General Post Fund, and shall be used or disbursed in accordance with the provisions of this chapter."
+      hash "edefb6f096e44691933925cd6b944bb7f8e0221ada63f1da6bc26f0fb59cfee1"
+    }
+    hash "4a48f8409fc6cf5bddca169542af1063f0a040d2559add83cf149e20fe9dccea"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1255" -> "/us/stat/72/1255"] ", § 5105; renumbered § 8305 and amended " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239.)"
+  note "/us/usc/t38/s8305/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40, § 402(b)(1)" -> "/us/pl/102/40/s402/b/1"] ", renumbered " ["section 5105 of this title" -> "/us/usc/t38/s5105"] " as this section."
+    p "Subsec. (b). " ["Pub. L. 102–40, § 402(d)(1)" -> "/us/pl/102/40/s402/d/1"] ", substituted “8301” for “5101”."
+    hash "161752719fda4a349d1116818349a267123ad6726472ee52daf73ffc7462f6a8"
+  }
+  layers {
+    operative "4a48f8409fc6cf5bddca169542af1063f0a040d2559add83cf149e20fe9dccea"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "be019ad7a6590d4aea5e9f12f808feebc9639b8d1adf272279c01737449d9b28"
+  }
+}

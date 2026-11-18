@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t34/s10721" {
+  within "/us/usc/t34/stI/ch101/schXXXIX"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s10721" section {
+    num "10721" "§ 10721."
+    heading "Establishment of grant program"
+    provision "/us/usc/t34/s10721/a" subsection {
+      num "a" "(a)"
+      heading "Authorization"
+      content "The Director of the Bureau of Justice Assistance is authorized to enter into a cooperative agreement with or make a grant to an eligible entity for the purpose of improving the identification, investigation, and prosecution of white collar crime (including each category of such crimes set forth in paragraphs (1) through (3) of subsection (b)) by providing comprehensive, direct, and practical training and technical assistance to law enforcement officers, investigators, auditors and prosecutors in States and units of local government."
+      hash "b6723a7caa9751aefcac0af06bd9a7349e39a17a36be0557bb0620750f565a19"
+    }
+    provision "/us/usc/t34/s10721/b" subsection {
+      num "b" "(b)"
+      heading "White collar crime defined"
+      chapeau "For purposes of this subchapter, the term “white collar crime” includes—"
+      provision "/us/usc/t34/s10721/b/1" paragraph {
+        num "1" "(1)"
+        content "high-tech crime, including cyber and electronic crime and related threats;"
+        hash "c6659330257439a246b4e5fbabb58b50c56ab3cf520e7ced8ee71eb9b2311bea"
+      }
+      provision "/us/usc/t34/s10721/b/2" paragraph {
+        num "2" "(2)"
+        content "economic crime, including financial fraud and mortgage fraud; and"
+        hash "50e0a205939823d18fb584d71e280ab6a8d9275d55e53d1bb6497d27dde6428e"
+      }
+      provision "/us/usc/t34/s10721/b/3" paragraph {
+        num "3" "(3)"
+        content "Internet-based crime against children and child pornography."
+        hash "2cb303230208628390824748401a2090584a70200706ad5121fef1df593d717e"
+      }
+      hash "be4cf2ca0fdae7fcbc29c75912ba47851e3030c446e73d9a09e22c07db6bff52"
+    }
+    hash "93aa0549a5fcb669cbce856b0a9686e3dfa7de0fa6aeee395e42588627689c89"
+  }
+  credit "(" ["Pub. L. 90–351, title I, § 3031" -> "/us/pl/90/351/tI/s3031"] ", as added " ["Pub. L. 115–76, § 3(a)" -> "/us/pl/115/76/s3/a"] ", Nov. 2, 2017, " ["131 Stat. 1247" -> "/us/stat/131/1247"] ".)"
+  note "/us/usc/t34/s10721/note/statutoryNotes/pl.90.351/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p "For short title of part MM of title I of " ["Pub. L. 90–351" -> "/us/pl/90/351"] ", which is classified to this subchapter, as the “National White Collar Crime Control Act of 2017”, see " ["section 3030 of Pub. L. 90–351" -> "/us/pl/90/351/s3030"] ", set out as a Short Title of 1968 Act note under " ["section 10101 of this title" -> "/us/usc/t34/s10101"] "."
+    hash "92e0f926dee510a59ba3125a3bd8f28872eb90375009326f2e091f620b3a6eaa"
+  }
+  definition "/us/usc/t34/s10721/b" {
+    term "white collar crime"
+    kind includes
+    words "For purposes of this subchapter"
+    region "/us/usc/t34/stI/ch101/schXXXIX"
+    basis restated
+  }
+  layers {
+    operative "93aa0549a5fcb669cbce856b0a9686e3dfa7de0fa6aeee395e42588627689c89"
+    enacted "5e4a5b031a4cb8287e3eb141863390c7fae7ef330c02631b9086ed64d54ce3af"
+    editorial "8929308cd45cc33a000144be15b7f3f9d3ee43d71312ee7fff724305c0730e62"
+  }
+}
