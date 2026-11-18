@@ -39,8 +39,8 @@ module "/us/usc/t16/s2206" {
       provision "/us/usc/t16/s2206/a/2" paragraph {
         num "2" "(2)"
         heading "Natural disaster"
-        content "The term “natural disaster” includes wildfires, hurricanes or excessive winds, drought, ice storms or blizzards, floods, or other resource-impacting events, as determined by the Secretary."
-        hash "896755e545f78ec7e448968b925ba065cf109c9b8a7b2c51ac62f5a81c37c863"
+        content "The term “natural disaster” includes wildfires (including a wildfire that is not caused naturally, if the damage is caused by the spread of the wildfire due to natural causes, and a wildfire that is caused by the Federal Government), hurricanes or excessive winds, drought, ice storms or blizzards, floods, or other resource-impacting events, as determined by the Secretary."
+        hash "7e4dde99aefd51b540d592f416707e4c80ad57b5b1e3b12deadfa28285555a8e"
       }
       provision "/us/usc/t16/s2206/a/3" paragraph {
         num "3" "(3)"
@@ -58,7 +58,7 @@ module "/us/usc/t16/s2206" {
         }
         hash "2006193814812209ac9c52f5f31c253dba5938cdcd1eddd641333cf94b3db6b4"
       }
-      hash "ad67d8f0536b2b5d8501607234daa1bcefc009dfea518831f178671c17301614"
+      hash "1c70814ff72ec8a6039e34bf31c27bbfd2dc43fed653b60d08cb7bafd7edf1bf"
     }
     provision "/us/usc/t16/s2206/b" subsection {
       num "b" "(b)"
@@ -80,13 +80,30 @@ module "/us/usc/t16/s2206" {
     }
     provision "/us/usc/t16/s2206/e" subsection {
       num "e" "(e)"
+      heading "Advance payments"
+      provision "/us/usc/t16/s2206/e/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The Secretary shall give an owner of nonindustrial private forest land the option of receiving, before the owner carries out emergency measures under this section, not more than 75 percent of the cost of the emergency measures, as determined by the Secretary."
+        hash "70f3abe53225ec3eb2069a1ba49f887779f283a985784fab1143ef3c6f7e019d"
+      }
+      provision "/us/usc/t16/s2206/e/2" paragraph {
+        num "2" "(2)"
+        heading "Return of funds"
+        content "If the funds provided under paragraph (1) are not expended by the end of the 180-day period beginning on the date on which the owner of nonindustrial private forest land receives those funds, the funds shall be returned within a reasonable timeframe, as determined by the Secretary."
+        hash "37336698e3f13a7b8e7ed862d16577ed040131bc052953cd4d0a40328d9aa95e"
+      }
+      hash "4e4e24695c3addb765a663611cef50648819ac6438cebf26196f13d86f823f39"
+    }
+    provision "/us/usc/t16/s2206/f" subsection {
+      num "f" "(f)"
       heading "Authorization of appropriations"
       content "There are authorized to be appropriated to the Secretary such funds as may be necessary to carry out this section. Amounts so appropriated shall remain available until expended."
-      hash "4ae2c93e6e5866f4061897cd49a473e1ec8dd0aeb87efd9f57670053e7730a05"
+      hash "c6e6b0a75a2925286d233dc7e1403a763140c574bfd6aa9f0355ba7d66c54c49"
     }
-    hash "4928f3b404b9f823a00673dc06846180f548a4847d602cee1b91273e4d76634e"
+    hash "90a0370afc94e5182fa172f4181cfb778c18ee3f484e8ea8ac4cbdc42a395f0d"
   }
-  credit "(" ["Pub. L. 95–334, title IV, § 407" -> "/us/pl/95/334/tIV/s407"] ", as added " ["Pub. L. 110–234, title VIII, § 8203(a)" -> "/us/pl/110/234/tVIII/s8203/a"] ", May 22, 2008, " ["122 Stat. 1290" -> "/us/stat/122/1290"] ", and " ["Pub. L. 110–246, § 4(a)" -> "/us/pl/110/246/s4/a"] ", title VIII, § 8203(a), June 18, 2008, " ["122 Stat. 1664" -> "/us/stat/122/1664"] ", 2051; amended " ["Pub. L. 115–334, title II, § 2403(a)(2)(B)" -> "/us/pl/115/334/tII/s2403/a/2/B"] ", Dec. 20, 2018, " ["132 Stat. 4571" -> "/us/stat/132/4571"] ".)"
+  credit "(" ["Pub. L. 95–334, title IV, § 407" -> "/us/pl/95/334/tIV/s407"] ", as added " ["Pub. L. 110–234, title VIII, § 8203(a)" -> "/us/pl/110/234/tVIII/s8203/a"] ", May 22, 2008, " ["122 Stat. 1290" -> "/us/stat/122/1290"] ", and " ["Pub. L. 110–246, § 4(a)" -> "/us/pl/110/246/s4/a"] ", title VIII, § 8203(a), June 18, 2008, " ["122 Stat. 1664" -> "/us/stat/122/1664"] ", 2051; amended " ["Pub. L. 115–334, title II, § 2403(a)(2)(B)" -> "/us/pl/115/334/tII/s2403/a/2/B"] ", Dec. 20, 2018, " ["132 Stat. 4571" -> "/us/stat/132/4571"] "; " ["Pub. L. 119–102, § 3" -> "/us/pl/119/102/s3"] ", July 12, 2026, " ["140 Stat. 986" -> "/us/stat/140/986"] ".)"
   note "/us/usc/t16/s2206/note/editorialNotes/pl.110.234/codification" editorial {
     group editorialNotes
     topic "codification"
@@ -94,12 +111,14 @@ module "/us/usc/t16/s2206" {
     p ["Pub. L. 110–234" -> "/us/pl/110/234"] " and " ["Pub. L. 110–246" -> "/us/pl/110/246"] " enacted identical sections. " ["Pub. L. 110–234" -> "/us/pl/110/234"] " was repealed by " ["section 4(a) of Pub. L. 110–246" -> "/us/pl/110/246/s4/a"] "."
     hash "93b679281a0c259813b3035cfdc5662ee4b61d91ec41738132d0c398f6a9df8f"
   }
-  note "/us/usc/t16/s2206/note/editorialNotes/pl.115.334/amendments" editorial {
+  note "/us/usc/t16/s2206/note/editorialNotes/pl.119.102/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(2). " ["Pub. L. 119–102, § 3(1)" -> "/us/pl/119/102/s3/1"] ", substituted “wildfires (including a wildfire that is not caused naturally, if the damage is caused by the spread of the wildfire due to natural causes, and a wildfire that is caused by the Federal Government),” for “wildfires,”."
+    p "Subsecs. (e), (f). " ["Pub. L. 119–102, § 3(2)" -> "/us/pl/119/102/s3/2"] ", (3), added subsec. (e) and redesignated former subsec. (e) as (f)."
     p "2018—Subsec. (a)(4). " ["Pub. L. 115–334" -> "/us/pl/115/334"] " struck out par. (4). Text read as follows: “The term ‘Secretary’ means the Secretary of Agriculture.”"
-    hash "b01421e228cf74523d1630e0123328ac48c5a354588e5b1c7085ac2e681d340b"
+    hash "28730ff91cdaeae30097e31d1a10e89325955f3b4a38336051957d658774a046"
   }
   note "/us/usc/t16/s2206/note/statutoryNotes/pl.110.234/effective-date" enacted {
     group statutoryNotes
@@ -141,8 +160,8 @@ module "/us/usc/t16/s2206" {
     basis restated
   }
   layers {
-    operative "4928f3b404b9f823a00673dc06846180f548a4847d602cee1b91273e4d76634e"
+    operative "90a0370afc94e5182fa172f4181cfb778c18ee3f484e8ea8ac4cbdc42a395f0d"
     enacted "e95228ae48fb49206f256278cd1879e07be33e821dbf97b42ed59fb0b8326866"
-    editorial "f4e7ae7dd647ce93375f883e7b89e2dadae382221a933dd6404ecd4dae959634"
+    editorial "476de4ffef2d1ef959077cc7d3eaf5bad2f0c752d0d166e3f7ec6cafa64f93c3"
   }
 }
