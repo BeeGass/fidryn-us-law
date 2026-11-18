@@ -12,8 +12,8 @@ module "/us/usc/t15/s78p" {
       provision "/us/usc/t15/s78p/a/1" paragraph {
         num "1" "(1)"
         heading "Directors, officers, and principal stockholders required to file"
-        content "Every person who is directly or indirectly the beneficial owner of more than 10 percent of any class of any equity security (other than an exempted security) which is registered pursuant to section 78l of this title, or who is a director or an officer of the issuer of such security, shall file the statements required by this subsection with the Commission."
-        hash "4f3805a38ab5288366df7bb9c4e5fbfbe619129245f03d415ae5817ae466bbee"
+        content "Every person who is directly or indirectly the beneficial owner of more than 10 percent of any class of any equity security (other than an exempted security) which is registered pursuant to section 78l of this title, or who is a director or an officer of the issuer of such security (including, solely for the purposes of this subsection, every person who is a director or an officer of a foreign private issuer, as that term is defined in section 240.3b–4 of title 17, Code of Federal Regulations, or any successor regulation), shall file the statements required by this subsection with the Commission."
+        hash "a95511e9b40638d7ce4b7b971418ca7226764c89aeb8488f11b44c9424e6873a"
       }
       provision "/us/usc/t15/s78p/a/2" paragraph {
         num "2" "(2)"
@@ -31,10 +31,15 @@ module "/us/usc/t15/s78p" {
         }
         provision "/us/usc/t15/s78p/a/2/C" subparagraph {
           num "C" "(C)"
-          content "if there has been a change in such ownership, or if such person shall have purchased or sold a security-based swap agreement involving such equity security, before the end of the second business day following the day on which the subject transaction has been executed, or at such other time as the Commission shall establish, by rule, in any case in which the Commission determines that such 2-day period is not feasible."
-          hash "7ddf88e3b0f389a54c5d86e6c67b6f7ac53d089b3467019d95f24fc08bc55e01"
+          content "if there has been a change in such ownership, or if such person shall have purchased or sold a security-based swap agreement involving such equity security, before the end of the second business day following the day on which the subject transaction has been executed, or at such other time as the Commission shall establish, by rule, in any case in which the Commission determines that such 2-day period is not feasible; or"
+          hash "8f71f99de47488401951f4938e56ab7682911881ccb05f76ce88d57cb622456e"
         }
-        hash "436226a1b9a926b2481dab430a99c5f422c1a3399c112acbc53583eb482075f8"
+        provision "/us/usc/t15/s78p/a/2/D" subparagraph {
+          num "D" "(D)"
+          content "with respect to a foreign private issuer, the securities of which are, as of December 18, 2025, registered pursuant to subsection (b) or (g) of section 78l of this title, on the date that is 90 days after December 18, 2025."
+          hash "5d5dee9aa2c3c2e8183c9ffd7eb09535f9af2a7ad3c7a0d28d4076445a7d6e7c"
+        }
+        hash "2964fb75dac338e6bb8b9d4c9fd367cf46c8c32d52204be714af880baa6ab43c"
       }
       provision "/us/usc/t15/s78p/a/3" paragraph {
         num "3" "(3)"
@@ -58,8 +63,8 @@ module "/us/usc/t15/s78p" {
         chapeau "Beginning not later than 1 year after July 30, 2002—"
         provision "/us/usc/t15/s78p/a/4/A" subparagraph {
           num "A" "(A)"
-          content "a statement filed under subparagraph (C) of paragraph (2) shall be filed electronically;"
-          hash "dc9af487d37dccd187248180426c808f78a895aed74f0993e463cb8075b4e900"
+          content "a statement filed under subparagraph (C) of paragraph (2) shall be filed electronically and in English;"
+          hash "89da3dfcc64e394822fc741c63f7480f2280b6af8a337d3e15cdd1f2534a9982"
         }
         provision "/us/usc/t15/s78p/a/4/B" subparagraph {
           num "B" "(B)"
@@ -71,9 +76,15 @@ module "/us/usc/t15/s78p" {
           content "the issuer (if the issuer maintains a corporate website) shall provide that statement on that corporate website, not later than the end of the business day following that filing."
           hash "cc09c619e9de9fdff826ef51cc497aab3be2927c5f64fb0eff7dc93c8fffb921"
         }
-        hash "2446553ed527936bca493c39f592b8c8599e13a6947030f6a1788ab243c5f8c6"
+        hash "4c128d5f463b10b2d309eac02fa982c6266f91c32605c86847e363bfbd08807b"
       }
-      hash "afc9d03ce9697c9dc75d5def01e0424a3abc49cf077b53cea074053cc3927258"
+      provision "/us/usc/t15/s78p/a/5" paragraph {
+        num "5" "(5)"
+        heading "Authority to exempt"
+        content "The Commission by rule, regulation, or order, may conditionally or unconditionally exempt any person, security, or transaction, or any class or classes of persons, securities, or transactions, from the requirements of this section if the Commission determines that the laws of a foreign jurisdiction apply substantially similar requirements to such person, security, or transaction."
+        hash "ac62428b7bd3aecbe1ddf258ac9b3853080f3bab624179b3d8478a058511f1b4"
+      }
+      hash "50e4060af19c0b9376cd3383eeb97b21c0403d3119e340632ab4be6f8f08e3d4"
     }
     provision "/us/usc/t15/s78p/b" subsection {
       num "b" "(b)"
@@ -111,13 +122,17 @@ module "/us/usc/t15/s78p" {
       content "The authority of the Commission under this section with respect to security-based swap agreements shall be subject to the restrictions and limitations of " ["section 78c–1(b) of this title" -> "/us/usc/t15/s78c–1/b"] "."
       hash "6d646d41becbc48ad8ec8fd87221d438bf9ed1421bc2f023d611058d19ae0faa"
     }
-    hash "843851b4d9bea30d1c20486567331cc73b39c18c417b023f581dc4d4495a0208"
+    hash "4c7adab6de38b09f7fe9f85771272055c4b73f4215f26c95215c130d2cd1bc62"
   }
-  credit "(" ["June 6, 1934, ch. 404" -> "/us/act/1934-06-06/ch404"] ", title I, § 16, " ["48 Stat. 896" -> "/us/stat/48/896"] "; " ["Pub. L. 88–467, § 8" -> "/us/pl/88/467/s8"] ", Aug. 20, 1964, " ["78 Stat. 579" -> "/us/stat/78/579"] "; " ["Pub. L. 106–554, § 1(a)(5) [title II, § 208(b)(3), title III, § 303(g), (h)]" -> "/us/pl/106/554/s1/a/5/tII/tIII/s303/g"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–435, 2763A–455, 2763A–456; " ["Pub. L. 107–204, title IV, § 403(a)" -> "/us/pl/107/204/tIV/s403/a"] ", July 30, 2002, " ["116 Stat. 788" -> "/us/stat/116/788"] "; " ["Pub. L. 111–203, title VII, § 762(d)(5)" -> "/us/pl/111/203/tVII/s762/d/5"] ", title IX, § 929R(b), July 21, 2010, " ["124 Stat. 1761" -> "/us/stat/124/1761"] ", 1867.)"
-  note "/us/usc/t15/s78p/note/editorialNotes/pl.111.203/amendments" editorial {
+  credit "(" ["June 6, 1934, ch. 404" -> "/us/act/1934-06-06/ch404"] ", title I, § 16, " ["48 Stat. 896" -> "/us/stat/48/896"] "; " ["Pub. L. 88–467, § 8" -> "/us/pl/88/467/s8"] ", Aug. 20, 1964, " ["78 Stat. 579" -> "/us/stat/78/579"] "; " ["Pub. L. 106–554, § 1(a)(5) [title II, § 208(b)(3), title III, § 303(g), (h)]" -> "/us/pl/106/554/s1/a/5/tII/tIII/s303/g"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–435, 2763A–455, 2763A–456; " ["Pub. L. 107–204, title IV, § 403(a)" -> "/us/pl/107/204/tIV/s403/a"] ", July 30, 2002, " ["116 Stat. 788" -> "/us/stat/116/788"] "; " ["Pub. L. 111–203, title VII, § 762(d)(5)" -> "/us/pl/111/203/tVII/s762/d/5"] ", title IX, § 929R(b), July 21, 2010, " ["124 Stat. 1761" -> "/us/stat/124/1761"] ", 1867; " ["Pub. L. 119–60, div. H, title LXXXI, § 8103(b)(1)" -> "/us/pl/119/60/dH/tLXXXI/s8103/b/1"] ", Dec. 18, 2025, " ["139 Stat. 1838" -> "/us/stat/139/1838"] ".)"
+  note "/us/usc/t15/s78p/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(1). " ["Pub. L. 119–60, § 8103(b)(1)(A)" -> "/us/pl/119/60/s8103/b/1/A"] ", inserted “(including, solely for the purposes of this subsection, every person who is a director or an officer of a foreign private issuer, as that term is defined in section 240.3b–4 of title 17, Code of Federal Regulations, or any successor regulation)” after “an officer of the issuer of such security”."
+    p "Subsec. (a)(2)(D). " ["Pub. L. 119–60, § 8103(b)(1)(B)" -> "/us/pl/119/60/s8103/b/1/B"] ", added subpar. (D)."
+    p "Subsec. (a)(4)(A). " ["Pub. L. 119–60, § 8103(b)(1)(C)" -> "/us/pl/119/60/s8103/b/1/C"] ", inserted “and in English” after “electronically”."
+    p "Subsec. (a)(5). " ["Pub. L. 119–60, § 8103(b)(1)(D)" -> "/us/pl/119/60/s8103/b/1/D"] ", added par. (5)."
     p "2010—Subsec. (a)(1). " ["Pub. L. 111–203, § 929R(b)(1)" -> "/us/pl/111/203/s929R/b/1"] ", struck out “(and, if such security is registered on a national securities exchange, also with the exchange)” after “Commission”."
     p "Subsec. (a)(2)(B). " ["Pub. L. 111–203, § 929R(b)(2)" -> "/us/pl/111/203/s929R/b/2"] ", inserted “, or within such shorter time as the Commission may establish by rule” after “officer”."
     p "Subsec. (a)(2)(C). " ["Pub. L. 111–203, § 762(d)(5)(A)" -> "/us/pl/111/203/s762/d/5/A"] ", struck out “(as defined in section 206(b) of the Gramm-Leach-Bliley Act (" ["15 U.S.C. 78c" -> "/us/usc/t15/s78c"] " note))” after “security-based swap agreement”."
@@ -131,7 +146,17 @@ module "/us/usc/t15/s78p" {
     p "Subsec. (g). " ["Pub. L. 106–554, § 1(a)(5) [title III, § 303(h)]" -> "/us/pl/106/554/s1/a/5/tIII/s303/h"] ", added subsec. (g)."
     p "1964—Subsec. (a). " ["Pub. L. 88–467, § 8(a)" -> "/us/pl/88/467/s8/a"] ", substituted “registered pursuant to section 78l of this title” for “registered on a national securities exchange”, “Commission (and, if such security is registered on a national securities exchange, also with the exchange)” for “exchange (and a duplicate original thereof with the Commission)”, “a change” for “any change”, and “Commission (and if such security is registered on a national securities exchange, shall also file with the exchange) a statement” for “exchange a statement (and a duplicate original thereof with the Commission)”, and inserted “on a national securities exchange or by the effective date of a registration statement filed pursuant to section 78l(g) of this title” after “registration of such security”."
     p "Subsecs. (d), (e). " ["Pub. L. 88–467, § 8(b)" -> "/us/pl/88/467/s8/b"] ", added subsec. (d) and redesignated former subsec. (d) as (e)."
-    hash "58169ce63bb7a2b212ac9fcdce917087e3f0bd4bfde3e431341d86c18f057912"
+    hash "6ab613ce2317f3a4db841d1f9e807917506b4f839e39556caba075987046d905"
+  }
+  note "/us/usc/t15/s78p/note/statutoryNotes/pl.119.60/effective-date-of-2025-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2025 Amendment"
+    p ["Pub. L. 119–60, div. H, title LXXXI, § 8103(b)(2)" -> "/us/pl/119/60/dH/tLXXXI/s8103/b/2"] ", Dec. 18, 2025, " ["139 Stat. 1839" -> "/us/stat/139/1839"] ", provided that:"
+    quoted "/us/pl/119/60/dH/tLXXXI/s8103/b/2" {
+      p "“The amendments made by paragraph (1) [amending this section] shall take effect on the date that is 90 days after the date of enactment of this Act [Dec. 18, 2025].”"
+    }
+    hash "35e9b4044f24ca31e352fb568822ed2b4cb037e3cdd6c4089c12e80f52df62a9"
   }
   note "/us/usc/t15/s78p/note/statutoryNotes/pl.111.203/effective-date-of-2010-amendment" enacted {
     group statutoryNotes
@@ -158,6 +183,34 @@ module "/us/usc/t15/s78p" {
     p "Amendment by " ["Pub. L. 88–467" -> "/us/pl/88/467"] " effective Aug. 20, 1964, see " ["section 13 of Pub. L. 88–467" -> "/us/pl/88/467/s13"] ", set out as a note under " ["section 78c of this title" -> "/us/usc/t15/s78c"] "."
     hash "29db62ca940e95c623f50e555649a8f01a74e15ed32968f7bc006b2bf1646cc3"
   }
+  note "/us/usc/t15/s78p/note/statutoryNotes/pl.119.60/effect-on-regulation-issuance-or-amendment-of-regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Effect on Regulation; Issuance or Amendment of Regulations"
+    p ["Pub. L. 119–60, div. H, title LXXXI, § 8103(c)" -> "/us/pl/119/60/dH/tLXXXI/s8103/c"] ", (d), Dec. 18, 2025, " ["139 Stat. 1839" -> "/us/stat/139/1839"] ", provided that:"
+    quoted "/us/pl/119/60/dH/tLXXXI/s8103/c" {
+      level subsection {
+        num "c" "“(c)"
+        heading "Effect on Regulation.—"
+        content "If any provision of section 240.3a12–3(b) of title 17, Code of Federal Regulations, or any successor regulation, is inconsistent with the amendments made by subsection (b) [amending this section], that provision of such section 240.3a12–3(b) (or such successor) shall have no force or effect beginning on the effective date described in subsection (b)(2) [see Effective Date of 2025 Amendment note above]."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Issuance or Amendment of Regulations.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "Not later than 90 days after the date of enactment of this Act [Dec. 18, 2025], the Securities and Exchange Commission shall issue final regulations (or amend or rescind, in whole or in part, existing regulations of the Commission) to carry out the amendments made by subsection (b)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Additional rulemaking.—"
+          content "The Securities and Exchange Commission may issue such additional regulations (or amend or rescind, in whole or in part, existing regulations of the Commission) as necessary to implement the intent of this section.”"
+        }
+      }
+    }
+    hash "32451c273ff3ac6ea7737831c57f23eb0fdeee3ab9711175601b0b075eb3d17e"
+  }
   note "/us/usc/t15/s78p/note/execDoc/nolaw/transfer-of-functions" enacted {
     group execDoc
     topic "transferOfFunctions"
@@ -166,8 +219,8 @@ module "/us/usc/t15/s78p" {
     hash "acc0e1d41b749d7ccc77b69c97080f72915e46593fa0d43a31eee3c57c6b26e2"
   }
   layers {
-    operative "843851b4d9bea30d1c20486567331cc73b39c18c417b023f581dc4d4495a0208"
-    enacted "97951964ca4a7ce7aae4e4a8432d227fef219361dbef74c0e55cb408d90ca19a"
-    editorial "7ab0df25b7b7fc5c1a5c15c1ae2243f040dc6ed468f2dd27a701e84b9f11fe3d"
+    operative "4c7adab6de38b09f7fe9f85771272055c4b73f4215f26c95215c130d2cd1bc62"
+    enacted "ae0c1aa496af513e7963091d7ac75977b815782a5952e3adde66bcdec5a4ce60"
+    editorial "5834a552f8c73ba407175394775a8572430b7f32657a92af34b86ada703899aa"
   }
 }

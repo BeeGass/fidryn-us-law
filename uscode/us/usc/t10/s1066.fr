@@ -5,12 +5,21 @@ module "/us/usc/t10/s1066" {
   positive_law true
   provision "/us/usc/t10/s1066" section {
     num "1066" "§ 1066."
-    heading "Use of commissary stores and MWR facilities: protective services civilian employees"
+    heading "Use of commissary stores and MWR facilities: certain civilian employees"
     provision "/us/usc/t10/s1066/a" subsection {
       num "a" "(a)"
-      heading "Eligibility of Protective Services Civilian Employees.—"
-      content "An individual employed as a protective services civilian employee at a military installation may be permitted to purchase food and hygiene items at a commissary store or MWR retail facility located on that military installation."
-      hash "dc2f6bce7d9242a96be249ca70f8c998ddbc273fa321dbad0de203f7bf4a6737"
+      heading "Eligibility of Certain Civilian Employees.—"
+      provision "/us/usc/t10/s1066/a/1" paragraph {
+        num "1" "(1)"
+        content "An individual employed as a protective services civilian employee at a military installation may be permitted to purchase food and hygiene items at a commissary store or MWR retail facility located on that military installation."
+        hash "6077da7885f4d89831c6461fa324234cd9ccd208969b428d77f36b6ae741ecaa"
+      }
+      provision "/us/usc/t10/s1066/a/2" paragraph {
+        num "2" "(2)"
+        content "A civil service mariner of the Military Sealift Command may be permitted to use commissary stores and MWR retail facilities on the same basis as members of the armed forces on active duty."
+        hash "084880146e7fb93820142dd3041f3c480b97482fadccb0b18e3b7e6fc92a1cef"
+      }
+      hash "470e0c0c7aa2167d514e7bf522bd7ee59a10820a506d6fc6f67402776dc85411"
     }
     provision "/us/usc/t10/s1066/b" subsection {
       num "b" "(b)"
@@ -78,9 +87,18 @@ module "/us/usc/t10/s1066" {
       }
       hash "5157211421f7445ad23e69a49621d7e0ec7a5a67af8bb74c9dbd78b221ae1e62"
     }
-    hash "322184b687a856cf87930a0ae383b754b13959ede4181418580c8df7b6f6a50d"
+    hash "33638d14375e841849550d4ba53977affd15acfbd2ddab051bcf8fbfdec75924"
   }
-  credit "(Added " ["Pub. L. 116–283, div. A, title VI, § 631(a)" -> "/us/pl/116/283/dA/tVI/s631/a"] ", Jan. 1, 2021, " ["134 Stat. 3681" -> "/us/stat/134/3681"] ".)"
+  credit "(Added " ["Pub. L. 116–283, div. A, title VI, § 631(a)" -> "/us/pl/116/283/dA/tVI/s631/a"] ", Jan. 1, 2021, " ["134 Stat. 3681" -> "/us/stat/134/3681"] "; amended " ["Pub. L. 119–60, div. A, title VI, § 651" -> "/us/pl/119/60/dA/tVI/s651"] ", Dec. 18, 2025, " ["139 Stat. 912" -> "/us/stat/139/912"] ".)"
+  note "/us/usc/t10/s1066/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 119–60, § 651(b)(1)" -> "/us/pl/119/60/s651/b/1"] ", substituted “certain” for “protective services” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 119–60, § 651(b)(2)" -> "/us/pl/119/60/s651/b/2"] ", substituted “Certain” for “Protective Services” in heading."
+    p ["Pub. L. 119–60, § 651(a)" -> "/us/pl/119/60/s651/a"] ", designated existing provisions as par. (1) and added par. (2)."
+    hash "ef19f840dcc3ec501ad2df1b9f5ab5fc47986adcfae9922755600bd8514486a3"
+  }
   definition "/us/usc/t10/s1066/c/1" {
     term "MWR retail facility"
     kind borrowed
@@ -97,8 +115,8 @@ module "/us/usc/t10/s1066" {
     basis enacted
   }
   layers {
-    operative "322184b687a856cf87930a0ae383b754b13959ede4181418580c8df7b6f6a50d"
+    operative "33638d14375e841849550d4ba53977affd15acfbd2ddab051bcf8fbfdec75924"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "fc1da5b5e3fcb1a149773769aa388fecd4562dc453bd11f09bbce664ac5d45d8"
+    editorial "58e2c3632f456ac48df36e484bdd7203b7385892fb6460a3050385cba2261b7a"
   }
 }

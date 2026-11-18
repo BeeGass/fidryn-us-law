@@ -52,16 +52,21 @@ module "/us/usc/t10/s4862" {
         hash "0921a82e8f6e3993dcd57c500b2f1f0aa644c4ea340a0cc9494cf1eaccffe2b3"
       }
       provision "/us/usc/t10/s4862/b/3" paragraph {
-        num "3" "[(3)"
-        content ", (4) Repealed. " ["Pub. L. 116–92, div. A, title VIII, § 854(a)(3)" -> "/us/pl/116/92/dA/tVIII/s854/a/3"] ", Dec. 20, 2019, " ["133 Stat. 1512" -> "/us/stat/133/1512"] ".]"
-        hash "9cdc98cd8a27a912cc78153bc1fc176bc381f255d1382e6d86fe15b8ee2c9b4d"
+        num "3" "(3)"
+        content "Stainless steel flatware."
+        hash "bee950ad3786714c279f82f6676e29f0fc51b219b6d3bcb717e1c685d057a69e"
+      }
+      provision "/us/usc/t10/s4862/b/4" paragraph {
+        num "4" "(4)"
+        content "Dinnerware."
+        hash "3fcc9124fa1fb0890af6bdf3a2389934b314f7c5729fb6711a1df5b19db12236"
       }
       provision "/us/usc/t10/s4862/b/5" paragraph {
         num "5" "(5)"
         content "A flag of the United States."
         hash "e7edf2db8c2e260491dda21ef0b6d8f8209a8789244e8f663a15a39469fca18f"
       }
-      hash "ad2f81a51eaefbc98a1787bc2ebb2c9344c5fffa862fd3ab1b047927e113507f"
+      hash "109f5b7c2061b09ceb1ee35665ce92a12273605442a229c5a16975efef3fbe31"
     }
     provision "/us/usc/t10/s4862/c" subsection {
       num "c" "(c)"
@@ -140,8 +145,31 @@ module "/us/usc/t10/s4862" {
     provision "/us/usc/t10/s4862/g" subsection {
       num "g" "(g)"
       heading "Exception for Commissaries, Exchanges, and Other Nonappropriated Fund Instrumentalities.—"
-      content "Subsection (a) does not apply to items purchased for resale purposes in commissaries, exchanges, or nonappropriated fund instrumentalities operated by the Department of Defense."
-      hash "e0e72ff969327b30dbce23cb65d36b74916e3188a79adc4822cb3477f1eee280"
+      provision "/us/usc/t10/s4862/g/1" paragraph {
+        num "1" "(1)"
+        content "Except as provided in paragraph (2), subsection (a) does not apply to items purchased for resale purposes in commissaries, exchanges, or nonappropriated fund instrumentalities operated by the Department of Defense."
+        hash "30611122f24abf148f02a65885895dc63566d52fb157f7e66e633e3b82f52831"
+      }
+      provision "/us/usc/t10/s4862/g/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t10/s4862/g/2/A" subparagraph {
+          num "A" "(A)"
+          content "Paragraph (1) shall not apply with respect to the procurement of seafood originating in a covered foreign country, including procurement for use in military dining facilities, galleys aboard United States naval vessels, and procurement for resale in commissary stores, notwithstanding the source of funds used for such procurement."
+          hash "83986d747ec3db81b8b946e58146c9eed4a7c95bf8c0dea07d6a004c13640371"
+        }
+        provision "/us/usc/t10/s4862/g/2/B" subparagraph {
+          num "B" "(B)"
+          content "The Secretary of Defense may waive the requirements of subparagraph (A) if such procurement would cause undue burden to a naval vessel while at sea or in port at a foreign port, a dining facility in a foreign country, a commissary, an exchange, or a nonappropriated fund instrumentality located on a military installation located outside the United States."
+          hash "de074113034b9f576213fb524df157d2ab9ceb98ac1285edda680fd42d593ce1"
+        }
+        provision "/us/usc/t10/s4862/g/2/C" subparagraph {
+          num "C" "(C)"
+          content "In this paragraph, the term “covered foreign country” means The People’s Republic of China, the Russian Federation, the Islamic Republic of Iran, or the Democratic People’s Republic of Korea."
+          hash "9a792e68a89146e4e2f094f58ff3f5eb54ada7535ae88f7bdde815fcd852aa8c"
+        }
+        hash "03ea9fcfe37091348a28d251eb450880596ead316c076128419560bdce7fcf11"
+      }
+      hash "f876c9c63e6e81f0a7f0400f85dea93b3fae62d88dc14389d82011bffe2543a6"
     }
     provision "/us/usc/t10/s4862/h" subsection {
       num "h" "(h)"
@@ -204,28 +232,25 @@ module "/us/usc/t10/s4862" {
       content "In the case of any contract for the procurement of an item described in subparagraph (B), (C), (D), or (E) of subsection (b)(1), if the Secretary of Defense or of the military department concerned applies an exception set forth in subsection (c) or (e) with respect to that contract, the Secretary shall, not later than 7 days after the award of the contract, post a notification that the exception has been applied on the Internet site maintained by the General Services Administration known as FedBizOpps.gov (or any successor site)."
       hash "77f039c31e893134e1d8c29e83982fc3de5b8ff3ae82316cf3e7fe9a5b428c1e"
     }
-    hash "9ec2f6655d7f70711f76e65eb58150a896fa9836ca18b068d70ac9b67ece0a79"
+    hash "60ca4fdaf4368f34e702fac5ffea8c1cc4fc6ebbb13fe5be693732cd955a002c"
   }
-  credit "(Added " ["Pub. L. 107–107, div. A, title VIII, § 832(a)(1)" -> "/us/pl/107/107/dA/tVIII/s832/a/1"] ", Dec. 28, 2001, " ["115 Stat. 1189" -> "/us/stat/115/1189"] ", § 2533a; amended " ["Pub. L. 108–136, div. A, title VIII" -> "/us/pl/108/136/dA/tVIII"] ", §§ 826, 827, Nov. 24, 2003, " ["117 Stat. 1548" -> "/us/stat/117/1548"] "; " ["Pub. L. 109–163, div. A, title VIII" -> "/us/pl/109/163/dA/tVIII"] ", §§ 831, 833, Jan. 6, 2006, " ["119 Stat. 3388" -> "/us/stat/119/3388"] "; " ["Pub. L. 109–364, div. A, title VIII, § 842(a)(3)" -> "/us/pl/109/364/dA/tVIII/s842/a/3"] ", Oct. 17, 2006, " ["120 Stat. 2337" -> "/us/stat/120/2337"] "; " ["Pub. L. 111–350, § 5(b)(38)" -> "/us/pl/111/350/s5/b/38"] ", Jan. 4, 2011, " ["124 Stat. 3845" -> "/us/stat/124/3845"] "; " ["Pub. L. 111–383, div. A, title VIII, § 847" -> "/us/pl/111/383/dA/tVIII/s847"] ", title X, § 1075(b)(38), Jan. 7, 2011, " ["124 Stat. 4286" -> "/us/stat/124/4286"] ", 4371; " ["Pub. L. 112–81, div. A, title VIII, § 821" -> "/us/pl/112/81/dA/tVIII/s821"] ", Dec. 31, 2011, " ["125 Stat. 1502" -> "/us/stat/125/1502"] "; " ["Pub. L. 112–239, div. A, title X, § 1076(f)(29)" -> "/us/pl/112/239/dA/tX/s1076/f/29"] ", Jan. 2, 2013, " ["126 Stat. 1953" -> "/us/stat/126/1953"] "; " ["Pub. L. 115–232, div. A, title VIII, § 837(b)" -> "/us/pl/115/232/dA/tVIII/s837/b"] ", Aug. 13, 2018, " ["132 Stat. 1875" -> "/us/stat/132/1875"] "; " ["Pub. L. 116–92, div. A, title VIII, § 854(a)(1)" -> "/us/pl/116/92/dA/tVIII/s854/a/1"] ", (3), Dec. 20, 2019, " ["133 Stat. 1512" -> "/us/stat/133/1512"] "; renumbered § 4862 and amended " ["Pub. L. 116–283, div. A, title VIII, § 817" -> "/us/pl/116/283/dA/tVIII/s817"] ", title XVIII, §§ 1870(c)(2), 1883(b)(2), Jan. 1, 2021, " ["134 Stat. 3751" -> "/us/stat/134/3751"] ", 4285, 4294; " ["Pub. L. 117–81, div. A, title XVII, § 1701(d)(17)" -> "/us/pl/117/81/dA/tXVII/s1701/d/17"] ", Dec. 27, 2021, " ["135 Stat. 2138" -> "/us/stat/135/2138"] "; " ["Pub. L. 118–31, div. A, title VIII, § 832(a)" -> "/us/pl/118/31/dA/tVIII/s832/a"] ", Dec. 22, 2023, " ["137 Stat. 336" -> "/us/stat/137/336"] "; " ["Pub. L. 118–159, div. A, title VIII" -> "/us/pl/118/159/dA/tVIII"] ", §§ 842(a), (c), 843, Dec. 23, 2024, " ["138 Stat. 1990" -> "/us/stat/138/1990"] ", 1991.)"
+  credit "(Added " ["Pub. L. 107–107, div. A, title VIII, § 832(a)(1)" -> "/us/pl/107/107/dA/tVIII/s832/a/1"] ", Dec. 28, 2001, " ["115 Stat. 1189" -> "/us/stat/115/1189"] ", § 2533a; amended " ["Pub. L. 108–136, div. A, title VIII" -> "/us/pl/108/136/dA/tVIII"] ", §§ 826, 827, Nov. 24, 2003, " ["117 Stat. 1548" -> "/us/stat/117/1548"] "; " ["Pub. L. 109–163, div. A, title VIII" -> "/us/pl/109/163/dA/tVIII"] ", §§ 831, 833, Jan. 6, 2006, " ["119 Stat. 3388" -> "/us/stat/119/3388"] "; " ["Pub. L. 109–364, div. A, title VIII, § 842(a)(3)" -> "/us/pl/109/364/dA/tVIII/s842/a/3"] ", Oct. 17, 2006, " ["120 Stat. 2337" -> "/us/stat/120/2337"] "; " ["Pub. L. 111–350, § 5(b)(38)" -> "/us/pl/111/350/s5/b/38"] ", Jan. 4, 2011, " ["124 Stat. 3845" -> "/us/stat/124/3845"] "; " ["Pub. L. 111–383, div. A, title VIII, § 847" -> "/us/pl/111/383/dA/tVIII/s847"] ", title X, § 1075(b)(38), Jan. 7, 2011, " ["124 Stat. 4286" -> "/us/stat/124/4286"] ", 4371; " ["Pub. L. 112–81, div. A, title VIII, § 821" -> "/us/pl/112/81/dA/tVIII/s821"] ", Dec. 31, 2011, " ["125 Stat. 1502" -> "/us/stat/125/1502"] "; " ["Pub. L. 112–239, div. A, title X, § 1076(f)(29)" -> "/us/pl/112/239/dA/tX/s1076/f/29"] ", Jan. 2, 2013, " ["126 Stat. 1953" -> "/us/stat/126/1953"] "; " ["Pub. L. 115–232, div. A, title VIII, § 837(b)" -> "/us/pl/115/232/dA/tVIII/s837/b"] ", Aug. 13, 2018, " ["132 Stat. 1875" -> "/us/stat/132/1875"] "; " ["Pub. L. 116–92, div. A, title VIII, § 854(a)(1)" -> "/us/pl/116/92/dA/tVIII/s854/a/1"] ", (3), Dec. 20, 2019, " ["133 Stat. 1512" -> "/us/stat/133/1512"] "; renumbered § 4862 and amended " ["Pub. L. 116–283, div. A, title VIII, § 817" -> "/us/pl/116/283/dA/tVIII/s817"] ", title XVIII, §§ 1870(c)(2), 1883(b)(2), Jan. 1, 2021, " ["134 Stat. 3751" -> "/us/stat/134/3751"] ", 4285, 4294; " ["Pub. L. 117–81, div. A, title XVII, § 1701(d)(17)" -> "/us/pl/117/81/dA/tXVII/s1701/d/17"] ", Dec. 27, 2021, " ["135 Stat. 2138" -> "/us/stat/135/2138"] "; " ["Pub. L. 118–31, div. A, title VIII, § 832(a)" -> "/us/pl/118/31/dA/tVIII/s832/a"] ", Dec. 22, 2023, " ["137 Stat. 336" -> "/us/stat/137/336"] "; " ["Pub. L. 118–159, div. A, title VIII" -> "/us/pl/118/159/dA/tVIII"] ", §§ 842(a), (c), 843, Dec. 23, 2024, " ["138 Stat. 1990" -> "/us/stat/138/1990"] ", 1991; " ["Pub. L. 119–60, div. A, title VIII, § 831(a)" -> "/us/pl/119/60/dA/tVIII/s831/a"] ", Dec. 18, 2025, " ["139 Stat. 960" -> "/us/stat/139/960"] ".)"
   note "/us/usc/t10/s4862/note/ungrouped/pl.118.159/amendment-of-subsection-b" enacted {
     group ungrouped
     topic "prospectiveAmendment"
     heading "Amendment of Subsection (b)"
-    p ["Pub. L. 118–159, div. A, title VIII, § 842(a)" -> "/us/pl/118/159/dA/tVIII/s842/a"] ", (b), Dec. 23, 2024, " ["138 Stat. 1990" -> "/us/stat/138/1990"] ", provided that, effective Jan. 1, 2026, subsection (b) of this section is amended by inserting after paragraph (2) the following new paragraphs:"
-    p "(3) Stainless steel flatware."
-    p "(4) Dinnerware."
-    p ["Pub. L. 118–159, div. A, title VIII, § 842(c)" -> "/us/pl/118/159/dA/tVIII/s842/c"] ", Dec. 23, 2024, " ["138 Stat. 1991" -> "/us/stat/138/1991"] ", provided that, effective Jan. 1, 2029, subsection (b) of this section is amended by repealing paragraphs (3) and (4), as added by " ["section 842(a) of Pub. L. 118–159" -> "/us/pl/118/159/s842/a"] "."
-    p "See 2024 Amendment notes below."
-    hash "1876b63ad7d7c4fbb2266c7639d7b5c608be6fe2b11ed095de8a4031994297f8"
+    p ["Pub. L. 118–159, div. A, title VIII, § 842(c)" -> "/us/pl/118/159/dA/tVIII/s842/c"] ", Dec. 23, 2024, " ["138 Stat. 1991" -> "/us/stat/138/1991"] ", provided that, effective Jan. 1, 2029, subsection (b) of this section is amended by repealing paragraphs (3) and (4)."
+    p "See 2024 Amendment note below."
+    hash "cd085a65b4fd452a78abfc0e0668453924a26702b1adcd63cd544ca0b475ab90"
   }
-  note "/us/usc/t10/s4862/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s4862/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (g). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " designated existing provisions as par. (1), substituted “Except as provided in paragraph (2), subsection (a)” for “Subsection (a)”, and added par. (2)."
     p "2024—Subsec. (b)(3), (4). " ["Pub. L. 118–159, § 842(c)" -> "/us/pl/118/159/s842/c"] ", struck out pars. (3) and (4) which read as follows:"
     p "“(3) Stainless steel flatware."
     p "“(4) Dinnerware.”"
-    p "See Effective and Termination Dates of 2024 Amendment note below."
     p ["Pub. L. 118–159, § 842(a)" -> "/us/pl/118/159/s842/a"] ", added pars. (3) and (4)."
     p "Subsec. (d)(2). " ["Pub. L. 118–159, § 843" -> "/us/pl/118/159/s843"] ", inserted “, or for,” after “Procurements by”."
     p "2023—Subsec. (b)(5). " ["Pub. L. 118–31, § 832(a)(1)" -> "/us/pl/118/31/s832/a/1"] ", added par. (5)."
@@ -255,7 +280,17 @@ module "/us/usc/t10/s4862" {
     p "Subsec. (f). " ["Pub. L. 108–136, § 827" -> "/us/pl/108/136/s827"] ", substituted “Exceptions for Certain Other Commodities and Items.—Subsection (a) does not preclude the procurement of the following:"
     p "“(1) Foods”"
     p "for “Exception for Certain Foods.—Subsection (a) does not preclude the procurement of foods”, and added par. (2)."
-    hash "5d9e2796fbea9b03113891f10c16a2e5f23c0b0e7e9ac47ac3e42a88bfeef7ef"
+    hash "7e2503b6154862344808897fc6e58a596e32152b19bc130294e75383b80b27c6"
+  }
+  note "/us/usc/t10/s4862/note/statutoryNotes/pl.119.60/effective-date-of-2025-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2025 Amendment"
+    p ["Pub. L. 119–60, div. A, title VIII, § 831(c)" -> "/us/pl/119/60/dA/tVIII/s831/c"] ", Dec. 18, 2025, " ["139 Stat. 960" -> "/us/stat/139/960"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tVIII/s831/c" {
+      p "“This section and the amendments made by this section [amending this section] shall apply with respect to contracts entered into on or after the date of the enactment of this Act [Dec. 18, 2025].”"
+    }
+    hash "eeda64e63980c8de3b5d3d7087e435170118f43b8357e1ab14814cd0e7a684ed"
   }
   note "/us/usc/t10/s4862/note/statutoryNotes/pl.118.159/effective-and-termination-dates-of-2024-amendment" enacted {
     group statutoryNotes
@@ -313,6 +348,16 @@ module "/us/usc/t10/s4862" {
     heading "Short Title"
     p "This section is popularly known as the “Berry Amendment”."
     hash "77e2d879113f70d44f837a0b4cf607506760dacfa6e3418aede268010c87b7d5"
+  }
+  note "/us/usc/t10/s4862/note/statutoryNotes/pl.119.60/rulemaking" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rulemaking"
+    p ["Pub. L. 119–60, div. A, title VIII, § 831(b)" -> "/us/pl/119/60/dA/tVIII/s831/b"] ", Dec. 18, 2025, " ["139 Stat. 960" -> "/us/stat/139/960"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tVIII/s831/b" {
+      p "“The Secretary of Defense shall issue such rules necessary [sic] to carry out this section and the amendments made by this section [amending this section].”"
+    }
+    hash "764b5352e042ddd466fbe14cdd26d14834baf5d32fe5eb78031f83ffe293d42a"
   }
   note "/us/usc/t10/s4862/note/statutoryNotes/pl.118.47/appropriations-for-united-states-flags" enacted {
     group statutoryNotes
@@ -462,6 +507,13 @@ module "/us/usc/t10/s4862" {
     }
     hash "1e8c1a032b612d16f97f860fbc14007b061c7e80d5be9428413fc37a9371e2c4"
   }
+  definition "/us/usc/t10/s4862/g/2/C" {
+    term "covered foreign country"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t10/s4862/g/2"
+    basis enacted
+  }
   definition "/us/usc/t10/s4862/j" {
     term "United States"
     kind includes
@@ -470,8 +522,8 @@ module "/us/usc/t10/s4862" {
     basis enacted
   }
   layers {
-    operative "9ec2f6655d7f70711f76e65eb58150a896fa9836ca18b068d70ac9b67ece0a79"
-    enacted "78bd65fec5d546acdeedd2c2a2d51e3713253aef078717f8584488d2f8728ea4"
-    editorial "3b64fb5bb6bb9ffd05d41568dcb3dfd7109649d570564eb5206997b47145cb86"
+    operative "60ca4fdaf4368f34e702fac5ffea8c1cc4fc6ebbb13fe5be693732cd955a002c"
+    enacted "bb5931290587241b922eb6229faa14740a6e3cad863b2386aedb1484c9326e5f"
+    editorial "2761bda8df42fba092905e42eb1e20fb42c9cc07bb0d3e14ca176a69feca69f2"
   }
 }

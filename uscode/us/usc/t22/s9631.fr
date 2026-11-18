@@ -41,9 +41,25 @@ module "/us/usc/t22/s9631" {
       content "The Corporation shall implement policies to accept electronic documents and electronic payments in all of its programs."
       hash "826a21d7841a17624cde87d66bd3bddaea3abd3007f6879a4ee9146761fdff6a"
     }
-    hash "350008acecfc7978c569908fb7e7d24e126ae46aa68380b794bcaa05bce7b799"
+    provision "/us/usc/t22/s9631/e" subsection {
+      num "e" "(e)"
+      heading "Sense of Congress"
+      chapeau "It is the sense of Congress that—"
+      provision "/us/usc/t22/s9631/e/1" paragraph {
+        num "1" "(1)"
+        content "the Corporation is obligated to consult with and collect input from current employees on plans to substantially reorganize the Corporation prior to implementation of such plan; and"
+        hash "50d60ebc6fefe59a07ec2c49a673f8544357b8520a2e7fbce0a12adaeb69525e"
+      }
+      provision "/us/usc/t22/s9631/e/2" paragraph {
+        num "2" "(2)"
+        content "the Corporation should consider preference, experience, and, when relevant, seniority when reassigning existing employees to new areas of work."
+        hash "31ec4bbe6fc3ee41c0218cde83890a244d19a33a6d6fe48e3caa0a05ab73e31a"
+      }
+      hash "3fd3adfc83b60c6db82765fa1bb1b762c8c3e7d8ddf93a47874c26cd1e0112bb"
+    }
+    hash "55c3667351b0e32e5728468476a9000aed8a957b322e6520ae616c3b79e14f9d"
   }
-  credit "(" ["Pub. L. 115–254, div. F, title III, § 1431" -> "/us/pl/115/254/dF/tIII/s1431"] ", Oct. 5, 2018, " ["132 Stat. 3499" -> "/us/stat/132/3499"] ".)"
+  credit "(" ["Pub. L. 115–254, div. F, title III, § 1431" -> "/us/pl/115/254/dF/tIII/s1431"] ", Oct. 5, 2018, " ["132 Stat. 3499" -> "/us/stat/132/3499"] "; " ["Pub. L. 119–60, div. H, title LXXXVII, § 8751" -> "/us/pl/119/60/dH/tLXXXVII/s8751"] ", Dec. 18, 2025, " ["139 Stat. 1963" -> "/us/stat/139/1963"] ".)"
   note "/us/usc/t22/s9631/note/editorialNotes/pl.115.254/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -51,9 +67,16 @@ module "/us/usc/t22/s9631" {
     p "This chapter, referred to in subsec. (c), was in the original “this division”, meaning division F of " ["Pub. L. 115–254" -> "/us/pl/115/254"] ", Oct. 5, 2018, " ["132 Stat. 3485" -> "/us/stat/132/3485"] ", which is classified principally to this chapter. For complete classification of division F to the Code, see Short Title note set out under " ["section 9601 of this title" -> "/us/usc/t22/s9601"] " and Tables."
     hash "cb11206d22f64f3e9f7e1cde79798ee63eaa6abaa1c482aea711045d05ba8b10"
   }
+  note "/us/usc/t22/s9631/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "miscellaneous"
+    heading "Amendments"
+    p "2025—Subsec. (e). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subsec. (e)."
+    hash "e3320588a6df1e20770f957914fd88d5c6a65293109b508c44a9badfe6bfa6d6"
+  }
   layers {
-    operative "350008acecfc7978c569908fb7e7d24e126ae46aa68380b794bcaa05bce7b799"
+    operative "55c3667351b0e32e5728468476a9000aed8a957b322e6520ae616c3b79e14f9d"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "02f1b4478a1aadb897d256ca4af4245805b1948c253265cf14cf79946a3221ef"
+    editorial "68f2f54e7119e3c00eb49593cd6d328b211b62324ac88b37a906a48dded68427"
   }
 }

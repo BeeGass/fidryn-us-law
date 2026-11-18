@@ -34,8 +34,8 @@ module "/us/usc/t10/s222c" {
       chapeau "The Out-Year Unconstrained Total Munitions Requirement and Out-Year inventory numbers for an armed force for a fiscal year pursuant to subsection (a) shall include specific inventory objective requirements for each variant of munitions with respect to each of the following:"
       provision "/us/usc/t10/s222c/c/1" paragraph {
         num "1" "(1)"
-        content "Combat Requirement, broken out by operation plan (OPLAN)."
-        hash "fb81003fe39e292aa95ebd16515cf0a826a6e496faa9edc4ebb6110a004dae5f"
+        content "Combat Requirement, broken out by operation plan (OPLAN) and including OPLANs for operations involving the People’s Republic of China, the Russian Federation, the Democratic People’s Republic of North Korea, and the Islamic Republic of Iran."
+        hash "ab8db336565ffaa8021da612fc3a03b4af7b213f793f9b900f9b924192fab95b"
       }
       provision "/us/usc/t10/s222c/c/2" paragraph {
         num "2" "(2)"
@@ -54,25 +54,35 @@ module "/us/usc/t10/s222c" {
       }
       provision "/us/usc/t10/s222c/c/5" paragraph {
         num "5" "(5)"
-        content "Training and Testing Requirement."
-        hash "5ffdb0ecb59c6f7fdda7123149c615e3405f1d7c7a0532137b90e8b5ba9bf7c6"
+        content "Air and Missile Defense."
+        hash "1fb27c4ad2dd0a27b52cc15f3d2825a0dd932bcd02967af034f100be80653573"
       }
       provision "/us/usc/t10/s222c/c/6" paragraph {
         num "6" "(6)"
-        content "Total Out-Year Unconstrained Total Munitions Requirement, calculated in accordance with the implementation guidance described in subsection (d)."
-        hash "2927b87e7a87aa082efe9057a62c766313152dfaee03bcbd5b7c87e5f0688161"
+        content "Training and Testing Requirement."
+        hash "531419d77ca6b24daf1a1efe277b848b2a3c95816c7949df6dc12c189726722e"
       }
       provision "/us/usc/t10/s222c/c/7" paragraph {
         num "7" "(7)"
-        content "Out-year worldwide inventory."
-        hash "9d1f7d5db74efee0f6540836fd726a99a95ca9ded4fed9bff56c5fc72bc06b94"
+        content "Total Out-Year Unconstrained Total Munitions Requirement, calculated in accordance with the implementation guidance described in subsection (d)."
+        hash "edda0e9e59f836a1bc9d8d54875f6ba2d46cddaa52812da1d4f93b49abc5b011"
       }
       provision "/us/usc/t10/s222c/c/8" paragraph {
         num "8" "(8)"
-        content "Requirement for Protracted Warfare Scenarios, calculated by doubling the duration of each applicable operation plan."
-        hash "cd5b7ae00509d55e21bbec8c6a0c57e431deba56c09e5dd103dc4323c0490dd1"
+        content "Out-year worldwide inventory."
+        hash "33bf357dd17031fd518fe0d632f8df4fc521a56c27e77e0034ac3ecd1a349952"
       }
-      hash "c0fd35e4d42b63b1f3349669c84f54446de6f59538d3392dd55c2f2995672496"
+      provision "/us/usc/t10/s222c/c/9" paragraph {
+        num "9" "(9)"
+        content mark "1" 1 "Requirement for Protracted Warfare Scenarios, calculated by doubling the duration of each applicable operation plan."
+        hash "4ecfa0280574cc438628ee61c3b99d08597a78525b2239931a068666a3e1234f"
+      }
+      provision "/us/usc/t10/s222c/c/9~2" paragraph {
+        num "9" "(9)"
+        content sup "1" " The estimated aggregate demand from United States allies and partners."
+        hash "ae630dfbc57490127a7b452bc5bbc59a3a187b0b5a3d8b09fed3421ea3e9176c"
+      }
+      hash "86980349c68cb2903ecb7901fa5ffaef98fdd2c42beeac06137dc6f4cd39559b"
     }
     provision "/us/usc/t10/s222c/d" subsection {
       num "d" "(d)"
@@ -86,51 +96,104 @@ module "/us/usc/t10/s222c" {
       chapeau "Each report required under subsection (a) shall include the following:"
       provision "/us/usc/t10/s222c/e/1" paragraph {
         num "1" "(1)"
-        content "The number of years required to meet the Out-Year Unconstrained Total Munitions Requirement at the rate requested for the fiscal year covered by the report."
-        hash "785b71e6893cfa5b1e1332706484d3c94e6ef97ed5c3281f1362d916fde17c2f"
+        content "The production level for each fiscal year required to meet the Out-Year Unconstrained Total Munitions Requirement at the end of the future years defense program."
+        hash "5bb9b27065ba35d4b40c22c8040797dec9f664a6a2a25e4a1d2020f197ad5e5f"
       }
       provision "/us/usc/t10/s222c/e/2" paragraph {
         num "2" "(2)"
-        content "The average rate of procurement during the three-year period preceding the date of the submission of the report, and the number of years required to meet the Out-Year Unconstrained Total Munitions Requirement at such three-year average rate."
-        hash "c819191c268ccbb34fcc2f0ced3dc648b6c681a81518a9b2b8db7a6c32ec5982"
+        content "The amount of funding that would be required, for each fiscal year, to meet the production level specified in paragraph (1) for that fiscal year."
+        hash "b8ed609e9c0a254b93fea6f699a2287e169db805686156b3932e203862fbaf0f"
       }
-      provision "/us/usc/t10/s222c/e/3" paragraph {
-        num "3" "(3)"
-        content "The additional amount of funding that would be required, for each fiscal year, to meet the Out-Year Unconstrained Total Munitions Requirement for each munition by the end of the period covered by the most recent future-years defense program submitted to Congress pursuant to " ["section 221 of this title" -> "/us/usc/t10/s221"] "."
-        hash "f5954887da9a37b5e895f68e13207165a50fc1d6f660ef0cc1853460fa5327eb"
-      }
-      hash "ed4dae0af5fa617cc7cb2542c45efd7b2e4c581dd94285121dcdbe51712b61b0"
+      hash "721d9900023dba227752d84a662a91471fa6769c0130fceb0c0634ec0e079a3d"
     }
     provision "/us/usc/t10/s222c/f" subsection {
       num "f" "(f)"
+      heading "Inclusion in Planning, Programming, Budgeting, and Execution.—"
+      content "The Secretary of Defense shall ensure that the production levels specified in paragraph (1)" mark "2" 2 " are incorporated into the planning, programming, budgeting, and execution process of the Department of Defense to align munitions procurement with the Out-Year Unconstrained Total Munitions Requirement."
+      hash "c034f5a1d323d3b8cc7589619881a84b1b494e940f657df6b0ab14b69e910c25"
+    }
+    provision "/us/usc/t10/s222c/g" subsection {
+      num "g" "(g)"
+      heading "Methodology.—"
+      chapeau "The estimate specified in subsection (c)(9)" mark "3" 3 " —"
+      provision "/us/usc/t10/s222c/g/1" paragraph {
+        num "1" "(1)"
+        content "shall be based on, at a minimum, relevant information set forth in letters of offer and acceptance issued with respect to foreign military sales of munitions authorized under chapter 2 of the Arms Export Control Act (" ["22 U.S.C. 2761" -> "/us/usc/t22/s2761"] " et seq.); and"
+        hash "801f763fe70fc324240a1c4930a289b35a0bf58198663a6ccc28b963f792989a"
+      }
+      provision "/us/usc/t10/s222c/g/2" paragraph {
+        num "2" "(2)"
+        chapeau "may be informed by—"
+        provision "/us/usc/t10/s222c/g/2/A" subparagraph {
+          num "A" "(A)"
+          content "discussions held with allies and partners of the United States regarding future potential sales or transfers of munitions; and"
+          hash "e1f085658626ffefb6c9a2f6305f39b411c763e31ef6281ee1ab3967dc0df13a"
+        }
+        provision "/us/usc/t10/s222c/g/2/B" subparagraph {
+          num "B" "(B)"
+          content "analyses of the United States Government regarding the variants of munitions that would most benefit the interests of the United States if sold or transferred to allies and partners of the United States."
+          hash "772804c538ac78582304eeb0bf9c30682c110b3a683556c7ee6468fbe5cd9f36"
+        }
+        hash "509bb2911b11102aaaa30eae22d637978c1af5bfad46a7f0c62f91c7efd94dcb"
+      }
+      hash "76ef3cfdb2fa98038dfed92a1d0a34ca9720052a53434162d6962c07505e159f"
+    }
+    provision "/us/usc/t10/s222c/h" subsection {
+      num "h" "(h)"
       heading "Definitions.—"
       chapeau "In this section:"
-      provision "/us/usc/t10/s222c/f/1" paragraph {
+      provision "/us/usc/t10/s222c/h/1" paragraph {
         num "1" "(1)"
         content "The term “chief of staff”, with respect to the Marine Corps, means the Commandant of the Marine Corps."
         hash "f7bb15fbb99a8c8ea8899a1942fe59f5a625489d9d669fb3084a29da7257a8ee"
       }
-      provision "/us/usc/t10/s222c/f/2" paragraph {
+      provision "/us/usc/t10/s222c/h/2" paragraph {
         num "2" "(2)"
         content "The term “Out-Year Unconstrained Total Munitions Requirement” has the meaning given that term in and for purposes of Department of Defense Instruction 3000.04, or any successor instruction."
         hash "e66d873d2c91f862213c78512758d3d5f9e8ea4541fe15cdff7ff1b129741a50"
       }
-      hash "68cde2c67403f6dee014144503a6f159313dc5fcb9b01e5992533a8cd73184f1"
+      hash "81ba4ea10969556f98ab5b8985919d0fc36b51863c72b6a3a3a19d7c332f7dd7"
     }
-    hash "c1ad90721b50402bf8ba261d54b977e4ede94d7407171c5c6f4ff44705e0ca91"
+    hash "26b88fc3aeb2d1a74c392c8be370bf63272e3f9d9e182d25a30d0c0b21bba59e"
   }
-  credit "(Added " ["Pub. L. 115–232, div. A, title X, § 1061(a)" -> "/us/pl/115/232/dA/tX/s1061/a"] ", Aug. 13, 2018, " ["132 Stat. 1969" -> "/us/stat/132/1969"] "; amended " ["Pub. L. 116–92, div. A, title X, § 1006" -> "/us/pl/116/92/dA/tX/s1006"] ", Dec. 20, 2019, " ["133 Stat. 1574" -> "/us/stat/133/1574"] "; " ["Pub. L. 117–263, div. A, title XVII, § 1701(c)" -> "/us/pl/117/263/dA/tXVII/s1701/c"] ", Dec. 23, 2022, " ["136 Stat. 2964" -> "/us/stat/136/2964"] ".)"
-  note "/us/usc/t10/s222c/note/editorialNotes/pl.117.263/amendments" editorial {
+  credit "(Added " ["Pub. L. 115–232, div. A, title X, § 1061(a)" -> "/us/pl/115/232/dA/tX/s1061/a"] ", Aug. 13, 2018, " ["132 Stat. 1969" -> "/us/stat/132/1969"] "; amended " ["Pub. L. 116–92, div. A, title X, § 1006" -> "/us/pl/116/92/dA/tX/s1006"] ", Dec. 20, 2019, " ["133 Stat. 1574" -> "/us/stat/133/1574"] "; " ["Pub. L. 117–263, div. A, title XVII, § 1701(c)" -> "/us/pl/117/263/dA/tXVII/s1701/c"] ", Dec. 23, 2022, " ["136 Stat. 2964" -> "/us/stat/136/2964"] "; " ["Pub. L. 119–60, div. A, title III" -> "/us/pl/119/60/dA/tIII"] ", §§ 361, 362, Dec. 18, 2025, " ["139 Stat. 833" -> "/us/stat/139/833"] ", 834.)"
+  note "/us/usc/t10/s222c/note/editorialNotes/pl.119.60/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Subsection (c)(9), referred to in subsec. (g), probably means the subsec. (c)(9) of this section added by " ["section 361(1)(B) of Pub. L. 119–60" -> "/us/pl/119/60/s361/1/B"] ", relating to estimated aggregate demand from United States allies and partners."
+    p "The Arms Export Control Act, referred to in subsec. (g)(1), is " ["Pub. L. 90–629" -> "/us/pl/90/629"] ", Oct. 22, 1968, " ["82 Stat. 1320" -> "/us/stat/82/1320"] ". Chapter 2 of ths Act is classified generally to subchapter II (§ 2761 et seq.) of chapter 39 of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under " ["section 2751 of Title 22" -> "/us/usc/t22/s2751"] " and Tables."
+    hash "ac79ed7c4d2aca53b304b2b082a3612d180eda1c6f46885d0ece112cb91013d8"
+  }
+  note "/us/usc/t10/s222c/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (c)(1). " ["Pub. L. 119–60, § 361(1)(A)" -> "/us/pl/119/60/s361/1/A"] ", inserted “and including OPLANs for operations involving the People’s Republic of China, the Russian Federation, the Democratic People’s Republic of North Korea, and the Islamic Republic of Iran” after “(OPLAN)”."
+    p "Subsec. (c)(5) to (8). " ["Pub. L. 119–60, § 362" -> "/us/pl/119/60/s362"] ", added par. (5) and redesignated former pars. (5) to (7) as (6) to (8), respectively."
+    p "Subsec. (c)(9). " ["Pub. L. 119–60, § 362(1)" -> "/us/pl/119/60/s362/1"] ", redesignated par. (8), relating to Protracted Warfare Scenarios, as (9)."
+    p ["Pub. L. 119–60, § 361(1)(B)" -> "/us/pl/119/60/s361/1/B"] ", added par. (9) relating to estimated aggregate demand from United States allies and partners."
+    p "Subsec. (e)(1). " ["Pub. L. 119–60, § 361(2)(A)" -> "/us/pl/119/60/s361/2/A"] ", substituted “production level for each fiscal year” for “number of years” and “end of the future years defense program” for “rate requested for the fiscal year covered by the report”."
+    p "Subsec. (e)(2). " ["Pub. L. 119–60, § 361(2)(C)" -> "/us/pl/119/60/s361/2/C"] ", struck out “additional” before “amount” and substituted “production level specified in paragraph (1) for that fiscal year.” for “Out-Year Unconstrained Total Munitions Requirement for each munition by the end of the period covered by the most recent future-years defense program submitted to Congress pursuant to " ["section 221 of this title" -> "/us/usc/t10/s221"] ".”"
+    p ["Pub. L. 119–60, § 361(2)(B)" -> "/us/pl/119/60/s361/2/B"] ", redesignated par. (3) as (2) and struck out former par. (2) which read as follows: “The average rate of procurement during the three-year period preceding the date of the submission of the report, and the number of years required to meet the Out-Year Unconstrained Total Munitions Requirement at such three-year average rate.”"
+    p "Subsec. (e)(3). " ["Pub. L. 119–60, § 361(2)(B)" -> "/us/pl/119/60/s361/2/B"] ", redesignated par. (3) as (2)."
+    p "Subsecs. (f) to (h). " ["Pub. L. 119–60, § 361(3)" -> "/us/pl/119/60/s361/3"] ", (4), added subsecs. (f) and (g) and redesignated former subsec. (f) as (h)."
     p "2022—Subsec. (c)(8). " ["Pub. L. 117–263, § 1701(c)(1)" -> "/us/pl/117/263/s1701/c/1"] ", added par. (8)."
     p "Subsecs. (e), (f). " ["Pub. L. 117–263, § 1701(c)(2)" -> "/us/pl/117/263/s1701/c/2"] ", (3), added subsec. (e) and redesignated former subsec. (e) as (f)."
     p "2019—Subsec. (a). " ["Pub. L. 116–92, § 1006(1)" -> "/us/pl/116/92/s1006/1"] ", substituted “subsection (c)” for “subsection (b)” in introductory provisions."
     p "Subsecs. (b) to (e). " ["Pub. L. 116–92, § 1006(2)" -> "/us/pl/116/92/s1006/2"] "–(4), added subsec. (b), redesignated former subsec. (b) as (c) and in par. (6) substituted “subsection (d)” for “subsection (c)”, and redesignated former subsecs. (c) and (d) as (d) and (e), respectively."
-    hash "6bffb5a3c5a46e7d435299972b526731b900eb5b6be68cfc0b83cd00c5490c4d"
+    hash "26b137d8309bbf3f4b37df92e4d643f7fb80f00275d4f557faf93722c54b9a80"
   }
-  definition "/us/usc/t10/s222c/f/1" {
+  footnote 1 "1" {
+    p "So in original. Two pars. (9) have been enacted."
+  }
+  footnote 2 "2" {
+    p "So in original. Probably means paragraph (1) of subsection (e)."
+  }
+  footnote 3 "3" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t10/s222c/h/1" {
     term "chief of staff"
     kind means
     words "In this section"
@@ -138,8 +201,8 @@ module "/us/usc/t10/s222c" {
     basis enacted
   }
   layers {
-    operative "c1ad90721b50402bf8ba261d54b977e4ede94d7407171c5c6f4ff44705e0ca91"
+    operative "26b88fc3aeb2d1a74c392c8be370bf63272e3f9d9e182d25a30d0c0b21bba59e"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "318cc3dcb422e76ced4da667a56f1d3c4385131bb562c5969273fad1a70c8423"
+    editorial "6d61037973d408b3fe3fdd6338e316371566fdc503f9c53098edbc217d296dfe"
   }
 }

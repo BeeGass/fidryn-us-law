@@ -27,12 +27,57 @@ module "/us/usc/t10/s3805" {
     provision "/us/usc/t10/s3805/d" subsection {
       num "d" "(d)"
       heading "Nonapplication of Certain Conditions.—"
-      content "The conditions of sections 3803 and 3804 of this title need not be applied if they would be inconsistent, as determined by the head of the agency, with commercial terms and conditions pursuant to this section."
-      hash "83dc871f0b996fc10765592028992cbeb77e654cd165035a1d61da12c194206d"
+      provision "/us/usc/t10/s3805/d/1" paragraph {
+        num "1" "(1)"
+        content "The conditions of sections 3803 and 3804 of this title need not be applied if they would be inconsistent, as determined by the head of the agency, with commercial terms and conditions pursuant to this section."
+        hash "639e0553e139597be7ab515edc1878a8104614235743185c6cddf37f6f149fdc"
+      }
+      provision "/us/usc/t10/s3805/d/2" paragraph {
+        num "2" "(2)"
+        content "For the purposes of " ["section 3803 of this title" -> "/us/usc/t10/s3803"] ", a payment for covered services acquired through a commercially utilized acquisition strategy shall not be considered an advance payment made under " ["section 3801 of this title" -> "/us/usc/t10/s3801"] "."
+        hash "b5e4c0c345cdc9285e63a2faac9704b825e4f294b458127f702e92e1841d031b"
+      }
+      hash "cf18216008578c3d97d52861c86ba03108bd25c17c24ded91a8bee9b1eed66d8"
     }
-    hash "8f8e5629257ceaf9e5c501f8d3bb76710e21407574687ef700f7b5b8b23f252f"
+    provision "/us/usc/t10/s3805/e" subsection {
+      num "e" "(e)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s3805/e/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “commercially utilized acquisition strategy” means an acquisition of a service by the head of an agency under terms and conditions that—"
+        provision "/us/usc/t10/s3805/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "are similar to the terms and conditions under which such service is available to the public; and"
+          hash "9684dea705aad779c238e5e2658f52b70800ffa55e6d5736cfb98d817daf7c16"
+        }
+        provision "/us/usc/t10/s3805/e/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "provide such service—"
+          provision "/us/usc/t10/s3805/e/1/B/i" clause {
+            num "i" "(i)"
+            content "as a consumption-based solution (as defined in " ["section 3605 of this title" -> "/us/usc/t10/s3605"] "); or"
+            hash "f7904735461f7bea59f6807a7fc6c14e514b059d65c59547668865402415c01c"
+          }
+          provision "/us/usc/t10/s3805/e/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "under a technology subscription model or other model based on predetermined pricing for access to such service."
+            hash "f764220e8486d1b1a5fa2dc1b9cda48addcdcd1912d34c27485ca08cee8b28ba"
+          }
+          hash "87e397c466bc529975ab3b56603b4f58ba81b459b47272099ecf634d4d0ae841"
+        }
+        hash "6ed2427cac3cb903935d746ecd48440d5bb1292680114c7e64a86af6bcfbc1dd"
+      }
+      provision "/us/usc/t10/s3805/e/2" paragraph {
+        num "2" "(2)"
+        content "The term “covered service” means a commercial service that includes access to or use of any combination of hardware, equipment, software, labor, or services, including access to commercial satellite data and associated services, that is integrated to provide a capability."
+        hash "12cce0f3a92191b82a283f959d45e93a203e9f3cd5601dddf7cb5704875c2ada"
+      }
+      hash "48ea404afa2b49802ce4772043e3473870f900b7b81f11d7724736d500a0892f"
+    }
+    hash "fc6219fe80b1c48cadb306aeb8a38de1ec84503d9467af5adeaebbc760cd920e"
   }
-  credit "(Added and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1834(a)" -> "/us/pl/116/283/dA/tXVIII/s1834/a"] ", (f), Jan. 1, 2021, " ["134 Stat. 4234" -> "/us/stat/134/4234"] ", 4236.)"
+  credit "(Added and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1834(a)" -> "/us/pl/116/283/dA/tXVIII/s1834/a"] ", (f), Jan. 1, 2021, " ["134 Stat. 4234" -> "/us/stat/134/4234"] ", 4236; " ["Pub. L. 119–60, div. A, title XVIII, § 1827" -> "/us/pl/119/60/dA/tXVIII/s1827"] ", Dec. 18, 2025, " ["139 Stat. 1250" -> "/us/stat/139/1250"] ".)"
   note "/us/usc/t10/s3805/note/editorialNotes/pl.116.283/codification" editorial {
     group editorialNotes
     topic "codification"
@@ -40,17 +85,19 @@ module "/us/usc/t10/s3805" {
     p "The text of subsec. (f) of " ["section 2307 of this title" -> "/us/usc/t10/s2307"] ", which was transferred to this section and amended by " ["Pub. L. 116–283, § 1834(f)" -> "/us/pl/116/283/s1834/f"] ", was based on " ["Pub. L. 103–355, title II, § 2001(f)" -> "/us/pl/103/355/tII/s2001/f"] ", Oct. 13, 1994, " ["108 Stat. 3302" -> "/us/stat/108/3302"] "; " ["Pub. L. 115–232, div. A, title VIII, § 836(c)(6)" -> "/us/pl/115/232/dA/tVIII/s836/c/6"] ", Aug. 13, 2018, " ["132 Stat. 1866" -> "/us/stat/132/1866"] "."
     hash "ed23281e600aaa1e9f11298fcd2aeb1ed094cfca210b173c4ddffbb3f4466a27"
   }
-  note "/us/usc/t10/s3805/note/editorialNotes/pl.116.283/amendments" editorial {
+  note "/us/usc/t10/s3805/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (d). " ["Pub. L. 119–60, § 1827(1)" -> "/us/pl/119/60/s1827/1"] ", designated existing provisions as par. (1) and added par. (2)."
+    p "Subsec. (e). " ["Pub. L. 119–60, § 1827(2)" -> "/us/pl/119/60/s1827/2"] ", added subsec. (e)."
     p "2021—" ["Pub. L. 116–283, § 1834(f)(1)(A)" -> "/us/pl/116/283/s1834/f/1/A"] ", transferred subsec. (f) of " ["section 2307 of this title" -> "/us/usc/t10/s2307"] " to this section and struck out subsec. (f) designation and heading “Conditions for Payments for Commercial Products and Commercial Services” at beginning."
     p "Subsec. (a). " ["Pub. L. 116–283, § 1834(f)(1)(B)" -> "/us/pl/116/283/s1834/f/1/B"] ", (4), after transfer of " ["section 2307(f) of this title" -> "/us/usc/t10/s2307/f"] " to this section, redesignated par. (1) as subsec. (a), inserted heading, and substituted “" ["section 3801 of this title" -> "/us/usc/t10/s3801"] "” for “subsection (a)”."
     p "Subsec. (b). " ["Pub. L. 116–283, § 1834(f)(4)" -> "/us/pl/116/283/s1834/f/4"] ", inserted heading."
     p ["Pub. L. 116–283, § 1834(f)(2)" -> "/us/pl/116/283/s1834/f/2"] ", which directed the designation of “the second sentence of subsection (a) as subsection (b)”, was executed by designating the second and third sentences of subsec. (a) as (b), to reflect the probable intent of Congress."
     p "Subsec. (c). " ["Pub. L. 116–283, § 1834(f)(1)(B)" -> "/us/pl/116/283/s1834/f/1/B"] ", (5), after transfer of " ["section 2307(f) of this title" -> "/us/usc/t10/s2307/f"] " to this section, redesignated par. (2) as subsec. (c), inserted heading, and substituted “" ["section 3801 of this title" -> "/us/usc/t10/s3801"] "” for “subsection (a)”."
     p "Subsec. (d). " ["Pub. L. 116–283, § 1834(f)(1)(B)" -> "/us/pl/116/283/s1834/f/1/B"] ", (6), after transfer of " ["section 2307(f) of this title" -> "/us/usc/t10/s2307/f"] " to this section, redesignated par. (3) as subsec. (d), inserted heading, and substituted “sections 3803 and 3804 of this title” for “subsections (d) and (e)” and “this section” for “paragraphs (1) and (2)”."
-    hash "c301507b50b3f004a6fe5dedcf11624f3f8309d959cfb3a1e1ac0bd5d6a8e60a"
+    hash "c3c83b6b0b545adc58dc638729082910db21a30ca4c5536a82328d1f1b6b7b83"
   }
   note "/us/usc/t10/s3805/note/statutoryNotes/pl.116.283/effective-date" enacted {
     group statutoryNotes
@@ -59,9 +106,23 @@ module "/us/usc/t10/s3805" {
     p "Section and amendment by " ["Pub. L. 116–283" -> "/us/pl/116/283"] " effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see " ["section 1801(d) of Pub. L. 116–283" -> "/us/pl/116/283/s1801/d"] ", set out as an Effective Date of 2021 Amendment note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
     hash "bf4707cc69f062c3bc0dd90ced3818ab02c2487398778f7b59c3ac3f87dc7bae"
   }
+  definition "/us/usc/t10/s3805/e/1" {
+    term "commercially utilized acquisition strategy"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s3805"
+    basis enacted
+  }
+  definition "/us/usc/t10/s3805/e/2" {
+    term "covered service"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s3805"
+    basis enacted
+  }
   layers {
-    operative "8f8e5629257ceaf9e5c501f8d3bb76710e21407574687ef700f7b5b8b23f252f"
+    operative "fc6219fe80b1c48cadb306aeb8a38de1ec84503d9467af5adeaebbc760cd920e"
     enacted "0f4472440c43c5f675718efd2745ec2fc7b39bdf3569960e109c8e6edba7f06e"
-    editorial "c08aeea6ef018f0ff176a5e9f3acd1392dd0f2f0dacb3939aeb79450502d2795"
+    editorial "a252b60ef2e5802c03614e6027de5234a48dda3c20b11866d805965eb7285ed1"
   }
 }

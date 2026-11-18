@@ -70,19 +70,47 @@ module "/us/usc/t10/s1794" {
       }
       hash "804f5e65c80ef0a09d70ffb9e21686c0de30af8f5531acb02837175a65070085"
     }
-    hash "8254201dad8fb148c527c1338f9dfbdd93bb9abca81112dbc4f4dbee160050e7"
+    provision "/us/usc/t10/s1794/g" subsection {
+      num "g" "(g)"
+      heading "Notification of Suspected Child Abuse.—"
+      provision "/us/usc/t10/s1794/g/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of Defense shall prescribe regulations that require the director of a military child development center to notify a parent or guardian of a child who is the suspected victim of a covered incident not later than 24 hours after a child care employee at such military child development center learns of such covered incident."
+        hash "26c71a5f6490a5449bafebb353a495aebf5d1b0b1cfb9626446610743bbb40c3"
+      }
+      provision "/us/usc/t10/s1794/g/2" paragraph {
+        num "2" "(2)"
+        content "The requirement under paragraph (1) shall not apply if notification under such paragraph threatens the integrity of a law enforcement investigation of such covered incident."
+        hash "698f78efdcf7e49458dc069cf90f8ed099a0c6fd956bcad78ec356ccf38ac896"
+      }
+      provision "/us/usc/t10/s1794/g/3" paragraph {
+        num "3" "(3)"
+        content "In this subsection, the term “covered incident” means alleged or suspected abuse or neglect of a child that occurs at a military child development center."
+        hash "d0545b3f1ba6003906a2d389714999e29074a54df2f18db8a941c3acb73db9dd"
+      }
+      hash "3e55227e20a8d1fa8652182518aabc6aa17689415b5895deb97886827134038d"
+    }
+    hash "6acd3b7fa981fd5cee90f2ec0ac5b13345f00cdf4a141cfdcec4fc03b714f918"
   }
-  credit "(Added " ["Pub. L. 104–106, div. A, title V, § 568(a)(1)" -> "/us/pl/104/106/dA/tV/s568/a/1"] ", Feb. 10, 1996, " ["110 Stat. 333" -> "/us/stat/110/333"] "; amended " ["Pub. L. 118–159, div. A, title V, § 584" -> "/us/pl/118/159/dA/tV/s584"] ", Dec. 23, 2024, " ["138 Stat. 1912" -> "/us/stat/138/1912"] ".)"
-  note "/us/usc/t10/s1794/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 104–106, div. A, title V, § 568(a)(1)" -> "/us/pl/104/106/dA/tV/s568/a/1"] ", Feb. 10, 1996, " ["110 Stat. 333" -> "/us/stat/110/333"] "; amended " ["Pub. L. 118–159, div. A, title V, § 584" -> "/us/pl/118/159/dA/tV/s584"] ", Dec. 23, 2024, " ["138 Stat. 1912" -> "/us/stat/138/1912"] "; " ["Pub. L. 119–60, div. A, title V, § 581" -> "/us/pl/119/60/dA/tV/s581"] ", Dec. 18, 2025, " ["139 Stat. 888" -> "/us/stat/139/888"] ".)"
+  note "/us/usc/t10/s1794/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (g). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subsec. (g)."
     p "2024—Subsec. (b)(2). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " substituted “number by means including—” for “number.” and added subpars. (A) and (B)."
-    hash "33444f6ab1aff438c11f4832f0a496105362253d3beb5710b8f9ae2927494183"
+    hash "07bad7cc9b52d1310605cea98a4cff155912b5cfc52af2b0a89b2c6ae0b546a5"
+  }
+  definition "/us/usc/t10/s1794/g/3" {
+    term "covered incident"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t10/s1794/g"
+    basis enacted
   }
   layers {
-    operative "8254201dad8fb148c527c1338f9dfbdd93bb9abca81112dbc4f4dbee160050e7"
+    operative "6acd3b7fa981fd5cee90f2ec0ac5b13345f00cdf4a141cfdcec4fc03b714f918"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "4f62b56ed3ce5f90d3b792a344ba3bad28f3cafa8c2c90eb2d6a9e15babc3096"
+    editorial "5b0f39b3286f98279082ca66746380456c710f6d01d37dbc4c70cdad6ccaabe6"
   }
 }

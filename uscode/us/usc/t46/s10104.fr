@@ -12,8 +12,8 @@ module "/us/usc/t46/s10104" {
       provision "/us/usc/t46/s10104/a/1" paragraph {
         num "1" "(1)"
         heading "In general.—"
-        content "The responsible entity of a vessel shall report to the Commandant any complaint or incident of harassment, sexual harassment, or sexual assault in violation of employer policy or law, of which such entity is made aware."
-        hash "c0f64cf8361a35d2cbd6311d2e6702fcf69f64ccb4b537f1aa2a15d373423777"
+        content "The responsible entity of a vessel shall report to the Commandant any complaint or incident of sexual harassment or sexual assault in violation of employer policy or law or harassment, of which such entity is made aware."
+        hash "c66421fb462d7143b3ecc9bc92231f6ddc2f6d42080156d98cbf334c33cb2e61"
       }
       provision "/us/usc/t46/s10104/a/2" paragraph {
         num "2" "(2)"
@@ -21,7 +21,7 @@ module "/us/usc/t46/s10104" {
         content "A responsible entity of a vessel who knowingly fails to report in compliance with paragraph (1) is liable to the United States Government for a civil penalty of not more than $50,000."
         hash "2ba2761105dad409e09c2a3ea6f13e56548a8c6b20f4dbba3bbdffc5b6e43b3f"
       }
-      hash "733f0d528a73f168f515c098b79ee503a3015aa33d9ad0530525d886b34fc56b"
+      hash "3c25bad7550f51ba749b51ab998939f1c812629a474b2aae7dfc2bb0ffc70501"
     }
     provision "/us/usc/t46/s10104/b" subsection {
       num "b" "(b)"
@@ -194,9 +194,118 @@ module "/us/usc/t46/s10104" {
       }
       hash "439cc64d562f20bbe20f3dc44e1100d3e6b4fc6671d9a20f3acf2e070b16e9fb"
     }
-    hash "e1517f9647330ff883e345920d2427be50a5db790798741508bd98a6d3e9c1eb"
+    provision "/us/usc/t46/s10104/h" subsection {
+      num "h" "(h)"
+      heading "Harassment Defined.—"
+      chapeau "In this section, the term “harassment” means—"
+      provision "/us/usc/t46/s10104/h/1" paragraph {
+        num "1" "(1)"
+        provision "/us/usc/t46/s10104/h/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "unwelcome remarks about an individual’s race, color, religion, sex, national origin, age, disability, genetic information, or other physical or physiological attribute, or other unwelcome verbal or physical conduct towards an individual based on 1 or more of those categories, as prohibited by any Federal law, including—"
+          provision "/us/usc/t46/s10104/h/1/A/i" clause {
+            num "i" "(i)"
+            content "title VII of the Civil Rights Act of 1964 (" ["42 U.S.C. 2000e" -> "/us/usc/t42/s2000e"] " et seq.);"
+            hash "9c305c3566d2c7d9e7072f34ae02c3c128a08a3161f67cdac5c3abca17f7a4b8"
+          }
+          provision "/us/usc/t46/s10104/h/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the Age Discrimination in Employment Act of 1967 (" ["29 U.S.C. 621" -> "/us/usc/t29/s621"] " et seq.);"
+            hash "c8481d674785317fac1658d3c96aa03c00f99a1dd49413762d3f507ed82604c7"
+          }
+          provision "/us/usc/t46/s10104/h/1/A/iii" clause {
+            num "iii" "(iii)"
+            content "the Americans with Disabilities Act of 1990 (" ["42 U.S.C. 12101" -> "/us/usc/t42/s12101"] " et seq.); and"
+            hash "64078ee47c7c6fef0a1a54a7639b4abb4b5dd4f09db6ba0fabb29452c2d9ca81"
+          }
+          provision "/us/usc/t46/s10104/h/1/A/iv" clause {
+            num "iv" "(iv)"
+            content "title II of the Genetic Information Nondisclosure Act" mark "1" 1 " (" ["42 U.S.C. 2000ff" -> "/us/usc/t42/s2000ff"] " et seq.); and"
+            hash "a6d6680f44edeb7b5ad51fc05726ee925f0940e5d8cdf07f495fce0a93720580"
+          }
+          hash "5c4ac174dd57f4549b8d03674356b5e9a0820cdd776c1e86e65a141cfe6f6a33"
+        }
+        provision "/us/usc/t46/s10104/h/1/B" subparagraph {
+          num "B" "(B)"
+          provision "/us/usc/t46/s10104/h/1/B/i" clause {
+            num "i" "(i)"
+            content "submission to such remarks or conduct is made either explicitly or implicitly a term or condition of employment, pay, career, benefits, or entitlements of an individual; or"
+            hash "f7284c635e7d6ea13682591641445b1124062d018209cf4764917807794f8241"
+          }
+          provision "/us/usc/t46/s10104/h/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "submission to or rejection of such remarks or conduct by an individual is used as the basis for decisions affecting that individual’s job, pay, career, benefits, or entitlements; or"
+            hash "1ebde3693db99e8d21258cfa870a37a189f1b41d450ab74508daacf9c381dd03"
+          }
+          provision "/us/usc/t46/s10104/h/1/B/iii" clause {
+            num "iii" "(iii)"
+            content "such remarks or conduct have the purpose or effect of unreasonably interfering with an individual’s work performance; and"
+            hash "def9cd853963e4f96dcabab6a7ecf0474f8e083ad71656dfb5076c51c09db2e7"
+          }
+          hash "e78d69eddc3297d168d09a1c07c74bab58fd6af9bfc449fd01d96e507dba13f3"
+        }
+        provision "/us/usc/t46/s10104/h/1/C" subparagraph {
+          num "C" "(C)"
+          content "such remarks or conduct are so severe or pervasive that a reasonable person would perceive, and the alleged harassed individual does perceive, the environment as hostile or offensive."
+          hash "c93acba2db204dda6887c9e19fe663509f8e649fff4bbc236bc7b3d0bc94d24c"
+        }
+        hash "21def88f267435dae8cd56234fb151fa21f2f8e9d666aaafc5e736fd2e2bca7e"
+      }
+      hash "af14bcbf058c8d9961a332c8691766a6a79748b1b6e6e0e28d667ab7c8579f84"
+    }
+    provision "/us/usc/t46/s10104/i" subsection {
+      num "i" "(i)"
+      heading "Response to Incidents.—"
+      content "Nothing in this section shall be construed to impede the ability of the responsible entity of the vessel to take immediate personnel action in response to an incident described in subsection (a)(1) to preserve the safety and security of individuals on the vessel."
+      hash "3152dee9dfcebf46890f3745bc4e4bad768ae0518eeca36b88e8dff4fb27277f"
+    }
+    provision "/us/usc/t46/s10104/j" subsection {
+      num "j" "(j)"
+      heading "Education and Outreach.—"
+      chapeau "Not later than 1 year after the date of the enactment of this Act, the Coast Guard, after consultation with the Equal Employment Opportunity Commission (referred to in this subsection as the “Commission”), shall—"
+      provision "/us/usc/t46/s10104/j/1" paragraph {
+        num "1" "(1)"
+        chapeau "develop and disseminate informational guidance to seafarers, vessel owners and operators, employers of seafarers, and other relevant stakeholders, which shall—"
+        provision "/us/usc/t46/s10104/j/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "describe, in general terms—"
+          provision "/us/usc/t46/s10104/j/1/A/i" clause {
+            num "i" "(i)"
+            content "the purpose, functions, and powers of the Commission;"
+            hash "071d3217ec519f30058ba094c43933afc588a9d72bad527c880a6b8a7338c6bc"
+          }
+          provision "/us/usc/t46/s10104/j/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the role of the Commission in addressing employment discrimination complaints; and"
+            hash "1dd3f464b71ad79a9ebeabd02ae052de6ba7ebd529b81e42e8d18c87aadbfa4c"
+          }
+          hash "ce463e9805eff398c565e6b257ed66260a34b8c02ea020d396ddc82fc9b0af93"
+        }
+        provision "/us/usc/t46/s10104/j/1/B" subparagraph {
+          num "B" "(B)"
+          content "identify the publicly available websites and contact information for the Commission; and"
+          hash "c92e9c7c414e90c8698b0b459a054e134ac432e1ceef7f4892b90c83b3be00aa"
+        }
+        hash "281a64b4d276508edafffc87d257a73b46ed156933963955ce78f7e8fe2d1266"
+      }
+      provision "/us/usc/t46/s10104/j/2" paragraph {
+        num "2" "(2)"
+        content "make available trainings or other presentations to inform seafarers of employment and anti-discrimination rights under the laws administered by the Coast Guard and the Commission."
+        hash "a31fd14b5841af869e7b1cbac41cde74f834bbe71ff03342005d0c699f24fb5a"
+      }
+      hash "3abc442cf11df0be22f07e6e94803932ca4da40e7405bb804c465c60b2efa299"
+    }
+    hash "0dac40521de6a1237cfe450b2d592e53090a81fb1546f279dec1591b07274586"
   }
-  credit "(Added " ["Pub. L. 101–225, title II, § 214(a)(2)" -> "/us/pl/101/225/tII/s214/a/2"] ", Dec. 12, 1989, " ["103 Stat. 1914" -> "/us/stat/103/1914"] "; amended " ["Pub. L. 117–263, div. K, title CXVI, § 11609" -> "/us/pl/117/263/dK/tCXVI/s11609"] ", Dec. 23, 2022, " ["136 Stat. 4152" -> "/us/stat/136/4152"] ".)"
+  credit "(Added " ["Pub. L. 101–225, title II, § 214(a)(2)" -> "/us/pl/101/225/tII/s214/a/2"] ", Dec. 12, 1989, " ["103 Stat. 1914" -> "/us/stat/103/1914"] "; amended " ["Pub. L. 117–263, div. K, title CXVI, § 11609" -> "/us/pl/117/263/dK/tCXVI/s11609"] ", Dec. 23, 2022, " ["136 Stat. 4152" -> "/us/stat/136/4152"] "; " ["Pub. L. 119–60, div. G, title LXXIII, § 7315" -> "/us/pl/119/60/dG/tLXXIII/s7315"] ", Dec. 18, 2025, " ["139 Stat. 1762" -> "/us/stat/139/1762"] ".)"
+  note "/us/usc/t46/s10104/note/editorialNotes/pl.110.233/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Title II of the Genetic Information Nondisclosure Act, referred to in subsec. (h)(1)(A)(iv), probably means title II of the Genetic Information Nondiscrimination Act of 2008, " ["Pub. L. 110–233" -> "/us/pl/110/233"] ", May 21, 2008, " ["122 Stat. 905" -> "/us/stat/122/905"] ", which is classified to chapter 21F (§ 2000ff et seq.) of Title 42, The Public Health and Welfare."
+    p "The date of the enactment of this Act, referred to in subsec. (j), probably means the date of enactment of " ["Pub. L. 119–60" -> "/us/pl/119/60"] ", which enacted subsec. (j) of this section and was approved Dec. 18, 2025."
+    hash "5ca89464566b927380278491c02ce14e22311c572e89ce80252c60ba0e2be2c8"
+  }
   note "/us/usc/t46/s10104/note/editorialNotes/pl.98.89/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -204,14 +313,19 @@ module "/us/usc/t46/s10104" {
     p "A prior section 10104, " ["Pub. L. 98–89" -> "/us/pl/98/89"] ", Aug. 26, 1983, " ["97 Stat. 561" -> "/us/stat/97/561"] ", related to regulations, prior to repeal by " ["Pub. L. 101–225, § 214(a)(1)" -> "/us/pl/101/225/s214/a/1"] "."
     hash "a91f30af7e78c5d11b68d8c4622a293c2c137502c80ce566549519581f3fbf93"
   }
-  note "/us/usc/t46/s10104/note/editorialNotes/pl.117.263/amendments" editorial {
+  note "/us/usc/t46/s10104/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(1). " ["Pub. L. 119–60, § 7315(1)" -> "/us/pl/119/60/s7315/1"] ", substituted “sexual harassment or sexual assault in violation of employer policy or law or harassment” for “harassment, sexual harassment, or sexual assault in violation of employer policy or law”."
+    p "Subsecs. (h) to (j). " ["Pub. L. 119–60, § 7315(2)" -> "/us/pl/119/60/s7315/2"] ", added subsecs. (h) to (j)."
     p "2022—" ["Pub. L. 117–263" -> "/us/pl/117/263"] " added subsecs. (a) to (g) and struck out former subsecs. (a) and (b) which read as follows:"
     p "“(a) A master or other individual in charge of a documented vessel shall report to the Secretary a complaint of a sexual offense prohibited under chapter 109A of title 18, United States Code."
     p "“(b) A master or other individual in charge of a documented vessel who knowingly fails to report in compliance with this section is liable to the United States Government for a civil penalty of not more than $5,000.”"
-    hash "df33320486a29542dc2b9feed3179ec6c4dbd80601ce09d801a1f83ab979adeb"
+    hash "af3eda7853b69076bf32b03aad16d36fd90cf3febd8aafe245fbf84f538a2a68"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
   }
   definition "/us/usc/t46/s10104/g" {
     term "responsible entity of a vessel"
@@ -220,9 +334,16 @@ module "/us/usc/t46/s10104" {
     region "/us/usc/t46/s10104"
     basis enacted
   }
+  definition "/us/usc/t46/s10104/h" {
+    term "harassment"
+    kind means
+    words "In this section"
+    region "/us/usc/t46/s10104"
+    basis enacted
+  }
   layers {
-    operative "e1517f9647330ff883e345920d2427be50a5db790798741508bd98a6d3e9c1eb"
+    operative "0dac40521de6a1237cfe450b2d592e53090a81fb1546f279dec1591b07274586"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "216d28b872e6c5f7ec0ac2bc1af5ff0026e2851186ea660f312cd3a83f1dea10"
+    editorial "aea0ba135047158d3f40ffadcc23236cc0f12dc8bb7a99d3b5e0eb8f4e85aaeb"
   }
 }

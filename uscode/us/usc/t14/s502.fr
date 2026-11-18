@@ -6,16 +6,35 @@ module "/us/usc/t14/s502" {
   provision "/us/usc/t14/s502" section {
     num "502" "§ 502."
     heading "Delegation of powers by the Secretary"
-    content "The Secretary is authorized to confer or impose upon the Commandant any of the rights, privileges, powers, or duties, in respect to the administration of the Coast Guard, vested in or imposed upon the Secretary by this title or other provisions of law."
-    hash "98a74a0c5e0b08e6a0b530f67722ca4ea140be9ed9759261d8b5537be05fbfe0"
+    provision "/us/usc/t14/s502/a" subsection {
+      num "a" "(a)"
+      heading "General Powers.—"
+      content "The Secretary is authorized to confer or impose upon the Commandant any of the rights, privileges, powers, or duties, in respect to the administration of the Coast Guard, vested in or imposed upon the Secretary by this title or other provisions of law."
+      hash "aa2b760426dd32a4823e745045ad5ad951ddec5e14983fe86938b0ecf88fd0b6"
+    }
+    provision "/us/usc/t14/s502/b" subsection {
+      num "b" "(b)"
+      heading "Delegation.—"
+      content "The Secretary may promulgate such regulations and orders as he deems appropriate to carry out the provisions of this title or any other law applicable to the Coast Guard."
+      hash "3bdecef57c66c08d4cd84651db00e08c248701685aef9a82dcbae2205707ad0e"
+    }
+    hash "ac02b27464d84a96dfb4c323edc3a1eca68310107d2094898b806124826741d6"
   }
-  credit "(" ["Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 544" -> "/us/stat/63/544"] ", § 631; " ["Pub. L. 94–546, § 1(33)" -> "/us/pl/94/546/s1/33"] ", Oct. 18, 1976, " ["90 Stat. 2521" -> "/us/stat/90/2521"] "; renumbered § 502, " ["Pub. L. 115–282, title I, § 105(b)" -> "/us/pl/115/282/tI/s105/b"] ", Dec. 4, 2018, " ["132 Stat. 4200" -> "/us/stat/132/4200"] ".)"
-  note "/us/usc/t14/s502/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+  credit "(" ["Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 544" -> "/us/stat/63/544"] ", § 631; " ["Pub. L. 94–546, § 1(33)" -> "/us/pl/94/546/s1/33"] ", Oct. 18, 1976, " ["90 Stat. 2521" -> "/us/stat/90/2521"] "; renumbered § 502, " ["Pub. L. 115–282, title I, § 105(b)" -> "/us/pl/115/282/tI/s105/b"] ", Dec. 4, 2018, " ["132 Stat. 4200" -> "/us/stat/132/4200"] "; " ["Pub. L. 119–60, div. G, title LXXII, § 7201(d)" -> "/us/pl/119/60/dG/tLXXII/s7201/d"] ", Dec. 18, 2025, " ["139 Stat. 1677" -> "/us/stat/139/1677"] ".)"
+  note "/us/usc/t14/s502/note/ungrouped/act.1874-06-20.ch344/historical-and-revision-notes" editorial {
     group ungrouped
     topic "historicalAndRevision"
     heading "Historical and Revision Notes"
     p "This section authorizes the Secretary to delegate to the Commandant any of the authority granted to him in respect to the administration of the Coast Guard. Such power to delegate is granted by other statutes to the heads of many of the executive departments. 81st Congress, House Report No. 557."
-    hash "c93c142ea8e4293b4e6825a3f6c31d47c544a972efe63db3bd5aba9087cf4975"
+    p "Subsec. (b) is derived from title 14, U.S.C., 1946 ed., §§ 92, 185e (" ["June 20, 1874, ch. 344, § 8" -> "/us/act/1874-06-20/ch344/s8"] ", " ["18 Stat. 127" -> "/us/stat/18/127"] "; " ["May 26, 1906, ch. 2556, § 1" -> "/us/act/1906-05-26/ch2556/s1"] ", " ["34 Stat. 200" -> "/us/stat/34/200"] "; " ["May 24, 1939, ch. 146, § 6" -> "/us/act/1939-05-24/ch146/s6"] ", " ["53 Stat. 756" -> "/us/stat/53/756"] "). This subsection enlarges said sections to prescribe what is generally understood in a military organization, that the promulgation of regulations is a function of the head of the Department. Changes were made in phraseology. 81st Congress, House Report No. 557."
+    hash "86890f880ab217d12a0a9708ef801ec047300557a5794da9a6022b7b98de0abf"
+  }
+  note "/us/usc/t14/s502/note/editorialNotes/pl.119.60/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "The text of " ["section 503 of this title" -> "/us/usc/t14/s503"] ", which was transferred to this section, redesignated as subsec. (b), and amended by " ["Pub. L. 119–60, div. G, title LXXII, § 7201(d)" -> "/us/pl/119/60/dG/tLXXII/s7201/d"] ", was based " ["act Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 545" -> "/us/stat/63/545"] ", § 633; renumbered § 503, " ["Pub. L. 115–282, title I, § 105(b)" -> "/us/pl/115/282/tI/s105/b"] ", Dec. 4, 2018, " ["132 Stat. 4200" -> "/us/stat/132/4200"] "."
+    hash "df2e976b677256d692690a4559dd4d0220add4d99cce776fb2dfd424939bbfff"
   }
   note "/us/usc/t14/s502/note/editorialNotes/nolaw/prior-provisions" editorial {
     group editorialNotes
@@ -24,13 +43,14 @@ module "/us/usc/t14/s502" {
     p "A prior section 502 was renumbered " ["section 2746 of this title" -> "/us/usc/t14/s2746"] "."
     hash "bb1cbe20b6af46d28333b92fdf61c47fd04c4ade1d6a4e87d10babc6a2c00dda"
   }
-  note "/us/usc/t14/s502/note/editorialNotes/pl.115.282/amendments" editorial {
+  note "/us/usc/t14/s502/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—" ["Pub. L. 119–60" -> "/us/pl/119/60"] " designated existing provisions as subsec. (a) and inserted heading and transferred " ["section 503 of this title" -> "/us/usc/t14/s503"] " to subsec. (b) of this section, inserted heading, and substituted “The Secretary” for section 503 enumerator, heading, and “In addition to the authority conferred by other provisions of this title the Secretary”. See Codification note above."
     p "2018—" ["Pub. L. 115–282" -> "/us/pl/115/282"] " renumbered " ["section 631 of this title" -> "/us/usc/t14/s631"] " as this section."
     p "1976—" ["Pub. L. 94–546" -> "/us/pl/94/546"] " substituted “Secretary” for “Secretary of the Treasury” wherever appearing and substituted “Commandant” for “Commandant of the Coast Guard”."
-    hash "fb38f93cb1828700da139403e086f38637ff7b729229838a35f2e15555b004c7"
+    hash "76e3515e9b864367d7d82f80065d51079baa4f065bb41a7c987a8ff0623835e4"
   }
   note "/us/usc/t14/s502/note/statutoryNotes/pl.97.322/administrative-advisory-committees-solicitation-of-nominatio" enacted {
     group statutoryNotes
@@ -54,8 +74,8 @@ module "/us/usc/t14/s502" {
     hash "67873acd103e138e147a6abfc187af7111db1621d9604b4e180fedf79a318e17"
   }
   layers {
-    operative "98a74a0c5e0b08e6a0b530f67722ca4ea140be9ed9759261d8b5537be05fbfe0"
+    operative "ac02b27464d84a96dfb4c323edc3a1eca68310107d2094898b806124826741d6"
     enacted "b75f5f7582af2974806ab82177a2974dc8a97889d2d9af56d2b446978b3b38d5"
-    editorial "885560eb2b02da6d937b472c48eab72bc00045119332be057f41efc408770d4f"
+    editorial "fcb688ff0a22a7711239e13863b6d6dbed6c8f5a33d0c57eddec15b0003b6888"
   }
 }

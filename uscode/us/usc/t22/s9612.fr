@@ -15,45 +15,233 @@ module "/us/usc/t22/s9612" {
     provision "/us/usc/t22/s9612/b" subsection {
       num "b" "(b)"
       heading "Purpose"
-      content "The purpose of the Corporation shall be to mobilize and facilitate the participation of private sector capital and skills in the economic development of less developed countries, as described in subsection (c), and countries in transition from nonmarket to market economies, in order to complement the development assistance objectives, and advance the foreign policy interests, of the United States. In carrying out its purpose, the Corporation, utilizing broad criteria, shall take into account in its financing operations the economic and financial soundness and development objectives of projects for which it provides support under subchapter II of this chapter."
-      hash "edb23c20763e81c768dca8461deea63880ecb870c19fd075d54dff844fb0581a"
+      content "The purpose of the Corporation shall be to mobilize and facilitate the participation of private sector capital and skills in the economic development of less developed countries, as described in subsection (c), countries in transition from nonmarket to market economies, and other eligible foreign countries, in order to complement the development assistance objectives, and advance the foreign policy and national security interests, of the United States. In carrying out its purpose, the Corporation, utilizing broad criteria, shall take into account in its financing operations the economic and financial soundness and development objectives of projects for which it provides support under subchapter II of this chapter."
+      hash "1b3ca13a03ab43966d2279ee6c5068829d6d39a70f57ba32865fd31d032fdedf"
     }
     provision "/us/usc/t22/s9612/c" subsection {
       num "c" "(c)"
-      heading "Less developed country focus"
+      heading "Eligible countries"
       provision "/us/usc/t22/s9612/c/1" paragraph {
         num "1" "(1)"
-        heading "In general"
-        content "The Corporation shall prioritize the provision of support under subchapter II of this chapter in less developed countries with a low-income economy or a lower-middle-income economy."
-        hash "bada19c57f1250a783bb4e4590136fe5c41d16723ae940616a4ef127b2148cad"
+        heading "Less developed country focus"
+        content "The Corporation shall prioritize the provision of support under subchapter II of this chapter in less developed countries."
+        hash "9668fb6102c356b0f5f946789dade5a6c686fb61cc25c577997581ab45ac0a25"
       }
       provision "/us/usc/t22/s9612/c/2" paragraph {
         num "2" "(2)"
-        heading "Support in upper-middle-income countries"
-        chapeau "The Corporation shall restrict the provision of support under subchapter II of this chapter in a less developed country with an upper-middle-income economy unless—"
-        provision "/us/usc/t22/s9612/c/2/A" subparagraph {
-          num "A" "(A)"
-          content "the President certifies to the appropriate congressional committees that such support furthers the national economic or foreign policy interests of the United States; and"
-          hash "b43efbd138f7688e195cfcc7da53c323aa2f9bb0f0500b5553e28a1641d92f37"
-        }
-        provision "/us/usc/t22/s9612/c/2/B" subparagraph {
-          num "B" "(B)"
-          content "such support is designed to produce significant developmental outcomes or provide developmental benefits to the poorest population of that country."
-          hash "53f69526a012f855f8106c7a1f41524fa0d878b83a3d162548e1333a8ed8f876"
-        }
-        hash "fbdb33772276524367d8220b7e4962ef0f022daed4e1d7a5c669e4f343237411"
+        heading "Advancing income countries"
+        content "The Corporation may provide support for a project under title II in an advancing income country if, before providing such support, the Chief Executive Officer certifies in writing to the appropriate congressional committees, that such support will be provided in accordance with the policy established pursuant to subsection (d)(2). Such certification may be included as an appendix to the report required by section 1446."
+        hash "8549530bdcb0414fff8763b1145ed1627dc2b052dab56f7f682496c0dc80912b"
       }
-      hash "2f7539756b73bc5bb54ca839aac4a374abdbdcb22f00b3d2cd948c4ea052a5c8"
+      provision "/us/usc/t22/s9612/c/3" paragraph {
+        num "3" "(3)"
+        heading "High-income countries"
+        provision "/us/usc/t22/s9612/c/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "The Corporation may provide support for a project under title II in a high-income country if, before providing such support, the Chief Executive Officer certifies in writing to the appropriate congressional committees that such support will be provided in accordance with the policy established pursuant to subsection (d)(3). Such certification may be included as an appendix to the report required by " ["section 9656 of this title" -> "/us/usc/t22/s9656"] "."
+          hash "246573600eabef318d4f6c8f9e127c1eae41b5f82017bf00114cc588b344b0e1"
+        }
+        provision "/us/usc/t22/s9612/c/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Report"
+          chapeau "Not later than 120 days after December 18, 2025, and annually thereafter, the Corporation shall submit to the appropriate congressional committees a report, which may be submitted in classified or confidential form, that includes—"
+          provision "/us/usc/t22/s9612/c/3/B/i" clause {
+            num "i" "(i)"
+            content "a list of all high-income countries in which the Corporation anticipates providing support in the subsequent fiscal year (and, with respect to the first such report, the then-current fiscal year); and"
+            hash "6eda9c6427cb8156d0270d332e568990dedfaffd677e03b7c400b0faa335b451"
+          }
+          provision "/us/usc/t22/s9612/c/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "to the extent practicable, a description of the type of projects anticipated to receive such support."
+            hash "661685c52f04c054bba50e6adc05c46a4cd4f6df7e9cd75b8974851d3e563ee5"
+          }
+          hash "ba9034d405363d74fc981398c067de9f6728047d4cc10d1d56cd4101982e26dd"
+        }
+        provision "/us/usc/t22/s9612/c/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Projects in high-income countries not previously identified in report"
+          content "The Corporation may not provide support for a project in a high-income country in any year for which that high-income country is not included on the list required by subparagraph (B)(i), unless, not later than 15 days before commitment, the Corporation consults with and submits to the appropriate congressional committees a notification describing how the proposed project advances the foreign policy interests of the United States."
+          hash "649a45639a44d3e9b717cc5a22dad464d2f1c5516bedf084d907c6e34f36522f"
+        }
+        hash "714ee0c105278b20dd74572f5ebf6502c0184455a6b80f8103d957bb5482862a"
+      }
+      provision "/us/usc/t22/s9612/c/4" paragraph {
+        num "4" "(4)"
+        heading "Continuation of eligibility"
+        content "Projects previously approved by the Corporation shall remain eligible for support notwithstanding any change in the income classification of the country."
+        hash "ec8cc1cd1d7ad615049ce1a1707f6a203535c2d4fb96490619ee94c868d4d516"
+      }
+      hash "ac73ef9e0581c251ad7f873e6c5003c286dbebfcd75566d0c7549f16497f9273"
     }
-    hash "2a2621c3e79f046439b8bec0acc4f1298200a6323ee8ddbfbe32fdf6f0af5410"
+    provision "/us/usc/t22/s9612/d" subsection {
+      num "d" "(d)"
+      heading "Strategic investments policy"
+      provision "/us/usc/t22/s9612/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The Board shall establish policies, which shall be applied on a project-by-project basis, to evaluate and determine the strategic merits of providing support for projects and investments in advancing income countries and high-income countries."
+        hash "02066df804c41f59aaff6b52d52cbd5079401babc135a737beb0fcfe2c82b768"
+      }
+      provision "/us/usc/t22/s9612/d/2" paragraph {
+        num "2" "(2)"
+        heading "Investment policy for advancing income countries"
+        chapeau "Any policy used to evaluate and determine the strategic merits of providing support for projects in an advancing income country shall require that such projects—"
+        provision "/us/usc/t22/s9612/d/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "advance—"
+          provision "/us/usc/t22/s9612/d/2/A/i" clause {
+            num "i" "(i)"
+            content "the national security interests of the United States in accordance with United States foreign policy, as determined by the Secretary of State; or"
+            hash "338501ee3eb3b855d2873a3347e6749368b134d4549e4c67914446b535f4d5d2"
+          }
+          provision "/us/usc/t22/s9612/d/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "significant strategic economic competitiveness imperatives;"
+            hash "5937f173b315a5e218e7da24f38500eaf8c8031d5aa32fe933d82bedb1db59f2"
+          }
+          hash "c70b75abc8ae5aa99973159cc8a1a5088d5590b00014e66d954d9254d0cff701"
+        }
+        provision "/us/usc/t22/s9612/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "are designed in a manner to produce significant developmental outcomes or provide developmental impacts to the poorest populations of such country; and"
+          hash "9635fc48b8fc131c9f692df7624e62e7b66a82bef4c08170411941d05e693f91"
+        }
+        provision "/us/usc/t22/s9612/d/2/C" subparagraph {
+          num "C" "(C)"
+          content "are structured in a manner that maximizes private capital mobilization."
+          hash "6c452527d419b8f0e0da7423e5efe5f9773d7d2f905ede2f82e9b4a2606612dc"
+        }
+        hash "5a7aa1ec4fa92cda818cb473f34475a0d25eeed34dd0fce812ce78abb1bfeec0"
+      }
+      provision "/us/usc/t22/s9612/d/3" paragraph {
+        num "3" "(3)"
+        heading "Investment policy for high-income countries"
+        chapeau "Any policy used to evaluate and determine the strategic merits of providing support for projects in high-income countries shall require that—"
+        provision "/us/usc/t22/s9612/d/3/A" subparagraph {
+          num "A" "(A)"
+          content "each such project meets the requirements described in paragraph (2);"
+          hash "38b473c5a3849a83fdb789a08587624bf291ebe01f02cf94f3ab7f84c221addc"
+        }
+        provision "/us/usc/t22/s9612/d/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "with respect to each project in a high-income country—"
+          provision "/us/usc/t22/s9612/d/3/B/i" clause {
+            num "i" "(i)"
+            content "private sector entities have been afforded an opportunity to support the project on viable terms in place of support by the Corporation; and"
+            hash "dd118b4d581e8e196d42fcd32bb05d83bb173f92fe7c4297f9bf54a7bef70457"
+          }
+          provision "/us/usc/t22/s9612/d/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "such support by the Corporation does not exceed 25 percent of the total cost of the project;"
+            hash "5367e7c921cb2b088288d64d9868ea3137deaa760c6821927c7bd0403678829b"
+          }
+          hash "8369f049b3bdf547089859c65881c64087855edd2cd6aefcdf3a7f798c3b461d"
+        }
+        provision "/us/usc/t22/s9612/d/3/C" subparagraph {
+          num "C" "(C)"
+          content "with respect to support for all projects in all high-income countries, the aggregate amount of such support does not exceed 10 percent of the total contingent liability authorized by " ["section 9633 of this title" -> "/us/usc/t22/s9633"] "; and"
+          hash "d1eb0bd7ce9b47af058643d3c96fe27bf81051134fcb499e6798efec52435605"
+        }
+        provision "/us/usc/t22/s9612/d/3/D" subparagraph {
+          num "D" "(D)"
+          chapeau "the Chief Executive Officer submit to the appropriate congressional committees a report, which may be submitted as an appendix to a report required by " ["section 9656 of this title" -> "/us/usc/t22/s9656"] ", that—"
+          provision "/us/usc/t22/s9612/d/3/D/i" clause {
+            num "i" "(i)"
+            content "certifies that the Corporation has applied the policy to each supported project in a high-income country; and"
+            hash "f811e0bdd72faef224ec0a74a150c546a16481ae46e913d225646d44a202e02c"
+          }
+          provision "/us/usc/t22/s9612/d/3/D/ii" clause {
+            num "ii" "(ii)"
+            chapeau "describes whether such support—"
+            provision "/us/usc/t22/s9612/d/3/D/ii/I" subclause {
+              num "I" "(I)"
+              content "is a preferred alternative to state-directed investments by a foreign country of concern; or"
+              hash "717551f5f86b3fbc290b88190b04ff800d7660ca5507a2db2999455f7170419d"
+            }
+            provision "/us/usc/t22/s9612/d/3/D/ii/II" subclause {
+              num "II" "(II)"
+              content "otherwise furthers the strategic interest of the United States to counter or limit the influence of foreign countries of concern."
+              hash "6f2160644c47d522a64552cbb6ebd8630fb004de6035accd41875b16e6854bd2"
+            }
+            hash "cc5790cf3acd5d940e469dd4383ab493368552e37a46bf600d48658e512119e5"
+          }
+          hash "126b982724f806d42fa24030a10f5e622181603e0ecf2db00ecbf9b1a68cc9b9"
+        }
+        hash "5d3ddf2ddcf3da784f641f5af9e4313ccc65d4cce623d6f99630e6fc359eccd7"
+      }
+      hash "e75f307b6308bbc876a9349228f0f920b8c75bae1e8c5dab0d61e6bd40fefe1b"
+    }
+    provision "/us/usc/t22/s9612/e" subsection {
+      num "e" "(e)"
+      heading "Ineligible countries"
+      chapeau "The Corporation shall not provide support for a project in—"
+      provision "/us/usc/t22/s9612/e/1" paragraph {
+        num "1" "(1)"
+        content "a country of concern; or"
+        hash "3de7b9815ea72c46c0547f43751e6ca917870d1069b1ef2895a1a7fcf6e80c47"
+      }
+      provision "/us/usc/t22/s9612/e/2" paragraph {
+        num "2" "(2)"
+        content "a wealthy country, except to the extent permitted pursuant to subsection (f)."
+        hash "c63c01efc2b3ac5a34c65d2841d9f8bce7402399e45ef7eef3de5bd0e3432ea2"
+      }
+      hash "bec9caf13087904d2c8b93497908b61e13fddd0932f4e61d6e39246f34093c62"
+    }
+    provision "/us/usc/t22/s9612/f" subsection {
+      num "f" "(f)"
+      heading "Sectoral exceptions"
+      chapeau "Subject to the requirements in subsection (d)(3), the restriction in subsection (e)(2) shall not apply to projects in the following sectors:"
+      provision "/us/usc/t22/s9612/f/1" paragraph {
+        num "1" "(1)"
+        content "Energy."
+        hash "dac3cfec3146ca968cd89901bc9ccee4a2f32657b842cd7193180250bdfea508"
+      }
+      provision "/us/usc/t22/s9612/f/2" paragraph {
+        num "2" "(2)"
+        content "Critical minerals and rare earths."
+        hash "fceba95bfa44ec2fbda2912564d81cd03f347a68b60a2d6c2c1703af0bb4da81"
+      }
+      provision "/us/usc/t22/s9612/f/3" paragraph {
+        num "3" "(3)"
+        content "Information and communications technology, including undersea cables."
+        hash "b8b646a742741d4ea414961b11279c4a5cbddd74f5372e86318d0f472f0cd70f"
+      }
+      hash "492fefd05646741e45d4f67c7104013ae59e5368b5b27541775d5b7f0d7266f6"
+    }
+    provision "/us/usc/t22/s9612/g" subsection {
+      num "g" "(g)"
+      heading "Sense of Congress"
+      chapeau "It is the sense of Congress that—"
+      provision "/us/usc/t22/s9612/g/1" paragraph {
+        num "1" "(1)"
+        content "the Corporation should continuously operate in a manner that advances its core mission and purposes, as described in this title; and"
+        hash "f31be5b937c7c499695ed73c0aebc4176d2b051412c4dc77e9eb1fb947241d87"
+      }
+      provision "/us/usc/t22/s9612/g/2" paragraph {
+        num "2" "(2)"
+        content "resources of the Corporation should not be diverted for domestic or other activities extending beyond the scope of such mission and purpose."
+        hash "d7c86a7e6950e7748c45a1ca003b2570fd3a13c60e57cb8ed3ab11616f78da8a"
+      }
+      hash "8532461036845ad4f82c3b5fdc3ef7beed1e88a5620f40fe065988b2b6f6e5af"
+    }
+    hash "54701a19016149b1fb9fdbf8311652166b08a80ed1abf93fe985231d4f460bbd"
   }
-  credit "(" ["Pub. L. 115–254, div. F, title I, § 1412" -> "/us/pl/115/254/dF/tI/s1412"] ", Oct. 5, 2018, " ["132 Stat. 3486" -> "/us/stat/132/3486"] ".)"
+  credit "(" ["Pub. L. 115–254, div. F, title I, § 1412" -> "/us/pl/115/254/dF/tI/s1412"] ", Oct. 5, 2018, " ["132 Stat. 3486" -> "/us/stat/132/3486"] "; " ["Pub. L. 119–60, div. H, title LXXXVII, § 8712" -> "/us/pl/119/60/dH/tLXXXVII/s8712"] ", Dec. 18, 2025, " ["139 Stat. 1947" -> "/us/stat/139/1947"] ".)"
   note "/us/usc/t22/s9612/note/editorialNotes/pl.115.254/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "This chapter, referred to in subsec. (a), was in the original “this division”, meaning division F of " ["Pub. L. 115–254" -> "/us/pl/115/254"] ", Oct. 5, 2018, " ["132 Stat. 3485" -> "/us/stat/132/3485"] ", which is classified principally to this chapter. For complete classification of division F to the Code, see Short Title note set out under " ["section 9601 of this title" -> "/us/usc/t22/s9601"] " and Tables."
     hash "253460bfd67aef79576ceb917f1d0e44be19b764bd1bd62e4337437f6377c7c7"
+  }
+  note "/us/usc/t22/s9612/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "miscellaneous"
+    heading "Amendments"
+    p "2025—Subsec. (b). " ["Pub. L. 119–60, § 8712(1)" -> "/us/pl/119/60/s8712/1"] ", substituted “countries in transition from nonmarket to market economies, and other eligible foreign countries” for “and countries in transition from nonmarket to market economies” and inserted “and national security” after “foreign policy”."
+    p "Subsecs. (c) to (g). " ["Pub. L. 119–60, § 8712(2)" -> "/us/pl/119/60/s8712/2"] ", added subsecs. (c) to (g) and struck out former subsec. (c), which related to private support in less developed and upper-middle-income countries."
+    hash "62881f875a6ac89b4fd5e5ef4682b2107cbbe531b8950e448598979dd3c4c1f6"
   }
   note "/us/usc/t22/s9612/note/execDoc/pl.115.254/delegation-of-authority-under-the-better-utilization-of-inve" enacted {
     group execDoc
@@ -67,8 +255,8 @@ module "/us/usc/t22/s9612" {
     hash "f40c323c72908144225178cec91a0cee1455e5aa4d983d3fec1f6e5386349e42"
   }
   layers {
-    operative "2a2621c3e79f046439b8bec0acc4f1298200a6323ee8ddbfbe32fdf6f0af5410"
+    operative "54701a19016149b1fb9fdbf8311652166b08a80ed1abf93fe985231d4f460bbd"
     enacted "9802ca7f7cd3a5450a118f4c966fc6c41895ac94f401d7942f4c76abb817ea64"
-    editorial "d03c52018803817871af63fe14512cee5879ceab4555ad9f67d9e237a3d3edc5"
+    editorial "8e5ab778d411ddf538ad3b015975377dce8dabeb29df3f12e9f477a98d4f36d5"
   }
 }

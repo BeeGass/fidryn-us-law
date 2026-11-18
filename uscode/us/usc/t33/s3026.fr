@@ -6,10 +6,21 @@ module "/us/usc/t33/s3026" {
   provision "/us/usc/t33/s3026" section {
     num "3026" "§ 3026."
     heading "Appointments and promotions to permanent grades"
-    content "Appointments in and promotions to all permanent grades shall be made by the President."
-    hash "cff5652f09d72db39529addefb5545ececed24a71f792822457bdc04420396c8"
+    provision "/us/usc/t33/s3026/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Appointments in and promotions to all permanent grades, other than a grade described in subsection (b), shall be made by the President."
+      hash "fa51a397e9776a986f8f3cdaa6172ef28621f90168dedeece5822c2dfa7e8dfd"
+    }
+    provision "/us/usc/t33/s3026/b" subsection {
+      num "b" "(b)"
+      heading "Flag Officers"
+      content "Appointments in and promotions to the grade of rear admiral (upper half) or above shall be made by the President, by and with the advice and consent of the Senate."
+      hash "dc7ac1a98674ae6ead0773823a71f0611dc6ffd3c07f42c57a24317758f9ecdd"
+    }
+    hash "c495a17835d34266dddcba4473bd169353b7ba2a09c4f64860105d5a952cff5a"
   }
-  credit "(" ["Pub. L. 107–372, title II, § 226" -> "/us/pl/107/372/tII/s226"] ", Dec. 19, 2002, " ["116 Stat. 3085" -> "/us/stat/116/3085"] "; " ["Pub. L. 112–166, § 2(gg)(1)" -> "/us/pl/112/166/s2/gg/1"] ", Aug. 10, 2012, " ["126 Stat. 1290" -> "/us/stat/126/1290"] ".)"
+  credit "(" ["Pub. L. 107–372, title II, § 226" -> "/us/pl/107/372/tII/s226"] ", Dec. 19, 2002, " ["116 Stat. 3085" -> "/us/stat/116/3085"] "; " ["Pub. L. 112–166, § 2(gg)(1)" -> "/us/pl/112/166/s2/gg/1"] ", Aug. 10, 2012, " ["126 Stat. 1290" -> "/us/stat/126/1290"] "; " ["Pub. L. 119–60, div. H, title LXXXIV, § 8401(b)" -> "/us/pl/119/60/dH/tLXXXIV/s8401/b"] ", Dec. 18, 2025, " ["139 Stat. 1908" -> "/us/stat/139/1908"] ".)"
   note "/us/usc/t33/s3026/note/editorialNotes/pl.107.372/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -17,12 +28,13 @@ module "/us/usc/t33/s3026" {
     p "Provisions similar to those in this section were contained in " ["section 853i(a) of this title" -> "/us/usc/t33/s853i/a"] " prior to repeal by " ["Pub. L. 107–372" -> "/us/pl/107/372"] "."
     hash "c131847cf0c1b6f4755d8f5c6c6301dd8fb30538813573301d97172df5bcf798"
   }
-  note "/us/usc/t33/s3026/note/editorialNotes/pl.112.166/amendments" editorial {
+  note "/us/usc/t33/s3026/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—" ["Pub. L. 119–60" -> "/us/pl/119/60"] " designated existing provisions as subsec. (a) and inserted heading, inserted “, other than a grade described in subsection (b),” after “all permanent grades” and added subsec. (b)."
     p "2012—" ["Pub. L. 112–166" -> "/us/pl/112/166"] " struck out “, by and with the advice and consent of the Senate” before period at end."
-    hash "e875dfebfa1d4df049f2b3d76cff0165009448629c15531954dc6aa314782e06"
+    hash "9f3c1bd109abfbf5e5bba0c1bac0d97cba6f7fd20a102cfe810becf472784cd2"
   }
   note "/us/usc/t33/s3026/note/statutoryNotes/pl.112.166/effective-date-of-2012-amendment" enacted {
     group statutoryNotes
@@ -32,8 +44,8 @@ module "/us/usc/t33/s3026" {
     hash "ebfc8b70b6b223da28c91f560d291bb4830df71df262d4d99c5021fb73d87d4c"
   }
   layers {
-    operative "cff5652f09d72db39529addefb5545ececed24a71f792822457bdc04420396c8"
+    operative "c495a17835d34266dddcba4473bd169353b7ba2a09c4f64860105d5a952cff5a"
     enacted "c14f6cef73650a5d839fabc0bc517054c7e7036179e142c532b8b6e080a26080"
-    editorial "68768e8db5ecdb6a422046c847bfc9e7d95682599b63eb8d545f3b00243954c3"
+    editorial "448b3b93d354605c1e47a5666fbd89ac2fcb81ead213770d1bfb932f7405ce6c"
   }
 }

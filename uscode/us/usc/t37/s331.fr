@@ -37,15 +37,20 @@ module "/us/usc/t37/s331" {
       }
       provision "/us/usc/t37/s331/a/4" paragraph {
         num "4" "(4)"
-        content "transfers from a regular component of an armed force to a reserve component of that same armed force or from a reserve component of an armed force to the regular component of that same armed force; or"
-        hash "afe151d6f00a8f94e4b1a40ca6ad33a769c4c810cc12f075745aa4375fc4865e"
+        content "transfers from a regular component of an armed force to a reserve component of that same armed force or from a reserve component of an armed force to the regular component of that same armed force;"
+        hash "3634c56a2db6f1ebc6b55d74f098879fcd2096d4590ff310a18053794f66cf2d"
       }
       provision "/us/usc/t37/s331/a/5" paragraph {
         num "5" "(5)"
-        content "transfers from a regular component or reserve component of an armed force to a regular component or reserve component of another armed force, subject to the approval of the Secretary with jurisdiction over the armed force to which the member is transferring."
-        hash "b725f0cb535f2498b59e0bceb7d98115a7b32ad7805ff1a7a37a15628526d777"
+        content "transfers from a regular component or reserve component of an armed force to a regular component or reserve component of another armed force, subject to the approval of the Secretary with jurisdiction over the armed force to which the member is transferring; or"
+        hash "11290ad12757ec66343d15e424189d0bc9c631fd276f04a0f0cde97351bc18f5"
       }
-      hash "c3a6f5f9879abc083a52d84b406167f429e9eba219449c0df1c88076453c1769"
+      provision "/us/usc/t37/s331/a/6" paragraph {
+        num "6" "(6)"
+        content "transfers from a regular component or reserve component of an armed force to the Space Force or from the Space Force to a regular component or reserve component of another armed force, subject to the approval of the Secretary with jurisdiction over the armed force to which the member is transferring."
+        hash "a64fe0ec868516ce9f2a205e2fea792cddd25edfc9400996622b56e61725e571"
+      }
+      hash "b66b0de7accec9c4be660417266d48b4ea0638d6d789e3ec752e6b1d0deb04ab"
     }
     provision "/us/usc/t37/s331/b" subsection {
       num "b" "(b)"
@@ -77,20 +82,20 @@ module "/us/usc/t37/s331" {
         }
         provision "/us/usc/t37/s331/c/1/B" subparagraph {
           num "B" "(B)"
-          content "a bonus paid under paragraph (3) of subsection (a) may not exceed $50,000 for each year of obligated service in a regular component agreed to under subsection (d);"
-          hash "1ed57dacdca432f434cb65d0219e87f6e411f79f3d7d97ae366d4e6d4364c56d"
+          content "a bonus paid under paragraph (3) of subsection (a) may not exceed $50,000 for each year of obligated service in a regular component, or in the Space Force on sustained duty under " ["section 20105 of title 10" -> "/us/usc/t10/s20105"] ", agreed to under subsection (d);"
+          hash "c1f935f3bb70ac49f4caae4ce6c21141fd8bc8f8d4c9a1de004d75d573846872"
         }
         provision "/us/usc/t37/s331/c/1/C" subparagraph {
           num "C" "(C)"
-          content "a bonus paid under paragraph (3) of subsection (a) may not exceed $15,000 for each year of obligated service in a reserve component agreed to under subsection (d); and"
-          hash "814a27ac929e99325ad9721056cbbfd6bff8be7eba71a37afda41cc0c1af124e"
+          content "a bonus paid under paragraph (3) of subsection (a) may not exceed $15,000 for each year of obligated service in a reserve component, or in the Space Force in space force active status not on sustained duty under " ["section 20105 of title 10" -> "/us/usc/t10/s20105"] ", agreed to under subsection (d); and"
+          hash "acbe4c13e5638f1eeaee53158086658b58ba5d1f712e65a7e171413f0d057d4b"
         }
         provision "/us/usc/t37/s331/c/1/D" subparagraph {
           num "D" "(D)"
-          content "a bonus paid under paragraph (4) or (5) of subsection (a) may not exceed $10,000."
-          hash "51ff571903d3d1c6e889fc9a6a54c860f66824720d11c4f786e603914d383ea4"
+          content "a bonus paid under paragraph (4), (5), or (6) of subsection (a) may not exceed $10,000."
+          hash "eba0f978f7f45ea655be538c822933d5b1c5918bbea93b7824e3dad1e17f7f8b"
         }
-        hash "27b3474e83fccb07d96f23eb63e50719f228b05ecd29720c066cffeabd570e95"
+        hash "81aeac83866c934cc510d8bf2b61c08e1fca7ce5490235bbbf5480107427aac7"
       }
       provision "/us/usc/t37/s331/c/2" paragraph {
         num "2" "(2)"
@@ -104,7 +109,7 @@ module "/us/usc/t37/s331" {
         content "Upon acceptance by the Secretary concerned of the written agreement required by subsection (d), the total amount of the bonus to be paid under the agreement shall be fixed."
         hash "0368c849b38386273a149aed434eb98917eb59a44eb57c2a71c56c83934f040d"
       }
-      hash "bad62055d9818e391091ff9e587f36dd44803a809caa90e84e19c876ed789fd6"
+      hash "d685081887d3c05d9964ec5eacca902a431f40848370290b7b25f9f735a6de6c"
     }
     provision "/us/usc/t37/s331/d" subsection {
       num "d" "(d)"
@@ -153,16 +158,21 @@ module "/us/usc/t37/s331" {
     provision "/us/usc/t37/s331/h" subsection {
       num "h" "(h)"
       heading "Termination of Authority.—"
-      content "No agreement may be entered into under this section after December 31, 2025."
-      hash "755c5c4a20294f3953d421f65d2b141719c3e0c6f52786d988941a3b91ed1ead"
+      content "No agreement may be entered into under this section after December 31, 2026."
+      hash "19d14ab39fd42dd383bc038ba0fba629e1ca1ca492043c3e348b1b3cd419aa20"
     }
-    hash "aa94483797699aff7593b362bb7ccbaa3222f6a9b1374142ad9265e90dd9a3e5"
+    hash "df39b5d607506664d363bc8854ef0b7214089fcf705df1fbbf752cdd270ed825"
   }
-  credit "(Added " ["Pub. L. 110–181, div. A, title VI, § 661(a)(2)" -> "/us/pl/110/181/dA/tVI/s661/a/2"] ", Jan. 28, 2008, " ["122 Stat. 163" -> "/us/stat/122/163"] "; amended " ["Pub. L. 111–84, div. A, title VI, § 614(1)" -> "/us/pl/111/84/dA/tVI/s614/1"] ", Oct. 28, 2009, " ["123 Stat. 2353" -> "/us/stat/123/2353"] "; " ["Pub. L. 111–383, div. A, title VI, § 614(1)" -> "/us/pl/111/383/dA/tVI/s614/1"] ", Jan. 7, 2011, " ["124 Stat. 4237" -> "/us/stat/124/4237"] "; " ["Pub. L. 112–81, div. A, title VI, § 614(1)" -> "/us/pl/112/81/dA/tVI/s614/1"] ", Dec. 31, 2011, " ["125 Stat. 1450" -> "/us/stat/125/1450"] "; " ["Pub. L. 112–239, div. A, title VI, § 614(1)" -> "/us/pl/112/239/dA/tVI/s614/1"] ", Jan. 2, 2013, " ["126 Stat. 1777" -> "/us/stat/126/1777"] "; " ["Pub. L. 113–66, div. A, title VI, § 614(1)" -> "/us/pl/113/66/dA/tVI/s614/1"] ", Dec. 26, 2013, " ["127 Stat. 780" -> "/us/stat/127/780"] "; " ["Pub. L. 113–291, div. A, title VI, § 614(1)" -> "/us/pl/113/291/dA/tVI/s614/1"] ", Dec. 19, 2014, " ["128 Stat. 3400" -> "/us/stat/128/3400"] "; " ["Pub. L. 114–92, div. A, title VI, § 614(1)" -> "/us/pl/114/92/dA/tVI/s614/1"] ", Nov. 25, 2015, " ["129 Stat. 838" -> "/us/stat/129/838"] "; " ["Pub. L. 114–328, div. A, title VI, § 614(1)" -> "/us/pl/114/328/dA/tVI/s614/1"] ", Dec. 23, 2016, " ["130 Stat. 2158" -> "/us/stat/130/2158"] "; " ["Pub. L. 115–91, div. A, title VI, § 614(1)" -> "/us/pl/115/91/dA/tVI/s614/1"] ", Dec. 12, 2017, " ["131 Stat. 1422" -> "/us/stat/131/1422"] "; " ["Pub. L. 115–232, div. A, title VI, § 611(d)(1)" -> "/us/pl/115/232/dA/tVI/s611/d/1"] ", Aug. 13, 2018, " ["132 Stat. 1797" -> "/us/stat/132/1797"] "; " ["Pub. L. 116–92, div. A, title VI, § 611(d)(1)" -> "/us/pl/116/92/dA/tVI/s611/d/1"] ", Dec. 20, 2019, " ["133 Stat. 1426" -> "/us/stat/133/1426"] "; " ["Pub. L. 116–283, div. A, title VI, § 611(d)(1)" -> "/us/pl/116/283/dA/tVI/s611/d/1"] ", Jan. 1, 2021, " ["134 Stat. 3673" -> "/us/stat/134/3673"] "; " ["Pub. L. 117–81, div. A, title VI, § 611(d)(1)" -> "/us/pl/117/81/dA/tVI/s611/d/1"] ", Dec. 27, 2021, " ["135 Stat. 1769" -> "/us/stat/135/1769"] "; " ["Pub. L. 117–263, div. A, title VI" -> "/us/pl/117/263/dA/tVI"] ", §§ 601(d)(1), 602(a), Dec. 23, 2022, " ["136 Stat. 2619" -> "/us/stat/136/2619"] ", 2620; " ["Pub. L. 118–31, div. A, title VI, § 613(d)(1)" -> "/us/pl/118/31/dA/tVI/s613/d/1"] ", Dec. 22, 2023, " ["137 Stat. 291" -> "/us/stat/137/291"] "; " ["Pub. L. 118–159, div. A, title VI, § 611(d)(1)" -> "/us/pl/118/159/dA/tVI/s611/d/1"] ", Dec. 23, 2024, " ["138 Stat. 1932" -> "/us/stat/138/1932"] ".)"
-  note "/us/usc/t37/s331/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 110–181, div. A, title VI, § 661(a)(2)" -> "/us/pl/110/181/dA/tVI/s661/a/2"] ", Jan. 28, 2008, " ["122 Stat. 163" -> "/us/stat/122/163"] "; amended " ["Pub. L. 111–84, div. A, title VI, § 614(1)" -> "/us/pl/111/84/dA/tVI/s614/1"] ", Oct. 28, 2009, " ["123 Stat. 2353" -> "/us/stat/123/2353"] "; " ["Pub. L. 111–383, div. A, title VI, § 614(1)" -> "/us/pl/111/383/dA/tVI/s614/1"] ", Jan. 7, 2011, " ["124 Stat. 4237" -> "/us/stat/124/4237"] "; " ["Pub. L. 112–81, div. A, title VI, § 614(1)" -> "/us/pl/112/81/dA/tVI/s614/1"] ", Dec. 31, 2011, " ["125 Stat. 1450" -> "/us/stat/125/1450"] "; " ["Pub. L. 112–239, div. A, title VI, § 614(1)" -> "/us/pl/112/239/dA/tVI/s614/1"] ", Jan. 2, 2013, " ["126 Stat. 1777" -> "/us/stat/126/1777"] "; " ["Pub. L. 113–66, div. A, title VI, § 614(1)" -> "/us/pl/113/66/dA/tVI/s614/1"] ", Dec. 26, 2013, " ["127 Stat. 780" -> "/us/stat/127/780"] "; " ["Pub. L. 113–291, div. A, title VI, § 614(1)" -> "/us/pl/113/291/dA/tVI/s614/1"] ", Dec. 19, 2014, " ["128 Stat. 3400" -> "/us/stat/128/3400"] "; " ["Pub. L. 114–92, div. A, title VI, § 614(1)" -> "/us/pl/114/92/dA/tVI/s614/1"] ", Nov. 25, 2015, " ["129 Stat. 838" -> "/us/stat/129/838"] "; " ["Pub. L. 114–328, div. A, title VI, § 614(1)" -> "/us/pl/114/328/dA/tVI/s614/1"] ", Dec. 23, 2016, " ["130 Stat. 2158" -> "/us/stat/130/2158"] "; " ["Pub. L. 115–91, div. A, title VI, § 614(1)" -> "/us/pl/115/91/dA/tVI/s614/1"] ", Dec. 12, 2017, " ["131 Stat. 1422" -> "/us/stat/131/1422"] "; " ["Pub. L. 115–232, div. A, title VI, § 611(d)(1)" -> "/us/pl/115/232/dA/tVI/s611/d/1"] ", Aug. 13, 2018, " ["132 Stat. 1797" -> "/us/stat/132/1797"] "; " ["Pub. L. 116–92, div. A, title VI, § 611(d)(1)" -> "/us/pl/116/92/dA/tVI/s611/d/1"] ", Dec. 20, 2019, " ["133 Stat. 1426" -> "/us/stat/133/1426"] "; " ["Pub. L. 116–283, div. A, title VI, § 611(d)(1)" -> "/us/pl/116/283/dA/tVI/s611/d/1"] ", Jan. 1, 2021, " ["134 Stat. 3673" -> "/us/stat/134/3673"] "; " ["Pub. L. 117–81, div. A, title VI, § 611(d)(1)" -> "/us/pl/117/81/dA/tVI/s611/d/1"] ", Dec. 27, 2021, " ["135 Stat. 1769" -> "/us/stat/135/1769"] "; " ["Pub. L. 117–263, div. A, title VI" -> "/us/pl/117/263/dA/tVI"] ", §§ 601(d)(1), 602(a), Dec. 23, 2022, " ["136 Stat. 2619" -> "/us/stat/136/2619"] ", 2620; " ["Pub. L. 118–31, div. A, title VI, § 613(d)(1)" -> "/us/pl/118/31/dA/tVI/s613/d/1"] ", Dec. 22, 2023, " ["137 Stat. 291" -> "/us/stat/137/291"] "; " ["Pub. L. 118–159, div. A, title VI, § 611(d)(1)" -> "/us/pl/118/159/dA/tVI/s611/d/1"] ", Dec. 23, 2024, " ["138 Stat. 1932" -> "/us/stat/138/1932"] "; " ["Pub. L. 119–60, div. A, title VI" -> "/us/pl/119/60/dA/tVI"] ", §§ 601(c)(1), 611(d)(1), Dec. 18, 2025, " ["139 Stat. 902" -> "/us/stat/139/902"] ", 906.)"
+  note "/us/usc/t37/s331/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(6). " ["Pub. L. 119–60, § 601(c)(1)(A)" -> "/us/pl/119/60/s601/c/1/A"] ", added par. (6)."
+    p "Subsec. (c)(1)(B). " ["Pub. L. 119–60, § 601(c)(1)(B)(i)" -> "/us/pl/119/60/s601/c/1/B/i"] ", inserted “, or in the Space Force on sustained duty under " ["section 20105 of title 10" -> "/us/usc/t10/s20105"] ",” after “in a regular component”."
+    p "Subsec. (c)(1)(C). " ["Pub. L. 119–60, § 601(c)(1)(B)(ii)" -> "/us/pl/119/60/s601/c/1/B/ii"] ", inserted “, or in the Space Force in space force active status not on sustained duty under " ["section 20105 of title 10" -> "/us/usc/t10/s20105"] ",” after “in a reserve component”."
+    p "Subsec. (c)(1)(D). " ["Pub. L. 119–60, § 601(c)(1)(B)(iii)" -> "/us/pl/119/60/s601/c/1/B/iii"] ", substituted “paragraph (4), (5), or (6)” for “paragraph (4) or (5)”."
+    p "Subsec. (h). " ["Pub. L. 119–60, § 611(d)(1)" -> "/us/pl/119/60/s611/d/1"] ", substituted “December 31, 2026” for “December 31, 2025”."
     p "2024—Subsec. (h). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " substituted “December 31, 2025” for “December 31, 2024”."
     p "2023—Subsec. (h). " ["Pub. L. 118–31" -> "/us/pl/118/31"] " substituted “December 31, 2024” for “December 31, 2023”."
     p "2022—Subsec. (c)(1)(A). " ["Pub. L. 117–263, § 602(a)(1)" -> "/us/pl/117/263/s602/a/1"] ", substituted “$75,000” for “$50,000”."
@@ -181,11 +191,11 @@ module "/us/usc/t37/s331" {
     p "2011—Subsec. (h). " ["Pub. L. 112–81" -> "/us/pl/112/81"] " substituted “December 31, 2012” for “December 31, 2011”."
     p ["Pub. L. 111–383" -> "/us/pl/111/383"] " substituted “December 31, 2011” for “December 31, 2010”."
     p "2009—Subsec. (h). " ["Pub. L. 111–84" -> "/us/pl/111/84"] " substituted “December 31, 2010” for “December 31, 2009”."
-    hash "dfbfc9db9061d3b1a0c614dc993b3d6ca8be272b54dc9819fc237aab1bdcf522"
+    hash "425261987212af2672dceb2dc2b4295734be28c2289aac717672efbebae5f5bf"
   }
   layers {
-    operative "aa94483797699aff7593b362bb7ccbaa3222f6a9b1374142ad9265e90dd9a3e5"
+    operative "df39b5d607506664d363bc8854ef0b7214089fcf705df1fbbf752cdd270ed825"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "8bccf17cdbcbb49a24636dd46e6e6c95b365be7dfc064cbc4eb31d3706549a46"
+    editorial "1642f6ab3c61dda8acb911240aea1e89af38a501b452b7b5357a694a5e03bcdb"
   }
 }

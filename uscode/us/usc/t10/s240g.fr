@@ -39,20 +39,9 @@ module "/us/usc/t10/s240g" {
     }
     provision "/us/usc/t10/s240g/b" subsection {
       num "b" "(b)"
-      heading "Report and Briefing Requirements.—"
-      provision "/us/usc/t10/s240g/b/1" paragraph {
-        num "1" "(1)"
-        heading "Annual report.—"
-        content "Not later than June 30, 2020, and annually thereafter, the Secretary of Defense shall submit to the congressional defense committees an updated report on the Defense Business Systems Audit Remediation Plan under subsection (a)."
-        hash "73744453bbd1cda61eefaf68741748a7b9643bf09d1540a7a4ad56d6c9a8afd3"
-      }
-      provision "/us/usc/t10/s240g/b/2" paragraph {
-        num "2" "(2)"
-        heading "Semiannual briefings.—"
-        content "Not later than January 31 and June 30 each year, the Secretary shall provide to the congressional defense committees a briefing on the status of the Defense Business Systems Audit Remediation Plan. Such briefing shall include a description of any updates to the defense business systems roadmap referred to in subsection (a)."
-        hash "59492abf8fac6273037b79082c2b53cbf6c85350b36299c80e275680a18e2989"
-      }
-      hash "b4678396c4d6c43871a6bdd3bd6e9da82ecfb854e3879c35fa3973cf0e97f410"
+      heading "Annual Report.—"
+      content "On the same date as the date of the submission of the audited financial statements of the Department of Defense required pursuant to " ["section 240a of this title" -> "/us/usc/t10/s240a"] " each year, the Secretary of Defense shall submit to the congressional defense committees an updated annual report on the Defense Business Systems Audit Remediation Plan under subsection (a)."
+      hash "2bf3abc56cf06b58f51e097d41ccbca2cfac331e861524e31f4405ea2133a42a"
     }
     provision "/us/usc/t10/s240g/c" subsection {
       num "c" "(c)"
@@ -60,16 +49,17 @@ module "/us/usc/t10/s240g" {
       content "In this section, the term “defense business system” has the meaning given such term in " ["section 2222(i)(1)(A) of this title" -> "/us/usc/t10/s2222/i/1/A"] "."
       hash "996b4c661c16a0ad36bac3e7319b2c114d25430447447296d2e62ccbe37e18a5"
     }
-    hash "6efdd5787dc558ededc876bf15bcf020f18981a443cfccd91299ee9207289e48"
+    hash "a4d4d9d8fb8270bb5960828d3c0899cdc20280dd492090a0e596d11c9812bb29"
   }
-  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1002(a)" -> "/us/pl/116/92/dA/tX/s1002/a"] ", Dec. 20, 2019, " ["133 Stat. 1570" -> "/us/stat/133/1570"] "; amended " ["Pub. L. 116–283, div. A, title X, § 1005(a)" -> "/us/pl/116/283/dA/tX/s1005/a"] ", Jan. 1, 2021, " ["134 Stat. 3837" -> "/us/stat/134/3837"] "; " ["Pub. L. 117–81, div. A, title X, § 1081(a)(8)" -> "/us/pl/117/81/dA/tX/s1081/a/8"] ", Dec. 27, 2021, " ["135 Stat. 1920" -> "/us/stat/135/1920"] ".)"
-  note "/us/usc/t10/s240g/note/editorialNotes/pl.117.81/amendments" editorial {
+  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1002(a)" -> "/us/pl/116/92/dA/tX/s1002/a"] ", Dec. 20, 2019, " ["133 Stat. 1570" -> "/us/stat/133/1570"] "; amended " ["Pub. L. 116–283, div. A, title X, § 1005(a)" -> "/us/pl/116/283/dA/tX/s1005/a"] ", Jan. 1, 2021, " ["134 Stat. 3837" -> "/us/stat/134/3837"] "; " ["Pub. L. 117–81, div. A, title X, § 1081(a)(8)" -> "/us/pl/117/81/dA/tX/s1081/a/8"] ", Dec. 27, 2021, " ["135 Stat. 1920" -> "/us/stat/135/1920"] "; " ["Pub. L. 119–60, div. A, title X, § 1003" -> "/us/pl/119/60/dA/tX/s1003"] ", Dec. 18, 2025, " ["139 Stat. 1028" -> "/us/stat/139/1028"] ".)"
+  note "/us/usc/t10/s240g/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (b). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " amended subsec. (b) generally. Prior to amendment, subsec. (b) related to annual reports and semiannual briefings on the Defense Business Systems Audit Remediation Plan."
     p "2021—Subsec. (a)(3). " ["Pub. L. 117–81" -> "/us/pl/117/81"] " substituted a semicolon for “; and” at end."
     p "Subsec. (a)(4), (5). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " added pars. (4) and (5)."
-    hash "2ef7d225694166cb7422b2dccdde1940f179ed51c52ca66ca5bd5f8d3ed1dc3a"
+    hash "2c1e90ef01d3b154ed5d8a24e657f48c2c9a415ec6d19bf84ca717d6b9b3cb19"
   }
   definition "/us/usc/t10/s240g/c" {
     term "defense business system"
@@ -80,8 +70,8 @@ module "/us/usc/t10/s240g" {
     borrowed_from "/us/usc/t10/s2222/i/1/A"
   }
   layers {
-    operative "6efdd5787dc558ededc876bf15bcf020f18981a443cfccd91299ee9207289e48"
+    operative "a4d4d9d8fb8270bb5960828d3c0899cdc20280dd492090a0e596d11c9812bb29"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "cebfb012442171ad63c2edbfc2e709d77bd59e442049385c2d6dc138531af596"
+    editorial "b00e92906d9ae1278b69f7bfd91b62e56c0b240b1d428deb69c70be4098a1b92"
   }
 }

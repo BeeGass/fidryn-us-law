@@ -9,8 +9,8 @@ module "/us/usc/t10/s352" {
     provision "/us/usc/t10/s352/a" subsection {
       num "a" "(a)"
       heading "In General.—"
-      content "The Secretary of Defense may operate an education and training facility known as the “Naval Small Craft Instruction and Technical Training School” (in this section referred to as the “School”)."
-      hash "f9fce95c060d46daa33803099dcea2dfb10844a9c03198cda423f64ff967d5a7"
+      content "The Secretary of Defense shall operate an education and training facility known as the “Naval Small Craft Instruction and Technical Training School” (in this section referred to as the “School”)."
+      hash "46aa1197e8ae0db2bf39452154127dee0ab3a447952d4c2f9635c9606ef3ddb3"
     }
     provision "/us/usc/t10/s352/b" subsection {
       num "b" "(b)"
@@ -103,7 +103,12 @@ module "/us/usc/t10/s352" {
         }
         hash "f79ff9f7b6fd3672523b2eb134f29f356697b5e86274820b328cac1d0e612781"
       }
-      hash "e97441d3d448feb45d67da37d6a590267f5a42b76a8fd87df44d3030b3103c40"
+      provision "/us/usc/t10/s352/e/3" paragraph {
+        num "3" "(3)"
+        content "Tuition fees charged for personnel who attend the School may not include any amount for the fixed costs of operating and maintaining the School."
+        hash "e8bbd6b093089bfbb85cb9ffa3508b79b6a86feb39970ce64ed583901ec3066c"
+      }
+      hash "b60bde891f4f859966c39ef94d4b994d818eda2b98bcec938125845f139146ae"
     }
     provision "/us/usc/t10/s352/f" subsection {
       num "f" "(f)"
@@ -111,15 +116,17 @@ module "/us/usc/t10/s352" {
       content "Not later than March 15 each year, the Secretary of Defense, with the concurrence of the Secretary of State, shall submit to the appropriate congressional committees a detailed report on the activities and operating costs of the School during the preceding fiscal year."
       hash "b070b165b040a13fb7d9ee4894cbcfc643c40e8a2db30b5c5fd05daa43d5b847"
     }
-    hash "3de581bf969d7653bad540b68531f0862c52e036fc2bc4f4887a041b9d663582"
+    hash "8ad271b6c128bbd49ad0b5ee74afeceda78e0d0a6dbd192ec228f3b2a861fc3c"
   }
-  credit "(Added " ["Pub. L. 115–232, div. A, title XII, § 1208(a)(1)" -> "/us/pl/115/232/dA/tXII/s1208/a/1"] ", Aug. 13, 2018, " ["132 Stat. 2021" -> "/us/stat/132/2021"] "; amended " ["Pub. L. 118–159, div. A, title XII, § 1202(a)" -> "/us/pl/118/159/dA/tXII/s1202/a"] ", Dec. 23, 2024, " ["138 Stat. 2093" -> "/us/stat/138/2093"] ".)"
-  note "/us/usc/t10/s352/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 115–232, div. A, title XII, § 1208(a)(1)" -> "/us/pl/115/232/dA/tXII/s1208/a/1"] ", Aug. 13, 2018, " ["132 Stat. 2021" -> "/us/stat/132/2021"] "; amended " ["Pub. L. 118–159, div. A, title XII, § 1202(a)" -> "/us/pl/118/159/dA/tXII/s1202/a"] ", Dec. 23, 2024, " ["138 Stat. 2093" -> "/us/stat/138/2093"] "; " ["Pub. L. 119–60, div. A, title XII, § 1205" -> "/us/pl/119/60/dA/tXII/s1205"] ", Dec. 18, 2025, " ["139 Stat. 1081" -> "/us/stat/139/1081"] ".)"
+  note "/us/usc/t10/s352/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 1205(1)" -> "/us/pl/119/60/s1205/1"] ", substituted “shall” for “may”."
+    p "Subsec. (e)(3). " ["Pub. L. 119–60, § 1205(2)" -> "/us/pl/119/60/s1205/2"] ", added par. (3)."
     p "2024—Subsec. (e). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " amended subsec. (e) generally. Prior to amendment, text read as follows: “The fixed costs of operation and maintenance of the School in a fiscal year may be paid from amounts made available for such fiscal year for operation and maintenance of the Department of Defense.”"
-    hash "ebe1831dc4dd210f902a51afd451cf7fc7b073cd26d93d1be96fa3eead541aa2"
+    hash "aff8eefc312a4b7a77740f380559ad4499d235000af150ab8832e4813bca27c0"
   }
   note "/us/usc/t10/s352/note/statutoryNotes/pl.118.159/updates-required" enacted {
     group statutoryNotes
@@ -159,8 +166,8 @@ module "/us/usc/t10/s352" {
     hash "39d52f1974deb9962670dc146cb879d29100a74157caa59534a377bf80dcdd70"
   }
   layers {
-    operative "3de581bf969d7653bad540b68531f0862c52e036fc2bc4f4887a041b9d663582"
+    operative "8ad271b6c128bbd49ad0b5ee74afeceda78e0d0a6dbd192ec228f3b2a861fc3c"
     enacted "09a12e6eefbc30efe2926cbbd518f1e80fdba1fb0e2a72138b9356c3b461bfea"
-    editorial "fc08e0c58c538a86cb1793ca3452139dd318e808922588490333b4c2cd08ab09"
+    editorial "6f0e75a8c14a83edeaf5d9d4f84841affd9269ae0af0aab841daf3d2734adeac"
   }
 }

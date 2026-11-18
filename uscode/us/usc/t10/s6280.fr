@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t10/s6280" {
+  within "/us/usc/t10/stA/ptVI/sptB/ch607/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s6280" section {
+    num "6280" "§ 6280."
+    heading "Availability of funds"
+    provision "/us/usc/t10/s6280/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Except as provided in subsection (b), amounts appropriated pursuant to a DOE national security authorization for operation and maintenance or for plant projects may, when so specified in an appropriations Act, remain available until expended."
+      hash "a9446b53d9c6f408463d0e053132c1c5673a73ca9eb8cb712a229ffa6b248970"
+    }
+    provision "/us/usc/t10/s6280/b" subsection {
+      num "b" "(b)"
+      heading "Exception for Program Direction Funds.—"
+      content "Amounts appropriated for program direction pursuant to a DOE national security authorization for a fiscal year shall remain available to be obligated only until the end of that fiscal year."
+      hash "9256e831a2fbdb874857c41d49b0ebf784207add299fbd939dfae23c2febf583"
+    }
+    hash "cd2d04c71e05cfd1b67cd77f64cb4ea451d5bedc2f8d14faa35fb903f23d9705"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. C, title XXXI, § 3111(a)" -> "/us/pl/119/60/dC/tXXXI/s3111/a"] ", Dec. 18, 2025, " ["139 Stat. 1429" -> "/us/stat/139/1429"] ".)"
+  note "/us/usc/t10/s6280/note/editorialNotes/pl.119.60/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 2749 of Title 50" -> "/us/usc/t50/s2749"] ", War and National Defense, prior to repeal by " ["Pub. L. 119–60, § 3111(b)(1)" -> "/us/pl/119/60/s3111/b/1"] "."
+    hash "2f6131b198f84c50772db2d8bcd6e618c8a433bfe0129721ff0004e5a0744e12"
+  }
+  layers {
+    operative "cd2d04c71e05cfd1b67cd77f64cb4ea451d5bedc2f8d14faa35fb903f23d9705"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dc791f345d5965acd3f9b6ec2fe8e4a897f9ab8118ae52fb25d34e2aaef0b77c"
+  }
+}

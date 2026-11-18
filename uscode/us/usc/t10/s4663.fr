@@ -9,8 +9,8 @@ module "/us/usc/t10/s4663" {
     provision "/us/usc/t10/s4663/a" subsection {
       num "a" "(a)"
       heading "Prohibition on Entering Into Contracts With Covered Entities.—"
-      content "Except as provided in subsection (c), the Secretary of Defense may not enter into a contract with an entity, a parent company of such entity, or a subsidiary of such entity is" mark "1" 1 " a party to a contract with a covered lobbyist."
-      hash "b87d2b388a9a022e18fdab71080ac5d99eb9ce23a609e62db45eae5dd05a12dc"
+      content "Except as provided in subsection (c), the Secretary of Defense may not enter into a contract with an entity, a parent company of such entity, or a subsidiary of such entity if such entity is a party to a contract with a covered lobbyist."
+      hash "8cab63bab77d2d5156448aea1526bf04be1e722fc3f4b92f5f417643a0f03dde"
     }
     provision "/us/usc/t10/s4663/b" subsection {
       num "b" "(b)"
@@ -40,9 +40,9 @@ module "/us/usc/t10/s4663" {
       }
       hash "75aeeb32660cbb636cdcc4d9ab043eb013c87ef46d63645452b322085762a3a1"
     }
-    hash "e4987d2e6aae73cc46b94093970631c9bcc2ac6957ac2da56107fb160050448a"
+    hash "ec67bba31b44f6794b34a3bdd2c48945f73886a155d3cb675675630aa06d7ffa"
   }
-  credit "(Added " ["Pub. L. 118–159, div. A, title VIII, § 851(a)" -> "/us/pl/118/159/dA/tVIII/s851/a"] ", Dec. 23, 2024, " ["138 Stat. 1995" -> "/us/stat/138/1995"] ".)"
+  credit "(Added " ["Pub. L. 118–159, div. A, title VIII, § 851(a)" -> "/us/pl/118/159/dA/tVIII/s851/a"] ", Dec. 23, 2024, " ["138 Stat. 1995" -> "/us/stat/138/1995"] "; amended " ["Pub. L. 119–60, div. A, title XVII, § 1701(a)(29)" -> "/us/pl/119/60/dA/tXVII/s1701/a/29"] ", Dec. 18, 2025, " ["139 Stat. 1209" -> "/us/stat/139/1209"] ".)"
   note "/us/usc/t10/s4663/note/editorialNotes/pl.116.283/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -50,6 +50,13 @@ module "/us/usc/t10/s4663" {
     p "Section 1260H of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, referred to in subsec. (d)(1), is " ["section 1260H of Pub. L. 116–283" -> "/us/pl/116/283/s1260H"] ", which is set out as a note under " ["section 113 of this title" -> "/us/usc/t10/s113"] "."
     p "Section 1045(c) of the National Defense Authorization Act for Fiscal Year 2018, referred to in subsec. (d)(2), is " ["section 1045(c) of Pub. L. 115–91" -> "/us/pl/115/91/s1045/c"] ", which is set out in a note preceding " ["section 971 of this title" -> "/us/usc/t10/s971"] "."
     hash "a40a3728b0430bf0895c8d42123e61a3a7be03daf14616ae52f25551873788ff"
+  }
+  note "/us/usc/t10/s4663/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " inserted “if such entity” before “is a party”."
+    hash "baa7d8d90fcd7d996be71db6dad7fc2814fc44e0a723c2875a826df491f149c0"
   }
   note "/us/usc/t10/s4663/note/statutoryNotes/pl.118.159/effective-date" enacted {
     group statutoryNotes
@@ -60,9 +67,6 @@ module "/us/usc/t10/s4663" {
       p "“This section [enacting this section] and the amendments made by this section shall take effect on June 30, 2026.”"
     }
     hash "e234f949429a56501331c01dac34eda6162433394765e9e4e9a474b0d3cdea21"
-  }
-  footnote 1 "1" {
-    p "So in original."
   }
   definition "/us/usc/t10/s4663/d/1" {
     term "covered lobbyist"
@@ -80,8 +84,8 @@ module "/us/usc/t10/s4663" {
     borrowed_from "/us/usc/t10/s971"
   }
   layers {
-    operative "e4987d2e6aae73cc46b94093970631c9bcc2ac6957ac2da56107fb160050448a"
+    operative "ec67bba31b44f6794b34a3bdd2c48945f73886a155d3cb675675630aa06d7ffa"
     enacted "b27977359700ad33d125e04284c080796011d4d202d8266818d6d2a3b22b9a0c"
-    editorial "0bdc206a07a53e5b7e68f59bff9605819e919a2439b60aca3ef381200d22b919"
+    editorial "1c967a4bd83118f6d29453074c41a27deb01b843ffa495a717080ba51ef0b3eb"
   }
 }

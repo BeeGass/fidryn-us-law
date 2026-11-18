@@ -44,8 +44,48 @@ module "/us/usc/t21/s2302" {
     provision "/us/usc/t21/s2302/5" paragraph {
       num "5" "(5)"
       heading "Foreign opioid trafficker"
-      content "The term “foreign opioid trafficker” means any foreign person that the President determines plays a significant role in opioid trafficking."
-      hash "3c490632f031a626588cafce334ea70a83867c4cfc6abcf1334001269f1c982a"
+      chapeau "The term “foreign opioid trafficker” means—" mark "1" 1
+      provision "/us/usc/t21/s2302/5/A" subparagraph {
+        num "A" "(A)"
+        content "means " sup "1" " any foreign person that the President determines plays a significant role in opioid trafficking; and"
+        hash "ac10aff809b1b87de7647a4559536d203a4d39deea63073183a1b912c8d41480"
+      }
+      provision "/us/usc/t21/s2302/5/B" subparagraph {
+        num "B" "(B)"
+        chapeau "may " sup "1" " include—"
+        provision "/us/usc/t21/s2302/5/B/i" clause {
+          num "i" "(i)"
+          chapeau "any entity of the People’s Republic of China that the President determines—"
+          provision "/us/usc/t21/s2302/5/B/i/I" subclause {
+            num "I" "(I)"
+            content "produces, manufactures, distributes, sells, or knowingly finances or transports any goods described in clause (i) or (ii) of paragraph (8)(A); and"
+            hash "a41d8fab86a7bf1ae56f83eed0ad1107e8350fc63d5ba3280b44fdbe5685cd56"
+          }
+          provision "/us/usc/t21/s2302/5/B/i/II" subclause {
+            num "II" "(II)"
+            content "demonstrates a pattern of failing to take credible steps (including implementing appropriate know-your-customer procedures or cooperating with United States counternarcotics efforts) to detect or prevent opioid trafficking; and"
+            hash "c83f8754bcc12c092ad34def0a303cecdb24432babed71914f15611c6dd4054f"
+          }
+          hash "f19c486e7c78808978964bbf622241382747dba93ddcc18333e76df15f572c43"
+        }
+        provision "/us/usc/t21/s2302/5/B/ii" clause {
+          num "ii" "(ii)"
+          chapeau "any senior official of the Government of the People’s Republic of China that—"
+          provision "/us/usc/t21/s2302/5/B/ii/I" subclause {
+            num "I" "(I)"
+            content "has significant regulatory or law enforcement responsibilities with respect to the activities of an entity described in clause (i); and"
+            hash "c78546f8243dbd691e657a8c132782275d235adbb8ab1fcadabed319f9d53dc0"
+          }
+          provision "/us/usc/t21/s2302/5/B/ii/II" subclause {
+            num "II" "(II)"
+            content "aids and abets opioid trafficking."
+            hash "f463b08fea7f49877fb2a4088792bc5919242ebf0b6bf8d5c485cbb3aa4318bb"
+          }
+          hash "0670dc7c718fe9d920d0fcccb19ddff4ac45e16dc2f4112ff4567e91fb2b935f"
+        }
+        hash "3a7688c98d10ffd6038527d7c8b69c3391773a578cc2bd241d178f0bdc9643a1"
+      }
+      hash "ab17107e415eba92fb82332b49a12370aba6092ef01020a6b9d16cc10367b4d0"
     }
     provision "/us/usc/t21/s2302/6" paragraph {
       num "6" "(6)"
@@ -142,9 +182,9 @@ module "/us/usc/t21/s2302" {
       }
       hash "f481f4fc382ba4c2c91d1d6dffc672ff2da1275344344088204f8918cb3f3cf6"
     }
-    hash "3cf316035d3bf92212270f1a401c63eb23e481174d92906382d9d85be57fc287"
+    hash "9df2a0415d91bbe105a75dfb3e3b6fec34aa5707b2e2f329a84603c1e824ddf5"
   }
-  credit "(" ["Pub. L. 116–92, div. F, title LXXII, § 7203" -> "/us/pl/116/92/dF/tLXXII/s7203"] ", Dec. 20, 2019, " ["133 Stat. 2262" -> "/us/stat/133/2262"] ".)"
+  credit "(" ["Pub. L. 116–92, div. F, title LXXII, § 7203" -> "/us/pl/116/92/dF/tLXXII/s7203"] ", Dec. 20, 2019, " ["133 Stat. 2262" -> "/us/stat/133/2262"] "; " ["Pub. L. 119–60, div. H, title LXXXIII, § 8314" -> "/us/pl/119/60/dH/tLXXXIII/s8314"] ", Dec. 18, 2025, " ["139 Stat. 1856" -> "/us/stat/139/1856"] ".)"
   note "/us/usc/t21/s2302/note/editorialNotes/pl.116.92/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -152,12 +192,32 @@ module "/us/usc/t21/s2302" {
     p "This chapter, referred to in text, was in the original “this title”, meaning title LXXII of div. F of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", Dec. 20, 2019, " ["133 Stat. 2262" -> "/us/stat/133/2262"] ", known as the Fentanyl Sanctions Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 2301 of this title" -> "/us/usc/t21/s2301"] " and Tables."
     hash "5245df8fd3f860b521dd3e96b9d4c405f7012cfda0767d49a7c16270b5981349"
   }
+  note "/us/usc/t21/s2302/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Par. (5). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " designated existing provisions as subpar. (A) and added subpar. (B)."
+    hash "717105cc99355cc3e28d3574a0fcdcf9a7cb82c4d750e15b930a84ed1e163577"
+  }
   note "/us/usc/t21/s2302/note/statutoryNotes/nolaw/change-of-name" enacted {
     group statutoryNotes
     topic "changeOfName"
     heading "Change of Name"
     p "Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023."
     hash "7d99ed75d4ccdb7bbecb5ba1df470ea25ca6bd131a2a615a1b1cd88edfa9be7e"
+  }
+  note "/us/usc/t21/s2302/note/statutoryNotes/pl.119.60/rule-of-construction-regarding-the-use-of-military-force" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rule of Construction Regarding the Use of Military Force"
+    p ["Pub. L. 119–60, div. H, title LXXXIII, § 8320" -> "/us/pl/119/60/dH/tLXXXIII/s8320"] ", Dec. 18, 2025, " ["139 Stat. 1863" -> "/us/stat/139/1863"] ", provided that:"
+    quoted "/us/pl/119/60/dH/tLXXXIII/s8320" {
+      p "“Nothing in this subtitle [subtitle B (§§ 8311–8320) of title LXXXIII of div. H of " ["Pub. L. 119–60" -> "/us/pl/119/60"] ", amending this section, sections 2311 and 2312 of this title, and " ["section 2291h of Title 22" -> "/us/usc/t22/s2291h"] ", Foreign Relations and Intercourse, enacting provisions set out as notes under " ["section 2313 of this title" -> "/us/usc/t21/s2313"] ", " ["section 2151 of Title 22" -> "/us/usc/t22/s2151"] ", and " ["section 1701 of Title 50" -> "/us/usc/t50/s1701"] ", War and National Defense, and amending provisions set out as a note under " ["section 2291 of Title 22" -> "/us/usc/t22/s2291"] "], or the amendments made by this subtitle, may be construed as authorizing the use of military force.”"
+    }
+    hash "7c78a5bde6d11e550abb845836a10f70a3b7a5d989f6dd257c73af473362753f"
+  }
+  footnote 1 "1" {
+    p "So in original."
   }
   definition "/us/usc/t21/s2302/1" {
     term "alien"
@@ -239,8 +299,8 @@ module "/us/usc/t21/s2302" {
     see_note "/us/usc/t21/s2302/note/editorialNotes/pl.116.92/references-in-text"
   }
   layers {
-    operative "3cf316035d3bf92212270f1a401c63eb23e481174d92906382d9d85be57fc287"
-    enacted "7bba96ed898c720b499ad95a9886df20adc30ee72f0c6281e06122c34225707b"
-    editorial "ede5fa2963d2bac66d5c480dbc4c3b563f820695e01d550c74ec9bbb2c73add4"
+    operative "9df2a0415d91bbe105a75dfb3e3b6fec34aa5707b2e2f329a84603c1e824ddf5"
+    enacted "46c55aed653037b794d8f760d482a18dd8460a7b409c819100ae6137288937ea"
+    editorial "a48183efd265857862277eaedef747320989a3a46c886db7c91058160571c499"
   }
 }

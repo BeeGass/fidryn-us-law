@@ -46,8 +46,22 @@ module "/us/usc/t10/s2912" {
     provision "/us/usc/t10/s2912/c" subsection {
       num "c" "(c)"
       heading "Use of Operational Energy Cost Savings.—"
-      content "The amount that remains available for obligation under subsection (a) that relates to operational energy cost savings realized by the Department shall be used for the implementation of additional operational energy resilience, efficiencies, mission assurance, energy conservation, or energy security within the department, agency, or instrumentality that realized that savings."
-      hash "14e00e2e4bb9638338fa2a0d66888ea8c3d5b6a51aee86ae498d8ae530365cf3"
+      provision "/us/usc/t10/s2912/c/1" paragraph {
+        num "1" "(1)"
+        content "The amount that remains available for obligation under subsection (a) that relates to operational energy cost savings realized by the Department shall be used for the implementation of operational energy initiatives."
+        hash "14a12f877a7b7d540527e9196beb25e5b4baafc719fa3be0d01ec02ae63e9719"
+      }
+      provision "/us/usc/t10/s2912/c/2" paragraph {
+        num "2" "(2)"
+        content "The Secretary of Defense shall design operational energy initiatives under paragraph (1) to advance the objectives of the Department in the areas of energy resilience and fuel efficiency."
+        hash "a43fbc2f697a70b32fef95f3b91798a45e6b4d0ae1df38fbb7c8ffdc2d1bbb74"
+      }
+      provision "/us/usc/t10/s2912/c/3" paragraph {
+        num "3" "(3)"
+        content "Operational energy initiatives carried out under paragraph (1) may directly contribute to enhanced mission and combat capabilities, fund operational environment training activities, or establish programs to incentivize demonstrable reductions in energy expenditures within the department, agency, or instrumentality credited with achieving the energy cost savings under subsection (a)."
+        hash "4aa0fd6b06adf3f5415f527b5d69d839d6c0c21a5e3da47bcfd9deb0eab8986b"
+      }
+      hash "8165662822b68dc9f8d3118dc166b616974f899ed74f5a9fff142ed22d7e2148"
     }
     provision "/us/usc/t10/s2912/d" subsection {
       num "d" "(d)"
@@ -60,8 +74,8 @@ module "/us/usc/t10/s2912" {
       heading "Transfer of Amounts.—"
       provision "/us/usc/t10/s2912/e/1" paragraph {
         num "1" "(1)"
-        content "The Secretary of Defense may transfer amounts described in subsection (a) that remain available for obligation to other funding accounts of the Department of Defense if the purpose for which such amounts will be used is a purpose specified in subsection (b) or (c)."
-        hash "748c0657a945333853dc57398cbc36da6ad742892edfdefdf475a5d4c02bd12c"
+        content "Not later than 60 days after being notified of amounts described in subsection (a) that remain available for obligation, the Secretary of Defense shall transfer such amounts to other funding accounts of the Department of Defense if the purpose for which such amounts will be used is a purpose specified in subsection (b) or (c)."
+        hash "23e747f3f735d9f85fd2fcf545c4b4b335e7c633eaa5215fb4512998fd1ea95c"
       }
       provision "/us/usc/t10/s2912/e/2" paragraph {
         num "2" "(2)"
@@ -73,15 +87,24 @@ module "/us/usc/t10/s2912" {
         content "At the end of each fiscal year, the Secretary of Defense shall submit to Congress a report detailing any funds transferred pursuant to paragraph (1) during that fiscal year, including a detailed description of the purpose for which such amounts have been used."
         hash "f8bf22231550d06a2ae4cfc6917e0b1c3ee9e0eb119e57ab47c72a3b1c8af8fe"
       }
-      hash "f8c16441a226676834a172dc76a0ae5019d22935fc3dff174908ece949a33719"
+      hash "47ff4f74ff7b8d23cc2e2f0807abffda764786566355c3f85a2aec215f59b627"
     }
-    hash "b9030f7ba25ad681f956f8184cd7a205535c8444ce4d56ccbcedd9d6a54abdc1"
+    provision "/us/usc/t10/s2912/f" subsection {
+      num "f" "(f)"
+      heading "Operational Energy Cost Savings Defined.—"
+      content "In this section, the term “operational energy cost savings” means the monetary savings achieved through measures to reduce energy expenditures relative to the amount that would have been necessary to sustain an equivalent level of capability in the absence of such measures."
+      hash "89150e2c1decbb17a023ee0ef9a37b6e8ccc40a1dbd4e314c4714ab61a7c514b"
+    }
+    hash "71c4bbeea672ee13ad50901b6393f36626d6ad974ada9ac3dce93849bd1371d4"
   }
-  credit "(Added " ["Pub. L. 109–364, div. B, title XXVIII, § 2851(a)(1)" -> "/us/pl/109/364/dB/tXXVIII/s2851/a/1"] ", Oct. 17, 2006, " ["120 Stat. 2491" -> "/us/stat/120/2491"] "; amended " ["Pub. L. 112–239, div. B, title XXVIII, § 2822" -> "/us/pl/112/239/dB/tXXVIII/s2822"] ", Jan. 2, 2013, " ["126 Stat. 2152" -> "/us/stat/126/2152"] "; " ["Pub. L. 115–91, div. A, title X, § 1051(a)(26)" -> "/us/pl/115/91/dA/tX/s1051/a/26"] ", div. B, title XXVIII, § 2832, Dec. 12, 2017, " ["131 Stat. 1562" -> "/us/stat/131/1562"] ", 1858; " ["Pub. L. 115–232, div. A, title III, § 312(h)" -> "/us/pl/115/232/dA/tIII/s312/h"] ", Aug. 13, 2018, " ["132 Stat. 1711" -> "/us/stat/132/1711"] "; " ["Pub. L. 116–92, div. A, title III, § 317" -> "/us/pl/116/92/dA/tIII/s317"] ", Dec. 20, 2019, " ["133 Stat. 1304" -> "/us/stat/133/1304"] "; " ["Pub. L. 116–283, div. A, title III, § 317" -> "/us/pl/116/283/dA/tIII/s317"] ", Jan. 1, 2021, " ["134 Stat. 3519" -> "/us/stat/134/3519"] "; " ["Pub. L. 117–81, div. A, title III, § 315" -> "/us/pl/117/81/dA/tIII/s315"] ", Dec. 27, 2021, " ["135 Stat. 1630" -> "/us/stat/135/1630"] ".)"
-  note "/us/usc/t10/s2912/note/editorialNotes/pl.117.81/amendments" editorial {
+  credit "(Added " ["Pub. L. 109–364, div. B, title XXVIII, § 2851(a)(1)" -> "/us/pl/109/364/dB/tXXVIII/s2851/a/1"] ", Oct. 17, 2006, " ["120 Stat. 2491" -> "/us/stat/120/2491"] "; amended " ["Pub. L. 112–239, div. B, title XXVIII, § 2822" -> "/us/pl/112/239/dB/tXXVIII/s2822"] ", Jan. 2, 2013, " ["126 Stat. 2152" -> "/us/stat/126/2152"] "; " ["Pub. L. 115–91, div. A, title X, § 1051(a)(26)" -> "/us/pl/115/91/dA/tX/s1051/a/26"] ", div. B, title XXVIII, § 2832, Dec. 12, 2017, " ["131 Stat. 1562" -> "/us/stat/131/1562"] ", 1858; " ["Pub. L. 115–232, div. A, title III, § 312(h)" -> "/us/pl/115/232/dA/tIII/s312/h"] ", Aug. 13, 2018, " ["132 Stat. 1711" -> "/us/stat/132/1711"] "; " ["Pub. L. 116–92, div. A, title III, § 317" -> "/us/pl/116/92/dA/tIII/s317"] ", Dec. 20, 2019, " ["133 Stat. 1304" -> "/us/stat/133/1304"] "; " ["Pub. L. 116–283, div. A, title III, § 317" -> "/us/pl/116/283/dA/tIII/s317"] ", Jan. 1, 2021, " ["134 Stat. 3519" -> "/us/stat/134/3519"] "; " ["Pub. L. 117–81, div. A, title III, § 315" -> "/us/pl/117/81/dA/tIII/s315"] ", Dec. 27, 2021, " ["135 Stat. 1630" -> "/us/stat/135/1630"] "; " ["Pub. L. 119–60, div. A, title III, § 313" -> "/us/pl/119/60/dA/tIII/s313"] ", Dec. 18, 2025, " ["139 Stat. 804" -> "/us/stat/139/804"] ".)"
+  note "/us/usc/t10/s2912/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (c). " ["Pub. L. 119–60, § 313(1)" -> "/us/pl/119/60/s313/1"] ", designated existing provisions as par. (1), substituted “operational energy initiatives.” for “additional operational energy resilience, efficiencies, mission assurance, energy conservation, or energy security within the department, agency, or instrumentality that realized that savings.” and added pars. (2) and (3)."
+    p "Subsec. (e)(1). " ["Pub. L. 119–60, § 313(2)" -> "/us/pl/119/60/s313/2"] ", substituted “Not later than 60 days after being notified of amounts described in subsection (a) that remain available for obligation, the Secretary of Defense shall transfer such amounts” for “The Secretary of Defense may transfer amounts described in subsection (a) that remain available for obligation”."
+    p "Subsec. (f). " ["Pub. L. 119–60, § 313(3)" -> "/us/pl/119/60/s313/3"] ", added subsec. (f)."
     p "2021—Subsec. (a). " ["Pub. L. 117–81, § 315(1)" -> "/us/pl/117/81/s315/1"] ", substituted “for that fiscal year and the succeeding fiscal year” for “until expended”."
     p ["Pub. L. 116–283" -> "/us/pl/116/283"] " inserted “and, in the case of operational energy, from both training and operational missions,” after “under " ["section 2913 of this title" -> "/us/usc/t10/s2913"] ",”."
     p "Subsec. (e). " ["Pub. L. 117–81, § 315(2)" -> "/us/pl/117/81/s315/2"] ", added subsec. (e)."
@@ -92,7 +115,7 @@ module "/us/usc/t10/s2912" {
     p "2017—Subsec. (b)(1). " ["Pub. L. 115–91, § 2832" -> "/us/pl/115/91/s2832"] ", substituted “energy resilience, mission assurance, weather damage repair and prevention, energy conservation, and” for “energy conservation and”."
     p "Subsec. (d). " ["Pub. L. 115–91, § 1051(a)(26)" -> "/us/pl/115/91/s1051/a/26"] ", struck out subsec. (d). Text read as follows: “The Secretary of Defense shall include in the budget material submitted to Congress in connection with the submission of the budget for a fiscal year pursuant to " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] " a separate statement of the amounts available for obligation under this section in that fiscal year.”"
     p "2013—Subsec. (b)(1). " ["Pub. L. 112–239" -> "/us/pl/112/239"] " inserted “and energy security” after “additional energy conservation”."
-    hash "7fdc32c073253251de40152917d040c8cb1831bc4815b4e7b8562edb01ee95f1"
+    hash "69b285562da6224e69deafc34fe4bcbdc2becd9c8d315ce975eb245aaa31b62f"
   }
   note "/us/usc/t10/s2912/note/statutoryNotes/pl.109.148/transfer-of-funds-for-energy-and-water-efficiency-in-federal" enacted {
     group statutoryNotes
@@ -116,9 +139,16 @@ module "/us/usc/t10/s2912" {
     p ["Pub. L. 103–139, title VIII, § 8149" -> "/us/pl/103/139/tVIII/s8149"] ", Nov. 11, 1993, " ["107 Stat. 1475" -> "/us/stat/107/1475"] "."
     hash "3f88cc12f4853049fda7bef909ce97b769a1cf99650c479fe7383415c757c01f"
   }
+  definition "/us/usc/t10/s2912/f" {
+    term "operational energy cost savings"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2912"
+    basis enacted
+  }
   layers {
-    operative "b9030f7ba25ad681f956f8184cd7a205535c8444ce4d56ccbcedd9d6a54abdc1"
+    operative "71c4bbeea672ee13ad50901b6393f36626d6ad974ada9ac3dce93849bd1371d4"
     enacted "b7087199162d4ba532c43d55601539bd915baf91c0a0273e43ae076daf0bd669"
-    editorial "cb8a4c636c1e472b18e7d0da47185e3caefbddd9a4ded63a5e067fe35686619d"
+    editorial "6a8bc41432ac07c7095e5c8a9f50c2bb041a6f3cf6d6c732633325dd027056ce"
   }
 }

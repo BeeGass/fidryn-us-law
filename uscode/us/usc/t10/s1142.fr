@@ -16,8 +16,17 @@ module "/us/usc/t10/s1142" {
       }
       provision "/us/usc/t10/s1142/a/2" paragraph {
         num "2" "(2)"
-        content "In carrying out this section, the Secretary concerned shall use the services available under " ["section 1144 of this title" -> "/us/usc/t10/s1144"] "."
-        hash "a7b7946f6ccc02253ee314ca3169b877a7486739539c6fe804e3c8677702f245"
+        provision "/us/usc/t10/s1142/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "In carrying out this section, the Secretary concerned shall use the services available under " ["section 1144 of this title" -> "/us/usc/t10/s1144"] "."
+          hash "a3ae7c8c8b5e8910fc1fc464aec8457832def6b5d3176bbf1c97591c19c86fd1"
+        }
+        provision "/us/usc/t10/s1142/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "Preseparation counseling may be provided in person to the extent practicable. If the Secretary concerned determines that it is infeasible for a member to attend such counseling in person, such member may receive such counseling remotely, with online access to modules and reading materials."
+          hash "b8b3d981de306c1d9a7298adc973aa06d2fed3e0ec6ca61474310b2115bbc14c"
+        }
+        hash "249b339842e0275221312dc2a67b8d7d757ccb478fb3c62fc10ee951214187ff"
       }
       provision "/us/usc/t10/s1142/a/3" paragraph {
         num "3" "(3)"
@@ -31,7 +40,12 @@ module "/us/usc/t10/s1142" {
           content "In the event that a retirement or other separation is unanticipated until there are 365 or fewer days before the anticipated retirement or separation date, or in the event a member of a reserve component is being demobilized under circumstances in which (as determined by the Secretary concerned) operational requirements make the 365-day requirement under subparagraph (A) unfeasible, preseparation counseling shall begin as soon as possible within the remaining period of service."
           hash "82195e44387038791e59512a3911db24968f4d13984496ba929d751dfa0db8eb"
         }
-        hash "5eaed3d0956c5627b030b14d98b53176eda831815557854880d1e5d85e5da441"
+        provision "/us/usc/t10/s1142/a/3/C" subparagraph {
+          num "C" "(C)"
+          content "The Secretary of Defense may implement a system to track how many, and what percentage of, members begin to receive preseparation counseling within time periods specified in this paragraph."
+          hash "d4565c497a93a1151b4e1f5b53243874387ba6f5d9762f9a19aa2cc1eeb44c12"
+        }
+        hash "56546a99e2f3590b0cc538932750ab27363182f7e1049f720f359fb27b82ce51"
       }
       provision "/us/usc/t10/s1142/a/4" paragraph {
         num "4" "(4)"
@@ -60,9 +74,29 @@ module "/us/usc/t10/s1142" {
           }
           hash "e033a3bd5e3a09e0f07dfc748373d169371598743f9e260373fe6477ab9044cb"
         }
-        hash "9a672eb184ceedaaec946d12fb2005e986e74b713eb767d65eff640db2ac29ec"
+        provision "/us/usc/t10/s1142/a/4/D" subparagraph {
+          num "D" "(D)"
+          chapeau "The Secretary concerned may waive the requirement for preseparation counseling under paragraph (1) in the case of a member of the reserve components if—"
+          provision "/us/usc/t10/s1142/a/4/D/i" clause {
+            num "i" "(i)"
+            content "the member requests such a waiver;"
+            hash "dba178c6c00c90817f30478bb4934ca32e8529a14f19a6a85ad18324ccad7e1c"
+          }
+          provision "/us/usc/t10/s1142/a/4/D/ii" clause {
+            num "ii" "(ii)"
+            content "the member received preseparation counseling during the period of three years preceding the date of such request; and"
+            hash "991c1c495ea7bb0c6b269d346061501f18ca1cddde988a68a6640191bc8b1818"
+          }
+          provision "/us/usc/t10/s1142/a/4/D/iii" clause {
+            num "iii" "(iii)"
+            content "matters covered by such counseling, specified in subsection (b), have not changed since the member last received such counseling."
+            hash "9b1a30b306913102c29afa3188ef0985189844c6cee0a627640ba9351acfa833"
+          }
+          hash "522f87eede1267b0b6333e9ba8da153062dcb80273cdb41ebaa3d48fbea538be"
+        }
+        hash "85ee512d5f48d9bb1db9c8c3e4f358563427eeb0c99a28ee96278101b2b00904"
       }
-      hash "3979f636ce210c2d5a2bedf1685de3339f9f66a570f6d57a11e3fa5fa11d87a3"
+      hash "8a7d02a07492550e912ef264fa9e5bcd5ab0e955ba16bb9c800fd3ed78ca41fe"
     }
     provision "/us/usc/t10/s1142/b" subsection {
       num "b" "(b)"
@@ -125,8 +159,17 @@ module "/us/usc/t10/s1142" {
       }
       provision "/us/usc/t10/s1142/b/9" paragraph {
         num "9" "(9)"
-        content "Financial planning assistance, including information on budgeting, saving, credit, loans, and taxes."
-        hash "86c9f578152e3902b08441993631ce6c40e4f52b04ca7cf23a2c2f05467ea0a6"
+        provision "/us/usc/t10/s1142/b/9/A" subparagraph {
+          num "A" "(A)"
+          content "Financial planning assistance, including information on budgeting, saving, credit, loans and debt management,," mark "1" 1 " and taxes."
+          hash "132e950f657e0e4d50fb6a21b16b114eeb415bbebc10d275d80ae989e57f591d"
+        }
+        provision "/us/usc/t10/s1142/b/9/B" subparagraph {
+          num "B" "(B)"
+          content "Individualized assistance regarding matters described in subparagraph (A)."
+          hash "e44b662955b4fc9798c18cc21862428903c3f2c13efc8189796b1d45934ad63b"
+        }
+        hash "f080d8ffdf005f605209a583bb4471f3d62bc2ecb1626200ecfd9d9602e9044d"
       }
       provision "/us/usc/t10/s1142/b/10" paragraph {
         num "10" "(10)"
@@ -178,7 +221,7 @@ module "/us/usc/t10/s1142" {
         content "Information regarding how to file claims for benefits available to the member under laws administered by the Secretaries of Defense and Veterans Affairs."
         hash "f0a187aba74f7491317760f4de137a9068a875acb5e4a97e6cde7062fe3bf773"
       }
-      hash "adde2e3a6b3e8e92ffa3a97349f89bf3f1884693e4ab5ba3a9a4dac190863fa2"
+      hash "c55bd801c0aff3c5271e9c8e8581a2d73ce75b42cf0f456e6459ca0f5f4d6039"
     }
     provision "/us/usc/t10/s1142/c" subsection {
       num "c" "(c)"
@@ -283,10 +326,30 @@ module "/us/usc/t10/s1142" {
         }
         provision "/us/usc/t10/s1142/c/1/M" subparagraph {
           num "M" "(M)"
-          content "Other factors the Secretary of Defense and the Secretary of Homeland Security, in consultation with the Secretaries of Labor and Veterans Affairs, determine appropriate."
-          hash "6597105fb51fc89b4e41fd6dce199c5ac57cd0a766476ae80011c62bbd0e7e7c"
+          content "Child care requirements of the member (including whether a dependent of the member is enrolled in the Exceptional Family Member Program)."
+          hash "fd0356803d1cef69425b7e8c2305d530a7295775522d396ecdbc0b8c18e84e5e"
         }
-        hash "24eeaf94b75acc624443e3b644edee49228b508935e17440aed76bedd5ed29c9"
+        provision "/us/usc/t10/s1142/c/1/N" subparagraph {
+          num "N" "(N)"
+          content "The employment status of other adults in the household of the member."
+          hash "e9a0f1e2fd2b5c5629ff996e6d7814ee40c6efe9c3a3c7ee89b4926bc3e00ca6"
+        }
+        provision "/us/usc/t10/s1142/c/1/O" subparagraph {
+          num "O" "(O)"
+          content "The location of the duty station of the member (including whether the member was separated from family while on duty)."
+          hash "9838f5656157913d5de3eaba2f75e888738715cae81de196807dff55c2e7578f"
+        }
+        provision "/us/usc/t10/s1142/c/1/P" subparagraph {
+          num "P" "(P)"
+          content "The effects of operating tempo and personnel tempo on the member and the household of the member."
+          hash "ada84aa3b97c049a7d535ef76ca32b2530f3f3bd60ee9138c79cd6686c574df6"
+        }
+        provision "/us/usc/t10/s1142/c/1/R" subparagraph {
+          num "R" "(R)"
+          content mark "2" 2 "Other factors the Secretary of Defense and the Secretary of Homeland Security, in consultation with the Secretaries of Labor and Veterans Affairs, determine appropriate."
+          hash "7e8e76a9bbcc8d0d5835d0fa162f7239b021270feee5ca30013f5c58aab92355"
+        }
+        hash "06cd100a8142a3ae0022b9a58a7a7c183ee5776c9c7db0e311d550f40c14de4c"
       }
       provision "/us/usc/t10/s1142/c/2" paragraph {
         num "2" "(2)"
@@ -323,7 +386,7 @@ module "/us/usc/t10/s1142" {
         content "At the meeting under paragraph (2), the member may elect to have the Secretary concerned (in consultation with the Secretaries of Labor and Veterans Affairs) provide the contact information of the member to the resources described in paragraph (2)(C)."
         hash "096167ad484de55b49c06cc9208fe68c663c74fbd1d7bb8e53ce3379ba2c6d1b"
       }
-      hash "77b83118aaedf0942a7064f65e6f9ec13e621ffd91f81f7aa7eafc98c228d73e"
+      hash "ea65389a9a6bfd740ec7934ae3760947d4603bce8dbf83117c74fb07eca52f3c"
     }
     provision "/us/usc/t10/s1142/d" subsection {
       num "d" "(d)"
@@ -357,13 +420,18 @@ module "/us/usc/t10/s1142" {
       }
       hash "3f79faec15aeb2b812c21d522a547ca4b1c4eec25c1538ade9c74435278a9eb2"
     }
-    hash "5ecc6d3daf4bb8f5bb34878a007a908584df85428bc9f34aec6e8b3a17bbaec4"
+    hash "539bb20b3bbdd9228f70d6cc30a53c4b71775d9daa2f6a6d7793baf06e173e5d"
   }
-  credit "(Added " ["Pub. L. 101–510, div. A, title V, § 502(a)(1)" -> "/us/pl/101/510/dA/tV/s502/a/1"] ", Nov. 5, 1990, " ["104 Stat. 1552" -> "/us/stat/104/1552"] "; amended " ["Pub. L. 102–190, div. A, title X, § 1061(a)(5)" -> "/us/pl/102/190/dA/tX/s1061/a/5"] ", Dec. 5, 1991, " ["105 Stat. 1472" -> "/us/stat/105/1472"] "; " ["Pub. L. 102–484, div. D, title XLIV" -> "/us/pl/102/484/dD/tXLIV"] ", §§ 4401, 4441(b), 4462(b), Oct. 23, 1992, " ["106 Stat. 2701" -> "/us/stat/106/2701"] ", 2730, 2740; " ["Pub. L. 103–35, title II, § 201(i)(1)" -> "/us/pl/103/35/tII/s201/i/1"] ", May 31, 1993, " ["107 Stat. 100" -> "/us/stat/107/100"] "; " ["Pub. L. 103–160, div. A, title XIII, § 1332(c)" -> "/us/pl/103/160/dA/tXIII/s1332/c"] ", Nov. 30, 1993, " ["107 Stat. 1797" -> "/us/stat/107/1797"] "; " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title X, § 1087(a)(9)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–290; " ["Pub. L. 107–103, title III, § 302(a)" -> "/us/pl/107/103/tIII/s302/a"] ", Dec. 27, 2001, " ["115 Stat. 991" -> "/us/stat/115/991"] "; " ["Pub. L. 109–163, div. A, title V, § 594" -> "/us/pl/109/163/dA/tV/s594"] ", Jan. 6, 2006, " ["119 Stat. 3281" -> "/us/stat/119/3281"] "; " ["Pub. L. 111–84, div. A, title X, § 1073(a)(13)" -> "/us/pl/111/84/dA/tX/s1073/a/13"] ", Oct. 28, 2009, " ["123 Stat. 2473" -> "/us/stat/123/2473"] "; " ["Pub. L. 112–56, title II, § 221(b)" -> "/us/pl/112/56/tII/s221/b"] ", Nov. 21, 2011, " ["125 Stat. 716" -> "/us/stat/125/716"] "; " ["Pub. L. 112–81, div. A, title V" -> "/us/pl/112/81/dA/tV"] ", §§ 513, 529, 533(c), Dec. 31, 2011, " ["125 Stat. 1393" -> "/us/stat/125/1393"] ", 1402, 1404; " ["Pub. L. 112–239, div. A, title V, § 541(c)" -> "/us/pl/112/239/dA/tV/s541/c"] ", title X, § 1076(f)(12), title XVI, § 1699(c)(1), Jan. 2, 2013, " ["126 Stat. 1735" -> "/us/stat/126/1735"] ", 1952, 2092; " ["Pub. L. 114–92, div. A, title V, § 552" -> "/us/pl/114/92/dA/tV/s552"] ", Nov. 25, 2015, " ["129 Stat. 823" -> "/us/stat/129/823"] "; " ["Pub. L. 114–328, div. A, title V, § 562" -> "/us/pl/114/328/dA/tV/s562"] ", Dec. 23, 2016, " ["130 Stat. 2138" -> "/us/stat/130/2138"] "; " ["Pub. L. 115–91, div. A, title V" -> "/us/pl/115/91/dA/tV"] ", §§ 541(a), 542(d), Dec. 12, 2017, " ["131 Stat. 1393" -> "/us/stat/131/1393"] ", 1395; " ["Pub. L. 115–232, div. A, title V" -> "/us/pl/115/232/dA/tV"] ", §§ 552(a)(1), 553(b)(2), Aug. 13, 2018, " ["132 Stat. 1769" -> "/us/stat/132/1769"] ", 1772; " ["Pub. L. 116–92, div. A, title V, § 561" -> "/us/pl/116/92/dA/tV/s561"] ", title XVII, § 1731(a)(26), Dec. 20, 2019, " ["133 Stat. 1394" -> "/us/stat/133/1394"] ", 1813; " ["Pub. L. 118–31, div. A, title V, § 571" -> "/us/pl/118/31/dA/tV/s571"] ", Dec. 22, 2023, " ["137 Stat. 275" -> "/us/stat/137/275"] "; " ["Pub. L. 118–159, div. A, title V, § 571" -> "/us/pl/118/159/dA/tV/s571"] ", Dec. 23, 2024, " ["138 Stat. 1909" -> "/us/stat/138/1909"] ".)"
-  note "/us/usc/t10/s1142/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 101–510, div. A, title V, § 502(a)(1)" -> "/us/pl/101/510/dA/tV/s502/a/1"] ", Nov. 5, 1990, " ["104 Stat. 1552" -> "/us/stat/104/1552"] "; amended " ["Pub. L. 102–190, div. A, title X, § 1061(a)(5)" -> "/us/pl/102/190/dA/tX/s1061/a/5"] ", Dec. 5, 1991, " ["105 Stat. 1472" -> "/us/stat/105/1472"] "; " ["Pub. L. 102–484, div. D, title XLIV" -> "/us/pl/102/484/dD/tXLIV"] ", §§ 4401, 4441(b), 4462(b), Oct. 23, 1992, " ["106 Stat. 2701" -> "/us/stat/106/2701"] ", 2730, 2740; " ["Pub. L. 103–35, title II, § 201(i)(1)" -> "/us/pl/103/35/tII/s201/i/1"] ", May 31, 1993, " ["107 Stat. 100" -> "/us/stat/107/100"] "; " ["Pub. L. 103–160, div. A, title XIII, § 1332(c)" -> "/us/pl/103/160/dA/tXIII/s1332/c"] ", Nov. 30, 1993, " ["107 Stat. 1797" -> "/us/stat/107/1797"] "; " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title X, § 1087(a)(9)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–290; " ["Pub. L. 107–103, title III, § 302(a)" -> "/us/pl/107/103/tIII/s302/a"] ", Dec. 27, 2001, " ["115 Stat. 991" -> "/us/stat/115/991"] "; " ["Pub. L. 109–163, div. A, title V, § 594" -> "/us/pl/109/163/dA/tV/s594"] ", Jan. 6, 2006, " ["119 Stat. 3281" -> "/us/stat/119/3281"] "; " ["Pub. L. 111–84, div. A, title X, § 1073(a)(13)" -> "/us/pl/111/84/dA/tX/s1073/a/13"] ", Oct. 28, 2009, " ["123 Stat. 2473" -> "/us/stat/123/2473"] "; " ["Pub. L. 112–56, title II, § 221(b)" -> "/us/pl/112/56/tII/s221/b"] ", Nov. 21, 2011, " ["125 Stat. 716" -> "/us/stat/125/716"] "; " ["Pub. L. 112–81, div. A, title V" -> "/us/pl/112/81/dA/tV"] ", §§ 513, 529, 533(c), Dec. 31, 2011, " ["125 Stat. 1393" -> "/us/stat/125/1393"] ", 1402, 1404; " ["Pub. L. 112–239, div. A, title V, § 541(c)" -> "/us/pl/112/239/dA/tV/s541/c"] ", title X, § 1076(f)(12), title XVI, § 1699(c)(1), Jan. 2, 2013, " ["126 Stat. 1735" -> "/us/stat/126/1735"] ", 1952, 2092; " ["Pub. L. 114–92, div. A, title V, § 552" -> "/us/pl/114/92/dA/tV/s552"] ", Nov. 25, 2015, " ["129 Stat. 823" -> "/us/stat/129/823"] "; " ["Pub. L. 114–328, div. A, title V, § 562" -> "/us/pl/114/328/dA/tV/s562"] ", Dec. 23, 2016, " ["130 Stat. 2138" -> "/us/stat/130/2138"] "; " ["Pub. L. 115–91, div. A, title V" -> "/us/pl/115/91/dA/tV"] ", §§ 541(a), 542(d), Dec. 12, 2017, " ["131 Stat. 1393" -> "/us/stat/131/1393"] ", 1395; " ["Pub. L. 115–232, div. A, title V" -> "/us/pl/115/232/dA/tV"] ", §§ 552(a)(1), 553(b)(2), Aug. 13, 2018, " ["132 Stat. 1769" -> "/us/stat/132/1769"] ", 1772; " ["Pub. L. 116–92, div. A, title V, § 561" -> "/us/pl/116/92/dA/tV/s561"] ", title XVII, § 1731(a)(26), Dec. 20, 2019, " ["133 Stat. 1394" -> "/us/stat/133/1394"] ", 1813; " ["Pub. L. 118–31, div. A, title V, § 571" -> "/us/pl/118/31/dA/tV/s571"] ", Dec. 22, 2023, " ["137 Stat. 275" -> "/us/stat/137/275"] "; " ["Pub. L. 118–159, div. A, title V, § 571" -> "/us/pl/118/159/dA/tV/s571"] ", Dec. 23, 2024, " ["138 Stat. 1909" -> "/us/stat/138/1909"] "; " ["Pub. L. 119–60, div. A, title V" -> "/us/pl/119/60/dA/tV"] ", §§ 571(a)–(d), 572, Dec. 18, 2025, " ["139 Stat. 884–886" -> "/us/stat/139/884-886"] ".)"
+  note "/us/usc/t10/s1142/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(2). " ["Pub. L. 119–60, § 571(a)" -> "/us/pl/119/60/s571/a"] ", designated existing provisions as subpar. (A) and added subpar. (B)."
+    p "Subsec. (a)(3)(C). " ["Pub. L. 119–60, § 571(b)" -> "/us/pl/119/60/s571/b"] ", added subpar. (C)."
+    p "Subsec. (a)(4)(D). " ["Pub. L. 119–60, § 571(c)" -> "/us/pl/119/60/s571/c"] ", added subpar. (D)."
+    p "Subsec. (b)(9). " ["Pub. L. 119–60, § 571(d)" -> "/us/pl/119/60/s571/d"] ", which directed amendment of par. (9) of subsec. (a), by designating existing provisions as subpar. (A), inserting “and debt management,” after “loans”, and adding subpar. (B), was executed to par. (9) of subsec. (b), to reflect the probable intent of Congress."
+    p "Subsec. (c)(1)(M) to (P), (R). " ["Pub. L. 119–60, § 572" -> "/us/pl/119/60/s572"] ", added subpars. (M) to (P) and redesignated former subpar. (M) as (R)."
     p "2024—Subsec. (c)(1). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " inserted “(including one pathway for members of the reserve components)” after “military department concerned” in introductory provisions."
     p "2023—Subsec. (c)(1)(E). " ["Pub. L. 118–31, § 571(1)" -> "/us/pl/118/31/s571/1"] ", substituted “Potential or confirmed disability” for “Disability”."
     p "Subsec. (c)(1)(F). " ["Pub. L. 118–31, § 571(2)" -> "/us/pl/118/31/s571/2"] ", substituted “Potential or confirmed character” for “Character”."
@@ -410,7 +478,7 @@ module "/us/usc/t10/s1142" {
     p ["Pub. L. 102–484, § 4441(b)" -> "/us/pl/102/484/s4441/b"] ", inserted before period at end “and information regarding the placement program established under " ["section 1151 of this title" -> "/us/usc/t10/s1151"] " to assist members obtain employment as elementary or secondary school teachers or teachers’ aides.”"
     p "Subsec. (b)(10). " ["Pub. L. 102–484, § 4401(b)" -> "/us/pl/102/484/s4401/b"] ", added par. (10)."
     p "1991—Subsec. (b)(5). " ["Pub. L. 102–190" -> "/us/pl/102/190"] " substituted period for semicolon at end."
-    hash "55c9172217d9122841b1fd583c44ca4e4dba4b807fce7647f25ba8be69af5d5b"
+    hash "cfb10f61c6baa6ca27aad769f7105094605c7ff90a9595d857cb0f4e6367f11c"
   }
   note "/us/usc/t10/s1142/note/statutoryNotes/pl.112.56/effective-date-of-2011-amendment" enacted {
     group statutoryNotes
@@ -442,12 +510,12 @@ module "/us/usc/t10/s1142" {
     }
     hash "95b34ee6cd57d5846647db84367aec53edbe145e2e37491e827f06150c0cbb61"
   }
-  note "/us/usc/t10/s1142/note/statutoryNotes/pl.116.92/connections-of-members-retiring-or-separating-from-the-armed" enacted {
+  note "/us/usc/t10/s1142/note/statutoryNotes/pl.119.60/connections-of-members-retiring-or-separating-from-the-armed" enacted {
     group statutoryNotes
     topic "miscellaneous"
     heading "Connections of Members Retiring or Separating From the Armed Forces With Community-Based Organizations and Related Entities"
-    p ["Pub. L. 116–92, div. A, title V, § 570F" -> "/us/pl/116/92/dA/tV/s570F"] ", Dec. 20, 2019, " ["133 Stat. 1401" -> "/us/stat/133/1401"] ", provided that:"
-    quoted "/us/pl/116/92/dA/tV/s570F" {
+    p ["Pub. L. 116–92, div. A, title V, § 570F" -> "/us/pl/116/92/dA/tV/s570F"] ", Dec. 20, 2019, " ["133 Stat. 1401" -> "/us/stat/133/1401"] ", as amended by " ["Pub. L. 119–60, div. A, title V, § 573" -> "/us/pl/119/60/dA/tV/s573"] ", Dec. 18, 2025, " ["139 Stat. 887" -> "/us/stat/139/887"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tV/s573" {
       level subsection {
         num "a" "“(a)"
         heading "In General.—"
@@ -493,27 +561,50 @@ module "/us/usc/t10/s1142" {
       level subsection {
         num "c" "“(c)"
         heading "Modification of Form DD–2648.—"
-        content "The Secretary of Defense shall make such modifications to Form DD–2648 as the Secretary considers appropriate to allow an individual filling out the form to indicate an email address at which the individual may be contacted to receive or be connected to benefits or services described in subsection (a)."
-      }
-      level subsection {
-        num "d" "“(d)"
-        heading "Voluntary Participation.—"
-        chapeau "Information on an individual may be transmitted to and through a State veterans agency as described in subsection (a) only with the consent of the individual. In giving such consent, an individual shall specify the following:"
+        chapeau "The Secretary of Defense shall make such modifications to Form DD–2648 as the Secretary considers appropriate to allow an individual filling out the form to indicate—"
         level paragraph {
           num "1" "“(1)"
-          content "The State veterans agency or agencies elected by the individual to transmit such information as described in subsection (a)."
+          content "an email address at which the individual may be contacted to receive or be connected to benefits or services described in subsection (a); and"
         }
         level paragraph {
           num "2" "“(2)"
-          content "The benefits and services for which contact information shall be so transmitted."
-        }
-        level paragraph {
-          num "3" "“(3)"
-          content "Such other information on the individual as the individual considers appropriate in connection with the transmittal.”"
+          content "if the individual would like to opt-out of the transmittal of the individual’s information to and through a State veterans agency as described in subsection (a)."
         }
       }
+      level subsection {
+        num "d" "“(d)"
+        heading "Opt-out of Information Sharing.—"
+        content "Information on an individual shall be transmitted to and through a State veterans agency as described in subsection (a) unless the individual indicates pursuant to subsection (c)(2) that the individual would like to opt out of such transmittal."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Storage and Transfer of Information.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "The Secretary of Defense shall seek to enter into memoranda of understanding or other agreements with the State veterans agencies described in subsection (a) to create or modify a Department system to store and transfer information under this section to information systems of such State veterans agencies."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Compliance.—"
+          chapeau "The Secretary shall ensure that any agreement entered into under paragraph (1) is in compliance with—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "applicable provisions of law relating to privacy and personally identifiable information; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "applicable policies relating to cybersecurity of Department information systems and State information systems."
+          }
+        }
+      }
+      level subsection {
+        num "f" "“(f)"
+        heading "Limitation on Use of Information.—"
+        content "Information transferred under this section may only be used by a State for the purpose of providing or connecting veterans to benefits or services as described in subsection (a).”"
+      }
     }
-    hash "303367bd1a28923691510060a45bd3e901b89f4357be9de191bb06343fda04d3"
+    hash "0d62c010d0218f0c34d7d66e7944911672c9c2956a2d5623e16b0f1205754e75"
   }
   note "/us/usc/t10/s1142/note/statutoryNotes/pl.115.232/deadline-for-counseling-pathways" enacted {
     group statutoryNotes
@@ -604,9 +695,15 @@ module "/us/usc/t10/s1142" {
     }
     hash "5a19f66f252b054796fed258612f8e3a3dfd36a9e17109f7c290559b1b5f4b6a"
   }
+  footnote 1 "1" {
+    p "So in original."
+  }
+  footnote 2 "2" {
+    p "So in original. There is no subpar. (Q)."
+  }
   layers {
-    operative "5ecc6d3daf4bb8f5bb34878a007a908584df85428bc9f34aec6e8b3a17bbaec4"
-    enacted "ecc6dc14bdc220761f229efc3306033b2abbb3817ceb75ce390dfd4946dfb7e8"
-    editorial "2821ab1a0f89a692837b82d2a0fe38467afcf5116e406a9e2f1f5a2d3cae7142"
+    operative "539bb20b3bbdd9228f70d6cc30a53c4b71775d9daa2f6a6d7793baf06e173e5d"
+    enacted "4c66e05a01115d94026eeb647bdbd4b65f3f783e49bb4ba495341e9f19de4d16"
+    editorial "5dea81dc0950d17bd7eebfa09fb2aff17775b0cdf0725413e3debdf112662d86"
   }
 }

@@ -30,10 +30,20 @@ module "/us/usc/t40/s6121" {
         }
         provision "/us/usc/t40/s6121/a/2/C" subparagraph {
           num "C" "(C)"
-          content "any member of the immediate family of the Chief Justice, any Associate Justice, or any officer of the Supreme Court if the Marshal determines such protection is necessary." mark "1" 1
-          hash "83b9b5228d3f022a276b01e95cf16751272509095b7aa3bbcca0d091f44d7623"
+          chapeau "if the Marshal determines such protection is necessary—"
+          provision "/us/usc/t40/s6121/a/2/C/i" clause {
+            num "i" "(i)"
+            content "any retired or former Chief Justice or Associate Justice of the Supreme Court; or"
+            hash "5d1fd0a36f8ed46a6f8b017c891a75d35447332c9dccf5cdbfcc37e12cb70998"
+          }
+          provision "/us/usc/t40/s6121/a/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "any member of the immediate family of the Chief Justice, any Associate Justice, any retired or former Chief Justice or Associate Justice, or any officer of the Supreme Court." mark "1" 1
+            hash "ecf8c026f49581a8d52f0f3d4f21da396832a345feccf4d703b7ecde2fba8160"
+          }
+          hash "5d9e02dd7e31f62d737b283e26e3aa64cf1d63c94759aac9486c804e9ba4d140"
         }
-        hash "094d25971c608868562ef958bea24b62d6d4e29e5e5afbb1cb14bc2f35746afe"
+        hash "49c42e87f80131e37e964976c1147c8c09a6ecc7d2ed33ea0ac699b8f98c74b5"
       }
       provision "/us/usc/t40/s6121/a/3" paragraph {
         num "3" "(3)"
@@ -45,7 +55,7 @@ module "/us/usc/t40/s6121" {
         content "to carry firearms as may be required while performing duties under " ["section 6102 of this title" -> "/us/usc/t40/s6102"] ", this subchapter, and subchapter IV."
         hash "caf81effe12b59346e6072f27a9874dcfdc685074d6698f71239950653ebdf0d"
       }
-      hash "09d5da1d48db4e9d9faa3abd2e2a6224b8c3ca726051c284e78dc72ce507b712"
+      hash "53a4142b009db8f7c129365d8e0c61a8c932ec330b452dc3730a554db232aca9"
     }
     provision "/us/usc/t40/s6121/b" subsection {
       num "b" "(b)"
@@ -53,9 +63,9 @@ module "/us/usc/t40/s6121" {
       content mark "2" 2 "Duties under subsection (a)(2)(A) with respect to an official guest of the Supreme Court in any location (other than the District of Columbia, Maryland, and Virginia) shall be authorized in writing by the Chief Justice or an Associate Justice, if those duties require the carrying of firearms under subsection (a)(4)."
       hash "292dde273eb4aadb089ac63165add7f1f7e868fc3d946be0a95662401b8fb6f2"
     }
-    hash "25cca339fa45c77156eb057f38f5121aa347269357ed4319aa2f4ce75256fd84"
+    hash "9396371bd6ef5a6d7e4a438ff1c0f6c69f012f83fd5625c06ab8b27d098246ac"
   }
-  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1182" -> "/us/stat/116/1182"] "; " ["Pub. L. 108–356, § 1" -> "/us/pl/108/356/s1"] ", Oct. 21, 2004, " ["118 Stat. 1416" -> "/us/stat/118/1416"] "; " ["Pub. L. 110–402, § 1(a)" -> "/us/pl/110/402/s1/a"] ", Oct. 13, 2008, " ["122 Stat. 4254" -> "/us/stat/122/4254"] "; " ["Pub. L. 113–62, § 1" -> "/us/pl/113/62/s1"] ", Dec. 20, 2013, " ["127 Stat. 666" -> "/us/stat/127/666"] "; " ["Pub. L. 116–75, § 2" -> "/us/pl/116/75/s2"] ", Nov. 27, 2019, " ["133 Stat. 1160" -> "/us/stat/133/1160"] "; " ["Pub. L. 117–148, § 2" -> "/us/pl/117/148/s2"] ", June 16, 2022, " ["136 Stat. 1288" -> "/us/stat/136/1288"] ".)"
+  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1182" -> "/us/stat/116/1182"] "; " ["Pub. L. 108–356, § 1" -> "/us/pl/108/356/s1"] ", Oct. 21, 2004, " ["118 Stat. 1416" -> "/us/stat/118/1416"] "; " ["Pub. L. 110–402, § 1(a)" -> "/us/pl/110/402/s1/a"] ", Oct. 13, 2008, " ["122 Stat. 4254" -> "/us/stat/122/4254"] "; " ["Pub. L. 113–62, § 1" -> "/us/pl/113/62/s1"] ", Dec. 20, 2013, " ["127 Stat. 666" -> "/us/stat/127/666"] "; " ["Pub. L. 116–75, § 2" -> "/us/pl/116/75/s2"] ", Nov. 27, 2019, " ["133 Stat. 1160" -> "/us/stat/133/1160"] "; " ["Pub. L. 117–148, § 2" -> "/us/pl/117/148/s2"] ", June 16, 2022, " ["136 Stat. 1288" -> "/us/stat/136/1288"] "; " ["Pub. L. 119–60, div. H, title LXXXII, § 8201" -> "/us/pl/119/60/dH/tLXXXII/s8201"] ", Dec. 18, 2025, " ["139 Stat. 1839" -> "/us/stat/139/1839"] ".)"
   note "/us/usc/t40/s6121/note/ungrouped/nolaw/h.8d3fb7e0e4cba5fe" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -87,10 +97,11 @@ module "/us/usc/t40/s6121" {
     p "In subsection (b), the words “The Marshal of the Supreme Court shall report annually to the Congress on March 1 regarding the administrative cost of carrying out his duties under such subsection” are omitted pursuant to section 3003 of the Federal Reports Elimination and Sunset Act of 1995 (" ["31 U.S.C. 1113" -> "/us/usc/t31/s1113"] " note). See, also, page 13 of House Document No. 103–7."
     hash "8d3fb7e0e4cba5fe342adebb3d25a41154b057147ced17dd8c201b44046c26db"
   }
-  note "/us/usc/t40/s6121/note/editorialNotes/pl.117.148/amendments" editorial {
+  note "/us/usc/t40/s6121/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(2)(C). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subpar. (C) and struck out former subpar. (C) which read as follows: “any member of the immediate family of the Chief Justice, any Associate Justice, or any officer of the Supreme Court if the Marshal determines such protection is necessary.”"
     p "2022—Subsec. (a)(2)(C). " ["Pub. L. 117–148" -> "/us/pl/117/148"] " added subpar. (C)."
     p "2019—Subsec. (a)(2). " ["Pub. L. 116–75, § 2(1)(A)" -> "/us/pl/116/75/s2/1/A"] ", substituted “any location” for “any State” in introductory provisions."
     p "Subsec. (a)(3). " ["Pub. L. 116–75, § 2(1)(B)" -> "/us/pl/116/75/s2/1/B"] ", substituted “Federal or State law” for “federal or state law” in two places."
@@ -98,7 +109,7 @@ module "/us/usc/t40/s6121" {
     p "2013—Subsec. (b)(2). " ["Pub. L. 113–62" -> "/us/pl/113/62"] " substituted “2019” for “2013”."
     p "2008—Subsec. (b)(2). " ["Pub. L. 110–402" -> "/us/pl/110/402"] " substituted “2013” for “2008”."
     p "2004—Subsec. (b)(2). " ["Pub. L. 108–356" -> "/us/pl/108/356"] " substituted “2008” for “2004”."
-    hash "94df0e127cb1edf0e007f4887d7dcb0bcb48934e14bcd79259780d39fa7bea06"
+    hash "ff06c0913b6cc1af97bacb3055e674223be438401195f9db991c129a6b3dc2aa"
   }
   footnote 1 "1" {
     p "So in original. The period probably should be a semicolon."
@@ -107,8 +118,8 @@ module "/us/usc/t40/s6121" {
     p "So in original. The dash probably should be preceded by a period."
   }
   layers {
-    operative "25cca339fa45c77156eb057f38f5121aa347269357ed4319aa2f4ce75256fd84"
+    operative "9396371bd6ef5a6d7e4a438ff1c0f6c69f012f83fd5625c06ab8b27d098246ac"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "ca5ae1a5a36e34c69d7ec419936ee273fe6696e0ea93cba3b633e28a17413839"
+    editorial "a17741545b128b424e11b26dbafdbcca62b38c3445a87a1c17e1b52ae73ac8e9"
   }
 }

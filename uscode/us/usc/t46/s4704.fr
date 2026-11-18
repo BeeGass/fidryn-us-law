@@ -1,6 +1,6 @@
 edition 2
 module "/us/usc/t46/s4704" {
-  within "/us/usc/t46/stII/ptB/ch47"
+  within "/us/usc/t46/stII/ptB/ch47/schI"
   source "usc46.xml"
   positive_law true
   provision "/us/usc/t46/s4704" section {
@@ -46,15 +46,15 @@ module "/us/usc/t46/s4704" {
       }
       provision "/us/usc/t46/s4704/a/2" paragraph {
         num "2" "(2)"
-        content "The United States, and any officer or employee of the United States is not liable to an owner or operator for damages resulting from removal of an abandoned barge under this chapter."
-        hash "d18bd282eec8cbb4382b8bf674b9177c9c2aa08ff7758ca34787a2178a53ab95"
+        content "The United States, and any officer or employee of the United States is not liable to an owner or operator for damages resulting from removal of an abandoned barge under this subchapter."
+        hash "a8de52318869c4fc1a34865db9c4c689e136895e2a5d2c9f3987bd710e7e3efb"
       }
-      hash "db46dda0a52ad845389d13b482ad834ba06aa251c3258d92052679377297502d"
+      hash "2cdb04e4837946b59a31e8fe1d44e9dd909a521a96563554c95c6e5e1def5f37"
     }
     provision "/us/usc/t46/s4704/b" subsection {
       num "b" "(b)"
-      content "The owner or operator of an abandoned barge is liable, and an abandoned barge is liable in rem, for all expenses that the United States incurs in removing an abandoned barge under this chapter."
-      hash "d1a5cfc30522e064562625bd75745cc2059f87f4711066cf8740cbd1dba20908"
+      content "The owner or operator of an abandoned barge is liable, and an abandoned barge is liable in rem, for all expenses that the United States incurs in removing an abandoned barge under this subchapter."
+      hash "5005bae29c366d54a23212c41e210a0522028765c6017e907a816d8733a0a1b4"
     }
     provision "/us/usc/t46/s4704/c" subsection {
       num "c" "(c)"
@@ -85,12 +85,19 @@ module "/us/usc/t46/s4704" {
       }
       hash "0055e694c92b6ddd1836fa5e82a482a8be0f901b25b5a4e1f4846e11c86ba89b"
     }
-    hash "afb57fe4eaadfd01185c4f287fbfd42f1ac0a00680633480aa11f56a963fc835"
+    hash "28a6fa931684173e8a55ec474d5493f82a0d61a52a55f8b7287c02eda71bd684"
   }
-  credit "(Added " ["Pub. L. 102–587, title V, § 5302" -> "/us/pl/102/587/tV/s5302"] ", Nov. 4, 1992, " ["106 Stat. 5082" -> "/us/stat/106/5082"] ".)"
+  credit "(Added " ["Pub. L. 102–587, title V, § 5302" -> "/us/pl/102/587/tV/s5302"] ", Nov. 4, 1992, " ["106 Stat. 5082" -> "/us/stat/106/5082"] "; amended " ["Pub. L. 119–60, div. G, title LXXIII, § 7347(c)(3)" -> "/us/pl/119/60/dG/tLXXIII/s7347/c/3"] ", Dec. 18, 2025, " ["139 Stat. 1781" -> "/us/stat/139/1781"] ".)"
+  note "/us/usc/t46/s4704/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsecs. (a)(2), (b). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " substituted “subchapter” for “chapter”."
+    hash "c3d454bc4da70624a6e23ff70fac7ecf1cfc06a79b4c75d5f769f423828097da"
+  }
   layers {
-    operative "afb57fe4eaadfd01185c4f287fbfd42f1ac0a00680633480aa11f56a963fc835"
+    operative "28a6fa931684173e8a55ec474d5493f82a0d61a52a55f8b7287c02eda71bd684"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "e0b68e481089769463b0110c25c567160e5d87cd65b21b38da7556f74dd4716c"
+    editorial "e9f3933aa3f46733c5bec13969a2798550dc2b1c16070f08ac10dd412c45633c"
   }
 }
