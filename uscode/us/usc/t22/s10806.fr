@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t22/s10806" {
+  within "/us/usc/t22/ch115"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s10806" section {
+    num "10806" "§ 10806."
+    heading "Prohibition on listing or trading of Russian entities on United States securities exchanges"
+    provision "/us/usc/t22/s10806/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Not later than 30 days after September 18, 2026, the Securities and Exchange Commission shall prohibit the securities of an issuer described in subsection (b) from being traded on a national securities exchange."
+      hash "c2bb4126a5ac064623ca2b118f4a7ba2218c86323025d7937e023228e478eb65"
+    }
+    provision "/us/usc/t22/s10806/b" subsection {
+      num "b" "(b)"
+      heading "Issuers"
+      chapeau "An issuer described in this subsection is an issuer that is—"
+      provision "/us/usc/t22/s10806/b/1" paragraph {
+        num "1" "(1)"
+        content "an official of or individual affiliated with the Government of the Russian Federation; or"
+        hash "4777d1fde3e02bc2a396c22c867856dbe10a628ba7be983e93ab7e6e56097dc5"
+      }
+      provision "/us/usc/t22/s10806/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "an entity—"
+        provision "/us/usc/t22/s10806/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "in which the Government of the Russian Federation has a controlling or majority ownership interest; or"
+          hash "aa66bc5a96c473772e52b4d9501d9daede8a993277f999db5cbcd6d64bde3ed0"
+        }
+        provision "/us/usc/t22/s10806/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "that is otherwise affiliated with the Government of the Russian Federation."
+          hash "ae47aaf19889deeb10bfc7e731ac35ac000091feda22733909ade1ae23534570"
+        }
+        hash "2c32a09e7627277e69e1242d515d05f7fd9fa71767bbf44f863b140746735f99"
+      }
+      hash "8c012bce754df974da0cda64032cf69b2d1643452192a55557542a3d0bd5ad38"
+    }
+    provision "/us/usc/t22/s10806/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t22/s10806/c/1" paragraph {
+        num "1" "(1)"
+        heading "Issuer; security"
+        content "The terms “issuer” and “security” have the meanings given those terms in " ["section 78c(a) of title 15" -> "/us/usc/t15/s78c/a"] "."
+        hash "97c6782e2a523f3b8e9e76464b3ed85d2bb5af1c3541a9690f6a17f2dbc1e5b0"
+      }
+      provision "/us/usc/t22/s10806/c/2" paragraph {
+        num "2" "(2)"
+        heading "National securities exchange"
+        content "The term “national securities exchange” means an exchange registered as a national securities exchange in accordance with " ["section 78f of title 15" -> "/us/usc/t15/s78f"] "."
+        hash "732e21676e98033260b6d95e99bf9ed2bbcc2c1e358632c7fcee0b0e7cb5a9f5"
+      }
+      hash "1e95a8e88c18b476d6a9bc41cabb4d8827627ef1fd577484d113747cf39fffc0"
+    }
+    hash "a5091fe4d87d57acfeacd90b8bb9446c428dbd81586cfe0810e8db45eec1f55e"
+  }
+  credit "(" ["Pub. L. 119–111, div. A, title I, § 106" -> "/us/pl/119/111/dA/tI/s106"] ", Sept. 18, 2026, " ["140 Stat. 1036" -> "/us/stat/140/1036"] ".)"
+  definition "/us/usc/t22/s10806/c/1" {
+    term "issuer"
+    term "security"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t22/s10806"
+    basis restated
+    borrowed_from "/us/usc/t15/s78c/a"
+  }
+  definition "/us/usc/t22/s10806/c/2" {
+    term "national securities exchange"
+    kind means
+    words "In this section"
+    region "/us/usc/t22/s10806"
+    basis restated
+  }
+  layers {
+    operative "a5091fe4d87d57acfeacd90b8bb9446c428dbd81586cfe0810e8db45eec1f55e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2e7f31105ab761e67fbfa58dda1f691317853bf6de22175c43fe9279a6952145"
+  }
+}

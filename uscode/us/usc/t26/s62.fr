@@ -39,7 +39,7 @@ module "/us/usc/t26/s62" {
         }
         provision "/us/usc/t26/s62/a/2/D" subparagraph {
           num "D" "(D)"
-          heading "Certain expenses of elementary and secondary school teachers"
+          heading "Certain expenses of early childhood, elementary, and secondary school teachers"
           chapeau "The deductions allowed by section 162 which consist of expenses, not in excess of $250, paid or incurred by an eligible educator—"
           provision "/us/usc/t26/s62/a/2/D/i" clause {
             num "i" "(i)"
@@ -51,7 +51,7 @@ module "/us/usc/t26/s62" {
             content "in connection with books, supplies (other than nonathletic supplies for courses of instruction in health or physical education), computer equipment (including related software and services) and other equipment, and supplementary materials used by the eligible educator in the classroom."
             hash "32fb81c1ee9b1ee08422d55cd49b5058869e524440922fb17d6e5439b9aeb086"
           }
-          hash "683b0ad2e2085aeea405620ad61f1d9b05544d25a8ad6641448b58b8840fdcac"
+          hash "7c5e707079b87429ea36f18418be512e9781c6e667a0859df1c623041b897e62"
         }
         provision "/us/usc/t26/s62/a/2/E" subparagraph {
           num "E" "(E)"
@@ -59,7 +59,7 @@ module "/us/usc/t26/s62" {
           content "The deductions allowed by section 162 which consist of expenses, determined at a rate not in excess of the rates for travel expenses (including per diem in lieu of subsistence) authorized for employees of agencies under subchapter I of chapter 57 of title 5, United States Code, paid or incurred by the taxpayer in connection with the performance of services by such taxpayer as a member of a reserve component of the Armed Forces of the United States for any period during which such individual is more than 100 miles away from home in connection with such services."
           hash "55f583180e7f3b55e280f7769b188b0c4d26609cd1a579a3270e2d9a1c155b11"
         }
-        hash "2bdb754c541aeb4e4779e2ea38fd06eddf0e26387d71e348ea80f498ffac5b78"
+        hash "173bfb9bcc571e1a1944606fa23e4e52669fae86caba1e291b22a21c7e327ec9"
       }
       provision "/us/usc/t26/s62/a/3" paragraph {
         num "3" "(3)"
@@ -208,7 +208,7 @@ module "/us/usc/t26/s62" {
         hash "d82ba9e7b183d9efe15a75905895f68d362df580b3d451cece7b951701ac9144"
       }
       continuation "Nothing in this section shall permit the same item to be deducted more than once. Any deduction allowed by section 199A shall not be treated as a deduction described in any of the preceding paragraphs of this subsection."
-      hash "31384f1144bc16e53365c0620ad27b8cd9265dd3b7853f84e16740811c4979c2"
+      hash "6d39d1300387b323b357f403ba6f5ecc911a91d8e2f5e5ab28a732dbb651df3e"
     }
     provision "/us/usc/t26/s62/b" subsection {
       num "b" "(b)"
@@ -307,16 +307,36 @@ module "/us/usc/t26/s62" {
         provision "/us/usc/t26/s62/d/1/A" subparagraph {
           num "A" "(A)"
           heading "In general"
-          content "For purposes of subsection (a)(2)(D), the term “eligible educator” means, with respect to any taxable year, an individual who is a kindergarten through grade 12 teacher, instructor, counselor, principal, or aide in a school for at least 900 hours during a school year."
-          hash "b115f1756df913626b22883b47c0d1dcd1010133d65cceb5f659ff9ad698a7b2"
+          content "For purposes of subsection (a)(2)(D), the term “eligible educator” means, with respect to any taxable year, an individual who is an early childhood or kindergarten through grade 12 teacher, instructor, counselor, principal, or aide in a school for at least 900 hours during a school year."
+          hash "2b1906edeed001bf13c566a174d7ca54dd46141f080584d4242383fe22231f70"
         }
         provision "/us/usc/t26/s62/d/1/B" subparagraph {
           num "B" "(B)"
           heading "School"
-          content "The term “school” means any school which provides elementary education or secondary education (kindergarten through grade 12), as determined under State law."
-          hash "052f9ecaf3302fe502ba847f975118a15f6c515d1c62a13029648aaf604e888c"
+          chapeau "The term “school” means—"
+          provision "/us/usc/t26/s62/d/1/B/i" clause {
+            num "i" "(i)"
+            chapeau "in the case of early childhood education, any school or childcare facility which—"
+            provision "/us/usc/t26/s62/d/1/B/i/I" subclause {
+              num "I" "(I)"
+              content "provides educational or childcare services for more than 2 individuals (other than individuals who reside at the school or facility) who have not attained age 6, and"
+              hash "d4b74a8c273207a3f0e06b2b7aab5eac49115c1eca8a880d4575e855945a9f27"
+            }
+            provision "/us/usc/t26/s62/d/1/B/i/II" subclause {
+              num "II" "(II)"
+              content "operates at the public expense or receives a fee, payment, or grant for providing such services for any of the individuals (regardless of whether such school or facility is operated for profit), and"
+              hash "e7458e502d35997b8e44572e41d4f8e6b5789d59cf28d1d659755978c8bfa46c"
+            }
+            hash "a8de6308760761875282571a6000641079aedec5be70b155955b2e28a7e379ce"
+          }
+          provision "/us/usc/t26/s62/d/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "in the case of elementary education or secondary education (kindergarten through grade 12), any school which provides such education, as determined under State law."
+            hash "8c33b1d510b42340a26823dcbc7480e1da0b34f4e5e23a3aa5c725639b80225f"
+          }
+          hash "5b86c4a3d2a41e6f363aeccc794a563fa6d0ba2c8f259318c1718abe02b6759e"
         }
-        hash "23dddb5df01716e275c67b70960e9607361d1026fd1bf042d1a8c8258b9083a2"
+        hash "a49ddfc9919d6b8ff1f3ac78cd0b9cf69e47694b2c813d7d140f9525593d7d02"
       }
       provision "/us/usc/t26/s62/d/2" paragraph {
         num "2" "(2)"
@@ -341,7 +361,7 @@ module "/us/usc/t26/s62" {
         continuation "Any increase determined under the preceding sentence shall be rounded to the nearest multiple of $50."
         hash "2e64e4c6cb36424a5a3fa13025cc4ee88e87d582034e6a7f7b8fe83299263cf9"
       }
-      hash "e01785fdac42f92cc04d7d3609f558a0175e69b5c8bdc504c31f01d7c3f40e76"
+      hash "288e70e9825a4efe9fe8654ef437c9d65d3e7dd4fe662303151ae84c4018895a"
     }
     provision "/us/usc/t26/s62/e" subsection {
       num "e" "(e)"
@@ -449,9 +469,9 @@ module "/us/usc/t26/s62" {
       }
       hash "ab9e49f710bc8f9f2adf278481e6ff0dd4ef0f79223618b53f8b61034bd6da8c"
     }
-    hash "96aa9c579d09b1818c1c5aaee8a8ea055f11ef7fa214c5e421ee669e4a8a0d3f"
+    hash "2e057f6534976342597008621effd42788280179b19300000a7898f4b59fc34e"
   }
-  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 17" -> "/us/stat/68A/17"] "; " ["Pub. L. 87–792, § 7(b)" -> "/us/pl/87/792/s7/b"] ", Oct. 10, 1962, " ["76 Stat. 828" -> "/us/stat/76/828"] "; " ["Pub. L. 88–272, title II, § 213(b)" -> "/us/pl/88/272/tII/s213/b"] ", Feb. 26, 1964, " ["78 Stat. 52" -> "/us/stat/78/52"] "; " ["Pub. L. 91–172, title V, § 531(b)" -> "/us/pl/91/172/tV/s531/b"] ", Dec. 30, 1969, " ["83 Stat. 655" -> "/us/stat/83/655"] "; " ["Pub. L. 93–406, title II" -> "/us/pl/93/406/tII"] ", §§ 2002(a)(2), 2005(c)(9), Sept. 2, 1974, " ["88 Stat. 959" -> "/us/stat/88/959"] ", 992; " ["Pub. L. 93–483, § 6(a)" -> "/us/pl/93/483/s6/a"] ", Oct. 26, 1974, " ["88 Stat. 1458" -> "/us/stat/88/1458"] "; " ["Pub. L. 94–455, title V, § 502(a)" -> "/us/pl/94/455/tV/s502/a"] ", title XV, § 1501(b)(1), title XIX, § 1901(a)(8), (9), Oct. 4, 1976, " ["90 Stat. 1559" -> "/us/stat/90/1559"] ", 1735, 1765; " ["Pub. L. 95–615, § 203(b)" -> "/us/pl/95/615/s203/b"] ", Nov. 8, 1978, " ["92 Stat. 3106" -> "/us/stat/92/3106"] "; " ["Pub. L. 96–451, title III, § 301(b)" -> "/us/pl/96/451/tIII/s301/b"] ", Oct. 14, 1980, " ["94 Stat. 1990" -> "/us/stat/94/1990"] "; " ["Pub. L. 96–608, § 3(a)" -> "/us/pl/96/608/s3/a"] ", Dec. 28, 1980, " ["94 Stat. 3551" -> "/us/stat/94/3551"] "; " ["Pub. L. 97–34, title I" -> "/us/pl/97/34/tI"] ", §§ 103(b), 112(b)(2), title III, § 311(h)(1), Aug. 13, 1981, " ["95 Stat. 187" -> "/us/stat/95/187"] ", 195, 282; " ["Pub. L. 97–354, § 5(a)(17)" -> "/us/pl/97/354/s5/a/17"] ", Oct. 19, 1982, " ["96 Stat. 1693" -> "/us/stat/96/1693"] "; " ["Pub. L. 98–369, div. A, title IV, § 491(d)(2)" -> "/us/pl/98/369/dA/tIV/s491/d/2"] ", July 18, 1984, " ["98 Stat. 849" -> "/us/stat/98/849"] "; " ["Pub. L. 99–514, title I" -> "/us/pl/99/514/tI"] ", §§ 131(b)(1), 132(b), (c), title III, § 301(b)(1), title XVIII, § 1875(c)(3), Oct. 22, 1986, " ["100 Stat. 2113" -> "/us/stat/100/2113"] ", 2115, 2116, 2217, 2894; " ["Pub. L. 100–485, title VII, § 702(a)" -> "/us/pl/100/485/tVII/s702/a"] ", Oct. 13, 1988, " ["102 Stat. 2426" -> "/us/stat/102/2426"] "; " ["Pub. L. 100–647, title I, § 1001(b)(3)(A)" -> "/us/pl/100/647/tI/s1001/b/3/A"] ", title VI, § 6007(b), Nov. 10, 1988, " ["102 Stat. 3349" -> "/us/stat/102/3349"] ", 3687; " ["Pub. L. 101–508, title XI, § 11802(e)(1)" -> "/us/pl/101/508/tXI/s11802/e/1"] ", Nov. 5, 1990, " ["104 Stat. 1388–530" -> "/us/stat/104/1388-530"] "; " ["Pub. L. 102–318, title V, § 521(b)(2)" -> "/us/pl/102/318/tV/s521/b/2"] ", July 3, 1992, " ["106 Stat. 310" -> "/us/stat/106/310"] "; " ["Pub. L. 102–486, title XIX, § 1913(a)(2)" -> "/us/pl/102/486/tXIX/s1913/a/2"] ", Oct. 24, 1992, " ["106 Stat. 3019" -> "/us/stat/106/3019"] "; " ["Pub. L. 103–66, title XIII, § 13213(c)(1)" -> "/us/pl/103/66/tXIII/s13213/c/1"] ", Aug. 10, 1993, " ["107 Stat. 474" -> "/us/stat/107/474"] "; " ["Pub. L. 104–188, title I, § 1401(b)(4)" -> "/us/pl/104/188/tI/s1401/b/4"] ", Aug. 20, 1996, " ["110 Stat. 1788" -> "/us/stat/110/1788"] "; " ["Pub. L. 104–191, title III, § 301(b)" -> "/us/pl/104/191/tIII/s301/b"] ", Aug. 21, 1996, " ["110 Stat. 2048" -> "/us/stat/110/2048"] "; " ["Pub. L. 105–34, title II, § 202(b)" -> "/us/pl/105/34/tII/s202/b"] ", title IX, § 975(a), Aug. 5, 1997, " ["111 Stat. 808" -> "/us/stat/111/808"] ", 898; " ["Pub. L. 106–554, § 1(a)(7) [title II, § 202(b)(1)]" -> "/us/pl/106/554/s1/a/7/tII/s202/b/1"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–629; " ["Pub. L. 107–16, title IV, § 431(b)" -> "/us/pl/107/16/tIV/s431/b"] ", June 7, 2001, " ["115 Stat. 68" -> "/us/stat/115/68"] "; " ["Pub. L. 107–147, title IV, § 406(a)" -> "/us/pl/107/147/tIV/s406/a"] ", (b), Mar. 9, 2002, " ["116 Stat. 43" -> "/us/stat/116/43"] "; " ["Pub. L. 108–121, title I, § 109(b)" -> "/us/pl/108/121/tI/s109/b"] ", Nov. 11, 2003, " ["117 Stat. 1341" -> "/us/stat/117/1341"] "; " ["Pub. L. 108–173, title XII, § 1201(b)" -> "/us/pl/108/173/tXII/s1201/b"] ", Dec. 8, 2003, " ["117 Stat. 2476" -> "/us/stat/117/2476"] "; " ["Pub. L. 108–311, title III, § 307(a)" -> "/us/pl/108/311/tIII/s307/a"] ", Oct. 4, 2004, " ["118 Stat. 1179" -> "/us/stat/118/1179"] "; " ["Pub. L. 108–357, title VII, § 703(a)" -> "/us/pl/108/357/tVII/s703/a"] ", (b), Oct. 22, 2004, " ["118 Stat. 1546" -> "/us/stat/118/1546"] ", 1547; " ["Pub. L. 109–135, title IV, § 412(q)" -> "/us/pl/109/135/tIV/s412/q"] ", Dec. 21, 2005, " ["119 Stat. 2638" -> "/us/stat/119/2638"] "; " ["Pub. L. 109–432, div. A, title I, § 108(a)" -> "/us/pl/109/432/dA/tI/s108/a"] ", title IV, § 406(a)(3), Dec. 20, 2006, " ["120 Stat. 2939" -> "/us/stat/120/2939"] ", 2959; " ["Pub. L. 110–343, div. C, title II, § 203(a)" -> "/us/pl/110/343/dC/tII/s203/a"] ", Oct. 3, 2008, " ["122 Stat. 3864" -> "/us/stat/122/3864"] "; " ["Pub. L. 111–312, title VII, § 721(a)" -> "/us/pl/111/312/tVII/s721/a"] ", Dec. 17, 2010, " ["124 Stat. 3316" -> "/us/stat/124/3316"] "; " ["Pub. L. 112–240, title II, § 201(a)" -> "/us/pl/112/240/tII/s201/a"] ", Jan. 2, 2013, " ["126 Stat. 2323" -> "/us/stat/126/2323"] "; " ["Pub. L. 113–295, div. A, title I, § 101(a)" -> "/us/pl/113/295/dA/tI/s101/a"] ", title II, § 221(a)(34)(C), Dec. 19, 2014, " ["128 Stat. 4012" -> "/us/stat/128/4012"] ", 4042; " ["Pub. L. 114–113, div. Q, title I, § 104(a)" -> "/us/pl/114/113/dQ/tI/s104/a"] "–(c), Dec. 18, 2015, " ["129 Stat. 3045" -> "/us/stat/129/3045"] "; " ["Pub. L. 115–97, title I" -> "/us/pl/115/97/tI"] ", §§ 11002(d)(1)(J), 11011(b)(1), 11051(b)(2)(A), Dec. 22, 2017, " ["131 Stat. 2060" -> "/us/stat/131/2060"] ", 2070, 2089; " ["Pub. L. 115–123, div. D, title II, § 41107(a)" -> "/us/pl/115/123/dD/tII/s41107/a"] ", Feb. 9, 2018, " ["132 Stat. 158" -> "/us/stat/132/158"] "; " ["Pub. L. 115–141, div. T, § 101(a)(2)(B)" -> "/us/pl/115/141/dT/s101/a/2/B"] ", div. U, title IV, § 401(a)(31), (32), Mar. 23, 2018, " ["132 Stat. 1155" -> "/us/stat/132/1155"] ", 1185, 1186; " ["Pub. L. 116–92, div. A, title XI, § 1122(d)(2)(B)" -> "/us/pl/116/92/dA/tXI/s1122/d/2/B"] ", Dec. 20, 2019, " ["133 Stat. 1609" -> "/us/stat/133/1609"] "; " ["Pub. L. 116–136, div. A, title II, § 2204(a)" -> "/us/pl/116/136/dA/tII/s2204/a"] ", (b), Mar. 27, 2020, " ["134 Stat. 345" -> "/us/stat/134/345"] "; " ["Pub. L. 116–260, div. EE, title I, § 104(b)(2)(A)" -> "/us/pl/116/260/dEE/tI/s104/b/2/A"] ", title II, § 212(c), Dec. 27, 2020, " ["134 Stat. 3041" -> "/us/stat/134/3041"] ", 3068.)"
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 17" -> "/us/stat/68A/17"] "; " ["Pub. L. 87–792, § 7(b)" -> "/us/pl/87/792/s7/b"] ", Oct. 10, 1962, " ["76 Stat. 828" -> "/us/stat/76/828"] "; " ["Pub. L. 88–272, title II, § 213(b)" -> "/us/pl/88/272/tII/s213/b"] ", Feb. 26, 1964, " ["78 Stat. 52" -> "/us/stat/78/52"] "; " ["Pub. L. 91–172, title V, § 531(b)" -> "/us/pl/91/172/tV/s531/b"] ", Dec. 30, 1969, " ["83 Stat. 655" -> "/us/stat/83/655"] "; " ["Pub. L. 93–406, title II" -> "/us/pl/93/406/tII"] ", §§ 2002(a)(2), 2005(c)(9), Sept. 2, 1974, " ["88 Stat. 959" -> "/us/stat/88/959"] ", 992; " ["Pub. L. 93–483, § 6(a)" -> "/us/pl/93/483/s6/a"] ", Oct. 26, 1974, " ["88 Stat. 1458" -> "/us/stat/88/1458"] "; " ["Pub. L. 94–455, title V, § 502(a)" -> "/us/pl/94/455/tV/s502/a"] ", title XV, § 1501(b)(1), title XIX, § 1901(a)(8), (9), Oct. 4, 1976, " ["90 Stat. 1559" -> "/us/stat/90/1559"] ", 1735, 1765; " ["Pub. L. 95–615, § 203(b)" -> "/us/pl/95/615/s203/b"] ", Nov. 8, 1978, " ["92 Stat. 3106" -> "/us/stat/92/3106"] "; " ["Pub. L. 96–451, title III, § 301(b)" -> "/us/pl/96/451/tIII/s301/b"] ", Oct. 14, 1980, " ["94 Stat. 1990" -> "/us/stat/94/1990"] "; " ["Pub. L. 96–608, § 3(a)" -> "/us/pl/96/608/s3/a"] ", Dec. 28, 1980, " ["94 Stat. 3551" -> "/us/stat/94/3551"] "; " ["Pub. L. 97–34, title I" -> "/us/pl/97/34/tI"] ", §§ 103(b), 112(b)(2), title III, § 311(h)(1), Aug. 13, 1981, " ["95 Stat. 187" -> "/us/stat/95/187"] ", 195, 282; " ["Pub. L. 97–354, § 5(a)(17)" -> "/us/pl/97/354/s5/a/17"] ", Oct. 19, 1982, " ["96 Stat. 1693" -> "/us/stat/96/1693"] "; " ["Pub. L. 98–369, div. A, title IV, § 491(d)(2)" -> "/us/pl/98/369/dA/tIV/s491/d/2"] ", July 18, 1984, " ["98 Stat. 849" -> "/us/stat/98/849"] "; " ["Pub. L. 99–514, title I" -> "/us/pl/99/514/tI"] ", §§ 131(b)(1), 132(b), (c), title III, § 301(b)(1), title XVIII, § 1875(c)(3), Oct. 22, 1986, " ["100 Stat. 2113" -> "/us/stat/100/2113"] ", 2115, 2116, 2217, 2894; " ["Pub. L. 100–485, title VII, § 702(a)" -> "/us/pl/100/485/tVII/s702/a"] ", Oct. 13, 1988, " ["102 Stat. 2426" -> "/us/stat/102/2426"] "; " ["Pub. L. 100–647, title I, § 1001(b)(3)(A)" -> "/us/pl/100/647/tI/s1001/b/3/A"] ", title VI, § 6007(b), Nov. 10, 1988, " ["102 Stat. 3349" -> "/us/stat/102/3349"] ", 3687; " ["Pub. L. 101–508, title XI, § 11802(e)(1)" -> "/us/pl/101/508/tXI/s11802/e/1"] ", Nov. 5, 1990, " ["104 Stat. 1388–530" -> "/us/stat/104/1388-530"] "; " ["Pub. L. 102–318, title V, § 521(b)(2)" -> "/us/pl/102/318/tV/s521/b/2"] ", July 3, 1992, " ["106 Stat. 310" -> "/us/stat/106/310"] "; " ["Pub. L. 102–486, title XIX, § 1913(a)(2)" -> "/us/pl/102/486/tXIX/s1913/a/2"] ", Oct. 24, 1992, " ["106 Stat. 3019" -> "/us/stat/106/3019"] "; " ["Pub. L. 103–66, title XIII, § 13213(c)(1)" -> "/us/pl/103/66/tXIII/s13213/c/1"] ", Aug. 10, 1993, " ["107 Stat. 474" -> "/us/stat/107/474"] "; " ["Pub. L. 104–188, title I, § 1401(b)(4)" -> "/us/pl/104/188/tI/s1401/b/4"] ", Aug. 20, 1996, " ["110 Stat. 1788" -> "/us/stat/110/1788"] "; " ["Pub. L. 104–191, title III, § 301(b)" -> "/us/pl/104/191/tIII/s301/b"] ", Aug. 21, 1996, " ["110 Stat. 2048" -> "/us/stat/110/2048"] "; " ["Pub. L. 105–34, title II, § 202(b)" -> "/us/pl/105/34/tII/s202/b"] ", title IX, § 975(a), Aug. 5, 1997, " ["111 Stat. 808" -> "/us/stat/111/808"] ", 898; " ["Pub. L. 106–554, § 1(a)(7) [title II, § 202(b)(1)]" -> "/us/pl/106/554/s1/a/7/tII/s202/b/1"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–629; " ["Pub. L. 107–16, title IV, § 431(b)" -> "/us/pl/107/16/tIV/s431/b"] ", June 7, 2001, " ["115 Stat. 68" -> "/us/stat/115/68"] "; " ["Pub. L. 107–147, title IV, § 406(a)" -> "/us/pl/107/147/tIV/s406/a"] ", (b), Mar. 9, 2002, " ["116 Stat. 43" -> "/us/stat/116/43"] "; " ["Pub. L. 108–121, title I, § 109(b)" -> "/us/pl/108/121/tI/s109/b"] ", Nov. 11, 2003, " ["117 Stat. 1341" -> "/us/stat/117/1341"] "; " ["Pub. L. 108–173, title XII, § 1201(b)" -> "/us/pl/108/173/tXII/s1201/b"] ", Dec. 8, 2003, " ["117 Stat. 2476" -> "/us/stat/117/2476"] "; " ["Pub. L. 108–311, title III, § 307(a)" -> "/us/pl/108/311/tIII/s307/a"] ", Oct. 4, 2004, " ["118 Stat. 1179" -> "/us/stat/118/1179"] "; " ["Pub. L. 108–357, title VII, § 703(a)" -> "/us/pl/108/357/tVII/s703/a"] ", (b), Oct. 22, 2004, " ["118 Stat. 1546" -> "/us/stat/118/1546"] ", 1547; " ["Pub. L. 109–135, title IV, § 412(q)" -> "/us/pl/109/135/tIV/s412/q"] ", Dec. 21, 2005, " ["119 Stat. 2638" -> "/us/stat/119/2638"] "; " ["Pub. L. 109–432, div. A, title I, § 108(a)" -> "/us/pl/109/432/dA/tI/s108/a"] ", title IV, § 406(a)(3), Dec. 20, 2006, " ["120 Stat. 2939" -> "/us/stat/120/2939"] ", 2959; " ["Pub. L. 110–343, div. C, title II, § 203(a)" -> "/us/pl/110/343/dC/tII/s203/a"] ", Oct. 3, 2008, " ["122 Stat. 3864" -> "/us/stat/122/3864"] "; " ["Pub. L. 111–312, title VII, § 721(a)" -> "/us/pl/111/312/tVII/s721/a"] ", Dec. 17, 2010, " ["124 Stat. 3316" -> "/us/stat/124/3316"] "; " ["Pub. L. 112–240, title II, § 201(a)" -> "/us/pl/112/240/tII/s201/a"] ", Jan. 2, 2013, " ["126 Stat. 2323" -> "/us/stat/126/2323"] "; " ["Pub. L. 113–295, div. A, title I, § 101(a)" -> "/us/pl/113/295/dA/tI/s101/a"] ", title II, § 221(a)(34)(C), Dec. 19, 2014, " ["128 Stat. 4012" -> "/us/stat/128/4012"] ", 4042; " ["Pub. L. 114–113, div. Q, title I, § 104(a)" -> "/us/pl/114/113/dQ/tI/s104/a"] "–(c), Dec. 18, 2015, " ["129 Stat. 3045" -> "/us/stat/129/3045"] "; " ["Pub. L. 115–97, title I" -> "/us/pl/115/97/tI"] ", §§ 11002(d)(1)(J), 11011(b)(1), 11051(b)(2)(A), Dec. 22, 2017, " ["131 Stat. 2060" -> "/us/stat/131/2060"] ", 2070, 2089; " ["Pub. L. 115–123, div. D, title II, § 41107(a)" -> "/us/pl/115/123/dD/tII/s41107/a"] ", Feb. 9, 2018, " ["132 Stat. 158" -> "/us/stat/132/158"] "; " ["Pub. L. 115–141, div. T, § 101(a)(2)(B)" -> "/us/pl/115/141/dT/s101/a/2/B"] ", div. U, title IV, § 401(a)(31), (32), Mar. 23, 2018, " ["132 Stat. 1155" -> "/us/stat/132/1155"] ", 1185, 1186; " ["Pub. L. 116–92, div. A, title XI, § 1122(d)(2)(B)" -> "/us/pl/116/92/dA/tXI/s1122/d/2/B"] ", Dec. 20, 2019, " ["133 Stat. 1609" -> "/us/stat/133/1609"] "; " ["Pub. L. 116–136, div. A, title II, § 2204(a)" -> "/us/pl/116/136/dA/tII/s2204/a"] ", (b), Mar. 27, 2020, " ["134 Stat. 345" -> "/us/stat/134/345"] "; " ["Pub. L. 116–260, div. EE, title I, § 104(b)(2)(A)" -> "/us/pl/116/260/dEE/tI/s104/b/2/A"] ", title II, § 212(c), Dec. 27, 2020, " ["134 Stat. 3041" -> "/us/stat/134/3041"] ", 3068; " ["Pub. L. 119–111, div. B, § 1(a)" -> "/us/pl/119/111/dB/s1/a"] ", (b), Sept. 18, 2026, " ["140 Stat. 1049" -> "/us/stat/140/1049"] ".)"
   note "/us/usc/t26/s62/note/ungrouped/nolaw/inflation-adjusted-items-for-certain-years" enacted {
     group ungrouped
     topic "prospectiveAmendment"
@@ -471,10 +491,13 @@ module "/us/usc/t26/s62" {
     p "The Worker Adjustment and Retraining Notification Act, referred to in subsec. (e)(10), is " ["Pub. L. 100–379" -> "/us/pl/100/379"] ", Aug. 4, 1988, " ["102 Stat. 890" -> "/us/stat/102/890"] ", which is classified generally to chapter 23 (§ 2101 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under " ["section 2101 of Title 29" -> "/us/usc/t29/s2101"] " and Tables."
     hash "dd02db23bdf8e505673a41517936499957cc610b0557ef140298765f7b96f170"
   }
-  note "/us/usc/t26/s62/note/editorialNotes/pl.116.260/amendments" editorial {
+  note "/us/usc/t26/s62/note/editorialNotes/pl.119.111/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(2)(D). " ["Pub. L. 119–111, § 1(b)" -> "/us/pl/119/111/s1/b"] ", substituted “Certain expenses of early childhood, elementary, and secondary school teachers” for “Certain expenses of elementary and secondary school teachers” in heading."
+    p "Subsec. (d)(1)(A). " ["Pub. L. 119–111, § 1(a)(1)" -> "/us/pl/119/111/s1/a/1"] ", substituted “an early childhood or kindergarten through grade 12 teacher” for “a kindergarten through grade 12 teacher”."
+    p "Subsec. (d)(1)(B). " ["Pub. L. 119–111, § 1(a)(2)" -> "/us/pl/119/111/s1/a/2"] ", amended subpar. (B) generally. Prior to amendment, text read as follows: “The term ‘school’ means any school which provides elementary education or secondary education (kindergarten through grade 12), as determined under State law.”"
     p "2020—Subsec. (a)(18). " ["Pub. L. 116–260, § 104(b)(2)(A)" -> "/us/pl/116/260/s104/b/2/A"] ", struck out par. (18). Text read as follows: “The deduction allowed by section 222.”"
     p "Subsec. (a)(22). " ["Pub. L. 116–260, § 212(c)(1)" -> "/us/pl/116/260/s212/c/1"] ", struck out par. (22). Text read as follows: “In the case of taxable years beginning in 2020, the amount (not to exceed $300) of qualified charitable contributions made by an eligible individual during the taxable year.”"
     p ["Pub. L. 116–136, § 2204(a)" -> "/us/pl/116/136/s2204/a"] ", added par. (22)."
@@ -548,7 +571,17 @@ module "/us/usc/t26/s62" {
     p "1969—Par. (9). " ["Pub. L. 91–172" -> "/us/pl/91/172"] " added par. (9)."
     p "1964—Par. (8). " ["Pub. L. 88–272" -> "/us/pl/88/272"] " added par. (8)."
     p "1962—Par. (7). " ["Pub. L. 87–792" -> "/us/pl/87/792"] " added par. (7)."
-    hash "21b5f2e5a8edccec243bdefc7490530658e290ef99e3d96951cc86ff3116af64"
+    hash "0c07cc09619d4210233d8c133d8b41d8f9e2bc1eab18da82e2ed2254dcab76bd"
+  }
+  note "/us/usc/t26/s62/note/statutoryNotes/pl.119.111/effective-date-of-2026-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2026 Amendment"
+    p ["Pub. L. 119–111, div. B, § 1(c)" -> "/us/pl/119/111/dB/s1/c"] ", Sept. 18, 2026, " ["140 Stat. 1049" -> "/us/stat/140/1049"] ", provided that:"
+    quoted "/us/pl/119/111/dB/s1/c" {
+      p "“The amendments made by this section [amending this section] shall apply to expenses paid or incurred in taxable years beginning after December 31, 2025.”"
+    }
+    hash "95816d6e66b05c1dd94029b12285c96e2f7a411a3c0c0ee67fd613100e0e1c40"
   }
   note "/us/usc/t26/s62/note/statutoryNotes/pl.116.260/effective-date-of-2020-amendment" enacted {
     group statutoryNotes
@@ -981,8 +1014,8 @@ module "/us/usc/t26/s62" {
     basis unresolved
   }
   layers {
-    operative "96aa9c579d09b1818c1c5aaee8a8ea055f11ef7fa214c5e421ee669e4a8a0d3f"
-    enacted "dc7aab1de6159774c1b38c338bc37e88e5a7b7ae14481d8d3ea8128f21f78469"
-    editorial "2bafac7d5bcfb1d4056985f25b57c869099d0567baf659a38735a5adca4ef5d0"
+    operative "2e057f6534976342597008621effd42788280179b19300000a7898f4b59fc34e"
+    enacted "8f7d151ecf500a420471685d4db27ce7ca9d532803d362823bd3fa438513e1a4"
+    editorial "a74a87dc17d848d32ffcf730f907db46b2308b7ee5d3f1c2e621706c1e3dfe60"
   }
 }
