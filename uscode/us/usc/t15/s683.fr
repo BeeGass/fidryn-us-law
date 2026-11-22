@@ -30,51 +30,78 @@ module "/us/usc/t15/s683" {
           chapeau "The maximum amount of outstanding leverage made available to any one company licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] " may not exceed the lesser of—"
           provision "/us/usc/t15/s683/b/2/A/i" clause {
             num "i" "(i)"
-            content "300 percent of such company’s private capital; or"
-            hash "f4a521175800d468bf223761535e4c2346a6a988f99f937e2cec16273f757c3b"
+            content "200 percent of such company’s private capital; or"
+            hash "4ac0278ed8ea06ced6849647f406857adc6d8923a6d84dc0d00797abaf50ba38"
           }
           provision "/us/usc/t15/s683/b/2/A/ii" clause {
             num "ii" "(ii)"
-            content "$175,000,000."
-            hash "dfc914f047a0684b11526d55a19bbed7e5318d0ef32b955687a8e3c7e8ec0eec"
+            provision "/us/usc/t15/s683/b/2/A/ii/I" subclause {
+              num "I" "(I)"
+              content "with respect to such a company that makes quarterly or semiannual interest payments $250,000,000; or"
+              hash "b0a48d5dfad23f9cb07eaedeee589f914126858e582aac5ac0862dc7ed9f900e"
+            }
+            provision "/us/usc/t15/s683/b/2/A/ii/II" subclause {
+              num "II" "(II)"
+              content "$175,000,000 with respect to any other company licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] "."
+              hash "92a1455362a946831e29c3707e8ff9da28120d1d7d7bf03b8f9d692e2ffdc446"
+            }
+            hash "239dbd82fc546b442f11ac070bf7c3f4ce7ddff9c9959c4b44ff493adfb266d3"
           }
-          hash "c3cb6220abd1e7070a1b6a1cc6d0d079d9ec0bc057a1004c84ce3f178c679cb7"
+          hash "462624aad1004377a44080a64c51bd31e28ecbafbd2504daac1e0d7290ae6bfe"
         }
         provision "/us/usc/t15/s683/b/2/B" subparagraph {
           num "B" "(B)"
           heading "Multiple licenses under common control.—"
-          content "The maximum amount of outstanding leverage made available to two or more companies licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] " that are commonly controlled (as determined by the Administrator) and not under capital impairment may not exceed $350,000,000."
-          hash "1363bf5a018b5f9f6cbf9c8dd87056f1c2f00d9e2824e3130976732b6c993c13"
+          chapeau "The maximum amount of outstanding leverage made available to two or more companies licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] " that are commonly controlled (as determined by the Administrator) and not under capital impairment may not exceed—"
+          provision "/us/usc/t15/s683/b/2/B/i" clause {
+            num "i" "(i)"
+            content "with respect to such companies that are commonly controlled and that make quarterly or semiannual interest payments, $475,000,000; or"
+            hash "9696d6c69e1d692c471130820ad9834a0414bfc05048379765992a89a38b6fd1"
+          }
+          provision "/us/usc/t15/s683/b/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "$350,000,000 with respect to any other companies licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] " that are commonly controlled."
+            hash "5801173fd9c4b295325d381b9aacc8473573505b871597a419c4183a6a2f3ae1"
+          }
+          hash "cf2edc6ca475ddc987f834a2f8927ccb0aa6c55f7a04d2f1542360f80adcd2ef"
         }
         provision "/us/usc/t15/s683/b/2/C" subparagraph {
           num "C" "(C)"
-          heading "Investments in low-income geographic areas.—"
+          heading "Investments in low-income or rural geographic areas, critical technology areas, or small manufacturers.—"
           provision "/us/usc/t15/s683/b/2/C/i" clause {
             num "i" "(i)"
-            content "In calculating the outstanding leverage of a company for the purposes of subparagraph (A), the Administrator shall not include the amount of the cost basis of any equity investment made by the company in a smaller enterprise located in a low-income geographic area (as defined in " ["section 689 of this title" -> "/us/usc/t15/s689"] "), to the extent that the total of such amounts does not exceed 50 percent of the company’s private capital."
-            hash "56f3457ccfdf455fe1040683cf79bb5d2285dbc7457225aeb3459bdfd39c0185"
+            heading "In general.—"
+            chapeau "Except as provided in clause (iii), in calculating the outstanding leverage of a company or companies for the purposes of subparagraphs (A) and (B), the Administrator shall not include the amount of the cost basis of any investment made by the company or companies in—"
+            provision "/us/usc/t15/s683/b/2/C/i/I" subclause {
+              num "I" "(I)"
+              content "a small business concern located in a low-income geographic area (as defined in " ["section 689 of this title" -> "/us/usc/t15/s689"] ") or in a rural area (as defined in " ["section 1991(a)(13) of title 7" -> "/us/usc/t7/s1991/a/13"] ");"
+              hash "43fdd824d9beb92e87edaf37055c407bf18f9502dc05b9ff8eeb50b12c9d1108"
+            }
+            provision "/us/usc/t15/s683/b/2/C/i/II" subclause {
+              num "II" "(II)"
+              content "a small business concern operating primarily in a covered technology category (as defined in " ["section 149(e) of title 10" -> "/us/usc/t10/s149/e"] "); or"
+              hash "d4bb6459adaf8ed2380ed977cab05b5a7675b02f760fbc6d61078437d98a8956"
+            }
+            provision "/us/usc/t15/s683/b/2/C/i/III" subclause {
+              num "III" "(III)"
+              content "a small manufacturer (as defined in " ["section 695(e)(6) of this title" -> "/us/usc/t15/s695/e/6"] ")."
+              hash "843b91c90ff93245abc3f462c0e97e75ae9e7fb490ae39e5054b7124b50df28e"
+            }
+            hash "a682599533c06a437b10f6500819beba25681e4bed6ff943af2ed78d48cd304c"
           }
           provision "/us/usc/t15/s683/b/2/C/ii" clause {
             num "ii" "(ii)"
-            chapeau "The maximum amount of outstanding leverage made available to—"
-            provision "/us/usc/t15/s683/b/2/C/ii/I" subclause {
-              num "I" "(I)"
-              content "any 1 company described in clause (iii) may not exceed the lesser of 300 percent of private capital of the company, or $175,000,000; and"
-              hash "3b271336f461a77c12a5822228bc7303e2c8493de5a046940c8935e05b4cf90a"
-            }
-            provision "/us/usc/t15/s683/b/2/C/ii/II" subclause {
-              num "II" "(II)"
-              content "2 or more companies described in clause (iii) that are under common control (as determined by the Administrator) may not exceed $250,000,000."
-              hash "f2135a6340f98674b0e305d5a7ff2e7e37aabbd28a78f88477d5d0c74ab9c9f6"
-            }
-            hash "0c388d02bbaaadaa297447ba371d29800053a40fa1ebbede1992882fa719a1ae"
+            heading "Limitation.—"
+            content "While maintaining the limitation of subparagraph (A)(i) and consistent with a leverage determination ratio issued pursuant to " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] ", the aggregate amount excluded for a company or companies under clause (i) from the calculation of the outstanding leverage such company or companies for the purposes of subparagraphs (A) and (B) may not exceed the lesser of 50 percent of the private capital of such company or companies or $125,000,000."
+            hash "1492b8dfe47f607d044a69746a9b1a83832f3693ce7da3cb87de436cf8823ff7"
           }
           provision "/us/usc/t15/s683/b/2/C/iii" clause {
             num "iii" "(iii)"
-            content "A company described in this clause is a company licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] " in the first fiscal year after February 17, 2009, or any fiscal year thereafter that certifies in writing that not less than 50 percent of the dollar amount of investments of that company shall be made in companies that are located in a low-income geographic area (as that term is defined in " ["section 689 of this title" -> "/us/usc/t15/s689"] ")."
-            hash "6990bb136d5a56d96010ad645355746323d84f4168ae35b17204494bb53facdc"
+            heading "Prospective applicability.—"
+            content "An investment by a licensee is eligible for exclusion from the calculation of outstanding leverage under clause (i) only if such investment is made by such licensee after May 19, 2026."
+            hash "482b58a4bf950214d83db34e796d503940886d7c12c69b362540ab118e309bd3"
           }
-          hash "044382d97a25dbdf01c3975f1a4fecc294ac10649676fb678160f016b0f06e89"
+          hash "c062615b87fd9dc722dcf3352692dbece41864b3fe0d918c148033ff771f715e"
         }
         provision "/us/usc/t15/s683/b/2/D" subparagraph {
           num "D" "(D)"
@@ -110,7 +137,7 @@ module "/us/usc/t15/s683" {
           }
           hash "06e2f603263d746ef7fbad5ff142f4da4767ae6845a0f7852439aa6320cb2711"
         }
-        hash "62c1849769b0112425f0ea789869bdbfc00a9372b8039dc9923e265607d092be"
+        hash "f657126fb4eb8826040705c710f4aa86a43069bb344530f3d0e391b9d4ff1340"
       }
       provision "/us/usc/t15/s683/b/3" paragraph {
         num "3" "(3)"
@@ -118,7 +145,7 @@ module "/us/usc/t15/s683" {
         hash "0185a8dceb6e96a873a52078b1344464c53b90395b8a85b2b33fe647c99df6a6"
       }
       continuation "For purposes of this subsection, the term “venture capital” includes such common stock, preferred stock, or other financing with subordination or nonamortization characteristics as the Administration determines to be substantially similar to equity financing."
-      hash "b1ed364746a573b706e0a5495264a3e3135786526af137f529ccf02c61379457"
+      hash "a93ce6c401e998d9f3a4bb28b0775e5d7350e7c5d279c39fc2a02382aabb5355"
     }
     provision "/us/usc/t15/s683/c" subsection {
       num "c" "(c)"
@@ -373,9 +400,9 @@ module "/us/usc/t15/s683" {
       content "In addition to any other authority under this chapter, a small business investment company licensed in the first fiscal year after December 19, 2007, or any fiscal year thereafter may issue Energy Saving debentures."
       hash "878365faf122f2daf48cee4af18b0563875d28edd67a521492f64923cb731559"
     }
-    hash "e5c6ddbad0a311b79aa51a6ed4049e73180de2a5e1acdc450e5c0fec94b4fd22"
+    hash "1555f9ef039ddf32f9a7bec0a4fc345c318f59ac47960d0439832707232be677"
   }
-  credit "(" ["Pub. L. 85–699, title III, § 303" -> "/us/pl/85/699/tIII/s303"] ", Aug. 21, 1958, " ["72 Stat. 692" -> "/us/stat/72/692"] "; " ["Pub. L. 87–341, § 4" -> "/us/pl/87/341/s4"] ", Oct. 3, 1961, " ["75 Stat. 752" -> "/us/stat/75/752"] "; " ["Pub. L. 88–273, § 3" -> "/us/pl/88/273/s3"] ", Feb. 28, 1964, " ["78 Stat. 146" -> "/us/stat/78/146"] "; " ["Pub. L. 90–104, title II, § 205" -> "/us/pl/90/104/tII/s205"] ", Oct. 11, 1967, " ["81 Stat. 270" -> "/us/stat/81/270"] "; " ["Pub. L. 92–213, § 10" -> "/us/pl/92/213/s10"] ", Dec. 22, 1971, " ["85 Stat. 776" -> "/us/stat/85/776"] "; " ["Pub. L. 92–595, § 2(c)" -> "/us/pl/92/595/s2/c"] ", (d), Oct. 27, 1972, " ["86 Stat. 1314" -> "/us/stat/86/1314"] "; " ["Pub. L. 94–305, title I, § 104" -> "/us/pl/94/305/tI/s104"] ", June 4, 1976, " ["90 Stat. 665" -> "/us/stat/90/665"] "; " ["Pub. L. 95–507, title I, § 101" -> "/us/pl/95/507/tI/s101"] ", Oct. 24, 1978, " ["92 Stat. 1757" -> "/us/stat/92/1757"] "; " ["Pub. L. 101–162, title V" -> "/us/pl/101/162/tV"] ", (4), Nov. 21, 1989, " ["103 Stat. 1025" -> "/us/stat/103/1025"] "; " ["Pub. L. 101–574, title II, § 215(a)(1)" -> "/us/pl/101/574/tII/s215/a/1"] ", (b), Nov. 15, 1990, " ["104 Stat. 2822" -> "/us/stat/104/2822"] "; " ["Pub. L. 102–366, title IV" -> "/us/pl/102/366/tIV"] ", §§ 402, 403, 412, 413, Sept. 4, 1992, " ["106 Stat. 1008" -> "/us/stat/106/1008"] ", 1009, 1018; " ["Pub. L. 103–403, title II, § 215" -> "/us/pl/103/403/tII/s215"] ", Oct. 22, 1994, " ["108 Stat. 4184" -> "/us/stat/108/4184"] "; " ["Pub. L. 104–208, div. D, title II, § 208(d)(1)" -> "/us/pl/104/208/dD/tII/s208/d/1"] "–(4)(A), (5), (6), (h)(1)(A), Sept. 30, 1996, " ["110 Stat. 3009–743" -> "/us/stat/110/3009-743"] ", 3009–744, 3009–746; " ["Pub. L. 105–135, title II, § 215(b)" -> "/us/pl/105/135/tII/s215/b"] "–(d), Dec. 2, 1997, " ["111 Stat. 2602" -> "/us/stat/111/2602"] ", 2603; " ["Pub. L. 106–9, § 2(d)(1)" -> "/us/pl/106/9/s2/d/1"] ", Apr. 5, 1999, " ["113 Stat. 18" -> "/us/stat/113/18"] "; " ["Pub. L. 106–554, § 1(a)(8) [§ 1(d)]" -> "/us/pl/106/554/s1/a/8/s1/d"] ", § 1(a)(9) [title IV, §§ 404, 405], Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–664, 2763A–690, 2763A–691; " ["Pub. L. 107–100, § 2(a)" -> "/us/pl/107/100/s2/a"] ", Dec. 21, 2001, " ["115 Stat. 966" -> "/us/stat/115/966"] "; " ["Pub. L. 108–84, § 117" -> "/us/pl/108/84/s117"] ", Sept. 30, 2003, " ["117 Stat. 1044" -> "/us/stat/117/1044"] "; " ["Pub. L. 108–172, § 1(b)" -> "/us/pl/108/172/s1/b"] ", Dec. 6, 2003, " ["117 Stat. 2065" -> "/us/stat/117/2065"] "; " ["Pub. L. 108–447, div. K, title II, § 201" -> "/us/pl/108/447/dK/tII/s201"] ", Dec. 8, 2004, " ["118 Stat. 3465" -> "/us/stat/118/3465"] "; " ["Pub. L. 110–140, title XII" -> "/us/pl/110/140/tXII"] ", §§ 1205(a), 1206, Dec. 19, 2007, " ["121 Stat. 1773" -> "/us/stat/121/1773"] "; " ["Pub. L. 111–5, div. A, title V, § 505(a)" -> "/us/pl/111/5/dA/tV/s505/a"] ", (c), Feb. 17, 2009, " ["123 Stat. 156" -> "/us/stat/123/156"] ", 157; " ["Pub. L. 114–113, div. E, title V, § 521(b)" -> "/us/pl/114/113/dE/tV/s521/b"] ", Dec. 18, 2015, " ["129 Stat. 2464" -> "/us/stat/129/2464"] "; " ["Pub. L. 115–187, § 2" -> "/us/pl/115/187/s2"] ", June 21, 2018, " ["132 Stat. 1489" -> "/us/stat/132/1489"] ".)"
+  credit "(" ["Pub. L. 85–699, title III, § 303" -> "/us/pl/85/699/tIII/s303"] ", Aug. 21, 1958, " ["72 Stat. 692" -> "/us/stat/72/692"] "; " ["Pub. L. 87–341, § 4" -> "/us/pl/87/341/s4"] ", Oct. 3, 1961, " ["75 Stat. 752" -> "/us/stat/75/752"] "; " ["Pub. L. 88–273, § 3" -> "/us/pl/88/273/s3"] ", Feb. 28, 1964, " ["78 Stat. 146" -> "/us/stat/78/146"] "; " ["Pub. L. 90–104, title II, § 205" -> "/us/pl/90/104/tII/s205"] ", Oct. 11, 1967, " ["81 Stat. 270" -> "/us/stat/81/270"] "; " ["Pub. L. 92–213, § 10" -> "/us/pl/92/213/s10"] ", Dec. 22, 1971, " ["85 Stat. 776" -> "/us/stat/85/776"] "; " ["Pub. L. 92–595, § 2(c)" -> "/us/pl/92/595/s2/c"] ", (d), Oct. 27, 1972, " ["86 Stat. 1314" -> "/us/stat/86/1314"] "; " ["Pub. L. 94–305, title I, § 104" -> "/us/pl/94/305/tI/s104"] ", June 4, 1976, " ["90 Stat. 665" -> "/us/stat/90/665"] "; " ["Pub. L. 95–507, title I, § 101" -> "/us/pl/95/507/tI/s101"] ", Oct. 24, 1978, " ["92 Stat. 1757" -> "/us/stat/92/1757"] "; " ["Pub. L. 101–162, title V" -> "/us/pl/101/162/tV"] ", (4), Nov. 21, 1989, " ["103 Stat. 1025" -> "/us/stat/103/1025"] "; " ["Pub. L. 101–574, title II, § 215(a)(1)" -> "/us/pl/101/574/tII/s215/a/1"] ", (b), Nov. 15, 1990, " ["104 Stat. 2822" -> "/us/stat/104/2822"] "; " ["Pub. L. 102–366, title IV" -> "/us/pl/102/366/tIV"] ", §§ 402, 403, 412, 413, Sept. 4, 1992, " ["106 Stat. 1008" -> "/us/stat/106/1008"] ", 1009, 1018; " ["Pub. L. 103–403, title II, § 215" -> "/us/pl/103/403/tII/s215"] ", Oct. 22, 1994, " ["108 Stat. 4184" -> "/us/stat/108/4184"] "; " ["Pub. L. 104–208, div. D, title II, § 208(d)(1)" -> "/us/pl/104/208/dD/tII/s208/d/1"] "–(4)(A), (5), (6), (h)(1)(A), Sept. 30, 1996, " ["110 Stat. 3009–743" -> "/us/stat/110/3009-743"] ", 3009–744, 3009–746; " ["Pub. L. 105–135, title II, § 215(b)" -> "/us/pl/105/135/tII/s215/b"] "–(d), Dec. 2, 1997, " ["111 Stat. 2602" -> "/us/stat/111/2602"] ", 2603; " ["Pub. L. 106–9, § 2(d)(1)" -> "/us/pl/106/9/s2/d/1"] ", Apr. 5, 1999, " ["113 Stat. 18" -> "/us/stat/113/18"] "; " ["Pub. L. 106–554, § 1(a)(8) [§ 1(d)]" -> "/us/pl/106/554/s1/a/8/s1/d"] ", § 1(a)(9) [title IV, §§ 404, 405], Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–664, 2763A–690, 2763A–691; " ["Pub. L. 107–100, § 2(a)" -> "/us/pl/107/100/s2/a"] ", Dec. 21, 2001, " ["115 Stat. 966" -> "/us/stat/115/966"] "; " ["Pub. L. 108–84, § 117" -> "/us/pl/108/84/s117"] ", Sept. 30, 2003, " ["117 Stat. 1044" -> "/us/stat/117/1044"] "; " ["Pub. L. 108–172, § 1(b)" -> "/us/pl/108/172/s1/b"] ", Dec. 6, 2003, " ["117 Stat. 2065" -> "/us/stat/117/2065"] "; " ["Pub. L. 108–447, div. K, title II, § 201" -> "/us/pl/108/447/dK/tII/s201"] ", Dec. 8, 2004, " ["118 Stat. 3465" -> "/us/stat/118/3465"] "; " ["Pub. L. 110–140, title XII" -> "/us/pl/110/140/tXII"] ", §§ 1205(a), 1206, Dec. 19, 2007, " ["121 Stat. 1773" -> "/us/stat/121/1773"] "; " ["Pub. L. 111–5, div. A, title V, § 505(a)" -> "/us/pl/111/5/dA/tV/s505/a"] ", (c), Feb. 17, 2009, " ["123 Stat. 156" -> "/us/stat/123/156"] ", 157; " ["Pub. L. 114–113, div. E, title V, § 521(b)" -> "/us/pl/114/113/dE/tV/s521/b"] ", Dec. 18, 2015, " ["129 Stat. 2464" -> "/us/stat/129/2464"] "; " ["Pub. L. 115–187, § 2" -> "/us/pl/115/187/s2"] ", June 21, 2018, " ["132 Stat. 1489" -> "/us/stat/132/1489"] "; " ["Pub. L. 119–92, § 2(b)" -> "/us/pl/119/92/s2/b"] ", May 19, 2026, " ["140 Stat. 825" -> "/us/stat/140/825"] ".)"
   note "/us/usc/t15/s683/note/editorialNotes/nolaw/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -383,10 +410,19 @@ module "/us/usc/t15/s683" {
     p "For definition of “this chapter”, referred to in subsecs. (b), (e), (g)(2), (4), (j), and (k), see References in Text note set out under " ["section 661 of this title" -> "/us/usc/t15/s661"] "."
     hash "f8282b697b6a30bb752d096c6c01bbc3164f9ccff6012fe3d2358f7b2217a7ed"
   }
-  note "/us/usc/t15/s683/note/editorialNotes/pl.115.187/amendments" editorial {
+  note "/us/usc/t15/s683/note/editorialNotes/pl.119.92/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (b)(2)(A)(i). " ["Pub. L. 119–92, § 2(b)(1)(A)" -> "/us/pl/119/92/s2/b/1/A"] ", substituted “200” for “300”."
+    p "Subsec. (b)(2)(A)(ii). " ["Pub. L. 119–92, § 2(b)(1)(B)" -> "/us/pl/119/92/s2/b/1/B"] ", amended cl. (ii) generally. Prior to amendment, cl. (ii) read as follows: “$175,000,000.”"
+    p "Subsec. (b)(2)(B). " ["Pub. L. 119–92, § 2(b)(2)" -> "/us/pl/119/92/s2/b/2"] ", substituted “may not exceed—” and cls. (i) and (ii) for “may not exceed $350,000,000.”"
+    p "Subsec. (b)(2)(C). " ["Pub. L. 119–92, § 2(b)(3)(A)" -> "/us/pl/119/92/s2/b/3/A"] ", in heading, inserted “or rural” after “low-income” and “, critical technology areas, or small manufacturers” after “geographic areas”."
+    p "Subsec. (b)(2)(C)(i). " ["Pub. L. 119–92, § 2(b)(3)(B)" -> "/us/pl/119/92/s2/b/3/B"] ", inserted heading, inserted “or companies” after “of a company”, struck out “equity” before “investment made”, and substituted “Except as provided in clause (iii), in calculating” for “In calculating”, “subparagraphs (A) and (B)” for “subparagraph (A)”, and “the company or companies in—” and subcls. (I) to (III) for “the company in a smaller enterprise located in a low-income geographic area (as defined in " ["section 689 of this title" -> "/us/usc/t15/s689"] "), to the extent that the total of such amounts does not exceed 50 percent of the company’s private capital.”"
+    p "Subsec. (b)(2)(C)(ii). " ["Pub. L. 119–92, § 2(b)(3)(C)" -> "/us/pl/119/92/s2/b/3/C"] ", amended cl. (ii) generally. Prior to amendment, cl. (ii) read as follows: “The maximum amount of outstanding leverage made available to—"
+    p "“(I) any 1 company described in clause (iii) may not exceed the lesser of 300 percent of private capital of the company, or $175,000,000; and"
+    p "“(II) 2 or more companies described in clause (iii) that are under common control (as determined by the Administrator) may not exceed $250,000,000.”"
+    p "Subsec. (b)(2)(C)(iii). " ["Pub. L. 119–92, § 2(b)(3)(D)" -> "/us/pl/119/92/s2/b/3/D"] ", amended cl. (iii) generally. Prior to amendment, cl. (iii) read as follows: “A company described in this clause is a company licensed under " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] " in the first fiscal year after February 17, 2009, or any fiscal year thereafter that certifies in writing that not less than 50 percent of the dollar amount of investments of that company shall be made in companies that are located in a low-income geographic area (as that term is defined in " ["section 689 of this title" -> "/us/usc/t15/s689"] ").”"
     p "2018—Subsec. (b)(2)(A)(ii). " ["Pub. L. 115–187" -> "/us/pl/115/187"] " substituted “$175,000,000” for “$150,000,000”."
     p "2015—Subsec. (b)(2)(B). " ["Pub. L. 114–113" -> "/us/pl/114/113"] " substituted “$350,000,000” for “$225,000,000”."
     p "2009—Subsec. (b)(2)(A), (B). " ["Pub. L. 111–5, § 505(a)(1)" -> "/us/pl/111/5/s505/a/1"] ", added subpars. (A) and (B) and struck out former subpars. (A) and (B) which set forth the maximum amount of outstanding leverage for a company with private capital of not more than $15,000,000, for a company with from $15,000,000 to $30,000,000 in private capital, and for a company with private capital of more than $30,000,000, and set forth provisions relating to initial and annual adjustments of amounts."
@@ -452,7 +488,7 @@ module "/us/usc/t15/s683" {
     p "1967—Subsec. (b). " ["Pub. L. 90–104" -> "/us/pl/90/104"] " substituted purchase of debenture provisions of former " ["section 682(a) of this title" -> "/us/usc/t15/s682/a"] " for former provision for loans (eliminating participation on deferred (standby) basis), incorporated subordination provision of such former section 682(a) (inserting provision for Administration exercise of reasonable investment prudence and for consideration of financial soundness of the company), provided for maximum term of fifteen years, substituted rate of interest taking into consideration current average market yield on outstanding marketable Treasury obligations with remaining periods to maturity comparable to average maturities on such debentures, as adjusted plus charge toward cost of programs, for rate of interest not lower than average investment yield on marketable Treasury obligations outstanding at time of loan involved, and added pars. (1) to (3) and definition of venture capital, former par. (1) limiting Administration purchases of company obligations to 50 per centum of paid-in capital and surplus or $4,000,000, whichever is less, and par. (2) requiring loans to be of such sound value as reasonably to assure repayment."
     p "1964—Subsec. (b). " ["Pub. L. 88–273" -> "/us/pl/88/273"] " provided for participation loans by Administration with lending institutions on an immediate or deferred basis and for a minimum interest rate measured by the average investment yield on marketable obligations of the United States outstanding at the time of the loan involved, and designated existing provisions as clauses (1) and (2)."
     p "1961—Subsec. (b). " ["Pub. L. 87–341" -> "/us/pl/87/341"] " limited the Administration’s authorization to lend funds to the extent that the funds are not available to the company involved from private sources on reasonable terms, and the total amount of obligations, including commitments to purchase such obligations, which can be purchased in any one company to not more than 50 percent of the paid-in capital and surplus or $4,000,000, whichever is less, and inserted “All loans made by the Administration under this subsection shall be of such sound value as reasonably to assure repayment.”"
-    hash "93863c2793d4fe42a1ae8aa2f58d5286e4aa90a6e6a65026a7fd9f22f19f0ad3"
+    hash "d82472c83113d06625790ea47c10810bf576b6277cd2f568248a87d91762bffb"
   }
   note "/us/usc/t15/s683/note/statutoryNotes/pl.110.140/effective-date-of-2007-amendment" editorial {
     group statutoryNotes
@@ -557,8 +593,8 @@ module "/us/usc/t15/s683" {
     basis restated
   }
   layers {
-    operative "e5c6ddbad0a311b79aa51a6ed4049e73180de2a5e1acdc450e5c0fec94b4fd22"
+    operative "1555f9ef039ddf32f9a7bec0a4fc345c318f59ac47960d0439832707232be677"
     enacted "46a2af1d9fb40412d6235b0885669881ee64ca3aff2d38029fcad5064ad894c9"
-    editorial "fce9623175a4ac9afdc45d8dd4f7a6f7a6fcf1565462dc47cf3eaae7beff175d"
+    editorial "b7425fa22b2df041cfa7283c4ceae3177a6b804c0f0fa5c378f200a8bbc55436"
   }
 }
