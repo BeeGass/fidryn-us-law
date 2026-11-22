@@ -5,8 +5,8 @@ module "/us/usc/t42/s12753" {
   positive_law false
   provision "/us/usc/t42/s12753" section {
     num "12753" "§ 12753."
-    heading "Penalties for misuse of funds"
-    chapeau "If the Secretary finds after reasonable notice and opportunity for hearing that a participating jurisdiction has failed to comply substantially with any provision of this part and until the Secretary is satisfied that there is no longer any such failure to comply, the Secretary shall reduce the line of credit in the participating jurisdiction’s HOME Investment Trust Fund by the amount of any expenditures that were not in accordance with the requirements of this subchapter, and the Secretary may—"
+    heading "Program enforcement and penalties for noncompliance"
+    chapeau "If the Secretary finds after reasonable notice and opportunity for hearing that a participating jurisdiction has failed to comply substantially with any provision of this part, including any provision applicable throughout the period required by " ["section 12745(a)(1)(E) of this title" -> "/us/usc/t42/s12745/a/1/E"] " and applicable regulations, and until the Secretary is satisfied that there is no longer any such failure to comply, the Secretary shall reduce the line of credit in the participating jurisdiction’s HOME Investment Trust Fund by the amount of any expenditures that were not in accordance with the requirements of this subchapter, and the Secretary may—"
     provision "/us/usc/t42/s12753/1" paragraph {
       num "1" "(1)"
       content "prevent withdrawals from the participating jurisdiction’s HOME Investment Trust Fund for activities affected by such failure to comply;"
@@ -14,20 +14,34 @@ module "/us/usc/t42/s12753" {
     }
     provision "/us/usc/t42/s12753/2" paragraph {
       num "2" "(2)"
-      content "restrict the participating jurisdiction’s activities under this subchapter to activities that conform to one or more model programs made available under " ["section 12743 of this title" -> "/us/usc/t42/s12743"] "; or"
-      hash "6860b6389fe829378ecad139891e71ce24c2106ba787a621a4a33c579b048e6a"
+      content "restrict the participating jurisdiction’s activities under this subchapter to activities that conform to one or more model programs made available under " ["section 12743 of this title" -> "/us/usc/t42/s12743"] ";"
+      hash "e2ef67958dde006a83bb12eeed0d1c535c11618550d5dae721a8060b6f5a1d41"
     }
     provision "/us/usc/t42/s12753/3" paragraph {
       num "3" "(3)"
-      content "remove the participating jurisdiction from participation in allocations or reallocations of funds made available under this part."
-      hash "4bdc32ba6c6df129190a3bf8ce38bbc821005454d58a3326e6c197714224093d"
+      content "remove the participating jurisdiction from participation in allocations or reallocations of funds made available under this part; or"
+      hash "0f15ce5785bd3606daec87a5fed5d37ad7f714cfc464d71aee05ac7673198d33"
     }
-    hash "e3d335c1723ef3974d10d085d46dc897a1e8fc5d0e3603ad86abae8a9a54e204"
+    provision "/us/usc/t42/s12753/4" paragraph {
+      num "4" "(4)"
+      content "reduce payments to the participating jurisdiction under this part by an amount equal to the amount of such payments that were not expended by the participating jurisdiction in accordance with this subchapter."
+      hash "1e376b6d5a37fc37c69814a6e35d5c88bcc5e04050c489da202f7d340078a45a"
+    }
+    hash "c865215f5e11a00aa0d1eab84922418ebe77f53f21c76852898387df272d5ad3"
   }
-  credit "(" ["Pub. L. 101–625, title II, § 223" -> "/us/pl/101/625/tII/s223"] ", Nov. 28, 1990, " ["104 Stat. 4112" -> "/us/stat/104/4112"] ".)"
+  credit "(" ["Pub. L. 101–625, title II, § 223" -> "/us/pl/101/625/tII/s223"] ", Nov. 28, 1990, " ["104 Stat. 4112" -> "/us/stat/104/4112"] "; " ["Pub. L. 119–101, title V, § 501(t)(4)" -> "/us/pl/119/101/tV/s501/t/4"] ", July 11, 2026, " ["140 Stat. 916" -> "/us/stat/140/916"] ".)"
+  note "/us/usc/t42/s12753/note/editorialNotes/pl.119.101/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2026—" ["Pub. L. 119–101, § 501(t)(4)(B)" -> "/us/pl/119/101/s501/t/4/B"] ", inserted “, including any provision applicable throughout the period required by " ["section 12745(a)(1)(E) of this title" -> "/us/usc/t42/s12745/a/1/E"] " and applicable regulations,” after “any provision of this part” in introductory provisions."
+    p ["Pub. L. 119–101, § 501(t)(4)(A)" -> "/us/pl/119/101/s501/t/4/A"] ", substituted “Program enforcement and penalties for noncompliance” for “Penalties for misuse of funds” in section catchline."
+    p "Par. (4). " ["Pub. L. 119–101, § 501(t)(4)(C)" -> "/us/pl/119/101/s501/t/4/C"] " to (E), added par. (4)."
+    hash "94ae74c5b1da8cff714c0eaece3fe4fc300ac5e44ba0e468dbd93590be9f525d"
+  }
   layers {
-    operative "e3d335c1723ef3974d10d085d46dc897a1e8fc5d0e3603ad86abae8a9a54e204"
+    operative "c865215f5e11a00aa0d1eab84922418ebe77f53f21c76852898387df272d5ad3"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "f78089653ce101b77f4984ca7127548c7842820b5109b1c7dbbda1d26206fc86"
+    editorial "ea8d4bef69146ae8f1e3d12b0285f05ee1147f33c47cd0cfa7766edab4cc1c7b"
   }
 }

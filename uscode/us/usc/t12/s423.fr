@@ -1,0 +1,94 @@
+edition 2
+module "/us/usc/t12/s423" {
+  within "/us/usc/t12/ch3/schXII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s423" section {
+    num "423" "§ 423."
+    heading "Central bank digital currency"
+    provision "/us/usc/t12/s423/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t12/s423/a/1" paragraph {
+        num "1" "(1)"
+        heading "Central bank digital currency"
+        chapeau "The term “central bank digital currency” means a digital asset that—"
+        provision "/us/usc/t12/s423/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "is denominated in United States dollars;"
+          hash "feaf537e627c0e7ea11487aa89c99f73c8df16871cd6676c732c58a654227fdc"
+        }
+        provision "/us/usc/t12/s423/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "is a United States currency;"
+          hash "3b9df9b7c0ccdf1ad147b44a8612ac406b609c542e8bd87caed098005fe739e4"
+        }
+        provision "/us/usc/t12/s423/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "is a direct liability of the Federal Reserve System; and"
+          hash "4f869b097beb7fbd2ab66475976ccae7afcbbba1ff8e91f7b100e9a98e700d8f"
+        }
+        provision "/us/usc/t12/s423/a/1/D" subparagraph {
+          num "D" "(D)"
+          content "is widely available to the general public."
+          hash "8a1046516c0a920b37dfd055f431af2c27260a18f4ae675683248180f092c45e"
+        }
+        hash "19ab9ba05569ad36506d9ba09cd0286b6f52becc09c7ee2f35a21b2662e9ef5f"
+      }
+      provision "/us/usc/t12/s423/a/2" paragraph {
+        num "2" "(2)"
+        heading "Digital asset"
+        content "The term “digital asset” has the meaning given the term in " ["section 5901 of this title" -> "/us/usc/t12/s5901"] "."
+        hash "fb2b0926340b83d135c17292099afe5034d04ccb58ab0be67296e8dfbdd46951"
+      }
+      hash "5680a60a9e7385aac569e6a28780508f8e26aa6c1f015e47c86cff49ed3a298b"
+    }
+    provision "/us/usc/t12/s423/b" subsection {
+      num "b" "(b)"
+      heading "Prohibition"
+      content "Except as provided in subsection (c), the Board of Governors of the Federal Reserve System or a Federal reserve bank may not issue or create a central bank digital currency or any digital asset that is substantially similar to a central bank digital currency directly or indirectly through a financial institution or other intermediary."
+      hash "da2fd88982a022e7261a56301e9831aa180785da8d877b43f70a6090579fc679"
+    }
+    provision "/us/usc/t12/s423/c" subsection {
+      num "c" "(c)"
+      heading "Exception"
+      content "Subsection (b) shall not prohibit any dollar-denominated currency that is open, permissionless, and private, and fully preserves the privacy protections of United States coins and physical currency."
+      hash "edb280a5b9845468e5b3b7768ee24c46e98849ba254bf1ce9579ec1f16dcfed1"
+    }
+    provision "/us/usc/t12/s423/d" subsection {
+      num "d" "(d)"
+      heading "Sunset"
+      content "This provisions of this section shall cease to be effective on December 31, 2030."
+      hash "72dcee5c8d35d9a2d99b1f421f20ba822c03fb81b8fbfca6c313bfff96e79ebe"
+    }
+    provision "/us/usc/t12/s423/e" subsection {
+      num "e" "(e)"
+      heading "Rule of construction"
+      content "Nothing in this section shall be construed to allow the Board of Governors of the Federal Reserve System to issue a central bank digital currency or any digital asset that is substantially similar to a central bank digital currency directly or indirectly absent authorization by an Act of Congress."
+      hash "49cb62420a4ccab1a60df1d4dd1a5b8bc15c40caa76e3b27202a75eed06436ac"
+    }
+    hash "9888a5b69c267f1cdf7e6e935c0f5312133b5e1dd1b5f5bada4b5a9f0b0d8622"
+  }
+  credit "(" ["Dec. 23, 1913, ch. 6, § 16A" -> "/us/act/1913-12-23/ch6/s16A"] ", as added " ["Pub. L. 119–101, title XI, § 1101" -> "/us/pl/119/101/tXI/s1101"] ", July 11, 2026, " ["140 Stat. 983" -> "/us/stat/140/983"] ".)"
+  definition "/us/usc/t12/s423/a/1" {
+    term "central bank digital currency"
+    kind means
+    words "In this section"
+    region "/us/usc/t12/s423"
+    basis restated
+  }
+  definition "/us/usc/t12/s423/a/2" {
+    term "digital asset"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t12/s423"
+    basis restated
+    borrowed_from "/us/usc/t12/s5901"
+  }
+  layers {
+    operative "9888a5b69c267f1cdf7e6e935c0f5312133b5e1dd1b5f5bada4b5a9f0b0d8622"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7d0f3356937a1c4642e905b924b47080598ec8a261fa82eb633596275a47783a"
+  }
+}

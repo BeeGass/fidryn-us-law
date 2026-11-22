@@ -231,18 +231,23 @@ module "/us/usc/t12/s1831f" {
       provision "/us/usc/t12/s1831f/i/1" paragraph {
         num "1" "(1)"
         heading "In general"
-        chapeau "Reciprocal deposits of an agent institution shall not be considered to be funds obtained, directly or indirectly, by or through a deposit broker to the extent that the total amount of such reciprocal deposits does not exceed the lesser of—"
+        chapeau "The sum of the following amounts of reciprocal deposits of an agent institution shall not be considered to be funds obtained, directly or indirectly, by or through a deposit broker:"
         provision "/us/usc/t12/s1831f/i/1/A" subparagraph {
           num "A" "(A)"
-          content "$5,000,000,000; or"
-          hash "10719a7d54ee8d9781bb0fc1b13bf3f3850581fec7fcfecc560b3480b08f4104"
+          content "An amount equal to 50 percent of the portion of the total liabilities of the agent institution that is less than or equal to $1,000,000,000."
+          hash "7431ef86fd3c7d533fd142b46dd936ec65699ac091481a3eb961c6388d1f5bbb"
         }
         provision "/us/usc/t12/s1831f/i/1/B" subparagraph {
           num "B" "(B)"
-          content "an amount equal to 20 percent of the total liabilities of the agent institution."
-          hash "56c667ab6a872fa7ed26d0023785f33c608ec3179536f3731750c66843dcb3ea"
+          content "An amount equal to 40 percent of the portion, if any, of the total liabilities of the agent institution that is greater than $1,000,000,000, but less than or equal to $10,000,000,000."
+          hash "dad4badb9a6445e6c64da228ccdc2847facdb135969d31d1767fe2b05bcf2627"
         }
-        hash "572bd0c35283d81109637beaaff84d41be4a9ee52994ef0a1453060c78c14f97"
+        provision "/us/usc/t12/s1831f/i/1/C" subparagraph {
+          num "C" "(C)"
+          content "An amount equal to 30 percent of the portion, if any, of the total liabilities of the agent institution that is greater than $10,000,000,000, but less than or equal to $96,333,333,333."
+          hash "2bc12e9421ac1f5fe65de820f8960bd2087cd3409b0dbdc699a3c0d7d6e1687a"
+        }
+        hash "52f9a4bfb15425f82b5f96b4105709230a57880466db769dab72f243eff36cbc"
       }
       provision "/us/usc/t12/s1831f/i/2" paragraph {
         num "2" "(2)"
@@ -256,15 +261,15 @@ module "/us/usc/t12/s1831f" {
             num "i" "(i)"
             provision "/us/usc/t12/s1831f/i/2/A/i/I" subclause {
               num "I" "(I)"
-              content "when most recently examined under " ["section 1820(d) of this title" -> "/us/usc/t12/s1820/d"] " was found to have a composite condition of outstanding or good; and"
-              hash "9004dae07f79a3eb1b48d6e1152713ec1389832a1e5bf33f49cfcedfedf47b63"
+              content "when most recently examined under " ["section 1820(d) of this title" -> "/us/usc/t12/s1820/d"] " was assigned a CAMELS rating of 1, 2, or 3 under the Uniform Financial Institutions Rating System (or an equivalent rating under a comparable rating system); and"
+              hash "c8930b6f4e5f6481a5b0cecf2797f3badb97a81a1d8ef976abf4c021f53843ae"
             }
             provision "/us/usc/t12/s1831f/i/2/A/i/II" subclause {
               num "II" "(II)"
               content "is well capitalized;"
               hash "64bd1b8dedf7e469e12ee8da9a809d0952a9733ee164459f7371ec7049f63fbb"
             }
-            hash "1c5e74859d24136a502889990da14cb48d51f23b3d02a3c92f771070487aeefa"
+            hash "ebe68b7a9c31cdb4c8e784e605cb41dc6928e616dd90ce055da2a7b63be66127"
           }
           provision "/us/usc/t12/s1831f/i/2/A/ii" clause {
             num "ii" "(ii)"
@@ -276,7 +281,7 @@ module "/us/usc/t12/s1831f" {
             content "does not receive an amount of reciprocal deposits that causes the total amount of reciprocal deposits held by the agent institution to be greater than the average of the total amount of reciprocal deposits held by the agent institution on the last day of each of the 4 calendar quarters preceding the calendar quarter in which the agent institution was found not to have a composite condition of outstanding or good or was determined to be not well capitalized."
             hash "0e79de55b4efb5c22ae749a098dc11a338bfed6119f0c346e838e57002ffce63"
           }
-          hash "aff40ad1d532da6782eed00c35a24b4daad3ade64eed41a3de93e091c45044c7"
+          hash "636d059f0caf72640b07783543973589264c4427dbad8664d86b23962aafc4e6"
         }
         provision "/us/usc/t12/s1831f/i/2/B" subparagraph {
           num "B" "(B)"
@@ -318,17 +323,152 @@ module "/us/usc/t12/s1831f" {
           content "The term “well capitalized” has the meaning given the term in section 1831o(b)(1) of this title."
           hash "c40d60fbdcf8c6dc1bf51322cd2ecc7388d20d22a8f3087e6131ce573b917cd4"
         }
-        hash "676deb70b04eb564d480315369f0193a9482ecae4daeffe60e11e7ec95ed0f64"
+        hash "0833ddd6fbfc099a05601a5a347840fe98ca22ef34b7edd461b94faf248d7fa5"
       }
-      hash "9f1e585202b16772531965ccad84b1c410069756692e64082fbff724a4fffbe8"
+      hash "8f262234cb3076b7c521f8f8bc26c892d049e67eeb94e1f1763709773238754e"
     }
-    hash "2c7387aa0aebf2c3db36e68fcbac7625f586696b557840dfb655f83c8656f05b"
+    provision "/us/usc/t12/s1831f/j" subsection {
+      num "j" "(j)"
+      heading "Limited exception for custodial deposits"
+      provision "/us/usc/t12/s1831f/j/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Custodial deposits of an eligible institution shall not be considered to be funds obtained, directly or indirectly, by or through a deposit broker to the extent that the total amount of such custodial deposits does not exceed an amount equal to 20 percent of the total liabilities of the eligible institution."
+        hash "500ae8fef29f68076c21aef7d5a18e666d9fe2770cb4a4ed92abfff878080dc9"
+      }
+      provision "/us/usc/t12/s1831f/j/2" paragraph {
+        num "2" "(2)"
+        heading "Definitions"
+        chapeau "In this subsection:"
+        provision "/us/usc/t12/s1831f/j/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Custodial deposit"
+          chapeau "The term “custodial deposit” means a deposit that is not deposited at an insured depository institution in return for fees paid by the insured depository institution pursuant to an agreement with a third party and that would otherwise be considered to be obtained, directly or indirectly, by or through a deposit broker, if the deposit is deposited at 1 or more insured depository institutions, for the purpose of providing or maintaining deposit insurance for the benefit of a third party, by or through any of the following, each acting in a formal custodial or fiduciary capacity for the benefit of a third party:"
+          provision "/us/usc/t12/s1831f/j/2/A/i" clause {
+            num "i" "(i)"
+            content "An insured depository institution serving as agent, trustee, or custodian."
+            hash "810981685864e57ba51aaa2fa0ef921d63d6da8b8f099087eb728d4e606e4dd7"
+          }
+          provision "/us/usc/t12/s1831f/j/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "A trust entity controlled by an insured depository institution serving as agent, trustee, or custodian."
+            hash "00295dcba262eb9b0d0451969def6364a53dd7ef26073dc89c62220efaf56cd6"
+          }
+          provision "/us/usc/t12/s1831f/j/2/A/iii" clause {
+            num "iii" "(iii)"
+            content "A State-chartered trust company serving as agent, trustee, or custodian."
+            hash "51a96001e087fd5c376f64e9a4d4a8b9a8bc43027b88ebec52bee3429277e27b"
+          }
+          provision "/us/usc/t12/s1831f/j/2/A/iv" clause {
+            num "iv" "(iv)"
+            content "A plan administrator or investment advisor, acting in a formal custodial or fiduciary capacity for the benefit of a plan."
+            hash "22bc643a0625c6d208a25f11fa0da613e93f3e259612a056b001853e53627af7"
+          }
+          hash "70d3e7006fef5bb9c9479e98104aa84be75c08f188d3871b4c3cc7c484b17e9d"
+        }
+        provision "/us/usc/t12/s1831f/j/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Eligible institution"
+          chapeau "The term “eligible institution” means an insured depository institution that accepts custodial deposits, if the insured depository institution has less than $10,000,000,000 in total assets as reported on the consolidated report of condition and income as reported quarterly to the appropriate Federal banking agency and—"
+          provision "/us/usc/t12/s1831f/j/2/B/i" clause {
+            num "i" "(i)"
+            provision "/us/usc/t12/s1831f/j/2/B/i/I" subclause {
+              num "I" "(I)"
+              content "when most recently examined under section 10(d) was assigned a composite rating of 1, 2, or 3 under the Uniform Financial Institutions Rating System (or an equivalent rating under a comparable rating system); and"
+              hash "481af811a3d4465214d3706361bab104c60ab0b9c78f0270ea0ce40ce44a4595"
+            }
+            provision "/us/usc/t12/s1831f/j/2/B/i/II" subclause {
+              num "II" "(II)"
+              content "is well capitalized; or"
+              hash "0c1acce660ef11a4cd9725d9b90ad4a545c9525c3ae342cc3ead38434277c3e4"
+            }
+            hash "e58eec9d2af9491b1fa26ea9fc39dedd4d65f5777e78ee9151cdeba53c2ce5b1"
+          }
+          provision "/us/usc/t12/s1831f/j/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "has obtained a waiver pursuant to subsection (c)."
+            hash "b4e059c3bcd4e6caa2d53bf999ddae6902aa2b4af77d4887581be69c0fbff7c4"
+          }
+          hash "2bfed89e7020436f7718d8c6683216abbb7a9ff99405b27633d0de0ef9a03e17"
+        }
+        provision "/us/usc/t12/s1831f/j/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Plan"
+          content "The term “plan” has the meaning given the term in " ["section 1002 of title 29" -> "/us/usc/t29/s1002"] "."
+          hash "24eeae56f625b3a58b3fb0cd51d151a955c0085246e48e62b03a806c39bdca1e"
+        }
+        provision "/us/usc/t12/s1831f/j/2/D" subparagraph {
+          num "D" "(D)"
+          heading "Plan administrator"
+          content "The term “plan administrator” has the meaning given the term “administrator” in " ["section 1002 of title 29" -> "/us/usc/t29/s1002"] "."
+          hash "1abe9eaf4680224f78b5d8ebf51410cdebdee481a66f338022cbf60e972ebdce"
+        }
+        provision "/us/usc/t12/s1831f/j/2/E" subparagraph {
+          num "E" "(E)"
+          heading "Well capitalized"
+          content "The term “well capitalized” has the meaning given the term in section 1831o(b) of this title."
+          hash "a354235f5a488d6a50128e21d5ff85ec2c2ff633c90fbaad1d032cd986a66188"
+        }
+        hash "7001223ae2aeccbbabfefa6228d4ee9d8fb93f7102abf919ddd3d381bd7357d0"
+      }
+      hash "678115be1c7b10470a92fd95729f8f63076a5792c918774f9142161fb6a90158"
+    }
+    provision "/us/usc/t12/s1831f/k" subsection {
+      num "k" "(k)"
+      heading "Restriction on interest rate paid on certain custodial deposits"
+      provision "/us/usc/t12/s1831f/k/1" paragraph {
+        num "1" "(1)"
+        heading "Definitions"
+        chapeau "In this subsection—"
+        provision "/us/usc/t12/s1831f/k/1/A" subparagraph {
+          num "A" "(A)"
+          content "the terms “custodial deposit”, “eligible institution”, and “well capitalized” have the meanings given those terms in subsection (j); and"
+          hash "0b8ce3c548a4fc5fb8421bf3b9ee25f3acb52dce593af3cdccf6b6a5c0477da5"
+        }
+        provision "/us/usc/t12/s1831f/k/1/B" subparagraph {
+          num "B" "(B)"
+          content "the term “covered insured depository institution” means an insured depository institution that while acting as an eligible institution under subsection (j), accepts custodial deposits while not well capitalized."
+          hash "7de62a392c90716d15468066895cbfb64585491a149a0cead1837a9c7ae8a639"
+        }
+        hash "f553f189eee7aab141ae5e027f919b0e6befb093f73b354485b371a26ccdc55d"
+      }
+      provision "/us/usc/t12/s1831f/k/2" paragraph {
+        num "2" "(2)"
+        heading "Prohibition"
+        content "A covered insured depository institution may not pay a rate of interest on custodial deposits that are accepted while not well capitalized that, at the time the funds or custodial deposits are accepted, significantly exceeds the limit set forth in paragraph (3)."
+        hash "980dd2fc27862f63135531814b22d927e564a64a664533f9acd0205c6a855ad7"
+      }
+      provision "/us/usc/t12/s1831f/k/3" paragraph {
+        num "3" "(3)"
+        heading "Limit on interest rates"
+        chapeau "The limit on the rate of interest referred to in paragraph (2) shall be not greater than—"
+        provision "/us/usc/t12/s1831f/k/3/A" subparagraph {
+          num "A" "(A)"
+          content "the rate paid on deposits of similar maturity in the normal market area of the covered insured depository institution for deposits accepted in the normal market area of the covered insured depository institution; or"
+          hash "bee042384088402cfde864bcd39f7ae5cb92422e0f92f69ebc575ca8b7d7ec2d"
+        }
+        provision "/us/usc/t12/s1831f/k/3/B" subparagraph {
+          num "B" "(B)"
+          content "the national rate paid on deposits of comparable maturity, as established by the Corporation, for deposits accepted outside the normal market area of the covered insured depository institution."
+          hash "13dff73fd565c5c27ad0be90364b44ce8d1be34538c6ce4416b7a6c162c94b37"
+        }
+        hash "22a39057788ef3ac728d1de7948cf26e34d53918831c71c8d24beeff8f3be187"
+      }
+      hash "c903031b4816aa59a7809e5c25ff6af9cad96fb290ef54b011def6b70ec6b002"
+    }
+    hash "e1e2f7725856715563837b0b34423a82772da6eae672fc753fd2af625415f92e"
   }
-  credit "(" ["Sept. 21, 1950, ch. 967, § 2" -> "/us/act/1950-09-21/ch967/s2"] "[29], as added " ["Pub. L. 101–73, title II, § 224(a)" -> "/us/pl/101/73/tII/s224/a"] ", Aug. 9, 1989, " ["103 Stat. 273" -> "/us/stat/103/273"] "; amended " ["Pub. L. 102–242, title III, § 301(a)" -> "/us/pl/102/242/tIII/s301/a"] ", (c), Dec. 19, 1991, " ["105 Stat. 2343" -> "/us/stat/105/2343"] ", 2345; " ["Pub. L. 102–550, title XVI, § 1605(a)(1)" -> "/us/pl/102/550/tXVI/s1605/a/1"] ", Oct. 28, 1992, " ["106 Stat. 4084" -> "/us/stat/106/4084"] "; " ["Pub. L. 103–325, title III, § 337" -> "/us/pl/103/325/tIII/s337"] ", Sept. 23, 1994, " ["108 Stat. 2235" -> "/us/stat/108/2235"] "; " ["Pub. L. 115–174, title II, § 202" -> "/us/pl/115/174/tII/s202"] ", May 24, 2018, " ["132 Stat. 1307" -> "/us/stat/132/1307"] ".)"
-  note "/us/usc/t12/s1831f/note/editorialNotes/pl.115.174/amendments" editorial {
+  credit "(" ["Sept. 21, 1950, ch. 967, § 2" -> "/us/act/1950-09-21/ch967/s2"] "[29], as added " ["Pub. L. 101–73, title II, § 224(a)" -> "/us/pl/101/73/tII/s224/a"] ", Aug. 9, 1989, " ["103 Stat. 273" -> "/us/stat/103/273"] "; amended " ["Pub. L. 102–242, title III, § 301(a)" -> "/us/pl/102/242/tIII/s301/a"] ", (c), Dec. 19, 1991, " ["105 Stat. 2343" -> "/us/stat/105/2343"] ", 2345; " ["Pub. L. 102–550, title XVI, § 1605(a)(1)" -> "/us/pl/102/550/tXVI/s1605/a/1"] ", Oct. 28, 1992, " ["106 Stat. 4084" -> "/us/stat/106/4084"] "; " ["Pub. L. 103–325, title III, § 337" -> "/us/pl/103/325/tIII/s337"] ", Sept. 23, 1994, " ["108 Stat. 2235" -> "/us/stat/108/2235"] "; " ["Pub. L. 115–174, title II, § 202" -> "/us/pl/115/174/tII/s202"] ", May 24, 2018, " ["132 Stat. 1307" -> "/us/stat/132/1307"] "; " ["Pub. L. 119–101, title IX" -> "/us/pl/119/101/tIX"] ", §§ 901, 902(a), (b), July 11, 2026, " ["140 Stat. 964–966" -> "/us/stat/140/964-966"] ".)"
+  note "/us/usc/t12/s1831f/note/editorialNotes/pl.119.101/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (i)(1). " ["Pub. L. 119–101, § 902(a)" -> "/us/pl/119/101/s902/a"] ", added par. (1) and struck out former par. (1) which read as follows: “Reciprocal deposits of an agent institution shall not be considered to be funds obtained, directly or indirectly, by or through a deposit broker to the extent that the total amount of such reciprocal deposits does not exceed the lesser of—"
+    p "“(A) $5,000,000,000; or"
+    p "“(B) an amount equal to 20 percent of the total liabilities of the agent institution.”"
+    p "Subsec. (i)(2)(A)(i)(I). " ["Pub. L. 119–101, § 902(b)" -> "/us/pl/119/101/s902/b"] ", substituted “was assigned a CAMELS rating of 1, 2, or 3 under the Uniform Financial Institutions Rating System (or an equivalent rating under a comparable rating system)” for “was found to have a composite condition of outstanding or good” in introductory provisions."
+    p "Subsec. (j). " ["Pub. L. 119–101, § 901(a)" -> "/us/pl/119/101/s901/a"] ", added subsec. (j)."
+    p "Subsec. (k). " ["Pub. L. 119–101, § 901(b)" -> "/us/pl/119/101/s901/b"] ", added subsec. (k)."
     p "2018—Subsec. (e). " ["Pub. L. 115–174, § 202(b)" -> "/us/pl/115/174/s202/b"] ", added subsec. (e) and struck out former subsec. (e). Prior to amendment, text read as follows:"
     p "“Any insured depository institution which, under subsection (c) or (d), accepts funds obtained, directly or indirectly, by or through a deposit broker, may not pay a rate of interest on such funds which, at the time that such funds are accepted, significantly exceeds—"
     p "“(1) the rate paid on deposits of similar maturity in such institution’s normal market area for deposits accepted in the institution’s normal market area; or"
@@ -343,7 +483,7 @@ module "/us/usc/t12/s1831f" {
     p "“(A) is necessary to enable the institution to meet the demands of its depositors or pay its obligations in the ordinary course of business; or"
     p "“(B) is consistent with the conservator’s fiduciary duty to minimize the losses of the institution.”"
     p "Subsecs. (e) to (h). " ["Pub. L. 102–242, § 301(a)(4)" -> "/us/pl/102/242/s301/a/4"] "–(6), (c), added subsec. (e), redesignated former subsec. (e) as (f) and struck out “troubled” before “institution as the”, redesignated former subsecs. (f) and (g) as (g) and (h), respectively, added subsec. (h), and struck out former subsec. (h), as previously redesignated, which defined “troubled institution”."
-    hash "7f7a9502180a09d7a1cf345f5c682df3b5bc6dfa28965ba1142c3733e5d0996c"
+    hash "f03f4e5b20e70664afd8a12fe51be0704e53aa0bd2f98f571e4b3e3229171cfd"
   }
   note "/us/usc/t12/s1831f/note/statutoryNotes/pl.102.550/effective-date-of-1992-amendment" editorial {
     group statutoryNotes
@@ -457,9 +597,64 @@ module "/us/usc/t12/s1831f" {
     basis restated
     borrowed_words "section 1831o(b)(1) of this title"
   }
+  definition "/us/usc/t12/s1831f/j/2/A" {
+    term "custodial deposit"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/j"
+    basis restated
+  }
+  definition "/us/usc/t12/s1831f/j/2/B" {
+    term "eligible institution"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/j"
+    basis restated
+  }
+  definition "/us/usc/t12/s1831f/j/2/C" {
+    term "plan"
+    kind borrowed
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/j"
+    basis restated
+    borrowed_from "/us/usc/t29/s1002"
+  }
+  definition "/us/usc/t12/s1831f/j/2/D" {
+    term "plan administrator"
+    kind borrowed
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/j"
+    basis restated
+    borrowed_from "/us/usc/t29/s1002"
+  }
+  definition "/us/usc/t12/s1831f/j/2/E" {
+    term "well capitalized"
+    kind borrowed
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/j"
+    basis restated
+    borrowed_words "section 1831o(b) of this title"
+  }
+  definition "/us/usc/t12/s1831f/k/1/A" {
+    term "custodial deposit"
+    term "eligible institution"
+    term "well capitalized"
+    kind borrowed
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/k"
+    basis restated
+    borrowed_words "subsection (j)"
+  }
+  definition "/us/usc/t12/s1831f/k/1/B" {
+    term "covered insured depository institution"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t12/s1831f/k"
+    basis restated
+  }
   layers {
-    operative "2c7387aa0aebf2c3db36e68fcbac7625f586696b557840dfb655f83c8656f05b"
+    operative "e1e2f7725856715563837b0b34423a82772da6eae672fc753fd2af625415f92e"
     enacted "a5a4559989e789758025331952f11a735883f39b5186fac949d959f331c5fc12"
-    editorial "1227d9c078102bfd112e3f52a5c4c70c62f728c794647024762bf9c941bc3632"
+    editorial "837971e4ca6bda66b14912ad8163594ce8b3795bd054d711664e4039780dbc30"
   }
 }
