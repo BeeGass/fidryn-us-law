@@ -242,8 +242,41 @@ module "/us/usc/t29/s1002" {
     }
     provision "/us/usc/t29/s1002/18" paragraph {
       num "18" "(18)"
-      content "The term “adequate consideration” when used in part 4 of subtitle B means (A) in the case of a security for which there is a generally recognized market, either (i) the price of the security prevailing on a national securities exchange which is registered under " ["section 78f of title 15" -> "/us/usc/t15/s78f"] ", or (ii) if the security is not traded on such a national securities exchange, a price not less favorable to the plan than the offering price for the security as established by the current bid and asked prices quoted by persons independent of the issuer and of any party in interest; and (B) in the case of an asset other than a security for which there is a generally recognized market, the fair market value of the asset as determined in good faith by the trustee or named fiduciary pursuant to the terms of the plan and in accordance with regulations promulgated by the Secretary."
-      hash "c0e5bedb9677f97e436f28f86a6844d3fa00abd8f6d4b7df1ce7f10643129f17"
+      provision "/us/usc/t29/s1002/18/A" subparagraph {
+        num "A" "(A)"
+        content "The term “adequate consideration” when used in part 4 of subtitle B means (i) in the case of a security for which there is a generally recognized market, either (I) the price of the security prevailing on a national securities exchange which is registered under " ["section 78f of title 15" -> "/us/usc/t15/s78f"] ", or (II) if the security is not traded on such a national securities exchange, a price not less favorable to the plan than the offering price for the security as established by the current bid and asked prices quoted by persons independent of the issuer and of any party in interest; and (ii) in the case of an asset other than a security for which there is a generally recognized market, the fair market value of the asset as determined in good faith by the trustee or named fiduciary pursuant to the terms of the plan and in accordance with regulations promulgated by the Secretary."
+        hash "16fb0c4175aa8a6a4f5fa137bc79c429b5f1d17918a8df2a15ce29d132f08150"
+      }
+      provision "/us/usc/t29/s1002/18/B" subparagraph {
+        num "B" "(B)"
+        provision "/us/usc/t29/s1002/18/B/i" clause {
+          num "i" "(i)"
+          content "For purposes of clause (ii) of subparagraph (A), a fiduciary of an employee stock ownership plan (as defined in " ["section 1107(d)(6) of this title" -> "/us/usc/t29/s1107/d/6"] ") may make a good faith reliance on a valuation provided by an independent valuation expert or business appraiser that has relied upon the principles and methodologies set forth in Internal Revenue Service Revenue Ruling 59–60 (as amplified and modified by the Internal Revenue Service from time to time) in determining the fair market value of an asset described in such clause."
+          hash "dab4b6b1e075fc3d7da31f3c7914129d347e832ace4c68f651966bad5372536e"
+        }
+        provision "/us/usc/t29/s1002/18/B/ii" clause {
+          num "ii" "(ii)"
+          chapeau "Clause (i) shall not be interpreted to—"
+          provision "/us/usc/t29/s1002/18/B/ii/I" subclause {
+            num "I" "(I)"
+            content "preclude the Secretary from promulgating, in accordance with " ["section 553 of title 5" -> "/us/usc/t5/s553"] ", any regulation interpreting such clause;"
+            hash "517e87356d397e8f33405d075680b00d7f6f6f860e1fbc93a51445203284d3a5"
+          }
+          provision "/us/usc/t29/s1002/18/B/ii/II" subclause {
+            num "II" "(II)"
+            content "expand the regulatory authority of the Secretary with respect to the term “adequate consideration” beyond such authority available to the Secretary on the day before October 15, 2026; or"
+            hash "a157a41b6ae851f2457b949b90366aefc50639d5c83a4cbb3f31c456df330a58"
+          }
+          provision "/us/usc/t29/s1002/18/B/ii/III" subclause {
+            num "III" "(III)"
+            content "modify a fiduciary’s obligations under " ["section 1104 of this title" -> "/us/usc/t29/s1104"] "."
+            hash "e6553a4ab19436fb640d49e8ef1ed7c0cff84d431de9760b0428b79325879cb9"
+          }
+          hash "4f2367ccdcd8850630df5f32fb810929a1fb62362b9b80d0585f516e67d5f64a"
+        }
+        hash "a5dd6dc61a9f918cac45caf35681054f222c4d25f5e37144232a4f4e8f3da83d"
+      }
+      hash "d1e697a95c38c4de082fa0eb260f9490c8e1f2bb06f33d4fdd6cb7b09664f0f7"
     }
     provision "/us/usc/t29/s1002/19" paragraph {
       num "19" "(19)"
@@ -983,9 +1016,9 @@ module "/us/usc/t29/s1002" {
       }
       hash "31cff719d5a1d3a585f99c895d9839117c9425ff4a3cffb04dcffe5054dac8b7"
     }
-    hash "e7b27e0790ac270e63000a0a3f309dad35f0e04f4d659d0503eea8ed091b7f4e"
+    hash "010353f937f6ac19124c7e9027897451ae4a2510585d3bddbf09fc015496a2ec"
   }
-  credit "(" ["Pub. L. 93–406, title I, § 3" -> "/us/pl/93/406/tI/s3"] ", Sept. 2, 1974, " ["88 Stat. 833" -> "/us/stat/88/833"] "; " ["Pub. L. 96–364, title III" -> "/us/pl/96/364/tIII"] ", §§ 302, 305, title IV, §§ 407(a), 409, Sept. 26, 1980, " ["94 Stat. 1291" -> "/us/stat/94/1291"] ", 1294, 1303, 1307; " ["Pub. L. 97–473, title III, § 302(a)" -> "/us/pl/97/473/tIII/s302/a"] ", Jan. 14, 1983, " ["96 Stat. 2612" -> "/us/stat/96/2612"] "; " ["Pub. L. 99–272, title XI, § 11016(c)(1)" -> "/us/pl/99/272/tXI/s11016/c/1"] ", Apr. 7, 1986, " ["100 Stat. 273" -> "/us/stat/100/273"] "; " ["Pub. L. 99–509, title IX, § 9203(b)(1)" -> "/us/pl/99/509/tIX/s9203/b/1"] ", Oct. 21, 1986, " ["100 Stat. 1979" -> "/us/stat/100/1979"] "; " ["Pub. L. 99–514, title XVIII, § 1879(u)(3)" -> "/us/pl/99/514/tXVIII/s1879/u/3"] ", Oct. 22, 1986, " ["100 Stat. 2913" -> "/us/stat/100/2913"] "; " ["Pub. L. 100–202, § 136(a)" -> "/us/pl/100/202/s136/a"] ", Dec. 22, 1987, " ["101 Stat. 1329–441" -> "/us/stat/101/1329-441"] "; " ["Pub. L. 101–239, title VII" -> "/us/pl/101/239/tVII"] ", §§ 7871(b)(2), 7881(m)(2)(D), 7891(a)(1), 7893(a), 7894(a)(1)(A), (2)(A), (3), (4), Dec. 19, 1989, " ["103 Stat. 2435" -> "/us/stat/103/2435"] ", 2444, 2445, 2447, 2448; " ["Pub. L. 101–508, title XII, § 12002(b)(2)(C)" -> "/us/pl/101/508/tXII/s12002/b/2/C"] ", Nov. 5, 1990, " ["104 Stat. 1388–566" -> "/us/stat/104/1388-566"] "; " ["Pub. L. 102–89, § 2" -> "/us/pl/102/89/s2"] ", Aug. 14, 1991, " ["105 Stat. 446" -> "/us/stat/105/446"] "; " ["Pub. L. 104–290, title III, § 308(b)(1)" -> "/us/pl/104/290/tIII/s308/b/1"] ", Oct. 11, 1996, " ["110 Stat. 3440" -> "/us/stat/110/3440"] "; " ["Pub. L. 105–72, § 1(a)" -> "/us/pl/105/72/s1/a"] ", Nov. 10, 1997, " ["111 Stat. 1457" -> "/us/stat/111/1457"] "; " ["Pub. L. 109–280, title VI, § 611(f)" -> "/us/pl/109/280/tVI/s611/f"] ", title IX, §§ 905(a), 906(a)(2)(A), title XI, §§ 1104(c), 1106(a), Aug. 17, 2006, " ["120 Stat. 972" -> "/us/stat/120/972"] ", 1050, 1051, 1060; " ["Pub. L. 110–28, title VI, § 6611(a)(1)" -> "/us/pl/110/28/tVI/s6611/a/1"] ", (b)(1), May 25, 2007, " ["121 Stat. 179" -> "/us/stat/121/179"] ", 180; " ["Pub. L. 110–458, title I, § 111(c)" -> "/us/pl/110/458/tI/s111/c"] ", Dec. 23, 2008, " ["122 Stat. 5113" -> "/us/stat/122/5113"] "; " ["Pub. L. 116–94, div. O, title I, § 101(b)" -> "/us/pl/116/94/dO/tI/s101/b"] ", (c)(1), (3), Dec. 20, 2019, " ["133 Stat. 3141" -> "/us/stat/133/3141"] ", 3144; " ["Pub. L. 117–328, div. T, title I" -> "/us/pl/117/328/dT/tI"] ", §§ 105(a), 106(d), 127(a), Dec. 29, 2022, " ["136 Stat. 5286" -> "/us/stat/136/5286"] ", 5287, 5317.)"
+  credit "(" ["Pub. L. 93–406, title I, § 3" -> "/us/pl/93/406/tI/s3"] ", Sept. 2, 1974, " ["88 Stat. 833" -> "/us/stat/88/833"] "; " ["Pub. L. 96–364, title III" -> "/us/pl/96/364/tIII"] ", §§ 302, 305, title IV, §§ 407(a), 409, Sept. 26, 1980, " ["94 Stat. 1291" -> "/us/stat/94/1291"] ", 1294, 1303, 1307; " ["Pub. L. 97–473, title III, § 302(a)" -> "/us/pl/97/473/tIII/s302/a"] ", Jan. 14, 1983, " ["96 Stat. 2612" -> "/us/stat/96/2612"] "; " ["Pub. L. 99–272, title XI, § 11016(c)(1)" -> "/us/pl/99/272/tXI/s11016/c/1"] ", Apr. 7, 1986, " ["100 Stat. 273" -> "/us/stat/100/273"] "; " ["Pub. L. 99–509, title IX, § 9203(b)(1)" -> "/us/pl/99/509/tIX/s9203/b/1"] ", Oct. 21, 1986, " ["100 Stat. 1979" -> "/us/stat/100/1979"] "; " ["Pub. L. 99–514, title XVIII, § 1879(u)(3)" -> "/us/pl/99/514/tXVIII/s1879/u/3"] ", Oct. 22, 1986, " ["100 Stat. 2913" -> "/us/stat/100/2913"] "; " ["Pub. L. 100–202, § 136(a)" -> "/us/pl/100/202/s136/a"] ", Dec. 22, 1987, " ["101 Stat. 1329–441" -> "/us/stat/101/1329-441"] "; " ["Pub. L. 101–239, title VII" -> "/us/pl/101/239/tVII"] ", §§ 7871(b)(2), 7881(m)(2)(D), 7891(a)(1), 7893(a), 7894(a)(1)(A), (2)(A), (3), (4), Dec. 19, 1989, " ["103 Stat. 2435" -> "/us/stat/103/2435"] ", 2444, 2445, 2447, 2448; " ["Pub. L. 101–508, title XII, § 12002(b)(2)(C)" -> "/us/pl/101/508/tXII/s12002/b/2/C"] ", Nov. 5, 1990, " ["104 Stat. 1388–566" -> "/us/stat/104/1388-566"] "; " ["Pub. L. 102–89, § 2" -> "/us/pl/102/89/s2"] ", Aug. 14, 1991, " ["105 Stat. 446" -> "/us/stat/105/446"] "; " ["Pub. L. 104–290, title III, § 308(b)(1)" -> "/us/pl/104/290/tIII/s308/b/1"] ", Oct. 11, 1996, " ["110 Stat. 3440" -> "/us/stat/110/3440"] "; " ["Pub. L. 105–72, § 1(a)" -> "/us/pl/105/72/s1/a"] ", Nov. 10, 1997, " ["111 Stat. 1457" -> "/us/stat/111/1457"] "; " ["Pub. L. 109–280, title VI, § 611(f)" -> "/us/pl/109/280/tVI/s611/f"] ", title IX, §§ 905(a), 906(a)(2)(A), title XI, §§ 1104(c), 1106(a), Aug. 17, 2006, " ["120 Stat. 972" -> "/us/stat/120/972"] ", 1050, 1051, 1060; " ["Pub. L. 110–28, title VI, § 6611(a)(1)" -> "/us/pl/110/28/tVI/s6611/a/1"] ", (b)(1), May 25, 2007, " ["121 Stat. 179" -> "/us/stat/121/179"] ", 180; " ["Pub. L. 110–458, title I, § 111(c)" -> "/us/pl/110/458/tI/s111/c"] ", Dec. 23, 2008, " ["122 Stat. 5113" -> "/us/stat/122/5113"] "; " ["Pub. L. 116–94, div. O, title I, § 101(b)" -> "/us/pl/116/94/dO/tI/s101/b"] ", (c)(1), (3), Dec. 20, 2019, " ["133 Stat. 3141" -> "/us/stat/133/3141"] ", 3144; " ["Pub. L. 117–328, div. T, title I" -> "/us/pl/117/328/dT/tI"] ", §§ 105(a), 106(d), 127(a), Dec. 29, 2022, " ["136 Stat. 5286" -> "/us/stat/136/5286"] ", 5287, 5317; " ["Pub. L. 119–124, § 2(a)" -> "/us/pl/119/124/s2/a"] ", Oct. 15, 2026, " ["140 Stat. 1074" -> "/us/stat/140/1074"] ".)"
   note "/us/usc/t29/s1002/note/editorialNotes/pl.93.406/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -1004,10 +1037,11 @@ module "/us/usc/t29/s1002" {
     p "The Investment Advisers Act of 1940, referred to in par. (38)(B), is title II of " ["act Aug. 22, 1940, ch. 686" -> "/us/act/1940-08-22/ch686"] ", " ["54 Stat. 847" -> "/us/stat/54/847"] ", which is classified generally to subchapter II (§ 80b–1 et seq.) of chapter 2D of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see " ["section 80b–20 of Title 15" -> "/us/usc/t15/s80b–20"] " and Tables."
     hash "7cbb2092e92810728722742c17f463f55bf0b6d73e37c901fbf00a0e8e8e08ed"
   }
-  note "/us/usc/t29/s1002/note/editorialNotes/pl.117.328/amendments" editorial {
+  note "/us/usc/t29/s1002/note/editorialNotes/pl.119.124/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Par. (18). " ["Pub. L. 119–124" -> "/us/pl/119/124"] " designated existing provisions as subpar. (A); redesignated former subpars. (A) and (B) as cls. (i) and (ii), respectively, of subpar. (A); redesignated former cls. (i) and (ii) of subpar. (A) as subcls. (I) and (II), respectively of cl. (i); and added subpar. (B)."
     p "2022—Par. (43)(A). " ["Pub. L. 117–328, § 106(d)(1)(B)" -> "/us/pl/117/328/s106/d/1/B"] ", substituted “the plan, but such term shall include any plan (other than a plan excepted from the application of this title by " ["section 1003(b)(2) of this title" -> "/us/usc/t29/s1003/b/2"] ") maintained for the benefit of the employees of more than 1 employer that consists of annuity contracts described in " ["section 403(b) of title 26" -> "/us/usc/t26/s403/b"] " and that meets the requirements of subparagraph (B) of " ["section 413(e)(1) of title 26" -> "/us/usc/t26/s413/e/1"] ".” for “the plan.” in concluding provisions."
     p "Par. (43)(A)(ii). " ["Pub. L. 117–328, § 106(d)(1)(A)" -> "/us/pl/117/328/s106/d/1/A"] ", substituted “" ["section 501(a) of title 26" -> "/us/usc/t26/s501/a"] ", a plan that consists of annuity contracts described in " ["section 403(b) of title 26" -> "/us/usc/t26/s403/b"] ", or” for “" ["section 501(a) of title 26" -> "/us/usc/t26/s501/a"] " or”."
     p "Par. (43)(B)(ii). " ["Pub. L. 117–328, § 105(a)" -> "/us/pl/117/328/s105/a"] ", amended cl. (ii) generally. Prior to amendment, cl. (ii) read as follows: “designate one or more trustees meeting the requirements of " ["section 408(a)(2) of title 26" -> "/us/usc/t26/s408/a/2"] " (other than an employer in the plan) to be responsible for collecting contributions to, and holding the assets of, the plan and require such trustees to implement written contribution collection procedures that are reasonable, diligent, and systematic;”."
@@ -1057,7 +1091,17 @@ module "/us/usc/t29/s1002" {
     p "Par. (14). " ["Pub. L. 96–364, § 305" -> "/us/pl/96/364/s305"] ", inserted provisions respecting a trust described in " ["section 501(c)(22) of title 26" -> "/us/usc/t26/s501/c/22"] "."
     p "Par. (33). " ["Pub. L. 96–364, § 407(a)" -> "/us/pl/96/364/s407/a"] ", substituted provisions defining “church plan” as a plan established and maintained (to the extent required in cl. (ii) of subpar. (B)) for employees or beneficiaries by a church, etc., exempt from tax under " ["section 501 of title 26" -> "/us/usc/t26/s501"] ", for provisions defining “church plan” as a plan established and maintained for employees by a church, etc., exempt from tax under " ["section 501 of title 26" -> "/us/usc/t26/s501"] ", or a plan in existence on Jan. 1, 1974, established and maintained by a church, etc., for employees and employees of agencies of the church, etc."
     p "Par. (37). " ["Pub. L. 96–364, § 302(a)" -> "/us/pl/96/364/s302/a"] ", substantially revised definition of term “multiemployer plan” by, among other changes, restructuring subpar. (A), resulting in elimination of provisions covering amount of contributions and payment of benefits, and subpar. (B), resulting in elimination of provisions reworking amount of contributions for subsequent plan years, and added subpars. (C) to (E)."
-    hash "29f1b2015629d37bfa6dead5634d72644b99c6a3633d623d44ffdeecc0f8a578"
+    hash "9ae09f8538c1543b55abdcc7e301ec148e5a7056235b73117cc077de14c54a73"
+  }
+  note "/us/usc/t29/s1002/note/statutoryNotes/pl.119.124/effective-date-of-2026-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2026 Amendment"
+    p ["Pub. L. 119–124, § 2(b)" -> "/us/pl/119/124/s2/b"] ", Oct. 15, 2026, " ["140 Stat. 1074" -> "/us/stat/140/1074"] ", provided that:"
+    quoted "/us/pl/119/124/s2/b" {
+      p "“The amendments made by subsection (a) [amending this section] shall apply with respect to determinations described in section 3(18)(B) of the Employee Retirement Income Security Act of 1974 (" ["29 U.S.C. 1002(18)(B)" -> "/us/usc/t29/s1002/18/B"] ") (as added by such subsection) that are made on or after the date of enactment of this Act [Oct. 15, 2026].”"
+    }
+    hash "f068e1f46a96d34dbcb59b02f23624751dadd786c01280a671930a8b5e640826"
   }
   note "/us/usc/t29/s1002/note/statutoryNotes/pl.117.328/effective-date-of-2022-amendment" enacted {
     group statutoryNotes
@@ -1640,8 +1684,8 @@ module "/us/usc/t29/s1002" {
     basis restated
   }
   layers {
-    operative "e7b27e0790ac270e63000a0a3f309dad35f0e04f4d659d0503eea8ed091b7f4e"
-    enacted "2f027c3acbdf3f2ecc816faea239516225ab23dae7ae84b5beb62fd435473c77"
-    editorial "07c6f8fad98a9399a61f437bcc83fdbc26514617b0963640b9ec0150adbb4e38"
+    operative "010353f937f6ac19124c7e9027897451ae4a2510585d3bddbf09fc015496a2ec"
+    enacted "33e9db0d4dc2993d64fb1b5e3cd81fee717ecd63003052f32ef1b78b8aa59b7d"
+    editorial "7d60ba959109cfd22378d873cb31e350da893a0a681893226bd8797ab5d356f3"
   }
 }
