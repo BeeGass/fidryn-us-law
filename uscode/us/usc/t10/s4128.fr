@@ -4,7 +4,7 @@ module "/us/usc/t10/s4128" {
   source "usc10.xml"
   positive_law true
   provision "/us/usc/t10/s4128" section {
-    num "4128" "§ 4128." mark "1" 1
+    num "4128" "§ 4128."
     heading "Laboratory Quality Enhancement Program"
     provision "/us/usc/t10/s4128/a" subsection {
       num "a" "(a)"
@@ -171,15 +171,19 @@ module "/us/usc/t10/s4128" {
     hash "3649aeea8972353ba93140c904757a4b456d983328db16f0412212a38e0a2a10"
   }
   credit "(Added " ["Pub. L. 118–159, div. A, title II, § 217(a)" -> "/us/pl/118/159/dA/tII/s217/a"] ", Dec. 23, 2024, " ["138 Stat. 1825" -> "/us/stat/138/1825"] ".)"
+  note "/us/usc/t10/s4128/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Another section 4128 was renumbered " ["section 4129 of this title" -> "/us/usc/t10/s4129"] "."
+    hash "74ac8a6f53999efcb35824f3a7532003bbbd3e91859676ebf192825fbb6577ea"
+  }
   note "/us/usc/t10/s4128/note/editorialNotes/pl.114.328/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
     heading "Prior Provisions"
     p "Provisions similar to those in this section were contained in " ["Pub. L. 114–328, div. A, title II, § 211" -> "/us/pl/114/328/dA/tII/s211"] ", Dec. 23, 2016, " ["130 Stat. 2046" -> "/us/stat/130/2046"] ", as amended by " ["Pub. L. 115–91, div. A, title II, § 218(a)" -> "/us/pl/115/91/dA/tII/s218/a"] ", (b)(1), Dec. 12, 2017, " ["131 Stat. 1329" -> "/us/stat/131/1329"] ", 1330; " ["Pub. L. 117–81, div. A, title II, § 215(d)(6)" -> "/us/pl/117/81/dA/tII/s215/d/6"] ", Dec. 27, 2021, " ["135 Stat. 1594" -> "/us/stat/135/1594"] ", which was set out in a note preceding " ["section 4121 of this title" -> "/us/usc/t10/s4121"] ", prior to repeal by " ["Pub. L. 118–159, div. A, title II, § 217(b)" -> "/us/pl/118/159/dA/tII/s217/b"] ", Dec. 23, 2024, " ["138 Stat. 1827" -> "/us/stat/138/1827"] "."
     hash "47a604574eaec20c56f77231002d6f6330464bc40a9b3bbc60af23ac63061747"
-  }
-  footnote 1 "1" {
-    p "Another section 4128 is set out after this section."
   }
   definition "/us/usc/t10/s4128/f" {
     term "science and technology reinvention laboratory"
@@ -191,6 +195,6 @@ module "/us/usc/t10/s4128" {
   layers {
     operative "3649aeea8972353ba93140c904757a4b456d983328db16f0412212a38e0a2a10"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "6e3297b9c5a83e66644a8eb69434856c29d202c840194c59242603d949b68209"
+    editorial "fa1e4fcc2efd1bd9da8c1e530068eb4c9b81d09f586b55668e73318bc74ce5be"
   }
 }

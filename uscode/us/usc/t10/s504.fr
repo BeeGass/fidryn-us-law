@@ -91,9 +91,64 @@ module "/us/usc/t10/s504" {
       }
       hash "2f8143cceea6f06e051d0abfe0689edc6c3d752f22edd7244dfedeed3fed6f2d"
     }
-    hash "187de7bb33aa6a870e5fbf834e855dff8bfbe5b2ea30c3d0af454df4f1669d5d"
+    provision "/us/usc/t10/s504/c" subsection {
+      num "c" "(c)"
+      heading "Alternative Service in Areas of National Interest.—"
+      provision "/us/usc/t10/s504/c/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of Defense shall carry out a program to provide to an individual described in paragraph (2) information about opportunities to work in areas of national interest to the United States."
+        hash "e9ad7413e5a877b14880783b4956bc9c50ac90c317abe57602b9f8deca557105"
+      }
+      provision "/us/usc/t10/s504/c/2" paragraph {
+        num "2" "(2)"
+        content "An individual described in this paragraph is an individual who seeks to originally enlist in an armed force but is denied enlistment."
+        hash "40cfd4a9095d72f1f717cb9db73b05ce4072fc96e1de164a7926c0adcab3e460"
+      }
+      provision "/us/usc/t10/s504/c/3" paragraph {
+        num "3" "(3)"
+        chapeau "In carrying out the program required by paragraph (1), the Secretary shall—"
+        provision "/us/usc/t10/s504/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "identify job opportunities in the defense industrial base, cybersecurity or intelligence support, research and development in defense technologies, national emergency and disaster preparedness, or any other non-military field the Secretary considers in the national interests of the United States;"
+          hash "96305ac3496f7bc09469d2b3eee104ec04dcd1d70e593e49ee9bf977712db1b3"
+        }
+        provision "/us/usc/t10/s504/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "provide available information about training or certification programs to obtain the skills necessary for such a job; and"
+          hash "91cc6c6ec30ef6c7910529acfd91d8c873131d9c6701311dfe0c295749d03041"
+        }
+        provision "/us/usc/t10/s504/c/3/C" subparagraph {
+          num "C" "(C)"
+          content "seek to enter into agreements with entities in the fields described in subparagraph (A)."
+          hash "60684d283895c9ec741292518c0fac78b4060127037a02bc85a1a572efc55238"
+        }
+        hash "3d442a742d14b2317b0d458e1bb6ed3d84ea13eace059a243f4897a36b03c724"
+      }
+      provision "/us/usc/t10/s504/c/4" paragraph {
+        num "4" "(4)"
+        chapeau "The Secretary of Defense shall annually submit to the Committees on Armed Services of the Senate and the House of Representatives a report on the program required by this subsection. Such report shall include, with respect to the year preceding the date of the report, the following elements:"
+        provision "/us/usc/t10/s504/c/4/A" subparagraph {
+          num "A" "(A)"
+          content "The number of individuals described in paragraph (2) provided information described in paragraph (3)(A)."
+          hash "5cbd1174a5780ab9ecd84f4ec9f738264c5b02e516b143048891c6f81ba4d031"
+        }
+        provision "/us/usc/t10/s504/c/4/B" subparagraph {
+          num "B" "(B)"
+          content "The number of individuals described in paragraph (2) provided information described in paragraph (3)(B)."
+          hash "9c29d28726df4c453be949c9df45ad2bcdf51758127c817f8b72e82addb322a8"
+        }
+        provision "/us/usc/t10/s504/c/4/C" subparagraph {
+          num "C" "(C)"
+          content "The number of agreements described in paragraph (3)(C) into which the Secretary entered."
+          hash "6f2c32785a41c2d7fa28b47a7151bc54bd09a14cfb30eb96f276cacb89518014"
+        }
+        hash "8a2680b5001c680469930776e6c9f8ff41e125471d18f595873786c9814958ac"
+      }
+      hash "5e857e22434f7fc55662ef280e66fb9c7082dfb40e246f419335ed742a288908"
+    }
+    hash "1da2ddf13035de562c70c0cf5537af14e48263545e8c2a284e22301656a92052"
   }
-  credit "(Added " ["Pub. L. 90–235, § 2(a)(1)(B)" -> "/us/pl/90/235/s2/a/1/B"] ", Jan. 2, 1968, " ["81 Stat. 754" -> "/us/stat/81/754"] "; amended " ["Pub. L. 109–163, div. A, title V, § 542(a)" -> "/us/pl/109/163/dA/tV/s542/a"] ", Jan. 6, 2006, " ["119 Stat. 3253" -> "/us/stat/119/3253"] "; " ["Pub. L. 115–232, div. A, title V, § 521(a)" -> "/us/pl/115/232/dA/tV/s521/a"] ", Aug. 13, 2018, " ["132 Stat. 1755" -> "/us/stat/132/1755"] ".)"
+  credit "(Added " ["Pub. L. 90–235, § 2(a)(1)(B)" -> "/us/pl/90/235/s2/a/1/B"] ", Jan. 2, 1968, " ["81 Stat. 754" -> "/us/stat/81/754"] "; amended " ["Pub. L. 109–163, div. A, title V, § 542(a)" -> "/us/pl/109/163/dA/tV/s542/a"] ", Jan. 6, 2006, " ["119 Stat. 3253" -> "/us/stat/119/3253"] "; " ["Pub. L. 115–232, div. A, title V, § 521(a)" -> "/us/pl/115/232/dA/tV/s521/a"] ", Aug. 13, 2018, " ["132 Stat. 1755" -> "/us/stat/132/1755"] "; " ["Pub. L. 119–60, div. A, title V, § 532(a)" -> "/us/pl/119/60/dA/tV/s532/a"] ", Dec. 18, 2025, " ["139 Stat. 869" -> "/us/stat/139/869"] ".)"
   note "/us/usc/t10/s504/note/editorialNotes/nolaw/codification" editorial {
     group editorialNotes
     topic "codification"
@@ -101,14 +156,15 @@ module "/us/usc/t10/s504" {
     p "Another section 504 was renumbered " ["section 500d of this title" -> "/us/usc/t10/s500d"] "."
     hash "0e39b92b7e3b17a85a1d8354b08578e62ad2bace37413132b3f79eaac99100dd"
   }
-  note "/us/usc/t10/s504/note/editorialNotes/pl.115.232/amendments" editorial {
+  note "/us/usc/t10/s504/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (c). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subsec. (c)."
     p "2018—Subsec. (b)(2). " ["Pub. L. 115–232, § 521(a)(1)" -> "/us/pl/115/232/s521/a/1"] ", inserted “and subject to paragraph (3),” after “Notwithstanding paragraph (1),” substituted “person possesses a critical skill or expertise—” for “enlistment is vital to the national interest.”, and added subpars. (A) and (B)."
     p "Subsec. (b)(3). " ["Pub. L. 115–232, § 521(a)(2)" -> "/us/pl/115/232/s521/a/2"] ", added par. (3)."
     p "2006—" ["Pub. L. 109–163" -> "/us/pl/109/163"] " designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
-    hash "6d893903056fa7f40dee57e3862b7190015016f607565946376905144e54bfaa"
+    hash "7c082b8e538ed565d7ae3610eee1d2795c9fbe62f2e0a3d085da4d863d52cb96"
   }
   note "/us/usc/t10/s504/note/statutoryNotes/pl.118.159/provision-of-information-regarding-federal-service-to-certai" enacted {
     group statutoryNotes
@@ -142,8 +198,8 @@ module "/us/usc/t10/s504" {
     hash "271df8923c4f108f8ad4fade86e8e710cd412b3a4aea74f4557bc5503d686603"
   }
   layers {
-    operative "187de7bb33aa6a870e5fbf834e855dff8bfbe5b2ea30c3d0af454df4f1669d5d"
+    operative "1da2ddf13035de562c70c0cf5537af14e48263545e8c2a284e22301656a92052"
     enacted "06c0a7b1fae92b5c9acee30598f7956d6d99f521da7dc9e7924b3406e516ad86"
-    editorial "9bbc8cb243fedaf3a7f24b8a7a0264e9bcf4624d6531e782b8009528f49d62ed"
+    editorial "15abce26876868bfdca12a1ad53dbb3c8864cccfe53949b197d99d90ab91a912"
   }
 }

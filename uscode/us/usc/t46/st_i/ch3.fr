@@ -4,22 +4,29 @@ module "/us/usc/t46/stI/ch3" {
   source "usc46.xml"
   positive_law true
   container "/us/usc/t46/stI/ch3" chapter {
-    num "3" "[CHAPTER 3—"
-    heading "TRANSFERRED]"
-    status transferred
-    member "/us/usc/t46/s301...308"
-    hash "5a36e26cce0b09b592e12fe9bb04f99ef74a7ac11ba376306667c261052610b4"
+    num "3" "CHAPTER 3—"
+    heading "AUTOMATIC EXECUTION OF CONFORMING CHANGES"
+    member "/us/usc/t46/s301"
+    member "/us/usc/t46/s302...308"
+    hash "986bf26066c8b1956b312cdaae7d16b1561808e8ce1bbc46ac5f61ed2c174b11"
   }
-  note "/us/usc/t46/stI/ch3/note/editorialNotes/pl.116.283/codification" editorial {
+  note "/us/usc/t46/stI/ch3/note/editorialNotes/nolaw/prior-provisions" editorial {
     group editorialNotes
-    topic "codification"
-    heading "Codification"
-    p ["Pub. L. 116–283, div. G, title LVXXXVI" -> "/us/pl/116/283/dG/tLVXXXVI"] " [LXXXVI], § 8605(a)(2), (3), Jan. 1, 2021, " ["134 Stat. 4765" -> "/us/stat/134/4765"] ", renumbered this chapter as chapter 461 and transferred it to part D of subtitle IV of this title and renumbered sections 301 to 308 as sections 46101 to 46108 of this title, respectively."
-    hash "781def583506d451aecfe8507ae5b3a9fc169ac94df9f3ded63e66a7497241c7"
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior chapter 3, consisting of sections 301 to 308, was renumbered chapter 461 and sections 301 to 308 were renumbered sections 46101 to 46108, respectively."
+    hash "1baaa568145b7dbec8d0e295055cc25b0fdeb02b6678f682ae99b2d4232e805c"
+  }
+  note "/us/usc/t46/stI/ch3/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 119–60, div. G, § 7103(b)" -> "/us/pl/119/60/dG/s7103/b"] ", Dec. 18, 2025, " ["139 Stat. 1662" -> "/us/stat/139/1662"] ", added item 301. Amendment was made pursuant to operation of " ["section 301 of this title" -> "/us/usc/t46/s301"] "."
+    hash "5295b5e9c85947d6ddb807eee636bd4f3baf325f9f3251238178dd44785dde26"
   }
   layers {
-    operative "5a36e26cce0b09b592e12fe9bb04f99ef74a7ac11ba376306667c261052610b4"
+    operative "986bf26066c8b1956b312cdaae7d16b1561808e8ce1bbc46ac5f61ed2c174b11"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "f9f3ead121e268d9a92857c0afada38fb40f4506abd6c212be09c70b61c8f05f"
+    editorial "96ad0debd9d8bc79af55a220131568535f19a066e7e7158d4e6960a625be9861"
   }
 }

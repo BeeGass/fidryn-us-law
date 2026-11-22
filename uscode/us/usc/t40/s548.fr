@@ -6,10 +6,48 @@ module "/us/usc/t40/s548" {
   provision "/us/usc/t40/s548" section {
     num "548" "§ 548."
     heading "Surplus vessels"
-    content "The Maritime Administration shall dispose of surplus vessels of 1,500 gross tons or more which the Administration determines to be merchant vessels or capable of conversion to merchant use. The vessels shall be disposed of in accordance with part F of subtitle V of title 46 and other laws authorizing the sale of such vessels."
-    hash "36e16dbbe8b6d2a5a517d6766b439e1691dcc1067cdbb7b0fa6380a480383314"
+    provision "/us/usc/t40/s548/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Except as provided in subsection (b), the Maritime Administration shall dispose of surplus vessels of 1,500 gross tons or more which the Administration determines to be merchant vessels or capable of conversion to merchant use. The vessels shall be disposed of in accordance with part F of subtitle V of title 46 and other laws authorizing the sale of such vessels."
+      hash "18f521e5f72b8276647462486ab8e2d468c82f0f045d428f9480b030a99b6e9f"
+    }
+    provision "/us/usc/t40/s548/b" subsection {
+      num "b" "(b)"
+      heading "National Oceanic and Atmospheric Administration Vessels and Equipment.—"
+      provision "/us/usc/t40/s548/b/1" paragraph {
+        num "1" "(1)"
+        heading "Authority.—"
+        content "The Administrator of the National Oceanic and Atmospheric Administration may dispose of covered vessels and equipment, which would otherwise be disposed of under subsection (a), through sales or transfers under this title."
+        hash "0acbf0d45ef13cd749bf6f70e01af18d90e2ab80aee5676c68e67209c92819d2"
+      }
+      provision "/us/usc/t40/s548/b/2" paragraph {
+        num "2" "(2)"
+        heading "Use of proceeds.—"
+        chapeau "During the 2-year period beginning of the date of enactment of the National Defense Authorization Act for Fiscal Year 2026, notwithstanding " ["section 571 of this title" -> "/us/usc/t40/s571"] " or " ["section 3302 of title 31" -> "/us/usc/t31/s3302"] ", the Administrator of the National Oceanic and Atmospheric Administration may—"
+        provision "/us/usc/t40/s548/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "retain the proceeds from the sale or transfer of a covered vessel or equipment under paragraph (1) until expended under subparagraph (B); and"
+          hash "21a3166efca785e04122446bbaa618ca68498e6303f50114e8b7c06015e30fed"
+        }
+        provision "/us/usc/t40/s548/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "use such proceeds, without fiscal year limitation, for the acquisition of new covered vessels and equipment or the repair and maintenance of existing covered vessels and equipment."
+          hash "e6d27d0353a2a1a4013304e64fb649f1acafd63a8de5a11e8ae414b4bc70fd71"
+        }
+        hash "40c619f98bfcef3295c8647836e49c4f0ec71a671a33c4ca157d4a2fa8641248"
+      }
+      provision "/us/usc/t40/s548/b/3" paragraph {
+        num "3" "(3)"
+        heading "Covered vessels and equipment defined.—"
+        content "In this subsection, the term “covered vessels and equipment” means survey and research vessels and related equipment owned by the Federal Government and under the control of the National Oceanic and Atmospheric Administration."
+        hash "6f45ea5604b55a981294f53e43a90c65a2e058af169e8d3873dffe4fe7a34431"
+      }
+      hash "95e60c7e8ddb8db4f867b5016cf74fb2a2f68d04b30ceed7faa850450210ac0a"
+    }
+    hash "2fd61f8385d013c90910d1fe1c55ef24f8e29733d5177bd1f9241bb14758ebcc"
   }
-  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1090" -> "/us/stat/116/1090"] "; " ["Pub. L. 109–304, § 17(g)(1)" -> "/us/pl/109/304/s17/g/1"] ", Oct. 6, 2006, " ["120 Stat. 1708" -> "/us/stat/120/1708"] ".)"
+  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1090" -> "/us/stat/116/1090"] "; " ["Pub. L. 109–304, § 17(g)(1)" -> "/us/pl/109/304/s17/g/1"] ", Oct. 6, 2006, " ["120 Stat. 1708" -> "/us/stat/120/1708"] "; " ["Pub. L. 119–60, div. H, title LXXXIV, § 8409" -> "/us/pl/119/60/dH/tLXXXIV/s8409"] ", Dec. 18, 2025, " ["139 Stat. 1913" -> "/us/stat/139/1913"] ".)"
   note "/us/usc/t40/s548/note/ungrouped/nolaw/h.716b74539f582604" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -33,16 +71,31 @@ module "/us/usc/t40/s548" {
     }
     hash "716b74539f58260415bea8fb498bb323016805c934b6fe6fc1c9c10f44282375"
   }
-  note "/us/usc/t40/s548/note/editorialNotes/pl.109.304/amendments" editorial {
+  note "/us/usc/t40/s548/note/editorialNotes/pl.119.60/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of enactment of the National Defense Authorization Act for Fiscal Year 2026, referred to in subsec. (b)(2), is the date of enactment of " ["Pub. L. 119–60" -> "/us/pl/119/60"] ", which was approved Dec. 18, 2025."
+    hash "0173582a6d087b77f4479f22d0ff86b8cd9998a205925713041a5abcf6d57644"
+  }
+  note "/us/usc/t40/s548/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—" ["Pub. L. 119–60" -> "/us/pl/119/60"] " designated existing provisions as subsec. (a), inserted heading, substituted “Except as provided in subsection (b), the Maritime” for “The Maritime”, and added subsec. (b)."
     p "2006—" ["Pub. L. 109–304" -> "/us/pl/109/304"] " substituted “part F of subtitle V of title 46” for “the Merchant Marine Act, 1936 (46 App. U.S.C. 1101 et seq.),”."
-    hash "9f4afa2d0a5d3f36a719ccd47ebc266f029a1af21ae2b53ca1ace76be0ee0634"
+    hash "9fa94316d48f671963f7aa213e1d79e98337b5407301df6df5bad05dc30cb445"
+  }
+  definition "/us/usc/t40/s548/b/3" {
+    term "covered vessels and equipment"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t40/s548/b"
+    basis enacted
   }
   layers {
-    operative "36e16dbbe8b6d2a5a517d6766b439e1691dcc1067cdbb7b0fa6380a480383314"
+    operative "2fd61f8385d013c90910d1fe1c55ef24f8e29733d5177bd1f9241bb14758ebcc"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "fa4e6a7cf298704794aecbc2feeaf80651f1792d2f5e7bf7eefd0afe898622be"
+    editorial "53e830fc2db18585def5961bde5f8127401e15cd59a2734b741f6a4da97da86a"
   }
 }

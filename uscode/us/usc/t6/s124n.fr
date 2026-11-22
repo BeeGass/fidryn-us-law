@@ -8,9 +8,20 @@ module "/us/usc/t6/s124n" {
     heading "Protection of certain facilities and assets from unmanned aircraft"
     provision "/us/usc/t6/s124n/a" subsection {
       num "a" "(a)"
-      heading "Authority"
-      content "Notwithstanding " ["section 46502 of title 49" -> "/us/usc/t49/s46502"] " or sections 32, 1030, 1367 and chapters 119 and 206 of title 18, the Secretary and the Attorney General may, for their respective Departments, take, and may authorize personnel with assigned duties that include the security or protection of people, facilities, or assets, to take such actions as are described in subsection (b)(1) that are necessary to mitigate a credible threat (as defined by the Secretary or the Attorney General, in consultation with the Secretary of Transportation) that an unmanned aircraft system or unmanned aircraft poses to the safety or security of a covered facility or asset."
-      hash "8dcf86109400f9d590c5aab157abd3fbdf4305e8014d1f154efa60c6cff080e3"
+      heading "Authorities"
+      provision "/us/usc/t6/s124n/a/1" paragraph {
+        num "1" "(1)"
+        heading "Authority of the Department of Homeland Security and Department of Justice"
+        content "Notwithstanding " ["section 46502 of title 49" -> "/us/usc/t49/s46502"] " or sections 32, 1030, 1367 and chapters 119 and 206 of title 18, the Secretary and the Attorney General may, for their respective Departments, take and may authorize personnel to take such actions as are described in subsection (b)(1) that are necessary to enforce the law, protect the public, or to mitigate a credible threat that an unmanned aircraft system or unmanned aircraft poses to the safety or security of a covered facility or asset."
+        hash "ed288918831e561777185eda15d965bbc6496e21ffddecdb634a4cac41694cea"
+      }
+      provision "/us/usc/t6/s124n/a/2" paragraph {
+        num "2" "(2)"
+        heading "Authority of State, local, Tribal, and territorial law enforcement and correctional agencies"
+        content "Notwithstanding " ["section 46502 of title 49" -> "/us/usc/t49/s46502"] " or sections 32, 1030, 1367 and chapters 119 and 206 of title 18, notwithstanding the laws of any particular State, local, Tribal, or territorial jurisdiction, and after completing the training detailed in subsection (d)(2), any State, local, Tribal, or territorial law enforcement or correctional agency may, subject to subsection (d)(2), take, and authorize personnel with assigned duties that include the security or protection of people, facilities, or assets, to take such actions as are described in subsection (b)(1) that are necessary to mitigate a credible threat that an unmanned aircraft system or unmanned aircraft poses to the safety or security of people, facilities, and assets, a venue or set of venues used for large-scale public gatherings or events, critical infrastructure, or correctional facilities."
+        hash "a4046cafaa61e5a5b54554bc20a63d1f05a47199e564e740b6c30d7cf3ef5bcd"
+      }
+      hash "ba316e4b6b22d347d30fa2cb1282a5ff3d87abcbeb49d948986ec2f709d1c2d2"
     }
     provision "/us/usc/t6/s124n/b" subsection {
       num "b" "(b)"
@@ -26,8 +37,8 @@ module "/us/usc/t6/s124n" {
         }
         provision "/us/usc/t6/s124n/b/1/B" subparagraph {
           num "B" "(B)"
-          content "Warn the operator of the unmanned aircraft system or unmanned aircraft, including by passive or active, and direct or indirect physical, electronic, radio, and electromagnetic means."
-          hash "3a403e966b21e230807a1693d191e0da380f13220361847192a357aeae13cf5c"
+          content "Warn the operator of the unmanned aircraft system or unmanned aircraft, including by passive or active, and direct or indirect physical, electronic, radio, electromagnetic means, and through the use of remote identification broadcast or other means."
+          hash "6e600d7103f644dab3ed6d7b618c2d69e7932cf25d12aed8d65ee68a3b9490b0"
         }
         provision "/us/usc/t6/s124n/b/1/C" subparagraph {
           num "C" "(C)"
@@ -49,7 +60,7 @@ module "/us/usc/t6/s124n" {
           content "Use reasonable force, if necessary, to disable, damage, or destroy the unmanned aircraft system or unmanned aircraft."
           hash "7792cca23ea9ba23690520bf72750eb829bd4ea9105e81de6144f169ddb02f6a"
         }
-        hash "64e28f0d52610b5233c4ee8078a9ca42b29be63f6c3207caf55459d09ba555cc"
+        hash "6955aea02a03e89e85045d7a29768f15f2ff167f92c5fefb11a6e3a288dbe409"
       }
       provision "/us/usc/t6/s124n/b/2" paragraph {
         num "2" "(2)"
@@ -69,13 +80,24 @@ module "/us/usc/t6/s124n" {
         content "The Secretary and the Attorney General shall coordinate with the Administrator of the Federal Aviation Administration when any action authorized by this section might affect aviation safety, civilian aviation and aerospace operations, aircraft airworthiness, or the use of the airspace."
         hash "839fd9370f827338d324d58043194d93ddee49f65da489f34e1892cec38caba3"
       }
-      hash "d530444490119340f6bbb99fba6ddbf79e92b30078051aa87ad52eb928fd2e9f"
+      hash "4e95a0519964f6d9472bbd3b5b97a60e1b854d27104fd32087d6daaa8a9f0450"
     }
     provision "/us/usc/t6/s124n/c" subsection {
       num "c" "(c)"
       heading "Forfeiture"
-      content "Any unmanned aircraft system or unmanned aircraft described in subsection (a) that is seized by the Secretary or the Attorney General is subject to forfeiture to the United States."
-      hash "e7ac4331e25613144d0617c19af02f327e7b8a257265f5538a57414ed448a433"
+      provision "/us/usc/t6/s124n/c/1" paragraph {
+        num "1" "(1)"
+        heading "Federal agencies"
+        content "Any unmanned aircraft system or unmanned aircraft described in subsection (a) that is seized by the Secretary or the Attorney General pursuant to subsection (a)(1) is subject to forfeiture to the United States."
+        hash "1bfd1f7ac4ed3619832a52ce411abb1d7d7d155042247bf50486d39ad5059733"
+      }
+      provision "/us/usc/t6/s124n/c/2" paragraph {
+        num "2" "(2)"
+        heading "Other agencies"
+        content "Any unmanned aircraft system or unmanned aircraft described in subsection (a) that is seized by a State, local, Tribal, or territorial law enforcement or correctional agency pursuant to subsection (a)(2) is subject to forfeiture under the laws of the agency’s jurisdiction."
+        hash "5edd0c38e6e96c95c1fe2c4870f577d9acee9179da9ada4c897ddaea05f3f874"
+      }
+      hash "b0240963351459a79b5facbd90dd538784ac825044c888cd343d99cdc012f414"
     }
     provision "/us/usc/t6/s124n/d" subsection {
       num "d" "(d)"
@@ -83,32 +105,144 @@ module "/us/usc/t6/s124n" {
       provision "/us/usc/t6/s124n/d/1" paragraph {
         num "1" "(1)"
         heading "In general"
-        content "The Secretary, the Attorney General, and the Secretary of Transportation may prescribe regulations and shall issue guidance in the respective areas of each Secretary or the Attorney General to carry out this section."
-        hash "477f4c9e08bffd59c15a10183a5c85c6bbd9f7ae1e00c13f12d606996a9ba059"
+        content "The Secretary, the Attorney General, and the Secretary of Transportation may prescribe regulations and shall issue guidance in the respective areas of each Secretary, the Attorney General, or any State, local, Tribal, or territorial law enforcement or correctional agency to carry out this section."
+        hash "9b311a77369f687072a782449f212c37be2dc56c0475aac2e044274e1ad60be8"
       }
       provision "/us/usc/t6/s124n/d/2" paragraph {
         num "2" "(2)"
-        heading "Coordination"
+        heading "State, local, Tribal, and territorial law enforcement training and certification"
         provision "/us/usc/t6/s124n/d/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Training and certification required"
+          provision "/us/usc/t6/s124n/d/2/A/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "Only State, local, Tribal, or territorial law enforcement and correctional officers who have been trained and certified by the Attorney General, or the Attorney General’s designee, in coordination with the Secretary of Homeland Security through a national schoolhouse which will serve as the sole certifying authority for State, local, Tribal, territorial, and correctional officers in the use of the authority granted under subsection (a)(2), may exercise authorities in subsection (b)(1)(C), (D), and (F)."
+            hash "6874156c2deabbf87bbcfd413ffd2163ea222a6655dbe8e4c6d1b3be66b9268e"
+          }
+          provision "/us/usc/t6/s124n/d/2/A/ii" clause {
+            num "ii" "(ii)"
+            heading "Training and certification procedures"
+            content "The Attorney General, in coordination with the Secretary of Homeland Security, the Secretary of Defense, and the Secretary of Transportation, shall, not later than 180 days after December 18, 2025, develop training and certification procedures for the use of the authority described in subsection (a)(2) that State, local, Tribal, and territorial law enforcement and correctional officers shall be required to satisfy before taking any actions described in subsection (b)(1)."
+            hash "83d957b3ea8ef2f47fb244e5e1fe9d672cf9287fe8dd39eee4d6bc686ee768a9"
+          }
+          provision "/us/usc/t6/s124n/d/2/A/iii" clause {
+            num "iii" "(iii)"
+            heading "Technologies"
+            content "Technologies used by State, local, Tribal, and territorial law enforcement or correctional agencies to take actions described in subsection (b)(1) shall be limited to systems or technologies that are included on a list of authorized technologies maintained jointly by the Department of Justice, the Department of Homeland Security, the Department of Defense, the Department of Transportation, the Federal Communications Commission, and the National Telecommunications and Information Administration."
+            hash "4c1d8495ee2bc51c29dbeb02668aba70551b12656caa993c9ec55bc595c3e4d4"
+          }
+          hash "67f4daecee91ef09ca435a231006c4551bcc3b16e97db2c576482a5aeb8f6c2e"
+        }
+        provision "/us/usc/t6/s124n/d/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Oversight"
+          content "The Attorney General, in coordination with the Secretary of Homeland Security and the Administrator of the Federal Aviation Administration, shall oversee compliance with the requirements set forth in subsection (e) with respect to the use of the authority granted under subsection (a)(2) by each State, local, Tribal, and territorial law enforcement agency that has been certified pursuant to the training and certification requirements described in subparagraph (A)."
+          hash "97eacfa8bfa12fff9b9ac2831b24ab089b7d4816814f5a1ad76476a97f9ba694"
+        }
+        provision "/us/usc/t6/s124n/d/2/C" subparagraph {
+          num "C" "(C)"
+          heading "State, local, Tribal, and territorial law enforcement and correctional agencies mitigation notification requirement"
+          provision "/us/usc/t6/s124n/d/2/C/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "Any State, local, Tribal, or territorial law enforcement or correctional agency exercising authority under subsection (a)(2) shall, within 48 hours of taking any mitigation action described in subsection (b)(1), submit a notification to the Attorney General and the Secretary of Homeland Security containing—"
+            provision "/us/usc/t6/s124n/d/2/C/i/I" subclause {
+              num "I" "(I)"
+              content "the date, time, and geographic location of the mitigation action;"
+              hash "e94c1aae7065915671fa57743bc2fe9b39822ba2d34783ae611a1fd0fe024817"
+            }
+            provision "/us/usc/t6/s124n/d/2/C/i/II" subclause {
+              num "II" "(II)"
+              content "a brief description of the credible threat or safety concern necessitating such action;"
+              hash "e7eb9efff8b36dcf3c4fc9ee573c167951bf8dc2e3fbb82ad705ca873c951973"
+            }
+            provision "/us/usc/t6/s124n/d/2/C/i/III" subclause {
+              num "III" "(III)"
+              content "the type of mitigation capability employed; and"
+              hash "aafcd859aaaf08aaba4da2c2ef561c5d8c36dab9b823177954a4267301402d99"
+            }
+            provision "/us/usc/t6/s124n/d/2/C/i/IV" subclause {
+              num "IV" "(IV)"
+              content "any known operational effects, including the seizure, disabling, or destruction of an unmanned aircraft system or unmanned aircraft."
+              hash "c759e2ac83223ac2cf28e598a297d81d866b72afa555741d640fbc73e1472701"
+            }
+            hash "bc693730e645f3ea740ffb1f15ec3a69b9ff830a8492e18497ef123c3d670d33"
+          }
+          provision "/us/usc/t6/s124n/d/2/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Report mechanism"
+            content "The Attorney General and the Secretary of Homeland Security shall establish a streamlined and secure submission mechanism to support the notification requirement under clause (i)."
+            hash "671212cbce60babefea7f06d895eec0ec9755dbfbd0b8d41a0cd02ef6f05c97a"
+          }
+          hash "28c95546dc619d1b59faf93194fd08a5bc3025488c574b7b3d02128bd6663734"
+        }
+        provision "/us/usc/t6/s124n/d/2/D" subparagraph {
+          num "D" "(D)"
+          heading "Reports"
+          chapeau "Not later than 1 year after December 18, 2025, and biannually thereafter, the Attorney General, in coordination with the Secretary of Homeland Security and the Secretary of Transportation, shall submit to the appropriate congressional committees an unclassified report with a classified annex on activities carried out by State, local, Tribal, and territorial law and correctional enforcement agencies exercising the authority granted under subsection (a)(2) and subject to the training and certification requirements described in subparagraph (A), including—"
+          provision "/us/usc/t6/s124n/d/2/D/i" clause {
+            num "i" "(i)"
+            content "a description of the training and certification procedures developed and implemented pursuant to subparagraph (A)(ii);"
+            hash "2ab4c637e3789c0dcac70a8caafd83efc3d873d41683ffb0f65d9ad002bb0f5d"
+          }
+          provision "/us/usc/t6/s124n/d/2/D/ii" clause {
+            num "ii" "(ii)"
+            content "a list of State, local, Tribal, and territorial law enforcement and correctional agencies that applied for and were certified to exercise the authorities granted by subsection (a)(2);"
+            hash "b7accf376e13007760916efbfca7a2ab91990c46bc945b8a05ba3d58daa9a50f"
+          }
+          provision "/us/usc/t6/s124n/d/2/D/iii" clause {
+            num "iii" "(iii)"
+            content "a list of currently authorized technologies pursuant to subparagraph (A)(iii);"
+            hash "4f9c8145a5324f3444c8507d16d9f30a5e472331e8034b54676361f473d34ef4"
+          }
+          provision "/us/usc/t6/s124n/d/2/D/iv" clause {
+            num "iv" "(iv)"
+            content "the frequency, location, and circumstances of State, local, Tribal, territorial, and correctional officers mitigation deployments and types of mitigation employed;"
+            hash "0a456a3f0a2fa4af184bda3921d610b036675cd7824ca2827b6c17422143c0c6"
+          }
+          provision "/us/usc/t6/s124n/d/2/D/v" clause {
+            num "v" "(v)"
+            content "a list of any aviation security or safety incidents that occurred due to State, local, Tribal, territorial, and correctional officers deployment of counter-UAS technologies;"
+            hash "7c871483ad031e9acfd37a78732552b100354004168e6c1313d6d0bba425252d"
+          }
+          provision "/us/usc/t6/s124n/d/2/D/vi" clause {
+            num "vi" "(vi)"
+            content "recommendations for improving State, local, Tribal, and territorial law and correctional agencies counter-UAS training, oversight, compliance, and execution and the compliance audits required by section 8606(b)(2) of the SAFER SKIES Act; and"
+            hash "7b71ac18a145df9b5b5fb8b6f942cfb3f92851d8458c31eb368cd51a7a9d5cbe"
+          }
+          provision "/us/usc/t6/s124n/d/2/D/vii" clause {
+            num "vii" "(vii)"
+            content "a determination on if State, local, Tribal, and territorial law and correctional agencies are able to fully protect critical infrastructure from the drone threat and if not, recommendations on how to expand counter-UAS authorities to critical infrastructure owners."
+            hash "a7e8d05eb277392909d1fa310f672d3eab6fc499c5d0e89e29a8c6537ed1db3b"
+          }
+          hash "cc1bdcf86438dbd917f130a572d20981bfc0e31ffe84c401083fa6816bbc6311"
+        }
+        hash "8604f135eed895bdc27b009f6ad413c9f052b1addb374dd532e9fc024b7d107d"
+      }
+      provision "/us/usc/t6/s124n/d/3" paragraph {
+        num "3" "(3)"
+        heading "Coordination"
+        provision "/us/usc/t6/s124n/d/3/A" subparagraph {
           num "A" "(A)"
           heading "Coordination with Department of Transportation"
           content "The Secretary and the Attorney General shall coordinate the development of their respective guidance under paragraph (1) with the Secretary of Transportation."
           hash "7fb75ef6e31c20a966e2e0c3d784668809ba1d418d8869ee1b6c840b294f7b72"
         }
-        provision "/us/usc/t6/s124n/d/2/B" subparagraph {
+        provision "/us/usc/t6/s124n/d/3/B" subparagraph {
           num "B" "(B)"
           heading "Effect on aviation safety"
           content "The Secretary and the Attorney General shall respectively coordinate with the Secretary of Transportation and the Administrator of the Federal Aviation Administration before issuing any guidance, or otherwise implementing this section, if such guidance or implementation might affect aviation safety, civilian aviation and aerospace operations, aircraft airworthiness, or the use of airspace."
           hash "f830ca6c93f6f04498b5f43b92acfd437772c3ed9e1264bbf9cb437462e08db9"
         }
-        hash "ef34dfebb2b12c78372911b986c1f6f157b3f25e23c769046181c32e3807fe7a"
+        hash "0f120b150c8fffaf3a0461cfc7b6802c7bfb6fb0958b436acb12ec418cef9e15"
       }
-      hash "e2056c7ffa0755f60ebabe129b9b2bc80b8f3547eaf6e9089085c141b6cfd7f8"
+      hash "2a7c2f7a5dd5932f8d1c621894604683779983c69e6ff8603bacc6a23e65fa10"
     }
     provision "/us/usc/t6/s124n/e" subsection {
       num "e" "(e)"
       heading "Privacy protection"
-      chapeau "The regulations or guidance issued to carry out actions authorized under subsection (b) by each Secretary or the Attorney General, as the case may be, shall ensure that—"
+      chapeau "The regulations or guidance issued to carry out actions authorized under subsection (b) by each Secretary, the Attorney General, or any State, local, Tribal, or territorial law enforcement or correctional agency, as the case may be, shall ensure that—"
       provision "/us/usc/t6/s124n/e/1" paragraph {
         num "1" "(1)"
         content "the interception or acquisition of, or access to, or maintenance or use of, communications to or from an unmanned aircraft system under this section is conducted in a manner consistent with the First and Fourth Amendments to the Constitution of the United States and applicable provisions of Federal law;"
@@ -121,12 +255,12 @@ module "/us/usc/t6/s124n" {
       }
       provision "/us/usc/t6/s124n/e/3" paragraph {
         num "3" "(3)"
-        content "records of such communications are maintained only for as long as necessary, and in no event for more than 180 days, unless the Secretary of Homeland Security or the Attorney General determine" mark "1" 1 " that maintenance of such records is necessary to investigate or prosecute a violation of law, directly support an ongoing security operation, is required under Federal law, or for the purpose of any litigation;"
-        hash "7067f99a7aa3e4a425ea8bf639ce7507eceb0b68a3712ca72693c8d58c2a4152"
+        content "records of such communications are maintained only for as long as necessary, and in no event for more than 180 days, unless the Secretary of Homeland Security, the Attorney General, or any State, local, Tribal, or territorial law enforcement or correctional agency determine" mark "1" 1 " that maintenance of such records is necessary to investigate or prosecute a violation of law, directly support an ongoing security operation, is required under Federal, State, local, Tribal, or territorial law (as applicable), or for the purpose of any litigation;"
+        hash "1cef1461b4850c4909ae0419fa8528c6277c6ec84aafe17a01c94dc9c30a3f27"
       }
       provision "/us/usc/t6/s124n/e/4" paragraph {
         num "4" "(4)"
-        chapeau "such communications are not disclosed outside the Department of Homeland Security or the Department of Justice unless the disclosure—"
+        chapeau "such communications are not disclosed outside the Department of Homeland Security" mark "2" 2 " the Department of Justice, or the State, local, Tribal, or territorial law enforcement or correctional agency unless the disclosure—"
         provision "/us/usc/t6/s124n/e/4/A" subparagraph {
           num "A" "(A)"
           content "is necessary to investigate or prosecute a violation of law;"
@@ -147,14 +281,14 @@ module "/us/usc/t6/s124n" {
           content "is otherwise required by law; and"
           hash "3d33aeb4e47754dd6a210a1c9c3efe91f3f485ed55dd3d57144abd0529d7f6d6"
         }
-        hash "f7ee38f5e6d91e7caa0b8b50f468d635e73a82701970555a56badafe072409ea"
+        hash "e4f570ffe62037d5a6b32bdc2beb265fde8655b84f28ec1b147c89ca67eae95d"
       }
       provision "/us/usc/t6/s124n/e/5" paragraph {
         num "5" "(5)"
-        content "to the extent necessary, the Department of Homeland Security and the Department of Justice are authorized to share threat information, which shall not include communications referred to in subsection (b), with State, local, territorial, or tribal law enforcement agencies in the course of a security or protection operation."
-        hash "e35fc37e777a59b0da3a9fca17188eda15543edd4606650c039c8028cfc0bb8b"
+        content "to the extent necessary, the Department of Homeland Security and the Department of Justice are authorized to share threat information, which shall not include communications other than those of an aeronautical communications system, as allowed for in " ["section 2511(2)(g)(ii)(IV) of title 18" -> "/us/usc/t18/s2511/2/g/ii/IV"] " or information readily available to the public referred to in subsection (b), with State, local, territorial, or Tribal law enforcement agencies in the course of a security or protection operation."
+        hash "8751ba43db36b8a37330d6d8356b338f62be63588a45b10f896b4f42f21de3bd"
       }
-      hash "f9d9161f2555acb641edbe484ffebdf4d6ec1e5fae067de4b3d80b1f4ec3481b"
+      hash "2cf1b6491820d9a4ad86abbf243dbb41a0bbee6e334dd74813ebba671fdae386"
     }
     provision "/us/usc/t6/s124n/f" subsection {
       num "f" "(f)"
@@ -208,15 +342,15 @@ module "/us/usc/t6/s124n" {
         }
         provision "/us/usc/t6/s124n/g/3/F" subparagraph {
           num "F" "(F)"
-          content "how the Secretary, the Attorney General, and the Secretary of Transportation have informed the public as to the possible use of authorities under this section;" mark "2" 2
+          content "how the Secretary, the Attorney General, and the Secretary of Transportation have informed the public as to the possible use of authorities under this section;" mark "3" 3
           hash "72c5689013fb4692cec90a6c0b7b8017f1730e7242f5441b27b4ced00420922d"
         }
         provision "/us/usc/t6/s124n/g/3/G" subparagraph {
           num "G" "(G)"
-          content "how the Secretary, the Attorney General, and the Secretary of Transportation have engaged with Federal, State, and local law enforcement agencies to implement and use such authorities."
-          hash "fde142f450f5af9c8ed19cbf3d282c41445684819b3802eaedd1b6b903dfed5a"
+          content "how the Secretary, the Attorney General, and the Secretary of Transportation have engaged with Federal, State, Tribal, territorial, and local law enforcement agencies to implement and use such authorities, including those exercised under subsection (a)(2)."
+          hash "4e4244c64dd39cd558ced5b88f5bd9769decd3a533e76a751807815c321a9915"
         }
-        hash "b05152f9b50e18ed383f390aaff2478a0e726e06ab4979e92b3086ccaba6dafc"
+        hash "8ed735174cb559b70c9b75972382ffe208c421a7532b282aa34d8b8ea96c0b9c"
       }
       provision "/us/usc/t6/s124n/g/4" paragraph {
         num "4" "(4)"
@@ -230,7 +364,7 @@ module "/us/usc/t6/s124n" {
         content "Within 30 days of deploying any new technology to carry out the actions described in subsection (b)(1), the Secretary and the Attorney General shall, respectively, submit a notification to the appropriate congressional committees. Such notification shall include a description of options considered to mitigate any identified impacts to the national airspace system related to the use of any system or technology, including the minimization of the use of any technology that disrupts the transmission of radio or electronic signals, for carrying out the actions described in subsection (b)(1)."
         hash "046265a77f65d82aab0a2d916f4ec8022f0414c55864af1217fd585a7fde40e6"
       }
-      hash "fd76fba3a58807a1c7b5c6ae11afd5571e5fa0b4bf249c1f898a38217d7a111a"
+      hash "120292b0ad80adc0b7ef4516e5246e3d69c441d2b7ca862867c3a134986f167c"
     }
     provision "/us/usc/t6/s124n/h" subsection {
       num "h" "(h)"
@@ -265,256 +399,326 @@ module "/us/usc/t6/s124n" {
     }
     provision "/us/usc/t6/s124n/i" subsection {
       num "i" "(i)"
-      heading "Termination"
-      content "The authority to carry out this section with respect to a covered facility or asset specified in subsection (k)(3) shall terminate on September 30, 2025."
-      hash "d25c17e8e9e3b3d870570905163ac92c4451a321e660955c0fe9a5fe846983c1"
+      heading "Applicability of other laws to activities related to the mitigation of threats from unmanned aircraft systems or unmanned aircraft"
+      chapeau "Sections 32, 1030, and 1367 and chapters 119 and 206 of title 18 and " ["section 46502 of title 49" -> "/us/usc/t49/s46502"] " may not be construed to apply to activities of the Coast Guard, whether under this section or any other provision of law, that—"
+      provision "/us/usc/t6/s124n/i/1" paragraph {
+        num "1" "(1)"
+        content "are conducted outside the United States; and"
+        hash "cc88e8bbcf1cd4faac4e760a53962abaa27963336d30bc89fa71f25e6f4dd2ca"
+      }
+      provision "/us/usc/t6/s124n/i/2" paragraph {
+        num "2" "(2)"
+        content "are related to the mitigation of threats from unmanned aircraft systems or unmanned aircraft."
+        hash "0caf66592dc16c2f872e099744432f0467c34e7850ec02b8cbed57b6327628fc"
+      }
+      hash "e28a29f8ea480516ef58f0fbb3046a84a33213b463dab0a2b0f5fd3ea76200e8"
     }
     provision "/us/usc/t6/s124n/j" subsection {
       num "j" "(j)"
-      heading "Scope of authority"
-      content "Nothing in this section shall be construed to provide the Secretary or the Attorney General with additional authorities beyond those described in subsections (a) and (k)(3)(C)(iii)."
-      hash "09e53c3e6cce4a25b43a2c5139c79dd81c4f83b0400e610192093a7202c90a42"
+      heading "Terminations"
+      provision "/us/usc/t6/s124n/j/1" paragraph {
+        num "1" "(1)"
+        heading "Counter-UAS authority"
+        content "The authority to carry out this section with respect to a covered facility or asset, protecting the public, and enforcing the law shall terminate on September 30, 2031."
+        hash "234ae25ea7d059472651b82dafe63d141e9f7bf288a4b664d42539284046fb1f"
+      }
+      provision "/us/usc/t6/s124n/j/2" paragraph {
+        num "2" "(2)"
+        heading "State, local, tribal, and territorial law enforcement and correctional agencies"
+        content "Authority of State, local, tribal, and territorial law enforcement and correctional agencies under subsection (a)(2) shall terminate on December 31, 2031."
+        hash "0a456f49554eaa8bd59ce4b1904a220b29b44d2775941e2b690c05b2ff3e7ef0"
+      }
+      hash "09d358264e147c82c466de12f2c375837f546736398cb58b384fc8b3ccd2fd2a"
     }
     provision "/us/usc/t6/s124n/k" subsection {
       num "k" "(k)"
+      heading "Scope of authority"
+      content "Nothing in this section shall be construed to provide the Secretary or the Attorney General with additional authorities beyond those described in subsections (a) and (k)(3)(C)(iii)."
+      hash "98a0bf5fbfa859cabafe68b4f52c0629c33a81f315717cefde8bb6a31aab3871"
+    }
+    provision "/us/usc/t6/s124n/l" subsection {
+      num "l" "(l)"
       heading "Definitions"
       chapeau "In this section:"
-      provision "/us/usc/t6/s124n/k/1" paragraph {
+      provision "/us/usc/t6/s124n/l/1" paragraph {
         num "1" "(1)"
         chapeau "The term “appropriate congressional committees” means—"
-        provision "/us/usc/t6/s124n/k/1/A" subparagraph {
+        provision "/us/usc/t6/s124n/l/1/A" subparagraph {
           num "A" "(A)"
           content "the Committee on Homeland Security and Governmental Affairs, the Committee on Commerce, Science, and Transportation, and the Committee on the Judiciary of the Senate; and"
           hash "92db4fde5fa409d51e58bb2e00fd41307c258250d43e9cc118ad812e2f4343d7"
         }
-        provision "/us/usc/t6/s124n/k/1/B" subparagraph {
+        provision "/us/usc/t6/s124n/l/1/B" subparagraph {
           num "B" "(B)"
           content "the Committee on Homeland Security, the Committee on Transportation and Infrastructure, the Committee on Energy and Commerce, and the Committee on the Judiciary of the House of Representatives."
           hash "4e5941823d9d4c367efb54b8eddb138c617aa2a7bc3defe7593526afa978fba4"
         }
         hash "f5ab7f3b739755034e9f8addcea5567db39de7e39fdf0924f644f91c5aabee4c"
       }
-      provision "/us/usc/t6/s124n/k/2" paragraph {
+      provision "/us/usc/t6/s124n/l/2" paragraph {
         num "2" "(2)"
         content "The term “budget”, with respect to a fiscal year, means the budget for that fiscal year that is submitted to Congress by the President under " ["section 1105(a) of title 31" -> "/us/usc/t31/s1105/a"] "."
         hash "ede81cc5fd393a36c775c44d5f7f1caf05e36a74f9eeaff466cfe41759255655"
       }
-      provision "/us/usc/t6/s124n/k/3" paragraph {
+      provision "/us/usc/t6/s124n/l/3" paragraph {
         num "3" "(3)"
         chapeau "The term “covered facility or asset” means any facility or asset that—"
-        provision "/us/usc/t6/s124n/k/3/A" subparagraph {
+        provision "/us/usc/t6/s124n/l/3/A" subparagraph {
           num "A" "(A)"
           content "is identified as high-risk and a potential target for unlawful unmanned aircraft activity by the Secretary or the Attorney General, in coordination with the Secretary of Transportation with respect to potentially impacted airspace, through a risk-based assessment for purposes of this section (except that in the case of the missions described in subparagraph (C)(i)(II) and (C)(iii)(I), such missions shall be presumed to be for the protection of a facility or asset that is assessed to be high-risk and a potential target for unlawful unmanned aircraft activity);"
           hash "0b2f00bcad6fb0e4059c1a90968307a329dd3506a2551e6bc138038afc9ee0ae"
         }
-        provision "/us/usc/t6/s124n/k/3/B" subparagraph {
+        provision "/us/usc/t6/s124n/l/3/B" subparagraph {
           num "B" "(B)"
           content "is located in the United States (including the territories and possessions, territorial seas or navigable waters of the United States); and"
           hash "7ad0367efeaff2f3f2fb45d1cd1075c2fc8c01a0da1e053cf27b0aa142c952c7"
         }
-        provision "/us/usc/t6/s124n/k/3/C" subparagraph {
+        provision "/us/usc/t6/s124n/l/3/C" subparagraph {
           num "C" "(C)"
-          chapeau "directly relates to one or more—"
-          provision "/us/usc/t6/s124n/k/3/C/i" clause {
+          chapeau "directly relates to a Federal law enforcement, correctional, and homeland security agency mission necessary to enforce the law, protect the public or to one or more—"
+          provision "/us/usc/t6/s124n/l/3/C/i" clause {
             num "i" "(i)"
             chapeau "missions authorized to be performed by the Department of Homeland Security, consistent with governing statutes, regulations, and orders issued by the Secretary, pertaining to—"
-            provision "/us/usc/t6/s124n/k/3/C/i/I" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/i/I" subclause {
               num "I" "(I)"
               content "security or protection functions of the U.S. Customs and Border Protection, including securing or protecting facilities, aircraft, and vessels, whether moored or underway;"
               hash "66709a85f28c908ea49e8634d82c34087bb2f1d34b7c757e554ca2f0d15d1e74"
             }
-            provision "/us/usc/t6/s124n/k/3/C/i/II" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/i/II" subclause {
               num "II" "(II)"
               content "United States Secret Service protection operations pursuant to sections 3056(a) and 3056A(a) of title 18 and the Presidential Protection Assistance Act of 1976 (" ["18 U.S.C. 3056" -> "/us/usc/t18/s3056"] " note); or"
               hash "448cdc731888679becf7cf0063547cb15ebe078df57cee77a669085144efd289"
             }
-            provision "/us/usc/t6/s124n/k/3/C/i/III" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/i/III" subclause {
               num "III" "(III)"
               content "protection of facilities pursuant to " ["section 1315(a) of title 40" -> "/us/usc/t40/s1315/a"] ";"
               hash "f325715485c97111512dccdf926c1de4179369c146ba5e5b54502c35d8fb20e4"
             }
             hash "2c5e615f49735a52ee5d23269674d7293e770beab9528ab149d0b0954b0dfd52"
           }
-          provision "/us/usc/t6/s124n/k/3/C/ii" clause {
+          provision "/us/usc/t6/s124n/l/3/C/ii" clause {
             num "ii" "(ii)"
             chapeau "missions authorized to be performed by the Department of Justice, consistent with governing statutes, regulations, and orders issued by the Attorney General, pertaining to—"
-            provision "/us/usc/t6/s124n/k/3/C/ii/I" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/ii/I" subclause {
               num "I" "(I)"
               chapeau "personal protection operations by—"
-              provision "/us/usc/t6/s124n/k/3/C/ii/I/aa" item {
+              provision "/us/usc/t6/s124n/l/3/C/ii/I/aa" item {
                 num "aa" "(aa)"
                 content "the Federal Bureau of Investigation as specified in " ["section 533 of title 28" -> "/us/usc/t28/s533"] "; and"
                 hash "9f7f7f2167456f1f346a969e4d4bee5e846b23b8407c7121d299ea2085a538bc"
               }
-              provision "/us/usc/t6/s124n/k/3/C/ii/I/bb" item {
+              provision "/us/usc/t6/s124n/l/3/C/ii/I/bb" item {
                 num "bb" "(bb)"
                 content "the United States Marshals Service of Federal jurists, court officers, witnesses, and other threatened persons in the interests of justice, as specified in " ["section 566(e)(1)(A) of title 28" -> "/us/usc/t28/s566/e/1/A"] ";"
                 hash "b1b8d5a06b41a4d7ff616bfb6fbe5607527f16c84bc4d3e3123b85ba847189b1"
               }
               hash "0b5f5467b49347ae5103a06640b3081f63f884042a93bd25928636e9e42d8730"
             }
-            provision "/us/usc/t6/s124n/k/3/C/ii/II" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/ii/II" subclause {
               num "II" "(II)"
               content "protection of penal, detention, and correctional facilities and operations conducted by the Federal Bureau of Prisons; or"
               hash "7d72adf608a18cc514480566e17d60e418e612914588c257d7086440f1484465"
             }
-            provision "/us/usc/t6/s124n/k/3/C/ii/III" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/ii/III" subclause {
               num "III" "(III)"
               content "protection of the buildings and grounds leased, owned, or operated by or for the Department of Justice, and the provision of security for Federal courts, as specified in " ["section 566(a) of title 28" -> "/us/usc/t28/s566/a"] ";"
               hash "d3d8a32403f476fef764557563fe3154d3c9d348a18b282500cd5a21334e7dd9"
             }
             hash "4d67e9139c1e6e0e63804d128a61417df8eaa5c45643d6c2ab776397a8409eba"
           }
-          provision "/us/usc/t6/s124n/k/3/C/iii" clause {
+          provision "/us/usc/t6/s124n/l/3/C/iii" clause {
             num "iii" "(iii)"
             chapeau "missions authorized to be performed by the Department of Homeland Security or the Department of Justice, acting together or separately, consistent with governing statutes, regulations, and orders issued by the Secretary or the Attorney General, respectively, pertaining to—"
-            provision "/us/usc/t6/s124n/k/3/C/iii/I" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/iii/I" subclause {
               num "I" "(I)"
               content "protection of a National Special Security Event and Special Event Assessment Rating event;"
               hash "bc48c5f6afe64b7dc2268dab242168990c60aabf6ea83fbf38da3454c628d4e1"
             }
-            provision "/us/usc/t6/s124n/k/3/C/iii/II" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/iii/II" subclause {
               num "II" "(II)"
               content "the provision of support to State, local, territorial, or tribal law enforcement, upon request of the chief executive officer of the State or territory, to ensure protection of people and property at mass gatherings, that is limited to a specified timeframe and location, within available resources, and without delegating any authority under this section to State, local, territorial, or tribal law enforcement; or"
               hash "95e34a7ae0a38a9d8d6c089f313f7a40b53198951c7afb92dcff5be84618c7a7"
             }
-            provision "/us/usc/t6/s124n/k/3/C/iii/III" subclause {
+            provision "/us/usc/t6/s124n/l/3/C/iii/III" subclause {
               num "III" "(III)"
-              content "protection of an active Federal law enforcement investigation, emergency response, or security function, that is limited to a specified timeframe and location; and" mark "3" 3
+              content "protection of an active Federal law enforcement investigation, emergency response, or security function, that is limited to a specified timeframe and location; and" mark "4" 4
               hash "64c44078141f931ba4fb9dfb6a6d87faabb6ba11337529985643631683f35ff5"
             }
             hash "f25f30502b9588979fa8ee596d91f50a54c98814ec41aeda490a28919a74927b"
           }
-          provision "/us/usc/t6/s124n/k/3/C/iv" clause {
+          provision "/us/usc/t6/s124n/l/3/C/iv" clause {
             num "iv" "(iv)"
-            content "missions authorized to be performed by the United States Coast Guard, including those described in clause (iii) as directed by the Secretary, and as further set forth in section 104" mark "4" 4 " of title 14, and consistent with governing statutes, regulations, and orders issued by the Secretary of the Department in which the Coast Guard is operating."
+            content "missions authorized to be performed by the United States Coast Guard, including those described in clause (iii) as directed by the Secretary, and as further set forth in section 104" mark "5" 5 " of title 14, and consistent with governing statutes, regulations, and orders issued by the Secretary of the Department in which the Coast Guard is operating."
             hash "aca5c43a4cca6ca05978b559b38c25db59c81bf979a77b7ea0ab6026c8811835"
           }
-          hash "2eb7988356ec8c4050691675ac22d71ece44877bc3a4dea180394bc5e82ed7d7"
+          hash "e60bf1ea882a59564f78278a93ca2ef1b4ebff56a1f5644430a5188a2ef09e63"
         }
-        hash "7d61cffbd5063ca96d468747b2f755ff6ed027507bb9fe767e284a2566a1c221"
+        hash "981ba8920dbdb9519c152fadf0c0b4b7fd473075d2d9847a547774fe79ab6f28"
       }
-      provision "/us/usc/t6/s124n/k/4" paragraph {
+      provision "/us/usc/t6/s124n/l/4" paragraph {
         num "4" "(4)"
-        content "The terms “electronic communication”, “intercept”, “oral communication”, and “wire communication” have the meaning" mark "5" 5 " given those terms in " ["section 2510 of title 18" -> "/us/usc/t18/s2510"] "."
+        content "The terms “electronic communication”, “intercept”, “oral communication”, and “wire communication” have the meaning" mark "6" 6 " given those terms in " ["section 2510 of title 18" -> "/us/usc/t18/s2510"] "."
         hash "49b1ee8734a8386c887868863777263fe405fa702da8f273b9f6e23f64ca203c"
       }
-      provision "/us/usc/t6/s124n/k/5" paragraph {
+      provision "/us/usc/t6/s124n/l/5" paragraph {
         num "5" "(5)"
         content "The term “homeland security or justice budget materials”, with respect to a fiscal year, means the materials submitted to Congress by the Secretary and the Attorney General in support of the budget for that fiscal year."
         hash "8731b508e18db598f277cf2a7ae3da16a621a9e57f60bc95f710aa584cd97123"
       }
-      provision "/us/usc/t6/s124n/k/6" paragraph {
+      provision "/us/usc/t6/s124n/l/6" paragraph {
         num "6" "(6)"
-        content "For purposes of subsection (a), the term “personnel” means officers and employees of the Department of Homeland Security or the Department of Justice."
-        hash "2c653e7c41e3981ac5c1661764857fb6b09c5e87554c75b9759b6fb399893a96"
+        provision "/us/usc/t6/s124n/l/6/A" subparagraph {
+          num "A" "(A)"
+          content "For purposes of subsection (a)(1), the term “personnel” means officers, employees, contractors, detailed personnel, and deputized personnel who perform Federal law enforcement, correctional, homeland or national security duties."
+          hash "298fd092be71984b9e247154df96574dea9b8e03fefb8fe7f1d8f30987264bee"
+        }
+        provision "/us/usc/t6/s124n/l/6/B" subparagraph {
+          num "B" "(B)"
+          content "For purposes of subsection (a)(2), the term “personnel” means officers and employees of State, local, Tribal, and territorial law enforcement and correctional agencies."
+          hash "c27d07f3b2966af25939718b6fcc0066737e808984a22d67a41747e3fff426cf"
+        }
+        hash "b8fc87f84bd7ab4588abba2099580de19abbb0671ba7e8379d52642b4e89445a"
       }
-      provision "/us/usc/t6/s124n/k/7" paragraph {
+      provision "/us/usc/t6/s124n/l/7" paragraph {
         num "7" "(7)"
-        content "The terms “unmanned aircraft” and “unmanned aircraft system” have the meanings given those terms in section 44801," mark "6" 6 " of title 49."
+        content "The terms “unmanned aircraft” and “unmanned aircraft system” have the meanings given those terms in section 44801," mark "7" 7 " of title 49."
         hash "4f5058349f8c306b51bec760e17cae1e7f7da2eb2a380ddd3abcbd6406630473"
       }
-      provision "/us/usc/t6/s124n/k/8" paragraph {
+      provision "/us/usc/t6/s124n/l/8" paragraph {
         num "8" "(8)"
         chapeau "For purposes of this section, the term “risk-based assessment” includes an evaluation of threat information specific to a covered facility or asset and, with respect to potential impacts on the safety and efficiency of the national airspace system and the needs of law enforcement and national security at each covered facility or asset identified by the Secretary or the Attorney General, respectively, of each of the following factors:"
-        provision "/us/usc/t6/s124n/k/8/A" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/A" subparagraph {
           num "A" "(A)"
           content "Potential impacts to safety, efficiency, and use of the national airspace system, including potential effects on manned aircraft and unmanned aircraft systems, aviation safety, airport operations, infrastructure, and air navigation services related to the use of any system or technology for carrying out the actions described in subsection (b)(1)."
           hash "af25d6abc1a9cdd818a44deebcad8a2516cce09aa727dc876ef103b04c5b456d"
         }
-        provision "/us/usc/t6/s124n/k/8/B" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/B" subparagraph {
           num "B" "(B)"
           content "Options for mitigating any identified impacts to the national airspace system related to the use of any system or technology, including minimizing when possible the use of any technology which disrupts the transmission of radio or electronic signals, for carrying out the actions described in subsection (b)(1)."
           hash "9974ba595ecc22f6dd550ab6e562364aa4b8e828353c5cd5d0d5e40cbddebb91"
         }
-        provision "/us/usc/t6/s124n/k/8/C" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/C" subparagraph {
           num "C" "(C)"
           content "Potential consequences of the impacts of any actions taken under subsection (b)(1) to the national airspace system and infrastructure if not mitigated."
           hash "73697565edea5a3b20739ae01df72dd572a3bdd1d9577bbf46df902d5e47f874"
         }
-        provision "/us/usc/t6/s124n/k/8/D" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/D" subparagraph {
           num "D" "(D)"
           content "The ability to provide reasonable advance notice to aircraft operators consistent with the safety of the national airspace system and the needs of law enforcement and national security."
           hash "6662db713b65d389aadae6dc022f3ec54020c1ceeae911a26edf1beb31c7d1c2"
         }
-        provision "/us/usc/t6/s124n/k/8/E" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/E" subparagraph {
           num "E" "(E)"
           content "The setting and character of any covered facility or asset, including whether it is located in a populated area or near other structures, whether the facility is open to the public, whether the facility is also used for nongovernmental functions, and any potential for interference with wireless communications or for injury or damage to persons or property."
           hash "2442d0bff8c4d6d4657de645a359399cd2e4d6123398f801c409acb1c073100b"
         }
-        provision "/us/usc/t6/s124n/k/8/F" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/F" subparagraph {
           num "F" "(F)"
           content "The setting, character, timeframe, and national airspace system impacts of National Special Security Event and Special Event Assessment Rating events."
           hash "5863fb391c05e3fd7716a9852b4e4180068dad6b753538e658854c24dd7110e7"
         }
-        provision "/us/usc/t6/s124n/k/8/G" subparagraph {
+        provision "/us/usc/t6/s124n/l/8/G" subparagraph {
           num "G" "(G)"
           content "Potential consequences to national security, public safety, or law enforcement if threats posed by unmanned aircraft systems are not mitigated or defeated."
           hash "329b95178edc64b7fa21632bff66487a342c983fc7533cdefebfa98d70355e69"
         }
         hash "41844c8c1e7895c5df29a9e1402c916df6e8ad176bd4678e391f9898262ab823"
       }
-      hash "b6461eda34cb66a9df327415bf13e68d5a550b9c9085390965d4dd8484136284"
+      provision "/us/usc/t6/s124n/l/9" paragraph {
+        num "9" "(9)"
+        content "The term “correctional facility” means any jail, prison, or any other penal or detention facility operated by a State, local, Tribal, or territorial law enforcement agency, or by a private party that is under contract with a State, local, Tribal, or territorial law enforcement agency, and used to house individuals who have been arrested, detained, held, or charged with or convicted of criminal offenses."
+        hash "302c108efb73d8a7933521c693ef129114e59612cacdd7218040a33ca012f585"
+      }
+      provision "/us/usc/t6/s124n/l/10" paragraph {
+        num "10" "(10)"
+        content "The term “critical infrastructure” has the meaning given the term in subsection (e) of " ["section 5195c of title 42" -> "/us/usc/t42/s5195c"] "."
+        hash "62997f9b8a14357246a5f48d1ecd1d2b66d264661a30b7267a088e828fe570c6"
+      }
+      hash "4d695b92f95fcdc8a82d71e17112fc412aa2f230d5bc961055450d88748b8495"
     }
-    provision "/us/usc/t6/s124n/l" subsection {
-      num "l" "(l)"
+    provision "/us/usc/t6/s124n/m" subsection {
+      num "m" "(m)"
       heading "Department of Homeland Security assessment"
-      provision "/us/usc/t6/s124n/l/1" paragraph {
+      provision "/us/usc/t6/s124n/m/1" paragraph {
         num "1" "(1)"
         heading "Report"
         chapeau "Not later than 1 year after October 5, 2018, the Secretary shall conduct, in coordination with the Attorney General and the Secretary of Transportation, an assessment to the appropriate congressional committees, including—"
-        provision "/us/usc/t6/s124n/l/1/A" subparagraph {
+        provision "/us/usc/t6/s124n/m/1/A" subparagraph {
           num "A" "(A)"
           content "an evaluation of the threat from unmanned aircraft systems to United States critical infrastructure (as defined in this chapter) and to domestic large hub airports (as defined in " ["section 40102 of title 49" -> "/us/usc/t49/s40102"] ");"
           hash "391fd789ff2c8d009eb0d3fb92521882a606b061f697cccbf33f3cc051d0fcb0"
         }
-        provision "/us/usc/t6/s124n/l/1/B" subparagraph {
+        provision "/us/usc/t6/s124n/m/1/B" subparagraph {
           num "B" "(B)"
-          content "an evaluation of current Federal and" mark "7" 7 " State, local, territorial, or tribal law enforcement authorities to counter the threat identified in subparagraph (A), and recommendations, if any, for potential changes to existing authorities to allow State, local, territorial, and tribal law enforcement to assist Federal law enforcement to counter the threat where appropriate;"
+          content "an evaluation of current Federal and" mark "8" 8 " State, local, territorial, or tribal law enforcement authorities to counter the threat identified in subparagraph (A), and recommendations, if any, for potential changes to existing authorities to allow State, local, territorial, and tribal law enforcement to assist Federal law enforcement to counter the threat where appropriate;"
           hash "4e854fec341b27001f5addd02ae6b7c6b3540c3ecec4d7e8172350b15f18c881"
         }
-        provision "/us/usc/t6/s124n/l/1/C" subparagraph {
+        provision "/us/usc/t6/s124n/m/1/C" subparagraph {
           num "C" "(C)"
           content "an evaluation of the knowledge of, efficiency of, and effectiveness of current procedures and resources available to owners of critical infrastructure and domestic large hub airports when they believe a threat from unmanned aircraft systems is present and what additional actions, if any, the Department of Homeland Security or the Department of Transportation could implement under existing authorities to assist these entities to counter the threat identified in subparagraph (A);"
           hash "d165c435b936f49587d1d583b67eac6e288834eaae71a225de43de7c05548dae"
         }
-        provision "/us/usc/t6/s124n/l/1/D" subparagraph {
+        provision "/us/usc/t6/s124n/m/1/D" subparagraph {
           num "D" "(D)"
           content "an assessment of what, if any, additional authorities are needed by each Department and law enforcement to counter the threat identified in subparagraph (A); and"
           hash "149dfe792454e8ae59d8b568eb23e1fd1216a7c0ffef178b76d1fc29a4338a31"
         }
-        provision "/us/usc/t6/s124n/l/1/E" subparagraph {
+        provision "/us/usc/t6/s124n/m/1/E" subparagraph {
           num "E" "(E)"
           content "an assessment of what, if any, additional research and development the Department needs to counter the threat identified in subparagraph (A)."
           hash "c751790e94e1ae052e5b03e5a5c181175d0db9f7fc111a1cc41063f65b5c9602"
         }
         hash "f6aba9a8a6d6abbabc77accc66e4da1e001fce8d734c3b9f9ebcd5fe8ae9d93f"
       }
-      provision "/us/usc/t6/s124n/l/2" paragraph {
+      provision "/us/usc/t6/s124n/m/2" paragraph {
         num "2" "(2)"
         heading "Unclassified form"
         content "The report required under paragraph (1) shall be submitted in unclassified form, but may contain a classified annex."
         hash "e8eb4ffe407f84741810ff75060e9eca19b0228811d4d171a9771c69c85661fc"
       }
-      hash "04340d358936180f7122818d8b54c4945a5985c97571f85c5bff800d5f8dd142"
+      hash "916aa98983b5a3cc334599460853785a812c6df27da963751c86e319ae06f9a0"
     }
-    hash "aa81e764c59dd6ce62c8c5380055701f93f42dab255494fba84fe6aced1faa32"
+    provision "/us/usc/t6/s124n/n" subsection {
+      num "n" "(n)"
+      heading "Reimbursement program"
+      content "Not later than 180 days of after December 18, 2025, the Secretary of Homeland Security and the Attorney General shall provide the appropriate congressional committees with a plan to establish a reimbursement program for Federal agencies providing counter-UAS protection to events that are not organized or operated by the Federal Government."
+      hash "d985bd56dd11b560b9c2c691f5593c3c5c65524cb2cd205d5eb69dd656bbc46b"
+    }
+    hash "e8af372dc1b73ff359c26113c07f8e745236c1c25bed8da6a132428d7afa5136"
   }
-  credit "(" ["Pub. L. 107–296, title II, § 210G" -> "/us/pl/107/296/tII/s210G"] ", as added " ["Pub. L. 115–254, div. H, § 1602(a)" -> "/us/pl/115/254/dH/s1602/a"] ", Oct. 5, 2018, " ["132 Stat. 3522" -> "/us/stat/132/3522"] "; amended " ["Pub. L. 118–15, div. B, title II, § 2221" -> "/us/pl/118/15/dB/tII/s2221"] ", Sept. 30, 2023, " ["137 Stat. 86" -> "/us/stat/137/86"] "; " ["Pub. L. 118–22, div. B, title III, § 601" -> "/us/pl/118/22/dB/tIII/s601"] ", Nov. 17, 2023, " ["137 Stat. 123" -> "/us/stat/137/123"] "; " ["Pub. L. 118–35, div. B, title III, § 301" -> "/us/pl/118/35/dB/tIII/s301"] ", Jan. 19, 2024, " ["138 Stat. 7" -> "/us/stat/138/7"] "; " ["Pub. L. 118–41, title III, § 301" -> "/us/pl/118/41/tIII/s301"] ", Mar. 8, 2024, " ["138 Stat. 24" -> "/us/stat/138/24"] "; " ["Pub. L. 118–63, title XI, § 1112" -> "/us/pl/118/63/tXI/s1112"] ", May 16, 2024, " ["138 Stat. 1419" -> "/us/stat/138/1419"] "; " ["Pub. L. 118–83, div. B, title I, § 101" -> "/us/pl/118/83/dB/tI/s101"] ", Sept. 26, 2024, " ["138 Stat. 1534" -> "/us/stat/138/1534"] "; " ["Pub. L. 118–158, div. E, § 5102" -> "/us/pl/118/158/dE/s5102"] ", Dec. 21, 2024, " ["138 Stat. 1771" -> "/us/stat/138/1771"] "; " ["Pub. L. 119–4, div. C, § 3102" -> "/us/pl/119/4/dC/s3102"] ", Mar. 15, 2025, " ["139 Stat. 46" -> "/us/stat/139/46"] ".)"
-  note "/us/usc/t6/s124n/note/editorialNotes/pl.94.524/references-in-text" editorial {
+  credit "(" ["Pub. L. 107–296, title II, § 210G" -> "/us/pl/107/296/tII/s210G"] ", as added " ["Pub. L. 115–254, div. H, § 1602(a)" -> "/us/pl/115/254/dH/s1602/a"] ", Oct. 5, 2018, " ["132 Stat. 3522" -> "/us/stat/132/3522"] "; amended " ["Pub. L. 118–15, div. B, title II, § 2221" -> "/us/pl/118/15/dB/tII/s2221"] ", Sept. 30, 2023, " ["137 Stat. 86" -> "/us/stat/137/86"] "; " ["Pub. L. 118–22, div. B, title III, § 601" -> "/us/pl/118/22/dB/tIII/s601"] ", Nov. 17, 2023, " ["137 Stat. 123" -> "/us/stat/137/123"] "; " ["Pub. L. 118–35, div. B, title III, § 301" -> "/us/pl/118/35/dB/tIII/s301"] ", Jan. 19, 2024, " ["138 Stat. 7" -> "/us/stat/138/7"] "; " ["Pub. L. 118–41, title III, § 301" -> "/us/pl/118/41/tIII/s301"] ", Mar. 8, 2024, " ["138 Stat. 24" -> "/us/stat/138/24"] "; " ["Pub. L. 118–63, title XI, § 1112" -> "/us/pl/118/63/tXI/s1112"] ", May 16, 2024, " ["138 Stat. 1419" -> "/us/stat/138/1419"] "; " ["Pub. L. 118–83, div. B, title I, § 101" -> "/us/pl/118/83/dB/tI/s101"] ", Sept. 26, 2024, " ["138 Stat. 1534" -> "/us/stat/138/1534"] "; " ["Pub. L. 118–158, div. E, § 5102" -> "/us/pl/118/158/dE/s5102"] ", Dec. 21, 2024, " ["138 Stat. 1771" -> "/us/stat/138/1771"] "; " ["Pub. L. 119–4, div. C, § 3102" -> "/us/pl/119/4/dC/s3102"] ", Mar. 15, 2025, " ["139 Stat. 46" -> "/us/stat/139/46"] "; " ["Pub. L. 119–60, div. H, title LXXXVI, § 8602" -> "/us/pl/119/60/dH/tLXXXVI/s8602"] ", Dec. 18, 2025, " ["139 Stat. 1938" -> "/us/stat/139/1938"] ".)"
+  note "/us/usc/t6/s124n/note/editorialNotes/pl.119.60/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
-    p "The Presidential Protection Assistance Act of 1976, referred to in subsec. (k)(3)(C)(i)(II), is " ["Pub. L. 94–524" -> "/us/pl/94/524"] ", Oct. 17, 1976, " ["90 Stat. 2475" -> "/us/stat/90/2475"] ", which enacted and amended provisions set out as notes under " ["section 3056 of Title 18" -> "/us/usc/t18/s3056"] ", Crimes and Criminal Procedure. For complete classification of this Act to the Code, see Tables."
-    p ["Section 104 of title 14" -> "/us/usc/t14/s104"] ", referred to in subsec. (k)(3)(C)(iv), was redesignated " ["section 528 of title 14" -> "/us/usc/t14/s528"] " by " ["Pub. L. 115–282, title I, § 105(b)" -> "/us/pl/115/282/tI/s105/b"] ", Dec. 4, 2018, " ["132 Stat. 4200" -> "/us/stat/132/4200"] ", and references to " ["section 104 of title 14" -> "/us/usc/t14/s104"] " deemed to refer to such redesignated section, see " ["section 123(b)(1) of Pub. L. 115–282" -> "/us/pl/115/282/s123/b/1"] ", set out as a References to Sections of Title 14 as Redesignated by " ["Pub. L. 115–282" -> "/us/pl/115/282"] " note preceding " ["section 101 of Title 14" -> "/us/usc/t14/s101"] ", Coast Guard."
-    p "This chapter, referred to in subsec. (l)(1)(A), was in the original “this Act”, meaning " ["Pub. L. 107–296" -> "/us/pl/107/296"] ", Nov. 25, 2002, " ["116 Stat. 2135" -> "/us/stat/116/2135"] ", known as the Homeland Security Act of 2002, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 101 of this title" -> "/us/usc/t6/s101"] " and Tables."
-    hash "76c23189b4e30f55fcdaae9434e121f0adb61184589b7a95a978c85c7f67b056"
+    p "Section 8606(b)(2) of the SAFER SKIES Act, referred to in subsec. (d)(2)(D)(vi), is " ["section 8606(b)(2) of Pub. L. 119–60" -> "/us/pl/119/60/s8606/b/2"] ", div. H, title LXXXVI, which is set out in a note below."
+    p "The Presidential Protection Assistance Act of 1976, referred to in subsec. (l)(3)(C)(i)(II), is " ["Pub. L. 94–524" -> "/us/pl/94/524"] ", Oct. 17, 1976, " ["90 Stat. 2475" -> "/us/stat/90/2475"] ", which enacted and amended provisions set out as notes under " ["section 3056 of Title 18" -> "/us/usc/t18/s3056"] ", Crimes and Criminal Procedure. For complete classification of this Act to the Code, see Tables."
+    p ["Section 104 of title 14" -> "/us/usc/t14/s104"] ", referred to in subsec. (l)(3)(C)(iv), was redesignated " ["section 528 of title 14" -> "/us/usc/t14/s528"] " by " ["Pub. L. 115–282, title I, § 105(b)" -> "/us/pl/115/282/tI/s105/b"] ", Dec. 4, 2018, " ["132 Stat. 4200" -> "/us/stat/132/4200"] ", and references to " ["section 104 of title 14" -> "/us/usc/t14/s104"] " deemed to refer to such redesignated section, see " ["section 123(b)(1) of Pub. L. 115–282" -> "/us/pl/115/282/s123/b/1"] ", set out as a References to Sections of Title 14 as Redesignated by " ["Pub. L. 115–282" -> "/us/pl/115/282"] " note preceding " ["section 101 of Title 14" -> "/us/usc/t14/s101"] ", Coast Guard."
+    p "This chapter, referred to in subsec. (m)(1)(A), was in the original “this Act”, meaning " ["Pub. L. 107–296" -> "/us/pl/107/296"] ", Nov. 25, 2002, " ["116 Stat. 2135" -> "/us/stat/116/2135"] ", known as the Homeland Security Act of 2002, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 101 of this title" -> "/us/usc/t6/s101"] " and Tables."
+    hash "0c8fc6f56830df4e0003d799a83590bbe52d900dd4f1f7e844e30bde95e4521d"
   }
-  note "/us/usc/t6/s124n/note/editorialNotes/pl.119.4/amendments" editorial {
+  note "/us/usc/t6/s124n/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
-    p "2025—Subsec. (i). " ["Pub. L. 119–4" -> "/us/pl/119/4"] " substituted “September 30, 2025” for “March 14, 2025”."
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 8602(1)" -> "/us/pl/119/60/s8602/1"] ", added subsec. (a) and struck out former subsec. (a) which related to the authorities of the Secretary and the Attorney General."
+    p "Subsec. (b)(1)(B). " ["Pub. L. 119–60, § 8602(2)" -> "/us/pl/119/60/s8602/2"] ", substituted “electromagnetic means, and through the use of remote identification broadcast or other means” for “and electromagnetic means”."
+    p "Subsec. (c). " ["Pub. L. 119–60, § 8602(3)" -> "/us/pl/119/60/s8602/3"] ", inserted “pursuant to subsection (a)(1)” after “Attorney General”, designated existing provisions as par. (1) and inserted heading, and added par. (2)."
+    p "Subsec. (d)(1). " ["Pub. L. 119–60, § 8602(4)(A)" -> "/us/pl/119/60/s8602/4/A"] ", substituted “, the Attorney General, or any State, local, Tribal, or territorial law enforcement or correctional agency” for “or the Attorney General”."
+    p "Subsec. (d)(2), (3). " ["Pub. L. 119–60, § 8602(4)(B)" -> "/us/pl/119/60/s8602/4/B"] ", (C), added par. (2) and redesignated former par. (2) as (3)."
+    p "Subsec. (e). " ["Pub. L. 119–60, § 8602(5)(A)" -> "/us/pl/119/60/s8602/5/A"] ", substituted “, the Attorney General, or any State, local, Tribal, or territorial law enforcement or correctional agency” for “or the Attorney General” in introductory provisions."
+    p "Subsec. (e)(3). " ["Pub. L. 119–60, § 8602(5)(B)" -> "/us/pl/119/60/s8602/5/B"] ", substituted “, the Attorney General, or any State, local, Tribal, or territorial law enforcement or correctional agency” for “or the Attorney General” and inserted “, State, local, Tribal, or territorial” after “Federal” and “(as applicable)” after “law”."
+    p "Subsec. (e)(4). " ["Pub. L. 119–60, § 8602(5)(C)" -> "/us/pl/119/60/s8602/5/C"] ", substituted “the Department of Justice, or the State, local, Tribal, or territorial law enforcement or correctional agency” for “or the Department of Justice” in introductory provisions."
+    p "Subsec. (e)(5). " ["Pub. L. 119–60, § 8602(5)(D)" -> "/us/pl/119/60/s8602/5/D"] ", substituted “Tribal” for “tribal” and inserted “other than those of an aeronautical communications system, as allowed for in " ["section 2511(2)(g)(ii)(IV) of title 18" -> "/us/usc/t18/s2511/2/g/ii/IV"] " or information readily available to the public” after “which shall not include communications”."
+    p "Subsec. (g)(3)(G). " ["Pub. L. 119–60, § 8602(6)" -> "/us/pl/119/60/s8602/6"] ", inserted “Tribal, territorial,” after “State,” and “, including those exercised under subsection (a)(2)” after “authorities”."
+    p "Subsec. (i). " ["Pub. L. 119–60, § 8602(8)" -> "/us/pl/119/60/s8602/8"] ", added subsec. (i) and struck out former subsec. (i). Prior to amendment, text read as follows: “The authority to carry out this section with respect to a covered facility or asset specified in subsection (k)(3) shall terminate on September 30, 2025”"
+    p ["Pub. L. 119–4" -> "/us/pl/119/4"] " substituted “September 30, 2025” for “March 14, 2025”."
+    p "Subsec. (j). " ["Pub. L. 119–60, § 8602(8)" -> "/us/pl/119/60/s8602/8"] ", added subsec. (j). Former subsec. (j) redesignated (k)."
+    p "Subsecs. (k), (l). " ["Pub. L. 119–60, § 8602(7)" -> "/us/pl/119/60/s8602/7"] ", redesignated subsecs. (j) and (k) as (k) and (l), respectively."
+    p "Subsec. (l)(3)(C). " ["Pub. L. 119–60, § 8602(9)(A)" -> "/us/pl/119/60/s8602/9/A"] ", inserted “a Federal law enforcement, correctional, and homeland security agency mission necessary to enforce the law, protect the public or to” after “directly relates to”."
+    p "Subsec. (l)(6). " ["Pub. L. 119–60, § 8602(9)(B)" -> "/us/pl/119/60/s8602/9/B"] ", added par. (6) and struck out former par. (6) which read as follows: “For purposes of subsection (a), the term ‘personnel’ means officers and employees of the Department of Homeland Security or the Department of Justice.”"
+    p "Subsec. (l)(9), (10). " ["Pub. L. 119–60, § 8602(9)(C)" -> "/us/pl/119/60/s8602/9/C"] ", added pars. (9) and (10)."
+    p "Subsec. (n). " ["Pub. L. 119–60, § 8602(10)" -> "/us/pl/119/60/s8602/10"] ", added subsec. (n)."
     p "2024—Subsec. (i). " ["Pub. L. 118–158" -> "/us/pl/118/158"] " substituted “March 14, 2025” for “December 20, 2024”."
     p ["Pub. L. 118–83" -> "/us/pl/118/83"] " substituted “December 20, 2024” for “October 1, 2024”."
     p ["Pub. L. 118–63" -> "/us/pl/118/63"] " substituted “October 1, 2024” for “May 11, 2024”."
@@ -522,61 +726,138 @@ module "/us/usc/t6/s124n" {
     p ["Pub. L. 118–35" -> "/us/pl/118/35"] " substituted “March 9, 2024” for “February 3, 2024”."
     p "2023—Subsec. (i). " ["Pub. L. 118–22" -> "/us/pl/118/22"] " substituted “February 3, 2024” for “November 18, 2023”."
     p ["Pub. L. 118–15" -> "/us/pl/118/15"] " substituted “on November 18, 2023” for “on the date that is 4 years after October 5, 2018”."
-    hash "6149d4f07bbd7435622d299ae82f8723396631e69fe7545878ddef8f3c037736"
+    hash "9edf7c43805ec87edfeaf408eecc9f9b1b1d6f1591c0e00d80b4174db0f62878"
   }
   note "/us/usc/t6/s124n/note/statutoryNotes/pl.117.328/termination-date" enacted {
     group statutoryNotes
     topic "terminationDate"
     heading "Termination Date"
-    p ["Pub. L. 117–328, div. F, title V, § 547" -> "/us/pl/117/328/dF/tV/s547"] ", Dec. 29, 2022, " ["136 Stat. 4758" -> "/us/stat/136/4758"] ", provided that:"
-    quoted "/us/pl/117/328/dF/tV/s547" {
-      p "“Section 210G(i) of the Homeland Security Act of 2002 (" ["6 U.S.C. 124n(i)" -> "/us/usc/t6/s124n/i"] ") shall be applied by substituting ‘September 30, 2023’ for ‘the date that is 4 years after the date of enactment of this section [Oct. 5, 2018]’.”"
+    p ["Pub. L. 117–328, div. F, title V, § 547" -> "/us/pl/117/328/dF/tV/s547"] ", Dec. 29, 2022, " ["136 Stat. 4758" -> "/us/stat/136/4758"] ", provided that former subsec. (i) of this section would be applied by substituting “September 30, 2023” for “the date that is 4 years after the date of enactment of this section”."
+    hash "394a5df6451f8cd9823cd2edbc20dcb3e6d0245c407560f99d287766b4b5e869"
+  }
+  note "/us/usc/t6/s124n/note/statutoryNotes/pl.119.60/rulemaking-and-implementation" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rulemaking and Implementation"
+    p ["Pub. L. 119–60, div. H, title LXXXVI, § 8606" -> "/us/pl/119/60/dH/tLXXXVI/s8606"] ", Dec. 18, 2025, " ["139 Stat. 1944" -> "/us/stat/139/1944"] ", provided that:"
+    quoted "/us/pl/119/60/dH/tLXXXVI/s8606" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Rulemaking Authority.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "Not later than 180 days after the date of enactment of this Act [Dec. 18, 2025], the Secretary of Homeland Security and the Attorney General, in coordination with the Secretary of Defense and the Secretary of Transportation, shall develop and publish regulations governing counter-UAS authority for SLTT law enforcement agencies and correctional agencies under this title [see Short Title of 2025 Amendment note set out under " ["section 101 of this title" -> "/us/usc/t6/s101"] "] and the amendments made by this title."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Role of faa.—"
+          content "In carrying out the rulemaking in paragraph (1), the Secretary of Homeland Security and the Attorney General shall coordinate with the Administrator of the Federal Aviation Administration on any aspect of the rulemaking that affects aviation safety, civilian aviation and aerospace operations, aircraft airworthiness, or the use of airspace."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Saving clause.—"
+          content "Nothing in this section shall be construed to vest in the Secretary or the Attorney General any authority of the Secretary of Transportation or the Administrator of the Federal Aviation Administration."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          heading "Authorized equipment and technology.—"
+          content "The Secretary of Homeland Security, the Attorney General, the Secretary of Defense, in coordination with the Administrator of the Federal Aviation Administration, the Chairman of the Federal Communications Commission, and the Administrator of National Telecommunications and Information Administrator shall authorize equipment and technology to be used for actions in subparagraphs (B), (C), (D), and (F) of section 210G(b)(1) of the Homeland Security Act of 2002 [" ["6 U.S.C. 124n(b)(1)" -> "/us/usc/t6/s124n/b/1"] "]."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Training and Compliance.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "The Attorney General, in coordination with the Secretary of Homeland Security, the Secretary of Defense, and the Department of Transportation, shall approve standards for training programs for SLTT law enforcement agencies or correctional agencies for the safe and lawful interception of drones. Such training programs shall include instruction on the legal, operational, and technological aspects of counter-UAS operations."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Compliance audits.—"
+          content "The Attorney General and the Secretary of Homeland Security shall periodically conduct compliance audits to prevent misuse of counter-UAS authority."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          heading "SLTT law enforcement agency.—"
+          content "The term ‘SLTT law enforcement agency’ means a State, local, Tribal, or territorial law enforcement agency."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Correctional agency.—"
+          content "The term ‘correctional agency’ means a Federal, State, local, Tribal, or territorial government body responsible for operating correctional facilities or a private party that is under contract with a State, local, Tribal, or territorial law enforcement agency to operate such facilities."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Correctional facility.—"
+          content "The term ‘correctional facility’ means any jail, prison, or any other penal or detention facility operated by a State, local, Tribal, or territorial law enforcement agency, or by a private party that is under contract with a State, local, Tribal, or territorial law enforcement agency, and used to house individuals who have been arrested, detained, held, or charged with or convicted of criminal offenses.”"
+        }
+      }
     }
-    hash "3266af19ed237a068132a959605922d74db77df3ea6fbd6559466013d144d3b2"
+    hash "6b95629e13fafb2a6760bd6011730b563e96f642ffc6fe484642e6ba0ca498b7"
+  }
+  note "/us/usc/t6/s124n/note/statutoryNotes/pl.119.60/severability" enacted {
+    group statutoryNotes
+    topic "separability"
+    heading "Severability"
+    p ["Pub. L. 119–60, div. H, title LXXXVI, § 8607" -> "/us/pl/119/60/dH/tLXXXVI/s8607"] ", Dec. 18, 2025, " ["139 Stat. 1945" -> "/us/stat/139/1945"] ", provided that:"
+    quoted "/us/pl/119/60/dH/tLXXXVI/s8607" {
+      p "“If any provision of this title [see Short Title of 2025 Amendment note set out under " ["section 101 of this title" -> "/us/usc/t6/s101"] "], or the application of any provision of this title to any person or circumstance is held invalid, the application of such provision or circumstance and the remainder of this title shall not be affected thereby.”"
+    }
+    hash "55669d836ce832e354f6059da70606e592792adae54700e0dfc24af70e46d58a"
   }
   footnote 1 "1" {
     p "So in original. Probably should be “determines”."
   }
   footnote 2 "2" {
-    p "So in original. Probably should be followed by “and”."
+    p "So in original. Probably should be followed by a comma."
   }
   footnote 3 "3" {
-    p "So in original. Probably should be “or”."
+    p "So in original. Probably should be followed by “and”."
   }
   footnote 4 "4" {
-    p "See References in Text note below."
+    p "So in original. Probably should be “or”."
   }
   footnote 5 "5" {
-    p "So in original. Probably should be “meanings”."
+    p "See References in Text note below."
   }
   footnote 6 "6" {
-    p "So in original. The comma probably should not appear."
+    p "So in original. Probably should be “meanings”."
   }
   footnote 7 "7" {
+    p "So in original. The comma probably should not appear."
+  }
+  footnote 8 "8" {
     p "So in original. Probably should be “Federal,”."
   }
-  definition "/us/usc/t6/s124n/k/1" {
+  definition "/us/usc/t6/s124n/l/1" {
     term "appropriate congressional committees"
     kind means
     words "In this section"
     region "/us/usc/t6/s124n"
     basis restated
   }
-  definition "/us/usc/t6/s124n/k/2" {
+  definition "/us/usc/t6/s124n/l/2" {
     term "budget"
     kind means
     words "In this section"
     region "/us/usc/t6/s124n"
     basis restated
   }
-  definition "/us/usc/t6/s124n/k/3" {
+  definition "/us/usc/t6/s124n/l/3" {
     term "covered facility or asset"
     kind means
     words "In this section"
     region "/us/usc/t6/s124n"
     basis restated
   }
-  definition "/us/usc/t6/s124n/k/4" {
+  definition "/us/usc/t6/s124n/l/4" {
     term "electronic communication"
     term "intercept"
     term "oral communication"
@@ -587,29 +868,50 @@ module "/us/usc/t6/s124n" {
     basis restated
     borrowed_from "/us/usc/t18/s2510"
   }
-  definition "/us/usc/t6/s124n/k/5" {
+  definition "/us/usc/t6/s124n/l/5" {
     term "homeland security or justice budget materials"
     kind means
     words "In this section"
     region "/us/usc/t6/s124n"
     basis restated
   }
-  definition "/us/usc/t6/s124n/k/6" {
+  definition "/us/usc/t6/s124n/l/6/A" {
     term "personnel"
     kind means
-    words "For purposes of subsection (a)"
+    words "For purposes of subsection (a)(1)"
     basis unresolved
   }
-  definition "/us/usc/t6/s124n/k/8" {
+  definition "/us/usc/t6/s124n/l/6/B" {
+    term "personnel"
+    kind means
+    words "For purposes of subsection (a)(2)"
+    basis unresolved
+  }
+  definition "/us/usc/t6/s124n/l/8" {
     term "risk-based assessment"
     kind includes
     words "For purposes of this section"
     region "/us/usc/t6/s124n"
     basis restated
   }
+  definition "/us/usc/t6/s124n/l/9" {
+    term "correctional facility"
+    kind means
+    words "In this section"
+    region "/us/usc/t6/s124n"
+    basis restated
+  }
+  definition "/us/usc/t6/s124n/l/10" {
+    term "critical infrastructure"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t6/s124n"
+    basis restated
+    borrowed_from "/us/usc/t42/s5195c"
+  }
   layers {
-    operative "aa81e764c59dd6ce62c8c5380055701f93f42dab255494fba84fe6aced1faa32"
-    enacted "ac84d08a8d8cacea3a1f888498faa553351c03263691c5e03c189bf1a6e25ab2"
-    editorial "4c755187ef557b486182901643efe860a726d14e573c2d2ac9eec17eec007ed2"
+    operative "e8af372dc1b73ff359c26113c07f8e745236c1c25bed8da6a132428d7afa5136"
+    enacted "607bda0f462ef6c9b7fe49b840aa36fb68e7e6c522348ec0192a529e47ceaf62"
+    editorial "13e1c2505cf3ba2043ebde889057e792d271f929da2ca4b4b9129302018798f6"
   }
 }

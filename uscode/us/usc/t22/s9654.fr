@@ -9,20 +9,42 @@ module "/us/usc/t22/s9654" {
     chapeau "The Corporation shall—"
     provision "/us/usc/t22/s9654/1" paragraph {
       num "1" "(1)"
-      content "maintain a user-friendly, publicly available, machine-readable database with detailed project-level information, as appropriate and to the extent practicable, including a description of the support provided by the Corporation under subchapter II of this chapter, including, to the extent feasible, the information included in the report to Congress under " ["section 9653 of this title" -> "/us/usc/t22/s9653"] " and project-level performance metrics; and"
-      hash "830506ff4b120189d32d818a36dbf4552ec208ab2fd1cbce535a340b6ff60512"
+      chapeau "maintain a user-friendly, publicly available, machine-readable database with detailed project-level information, as appropriate and to the extent practicable, including a description of the support provided by the Corporation under subchapter II of this chapter, which shall include, to the greatest extent feasible for each project—"
+      provision "/us/usc/t22/s9654/1/A" subparagraph {
+        num "A" "(A)"
+        content "the information included in the report to Congress under " ["section 9653 of this title" -> "/us/usc/t22/s9653"] ";"
+        hash "7b5bd7578a857638c90868427116443d93b038c9a30b665245324b4b778dc2f7"
+      }
+      provision "/us/usc/t22/s9654/1/B" subparagraph {
+        num "B" "(B)"
+        content "project-level performance metrics; and"
+        hash "c41e9b3b858976046abaff0a33b90d286abb5e272dcf7eb6c97e699f1f2d8723"
+      }
+      provision "/us/usc/t22/s9654/1/C" subparagraph {
+        num "C" "(C)"
+        content "a description of the development impact of the project, including anticipated impact prior to initiation of the project and assessed impact during and after the completion of the project; and"
+        hash "35f375c0746a180045b5b21c7281216e8d8d8efc45a0ec79e7b4544860329629"
+      }
+      hash "63f9a0519f8fd689f962facc603945954cf806fdf2b0c5f78158e1168632a9b4"
     }
     provision "/us/usc/t22/s9654/2" paragraph {
       num "2" "(2)"
       content "include a clear link to information about each project supported by the Corporation under subchapter II of this chapter on the internet website of the Department of State, “ForeignAssistance.gov”, or a successor website or other online publication."
       hash "d3fe4b44116bd7224f38bcbea4a814a377b799486faf734934a4f36e33450b8f"
     }
-    hash "0ac708a4b6d0227e2b681dfaf16b547f30433ffcc888a8f39a8aafc691dbe1ef"
+    hash "adec055c3c668e4c358aeacbb72f14137228408eec17551233f8fb1a0687e4fb"
   }
-  credit "(" ["Pub. L. 115–254, div. F, title IV, § 1444" -> "/us/pl/115/254/dF/tIV/s1444"] ", Oct. 5, 2018, " ["132 Stat. 3506" -> "/us/stat/132/3506"] ".)"
+  credit "(" ["Pub. L. 115–254, div. F, title IV, § 1444" -> "/us/pl/115/254/dF/tIV/s1444"] ", Oct. 5, 2018, " ["132 Stat. 3506" -> "/us/stat/132/3506"] "; " ["Pub. L. 119–60, div. H, title LXXXVII, § 8756" -> "/us/pl/119/60/dH/tLXXXVII/s8756"] ", Dec. 18, 2025, " ["139 Stat. 1967" -> "/us/stat/139/1967"] ".)"
+  note "/us/usc/t22/s9654/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Par. (1). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " amended par. (1) generally. Prior to amendment, par. (1) read as follows: “maintain a user-friendly, publicly available, machine-readable database with detailed project-level information, as appropriate and to the extent practicable, including a description of the support provided by the Corporation under subchapter II of this chapter, including, to the extent feasible, the information included in the report to Congress under " ["section 9653 of this title" -> "/us/usc/t22/s9653"] " and project-level performance metrics; and”."
+    hash "6a10506e36be927bde4fb517b687c216db0cfe1d0bd51391eea2e28d474da6a8"
+  }
   layers {
-    operative "0ac708a4b6d0227e2b681dfaf16b547f30433ffcc888a8f39a8aafc691dbe1ef"
+    operative "adec055c3c668e4c358aeacbb72f14137228408eec17551233f8fb1a0687e4fb"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "2466fc99e62bfc146b99f6eba1989e47322749e89e61bfa073b0b70529129651"
+    editorial "be25191c9119ddb88c2d596d9620ceddafe5ec857b88196e4f4b4ed332f02f83"
   }
 }

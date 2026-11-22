@@ -15,8 +15,18 @@ module "/us/usc/t10/s500e" {
     provision "/us/usc/t10/s500e/b" subsection {
       num "b" "(b)"
       heading "Function.—"
-      content "The operational lead shall be responsible for synchronizing, assessing, and making recommendations to the Chairman of the Joint Chiefs of Staff with respect to the readiness of the combatant commands to conduct joint electromagnetic spectrum operations."
-      hash "5589a4991c26ab968ef67d40e95db217417e362cf36f3275318eece3a54aedf4"
+      chapeau "The operational lead shall be responsible for—"
+      provision "/us/usc/t10/s500e/b/1" paragraph {
+        num "1" "(1)"
+        content "synchronizing, assessing, and making recommendations to the Chairman of the Joint Chiefs of Staff with respect to the readiness of the combatant commands to conduct joint electromagnetic spectrum operations; and"
+        hash "df9deed591e5b7139ebae193a67809fee904705ca1c0b9860d1aeaa77cf8769a"
+      }
+      provision "/us/usc/t10/s500e/b/2" paragraph {
+        num "2" "(2)"
+        content "the evaluation of tactics, techniques, and procedures for dynamic spectrum sharing technologies for joint electromagnetic operations."
+        hash "ee18cc628312648f2b78ad3c5eb1da04a6ba8ad8b05dc5f8d93cb35256ff2285"
+      }
+      hash "21458133f137a860a1b8483efe0c73f0f7e3ff69782a754538227be607c2c5d1"
     }
     provision "/us/usc/t10/s500e/c" subsection {
       num "c" "(c)"
@@ -39,14 +49,24 @@ module "/us/usc/t10/s500e" {
       }
       provision "/us/usc/t10/s500e/c/4" paragraph {
         num "4" "(4)"
-        content "Such other matters as the Chairman considers important to ensuring that the combatant commands are capable of conducting such operations."
-        hash "20d731b1b098b422de05916e8d03a4eb9424eec85e37915bedd20d80e5cd2b83"
+        content "An assessment of any current gaps in evaluation mechanisms for future joint use of dynamic spectrum sharing technologies."
+        hash "1316464cb32aa12727c0d2a535a2be84bac579d39954d6d983baeb8970d8a8fd"
       }
-      hash "bc28dbda985831cb13d9524b98f059cb749102f91f700676394650395675356b"
+      provision "/us/usc/t10/s500e/c/5" paragraph {
+        num "5" "(5)"
+        content "The feasibility and advisability of establishing designated virtual ranges for the evaluation of tactics, techniques, and procedures for dynamic spectrum sharing technologies."
+        hash "79eecd8a48ce12f6b4bdf16a71e9896ef86b6b5fd5dcf1095ca7af1eb406b935"
+      }
+      provision "/us/usc/t10/s500e/c/6" paragraph {
+        num "6" "(6)"
+        content "Such other matters as the Chairman considers important to ensuring that the combatant commands are capable of conducting such operations."
+        hash "c0098c815bbb3974059b52456a72656ed6ab23786a038cb7c2d0021bf2a32580"
+      }
+      hash "526ce75404069a815ae92e2e93ab101db1f41c6bfd5aa4ae67e0928a124531c7"
     }
-    hash "30e1c59b9cc72bd218ad05355ae13f83096d2a938e1260223a81a083da4f24f3"
+    hash "4b103810184dda3e7bb1cfd8841c6864cc113cad80ac37c5d9f46596e2f01df5"
   }
-  credit "(Added " ["Pub. L. 118–31, div. A, title XVI, § 1682(a)" -> "/us/pl/118/31/dA/tXVI/s1682/a"] ", Dec. 22, 2023, " ["137 Stat. 616" -> "/us/stat/137/616"] ", § 505; renumbered § 500e, " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(10)" -> "/us/pl/118/159/dA/tXVII/s1701/a/10"] ", Dec. 23, 2024, " ["138 Stat. 2203" -> "/us/stat/138/2203"] ".)"
+  credit "(Added " ["Pub. L. 118–31, div. A, title XVI, § 1682(a)" -> "/us/pl/118/31/dA/tXVI/s1682/a"] ", Dec. 22, 2023, " ["137 Stat. 616" -> "/us/stat/137/616"] ", § 505; renumbered § 500e, " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(10)" -> "/us/pl/118/159/dA/tXVII/s1701/a/10"] ", Dec. 23, 2024, " ["138 Stat. 2203" -> "/us/stat/138/2203"] "; amended " ["Pub. L. 119–60, div. A, title XVI, § 1681" -> "/us/pl/119/60/dA/tXVI/s1681"] ", Dec. 18, 2025, " ["139 Stat. 1203" -> "/us/stat/139/1203"] ".)"
   note "/us/usc/t10/s500e/note/editorialNotes/pl.118.31/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -54,16 +74,18 @@ module "/us/usc/t10/s500e" {
     p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2024, referred to in subsec. (a), is the date of enactment of " ["Pub. L. 118–31" -> "/us/pl/118/31"] ", which was approved Dec. 22, 2023."
     hash "80d2f521031ed28a8f2d23abd818a7fb89d99e6bf733de3e603371fb83bf3bf8"
   }
-  note "/us/usc/t10/s500e/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s500e/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (b). " ["Pub. L. 119–60, § 1681(1)" -> "/us/pl/119/60/s1681/1"] ", substituted “responsible for—” for “responsible for” and “; and” for period at end, inserted par. (1) designation before “synchronizing”, and added par. (2)."
+    p "Subsec. (c)(4) to (6). " ["Pub. L. 119–60, § 1681(2)" -> "/us/pl/119/60/s1681/2"] ", added pars. (4) and (5) and redesignated former par. (4) as (6)."
     p "2024—" ["Pub. L. 118–159" -> "/us/pl/118/159"] " renumbered " ["section 505 of this title" -> "/us/usc/t10/s505"] ", relating to establishment of an Electromagnetic Spectrum Enterprise Operational Lead for Joint Electromagnetic Spectrum Operations, as this section."
-    hash "70731a2e5903ecb961353736496e226bd5a4e5d0af43895d713c53aa449ed21c"
+    hash "db454f187890e85584c187584470ade4876e7111bca686f8fa14e92d9f881182"
   }
   layers {
-    operative "30e1c59b9cc72bd218ad05355ae13f83096d2a938e1260223a81a083da4f24f3"
+    operative "4b103810184dda3e7bb1cfd8841c6864cc113cad80ac37c5d9f46596e2f01df5"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "c79dd4deeb0a6909fe2e981f7d34167a8ada03651f4e637a14a3c6047916c105"
+    editorial "309a655351f700bdab3f5e2295497e85c16a91393ef7ea618a797b7c409cd136"
   }
 }

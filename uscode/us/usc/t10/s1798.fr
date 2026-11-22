@@ -94,9 +94,15 @@ module "/us/usc/t10/s1798" {
       content "To provide financial assistance under this subsection, the Secretary of Defense may use any funds appropriated to the Department of Defense for operation and maintenance."
       hash "1e7ef7f4be153e93df88e777586a9bce290a95af52b3af5041dd4cef9d443496"
     }
-    hash "88f67a13ae118ec6009d6c2c9b0d640563dbfaef1f968f0a4ff0cfd9e16637ca"
+    provision "/us/usc/t10/s1798/d" subsection {
+      num "d" "(d)"
+      heading "Annual Review of Amount of Assistance.—"
+      content "The Secretary shall annually review the amount of financial assistance provided under this section, including the maximum amount of financial assistance per month per child that the Secretary authorizes to be provided to eligible providers under this section."
+      hash "621dcccf2268eae3bf6904ea2a4cc2aa5785a478dd36f41d9417ae9fd3cd927b"
+    }
+    hash "d4834e99e3689d2b1a4d618642e36f9249c4abc0380dc5395d0ac660b94099ba"
   }
-  credit "(Added " ["Pub. L. 106–65, div. A, title V, § 584(a)(1)(B)" -> "/us/pl/106/65/dA/tV/s584/a/1/B"] ", Oct. 5, 1999, " ["113 Stat. 634" -> "/us/stat/113/634"] "; amended " ["Pub. L. 107–314, div. A, title X, § 1041(a)(6)" -> "/us/pl/107/314/dA/tX/s1041/a/6"] ", Dec. 2, 2002, " ["116 Stat. 2645" -> "/us/stat/116/2645"] "; " ["Pub. L. 116–92, div. A, title VI, § 624" -> "/us/pl/116/92/dA/tVI/s624"] ", Dec. 20, 2019, " ["133 Stat. 1428" -> "/us/stat/133/1428"] ".)"
+  credit "(Added " ["Pub. L. 106–65, div. A, title V, § 584(a)(1)(B)" -> "/us/pl/106/65/dA/tV/s584/a/1/B"] ", Oct. 5, 1999, " ["113 Stat. 634" -> "/us/stat/113/634"] "; amended " ["Pub. L. 107–314, div. A, title X, § 1041(a)(6)" -> "/us/pl/107/314/dA/tX/s1041/a/6"] ", Dec. 2, 2002, " ["116 Stat. 2645" -> "/us/stat/116/2645"] "; " ["Pub. L. 116–92, div. A, title VI, § 624" -> "/us/pl/116/92/dA/tVI/s624"] ", Dec. 20, 2019, " ["133 Stat. 1428" -> "/us/stat/133/1428"] "; " ["Pub. L. 119–60, div. A, title VI, § 641" -> "/us/pl/119/60/dA/tVI/s641"] ", Dec. 18, 2025, " ["139 Stat. 912" -> "/us/stat/139/912"] ".)"
   note "/us/usc/t10/s1798/note/editorialNotes/nolaw/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -104,15 +110,122 @@ module "/us/usc/t10/s1798" {
     p "A prior section 1798 was renumbered " ["section 1800 of this title" -> "/us/usc/t10/s1800"] "."
     hash "a6c0a70dda3c7fd399d5c21f7b6ec168c6bb336af9c1cdbaa3c439ed9ecf8b07"
   }
-  note "/us/usc/t10/s1798/note/editorialNotes/pl.116.92/amendments" editorial {
+  note "/us/usc/t10/s1798/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (d). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subsec. (d)."
     p "2019—Subsec. (a). " ["Pub. L. 116–92" -> "/us/pl/116/92"] " inserted “, survivors of members of the armed forces who die in combat-related incidents in the line of duty,” after “armed forces” in introductory provisions."
     p "2002—Subsec. (d). " ["Pub. L. 107–314" -> "/us/pl/107/314"] " struck out heading and text of subsec. (d). Text read as follows:"
     p "“(1) Every two years the Secretary of Defense shall submit to Congress a report on the exercise of authority under this section. The report shall include an evaluation of the effectiveness of that authority for meeting the needs of members of the armed forces or employees of the Department of Defense for child care services and youth program services. The report may include any recommendations for legislation that the Secretary considers appropriate to enhance the capability of the Department of Defense to meet those needs."
     p "“(2) A biennial report under this subsection may be combined with the biennial report under " ["section 1799(d) of this title" -> "/us/usc/t10/s1799/d"] " into a single report for submission to Congress.”"
-    hash "0c0302ac636b2498f14705099fafbaa24c1333460eac82162d97853594148143"
+    hash "faff412a21a2c72c5a685f11e5fde4aabacef92720bc5ff531bf8398ca4dc6a5"
+  }
+  note "/us/usc/t10/s1798/note/statutoryNotes/pl.119.60/pilot-program-to-increase-payments-for-child-care-services-i" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Pilot Program To Increase Payments for Child Care Services in High-Cost Areas"
+    p ["Pub. L. 119–60, div. A, title V, § 589D" -> "/us/pl/119/60/dA/tV/s589D"] ", Dec. 18, 2025, " ["139 Stat. 898" -> "/us/stat/139/898"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tV/s589D" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Establishment.—"
+        content "The Secretary may establish a pilot program to increase the maximum amount of financial assistance per month per child that the Secretary authorizes to be provided to eligible providers under " ["section 1798 of title 10" -> "/us/usc/t10/s1798"] ", United States Code, for services provided to children who are two years old or younger in accordance with this section."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Requirements.—"
+        chapeau "If the Secretary establishes a pilot program under subsection (a), the Secretary—"
+        level paragraph {
+          num "1" "“(1)"
+          content "shall provide for an increased maximum amount of financial assistance under the pilot program in each area with high child care services costs, as determined by the Secretary; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "may provide for such increased maximum amount of financial assistance in other areas as the Secretary considers appropriate."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Reports.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Annual reports.—"
+          chapeau "Not later than one year after the establishment of the pilot program under this subsection, and annually thereafter until the date of the termination of the pilot program, the Secretary shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a report on the pilot program that includes—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "the number of families with respect to whom the Secretary has increased the maximum amount of financial assistance per month per child being provided under the pilot program, disaggregated by location;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "the methodology for determining the areas that should receive an increased amount of financial assistance per month per child under the pilot program;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "the number of areas the Secretary determined should receive such increased amount of financial assistance;"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "the total amount of financial assistance provided under the pilot program with respect to such families, disaggregated by location;"
+          }
+          level subparagraph {
+            num "E" "“(E)"
+            content "the total amount of financial assistance that would have been provided with respect to such families without the increase under the pilot program, disaggregated by location;"
+          }
+          level subparagraph {
+            num "F" "“(F)"
+            chapeau "the determination of the Secretary as to whether additional funding under the pilot program—"
+            level clause {
+              num "i" "“(i)"
+              content "helped reduce child care costs for applicable military families;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "increased child care provider participation in the financial assistance available under this section; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "increased access to infant and toddler care for military families;"
+            }
+          }
+          level subparagraph {
+            num "G" "“(G)"
+            content "the determination of the Secretary with respect to the feasibility of expanding the pilot program to all communities;"
+          }
+          level subparagraph {
+            num "H" "“(H)"
+            content "any challenges identified by the Secretary in carrying out the pilot program;"
+          }
+          level subparagraph {
+            num "I" "“(I)"
+            content "legislation or administrative action that the Secretary determines necessary to make the pilot program permanent; and"
+          }
+          level subparagraph {
+            num "J" "“(J)"
+            content "any other information the Secretary determines appropriate."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Final report.—"
+          chapeau "Not later than 90 days after the date of the termination of the pilot program, the Secretary shall submit to the congressional defense committees a report that includes—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "the elements specified in subparagraphs (A) through (J) of paragraph (3) [sic; probably should be “paragraph (1)”]; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "the recommendation of the Secretary as to whether to make the pilot program permanent."
+          }
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Termination.—"
+        content "The pilot program established under this subsection shall terminate on the date that is five years after the date on which such program is established.”"
+      }
+    }
+    hash "5cae9ed9c0de7ae942cf79119c7c21cd13777da5d2ea72c69becf58510d01036"
   }
   note "/us/usc/t10/s1798/note/statutoryNotes/pl.118.159/child-care-services-and-youth-program-services-for-dependent" enacted {
     group statutoryNotes
@@ -173,8 +286,8 @@ module "/us/usc/t10/s1798" {
     hash "fc6f4b2374ac32479aae9fce0fa77c373bb5bfb6e54a57c1b25941b6f7da3663"
   }
   layers {
-    operative "88f67a13ae118ec6009d6c2c9b0d640563dbfaef1f968f0a4ff0cfd9e16637ca"
-    enacted "ae6101f196c7e421279f02d1a6d0d87b1a909100e5b0c30be414a062079b8f07"
-    editorial "d76938dff4bac5ede1fa7a5853f91d9e5c328a7e634f5442898f21598ca45b89"
+    operative "d4834e99e3689d2b1a4d618642e36f9249c4abc0380dc5395d0ac660b94099ba"
+    enacted "ec5e06390f609839da66d2055fcf19a104d3eb4aaa005ddf97da9f27d1c79324"
+    editorial "18769fc13305aa5a585f9ae567b532b64c3a0ffa1d1b276a38dfae249a83aa27"
   }
 }

@@ -154,12 +154,32 @@ module "/us/usc/t10/s9062" {
       num "j" "(j)"
       provision "/us/usc/t10/s9062/j/1" paragraph {
         num "1" "(1)"
-        content "Except as provided in paragraph (2), the Secretary of the Air Force shall maintain a total aircraft inventory of air refueling tanker aircraft of not less than 466 aircraft."
-        hash "5e4abeb5df89dd2a5bdf01eb43222fa78741b1a2a42f93d6452ea76efb48ef21"
+        chapeau "Except as provided in paragraphs (2) and (3), the Secretary of the Air Force shall maintain a total aircraft inventory of air refueling tanker aircraft—"
+        provision "/us/usc/t10/s9062/j/1/A" subparagraph {
+          num "A" "(A)"
+          content "of not less than 466 aircraft during the period ending on September 30, 2026;"
+          hash "de9f590ca32c6ec338cb77feddbb86f6baf13181240e1b52db3d7509632c642e"
+        }
+        provision "/us/usc/t10/s9062/j/1/B" subparagraph {
+          num "B" "(B)"
+          content "of not less than 478 aircraft during the period beginning on October 1, 2026, and ending on September 30, 2027;"
+          hash "312d961ff15b610e9931ec28cf36366aeac586f835a6371f4add43801955945a"
+        }
+        provision "/us/usc/t10/s9062/j/1/C" subparagraph {
+          num "C" "(C)"
+          content "of not less than 490 aircraft during the period beginning on October 1, 2027, and ending on September 30, 2028; and"
+          hash "3770774c0390b1977ebedf909ca36e5918929965f97fe370bbccc2a4bfcbc70b"
+        }
+        provision "/us/usc/t10/s9062/j/1/D" subparagraph {
+          num "D" "(D)"
+          content "of not less than 502 aircraft beginning on October 1, 2028."
+          hash "4069c435ec046181f530df93d7fa01f28c437c99c13431174284af1fb264ccc2"
+        }
+        hash "25d852c12c176a19a080ba290608f75b83f10a696097bfd8a6fbdf6f6dc891c0"
       }
       provision "/us/usc/t10/s9062/j/2" paragraph {
         num "2" "(2)"
-        chapeau "The Secretary of the Air Force may reduce the number of air refueling tanker aircraft in the total aircraft inventory of the Air Force below 466 only if—"
+        chapeau "The Secretary of the Air Force may reduce the number of air refueling tanker aircraft in the total aircraft inventory of the Air Force below the applicable level specified in paragraph (1) only if—"
         provision "/us/usc/t10/s9062/j/2/A" subparagraph {
           num "A" "(A)"
           content "the Secretary certifies to the congressional defense committees that such reduction is justified by the results of the mobility capability and requirements study conducted under section 144(b) of the National Defense Authorization Act for Fiscal Year 2018 (" ["Public Law 115–91" -> "/us/pl/115/91"] "); and"
@@ -170,24 +190,29 @@ module "/us/usc/t10/s9062" {
           content "a period of 30 days has elapsed following the date on which the certification is made to the congressional defense committees under subparagraph (A)."
           hash "e178542e61f5c05a3e900b83b5235a4a8435124d53d17ea4a9b9fb86ed425600"
         }
-        hash "9a4a01f47860875419fd8feadede459ba1b7a44dbc59e0f26a99c82b5a057b50"
+        hash "5d1fd9a41b92e8f2cc9924d3e7a1b12c5b864a079efbe3dccd4b8bcb8a95b357"
       }
       provision "/us/usc/t10/s9062/j/3" paragraph {
         num "3" "(3)"
+        content "In the case of a KC–135 aircraft that is replaced in the aircraft inventory by a KC–46 aircraft, the Secretary of the Air Force may reassign the KC–135 aircraft to any Air Refueling Wing that has the capacity to expand its aircraft inventory to include such reassigned aircraft. In determining whether an Air Refueling Wing has the capacity to so expand its inventory, the Secretary shall consider, among other things, the capacity of the Air Refueling Wing to man the additional aircraft and support pilot training requirements for the additional aircraft."
+        hash "4c7eaa97802201356013b29c0b46a9d3576148814e477b98090a72c849da3591"
+      }
+      provision "/us/usc/t10/s9062/j/4" paragraph {
+        num "4" "(4)"
         chapeau "In this subsection:"
-        provision "/us/usc/t10/s9062/j/3/A" subparagraph {
+        provision "/us/usc/t10/s9062/j/4/A" subparagraph {
           num "A" "(A)"
           content "The term “air refueling tanker aircraft” means an aircraft that has as its primary mission the refueling of other aircraft."
           hash "d6993ef4e63b8394ab5d186fd31b134ec9647341588e8ecc632f6bc878b8880c"
         }
-        provision "/us/usc/t10/s9062/j/3/B" subparagraph {
+        provision "/us/usc/t10/s9062/j/4/B" subparagraph {
           num "B" "(B)"
           content "The term “total aircraft inventory” means aircraft authorized to a flying unit for operations or training."
           hash "62158f3a8606485ceb0784765ac97fbb1276565fec659d85cc16191677dbea81"
         }
-        hash "e65d6d41c3791b68223bdb793dea05e8a47cfe7631b19112d76b0c5599b5f2ff"
+        hash "aef4a817c122a45d4f6f9e2a6e143348969ce8191889d26ae3fed453716f31eb"
       }
-      hash "5c4a5d36a2c77db8b904d4b328f31505df2efb2059d257e094d9ac62ff5bf507"
+      hash "698a7293366867c4be2f800a1fe58a5137e2d53f30ed3aed000ffcddd0f58f35"
     }
     provision "/us/usc/t10/s9062/k" subsection {
       num "k" "(k)"
@@ -227,36 +252,51 @@ module "/us/usc/t10/s9062" {
       num "l" "(l)"
       provision "/us/usc/t10/s9062/l/1" paragraph {
         num "1" "(1)"
-        chapeau "During the period beginning on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2024 and ending on September 30, 2029, the Secretary of the Air Force may not—"
+        chapeau "During the covered period, the Secretary of the Air Force may not retire more than a total of 51 F–15E aircraft as follows:"
         provision "/us/usc/t10/s9062/l/1/A" subparagraph {
           num "A" "(A)"
-          content "retire more than 68 F–15E aircraft;"
-          hash "5876c12d5e88fe2dd670b928b21dd9a2ef0cc5353689c39ab41101c0e03d507a"
+          content "From the beginning of the covered period through the end of fiscal year 2026, the Secretary may not retire any F–15E aircraft."
+          hash "d2383037a560812d0a4febb2a33afc8e931f6b50a65ffeb9f7ea5df0374b227a"
         }
         provision "/us/usc/t10/s9062/l/1/B" subparagraph {
           num "B" "(B)"
-          content "reduce funding for unit personnel or weapon system sustainment activities for retained F–15E aircraft in a manner that presumes future congressional authority to divest such aircraft; or"
-          hash "4fd7ef069e25f86d9404e301cf713c3bb0620b07a74bc535dddb638e732f8508"
+          content "In fiscal year 2027, the Secretary may not retire more than 21 F–15E aircraft."
+          hash "aaaa3da15bf1b2da7788c20796e9fb5442e5ad643994a0c02851d1ee32dfbf1e"
         }
         provision "/us/usc/t10/s9062/l/1/C" subparagraph {
           num "C" "(C)"
-          content "keep an F–15E aircraft (other than an aircraft identified for retirement under subparagraph (A)) in a status considered excess to the requirements of the possessing command and awaiting disposition instructions (commonly referred to as “XJ” status)."
-          hash "8322acd3e787d3089bb61b4c8c5818047d865ffbed62d9e513668a9d445ddbda"
+          content "In fiscal year 2028, the Secretary may not retire more than 30 F–15E aircraft."
+          hash "84f39c46767e80637dd40985036b298b4aa2015d5c97b5eb1af094c4da00607c"
         }
-        hash "a357beb758f34bd01af676a97f62c7cc7c7b3a33b4b39cf546b20060cbdcdeec"
+        hash "5cd3d936d79ac706371ebc7ddc8c59a816e3cdbc17da248b0e5d30f3b9678417"
       }
       provision "/us/usc/t10/s9062/l/2" paragraph {
         num "2" "(2)"
-        content "The prohibition under paragraph (1) shall not apply to individual F–15E aircraft that the Secretary of the Air Force determines, on a case-by-case basis, to be no longer mission capable and uneconomical to repair because of aircraft accidents, mishaps, or excessive material degradation and non-airworthiness status of certain aircraft."
-        hash "a404c929800c58d60ae84b2b3d6ce4b79018bc6b657f340085cf85d13bd6dcae"
+        chapeau "During the covered period the Secretary of the Air Force may not—"
+        provision "/us/usc/t10/s9062/l/2/A" subparagraph {
+          num "A" "(A)"
+          content "reduce funding for unit personnel or weapon system sustainment activities for retained F–15E aircraft in a manner that presumes future congressional authority to divest such aircraft; or"
+          hash "37e60e0b35674e7a96ef6ec4740c70ea2bb2c240df7e7dda7739e9bdc1b6274e"
+        }
+        provision "/us/usc/t10/s9062/l/2/B" subparagraph {
+          num "B" "(B)"
+          content "keep an F–15E aircraft (other than an aircraft identified for retirement under paragraph (1)) in a status considered excess to the requirements of the possessing command and awaiting disposition instructions (commonly referred to as “XJ” status)."
+          hash "1b8a3a3100f093cd83a78ee41f770f7ef4a6388f5e020072e83ccd8b942ed385"
+        }
+        hash "fc9adfe8ab02b3f294e8fcc676981718d106e0fb901ba45f2e0bfed0b965c868"
       }
-      hash "46a3ab768b517d9df83e4b4bd10bdb55e7daba9c3da5396976c0baf021b14b6d"
+      provision "/us/usc/t10/s9062/l/3" paragraph {
+        num "3" "(3)"
+        content "In this subsection, the term “covered period” means the period beginning on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2026 and ending on September 30, 2030."
+        hash "f48a8d1de5cf8782623834d95c7306ce6cac293995b60270f020086d5ddedb14"
+      }
+      hash "bc29fb80a48315a3276337a68bfcb28ded8b5a01b05a79f50eea8fbeb230a3c2"
     }
     provision "/us/usc/t10/s9062/m" subsection {
       num "m" "(m)"
       provision "/us/usc/t10/s9062/m/1" paragraph {
         num "1" "(1)"
-        chapeau "During the period beginning on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2024 and ending on September 30, 2029, the Secretary of the Air Force may not—"
+        chapeau "During the period beginning on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2024 and ending on September 30, 2030, the Secretary of the Air Force may not—"
         provision "/us/usc/t10/s9062/m/1/A" subparagraph {
           num "A" "(A)"
           content "retire an RQ–4 aircraft;"
@@ -277,18 +317,52 @@ module "/us/usc/t10/s9062" {
           content "decrease the total aircraft inventory of RQ–4 aircraft below 10 aircraft."
           hash "4b1e82bc5db30b5a40fa4f59b9a7f92cdb955ac3af8f71ab41f484d5342a6efb"
         }
-        hash "8269544126330ed9fa4ec95f9c49331ed96f5f6af3daa8d3060b8aa85120e6a9"
+        hash "270eded7d08f889031e794e763f758a766bb16a81476500eee75e1d9c241276e"
       }
       provision "/us/usc/t10/s9062/m/2" paragraph {
         num "2" "(2)"
         content "The prohibition under paragraph (1) shall not apply to individual RQ–4 aircraft that the Secretary of the Air Force determines, on a case-by-case basis, to be no longer mission capable and uneconomical to repair because of aircraft accidents, mishaps, or excessive material degradation and non-airworthiness status of certain aircraft."
         hash "f94464883547dcf285503ca2247aab62fa36372922ad40cc4495c0f2e8c6a476"
       }
-      hash "5cf15a9f43ebe910c7c4348814482bec73713e1f3321f65809db58af30a6d9d8"
+      hash "d7b53dfda3934b0d61abaeef12cb4c81db2a943c7018f3cc9dd7d87119604c35"
     }
-    hash "586079aebbb37d47a686d2649bb2625d501f242ae805ef43ad6fb808259241b0"
+    provision "/us/usc/t10/s9062/n" subsection {
+      num "n" "(n)"
+      provision "/us/usc/t10/s9062/n/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of the Air Force shall maintain a total inventory of intercontinental ballistic missiles sufficient to ensure that not fewer than 400 such missiles are operationally available."
+        hash "ceb8bab39959b3c5797251c5afcec2fd898f07ed2a5c751609e24dcef964a760"
+      }
+      provision "/us/usc/t10/s9062/n/2" paragraph {
+        num "2" "(2)"
+        chapeau "Such intercontinental ballistic missiles shall be deployed among not fewer than 150 launch facilities dispersed across each of the following locations (for a total of not fewer than 450):"
+        provision "/us/usc/t10/s9062/n/2/A" subparagraph {
+          num "A" "(A)"
+          content "Francis E. Warren Air Force Base, Laramie County, Wyoming."
+          hash "ddfea1b9dbce45e75814687b76653b6e90b5dea8cd763162ff737e13993ac0f0"
+        }
+        provision "/us/usc/t10/s9062/n/2/B" subparagraph {
+          num "B" "(B)"
+          content "Malmstrom Air Force Base, Cascade County, Montana."
+          hash "0ece03986f5a98d662c780440182f00ae584b10898aa4eec11f6a584c04c6f5a"
+        }
+        provision "/us/usc/t10/s9062/n/2/C" subparagraph {
+          num "C" "(C)"
+          content "Minot Air Force Base, Ward County, North Dakota."
+          hash "affcca70f1f870c0cc54015f57f347e54fb692837d579d62421080aff56943c0"
+        }
+        hash "fba66e7a8f3154a52310e1063d63ff947648cddb83a7b146dc6a8f97899bb058"
+      }
+      provision "/us/usc/t10/s9062/n/3" paragraph {
+        num "3" "(3)"
+        content "In this subsection, the term “intercontinental ballistic missile” means any combination of the LGM–30G Minuteman III intercontinental ballistic missile or the LGM–35A Sentinel intercontinental ballistic missile."
+        hash "4a7089ea55f4c61e89ed696d03af60c1de0f926f7a3b765a36f1f87692607dcf"
+      }
+      hash "e5ff15e39628fb38340e2c6be8d7725638da680d813aee99c48a61fdd5419b21"
+    }
+    hash "2fec2f120ab95d5a03638a622f282b49b0c6f372188faa13aaa16cc61e6f9d11"
   }
-  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 493" -> "/us/stat/70A/493"] ", § 8062; " ["Pub. L. 96–513, title V, § 504(4)" -> "/us/pl/96/513/tV/s504/4"] ", Dec. 12, 1980, " ["94 Stat. 2916" -> "/us/stat/94/2916"] "; " ["Pub. L. 99–433, title I, § 110(g)(10)" -> "/us/pl/99/433/tI/s110/g/10"] ", Oct. 1, 1986, " ["100 Stat. 1004" -> "/us/stat/100/1004"] "; " ["Pub. L. 100–26, § 7(g)(3)" -> "/us/pl/100/26/s7/g/3"] ", Apr. 21, 1987, " ["101 Stat. 282" -> "/us/stat/101/282"] "; " ["Pub. L. 100–180, div. A, title XIII, § 1314(b)(9)" -> "/us/pl/100/180/dA/tXIII/s1314/b/9"] ", Dec. 4, 1987, " ["101 Stat. 1176" -> "/us/stat/101/1176"] "; " ["Pub. L. 109–163, div. A, title X, § 1057(a)(6)" -> "/us/pl/109/163/dA/tX/s1057/a/6"] ", Jan. 6, 2006, " ["119 Stat. 3441" -> "/us/stat/119/3441"] "; " ["Pub. L. 109–364, div. A, title I, § 132" -> "/us/pl/109/364/dA/tI/s132"] ", Oct. 17, 2006, " ["120 Stat. 2112" -> "/us/stat/120/2112"] "; " ["Pub. L. 111–84, div. A, title I, § 139" -> "/us/pl/111/84/dA/tI/s139"] ", Oct. 28, 2009, " ["123 Stat. 2223" -> "/us/stat/123/2223"] "; " ["Pub. L. 112–81, div. A, title I, § 131" -> "/us/pl/112/81/dA/tI/s131"] ", Dec. 31, 2011, " ["125 Stat. 1320" -> "/us/stat/125/1320"] "; " ["Pub. L. 112–239, div. A, title I" -> "/us/pl/112/239/dA/tI"] ", §§ 141(a), 142(a), Jan. 2, 2013, " ["126 Stat. 1659" -> "/us/stat/126/1659"] ", 1662; " ["Pub. L. 115–91, div. A, title I, § 131(a)" -> "/us/pl/115/91/dA/tI/s131/a"] ", Dec. 12, 2017, " ["131 Stat. 1314" -> "/us/stat/131/1314"] "; renumbered § 9062 and amended " ["Pub. L. 115–232, div. A, title I, § 141(a)" -> "/us/pl/115/232/dA/tI/s141/a"] ", title VIII, §§ 806(c), 809(a), Aug. 13, 2018, " ["132 Stat. 1666" -> "/us/stat/132/1666"] ", 1833, 1840; " ["Pub. L. 116–283, div. A, title I, § 132(b)" -> "/us/pl/116/283/dA/tI/s132/b"] ", Jan. 1, 2021, " ["134 Stat. 3430" -> "/us/stat/134/3430"] "; " ["Pub. L. 117–81, div. A, title I, § 131(a)" -> "/us/pl/117/81/dA/tI/s131/a"] ", Dec. 27, 2021, " ["135 Stat. 1573" -> "/us/stat/135/1573"] "; " ["Pub. L. 117–263, div. A, title I" -> "/us/pl/117/263/dA/tI"] ", §§ 141(a), 142(a), 143(a), Dec. 23, 2022, " ["136 Stat. 2452" -> "/us/stat/136/2452"] ", 2453; " ["Pub. L. 118–31, div. A, title I" -> "/us/pl/118/31/dA/tI"] ", §§ 131(a), 132, Dec. 22, 2023, " ["137 Stat. 171" -> "/us/stat/137/171"] ", 172; " ["Pub. L. 118–159, div. A, title I, § 141" -> "/us/pl/118/159/dA/tI/s141"] ", Dec. 23, 2024, " ["138 Stat. 1808" -> "/us/stat/138/1808"] ".)"
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 493" -> "/us/stat/70A/493"] ", § 8062; " ["Pub. L. 96–513, title V, § 504(4)" -> "/us/pl/96/513/tV/s504/4"] ", Dec. 12, 1980, " ["94 Stat. 2916" -> "/us/stat/94/2916"] "; " ["Pub. L. 99–433, title I, § 110(g)(10)" -> "/us/pl/99/433/tI/s110/g/10"] ", Oct. 1, 1986, " ["100 Stat. 1004" -> "/us/stat/100/1004"] "; " ["Pub. L. 100–26, § 7(g)(3)" -> "/us/pl/100/26/s7/g/3"] ", Apr. 21, 1987, " ["101 Stat. 282" -> "/us/stat/101/282"] "; " ["Pub. L. 100–180, div. A, title XIII, § 1314(b)(9)" -> "/us/pl/100/180/dA/tXIII/s1314/b/9"] ", Dec. 4, 1987, " ["101 Stat. 1176" -> "/us/stat/101/1176"] "; " ["Pub. L. 109–163, div. A, title X, § 1057(a)(6)" -> "/us/pl/109/163/dA/tX/s1057/a/6"] ", Jan. 6, 2006, " ["119 Stat. 3441" -> "/us/stat/119/3441"] "; " ["Pub. L. 109–364, div. A, title I, § 132" -> "/us/pl/109/364/dA/tI/s132"] ", Oct. 17, 2006, " ["120 Stat. 2112" -> "/us/stat/120/2112"] "; " ["Pub. L. 111–84, div. A, title I, § 139" -> "/us/pl/111/84/dA/tI/s139"] ", Oct. 28, 2009, " ["123 Stat. 2223" -> "/us/stat/123/2223"] "; " ["Pub. L. 112–81, div. A, title I, § 131" -> "/us/pl/112/81/dA/tI/s131"] ", Dec. 31, 2011, " ["125 Stat. 1320" -> "/us/stat/125/1320"] "; " ["Pub. L. 112–239, div. A, title I" -> "/us/pl/112/239/dA/tI"] ", §§ 141(a), 142(a), Jan. 2, 2013, " ["126 Stat. 1659" -> "/us/stat/126/1659"] ", 1662; " ["Pub. L. 115–91, div. A, title I, § 131(a)" -> "/us/pl/115/91/dA/tI/s131/a"] ", Dec. 12, 2017, " ["131 Stat. 1314" -> "/us/stat/131/1314"] "; renumbered § 9062 and amended " ["Pub. L. 115–232, div. A, title I, § 141(a)" -> "/us/pl/115/232/dA/tI/s141/a"] ", title VIII, §§ 806(c), 809(a), Aug. 13, 2018, " ["132 Stat. 1666" -> "/us/stat/132/1666"] ", 1833, 1840; " ["Pub. L. 116–283, div. A, title I, § 132(b)" -> "/us/pl/116/283/dA/tI/s132/b"] ", Jan. 1, 2021, " ["134 Stat. 3430" -> "/us/stat/134/3430"] "; " ["Pub. L. 117–81, div. A, title I, § 131(a)" -> "/us/pl/117/81/dA/tI/s131/a"] ", Dec. 27, 2021, " ["135 Stat. 1573" -> "/us/stat/135/1573"] "; " ["Pub. L. 117–263, div. A, title I" -> "/us/pl/117/263/dA/tI"] ", §§ 141(a), 142(a), 143(a), Dec. 23, 2022, " ["136 Stat. 2452" -> "/us/stat/136/2452"] ", 2453; " ["Pub. L. 118–31, div. A, title I" -> "/us/pl/118/31/dA/tI"] ", §§ 131(a), 132, Dec. 22, 2023, " ["137 Stat. 171" -> "/us/stat/137/171"] ", 172; " ["Pub. L. 118–159, div. A, title I, § 141" -> "/us/pl/118/159/dA/tI/s141"] ", Dec. 23, 2024, " ["138 Stat. 1808" -> "/us/stat/138/1808"] "; " ["Pub. L. 119–60, div. A, title I" -> "/us/pl/119/60/dA/tI"] ", §§ 141(a), (b), 142(a), 143, title XVI, § 1632(a), Dec. 18, 2025, " ["139 Stat. 759" -> "/us/stat/139/759"] ", 760, 1185.)"
   note "/us/usc/t10/s9062/note/ungrouped/nolaw/h.4b5730032d50dcc9" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -356,13 +430,21 @@ module "/us/usc/t10/s9062" {
     p "Section 141(c)(3) of the National Defense Authorization Act for Fiscal Year 2013, referred to in subsec. (g)(1), is " ["section 141(c)(3) of Pub. L. 112–239" -> "/us/pl/112/239/s141/c/3"] ", div. A, title I, Jan. 2, 2013, " ["126 Stat. 1661" -> "/us/stat/126/1661"] ", which is not classified to the Code."
     p "Section 144(b) of the National Defense Authorization Act for Fiscal Year 2018, referred to in subsec. (j)(2)(A), is " ["section 144(b) of Pub. L. 115–91" -> "/us/pl/115/91/s144/b"] ", div. A, title I, Dec. 12, 2017, " ["131 Stat. 1321" -> "/us/stat/131/1321"] ", which is not classified to the Code."
     p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2023, referred to in subsec. (k)(1), is the date of enactment of " ["Pub. L. 117–263" -> "/us/pl/117/263"] ", also known as the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, which was approved Dec. 23, 2022."
-    p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2024, referred to in subsecs. (l)(1) and (m)(1), is the date of enactment of " ["Pub. L. 118–31" -> "/us/pl/118/31"] ", which was approved Dec. 22, 2023."
-    hash "966b7bafb0fd5d03aab110849dad8becba0bb3340f69486a469df64290ade87b"
+    p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2026, referred to in subsec. (l)(3), is the date of enactment of " ["Pub. L. 119–60" -> "/us/pl/119/60"] ", which was approved Dec. 18, 2025."
+    p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2024, referred to in subsec. (m)(1), is the date of enactment of " ["Pub. L. 118–31" -> "/us/pl/118/31"] ", which was approved Dec. 22, 2023."
+    hash "8150e9891e4f0b7f519d9c59365b58426eced2aed6e52c1de0314160a9aaf92c"
   }
-  note "/us/usc/t10/s9062/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s9062/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (j)(1). " ["Pub. L. 119–60, § 141(b)(1)" -> "/us/pl/119/60/s141/b/1"] ", substituted “paragraphs (2) and (3)” for “paragraph (2)” in introductory provisions."
+    p ["Pub. L. 119–60, § 141(a)(1)" -> "/us/pl/119/60/s141/a/1"] ", substituted “a total aircraft inventory of air refueling tanker aircraft—” and subpars. (A) to (D) for “a total aircraft inventory of air refueling tanker aircraft of not less than 466 aircraft.”"
+    p "Subsec. (j)(2). " ["Pub. L. 119–60, § 141(a)(2)" -> "/us/pl/119/60/s141/a/2"] ", substituted “below the applicable level specified in paragraph (1)” for “below 466” in introductory provisions."
+    p "Subsec. (j)(3), (4). " ["Pub. L. 119–60, § 141(b)(2)" -> "/us/pl/119/60/s141/b/2"] ", (3), added par. (3) and redesignated former par. (3) as (4)."
+    p "Subsec. (l). " ["Pub. L. 119–60, § 142(a)" -> "/us/pl/119/60/s142/a"] ", amended subsec. (l) generally. Prior to amendment, subsec. (l) placed limitations on retirement of F–15E aircraft and funding for unit personnel or weapon system sustainment activities for retained F–15E aircraft."
+    p "Subsec. (m)(1). " ["Pub. L. 119–60, § 143" -> "/us/pl/119/60/s143"] ", substituted “September 30, 2030” for “September 30, 2029” in introductory provisions."
+    p "Subsec. (n). " ["Pub. L. 119–60, § 1632(a)" -> "/us/pl/119/60/s1632/a"] ", added subsec. (n)."
     p "2024—Subsec. (m)(1). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " substituted “September 30, 2029” for “September 30, 2028” in introductory provisions."
     p "2023—Subsec. (l). " ["Pub. L. 118–31, § 131(a)" -> "/us/pl/118/31/s131/a"] ", added subsec. (l)."
     p "Subsec. (m). " ["Pub. L. 118–31, § 132" -> "/us/pl/118/31/s132"] ", added subsec. (m)."
@@ -388,7 +470,7 @@ module "/us/usc/t10/s9062" {
     p "1987—Subsec. (e). " ["Pub. L. 100–26" -> "/us/pl/100/26"] " and " ["Pub. L. 100–180" -> "/us/pl/100/180"] " amended subsec. (e) identically, substituting “section 115” for “section 114”."
     p "1986—Subsec. (e). " ["Pub. L. 99–433" -> "/us/pl/99/433"] " substituted “section 114” for “section 138”."
     p "1980—Subsec. (e). " ["Pub. L. 96–513" -> "/us/pl/96/513"] " substituted “, chapter 831 of this title, and the strength authorized by law pursuant to section 138” for “and chapter 831”."
-    hash "555bbfc14d682c7c74a53ca3c8b16f21c7e184f1ff71f84ed785347b7b3767d2"
+    hash "da944478384a84dbf5668fc760a3444da101535bf2441d8abf731ac29425d3cd"
   }
   note "/us/usc/t10/s9062/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" enacted {
     group statutoryNotes
@@ -403,6 +485,55 @@ module "/us/usc/t10/s9062" {
     heading "Effective Date of 1980 Amendment"
     p "Amendment by " ["Pub. L. 96–513" -> "/us/pl/96/513"] " effective Sept. 15, 1981, see " ["section 701 of Pub. L. 96–513" -> "/us/pl/96/513/s701"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t10/s101"] "."
     hash "7a2e4e71d239fd4b766c456503a236ad7b13e21c257c3b7e21f7b07151cf480a"
+  }
+  note "/us/usc/t10/s9062/note/statutoryNotes/pl.119.60/proposed-actions-with-respect-to-causes-and-effects-of-decli" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Proposed Actions With Respect To Causes and Effects of Declining Aircraft Readiness Rates"
+    p ["Pub. L. 119–60, div. A, title III, § 344" -> "/us/pl/119/60/dA/tIII/s344"] ", Dec. 18, 2025, " ["139 Stat. 824" -> "/us/stat/139/824"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tIII/s344" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Report on Proposed Actions.—"
+        chapeau "Not later than May 31, 2026, the Secretary of the Air Force shall submit to the Committees on Armed Services of the House of Representatives and the Senate a report on the declining rates of aircraft readiness within the fleet of the Air Force (with an emphasis on fighter aircraft within such fleet) and factors contributing to that decline. Such report shall include, with respect to such aircraft—"
+        level paragraph {
+          num "1" "“(1)"
+          chapeau "proposed actions to—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "reverse the declining rates of aircraft readiness;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "improve the effectiveness of aircraft sustainment, including by addressing maintenance backlogs, supply shortages of aircraft parts, and depot capacity constraints; and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "ensure more accurate readiness reporting; and"
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "recommendations for any relevant legislative actions."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Implementation Deadline.—"
+        content "Not later than one year after the date of the enactment of this Act [Dec. 18, 2025], the Secretary of the Air Force shall implement the proposed actions identified in the report required under subsection (a)."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Annual Implementation Reports.—"
+        content "Not later than 30 days after the date on which the Secretary of the Air Force implements the proposed actions under subsection (b), and annually thereafter for each of the subsequent three years, the Secretary shall submit to the Committees on Armed Services of the House of Representatives and the Senate a report on the status of the implementation of such actions."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Form of Reports.—"
+        content "Each report required to be submitted under this section shall be submitted in unclassified form, but may include a classified annex.”"
+      }
+    }
+    hash "83660a056c88589db0620045a657e4e9e9f5b998583f5a1ecf97d260157f42ad"
   }
   note "/us/usc/t10/s9062/note/statutoryNotes/pl.118.31/clarification-of-relationship-between-limitations" enacted {
     group statutoryNotes
@@ -762,23 +893,37 @@ module "/us/usc/t10/s9062" {
     region "/us/usc/t10/s9062/i"
     basis enacted
   }
-  definition "/us/usc/t10/s9062/j/3/A" {
+  definition "/us/usc/t10/s9062/j/4/A" {
     term "air refueling tanker aircraft"
     kind means
     words "In this subsection"
     region "/us/usc/t10/s9062/j"
     basis enacted
   }
-  definition "/us/usc/t10/s9062/j/3/B" {
+  definition "/us/usc/t10/s9062/j/4/B" {
     term "total aircraft inventory"
     kind means
     words "In this subsection"
     region "/us/usc/t10/s9062/j"
     basis enacted
   }
+  definition "/us/usc/t10/s9062/l/3" {
+    term "covered period"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t10/s9062/l"
+    basis enacted
+  }
+  definition "/us/usc/t10/s9062/n/3" {
+    term "intercontinental ballistic missile"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t10/s9062/n"
+    basis enacted
+  }
   layers {
-    operative "586079aebbb37d47a686d2649bb2625d501f242ae805ef43ad6fb808259241b0"
-    enacted "fbb10469348d97a9b53643f3a8e7e2a8704c514771f6976f609a192c6cc7df1a"
-    editorial "2d74d2f208cfe8f13ab76fc4bb2e36c4a33eab5704ca7841420f1dca1ba5e355"
+    operative "2fec2f120ab95d5a03638a622f282b49b0c6f372188faa13aaa16cc61e6f9d11"
+    enacted "eb7d7ae43c47c29552dab3b7808af93acc3b1466f8c50b1b10896db4d23b85b8"
+    editorial "3eb71547a09d616d74a88ebd41d6e345d1870215dcb3b34d86ee49a89d94e54f"
   }
 }

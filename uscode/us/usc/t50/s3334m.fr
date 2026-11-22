@@ -9,7 +9,7 @@ module "/us/usc/t50/s3334m" {
     provision "/us/usc/t50/s3334m/a" subsection {
       num "a" "(a)"
       heading "Responsibilities of Director of National Intelligence"
-      chapeau "The Director of National Intelligence, in consultation with the heads of the elements of the intelligence community or the officials designated under subsection (c), shall—"
+      chapeau "The Director of National Intelligence, in consultation with the heads of the elements of the intelligence community or the Chief Artificial Intelligence Officers designated under subsection (e), shall—"
       provision "/us/usc/t50/s3334m/a/1" paragraph {
         num "1" "(1)"
         content "establish, and periodically conduct reviews of, policies, standards, and procedures relating to the acquisition, adoption, development, use, coordination, and maintenance of artificial intelligence capabilities and associated data, frameworks, computing environments, and other enablers by the intelligence community (including by incorporating and updating such policies based on emerging technology capabilities), to accelerate and increase the adoption of artificial intelligence capabilities within the intelligence community;"
@@ -35,7 +35,7 @@ module "/us/usc/t50/s3334m" {
         content "provide to the heads of the elements of the intelligence community guidance for developing the National Intelligence Program budget pertaining to such elements to facilitate the acquisition, adoption, development, use, and maintenance of element-specific artificial intelligence capabilities, and to ensure the associated data, frameworks, computing environments, and other enablers are appropriately prioritized."
         hash "c1188ce05a7e488172cf2d57ce32cf10616a193768661403a55e5008bfbf3f1b"
       }
-      hash "0ed599dd3fc91ab5783ea50bb944b19ee0bb1d9345b08137221d2b72f20783fd"
+      hash "b25de9b53e9753b5cd583d51cfa3db4c7151a61ace4ce0944e9c23d6766bee05"
     }
     provision "/us/usc/t50/s3334m/b" subsection {
       num "b" "(b)"
@@ -112,42 +112,188 @@ module "/us/usc/t50/s3334m" {
     }
     provision "/us/usc/t50/s3334m/c" subsection {
       num "c" "(c)"
-      heading "Designated leads within each element of the intelligence community"
-      content "Each head of an element of the intelligence community, in coordination with the Director of National Intelligence, shall identify a senior official within the element to serve as the designated element lead responsible for overseeing and coordinating efforts relating to artificial intelligence, including through the integration of the acquisition, technology, human capital, and financial management aspects necessary for the adoption of artificial intelligence solutions. Such designated element leads shall meet regularly to consult and coordinate with the Director of National Intelligence regarding the implementation of this section and this title." mark "1" 1
-      hash "66f9aff6d05627dab3f194e39965b82ce7ba2b6b72658e57dbe062c827f7b4f6"
+      heading "Application of policies to publicly available models hosted in classified environments"
+      content "In carrying out subsections (a) and (b), the Director shall ensure that the policies established under such subsections apply to the greatest extent possible to artificial intelligence models generally available to the public and hosted in classified environments."
+      hash "7690ad12290111287989467b23650036df08f634d44b95b9887aa62015c7d4f7"
     }
-    hash "d3e76e0bccc828e741fe8fb724dad71b36161c5a42a2b50b98e5c1d318f743fa"
+    provision "/us/usc/t50/s3334m/d" subsection {
+      num "d" "(d)"
+      heading "Testing standards and benchmarks"
+      provision "/us/usc/t50/s3334m/d/1" paragraph {
+        num "1" "(1)"
+        heading "Establishment"
+        content "The Chief Artificial Intelligence Officer of the Intelligence Community, or any officer designated by the Director of National Intelligence, shall establish standards for testing of artificial intelligence models in proportion to risk, including benchmarks and methodologies for the performance, efficacy, safety, fairness, transparency, accountability, appropriateness, lawfulness, and trustworthiness of artificial intelligence models across common use cases, including machine translation, object detection, and object recognition."
+        hash "8cf9758fb8ed5c5cbb1da278797644b3fd1f8e513cd1416eca5236e26b071f51"
+      }
+      provision "/us/usc/t50/s3334m/d/2" paragraph {
+        num "2" "(2)"
+        heading "Identification of computing model"
+        content "The Chief Artificial Intelligence Officer of the Intelligence Community, in coordination with the Chief Artificial Intelligence Officers of the elements of the intelligence community, shall set standards for an appropriate secure computing environment, at a level (or multiple levels) of classification deemed appropriate, for elements of the intelligence community to engage in testing and evaluation of models prior to acquisition."
+        hash "6f023de88758b3f3343b7771a16c960cc6ae9750be41fc1b49eeeb10fe4af069"
+      }
+      hash "222fbda8c8cfa6596dcc7cb980ddafab6876dd77e0fb555efeb3b4ee1e616a43"
+    }
+    provision "/us/usc/t50/s3334m/e" subsection {
+      num "e" "(e)"
+      heading "Designated Chief Artificial Intelligence Officers within each element of the intelligence community"
+      content "Each head of an element of the intelligence community, in coordination with the Director of National Intelligence, shall identify a senior official within the element to serve as the designated Chief Artificial Intelligence Officer, with lead responsibility for overseeing and coordinating efforts relating to artificial intelligence, including through the integration of the acquisition, technology, human capital, and financial management aspects necessary for the adoption of artificial intelligence solutions. Such designated Chief Artificial Intelligence Officers shall meet regularly to consult and coordinate with the Director of National Intelligence regarding the implementation of this section and this title." mark "1" 1
+      hash "a94a09eb791e122edc356648c05e8b5dad626570ac22399b616f37aad381a19e"
+    }
+    hash "3fc1f359891aa38aa60157c819c41e6a0dbd1f6e0cdaea298fadd81c436e38e1"
   }
-  credit "(" ["Pub. L. 117–263, div. F, title LXVII, § 6702" -> "/us/pl/117/263/dF/tLXVII/s6702"] ", Dec. 23, 2022, " ["136 Stat. 3561" -> "/us/stat/136/3561"] "; " ["Pub. L. 118–31, div. G, title V, § 7513(a)" -> "/us/pl/118/31/dG/tV/s7513/a"] ", Dec. 22, 2023, " ["137 Stat. 1095" -> "/us/stat/137/1095"] ".)"
+  credit "(" ["Pub. L. 117–263, div. F, title LXVII, § 6702" -> "/us/pl/117/263/dF/tLXVII/s6702"] ", Dec. 23, 2022, " ["136 Stat. 3561" -> "/us/stat/136/3561"] "; " ["Pub. L. 118–31, div. G, title V, § 7513(a)" -> "/us/pl/118/31/dG/tV/s7513/a"] ", Dec. 22, 2023, " ["137 Stat. 1095" -> "/us/stat/137/1095"] "; " ["Pub. L. 119–60, div. F, title LXVI" -> "/us/pl/119/60/dF/tLXVI"] ", §§ 6602(a), 6603(a), Dec. 18, 2025, " ["139 Stat. 1634" -> "/us/stat/139/1634"] ", 1635.)"
   note "/us/usc/t50/s3334m/note/editorialNotes/pl.117.263/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
-    p "This title, referred to in subsec. (c), means title LXVII of div. F of " ["Pub. L. 117–263" -> "/us/pl/117/263"] ", Dec. 23, 2022, " ["136 Stat. 3560" -> "/us/stat/136/3560"] ", which enacted this section and sections 3034b, 3334n, and 3334o of this title, amended sections 3024 and 3030 of this title, and enacted provisions set out as notes under sections 3024 and 3030 of this title. For complete classification of title LXVII to the Code, see Tables."
-    hash "df742ba8d2911e170cc78601238267b967040e824f44e72e2d1b51e57e958316"
+    p "This title, referred to in subsec. (e), means title LXVII of div. F of " ["Pub. L. 117–263" -> "/us/pl/117/263"] ", Dec. 23, 2022, " ["136 Stat. 3560" -> "/us/stat/136/3560"] ", which enacted this section and sections 3034b, 3334n, and 3334o of this title, amended sections 3024 and 3030 of this title, and enacted provisions set out as notes under sections 3024 and 3030 of this title. For complete classification of title LXVII to the Code, see Tables."
+    hash "92bf3b330b72706a0635b79ae4f4a8706078d7ab840f2ff9a8f39da7874ce12f"
   }
-  note "/us/usc/t50/s3334m/note/editorialNotes/pl.118.31/amendments" editorial {
+  note "/us/usc/t50/s3334m/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 6603(a)(1)" -> "/us/pl/119/60/s6603/a/1"] ", substituted “subsection (e)” for “subsection (c)” in introductory provisions."
+    p ["Pub. L. 119–60, § 6602(a)(1)" -> "/us/pl/119/60/s6602/a/1"] ", substituted “the Chief Artificial Intelligence Officers” for “the officials” in introductory provisions."
+    p "Subsec. (c). " ["Pub. L. 119–60, § 6603(a)(3)" -> "/us/pl/119/60/s6603/a/3"] ", added subsec. (c). Former subsec. (c) redesignated (e)."
+    p ["Pub. L. 119–60, § 6602(a)(2)" -> "/us/pl/119/60/s6602/a/2"] ", substituted “Chief Artificial Intelligence Officers” for “leads” in heading and “the designated Chief Artificial Intelligence Officer, with lead responsibility” for “the designated element lead responsible” and “designated Chief Artificial Intelligence Officers” for “designated element leads” in text."
+    p "Subsecs. (d), (e). " ["Pub. L. 119–60, § 6603(a)(2)" -> "/us/pl/119/60/s6603/a/2"] ", (3), added subsec. (d) and redesignated subsec. (c) as (e)."
     p "2023—Subsec. (a). " ["Pub. L. 118–31, § 7513(a)(1)" -> "/us/pl/118/31/s7513/a/1"] ", substituted “subsection (c)” for “subsection (b)” in introductory provisions."
     p "Subsecs. (b), (c). " ["Pub. L. 118–31, § 7513(a)(2)" -> "/us/pl/118/31/s7513/a/2"] ", (3), added subsec. (b) and redesignated former subsec. (b) as (c)."
-    hash "3683c1380a6c221823961329d0733f98f20ee51a1ca3083cd81474cb59865953"
+    hash "01f1bb3585ca4d44d479b5978f39219039a1fcb261cfd444f162c8162abe0444"
   }
-  note "/us/usc/t50/s3334m/note/statutoryNotes/pl.117.263/definitions" enacted {
+  note "/us/usc/t50/s3334m/note/statutoryNotes/pl.119.60/rule-of-construction" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rule of Construction"
+    p ["Pub. L. 119–60, div. F, title LXVI, § 6603(b)" -> "/us/pl/119/60/dF/tLXVI/s6603/b"] ", Dec. 18, 2025, " ["139 Stat. 1635" -> "/us/stat/139/1635"] ", provided that:"
+    quoted "/us/pl/119/60/dF/tLXVI/s6603/b" {
+      p "“Nothing in subsection (c) or (d) of section 6702 of the Intelligence Authorization Act for Fiscal Year 2023 (" ["50 U.S.C. 3334m" -> "/us/usc/t50/s3334m"] "), as added by subsection (a)(3) of this section, shall be construed—"
+      level paragraph {
+        num "1" "“(1)"
+        content "to authorize an officer or employee of the intelligence community to direct a vendor or prospective vendor to alter a model to favor a particular viewpoint; or"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "to apply to, limit, restrict, or otherwise affect any department, agency, or division or function of a department or agency outside of the intelligence community.”"
+      }
+    }
+    p "[For definition of “intelligence community” as used in " ["section 6603(b) of Pub. L. 119–60" -> "/us/pl/119/60/s6603/b"] ", set out above, see " ["section 6002 of Pub. L. 119–60" -> "/us/pl/119/60/s6002"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] ".]"
+    hash "5bf1865d97c1844fb87856564292fe547ae72af36be49fb482de5fd7ef8797f1"
+  }
+  note "/us/usc/t50/s3334m/note/statutoryNotes/pl.119.60/artificial-intelligence-development-and-usage-by-intelligenc" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Artificial Intelligence Development and Usage by Intelligence Community"
+    p ["Pub. L. 119–60, div. F, title LXVI, § 6602" -> "/us/pl/119/60/dF/tLXVI/s6602"] ", Dec. 18, 2025, " ["139 Stat. 1634" -> "/us/stat/139/1634"] ", provided that:"
+    quoted "/us/pl/119/60/dF/tLXVI/s6602" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Chief Artificial Intelligence Officers for Elements of the Intelligence Community.—"
+        p "[Amended this section]"
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Identification of Commonly Used Artificial Intelligence Systems and Functions That Can Be Re-used by Other Elements.—"
+        content "Not later than 1 year after the date of the enactment of this Act [Dec. 18, 2025], the Chief Information Officer of the Intelligence Community shall, in coordination with the Chief Artificial Intelligence Officer of the Intelligence Community, identify commonly used artificial intelligence systems or functions that have the greatest potential for re-use without significant modification by other intelligence community elements."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Sharing of Identified Applications and Functions.—"
+        content "To the extent consistent with the protection of intelligence sources and methods, for any artificial intelligence system or function identified pursuant to subsection (b), each Chief Artificial Intelligence Officer of an element of the intelligence community shall adopt a policy to promote the sharing, to the extent practical, of any custom-developed code and other key technical components, including models and model weights, whether agency-developed or procured, with other elements of the intelligence community that rely on common artificial intelligence systems or functions."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Model Contract Terms.—"
+        content "The Chief Information Officer of the Intelligence Community shall provide the elements of the intelligence community with model contractual terms for consideration by the heads of those elements to appropriately address technical data rights and rights related to artificial intelligence dataset requirements, minimize dependency on proprietary information, and promote the adoption of procurement practices that encourage competition to sustain a robust marketplace for artificial intelligence products and services, including through contractual preferences for interoperable artificial intelligence products and services."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Tracking and Evaluating Performance.—"
+        content "Each head of an element of the intelligence community shall track and evaluate performance of procured and element-developed artificial intelligence, including efficacy, safety, fairness, transparency, accountability, appropriateness, lawfulness, and trustworthiness.”"
+      }
+    }
+    p "[For definition of “intelligence community” as used in " ["section 6602 of Pub. L. 119–60" -> "/us/pl/119/60/s6602"] ", set out above, see " ["section 6002 of Pub. L. 119–60" -> "/us/pl/119/60/s6002"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] ".]"
+    hash "b849dd865bbe71edd4cb2f2075ff23e18aeb2ed12939e6711d9367b77b6f8642"
+  }
+  note "/us/usc/t50/s3334m/note/statutoryNotes/pl.119.60/updates" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Updates"
+    p ["Pub. L. 119–60, div. F, title LXVI, § 6603(c)" -> "/us/pl/119/60/dF/tLXVI/s6603/c"] ", Dec. 18, 2025, " ["139 Stat. 1636" -> "/us/stat/139/1636"] ", provided that:"
+    quoted "/us/pl/119/60/dF/tLXVI/s6603/c" {
+      p "“The Director shall make such revisions to the policies issued under subsections (a) and (b) of section 6702 of such Act [Intelligence Authorization Act for Fiscal Year 2023, " ["50 U.S.C. 3334m" -> "/us/usc/t50/s3334m"] "] as the Director considers necessary.”"
+    }
+    hash "903dcebc661c4fe8eb96b4f11d1cc577a707f09a733f37f61cf75d02fc109a9a"
+  }
+  note "/us/usc/t50/s3334m/note/statutoryNotes/pl.119.60/prohibition-on-use-of-deepseek-on-intelligence-community-sys" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Prohibition on Use of Deepseek on Intelligence Community Systems"
+    p ["Pub. L. 119–60, div. F, title LXVI, § 6604" -> "/us/pl/119/60/dF/tLXVI/s6604"] ", Dec. 18, 2025, " ["139 Stat. 1636" -> "/us/stat/139/1636"] ", provided that:"
+    quoted "/us/pl/119/60/dF/tLXVI/s6604" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Prohibition.—"
+        content "The Director of National Intelligence, in consultation with the other heads of the elements of the intelligence community, shall develop standards and guidelines for elements of the intelligence community that require the removal of any covered application from national security systems operated by an element of the intelligence community, a contractor to an element of the intelligence community, or another entity on behalf of an element of the intelligence community."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Applicability of Information Security Requirements.—"
+        content "The standards and guidelines developed under subsection (a) shall be consistent with the information security requirements under subchapter II of chapter 35 of title 44, United States Code."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "National Security and Research Exceptions.—"
+        chapeau "The standards and guidelines developed under subsection (a) shall include—"
+        level paragraph {
+          num "1" "“(1)"
+          content "exceptions for national security purposes and research activities; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "risk mitigation standards and guidelines that shall apply in the case of an exception described in paragraph (1)."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Initial Standards and Guidelines.—"
+        content "The Director of National Intelligence shall develop the initial standards and guidelines under subsection (a) not later than 60 days after the date of the enactment of this Act [Dec. 18, 2025]."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Covered application.—"
+          content "The term ‘covered application’ means the DeepSeek application or any successor application or service."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "National security system.—"
+          content "The term ‘national security system’ has the meaning given the term in " ["section 3552 of title 44" -> "/us/usc/t44/s3552"] ", United States Code.”"
+        }
+      }
+    }
+    p "[For definition of “intelligence community” as used in " ["section 6604 of Pub. L. 119–60" -> "/us/pl/119/60/s6604"] ", set out above, see " ["section 6002 of Pub. L. 119–60" -> "/us/pl/119/60/s6002"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] ".]"
+    hash "7c1e76ed9910113c03b7fd4eb7daecc58669a33b5d8f4ea977602a299f2609ce"
+  }
+  note "/us/usc/t50/s3334m/note/statutoryNotes/pl.119.60/definitions" enacted {
     group statutoryNotes
     topic "definitions"
     heading "Definitions"
+    p "For definition of “intelligence community” as used in this section, see " ["section 6002 of Pub. L. 119–60" -> "/us/pl/119/60/s6002"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
     p "For definition of “intelligence community” as used in this section, see " ["section 6002 of Pub. L. 117–263" -> "/us/pl/117/263/s6002"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
     p "For definitions of “artificial intelligence” and “emerging technology” as used in this section, see " ["section 6701 of Pub. L. 117–263" -> "/us/pl/117/263/s6701"] ", set out as a note under " ["section 3024 of this title" -> "/us/usc/t50/s3024"] "."
-    hash "92cdaeeef860dde5cdc323aadc6313df172db7547af847f7c87e3baeec5fb0c5"
+    hash "e895ab2b03470949bd4138895e95d14b74278ada293a6bbb772fee04cf5264aa"
   }
   footnote 1 "1" {
     p "See References in Text note below."
   }
   layers {
-    operative "d3e76e0bccc828e741fe8fb724dad71b36161c5a42a2b50b98e5c1d318f743fa"
-    enacted "77ed10db3584c5e55bf58192abeda114ea2d7e2e443916c5864f270c49ac1e43"
-    editorial "23f21117cdd5da09dbbe80c433751069380a91b379f40bc85e37946c65844b84"
+    operative "3fc1f359891aa38aa60157c819c41e6a0dbd1f6e0cdaea298fadd81c436e38e1"
+    enacted "6dc28cbe10fec575ab057a0e051d8226e356913b1bcb4b6f852bd7fb1d461975"
+    editorial "28ce42b53ad57231650750f9ce52aa8c0f990a9ab4145f547b7273b01b6403d7"
   }
 }

@@ -46,7 +46,7 @@ module "/us/usc/t6/s1202" {
     provision "/us/usc/t6/s1202/b" subsection {
       num "b" "(b)"
       heading "Funding"
-      chapeau "From the amounts appropriated pursuant to 114(w) of title 49, there shall be made available to the Secretary to carry out this section—"
+      chapeau "From the amounts appropriated pursuant to" mark "1" 1 " 114(w)" mark "2" 2 " of title 49, there shall be made available to the Secretary to carry out this section—"
       provision "/us/usc/t6/s1202/b/1" paragraph {
         num "1" "(1)"
         content "$3,000,000 for fiscal year 2008;"
@@ -67,9 +67,22 @@ module "/us/usc/t6/s1202" {
     hash "213a44148345c132a3263699c88d9a67ce1e28271069e762cb7d398659729cd9"
   }
   credit "(" ["Pub. L. 110–53, title XV, § 1552" -> "/us/pl/110/53/tXV/s1552"] ", Aug. 3, 2007, " ["121 Stat. 471" -> "/us/stat/121/471"] ".)"
+  note "/us/usc/t6/s1202/note/editorialNotes/pl.115.254/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 114(w) of title 49" -> "/us/usc/t49/s114/w"] ", referred to in subsec. (b), was redesignated " ["section 114(v) of title 49" -> "/us/usc/t49/s114/v"] " by " ["Pub. L. 115–254, div. K, § 1904(b)(1)(I)" -> "/us/pl/115/254/dK/s1904/b/1/I"] ", Oct. 5, 2018, " ["132 Stat. 3545" -> "/us/stat/132/3545"] "."
+    hash "539869800677afcfbec6487ff28dc8cbc5db54e2eecfa87e50b8e8a1007d9cf8"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be followed by “section”."
+  }
+  footnote 2 "2" {
+    p "See References in Text note below."
+  }
   layers {
     operative "213a44148345c132a3263699c88d9a67ce1e28271069e762cb7d398659729cd9"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "aad98275fa954e70cae6d1a76b5ba1e31d1d56aa4b24992c023e9414897096d2"
+    editorial "e36b626c27734fae7f881e79202c0d7b6a6b144fcd96a3fb4e237e48fb4bb36b"
   }
 }

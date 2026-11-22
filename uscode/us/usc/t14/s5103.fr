@@ -9,13 +9,13 @@ module "/us/usc/t14/s5103" {
     provision "/us/usc/t14/s5103/a" subsection {
       num "a" "(a)"
       heading "In General.—"
-      content "In conjunction with the transmittal by the President to Congress of the budget of the United States for fiscal year 2014 and biennially thereafter, the Secretary shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report on the status of all major acquisition programs."
-      hash "e02c77cb7a16caac3fab2952b5da405fca9483d7a26a69054c0d87164fcc3f47"
+      content "In conjunction with the transmittal by the President to Congress of the budget of the United States for fiscal year 2014 and biennially thereafter, the Secretary shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report on the status of all Level 1 acquisitions or Level 2 acquisitions."
+      hash "322c100303b4bc398768fc468c7db369049890422a6e43c565e5a11025e57ec1"
     }
     provision "/us/usc/t14/s5103/b" subsection {
       num "b" "(b)"
       heading "Information To Be Included.—"
-      chapeau "Each report under subsection (a) shall include for each major acquisition program—"
+      chapeau "Each report under subsection (a) shall include for each Level 1 acquisition or Level 2 acquisition—"
       provision "/us/usc/t14/s5103/b/1" paragraph {
         num "1" "(1)"
         content "a statement of the Coast Guard’s mission needs and performance goals relating to such program, including a justification for any change to those needs and goals subsequent to a report previously submitted under this section;"
@@ -86,7 +86,7 @@ module "/us/usc/t14/s5103" {
         content "an annual performance comparison of new assets to legacy assets."
         hash "af74bebd77c405cb5fb147577953b0fb4c19064463594a044eb7b49cd4aa5c97"
       }
-      hash "43f729c0fd94f15ab9e95cb6b002c3c45149f15376ca55799d4532ca9f800925"
+      hash "4f0c182fb69b33e6f22ea16b431ed756bcc0318df6cd365c4801053fcf9dd8b5"
     }
     provision "/us/usc/t14/s5103/c" subsection {
       num "c" "(c)"
@@ -168,13 +168,25 @@ module "/us/usc/t14/s5103" {
     }
     provision "/us/usc/t14/s5103/f" subsection {
       num "f" "(f)"
-      heading "Major Acquisition Program Defined.—"
-      content "In this section, the term “major acquisition program” means an ongoing acquisition undertaken by the Coast Guard with a life-cycle cost estimate greater than or equal to $300,000,000."
-      hash "5350af52c66e2c6576e0759ab0e677b26509b345d12e17ef61bd3f786e32ea8f"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t14/s5103/f/1" paragraph {
+        num "1" "(1)"
+        heading "Level 1 acquisition.—"
+        content "The term “Level 1 acquisition” has the meaning given such term in section 1171."
+        hash "684e4162e0fbdbef6c5cd8991137ecaa448622e7c88c1ba5063f75c396dde47a"
+      }
+      provision "/us/usc/t14/s5103/f/2" paragraph {
+        num "2" "(2)"
+        heading "Level 2 acquisition.—"
+        content "The term “Level 2 acquisition” has the meaning given such term in section 1171."
+        hash "078dd6d79a2daffcbce8da09d540e53845aa22ff00d4827c01de8ac5f4f62128"
+      }
+      hash "8174490225fd1a57b7693e5bdb44e87bff37b684ed68b97ae505effb1aed7cc3"
     }
-    hash "d88b556c50982f3b23fa3b017f8e149b4793f4ee2ea7b22ad40d7d634b697fbc"
+    hash "96130817b1449245e37f7a07975ac72e44694ac06f0768244c2de7a672c47282"
   }
-  credit "(Added " ["Pub. L. 112–213, title II, § 210(a)" -> "/us/pl/112/213/tII/s210/a"] ", Dec. 20, 2012, " ["126 Stat. 1550" -> "/us/stat/126/1550"] ", § 569a; renumbered § 2903 and amended " ["Pub. L. 114–120, title I, § 101(d)(3)" -> "/us/pl/114/120/tI/s101/d/3"] ", title II, § 204(e), Feb. 8, 2016, " ["130 Stat. 31" -> "/us/stat/130/31"] ", 35; " ["Pub. L. 115–232, div. C, title XXXV, § 3526(c)" -> "/us/pl/115/232/dC/tXXXV/s3526/c"] ", Aug. 13, 2018, " ["132 Stat. 2317" -> "/us/stat/132/2317"] "; renumbered § 5103 and amended " ["Pub. L. 115–282, title I" -> "/us/pl/115/282/tI"] ", §§ 122(b), 123(b)(2), Dec. 4, 2018, " ["132 Stat. 4239" -> "/us/stat/132/4239"] ", 4240; " ["Pub. L. 116–283, div. G, title LVXXXII" -> "/us/pl/116/283/dG/tLVXXXII"] " [LXXXII], § 8214, Jan. 1, 2021, " ["134 Stat. 4650" -> "/us/stat/134/4650"] ".)"
+  credit "(Added " ["Pub. L. 112–213, title II, § 210(a)" -> "/us/pl/112/213/tII/s210/a"] ", Dec. 20, 2012, " ["126 Stat. 1550" -> "/us/stat/126/1550"] ", § 569a; renumbered § 2903 and amended " ["Pub. L. 114–120, title I, § 101(d)(3)" -> "/us/pl/114/120/tI/s101/d/3"] ", title II, § 204(e), Feb. 8, 2016, " ["130 Stat. 31" -> "/us/stat/130/31"] ", 35; " ["Pub. L. 115–232, div. C, title XXXV, § 3526(c)" -> "/us/pl/115/232/dC/tXXXV/s3526/c"] ", Aug. 13, 2018, " ["132 Stat. 2317" -> "/us/stat/132/2317"] "; renumbered § 5103 and amended " ["Pub. L. 115–282, title I" -> "/us/pl/115/282/tI"] ", §§ 122(b), 123(b)(2), Dec. 4, 2018, " ["132 Stat. 4239" -> "/us/stat/132/4239"] ", 4240; " ["Pub. L. 116–283, div. G, title LVXXXII" -> "/us/pl/116/283/dG/tLVXXXII"] " [LXXXII], § 8214, Jan. 1, 2021, " ["134 Stat. 4650" -> "/us/stat/134/4650"] "; " ["Pub. L. 119–60, div. G, title LXXI, § 7112(a)" -> "/us/pl/119/60/dG/tLXXI/s7112/a"] ", Dec. 18, 2025, " ["139 Stat. 1666" -> "/us/stat/139/1666"] ".)"
   note "/us/usc/t14/s5103/note/editorialNotes/pl.115.282/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -182,10 +194,13 @@ module "/us/usc/t14/s5103" {
     p "Section 1102(c), referred to in subsec. (c)(2), was, prior to amendment of this section by " ["Pub. L. 115–282" -> "/us/pl/115/282"] ", a reference to " ["section 562(c) of this title" -> "/us/usc/t14/s562/c"] ", which was redesignated as section 562(b) by " ["Pub. L. 114–328, div. A, title VIII, § 899(b)(1)(B)" -> "/us/pl/114/328/dA/tVIII/s899/b/1/B"] ", Dec. 23, 2016, " ["130 Stat. 2333" -> "/us/stat/130/2333"] ". " ["Section 562 of this title" -> "/us/usc/t14/s562"] " was renumbered " ["section 1102 of this title" -> "/us/usc/t14/s1102"] " by " ["Pub. L. 115–282, title I, § 108(b)(2)" -> "/us/pl/115/282/tI/s108/b/2"] ", Dec. 4, 2018, " ["132 Stat. 4208" -> "/us/stat/132/4208"] "."
     hash "2dc683ef8dd40875e0e1465deab842925786bc072d1d3216385ac06699e92df8"
   }
-  note "/us/usc/t14/s5103/note/editorialNotes/pl.116.283/amendments" editorial {
+  note "/us/usc/t14/s5103/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 7112(a)(1)" -> "/us/pl/119/60/s7112/a/1"] ", substituted “Level 1 acquisitions or Level 2 acquisitions” for “major acquisition programs”."
+    p "Subsec. (b). " ["Pub. L. 119–60, § 7112(a)(2)" -> "/us/pl/119/60/s7112/a/2"] ", substituted “Level 1 acquisition or Level 2 acquisition” for “major acquisition program” in introductory provisions."
+    p "Subsec. (f). " ["Pub. L. 119–60, § 7112(a)(3)" -> "/us/pl/119/60/s7112/a/3"] ", amended subsec. (f) generally. Prior to amendment, text read as follows: “In this section, the term ‘major acquisition program’ means an ongoing acquisition undertaken by the Coast Guard with a life-cycle cost estimate greater than or equal to $300,000,000.”"
     p "2021—Subsec. (e)(3)(B) to (D). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " added subpar. (B) and redesignated former subpars. (B) and (C) as (C) and (D), respectively."
     p "2018—" ["Pub. L. 115–282, § 122(b)" -> "/us/pl/115/282/s122/b"] ", renumbered " ["section 2903 of this title" -> "/us/usc/t14/s2903"] " as this section."
     p "Subsec. (c)(2). " ["Pub. L. 115–282, § 123(b)(2)" -> "/us/pl/115/282/s123/b/2"] ", substituted “section 1102(c)” for “section 562(c)”."
@@ -193,7 +208,7 @@ module "/us/usc/t14/s5103" {
     p "2016—" ["Pub. L. 114–120, § 101(d)(3)(A)" -> "/us/pl/114/120/s101/d/3/A"] ", (B), renumbered " ["section 569a of this title" -> "/us/usc/t14/s569a"] " as this section."
     p "Subsec. (c)(2). " ["Pub. L. 114–120, § 101(d)(3)(C)" -> "/us/pl/114/120/s101/d/3/C"] ", struck out “of this subchapter” after “section 562(c)”."
     p "Subsecs. (e) to (g). " ["Pub. L. 114–120, § 204(e)" -> "/us/pl/114/120/s204/e"] ", added subsecs. (e) and (f) and redesignated former subsec. (e) as (g)."
-    hash "7cfe953e549af1d942f95eb6453205f46cfde791c84735a3efa57c72811160e7"
+    hash "d1ca5e969226c2b849fc2aa4aa53e191bccd49935d46af627a2a7a70236d3bdf"
   }
   note "/us/usc/t14/s5103/note/statutoryNotes/pl.114.120/additional-submissions" enacted {
     group statutoryNotes
@@ -205,16 +220,9 @@ module "/us/usc/t14/s5103" {
   footnote 1 "1" {
     p "See References in Text note below."
   }
-  definition "/us/usc/t14/s5103/f" {
-    term "major acquisition program"
-    kind means
-    words "In this section"
-    region "/us/usc/t14/s5103"
-    basis enacted
-  }
   layers {
-    operative "d88b556c50982f3b23fa3b017f8e149b4793f4ee2ea7b22ad40d7d634b697fbc"
+    operative "96130817b1449245e37f7a07975ac72e44694ac06f0768244c2de7a672c47282"
     enacted "9985675184d0ea0d847df7fd1c879ed0b827dddb97c11975552d5f7788e27933"
-    editorial "f091d613f0333a9428a8106323f32400eb3b06d9363f4e813b16ce79cb8bc1e6"
+    editorial "56f064e1412c6ab3ee4eca9e08f7346587fc899cfc232dc71e647cd8ae58e244"
   }
 }

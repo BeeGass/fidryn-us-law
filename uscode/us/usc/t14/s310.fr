@@ -1,32 +1,37 @@
 edition 2
 module "/us/usc/t14/s310" {
-  within "/us/usc/t14/stI/ch3"
+  within "/us/usc/t14/stI/ch3/schII"
   source "usc14.xml"
   positive_law true
   provision "/us/usc/t14/s310" section {
     num "310" "§ 310."
-    heading "Chief of Staff to President: appointment"
-    content "The President, by and with the advice and consent of the Senate, may appoint a flag officer of the Coast Guard as the Chief of Staff to the President."
-    hash "24ce0cfe79d11e8f4566133f5f4ab5e2be6038307b0d43c40846d00b50f4c712"
+    heading "Director of Coast Guard Investigative Service"
+    provision "/us/usc/t14/s310/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "There shall be a Director of the Coast Guard Investigative Service."
+      hash "5d6973ca5de5774fd20f2a468580a5b7e0dcde959cc63f693baa6c6a75c7e816"
+    }
+    provision "/us/usc/t14/s310/b" subsection {
+      num "b" "(b)"
+      heading "Chain of Command.—"
+      content "The Director of the Coast Guard Investigative Service shall report directly to and be under the general supervision of the Commandant, acting through the Vice Commandant of the Coast Guard."
+      hash "7d52e7b75058796b8d2d2dbf440710ccd878672e84bb773471ec0aa85bacc097"
+    }
+    hash "e0780d657d19be288bbd64bd966bd567f4a7992f573e6f054ae0ec2de65cfbf6"
   }
-  credit "(Added " ["Pub. L. 109–163, div. A, title V, § 597(a)" -> "/us/pl/109/163/dA/tV/s597/a"] ", Jan. 6, 2006, " ["119 Stat. 3283" -> "/us/stat/119/3283"] ", § 54; renumbered § 310, " ["Pub. L. 115–282, title I, § 104(b)" -> "/us/pl/115/282/tI/s104/b"] ", Dec. 4, 2018, " ["132 Stat. 4196" -> "/us/stat/132/4196"] ".)"
+  credit "(Added " ["Pub. L. 119–60, div. G, title LXXII, § 7201(e)(5)" -> "/us/pl/119/60/dG/tLXXII/s7201/e/5"] ", Dec. 18, 2025, " ["139 Stat. 1679" -> "/us/stat/139/1679"] ".)"
   note "/us/usc/t14/s310/note/editorialNotes/act.1949-08-04.ch393/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
     heading "Prior Provisions"
-    p "A prior section 310, acts " ["Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 519" -> "/us/stat/63/519"] "; " ["Aug. 3, 1950, ch. 536, § 12" -> "/us/act/1950-08-03/ch536/s12"] ", " ["64 Stat. 407" -> "/us/stat/64/407"] ", related to recall to active duty during war or national emergency of warrant officers, prior to repeal by " ["Pub. L. 88–130, § 1(10)(A)" -> "/us/pl/88/130/s1/10/A"] ", Sept. 24, 1963, " ["77 Stat. 177" -> "/us/stat/77/177"] "."
-    hash "1e0213fc2056f17f6079b59bffb5a8f220dcc71a1d1ba4aca4f2176ee6a667da"
-  }
-  note "/us/usc/t14/s310/note/editorialNotes/pl.115.282/amendments" editorial {
-    group editorialNotes
-    topic "amendments"
-    heading "Amendments"
-    p "2018—" ["Pub. L. 115–282" -> "/us/pl/115/282"] " renumbered " ["section 54 of this title" -> "/us/usc/t14/s54"] " as this section."
-    hash "842727301a7f2d3d762ec0c5b4ad85c4869461db2b84eaf3d8fb1d96bf949d26"
+    p "A prior section 310 was renumbered " ["section 313 of this title" -> "/us/usc/t14/s313"] "."
+    p "Another prior section 310, acts " ["Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 519" -> "/us/stat/63/519"] "; " ["Aug. 3, 1950, ch. 536, § 12" -> "/us/act/1950-08-03/ch536/s12"] ", " ["64 Stat. 407" -> "/us/stat/64/407"] ", related to recall to active duty during war or national emergency of warrant officers, prior to repeal by " ["Pub. L. 88–130, § 1(10)(A)" -> "/us/pl/88/130/s1/10/A"] ", Sept. 24, 1963, " ["77 Stat. 177" -> "/us/stat/77/177"] "."
+    hash "4bd9d7647888d1dcab53cc8bdbbc97d78ecc0eff956583dd2914b7e1a3ae0f08"
   }
   layers {
-    operative "24ce0cfe79d11e8f4566133f5f4ab5e2be6038307b0d43c40846d00b50f4c712"
+    operative "e0780d657d19be288bbd64bd966bd567f4a7992f573e6f054ae0ec2de65cfbf6"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "c82922940fb6e1c6725e6310110dec104d80cb371a17566452674175e4cd8c9d"
+    editorial "51a51ded2e9972fbe39dc6b54f53355b22ebba28b69a943ebdba56e5db2598e9"
   }
 }

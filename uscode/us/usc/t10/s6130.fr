@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t10/s6130" {
+  within "/us/usc/t10/stA/ptVI/sptB/ch602/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s6130" section {
+    num "6130" "§ 6130."
+    heading "Authorization of workforce development and training partnership programs within National Nuclear Security Administration"
+    provision "/us/usc/t10/s6130/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "The Administrator for Nuclear Security may authorize management and operating contractors at covered facilities to develop and implement workforce development and training partnership programs to further the education and training of employees or prospective employees of such management and operating contractors to meet the requirements of section 6128."
+      hash "90f9071e090b1e8d88cd24d72170acf607cf8a87177646d37efdcbbff77f3247"
+    }
+    provision "/us/usc/t10/s6130/b" subsection {
+      num "b" "(b)"
+      heading "Capacity.—"
+      content "To carry out subsection (a), a management and operating contractor at a covered facility may provide funding through grants or other means to cover the costs of the development and implementation of a workforce development and training partnership program authorized under such subsection, including costs relating to curriculum development, hiring of teachers, procurement of equipment and machinery, use of facilities or other properties, and provision of scholarships and fellowships."
+      hash "7b7e4fa2cf59060ddc0920020bf828e5a48e8923b2fcb4395cebea276e24f2e4"
+    }
+    provision "/us/usc/t10/s6130/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s6130/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “covered facility” means—"
+        provision "/us/usc/t10/s6130/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "Los Alamos National Laboratory, Los Alamos, New Mexico; or"
+          hash "e36fb5358cf8ee5479a17fed22263c903fcf21af6256ec61b4b46388d0ed7277"
+        }
+        provision "/us/usc/t10/s6130/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "the Savannah River Site, Aiken, South Carolina."
+          hash "f63c9baddd5cb54fcc721c41662355d2661fe36e2f64385501e9215f890289d1"
+        }
+        hash "594791039890d0c4fcd56ab152a29c7a63bfb5257af533eb1d9667510c4fb844"
+      }
+      provision "/us/usc/t10/s6130/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “prospective employee” means an individual who has applied (or who, based on their field of study and experience, is likely to apply) for a position of employment with a management and operating contractor to support plutonium pit production at a covered facility."
+        hash "9445808396f8a98892c4aeb0799954cc78b32d557eb7504c705f2fc7d32e60b5"
+      }
+      hash "c1736f98b5a71b231023d63c5994fd48763321011e78870c5664ccefd62b7b9d"
+    }
+    hash "f65ffb268c4949c1f3d6a855b89851dff300fbdd248767588016843b83aa3a8b"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. C, title XXXI, § 3111(a)" -> "/us/pl/119/60/dC/tXXXI/s3111/a"] ", Dec. 18, 2025, " ["139 Stat. 1366" -> "/us/stat/139/1366"] ".)"
+  note "/us/usc/t10/s6130/note/editorialNotes/pl.117.263/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 3126 of Pub. L. 117–263" -> "/us/pl/117/263/s3126"] ", which was set out as a note under " ["section 2538a of Title 50" -> "/us/usc/t50/s2538a"] ", War and National Defense, prior to repeal by " ["Pub. L. 119–60, § 3111(b)(11)" -> "/us/pl/119/60/s3111/b/11"] "."
+    hash "2b4238f43e183c0cf32ac9a23ee5b34935bcf1301a78a008cd7cc610e884f9cd"
+  }
+  definition "/us/usc/t10/s6130/c/1" {
+    term "covered facility"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s6130"
+    basis enacted
+  }
+  definition "/us/usc/t10/s6130/c/2" {
+    term "prospective employee"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s6130"
+    basis enacted
+  }
+  layers {
+    operative "f65ffb268c4949c1f3d6a855b89851dff300fbdd248767588016843b83aa3a8b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b58849019265982afa3c36760b2da12968d1a4bb43601cca31c383b252a2dfc1"
+  }
+}

@@ -22,8 +22,8 @@ module "/us/usc/t10/s526" {
       }
       provision "/us/usc/t10/s526/a/3" paragraph {
         num "3" "(3)"
-        content "For the Air Force, 171."
-        hash "1baa76a261043deb2f015972a393f204024d12b82c34a0464878c782ca284c51"
+        content "For the Air Force, 168."
+        hash "0b95182f99053414e39d2c379f48a213090f35a611b6485c6873a67802431b0e"
       }
       provision "/us/usc/t10/s526/a/4" paragraph {
         num "4" "(4)"
@@ -32,10 +32,10 @@ module "/us/usc/t10/s526" {
       }
       provision "/us/usc/t10/s526/a/5" paragraph {
         num "5" "(5)"
-        content "For the Space Force, 21."
-        hash "64fe0b85db4e5b20c688b3042ce1b367af32df058fc9471fa727b560d4ca6cf6"
+        content "For the Space Force, 24."
+        hash "e0e640d198065ac2a2d0bd1d780826599e6759fc9c083f6d3381c85f111aea2a"
       }
-      hash "11888960199043970045404e904a8f0381c17f631ffbaf13b3eea956c16f7ed1"
+      hash "d4c3f66e993364ce87396568e2953d56c226b9668fc92eb703c86c5a81b5fa5e"
     }
     provision "/us/usc/t10/s526/b" subsection {
       num "b" "(b)"
@@ -81,11 +81,11 @@ module "/us/usc/t10/s526" {
     }
     provision "/us/usc/t10/s526/c" subsection {
       num "c" "(c)"
-      heading "Exclusion of Certain Officers of Reserve Components.—"
+      heading "Exclusion of Certain Officers of Reserve Components and of the Space Force.—"
       chapeau "The limitations of this section do not apply to the following:"
       provision "/us/usc/t10/s526/c/1" paragraph {
         num "1" "(1)"
-        chapeau "A general or flag officer of a reserve component who is on active duty—"
+        chapeau "A general or flag officer of a reserve component or of the Space Force who is on active duty—"
         provision "/us/usc/t10/s526/c/1/A" subparagraph {
           num "A" "(A)"
           content "for training; or"
@@ -96,7 +96,7 @@ module "/us/usc/t10/s526" {
           content "under a call or order specifying a period of less than 180 days."
           hash "57932fafcfe12b65dd4d637e72c7a0b58527ebbe82712c41d0422828574c0518"
         }
-        hash "448ee1c2165c3166c784c33b545101c8b30dbf92e4a7654b3e42083f4f4c84a6"
+        hash "88be9a0f05d16ec3d08a6f348ed976288aa05aec84b5f4eb4e7bc60f25e7cefa"
       }
       provision "/us/usc/t10/s526/c/2" paragraph {
         num "2" "(2)"
@@ -115,23 +115,28 @@ module "/us/usc/t10/s526" {
           content "Each number described in subparagraph (B) may not exceed 10 percent of the number of general or flag officers, as the case may be, authorized to serve in the armed force concerned under " ["section 12004 of this title" -> "/us/usc/t10/s12004"] ". In determining a number under this subparagraph, any fraction shall be rounded down to the next whole number that is greater than zero."
           hash "72a122137bd7352cc0524c2e95ddd24a4fe16e87cb544c54730be7a384808473"
         }
-        hash "482d852d909c97d8346ef50158ada62e62e294b23abe5a3dfd679fc611bf820e"
+        provision "/us/usc/t10/s526/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "The Secretary of the Air Force may authorize not more than two of the general officers authorized to serve in the Space Force under " ["section 20110 of this title" -> "/us/usc/t10/s20110"] " to serve on active service for a period of at least 180 days and not longer than 365 days."
+          hash "66faba203c0afafe4343b5943ed4973309d0390eb000f0eba7438b36183ea667"
+        }
+        hash "fee674e71c98c94ad3946664f5128456262a75f13f179d56f0fe2cd924a554ee"
       }
       provision "/us/usc/t10/s526/c/3" paragraph {
         num "3" "(3)"
         provision "/us/usc/t10/s526/c/3/A" subparagraph {
           num "A" "(A)"
-          content "A general or flag officer of a reserve component who is on active duty for a period longer than 365 days and not longer than three years."
-          hash "3180e7ae04fdc9f74a63bfd511abe8fca65fbf4fa64372f82142091e39d2b950"
+          content "A general or flag officer of a reserve component, or a Space Force general officer in a Space Force active status not on sustained duty, who is on active duty for a period longer than 365 days and not longer than three years."
+          hash "ee25b898f2fef34c14a8087d18ef97b0406f8c7525af8de02e944e5017076c41"
         }
         provision "/us/usc/t10/s526/c/3/B" subparagraph {
           num "B" "(B)"
           content "The number of officers described in subparagraph (A) who do not serve in a position that is a joint duty assignment for purposes of chapter 38 of this title may not exceed five per armed force, unless authorized by the Secretary of Defense."
           hash "e5a045b1643e4051f3d5d50541c4612e28d16261dd0fe55ae20b616c2382af2f"
         }
-        hash "68b84c6f7b6ed9c07e2b88b76afd3c2889d84877abd38a1a167f84daec1b1677"
+        hash "8302fe16fbba21735772cd0ede19fffd5a016286ef7988c782cd0b40cf5e280d"
       }
-      hash "f8f530674b89a757ee17dacf4ef103f50a6326326c2b8976ab5b424f5ab054ef"
+      hash "0a648c02f47a0ba67c13b3dcb44c686af4258eb5879e57655874a50028c95f1d"
     }
     provision "/us/usc/t10/s526/d" subsection {
       num "d" "(d)"
@@ -139,15 +144,20 @@ module "/us/usc/t10/s526" {
       chapeau "The limitations of this section do not apply to—"
       provision "/us/usc/t10/s526/d/1" paragraph {
         num "1" "(1)"
-        content "an officer of an armed force in the grade of brigadier general or above or, in the case of the Navy, in the grade of rear admiral (lower half) or above, who is on leave pending the retirement, separation, or release of that officer from active duty, but only during the 60-day period beginning on the date of the commencement of such leave of such officer; or"
-        hash "710a5a4df281f1ed15c6a7085e8a4bc4d2d0dc72a9ae460bd12acfcfaddb1c9d"
+        content "an officer of an armed force in the grade of brigadier general or above or, in the case of the Navy, in the grade of rear admiral (lower half) or above, who is on leave pending the retirement, separation, or release of that officer from active duty, but only during the 60-day period beginning on the date of the commencement of such leave of such officer;"
+        hash "82fef29efa001352465e8b187a3f4f35b5c359a1fd40b4de1f710ddc818ea4aa"
       }
       provision "/us/usc/t10/s526/d/2" paragraph {
         num "2" "(2)"
-        content "an officer of an armed force who has been relieved from a position designated under " ["section 601(a) of this title" -> "/us/usc/t10/s601/a"] " or by law to carry one of the grades specified in such section, but only during the 60-day period beginning on the date on which the assignment of the officer to the first position is terminated or until the officer is assigned to a second such position, whichever occurs first."
-        hash "1f6d61d54552c8e340bb31f4752dfe986131d4b28213189e67cb41763f9a472c"
+        content "an officer of an armed force who has been relieved from a position designated under " ["section 601(a) of this title" -> "/us/usc/t10/s601/a"] " or by law to carry one of the grades specified in such section, but only during the 60-day period beginning on the date on which the assignment of the officer to the first position is terminated or until the officer is assigned to a second such position, whichever occurs first; or"
+        hash "3b6836dffc6abf6f825c51b01ad75e6a59e779a25bd67e87dd39c28272c4e909"
       }
-      hash "6fc0f1c3ef2434702e85ea2ca2ca4b11c04202d8ecd7e723473d338d5aa44ca9"
+      provision "/us/usc/t10/s526/d/3" paragraph {
+        num "3" "(3)"
+        content "a Space Force officer in the grade of brigadier general or above who is pending transition off of sustained duty orders, but only during the 60-day period preceding the end date of such orders."
+        hash "61e308ecab7336e1a2b001d06facebfbf666e7904bf16a789c0be46577edfc7c"
+      }
+      hash "14da9a1f7be114bdb21d32d2828f7dec88c09c83b1ea8d7f969d481c89dbafe4"
     }
     provision "/us/usc/t10/s526/e" subsection {
       num "e" "(e)"
@@ -289,9 +299,9 @@ module "/us/usc/t10/s526" {
       }
       hash "eabe2a868ea8040903a88e53d2bebe5f55a7e8603f232be908e52b47ac24463a"
     }
-    hash "aad1fe6fad0b0ae97cce869b94a40e048fead7fa7b3efda34a5aca9b3ef69140"
+    hash "79e32140684f10b3d5b786be0777c19a480da8fe3297d37ab7ba46a9e298fe22"
   }
-  credit "(Added " ["Pub. L. 114–328, div. A, title V, § 501(h)(1)" -> "/us/pl/114/328/dA/tV/s501/h/1"] ", Dec. 23, 2016, " ["130 Stat. 2100" -> "/us/stat/130/2100"] ", § 526a; amended " ["Pub. L. 116–283, div. A, title V, § 501(a)" -> "/us/pl/116/283/dA/tV/s501/a"] ", Jan. 1, 2021, " ["134 Stat. 3562" -> "/us/stat/134/3562"] "; " ["Pub. L. 117–81, div. A, title V, § 501(b)" -> "/us/pl/117/81/dA/tV/s501/b"] ", Dec. 27, 2021, " ["135 Stat. 1679" -> "/us/stat/135/1679"] "; " ["Pub. L. 117–263, div. A, title V, § 504" -> "/us/pl/117/263/dA/tV/s504"] ", Dec. 23, 2022, " ["136 Stat. 2558" -> "/us/stat/136/2558"] "; renumbered § 526 and amended " ["Pub. L. 118–31, div. A, title V, § 501(a)(2)" -> "/us/pl/118/31/dA/tV/s501/a/2"] ", (4), (b), title XVIII, § 1801(a)(9), Dec. 22, 2023, " ["137 Stat. 240" -> "/us/stat/137/240"] ", 684; " ["Pub. L. 118–159, div. A, title V" -> "/us/pl/118/159/dA/tV"] ", §§ 502(a), 509B(c), Dec. 23, 2024, " ["138 Stat. 1868" -> "/us/stat/138/1868"] ", 1873.)"
+  credit "(Added " ["Pub. L. 114–328, div. A, title V, § 501(h)(1)" -> "/us/pl/114/328/dA/tV/s501/h/1"] ", Dec. 23, 2016, " ["130 Stat. 2100" -> "/us/stat/130/2100"] ", § 526a; amended " ["Pub. L. 116–283, div. A, title V, § 501(a)" -> "/us/pl/116/283/dA/tV/s501/a"] ", Jan. 1, 2021, " ["134 Stat. 3562" -> "/us/stat/134/3562"] "; " ["Pub. L. 117–81, div. A, title V, § 501(b)" -> "/us/pl/117/81/dA/tV/s501/b"] ", Dec. 27, 2021, " ["135 Stat. 1679" -> "/us/stat/135/1679"] "; " ["Pub. L. 117–263, div. A, title V, § 504" -> "/us/pl/117/263/dA/tV/s504"] ", Dec. 23, 2022, " ["136 Stat. 2558" -> "/us/stat/136/2558"] "; renumbered § 526 and amended " ["Pub. L. 118–31, div. A, title V, § 501(a)(2)" -> "/us/pl/118/31/dA/tV/s501/a/2"] ", (4), (b), title XVIII, § 1801(a)(9), Dec. 22, 2023, " ["137 Stat. 240" -> "/us/stat/137/240"] ", 684; " ["Pub. L. 118–159, div. A, title V" -> "/us/pl/118/159/dA/tV"] ", §§ 502(a), 509B(c), Dec. 23, 2024, " ["138 Stat. 1868" -> "/us/stat/138/1868"] ", 1873; " ["Pub. L. 119–60, div. A, title V" -> "/us/pl/119/60/dA/tV"] ", §§ 501(b), 502, Dec. 18, 2025, " ["139 Stat. 853" -> "/us/stat/139/853"] ", 854.)"
   note "/us/usc/t10/s526/note/editorialNotes/pl.100.370/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -300,10 +310,17 @@ module "/us/usc/t10/s526" {
     p "Another prior section 526 was renumbered " ["section 527 of this title" -> "/us/usc/t10/s527"] "."
     hash "e03efd9558da4a6f876265f1d0e974291077c3b3611a72934fae589e1ed88459"
   }
-  note "/us/usc/t10/s526/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s526/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(3). " ["Pub. L. 119–60, § 502(1)" -> "/us/pl/119/60/s502/1"] ", substituted “168” for “171”."
+    p "Subsec. (a)(5). " ["Pub. L. 119–60, § 502(2)" -> "/us/pl/119/60/s502/2"] ", substituted “24” for “21”."
+    p "Subsec. (c). " ["Pub. L. 119–60, § 501(b)(1)(A)" -> "/us/pl/119/60/s501/b/1/A"] ", inserted “and of the Space Force” after “Components” in heading."
+    p "Subsec. (c)(1). " ["Pub. L. 119–60, § 501(b)(1)(B)" -> "/us/pl/119/60/s501/b/1/B"] ", inserted “or of the Space Force” after “a reserve component” in introductory provisions."
+    p "Subsec. (c)(2)(D). " ["Pub. L. 119–60, § 501(b)(1)(C)" -> "/us/pl/119/60/s501/b/1/C"] ", added subpar. (D)."
+    p "Subsec. (c)(3)(A). " ["Pub. L. 119–60, § 501(b)(1)(D)" -> "/us/pl/119/60/s501/b/1/D"] ", inserted “, or a Space Force general officer in a Space Force active status not on sustained duty,” after “a reserve component”."
+    p "Subsec. (d)(3). " ["Pub. L. 119–60, § 501(b)(2)" -> "/us/pl/119/60/s501/b/2"] ", added par. (3)."
     p "2024—Subsecs. (g), (h). " ["Pub. L. 118–159, § 509(c)" -> "/us/pl/118/159/s509/c"] ", added subsec. (g) and redesignated subsec. (g), as added by section 502(a)(2), as (h)."
     p ["Pub. L. 118–159, § 502(a)(2)" -> "/us/pl/118/159/s502/a/2"] ", added subsec. (g), which was subsequently redesignated (h)."
     p "Subsecs. (i) to (l). " ["Pub. L. 118–159" -> "/us/pl/118/159"] ", §§ 502(a)(1), 509B(c)(1), successively redesignated subsecs. (g) to (j) first as (h) to (k), then as (i) to (l), respectively."
@@ -324,11 +341,11 @@ module "/us/usc/t10/s526" {
     p "2021—Subsecs. (c) to (h). " ["Pub. L. 116–283, § 501(a)" -> "/us/pl/116/283/s501/a"] ", added subsec. (c) and redesignated former subsecs. (c) to (g) as (d) to (h), respectively. Former subsec. (h) redesignated (i)."
     p "Subsec. (i). " ["Pub. L. 117–81" -> "/us/pl/117/81"] " added subsec. (i) relating to transfer of authorizations among military services."
     p ["Pub. L. 116–283, § 501(a)(1)" -> "/us/pl/116/283/s501/a/1"] ", redesignated subsec. (h) as (i) relating to annual report."
-    hash "492d11c418ee87ad6b7033e29f816764a50f8731418619c556f40035d8e6516a"
+    hash "6655c2c13ed1d7eff6666f5004daca4cf905879e22c1eb7814f6b6445972694a"
   }
   layers {
-    operative "aad1fe6fad0b0ae97cce869b94a40e048fead7fa7b3efda34a5aca9b3ef69140"
+    operative "79e32140684f10b3d5b786be0777c19a480da8fe3297d37ab7ba46a9e298fe22"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "8818fe7a520f8a046055f1ec30cf7bc2d212593ca44639d27a7516b0752da7c4"
+    editorial "595d3db5946316c84a96c06883a04b1bb45a9032997662036f558f85be3f536c"
   }
 }

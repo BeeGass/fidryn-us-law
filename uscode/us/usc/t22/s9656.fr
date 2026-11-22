@@ -9,8 +9,8 @@ module "/us/usc/t22/s9656" {
     provision "/us/usc/t22/s9656/a" subsection {
       num "a" "(a)"
       heading "In general"
-      content "Not later than 15 days prior to the Corporation making a financial commitment associated with the provision of support under subchapter II of this title in an amount in excess of $10,000,000, the Chief Executive Officer of the Corporation shall submit to the appropriate congressional committees a report in writing that contains the information required by subsection (b)."
-      hash "93c2218bfc2916351b18d1094f01083aace07e72c7ec3b141a756aca5eb824fe"
+      content "Not later than 15 days prior to the Corporation making a financial commitment associated with the provision of support under subchapter II of this title in an amount in excess of $20,000,000, the Chief Executive Officer of the Corporation shall submit to the appropriate congressional committees a report in writing that contains the information required by subsection (b)."
+      hash "c6013a204dedfcc10e58680dc858bbf8aeb03fa5a0908e4875ab50d047031647"
     }
     provision "/us/usc/t22/s9656/b" subsection {
       num "b" "(b)"
@@ -23,15 +23,29 @@ module "/us/usc/t22/s9656" {
       }
       provision "/us/usc/t22/s9656/b/2" paragraph {
         num "2" "(2)"
-        content "an identification of the recipient or beneficiary; and"
-        hash "8cae9281ba253a7d733d14bec67cc8344e05a137b8f06aa4e65ae0bc4e0a89dd"
+        content "an identification of the recipient or beneficiary;"
+        hash "a5783f0d99cb491cecfb78ea3897c1aeeb60f0d4778d79a4ab74e3670e153781"
       }
       provision "/us/usc/t22/s9656/b/3" paragraph {
         num "3" "(3)"
-        content "a description of the project, activity, or asset and the development goal or purpose to be achieved by providing support by the Corporation."
-        hash "635442a9473c0eb28cf39080adbd1c88687da681ae5942e7bfdb15f21efaf9c0"
+        content "a description of the project, activity, or asset and the Corporation’s impact quotient outlining the development goal or purpose to be achieved by providing support by the Corporation; and"
+        hash "efe470cf877127566ea2e811158873ca3b3db84b7754669f31881a35fcbe16d3"
       }
-      hash "ef50b8c73002a392bb5ea850fb49b662e2d12648d04996875cacf44f956a04da"
+      provision "/us/usc/t22/s9656/b/4" paragraph {
+        num "4" "(4)"
+        provision "/us/usc/t22/s9656/b/4/A" subparagraph {
+          num "A" "(A)"
+          content "information relating to whether the Corporation has accepted a creditor status that is subordinate to that of other creditors in the project, activity, or asset; and"
+          hash "80fa174be0c4e8523f52bff73389e4a7c1b675b421fa54651b8117e3f45509d1"
+        }
+        provision "/us/usc/t22/s9656/b/4/B" subparagraph {
+          num "B" "(B)"
+          content "for all projects, activities, or assets that the Corporation has accepted a creditor status that is subordinate to that of other creditors the Corporation shall include a description of the substantive policy rationale required by " ["section 9623(b)(12) of this title" -> "/us/usc/t22/s9623/b/12"] " that influenced the decision to accept such a creditor status."
+          hash "45afbbe66e49549504690bb45bb53a7e6f8502376bf8a0390806bc588b79de32"
+        }
+        hash "601cf9138cd7d83ea41d60649270732fcc36b3e847ade0803d86de8b03a97d0e"
+      }
+      hash "0af7cb57f70c4a6ac2e0bedc054890f2b19a0e5b6dc3c2cdb74a989a6ad93618"
     }
     provision "/us/usc/t22/s9656/c" subsection {
       num "c" "(c)"
@@ -39,12 +53,21 @@ module "/us/usc/t22/s9656" {
       content "The Chief Executive Officer of the Corporation shall notify the appropriate congressional committees not later than 30 days after entering into a new bilateral agreement described in " ["section 9631(a) of this title" -> "/us/usc/t22/s9631/a"] "."
       hash "f626d356cb00b1b5a0ded8ed67fc9fee97f0492ae4a2b8e566b64916eab92f51"
     }
-    hash "b031d966503b8bc81dfb27e857d76ee83f96455b6b336bc550c26b06e73d4097"
+    hash "7f2d3decd8e44f825c08c8f43ba3535ab4f0cde541aced94e8f92ba395c688a9"
   }
-  credit "(" ["Pub. L. 115–254, div. F, title IV, § 1446" -> "/us/pl/115/254/dF/tIV/s1446"] ", Oct. 5, 2018, " ["132 Stat. 3507" -> "/us/stat/132/3507"] ".)"
+  credit "(" ["Pub. L. 115–254, div. F, title IV, § 1446" -> "/us/pl/115/254/dF/tIV/s1446"] ", Oct. 5, 2018, " ["132 Stat. 3507" -> "/us/stat/132/3507"] "; (As amended " ["Pub. L. 119–60, div. H, title LXXXVII, § 8757" -> "/us/pl/119/60/dH/tLXXXVII/s8757"] ", Dec. 18, 2025, " ["139 Stat. 1967" -> "/us/stat/139/1967"] ".)"
+  note "/us/usc/t22/s9656/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 8757(1)" -> "/us/pl/119/60/s8757/1"] ", substituted “$20,000,000” for “$10,000,000”."
+    p "Subsec. (b)(3). " ["Pub. L. 119–60, § 8757(2)(B)(i)" -> "/us/pl/119/60/s8757/2/B/i"] ", inserted “the Corporation’s impact quotient outlining” after “asset and”."
+    p "Subsec. (b)(4). " ["Pub. L. 119–60, § 8757(2)(B)(ii)" -> "/us/pl/119/60/s8757/2/B/ii"] ", (C), added par. (4)."
+    hash "d4811088b462d6c8f6625f185cc4a2102e6cd1c35c8a4d6e1e09a4583115ffd0"
+  }
   layers {
-    operative "b031d966503b8bc81dfb27e857d76ee83f96455b6b336bc550c26b06e73d4097"
+    operative "7f2d3decd8e44f825c08c8f43ba3535ab4f0cde541aced94e8f92ba395c688a9"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "7cdbba02c0a598bd1021355db6768c118c8bfcb731d6efc6870990a42c813466"
+    editorial "fb37042b43c8b37e95908b3e9ab7a322b3946f87b4ed64c1bf3d68e10a69a2b1"
   }
 }

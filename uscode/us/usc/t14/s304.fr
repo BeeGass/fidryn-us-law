@@ -1,74 +1,86 @@
 edition 2
 module "/us/usc/t14/s304" {
-  within "/us/usc/t14/stI/ch3"
+  within "/us/usc/t14/stI/ch3/schII"
   source "usc14.xml"
   positive_law true
   provision "/us/usc/t14/s304" section {
     num "304" "§ 304."
-    heading "Vice Commandant; appointment"
-    content "The President may appoint, by and with the advice and consent of the Senate, one Vice Commandant who shall rank next after the Commandant, shall perform such duties as the Commandant may prescribe and shall act as Commandant during the absence or disability of the Commandant or in the event that there is a vacancy in the office of Commandant. The Vice Commandant shall be selected from the officers on the active duty promotion list serving above the grade of captain. The Commandant shall make recommendation for such appointment. The Vice Commandant shall, while so serving, have the grade of admiral with pay and allowances of that grade. The appointment and grade of a Vice Commandant shall be effective on the date the officer assumes that duty, and shall terminate on the date the officer is detached from that duty, except as provided in " ["section 306(d) of this title" -> "/us/usc/t14/s306/d"] "."
-    hash "08de2a40ac17297bf135c940fb639d5b4d7382116705ae236af1b2eb4458377b"
+    heading "Retirement of Commandant or Vice Commandant"
+    provision "/us/usc/t14/s304/a" subsection {
+      num "a" "(a)"
+      provision "/us/usc/t14/s304/a/1" paragraph {
+        num "1" "(1)"
+        content "A Commandant who is not reappointed shall be retired with the grade of admiral at the expiration of the appointed term, except as provided in " ["section 306(d) of this title" -> "/us/usc/t14/s306/d"] "."
+        hash "28988912fa0bc5bcb8dbd1d3d5757d4de530db7398d5e33ab08d0db254365a0e"
+      }
+      provision "/us/usc/t14/s304/a/2" paragraph {
+        num "2" "(2)"
+        content "A Vice Commandant who is retired while serving as Vice Commandant, after serving not less than 2 years as Vice Commandant, shall be retired with the grade of admiral, except as provided in section 306(d)."
+        hash "3e17680c6d747624756df9aa29bf39d3ce7459896574f8c7a64bbfccadf6aca8"
+      }
+      hash "6690ac162d0a18bb7e7ab41c7a715709a1c4bdd61130ce62af51f20fb4c2d791"
+    }
+    provision "/us/usc/t14/s304/b" subsection {
+      num "b" "(b)"
+      content "A Commandant or Vice Commandant who is retired for physical disability shall be placed on the retired list with the grade of admiral."
+      hash "5cc4a394466b288e4e48796dfd19032afefc6d0c4f4824929dcf3bccdf6cfe55"
+    }
+    provision "/us/usc/t14/s304/c" subsection {
+      num "c" "(c)"
+      content "An officer who is retired prior to the expiration of the officer’s term, while serving as Commandant or as an officer serving as Vice Commandant who has served less than 2 years as Vice Commandant, may, in the discretion of the President, be retired with the grade of admiral."
+      hash "c08d63a4220f7996a9d8a8b2fc0158f2d090c385f8dbbcc553ee02d6b02c4054"
+    }
+    provision "/us/usc/t14/s304/d" subsection {
+      num "d" "(d)"
+      content "Retirement under this section is subject to " ["section 2501(a) of this title" -> "/us/usc/t14/s2501/a"] "."
+      hash "563cc73e9bbd54c8c28baed397feba8cd11bdf618b54331c9b43341a840c13e8"
+    }
+    hash "33ad429d5341c86b1c2d4d99500b2274905d2b26f87e5bb9cc60d2392d9b5580"
   }
-  credit "(" ["Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 499" -> "/us/stat/63/499"] ", § 47; " ["Pub. L. 86–474, § 1(6)" -> "/us/pl/86/474/s1/6"] ", May 14, 1960, " ["74 Stat. 144" -> "/us/stat/74/144"] "; " ["Pub. L. 88–130, § 1(5)" -> "/us/pl/88/130/s1/5"] ", (6), Sept. 24, 1963, " ["77 Stat. 175" -> "/us/stat/77/175"] "; " ["Pub. L. 89–444, § 1(6)" -> "/us/pl/89/444/s1/6"] ", (7), June 9, 1966, " ["80 Stat. 195" -> "/us/stat/80/195"] "; " ["Pub. L. 92–451, § 1(4)" -> "/us/pl/92/451/s1/4"] ", Oct. 2, 1972, " ["86 Stat. 755" -> "/us/stat/86/755"] "; " ["Pub. L. 97–295, § 2(2)" -> "/us/pl/97/295/s2/2"] ", Oct. 12, 1982, " ["96 Stat. 1301" -> "/us/stat/96/1301"] "; " ["Pub. L. 99–348, title II, § 205(b)(2)" -> "/us/pl/99/348/tII/s205/b/2"] ", July 1, 1986, " ["100 Stat. 700" -> "/us/stat/100/700"] "; " ["Pub. L. 103–206, title II, § 204(b)(1)" -> "/us/pl/103/206/tII/s204/b/1"] ", Dec. 20, 1993, " ["107 Stat. 2421" -> "/us/stat/107/2421"] "; " ["Pub. L. 111–281, title V, § 511(f)(1)" -> "/us/pl/111/281/tV/s511/f/1"] ", (g), Oct. 15, 2010, " ["124 Stat. 2952" -> "/us/stat/124/2952"] ", 2953; " ["Pub. L. 114–120, title II" -> "/us/pl/114/120/tII"] ", §§ 201(b), 209(3), Feb. 8, 2016, " ["130 Stat. 33" -> "/us/stat/130/33"] ", 40; renumbered § 304 and amended " ["Pub. L. 115–282, title I" -> "/us/pl/115/282/tI"] ", §§ 104(b), 123(b)(2), Dec. 4, 2018, " ["132 Stat. 4196" -> "/us/stat/132/4196"] ", 4240.)"
-  note "/us/usc/t14/s304/note/ungrouped/act.1908-04-16.ch145/historical-and-revision-notes" editorial {
+  credit "(" ["Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 499" -> "/us/stat/63/499"] ", § 46; " ["Pub. L. 86–474, § 1(5)" -> "/us/pl/86/474/s1/5"] ", May 14, 1960, " ["74 Stat. 144" -> "/us/stat/74/144"] "; " ["Pub. L. 88–130, § 1(4)" -> "/us/pl/88/130/s1/4"] ", Sept. 24, 1963, " ["77 Stat. 175" -> "/us/stat/77/175"] "; " ["Pub. L. 89–444, § 1(4)" -> "/us/pl/89/444/s1/4"] ", (5), June 9, 1966, " ["80 Stat. 195" -> "/us/stat/80/195"] "; " ["Pub. L. 97–295, § 2(1)" -> "/us/pl/97/295/s2/1"] ", Oct. 12, 1982, " ["96 Stat. 1301" -> "/us/stat/96/1301"] "; " ["Pub. L. 99–348, title II, § 205(b)(1)" -> "/us/pl/99/348/tII/s205/b/1"] ", July 1, 1986, " ["100 Stat. 699" -> "/us/stat/100/699"] "; " ["Pub. L. 103–206, title II, § 204(a)" -> "/us/pl/103/206/tII/s204/a"] ", Dec. 20, 1993, " ["107 Stat. 2421" -> "/us/stat/107/2421"] "; " ["Pub. L. 114–120, title II, § 209(2)" -> "/us/pl/114/120/tII/s209/2"] ", Feb. 8, 2016, " ["130 Stat. 40" -> "/us/stat/130/40"] "; " ["Pub. L. 115–232, div. C, title XXXV, § 3528(a)" -> "/us/pl/115/232/dC/tXXXV/s3528/a"] ", Aug. 13, 2018, " ["132 Stat. 2318" -> "/us/stat/132/2318"] "; renumbered § 303 and amended " ["Pub. L. 115–282, title I" -> "/us/pl/115/282/tI"] ", §§ 104(b), 123(b)(2), Dec. 4, 2018, " ["132 Stat. 4196" -> "/us/stat/132/4196"] ", 4240; " ["Pub. L. 116–283, div. G, title LVXXXII" -> "/us/pl/116/283/dG/tLVXXXII"] " [LXXXII], § 8201(a), Jan. 1, 2021, " ["134 Stat. 4641" -> "/us/stat/134/4641"] "; " ["Pub. L. 117–263, div. K, title CXII, § 11240" -> "/us/pl/117/263/dK/tCXII/s11240"] ", Dec. 23, 2022, " ["136 Stat. 4039" -> "/us/stat/136/4039"] "; renumbered § 304, " ["Pub. L. 119–60, div. G, title LXXII, § 7201(b)" -> "/us/pl/119/60/dG/tLXXII/s7201/b"] ", Dec. 18, 2025, " ["139 Stat. 1675" -> "/us/stat/139/1675"] ".)"
+  note "/us/usc/t14/s304/note/ungrouped/act.1923-01-12.ch25/historical-and-revision-notes" editorial {
     group ungrouped
     topic "historicalAndRevision"
     heading "Historical and Revision Notes"
-    p "Based on title 14, U.S.C., 1946 ed., §§ 11a, 12 (" ["Apr. 16, 1908, ch. 145" -> "/us/act/1908-04-16/ch145"] ", §§ 1, 2, " ["35 Stat. 61" -> "/us/stat/35/61"] "; " ["Jan. 28, 1915, ch. 20, § 1" -> "/us/act/1915-01-28/ch20/s1"] ", " ["38 Stat. 800" -> "/us/stat/38/800"] "; " ["Jan. 12, 1923, ch. 25, § 2" -> "/us/act/1923-01-12/ch25/s2"] ", " ["42 Stat. 1130" -> "/us/stat/42/1130"] "; " ["May 24, 1939, ch. 148" -> "/us/act/1939-05-24/ch148"] ", §§ 2, 3, " ["53 Stat. 757" -> "/us/stat/53/757"] "; " ["June 6, 1940, ch. 257" -> "/us/act/1940-06-06/ch257"] ", §§ 1(b), 3, " ["54 Stat. 246" -> "/us/stat/54/246"] "; " ["July 23, 1947, ch. 301, § 2" -> "/us/act/1947-07-23/ch301/s2"] ", " ["61 Stat. 410" -> "/us/stat/61/410"] "; " ["May 19, 1948, ch. 305" -> "/us/act/1948-05-19/ch305"] ", " ["62 Stat. 239" -> "/us/stat/62/239"] ")."
-    p "Said sections have been divided. The provisions of the proviso of title 14, U.S.C., 1946 ed., § 11a, and the first proviso of title 14, U.S.C., 1946 ed., § 12, are placed in " ["section 48 of this title" -> "/us/usc/t14/s48"] " and the remainder is placed in this section."
-    p "The provisions regarding appointment of the Assistant Commandant and Engineer in Chief are coordinated, inasmuch as these positions are about equal in the Coast Guard organization. The qualification that the Engineer in Chief be appointed from the active list of engineering officers is changed to the active list of officers who have qualified for engineering duty, because there is no longer any provision for a corps of engineering officers. 81st Congress, House Report No. 557."
-    hash "df915d915a9b4154c61193434bcb1500f2a814543910042d2f4208cac4ab90a6"
+    p "Based on title 14, U.S.C., 1946 ed., § 161 (" ["Jan. 12, 1923, ch. 25, § 2" -> "/us/act/1923-01-12/ch25/s2"] ", " ["42 Stat. 1130" -> "/us/stat/42/1130"] "; " ["June 25, 1936, ch. 808" -> "/us/act/1936-06-25/ch808"] ", " ["49 Stat. 1924" -> "/us/stat/49/1924"] "; " ["June 9, 1937, ch. 309, § 1" -> "/us/act/1937-06-09/ch309/s1"] ", " ["50 Stat. 252" -> "/us/stat/50/252"] "; " ["June 6, 1940, ch. 257, § 1(a)" -> "/us/act/1940-06-06/ch257/s1/a"] ", " ["54 Stat. 246" -> "/us/stat/54/246"] ")."
+    p "Provision is added for retirement of the Commandant with the grade and pay of vice admiral after 3 years service, in the discretion of the President, regardless of total length of service. Provision is also added for retirement with the grade and pay of vice admiral in case of physical disability. 81st Congress, House Report No. 557."
+    hash "eeb3c3dcc3bb49de61816e827b98874cbe7d3a61a8a8e30affb1581932676564"
   }
   note "/us/usc/t14/s304/note/editorialNotes/act.1949-08-04.ch393/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
     heading "Prior Provisions"
-    p "A prior section 304, " ["act Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 518" -> "/us/stat/63/518"] ", provided for voluntary retirement of warrant officers after thirty years’ service, with retired pay of grade with which retired, prior to repeal by " ["act May 29, 1954, ch. 249, § 20" -> "/us/act/1954-05-29/ch249/s20"] "(o), " ["68 Stat. 167" -> "/us/stat/68/167"] ", and by " ["Pub. L. 88–130, § 1(10)(A)" -> "/us/pl/88/130/s1/10/A"] ", Sept. 24, 1963, " ["77 Stat. 177" -> "/us/stat/77/177"] "."
-    hash "50a3cdabe743f06d7431f95c36367c726a95454dd0b2259a70c3ba0958453efc"
+    p "A prior section 304 was renumbered " ["section 303 of this title" -> "/us/usc/t14/s303"] "."
+    p "Another prior section 304, " ["act Aug. 4, 1949, ch. 393" -> "/us/act/1949-08-04/ch393"] ", " ["63 Stat. 518" -> "/us/stat/63/518"] ", provided for voluntary retirement of warrant officers after thirty years’ service, with retired pay of grade with which retired, prior to repeal by " ["act May 29, 1954, ch. 249, § 20" -> "/us/act/1954-05-29/ch249/s20"] "(o), " ["68 Stat. 167" -> "/us/stat/68/167"] ", and by " ["Pub. L. 88–130, § 1(10)(A)" -> "/us/pl/88/130/s1/10/A"] ", Sept. 24, 1963, " ["77 Stat. 177" -> "/us/stat/77/177"] "."
+    hash "1d11dbdf479fdd4fedbe9527f7eb700b41e75776777d2307563c5dbc02d10f8e"
   }
-  note "/us/usc/t14/s304/note/editorialNotes/pl.115.282/amendments" editorial {
+  note "/us/usc/t14/s304/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
-    p "2018—" ["Pub. L. 115–282, § 123(b)(2)" -> "/us/pl/115/282/s123/b/2"] ", substituted “section 306(d)” for “section 51(d)”."
-    p ["Pub. L. 115–282, § 104(b)" -> "/us/pl/115/282/s104/b"] ", renumbered " ["section 47 of this title" -> "/us/usc/t14/s47"] " as this section."
-    p "2016—" ["Pub. L. 114–120, § 209(3)" -> "/us/pl/114/120/s209/3"] ", substituted “Commandant” for “commandant” in section catchline."
-    p ["Pub. L. 114–120, § 201(b)" -> "/us/pl/114/120/s201/b"] ", substituted “grade of admiral” for “grade of vice admiral”."
-    p "2010—" ["Pub. L. 111–281" -> "/us/pl/111/281"] " substituted “Vice commandant; appointment” for “Vice Commandant; assignment” in section catchline and “section 51(d)” for “subsection 51(d)” in text."
-    p "1993—" ["Pub. L. 103–206" -> "/us/pl/103/206"] " struck out “; retirement” after “assignment” in section catchline, struck out “(a)” before “The President may appoint”, substituted “The appointment and grade of a Vice Commandant shall be effective on the date the officer assumes that duty, and shall terminate on the date the officer is detached from that duty, except as provided in sub" ["section 51(d) of this title" -> "/us/usc/t14/s51/d"] ".” for “The appointment of a Vice Commandant shall be effective on the date the officer assumes such duty, and shall terminate on the date he is detached from such duty.”, and struck out subsecs. (b) to (d) which read as follows:"
-    p "“(b) A Vice Commandant, while so serving, who is retired for physical disability shall be placed on the retired list with the grade of vice admiral."
-    p "“(c) An officer who is retired while serving as Vice Commandant, or who, after serving at least two and one-half years as Vice Commandant, is retired after completion of that service while serving in a lower rank or grade, may, in the discretion of the President, be retired with the grade of vice admiral."
-    p "“(d) An officer who, after serving less than two and one-half years as Vice Commandant, is retired after completion of that service while serving in a lower rank or grade, shall be retired in his permanent grade.”"
-    p "1986—Subsecs. (b), (c). " ["Pub. L. 99–348, § 205(b)(2)(A)" -> "/us/pl/99/348/s205/b/2/A"] ", struck out “and retired pay” after “with the grade”."
-    p "Subsec. (d). " ["Pub. L. 99–348, § 205(b)(2)(B)" -> "/us/pl/99/348/s205/b/2/B"] ", struck out “and with the retired pay of that grade” after “permanent grade”."
-    p "1982—Subsec. (a). " ["Pub. L. 97–295" -> "/us/pl/97/295"] " substituted “a” for “an” before “Vice Commandant”."
-    p "1972—Subsec. (a). " ["Pub. L. 92–451" -> "/us/pl/92/451"] " substituted “Vice Commandant” for “Assistant Commandant” in four places, and “above the grade of captain” for “in the grade of captain or above” in second sentence."
-    p "Subsec. (b). " ["Pub. L. 92–451" -> "/us/pl/92/451"] " substituted “A Vice Commandant” for “An Assistant Commandant”."
-    p "Subsecs. (c), (d). " ["Pub. L. 92–451" -> "/us/pl/92/451"] " substituted “Vice Commandant” for “Assistant Commandant” wherever appearing."
-    p "1966—Subsec. (c). " ["Pub. L. 89–444, § 1(6)" -> "/us/pl/89/444/s1/6"] ", struck out requirement that Assistant Commandant serve 2½ years as Assistant Commandant before becoming eligible for retirement with the grade and pay of vice admiral."
-    p "Subsec. (d). " ["Pub. L. 89–444, § 1(7)" -> "/us/pl/89/444/s1/7"] ", struck out provision that " ["section 334 of this title" -> "/us/usc/t14/s334"] ", which covers cases of retirement when a higher grade has been held, shall not apply to an officer retiring within 2½ years of the date of his original assignment as Assistant Commandant."
-    p "1963—Subsec. (a). " ["Pub. L. 88–130, § 1(5)" -> "/us/pl/88/130/s1/5"] ", substituted “officers on the active duty promotion list serving in the grade of captain or above” for “active list of officers who hold a permanent commission as captain or above”."
-    p "Subsec. (d). " ["Pub. L. 88–130, § 1(6)" -> "/us/pl/88/130/s1/6"] ", substituted “section 334” for “section 243”."
-    p "1960—" ["Pub. L. 86–474" -> "/us/pl/86/474"] " amended section generally, and, among other changes, required Assistant Commandant to be appointed from the active list of officers who hold a permanent commission as captain or above, raised grade of Assistant Commandant from rear admiral to vice admiral, increased his pay and allowances from that of a rear admiral (upper half) to that of a vice admiral, struck out provisions which related to an Engineer in Chief, and added subsecs. (b) to (d)."
-    hash "e54aeb54dfce09595873ceefe810463d6d44abd632dcf8762c6576ec1921c76b"
-  }
-  note "/us/usc/t14/s304/note/statutoryNotes/pl.92.451/effective-date-of-1972-amendment" enacted {
-    group statutoryNotes
-    topic "effectiveDateOfAmendment"
-    heading "Effective Date of 1972 Amendment"
-    p "Amendment by " ["Pub. L. 92–451" -> "/us/pl/92/451"] " effective Oct. 2, 1972, except that continuation boards may not be held until one year thereafter, see " ["section 3 of Pub. L. 92–451" -> "/us/pl/92/451/s3"] ", set out as a note under " ["section 2151 of this title" -> "/us/usc/t14/s2151"] "."
-    hash "d8a7f1a8f7a1afc2ed2c97960098c9eb2e9be3f73c3a36806cd4584fcbd238df"
-  }
-  note "/us/usc/t14/s304/note/statutoryNotes/pl.86.474/effective-date-of-higher-grade-and-increased-pay-and-allowan" enacted {
-    group statutoryNotes
-    topic "miscellaneous"
-    heading "Effective Date of Higher Grade and Increased Pay and Allowances"
-    p "The increased grade of vice admiral for the Vice Commandant, including the pay and allowances applicable to such grade, effective on the first day of the month following May 14, 1960, see " ["section 2 of Pub. L. 86–474" -> "/us/pl/86/474/s2"] ", set out as a note under " ["section 302 of this title" -> "/us/usc/t14/s302"] "."
-    hash "f8cc9b470bdd6f62437eca34bc1f6b4e51f5fd9b2b62bac0805b51cca4347f8a"
+    p "2025—" ["Pub. L. 119–60" -> "/us/pl/119/60"] " renumbered " ["section 303 of this title" -> "/us/usc/t14/s303"] " as this section."
+    p "2022—Subsec. (a)(2). " ["Pub. L. 117–263, § 11240(1)" -> "/us/pl/117/263/s11240/1"] ", amended par. (2) generally. Prior to amendment, par. (2) read as follows: “A Vice Commandant who is not reappointed or appointed Commandant shall be retired with the grade of admiral at the expiration of the appointed term, except as provided in section 306(d).”"
+    p "Subsec. (c). " ["Pub. L. 117–263, § 11240(2)" -> "/us/pl/117/263/s11240/2"] ", substituted “or as an officer serving as Vice Commandant who has served less than 2 years as Vice Commandant” for “or Vice Commandant”."
+    p "2021—Subsec. (d). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " added subsec. (d)."
+    p "2018—" ["Pub. L. 115–282, § 104(b)" -> "/us/pl/115/282/s104/b"] ", renumbered " ["section 46 of this title" -> "/us/usc/t14/s46"] " as this section."
+    p ["Pub. L. 115–232, § 3528(a)(1)" -> "/us/pl/115/232/s3528/a/1"] ", inserted “or Vice Commandant” after “Commandant” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 115–282, § 123(b)(2)" -> "/us/pl/115/282/s123/b/2"] ", substituted “section 306(d)” for “section 51(d)” in pars. (1) and (2)."
+    p ["Pub. L. 115–232, § 3528(a)(2)" -> "/us/pl/115/232/s3528/a/2"] ", (3), designated existing provisions as par. (1) and added par. (2)."
+    p "Subsec. (b). " ["Pub. L. 115–232, § 3528(a)(4)" -> "/us/pl/115/232/s3528/a/4"] ", inserted “or Vice Commandant” after “Commandant”."
+    p "Subsec. (c). " ["Pub. L. 115–232, § 3528(a)(4)" -> "/us/pl/115/232/s3528/a/4"] ", (5), inserted “or Vice Commandant” after “Commandant” and substituted “the officer’s” for “his”."
+    p "2016—Subsec. (a). " ["Pub. L. 114–120" -> "/us/pl/114/120"] " substituted “section” for “subsection”."
+    p "1993—Subsec. (a). " ["Pub. L. 103–206" -> "/us/pl/103/206"] " amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Any Commandant who is not reappointed shall, at the expiration of his term, be retired with the grade of admiral.”"
+    p "1986—" ["Pub. L. 99–348" -> "/us/pl/99/348"] " struck out “and retired pay computed at the highest rates of basic pay applicable to him while he served as Commandant” after “admiral” in subsecs. (a) to (c)."
+    p "1982—Subsec. (a). " ["Pub. L. 97–295" -> "/us/pl/97/295"] " substituted “Commandant” for “commandant”."
+    p "1966—Subsec. (c). " ["Pub. L. 89–444, § 1(4)" -> "/us/pl/89/444/s1/4"] ", removed requirement that the Commandant serve 2½ years as Commandant before being eligible for retirement with the grade of admiral and retired pay computed at the highest rates of basic pay applicable to him while he served as Commandant."
+    p "Subsec. (d). " ["Pub. L. 89–444, § 1(5)" -> "/us/pl/89/444/s1/5"] ", repealed subsec. (d) which provided that a Commandant who retired within 2½ years of the date of his original appointment as Commandant would retire in his permanent grade and with the retired pay of that grade."
+    p "1963—Subsecs. (a) to (c). " ["Pub. L. 88–130" -> "/us/pl/88/130"] " substituted “of admiral and retired pay computed at the highest rates of basic pay applicable to him while he served as Commandant” for “and retired pay of admiral”."
+    p "1960—" ["Pub. L. 86–474" -> "/us/pl/86/474"] " authorized any Commandant who is not reappointed at the expiration of his term to be retired with the grade and retired pay of admiral, directed placement on the retired list with the grade and retired pay of admiral for a Commandant who is retired for physical disability, reduced from three to two and one-half years the period that the Commandant must serve before he may voluntarily apply retirement without regard to total length of service, and provided that any Commandant who retires within two and one-half years of the date of his original appointment as Commandant shall retire in his permanent grade and with the retired pay of that grade."
+    hash "4b794587334b7e4f8a0f05917bf82af3328dce7b259dde5ef21a293a5ceffeb9"
   }
   layers {
-    operative "08de2a40ac17297bf135c940fb639d5b4d7382116705ae236af1b2eb4458377b"
-    enacted "dd3d263a00170e8ced595a97d489cecb9acaf00ecb2604030ed3955d27e79885"
-    editorial "811750a7a0154d77999f7e437e1e7ea33f1325009444551e24c073dfbe1f3e5d"
+    operative "33ad429d5341c86b1c2d4d99500b2274905d2b26f87e5bb9cc60d2392d9b5580"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "489eeaae9cb950a9e06b86a5bec9aeb42488422ea4e83bf93f6b049e4fe83467"
   }
 }

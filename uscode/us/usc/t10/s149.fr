@@ -143,8 +143,8 @@ module "/us/usc/t10/s149" {
             }
             provision "/us/usc/t10/s149/e/3/A/ii/VI" subclause {
               num "VI" "(VI)"
-              content "Any loan guarantee provided under clause (i) shall specify the percentage of the principal amount guaranteed. If the Secretary determines that the obligor of a loan guaranteed by the Department of Defense defaults on the loan, the Director shall pay the holder, or such other party, as specified in the loan guarantee agreement."
-              hash "bdf0f3c34ec5fa3826fbbee8c04554f8b37df99650e3b6fa3603c2850bffc581"
+              content "Any loan guarantee provided under clause (i) shall specify the percentage of the principal amount guaranteed. If the Director determines that the obligor of a loan guaranteed by the Department of Defense defaults on the loan, the Director shall pay the holder, or such other party, as specified in the loan guarantee agreement."
+              hash "8c0d5570c857e58b4d7b2e8898f67dd07dc3316d2a26bc007f4aef4e97ecd66a"
             }
             provision "/us/usc/t10/s149/e/3/A/ii/VII" subclause {
               num "VII" "(VII)"
@@ -161,9 +161,9 @@ module "/us/usc/t10/s149" {
               content "Loans and loan guarantees provided under clause (i) shall be subject to the requirements of the Federal Credit Reform Act of 1990 (" ["2 U.S.C. 661" -> "/us/usc/t2/s661"] " et seq.)."
               hash "345cc4ada961a4a4089170e5b202c5203c9f322450607211a943992ac62c353a"
             }
-            hash "88a3e9a137418319ea8e8db0b1f6bbad30e0bc09ae51a641f4a4f4eb0deb43f9"
+            hash "659cef493e109398303a08f07fc92e823c7f9a2bb474ebf5eb97a3e45fe32fb1"
           }
-          hash "f484dddbd035f0e44ebc6a58b7e7a1013ae32130220ed13383e96700dc646cf3"
+          hash "2b8e87669bbc79023ab747a95ab62f9cb0d936eadd5c75e42ef82ab1f792a0cb"
         }
         provision "/us/usc/t10/s149/e/3/B" subparagraph {
           num "B" "(B)"
@@ -184,7 +184,7 @@ module "/us/usc/t10/s149" {
           }
           hash "22173b18be2781aca5f17725f9def05fe603a937556e6cb86ac2094ea93bcc55"
         }
-        hash "fe9591d0d324b6f2f7fcdd5b05e15a0b07546a0af77986b3cc65ab4f0fa3612c"
+        hash "7172a2683c8f632f4d782554b73d8627414db5d1a886798aae4d339a0cd0279a"
       }
       provision "/us/usc/t10/s149/e/4" paragraph {
         num "4" "(4)"
@@ -202,10 +202,20 @@ module "/us/usc/t10/s149" {
           }
           provision "/us/usc/t10/s149/e/5/A/ii" clause {
             num "ii" "(ii)"
-            content "The Credit Program Account shall consist of amounts appropriated pursuant to the authorization of appropriations."
-            hash "a00639d28c967f44bbe2e43bf3491d6eff0da55623a7ea10fd0997754d31592c"
+            chapeau "The Credit Program Account shall consist of—"
+            provision "/us/usc/t10/s149/e/5/A/ii/I" subclause {
+              num "I" "(I)"
+              content "amounts appropriated pursuant to the authorization of appropriations; and"
+              hash "7e4ff87e8ea2d1d59e1d61c0790d875c67b7d8e752a7149fd357e9bbd67929d7"
+            }
+            provision "/us/usc/t10/s149/e/5/A/ii/II" subclause {
+              num "II" "(II)"
+              content "fees deposited under subsection (f)(2)."
+              hash "43e53e4c01c750e8c77e34e986f2d6b4f92efab62263f3cc7f39aa579c4078e4"
+            }
+            hash "8711dc193077e9d477bc595f56da60674a94ea6770c599c0be6d836ea3ac3707"
           }
-          hash "eaca713faa4ff31fb4a229dc02b34406f19c0fca0d9bd4237e94139e8c33e68e"
+          hash "41d39197e457c393b7a7ed541052ef78539c7e68c6b63b979eaa77d1e104227b"
         }
         provision "/us/usc/t10/s149/e/5/B" subparagraph {
           num "B" "(B)"
@@ -232,7 +242,7 @@ module "/us/usc/t10/s149" {
           }
           hash "dcd4fac35f8ea6efe34fccb524fc4ec195bdfe14e5cedd910a8b8307d34cda28"
         }
-        hash "904c929cd24810752e0309e46473db8352808d5d3d880b2d5f0f8cc3eaf531b6"
+        hash "d83bef8895dba4167f6bdc586142b779f4dc1c5240baf008368a375ea2f88f06"
       }
       provision "/us/usc/t10/s149/e/6" paragraph {
         num "6" "(6)"
@@ -263,267 +273,472 @@ module "/us/usc/t10/s149" {
         }
         hash "4ecfe3cfe84a4e6091ed9966b1008e8e825005807c11ec92d2d38d3c6ca6cfe0"
       }
-      hash "b548f5494b9245cae81663acbee72d922172a7a59d7f691e9390edc9b44f4514"
+      provision "/us/usc/t10/s149/e/10" paragraph {
+        num "10" "(10)"
+        heading "Presumption of compliance.—"
+        content "Each agreement for a loan or loan guarantee executed by the Director under paragraph (3)(A) shall be conclusively presumed to be issued in compliance with the requirements of this section."
+        hash "66f59a258daf43e108ffd7b4b93067b6aaa2acbbc8131a2f3297570ca94abcf7"
+      }
+      provision "/us/usc/t10/s149/e/11" paragraph {
+        num "11" "(11)"
+        heading "Authority to collect debts.—"
+        content "In the case of a default on a loan or loan guarantee provided under paragraph (3)(A), the Director may exercise any priority of the United States in collecting debts relating to the default."
+        hash "9fa9132cd26fd8feac70e451f4ca83daada0c1045f4379930beff4c8d9c6bcf9"
+      }
+      provision "/us/usc/t10/s149/e/12" paragraph {
+        num "12" "(12)"
+        heading "Additional authorities.—"
+        chapeau "In carrying out the capital assistance program under this subsection the Director may—"
+        provision "/us/usc/t10/s149/e/12/A" subparagraph {
+          num "A" "(A)"
+          content "enter into contracts, agreements, or other transactions with applicants for or recipients of capital assistance pursuant to which such applicants or recipients directly pay for the costs of third-party services provided to the Office in connection with transactions involving such applicants and recipients;"
+          hash "465ecf289f0485352caec769eeafebc29dda93d8ec433db98588ba82bbba8476"
+        }
+        provision "/us/usc/t10/s149/e/12/B" subparagraph {
+          num "B" "(B)"
+          content "procure temporary and intermittent services of experts and consultants in accordance with " ["section 3109 of title 5" -> "/us/usc/t5/s3109"] " only for the purposes established under this subsection; and"
+          hash "53fdc5556e5352b62e2ce38f69a4eae50bc96a54ad66bb50ce7051db34d12b86"
+        }
+        provision "/us/usc/t10/s149/e/12/C" subparagraph {
+          num "C" "(C)"
+          content "with the consent of another Federal agency, enter into an agreement with that Federal agency to use, with or without reimbursement, any service, equipment, personnel, or facility of that Federal agency."
+          hash "20bec5aa35784658cca4205a3c02f950cc4c1569aacc63f926c125f3b703db3e"
+        }
+        hash "ce157a8b1ecf6d723f1b829eb8b8de519546c9acfbf076719684c313ae71025e"
+      }
+      hash "21438e838246917031273c2f6323d52b2fb15d15c9c944432700cdaa0f8be8a0"
     }
     provision "/us/usc/t10/s149/f" subsection {
       num "f" "(f)"
+      heading "Fees.—"
+      provision "/us/usc/t10/s149/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        provision "/us/usc/t10/s149/f/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "The Director may—"
+          provision "/us/usc/t10/s149/f/1/A/i" clause {
+            num "i" "(i)"
+            content "charge and collect fees for the costs specified in subparagraph (B) for services provided by the Office and associated with administering programs under this section, including project-specific transaction costs and direct costs relating to such services; and"
+            hash "937a4290d3914b1bb11373d9c09e5bb850ebcf14f6cbf25889fd8f41090676fb"
+          }
+          provision "/us/usc/t10/s149/f/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "establish those fees at amounts that the Director considers appropriate only to recover the costs of project-specific transaction costs and to offset the expenses of administering of those programs."
+            hash "57e08db89fc41eb466de92b91fea435d0d3d591afa80dbd190e0b425722ea27e"
+          }
+          hash "0bf9d7bc951f56ceb253a8287da9625d9d34de73b4017a3c5b6d88499945f4dc"
+        }
+        provision "/us/usc/t10/s149/f/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "The costs specified in this subparagraph are the following:"
+          provision "/us/usc/t10/s149/f/1/B/i" clause {
+            num "i" "(i)"
+            content "Due diligence costs paid to third parties for services conducting national security, legal, engineering, technical, financial, and other due diligence on applicants, prospective and existing borrowers, guarantors, sponsors, and other key transaction parties, their respective owners, managers, and employees, and their properties, assets, and operations."
+            hash "9e8e76492c85441ea344512dbe6c732358ee40565d166ea75322ef19cad770d9"
+          }
+          provision "/us/usc/t10/s149/f/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "Costs of third-party services related to ratings analysis, underwriting, appraisals, valuations, travel to and inspection of project sites, and other customary analysis relating to specific applications."
+            hash "e6163eb61a13e6542272bdf4f070fd731a4662141e6913b42bcb0a5eef4e6113"
+          }
+          provision "/us/usc/t10/s149/f/1/B/iii" clause {
+            num "iii" "(iii)"
+            content "Costs of third-party legal services for negotiation and documentation of transactions."
+            hash "304dd04b818879ad12f9a9d49d07b804852fcfbfdbdfa0e7628e981359c5a813"
+          }
+          provision "/us/usc/t10/s149/f/1/B/iv" clause {
+            num "iv" "(iv)"
+            content "Costs of third-party services for monitoring, restructurings, and workouts of agreements."
+            hash "994f88f2c603a320885bf63e595b7f904a698bc79622c2bc72b871ab1f12f931"
+          }
+          provision "/us/usc/t10/s149/f/1/B/v" clause {
+            num "v" "(v)"
+            chapeau "Administrative expenses directly related to credit program operations as defined in Office of Management and Budget Circular A–11 as of August 2025, including—"
+            provision "/us/usc/t10/s149/f/1/B/v/I" subclause {
+              num "I" "(I)"
+              content "the appropriate proportion of administrative expenses that are shared with non-credit programs;"
+              hash "150569a3e3c51518fee0be675972108668bc4e5f8411570ef0668d145287e8bb"
+            }
+            provision "/us/usc/t10/s149/f/1/B/v/II" subclause {
+              num "II" "(II)"
+              content "the cost of loan systems development and maintenance, including information technology systems costs;"
+              hash "2f25e6841167bddef458f5beed45ef35cfec6458da8bc85d08ad8dbae471e377"
+            }
+            provision "/us/usc/t10/s149/f/1/B/v/III" subclause {
+              num "III" "(III)"
+              content "the cost of monitoring credit programs and private lenders for compliance with contractual requirements, laws, and regulations;"
+              hash "346e477e11598afb017b73aa388514d3bd1c36313f613b16016d1a71538ca5ee"
+            }
+            provision "/us/usc/t10/s149/f/1/B/v/IV" subclause {
+              num "IV" "(IV)"
+              content "the cost of all activities related to credit extension, loan servicing, write-off, and close out; and"
+              hash "fc108120591d6bde21e7d7c483a6973c65e10fec5b91824bd1c2e8d83ea106b6"
+            }
+            provision "/us/usc/t10/s149/f/1/B/v/V" subclause {
+              num "V" "(V)"
+              content "the cost of collecting delinquent or defaulted loans."
+              hash "b1d85c0d7cf06d96c50201300c7924e64fda49572b3e75311b70efb686296766"
+            }
+            hash "fc4a113e94c0f47375c4d6402260f0c36888e33830a5e42f093f9d2d5da10670"
+          }
+          hash "d12bf4b17478cf70544f1657d249275f10651173cf1cc7b8a09c3f8f94c4c44a"
+        }
+        hash "867dd9e3fe16f68d4a24afe2830c5492756092afd51fdda1401c81aab87dfeee"
+      }
+      provision "/us/usc/t10/s149/f/2" paragraph {
+        num "2" "(2)"
+        heading "Deposit into credit program account.—"
+        provision "/us/usc/t10/s149/f/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general.—"
+          chapeau "Amounts collected as fees under paragraph (1) shall—"
+          provision "/us/usc/t10/s149/f/2/A/i" clause {
+            num "i" "(i)"
+            content "be deposited into the Credit Program Account established under subsection (e)(5); and"
+            hash "8e596c8f267cbd93148340adf4c403c43b2d5f4efa55d92bfbc98b1cf3f1d489"
+          }
+          provision "/us/usc/t10/s149/f/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "remain available until expended."
+            hash "272fd0c923fea641aef82f27822a2fdd04ae72a22e8c1349d7de131a2cced377"
+          }
+          hash "5ffe7ff730e8c478bf13dcc0c88f4f6091e735c00b2e5c13236bc29b3043c717"
+        }
+        provision "/us/usc/t10/s149/f/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitation on use of fees.—"
+          content "Notwithstanding subsection (e)(5)(B), none of the fees collected under paragraph (1) may be used to pay salaries or expenses of civilian employees of the Department of Defense or for any purposes other than those described in this subsection or subsection (e)(12)."
+          hash "5e357a10fc3006ed22228f8630d03b3196cb00816a17ebd2036e7a5821db2ed5"
+        }
+        hash "487311a2d8186fd8e1f324733ab375689f83366d4131098ce62357ab368eab2e"
+      }
+      provision "/us/usc/t10/s149/f/3" paragraph {
+        num "3" "(3)"
+        heading "Termination of authority.—"
+        provision "/us/usc/t10/s149/f/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general.—"
+          content "Except as provided by subparagraph (B), the authority under paragraph (1) to charge and collect fees shall expire on the date specified in paragraph (9)(A) of subsection (e)."
+          hash "cc8cc3d85af45d6dadeddbc749351e9fbec806e2782b645ad9f85b770cc8af91"
+        }
+        provision "/us/usc/t10/s149/f/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Treatment of certain assets.—"
+          content "With respect to a loan or loan guarantee provided under this section that is outstanding as of the expiration date under subparagraph (A), the authority of the Director under paragraph (1) to charge and collect fees for services relating to the loan or loan guarantee shall remain in effect for the duration of the loan or loan guarantee."
+          hash "66dd15285f636bd86fc146c86f261ec9d74d6b1237c61c7552c0b3f4369547b3"
+        }
+        hash "28f8f81173516c6305cc9d4a8a88455f52a6fd9201dd3ac3af2ed1837b4f8a9d"
+      }
+      provision "/us/usc/t10/s149/f/4" paragraph {
+        num "4" "(4)"
+        heading "Reports required.—"
+        provision "/us/usc/t10/s149/f/4/A" subparagraph {
+          num "A" "(A)"
+          heading "Annual report.—"
+          chapeau "Not later than March 1 of each year, the Director shall submit to the congressional defense committees a report that includes—"
+          provision "/us/usc/t10/s149/f/4/A/i" clause {
+            num "i" "(i)"
+            content "a detailed summary of the fees collected under paragraph (1) in the preceding fiscal year; and"
+            hash "aab7451ece99811e91b4f2abc8ba9508cb5039d77d29317d8ac7e8ba037d5316"
+          }
+          provision "/us/usc/t10/s149/f/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "a description of how those fees were allocated."
+            hash "fa9ffaa619b545b2bed8a8e740092a3739cdf304ca214a728b4a336ce9e1cf1b"
+          }
+          hash "98d7e638d549013411b482d1d191477ef0c497aa10542b42d294c3bfdba14721"
+        }
+        provision "/us/usc/t10/s149/f/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Audit.—"
+          chapeau "The Inspector General of the Department of Defense shall—"
+          provision "/us/usc/t10/s149/f/4/B/i" clause {
+            num "i" "(i)"
+            content "conduct a review of the fees charged and collected under paragraph (1) in fiscal year 2026 and provide a report on the results of the review to the congressional defense committees; and"
+            hash "56a12da323ccfed43a0fe398fb3870424a49e3f65c8078c0f5eef1d82601d27f"
+          }
+          provision "/us/usc/t10/s149/f/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "conduct an audit of the fees collected in fiscal years 2026 and 2027 and, once completed, provide a report to the congressional defense committees on the results of the audit not later than 180 days after the end of fiscal year 2027."
+            hash "f7f06c4834a405bba64419ad4b3b07c26e431bf765203fd106899864fcf78914"
+          }
+          hash "174073d25f4c4c212319f0240de87dbb2f5e13d621901e3646f7a063123397de"
+        }
+        hash "038d21d5a0692124109d2c33028eab16e0f2292924d80276c36df3c9da8719bd"
+      }
+      hash "f4b0531cd95c96ba045dc1f0cd56f1fb9ac45f93a312b2ddbd4cc117b579a41b"
+    }
+    provision "/us/usc/t10/s149/g" subsection {
+      num "g" "(g)"
+      heading "Authority to Accept Services.—"
+      content "The Director may accept services, such as legal, financial, technical, or professional services, associated with administering programs under this section, including accepting such services as indirect payment in kind for services provided by the Office."
+      hash "9691a7e56368f263863a46506517d1625671a144bc3faf944eeadc1f7992d89a"
+    }
+    provision "/us/usc/t10/s149/h" subsection {
+      num "h" "(h)"
       heading "Definitions.—"
       chapeau "In this section:"
-      provision "/us/usc/t10/s149/f/1" paragraph {
+      provision "/us/usc/t10/s149/h/1" paragraph {
         num "1" "(1)"
         content "The term “capital assistance” means a loan, loan guarantee, or technical assistance."
         hash "22b7f8f0cb137ee0c7c857acf38dc91f6c2c83f2eedc49661a6ff5b7b647731f"
       }
-      provision "/us/usc/t10/s149/f/2" paragraph {
+      provision "/us/usc/t10/s149/h/2" paragraph {
         num "2" "(2)"
         chapeau "The term “covered technology category” means the following:"
-        provision "/us/usc/t10/s149/f/2/A" subparagraph {
+        provision "/us/usc/t10/s149/h/2/A" subparagraph {
           num "A" "(A)"
           content "Advanced bulk materials."
           hash "310dc7680e5f2faebba582740edcd7b9d49069db53a1324109771e47c99f4a13"
         }
-        provision "/us/usc/t10/s149/f/2/B" subparagraph {
+        provision "/us/usc/t10/s149/h/2/B" subparagraph {
           num "B" "(B)"
           content "Advanced manufacturing."
           hash "cf4dbe1c2c766d0e69363d6009dea0bcb78df73b06d239235986d0275c7402d5"
         }
-        provision "/us/usc/t10/s149/f/2/C" subparagraph {
+        provision "/us/usc/t10/s149/h/2/C" subparagraph {
           num "C" "(C)"
           content "Autonomous mobile robots."
           hash "05731c1a8291a976a714df431928cf43539ce3a7e3b4909bbc1d2ee8a19490cf"
         }
-        provision "/us/usc/t10/s149/f/2/D" subparagraph {
+        provision "/us/usc/t10/s149/h/2/D" subparagraph {
           num "D" "(D)"
           content "Battery storage."
           hash "544aef63d8baaefe2815a0360c303c593414bfa52b48e163615bf79e8a924e9c"
         }
-        provision "/us/usc/t10/s149/f/2/E" subparagraph {
+        provision "/us/usc/t10/s149/h/2/E" subparagraph {
           num "E" "(E)"
           content "Biochemicals."
           hash "8f246e397ac932f588fdc1dcdb6cd4edb5ea654b366ce319dea28396f9674923"
         }
-        provision "/us/usc/t10/s149/f/2/F" subparagraph {
+        provision "/us/usc/t10/s149/h/2/F" subparagraph {
           num "F" "(F)"
           content "Bioenergetics."
           hash "8aae601aa6b6a1e88fd24593f92add06d37abba6cc9a1d9994f13dba6c115798"
         }
-        provision "/us/usc/t10/s149/f/2/G" subparagraph {
+        provision "/us/usc/t10/s149/h/2/G" subparagraph {
           num "G" "(G)"
           content "Biomass."
           hash "03095a0c0d4768b4cb96a7ec027e7cd3f781efb663c93f9829d91a8176f95f6e"
         }
-        provision "/us/usc/t10/s149/f/2/H" subparagraph {
+        provision "/us/usc/t10/s149/h/2/H" subparagraph {
           num "H" "(H)"
           content "Cybersecurity."
           hash "c42db06f165c16438ebd09c50ea21c55d4895690f138da854c0585e16616f863"
         }
-        provision "/us/usc/t10/s149/f/2/I" subparagraph {
+        provision "/us/usc/t10/s149/h/2/I" subparagraph {
           num "I" "(I)"
           content "Data fabric."
           hash "cc72b1d4acce728f29130a8cd2b0e1a140fd218e69633f42bbb560d52b234da8"
         }
-        provision "/us/usc/t10/s149/f/2/J" subparagraph {
+        provision "/us/usc/t10/s149/h/2/J" subparagraph {
           num "J" "(J)"
           content "Decision science."
           hash "154775b09c62db9c644f0fdd69c0735d865154c0db058b9e8a01bc4035cd8b1c"
         }
-        provision "/us/usc/t10/s149/f/2/K" subparagraph {
+        provision "/us/usc/t10/s149/h/2/K" subparagraph {
           num "K" "(K)"
           content "Edge computing."
           hash "175433f07525a51c46db78a5bad9d04d899ff66e40e96925d9a89e5db4c9dac1"
         }
-        provision "/us/usc/t10/s149/f/2/L" subparagraph {
+        provision "/us/usc/t10/s149/h/2/L" subparagraph {
           num "L" "(L)"
           content "External communication."
           hash "045796cdb0362bcd6330d9ea00cfe8f47ddf72b14420defcbafcd00c31e3a3fd"
         }
-        provision "/us/usc/t10/s149/f/2/M" subparagraph {
+        provision "/us/usc/t10/s149/h/2/M" subparagraph {
           num "M" "(M)"
           content "Hydrogen generation and storage."
           hash "34117fc189aa80578c2cf56878e9dfc6e5421195c8827ff01ca2ae311776f508"
         }
-        provision "/us/usc/t10/s149/f/2/N" subparagraph {
+        provision "/us/usc/t10/s149/h/2/N" subparagraph {
           num "N" "(N)"
           content "Mesh networks."
           hash "48bce16027d1493869c0f79459de08f893a5d938244ca6489ff2d0a6b86a5a34"
         }
-        provision "/us/usc/t10/s149/f/2/O" subparagraph {
+        provision "/us/usc/t10/s149/h/2/O" subparagraph {
           num "O" "(O)"
           content "Microelectronics assembly, testing, or packaging."
           hash "9657ad77247482e0a732c1c24cab9184649fe7dba225c0c7486e26bcd6c33529"
         }
-        provision "/us/usc/t10/s149/f/2/P" subparagraph {
+        provision "/us/usc/t10/s149/h/2/P" subparagraph {
           num "P" "(P)"
           content "Microelectronics design and development."
           hash "17235ba8b3886efd70e12dc8c09224eda78440c2b2ee0e6428e77bca6b70e301"
         }
-        provision "/us/usc/t10/s149/f/2/Q" subparagraph {
+        provision "/us/usc/t10/s149/h/2/Q" subparagraph {
           num "Q" "(Q)"
           content "Microelectronics fabrication."
           hash "d152c7e610dcfeef613f1755dc08f30b109e37ff4d12f01942198a4b14379377"
         }
-        provision "/us/usc/t10/s149/f/2/R" subparagraph {
+        provision "/us/usc/t10/s149/h/2/R" subparagraph {
           num "R" "(R)"
           content "Microelectronics manufacturing equipment."
           hash "1276776e5cd53fd6c86decc8be9362288eaaf61f6f73d27ef1554b949c374d90"
         }
-        provision "/us/usc/t10/s149/f/2/S" subparagraph {
+        provision "/us/usc/t10/s149/h/2/S" subparagraph {
           num "S" "(S)"
           content "Microelectronics materials."
           hash "c2177ee7a3b5c443a431095d6aeffd6dc16181c5a3bcf91097f10bfee101cc55"
         }
-        provision "/us/usc/t10/s149/f/2/T" subparagraph {
+        provision "/us/usc/t10/s149/h/2/T" subparagraph {
           num "T" "(T)"
           content "Nanomaterials and metamaterials."
           hash "120cbb60a65c0c85b07d65d52da9cd0c8159ab4ffd504e609f9cec2bc0e4e8f0"
         }
-        provision "/us/usc/t10/s149/f/2/U" subparagraph {
+        provision "/us/usc/t10/s149/h/2/U" subparagraph {
           num "U" "(U)"
-          content "Open RAN."
-          hash "a354e8bbbc4c708d693c1b68a6ac3a25b336be614578b98ce3a678daa449c544"
+          content "Nuclear fission and fusion energy technologies."
+          hash "73f67706760eaac452f05b422941d1b4b3685c427417d17baa5f9c7ed84c0200"
         }
-        provision "/us/usc/t10/s149/f/2/V" subparagraph {
+        provision "/us/usc/t10/s149/h/2/V" subparagraph {
           num "V" "(V)"
-          content "Optical communications."
-          hash "b1c9b4dc75ca1ad2902719cbe1a921c8e00c74c5ae30168b8c0ec0fed78f6a80"
+          content "Open RAN."
+          hash "ad7616e7d2696aafa5adb3d1852b0481abc682996887bb298bcd70a31e030fc9"
         }
-        provision "/us/usc/t10/s149/f/2/W" subparagraph {
+        provision "/us/usc/t10/s149/h/2/W" subparagraph {
           num "W" "(W)"
-          content "Sensor hardware."
-          hash "f5a175a631cfc3ea75b1947ea2aa532b565fe37eed117f796ff2602e9fd5bd6d"
+          content "Optical communications."
+          hash "9ca67eaba4d67020fca90e5412354c2890b969e0a65bec9bab922d8154b44a78"
         }
-        provision "/us/usc/t10/s149/f/2/X" subparagraph {
+        provision "/us/usc/t10/s149/h/2/X" subparagraph {
           num "X" "(X)"
-          content "Solar."
-          hash "00dc48ffe88a7220de2047b4c0f4d19779a7a7c1ebd355f208d922f062932d38"
+          content "Sensor hardware."
+          hash "a93bcd9793201a319ef50c2a211b4d26e23bbe5e8067c865cc43d792e08e8e90"
         }
-        provision "/us/usc/t10/s149/f/2/Y" subparagraph {
+        provision "/us/usc/t10/s149/h/2/Y" subparagraph {
           num "Y" "(Y)"
-          content "Space launch."
-          hash "bb1955923818a64b62ccdc56a279104187f152a3165ae059dcfa5d353df52917"
+          content "Solar."
+          hash "3d4000c4e82c5de4e312b811afc625b8dfdae09b1d2901b357ffecb7905d0e92"
         }
-        provision "/us/usc/t10/s149/f/2/Z" subparagraph {
+        provision "/us/usc/t10/s149/h/2/Z" subparagraph {
           num "Z" "(Z)"
-          content "Spacecraft."
-          hash "5a5665538c2f298c407b24f9a8d3ba7daea44f1a04127dc2907cf97f779a60f9"
+          content "Space launch."
+          hash "a239a4cf4169cb967a45901ac1af88e020255bc0470f9a0b24924f08a0651595"
         }
-        provision "/us/usc/t10/s149/f/2/AA" subparagraph {
+        provision "/us/usc/t10/s149/h/2/AA" subparagraph {
           num "AA" "(AA)"
-          content "Space-enabled services and equipment."
-          hash "899a7af131db7e856e75605eb6521e9db0dcf64713c81048edbf17deb365aaf2"
+          content "Spacecraft."
+          hash "b34774f7e8a77ec4cc1d23d0aeed6cb580f8424e8a812112e17f412953059435"
         }
-        provision "/us/usc/t10/s149/f/2/BB" subparagraph {
+        provision "/us/usc/t10/s149/h/2/BB" subparagraph {
           num "BB" "(BB)"
-          content "Synthetic biology."
-          hash "7ee579f48e52d2dcb1bdeeeb4f792b4bbda1a350325c2d295b87b2dc220529f4"
+          content "Space-enabled services and equipment."
+          hash "ebf2dff7e1c14699e3add0d019d61f93437c25b64ef0e7fc543a0f0c0f884614"
         }
-        provision "/us/usc/t10/s149/f/2/CC" subparagraph {
+        provision "/us/usc/t10/s149/h/2/CC" subparagraph {
           num "CC" "(CC)"
-          content "Quantum computing."
-          hash "67aeb85b32d0271da61b1c967eadc48151e6c737930f0a6ec3c9374296f181bc"
+          content "Synthetic biology."
+          hash "92c1d9533ed5eafdbb271e89c01161baead9784feb3fe6862bdf6cb0acdbfba0"
         }
-        provision "/us/usc/t10/s149/f/2/DD" subparagraph {
+        provision "/us/usc/t10/s149/h/2/DD" subparagraph {
           num "DD" "(DD)"
-          content "Quantum security."
-          hash "1d9ecb1ab12a498c3cf9d54fb61cc064a080dac38e5ecb1955d470bed9d1f56d"
+          content "Quantum computing."
+          hash "e70dcb6e077db1defa0096a9e45a7f42b3cf0589ced18fd74004784f1bf340c2"
         }
-        provision "/us/usc/t10/s149/f/2/EE" subparagraph {
+        provision "/us/usc/t10/s149/h/2/EE" subparagraph {
           num "EE" "(EE)"
-          content "Quantum sensing."
-          hash "852403bff7b8e5be004f52e13960fa156f8876f7a2ab77e2b2720198a882b09b"
+          content "Quantum security."
+          hash "2a4ca047b8c38c310731ce8879733bb8d83ef00370fbfdbb7987e33ad59372f1"
         }
-        provision "/us/usc/t10/s149/f/2/FF" subparagraph {
+        provision "/us/usc/t10/s149/h/2/FF" subparagraph {
           num "FF" "(FF)"
-          content "Strategic maritime infrastructure."
-          hash "5834efb5e30dad2c8c8c49949f1ca1342b88a2d36b6a8de62579f94ebbe734a7"
+          content "Quantum sensing."
+          hash "874dc6809dd354292078bba12d7a3bf0eed53bdb24577738e70959b0a46e361e"
         }
-        provision "/us/usc/t10/s149/f/2/GG" subparagraph {
+        provision "/us/usc/t10/s149/h/2/GG" subparagraph {
           num "GG" "(GG)"
-          content "Critical minerals and materials."
-          hash "2dd0ed1f7c37200142c3f668ca01c31ea80766a7caf76664538796e4095e12d2"
+          content "Strategic maritime infrastructure."
+          hash "2c3b4f915dfe493e78a1a20202417b40238c039db0a0389eaad55b481510f355"
         }
-        hash "4ecc5bcfcdd5a45f88af7a802fe765a29f493e5feaa954b7b3882156fec1fde2"
+        provision "/us/usc/t10/s149/h/2/HH" subparagraph {
+          num "HH" "(HH)"
+          content "Critical minerals and materials."
+          hash "034f2f7e77cc8912c2958be76f85ebf0c18149386090c97e3a664d23ad136031"
+        }
+        hash "cd88fd3a783a234133226d308fc653b4bbace5ce5eff55de4e0a85cd521f7e3f"
       }
-      provision "/us/usc/t10/s149/f/3" paragraph {
+      provision "/us/usc/t10/s149/h/3" paragraph {
         num "3" "(3)"
         chapeau "The term “eligible entity” means—"
-        provision "/us/usc/t10/s149/f/3/A" subparagraph {
+        provision "/us/usc/t10/s149/h/3/A" subparagraph {
           num "A" "(A)"
           content "an individual;"
           hash "bb4f279990984389a594942947800d213c260cdc3c95a42510a2b8b71c1869b1"
         }
-        provision "/us/usc/t10/s149/f/3/B" subparagraph {
+        provision "/us/usc/t10/s149/h/3/B" subparagraph {
           num "B" "(B)"
           content "a corporation;"
           hash "9b6a74018397473b80c48880745c764df8a53da446f95b5e586dfd8ddcafe74a"
         }
-        provision "/us/usc/t10/s149/f/3/C" subparagraph {
+        provision "/us/usc/t10/s149/h/3/C" subparagraph {
           num "C" "(C)"
           content "a partnership, which may include a public-private partnership, limited partnership, or general partnership;"
           hash "cc3ee6c8c6d386db8f0403816925fdf61eb8e7eec664686a2a500fbb49d98c2a"
         }
-        provision "/us/usc/t10/s149/f/3/D" subparagraph {
+        provision "/us/usc/t10/s149/h/3/D" subparagraph {
           num "D" "(D)"
           content "a joint venture;"
           hash "184d11c807a8f43012f73f0b1c6dd359c64f39722ce6524cfd64eecdda24df45"
         }
-        provision "/us/usc/t10/s149/f/3/E" subparagraph {
+        provision "/us/usc/t10/s149/h/3/E" subparagraph {
           num "E" "(E)"
           content "a trust;"
           hash "b5749f610bad6dd2edc67c39baf46e87fec4027d58bfb705514e3cf1cbee2ac9"
         }
-        provision "/us/usc/t10/s149/f/3/F" subparagraph {
+        provision "/us/usc/t10/s149/h/3/F" subparagraph {
           num "F" "(F)"
           content "a State, including a political subdivision or any other instrumentality of a State;"
           hash "fab55db6b6842b1c98276de1b23396f0ea47f69b0bd4ec56b7b8333d9fa3b9df"
         }
-        provision "/us/usc/t10/s149/f/3/G" subparagraph {
+        provision "/us/usc/t10/s149/h/3/G" subparagraph {
           num "G" "(G)"
           content "a Tribal government or consortium of Tribal governments;"
           hash "a99be2d35898f9e81b860211048617ad9b2d1e1fc8077726d93f775fe5f48cf0"
         }
-        provision "/us/usc/t10/s149/f/3/H" subparagraph {
+        provision "/us/usc/t10/s149/h/3/H" subparagraph {
           num "H" "(H)"
           content "any other governmental entity or public agency in the United States, including a special purpose district or public authority, including a port authority;"
           hash "3be6c2f292a29e2d488f4e6ecafa8835015be6b432ae4b92244a5f9d9cd9df13"
         }
-        provision "/us/usc/t10/s149/f/3/I" subparagraph {
+        provision "/us/usc/t10/s149/h/3/I" subparagraph {
           num "I" "(I)"
           content "a multi-State or multi-jurisdictional group of public entities; or"
           hash "a86fb157e6089f2a7ec50830ed45964a3af58e98e84aafb8b1c898abf1c0e492"
         }
-        provision "/us/usc/t10/s149/f/3/J" subparagraph {
+        provision "/us/usc/t10/s149/h/3/J" subparagraph {
           num "J" "(J)"
           content "a strategic alliance among two or more entities described in subparagraphs (A) through (I)."
           hash "5cd81c83e1565e664484d0ccd18f9e5bf1e609b5d4a2dd2d3a4f0a69d7348d7b"
         }
         hash "3b111fb24753c7368ba2b0549638237930bbc94751b426040c57e9cb81247b5c"
       }
-      provision "/us/usc/t10/s149/f/4" paragraph {
+      provision "/us/usc/t10/s149/h/4" paragraph {
         num "4" "(4)"
         chapeau "The term “eligible investment” means an investment, in the form of capital assistance provided to an eligible entity, for a technology that—"
-        provision "/us/usc/t10/s149/f/4/A" subparagraph {
+        provision "/us/usc/t10/s149/h/4/A" subparagraph {
           num "A" "(A)"
           content "is in a covered technology category; and"
           hash "e16f389db7b7c6d74af614a67bf4454d5a026f03168278c6eac91c5f3d566c51"
         }
-        provision "/us/usc/t10/s149/f/4/B" subparagraph {
+        provision "/us/usc/t10/s149/h/4/B" subparagraph {
           num "B" "(B)"
           content "is not a technology that solely has defense applications."
           hash "772c8701d0ad2a0329a95f21387ddb3d578554e18fe3608623a5ac35da83a900"
         }
         hash "010f9c9442fde07be6b07fe70c6252bb3abd4c0c78befcbad492992a823aa88b"
       }
-      provision "/us/usc/t10/s149/f/5" paragraph {
+      provision "/us/usc/t10/s149/h/5" paragraph {
         num "5" "(5)"
         content "The term “obligor” means a party that is primarily liable for payment of the principal or interest on a loan."
         hash "e0839276593a583435b7c7f38faaef7d9e875e0e6b45af85cf7050fac6863a5b"
       }
-      hash "6fa9a253e6d07ae5410dfc8f3079c54fa204bbc8e6938335048b535376de9346"
+      hash "e5c406e7daba8004950572d813393775d205465b1c74f981eccca61ed3ea8183"
     }
-    hash "9b965a3ca52108cad8a48df8cf838639c890a24820b1c12fd34eb95d37e71dd8"
+    hash "c9dd004a75d58cef23285b23cf171fc28c25a9785bc5c887a8b0b828b5c959ee"
   }
-  credit "(Added " ["Pub. L. 118–31, div. A, title IX, § 903(a)" -> "/us/pl/118/31/dA/tIX/s903/a"] ", Dec. 22, 2023, " ["137 Stat. 358" -> "/us/stat/137/358"] "; amended " ["Pub. L. 118–159, div. A, title IX, § 905(a)" -> "/us/pl/118/159/dA/tIX/s905/a"] ", Dec. 23, 2024, " ["138 Stat. 2028" -> "/us/stat/138/2028"] ".)"
+  credit "(Added " ["Pub. L. 118–31, div. A, title IX, § 903(a)" -> "/us/pl/118/31/dA/tIX/s903/a"] ", Dec. 22, 2023, " ["137 Stat. 358" -> "/us/stat/137/358"] "; amended " ["Pub. L. 118–159, div. A, title IX, § 905(a)" -> "/us/pl/118/159/dA/tIX/s905/a"] ", Dec. 23, 2024, " ["138 Stat. 2028" -> "/us/stat/138/2028"] "; " ["Pub. L. 119–60, div. A, title IX" -> "/us/pl/119/60/dA/tIX"] ", §§ 905, 906, Dec. 18, 2025, " ["139 Stat. 1010" -> "/us/stat/139/1010"] ", 1011.)"
   note "/us/usc/t10/s149/note/editorialNotes/pl.93.344/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -538,14 +753,22 @@ module "/us/usc/t10/s149" {
     p "Provisions similar to those in subsec. (e) of this section were contained in " ["Pub. L. 118–31, div. A, title IX, § 903(b)" -> "/us/pl/118/31/dA/tIX/s903/b"] ", Dec. 22, 2023, " ["137 Stat. 360" -> "/us/stat/137/360"] ", which was set out as a note under " ["section 4811 of this title" -> "/us/usc/t10/s4811"] ", prior to repeal by " ["Pub. L. 118–159, div. A, title IX, § 905(b)" -> "/us/pl/118/159/dA/tIX/s905/b"] ", Dec. 23, 2024, " ["138 Stat. 2031" -> "/us/stat/138/2031"] "."
     hash "d5650498e8b9c0699135f9dfa152d98aa74e1de8986f39dc20d764b4aab44551"
   }
-  note "/us/usc/t10/s149/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s149/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (e)(3)(A)(ii)(VI). " ["Pub. L. 119–60, § 906(b)" -> "/us/pl/119/60/s906/b"] ", substituted “Director” for “Secretary” after “If the”."
+    p "Subsec. (e)(5)(A)(ii). " ["Pub. L. 119–60, § 906(c)" -> "/us/pl/119/60/s906/c"] ", substituted “consist of—"
+    p "(I) amounts”"
+    p "for “consist of amounts”, substituted “; and” for period at end. and added subcl. (II)."
+    p "Subsec. (e)(10) to (12). " ["Pub. L. 119–60, § 906(d)" -> "/us/pl/119/60/s906/d"] ", added pars. (10) to (12)."
+    p "Subsec. (f). " ["Pub. L. 119–60, § 906(a)(2)" -> "/us/pl/119/60/s906/a/2"] ", added subsec. (f). Former subsec. (f) redesignated (h)."
+    p "Subsec. (f)(2)(U) to (HH). " ["Pub. L. 119–60, § 905" -> "/us/pl/119/60/s905"] ", added subpar. (U) and redesignated former subpars. (U) to (GG) as (V) to (HH), respectively."
+    p "Subsecs. (g), (h). " ["Pub. L. 119–60, § 906(a)" -> "/us/pl/119/60/s906/a"] ", added subsec. (g) and redesignated former subsec. (f) as (h)."
     p "2024—Subsecs. (e), (f). " ["Pub. L. 118–159, § 905(a)(1)" -> "/us/pl/118/159/s905/a/1"] ", (2), added subsec. (e) and redesignated former subsec. (e) as (f)."
     p "Subsec. (f)(2)(FF), (GG). " ["Pub. L. 118–159, § 905(a)(3)(A)" -> "/us/pl/118/159/s905/a/3/A"] ", added subpars. (FF) and (GG)."
     p "Subsec. (f)(5). " ["Pub. L. 118–159, § 905(a)(3)(B)" -> "/us/pl/118/159/s905/a/3/B"] ", added par. (5)."
-    hash "2a566064f7a6607f793b82e7ef6326f6524ad6b033e5d6d14f52a861a5acd69e"
+    hash "cacd4ebb1f700ced3a78425db44566e67c45afc65ae3ff96f3e7d6ca3cfbb14e"
   }
   note "/us/usc/t10/s149/note/statutoryNotes/pl.118.159/authority-for-temporary-assignment-of-employees-of-the-offic" enacted {
     group statutoryNotes
@@ -612,23 +835,27 @@ module "/us/usc/t10/s149" {
     }
     hash "b02018380ca0980b97a28cf18e832b6f0b953a393164006cf61bf50fd3e5831a"
   }
-  note "/us/usc/t10/s149/note/statutoryNotes/pl.118.159/establishment-of-national-security-capital-forum" enacted {
+  note "/us/usc/t10/s149/note/statutoryNotes/pl.119.60/establishment-of-national-security-capital-forum" enacted {
     group statutoryNotes
     topic "miscellaneous"
     heading "Establishment of National Security Capital Forum"
-    p ["Pub. L. 118–159, div. A, title X, § 1092" -> "/us/pl/118/159/dA/tX/s1092"] ", Dec. 23, 2024, " ["138 Stat. 2083" -> "/us/stat/138/2083"] ", provided that:"
-    quoted "/us/pl/118/159/dA/tX/s1092" {
+    p ["Pub. L. 118–159, div. A, title X, § 1092" -> "/us/pl/118/159/dA/tX/s1092"] ", Dec. 23, 2024, " ["138 Stat. 2083" -> "/us/stat/138/2083"] ", as amended by " ["Pub. L. 119–60, div. A, title VIII, § 867(c)" -> "/us/pl/119/60/dA/tVIII/s867/c"] ", (d)(2), Dec. 18, 2025, " ["139 Stat. 1001" -> "/us/stat/139/1001"] ", 1002, provided that:"
+    quoted "/us/pl/119/60/dA/tVIII/s867/c" {
       level subsection {
         num "a" "“(a)"
         heading "In General.—"
         chapeau "The Secretary of Defense shall establish a forum to—"
         level paragraph {
           num "1" "“(1)"
-          content "convene domestic and international institutional financiers, capital providers, investors, entrepreneurs, innovators, business persons, representatives from across the private sector, relevant United States Government offices, and government and private entities of partner nations; and"
+          content "convene domestic and international institutional financiers, capital providers, investors, entrepreneurs, innovators, business persons, representatives from across the private sector, relevant United States Government offices, and government and private entities of partner nations;"
         }
         level paragraph {
           num "2" "“(2)"
-          content "allow the exchange of information between the entities referred to in paragraph (1) and the Department of Defense relating to transactions or potential transactions, in accordance with applicable law, and to integrate efforts to achieve coordinated effects to support the national security interests of the United States."
+          content "allow the exchange of information between the entities referred to in paragraph (1) and the Department of Defense relating to transactions or potential transactions, in accordance with applicable law, and to integrate efforts to achieve coordinated effects to support the national security interests of the United States; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "serve as a clearinghouse for vetting potential investments transactions, whether as a loan or as an equity transaction, by executive agencies (as defined in " ["section 133 of title 41" -> "/us/usc/t41/s133"] ", United States Code)."
         }
       }
       level subsection {
@@ -663,37 +890,41 @@ module "/us/usc/t10/s149" {
         }
       }
     }
-    hash "ccf92ec43132850efc59ef4836ddb10d9a50df83472381b918b042339c299b11"
+    p "“(e) Inclusion of Certain Officials.—The Secretary of Defense shall include in the forum established under subsection (a) the following:"
+    p "“(1) The Assistant Secretary of Defense for Industrial Base Policy."
+    p "“(2) The individual serving as the Director of the Defense Logistics Agency and the head of the Office of General Counsel of the Department of Defense.”"
+    p "[" ["Pub. L. 119–60, div. A, title VIII, § 867(d)(2)" -> "/us/pl/119/60/dA/tVIII/s867/d/2"] ", Dec. 18, 2025, " ["139 Stat. 1002" -> "/us/stat/139/1002"] ", provided that, effective Dec. 31, 2035, " ["section 1092 of Pub. L. 118–159" -> "/us/pl/118/159/s1092"] ", set out above, is amended by striking out subsecs. (a)(3) and (e).]"
+    hash "6b9eff08a1d5d0aa2cbb11964b17d813c5c87be8a161aa44a703a3e8dd3ae23c"
   }
-  definition "/us/usc/t10/s149/f/1" {
+  definition "/us/usc/t10/s149/h/1" {
     term "capital assistance"
     kind means
     words "In this section"
     region "/us/usc/t10/s149"
     basis enacted
   }
-  definition "/us/usc/t10/s149/f/2" {
+  definition "/us/usc/t10/s149/h/2" {
     term "covered technology category"
     kind means
     words "In this section"
     region "/us/usc/t10/s149"
     basis enacted
   }
-  definition "/us/usc/t10/s149/f/3" {
+  definition "/us/usc/t10/s149/h/3" {
     term "eligible entity"
     kind means
     words "In this section"
     region "/us/usc/t10/s149"
     basis enacted
   }
-  definition "/us/usc/t10/s149/f/4" {
+  definition "/us/usc/t10/s149/h/4" {
     term "eligible investment"
     kind means
     words "In this section"
     region "/us/usc/t10/s149"
     basis enacted
   }
-  definition "/us/usc/t10/s149/f/5" {
+  definition "/us/usc/t10/s149/h/5" {
     term "obligor"
     kind means
     words "In this section"
@@ -701,8 +932,8 @@ module "/us/usc/t10/s149" {
     basis enacted
   }
   layers {
-    operative "9b965a3ca52108cad8a48df8cf838639c890a24820b1c12fd34eb95d37e71dd8"
-    enacted "76fbf463c7d2f422a35f6fde66fbe713472090a989daab12d9756e4280dafb1b"
-    editorial "5f692feaa79686dafec526d0164a5aefc3cbc9b3dfa5d3c60c0771f9bfe7ef2a"
+    operative "c9dd004a75d58cef23285b23cf171fc28c25a9785bc5c887a8b0b828b5c959ee"
+    enacted "1d32869dee4d875256e272803d9a5aefcc866967f7881e18b23fe1f52beb766f"
+    editorial "5ed280a5ed45e16e2784afe88273b46eee03f765eb08adbe804ff8feee9cd7f3"
   }
 }

@@ -31,15 +31,25 @@ module "/us/usc/t10/s2711" {
         }
         provision "/us/usc/t10/s2711/b/1/C" subparagraph {
           num "C" "(C)"
-          content "the remaining cost to complete cleanup of known sites; and"
-          hash "e2d2182010116e1b6a2f05c119da84318af412d9bf421c21d46b3faf3f30c77c"
+          chapeau "the remaining cost to complete cleanup of known sites, including information on the costs associated with investigating and remediating releases of per- and polyfluoroalkyl substances, including—"
+          provision "/us/usc/t10/s2711/b/1/C/i" clause {
+            num "i" "(i)"
+            content "detailed information regarding the total potential cost to the Department of investigating and remediating such releases at all locations where investigation and remediation is expected to be funded by the Department; and"
+            hash "4cea254f9970ed529ac59672f83a376e4d3b996ae5975f20608865f51f9a46c0"
+          }
+          provision "/us/usc/t10/s2711/b/1/C/ii" clause {
+            num "ii" "(ii)"
+            content "the cost-to-complete analysis required under subsection (d); and"
+            hash "2e32e86218eaf34dddc0d61c248648fe9b3810aecde9ea811d0f15ac3c43f783"
+          }
+          hash "6938c8ab7321508c8dd1d75619e87b4d1e5677a910fa0676ab7a7f8e8832575e"
         }
         provision "/us/usc/t10/s2711/b/1/D" subparagraph {
           num "D" "(D)"
           content "an assessment by the Secretary of Defense of the overall progress of such program."
           hash "8efadd458cdeece97b15fc51e143bcb05c50d50f92998f9648fc9b4606c28d9b"
         }
-        hash "053701ef5a38b5a55f1040ec30936a2cf8b79cb07282780ea1da11ad97618b4b"
+        hash "7d6732ac292b704d3b3558b7d9fa25e2e6b6373aa6faac488c5bcb7672cda01e"
       }
       provision "/us/usc/t10/s2711/b/2" paragraph {
         num "2" "(2)"
@@ -61,7 +71,7 @@ module "/us/usc/t10/s2711" {
         content "An assessment by the Secretary of the progress made by the Department in achieving the objectives and goals of the Environmental Technology Program of the Department."
         hash "5ed416f4874d8d01354885da13780fcb5ab0c470bbdbac840b8514d46106d43e"
       }
-      hash "728c6862d0a3f3bfa66a1e6f3be5eb76985864bc440d8812db26d43971d58c5d"
+      hash "b19f3357a818d8ada13899cc4e0f5725788e276dba7d6d52b9c424ed0cb9193c"
     }
     provision "/us/usc/t10/s2711/c" subsection {
       num "c" "(c)"
@@ -69,15 +79,63 @@ module "/us/usc/t10/s2711" {
       content "The Secretary of Defense may consolidate, attach with, or otherwise include in any report required under subsection (a) any annual report or other requirement that is aligned or associated with, or would be better understood if presented as part of a consolidated report addressing environmental restoration, compliance, and resilience."
       hash "2d55723a9941948f92aac6413bfad7bba787dfd1f5c276bfe25c9f74edff9f61"
     }
-    hash "4fb4185088836a1a85dc4bf7fe69969a57a8a07b4a3949267af3b45a0a8b330a"
+    provision "/us/usc/t10/s2711/d" subsection {
+      num "d" "(d)"
+      heading "PFAS Cost-to-complete Analysis.—"
+      chapeau "The Secretary shall carry out an annual cost-to-complete analysis with respect to the most important contributors to the costs to the Department of investigating and remediating per- and polyfluoroalkyl substances releases that—"
+      provision "/us/usc/t10/s2711/d/1" paragraph {
+        num "1" "(1)"
+        chapeau "includes—"
+        provision "/us/usc/t10/s2711/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "an assessment of any changes in regulatory standards, treatment technologies, and site prioritization that could affect the cost to complete;"
+          hash "70ac35e5a7bcfa17977c260ae34a018851e36b5213a527d9aac2c12411e10b20"
+        }
+        provision "/us/usc/t10/s2711/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "examples of how modifying assumptions about contamination extent, remediation timelines, or emerging disposal methods could affect the cost to complete; and"
+          hash "b8f72207e5e12897687600f56d4c844d6f6a3f8a4711b9cde0e3788822ef2af2"
+        }
+        provision "/us/usc/t10/s2711/d/1/C" subparagraph {
+          num "C" "(C)"
+          content "an identification of any funding shortfalls or other constraints that could affect the investigation and remediation of such contamination; and"
+          hash "4e1d854468c3b0c5d3c2fb70f57cdac1c960a9d7e7cd52d7c6b825df12650202"
+        }
+        hash "b5fd287e1ebcf4b19f6df8ad5d370d7339e77746860c686637664bbac9eae41b"
+      }
+      provision "/us/usc/t10/s2711/d/2" paragraph {
+        num "2" "(2)"
+        chapeau "incorporates a risk and uncertainty analysis with respect to the effects of potential changes in the most important contributors to the costs to the Department to complete the known per- and polyfluoroalkyl substances sites, including—"
+        provision "/us/usc/t10/s2711/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "variability in the extent of such contamination based on ongoing site assessments, inspections, and investigations;"
+          hash "98fec38eaa7a399dfc727db994b94f3f561e011d532f13597a8244cc46f175a7"
+        }
+        provision "/us/usc/t10/s2711/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "shifts in regulatory requirements that could alter investigation and remediation strategies; and"
+          hash "672bdec6d4dd377a9b12818d5c1f37d88344ac94fd3505a152749e7e9e0c082e"
+        }
+        provision "/us/usc/t10/s2711/d/2/C" subparagraph {
+          num "C" "(C)"
+          content "advances in technologies for the treatment and disposal such contamination that could reduce or increase long-term costs."
+          hash "9c0c03045dd576e3a2f52821f46c8e34be0ef8f24885c4d56af48381c8ad5d6c"
+        }
+        hash "e05173c8b0848b8a16b0070cf6f126a3fc3ceeedd487bfb15c8b26600aea20bf"
+      }
+      hash "864a103c37e94c2e9d51ab225b347c4006e123d64b2b0467366776052710dd40"
+    }
+    hash "98f951003d6c093deca9f857af5b967fa880964b7e589be949fe6b344be3c8cf"
   }
-  credit "(Added " ["Pub. L. 112–81, div. A, title III, § 317(a)" -> "/us/pl/112/81/dA/tIII/s317/a"] ", Dec. 31, 2011, " ["125 Stat. 1359" -> "/us/stat/125/1359"] "; amended " ["Pub. L. 117–263, div. A, title III, § 314(a)" -> "/us/pl/117/263/dA/tIII/s314/a"] ", Dec. 23, 2022, " ["136 Stat. 2503" -> "/us/stat/136/2503"] ".)"
-  note "/us/usc/t10/s2711/note/editorialNotes/pl.117.263/amendments" editorial {
+  credit "(Added " ["Pub. L. 112–81, div. A, title III, § 317(a)" -> "/us/pl/112/81/dA/tIII/s317/a"] ", Dec. 31, 2011, " ["125 Stat. 1359" -> "/us/stat/125/1359"] "; amended " ["Pub. L. 117–263, div. A, title III, § 314(a)" -> "/us/pl/117/263/dA/tIII/s314/a"] ", Dec. 23, 2022, " ["136 Stat. 2503" -> "/us/stat/136/2503"] "; " ["Pub. L. 119–60, div. A, title III, § 311" -> "/us/pl/119/60/dA/tIII/s311"] ", Dec. 18, 2025, " ["139 Stat. 803" -> "/us/stat/139/803"] ".)"
+  note "/us/usc/t10/s2711/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (b)(1)(C). " ["Pub. L. 119–60, § 311(1)" -> "/us/pl/119/60/s311/1"] ", substituted “sites, including information on the costs associated with investigating and remediating releases of per- and polyfluoroalkyl substances, including—” for “sites; and” and added cls. (i) and (ii)."
+    p "Subsec. (d). " ["Pub. L. 119–60, § 311(2)" -> "/us/pl/119/60/s311/2"] ", added subsec. (d)."
     p "2022—" ["Pub. L. 117–263" -> "/us/pl/117/263"] " added subsecs. (a) to (c) and struck out former subsecs. (a) and (b) which related to report required and definitions, respectively."
-    hash "ccbb4b4d4d21a4e116da7620fa1a84caf5e7ff9c638a5fcf9ba981b11a04afd4"
+    hash "8cd6203c4e92f56bf23f09bb1dbc9806e6584b93dbbff6b6b20f3957db9c0b47"
   }
   note "/us/usc/t10/s2711/note/statutoryNotes/pl.117.263/reporting-on-lead-service-lines-and-lead-plumbing" enacted {
     group statutoryNotes
@@ -119,8 +177,8 @@ module "/us/usc/t10/s2711" {
     hash "0be1d1f47e2ee13084919d88292e0ad127a15c9d6ffc4f92edfc3258e7fa2fe8"
   }
   layers {
-    operative "4fb4185088836a1a85dc4bf7fe69969a57a8a07b4a3949267af3b45a0a8b330a"
+    operative "98f951003d6c093deca9f857af5b967fa880964b7e589be949fe6b344be3c8cf"
     enacted "43d4e064e74ccaef56d49c396f1a2bc67fb5282fc0dee733482988503bf01229"
-    editorial "082b2a589929755f05a93b23c4a54010c5b4c3793f75f2fcc9b4c50635e56614"
+    editorial "7208ed3a5d1ba23a889eb67ac6f59f4e06345862913604dd32450e3916add28a"
   }
 }

@@ -9,8 +9,8 @@ module "/us/usc/t10/s3603" {
     provision "/us/usc/t10/s3603/a" subsection {
       num "a" "(a)"
       heading "Software Acquisition and Development Pathways.—"
-      content "The Secretary of Defense shall establish pathways as described under subsection (b) to provide for the efficient and effective acquisition, development, integration, and timely delivery of software and covered hardware. Such a pathway shall include the following:" mark "1" 1
-      hash "fc16700e285dca3add4c191082b273a0902b1491e2d9b9d564065066e840472b"
+      content "The Secretary of Defense shall establish pathways as described under subsection (b) to provide for the efficient and effective acquisition, development, integration, and timely delivery of software and covered hardware."
+      hash "e3e3a730e08661c7973568ce0df1bc33797ae63e36128db89d0e3570c347f286"
     }
     provision "/us/usc/t10/s3603/b" subsection {
       num "b" "(b)"
@@ -214,15 +214,22 @@ module "/us/usc/t10/s3603" {
       }
       hash "3f63c1d548205e82797003867533c662d3544a39a484168c23f82b1e6d03190d"
     }
-    hash "08c81b5b5c8dd8fa0dfaad6a9bd0055ea5dc47817b48f49868263f56470b5a34"
+    hash "398ecd0ce6fda6f3c33c43a7822de108bdf96af0db31acc91756c5d1716a7b8d"
   }
-  credit "(Added " ["Pub. L. 118–159, div. A, title VIII, § 805(a)" -> "/us/pl/118/159/dA/tVIII/s805/a"] ", Dec. 23, 2024, " ["138 Stat. 1969" -> "/us/stat/138/1969"] ".)"
+  credit "(Added " ["Pub. L. 118–159, div. A, title VIII, § 805(a)" -> "/us/pl/118/159/dA/tVIII/s805/a"] ", Dec. 23, 2024, " ["138 Stat. 1969" -> "/us/stat/138/1969"] "; amended " ["Pub. L. 119–60, div. A, title XVII, § 1701(a)(24)" -> "/us/pl/119/60/dA/tXVII/s1701/a/24"] ", Dec. 18, 2025, " ["139 Stat. 1209" -> "/us/stat/139/1209"] ".)"
   note "/us/usc/t10/s3603/note/editorialNotes/pl.116.92/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
     heading "Prior Provisions"
     p "Provisions similar to those in this section were contained in " ["Pub. L. 116–92, div. A, title VIII, § 800" -> "/us/pl/116/92/dA/tVIII/s800"] ", Dec. 20, 2019, " ["133 Stat. 1478" -> "/us/stat/133/1478"] ", which was set out in a note under " ["section 4571 of this title" -> "/us/usc/t10/s4571"] ", prior to repeal by " ["Pub. L. 118–159, div. A, title VIII, § 805(c)(1)" -> "/us/pl/118/159/dA/tVIII/s805/c/1"] ", Dec. 23, 2024, " ["138 Stat. 1972" -> "/us/stat/138/1972"] "."
     hash "2b60138e4be28939846a75e36a1e7aed54d01984fe83e3f98704130393050db5"
+  }
+  note "/us/usc/t10/s3603/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " struck out “Such a pathway shall include the following:” at end."
+    hash "31f06cd7e9acdac572265faf158fb63d1d3be1ee137ef4396bf0cecff7b3d6af"
   }
   note "/us/usc/t10/s3603/note/statutoryNotes/pl.118.159/guidance-required" enacted {
     group statutoryNotes
@@ -234,8 +241,54 @@ module "/us/usc/t10/s3603" {
     }
     hash "d22028fc481c126c89254d320e007d1394e1d47f52a75c7f19f1bd92f0d0fd56"
   }
-  footnote 1 "1" {
-    p "So in original."
+  note "/us/usc/t10/s3603/note/statutoryNotes/pl.115.232/implementation-of-recommendations-of-the-final-report-of-the" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Implementation of Recommendations of the Final Report of the Defense Science Board Task Force on the Design and Acquisition of Software for Defense Systems"
+    p ["Pub. L. 115–232, div. A, title VIII, § 868" -> "/us/pl/115/232/dA/tVIII/s868"] ", Aug. 13, 2018, " ["132 Stat. 1902" -> "/us/stat/132/1902"] ", provided that:"
+    quoted "/us/pl/115/232/dA/tVIII/s868" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Implementation Required.—"
+        content "Not later than 18 months after the date of the enactment of this Act [Aug. 13, 2018], the Secretary of Defense shall, except as provided under subsection (b), commence implementation of each recommendation submitted as part of the final report of the Defense Science Board Task Force on the Design and Acquisition of Software for Defense Systems."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Exceptions.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Delayed implementation.—"
+          content "The Secretary of Defense may commence implementation of a recommendation described under subsection (a) later than the date required under such subsection if the Secretary provides the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] with a specific justification for the delay in implementation of such recommendation."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Nonimplementation.—"
+          chapeau "The Secretary of Defense may opt not to implement a recommendation described under subsection (a) if the Secretary provides to the congressional defense committees—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "the reasons for the decision not to implement the recommendation; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "a summary of the alternative actions the Secretary plans to take to address the purposes underlying the recommendation."
+          }
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Implementation Plans.—"
+        chapeau "For each recommendation that the Secretary is implementing, or that the Secretary plans to implement, the Secretary shall submit to the congressional defense committees—"
+        level paragraph {
+          num "1" "“(1)"
+          content "a summary of actions that have been taken to implement the recommendation; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "a schedule, with specific milestones, for completing the implementation of the recommendation.”"
+        }
+      }
+    }
+    hash "eed34bb034d0160fe814aaf0f968373683816f3044b212cadbd6d6b2506c20d9"
   }
   definition "/us/usc/t10/s3603/i/1" {
     term "covered hardware"
@@ -253,8 +306,8 @@ module "/us/usc/t10/s3603" {
     borrowed_from "/us/usc/t41/s110"
   }
   layers {
-    operative "08c81b5b5c8dd8fa0dfaad6a9bd0055ea5dc47817b48f49868263f56470b5a34"
-    enacted "922fe87538d8620c4d0bc9c09b21b547a15f7f6207aa4ccf6d76b5f7f93e02e7"
-    editorial "a51b164915303eefdeea2dc56b40936166ce91ac37346ee89506827f0829332a"
+    operative "398ecd0ce6fda6f3c33c43a7822de108bdf96af0db31acc91756c5d1716a7b8d"
+    enacted "ddc16f742d175e7a8c126d9161780c49b3383991b31ec5e2ee73d1555aa7467b"
+    editorial "e8fcf55b310894da3c5eefa1805d7c5f66bec70c02127fa451d8a19f7a54e500"
   }
 }

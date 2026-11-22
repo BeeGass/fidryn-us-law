@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t46/s4710" {
+  within "/us/usc/t46/stII/ptB/ch47/schII"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s4710" section {
+    num "4710" "§ 4710."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t46/s4710/1" paragraph {
+      num "1" "(1)"
+      heading "Abandon.—"
+      content "The term “abandon” means to moor, strand, wreck, sink, or leave a covered vessel unattended for longer than 45 days."
+      hash "f10d34e56206472c0ec17214ee6509868b9335c553d60b2e18dddfd194c2c9ce"
+    }
+    provision "/us/usc/t46/s4710/2" paragraph {
+      num "2" "(2)"
+      heading "Covered vessel.—"
+      content "The term “covered vessel” means a vessel that is not a barge to which subchapter I applies."
+      hash "c59b45a44037cb0305de207a62d282d9612076ce4caad476c203d9f7f294a9d1"
+    }
+    provision "/us/usc/t46/s4710/3" paragraph {
+      num "3" "(3)"
+      heading "Indian tribe.—"
+      content "The term “Indian Tribe” has the meaning given such term in section 4 of the Indian Self-Determination and Education Assistance Act (" ["25 U.S.C. 5304" -> "/us/usc/t25/s5304"] ")."
+      hash "9f3cb4e2cde85620368e537ce89da24ce5681b86f4dd6b66b7cdfa36d8874afd"
+    }
+    provision "/us/usc/t46/s4710/4" paragraph {
+      num "4" "(4)"
+      heading "Native hawaiian organization.—"
+      content "The term “Native Hawaiian organization” has the meaning given such term in section 6207 of the Elementary and Secondary Education Act of 1965 (" ["20 U.S.C. 7517" -> "/us/usc/t20/s7517"] ") except the term includes the Department of Hawaiian Home Lands and the Office of Hawaiian Affairs."
+      hash "4acb726c8354e73a751ad671bc7e3d193a1ad5980b7562a83124b21bb4e800a6"
+    }
+    hash "d1f8158389e38f847a4341a1f32e15e54a1da28f0f67298b0806e86424392e6f"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. G, title LXXIII, § 7347(a)(3)" -> "/us/pl/119/60/dG/tLXXIII/s7347/a/3"] ", Dec. 18, 2025, " ["139 Stat. 1779" -> "/us/stat/139/1779"] ".)"
+  note "/us/usc/t46/s4710/note/statutoryNotes/pl.119.60/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 119–60, div. G, title LXXIII, § 7347(b)" -> "/us/pl/119/60/dG/tLXXIII/s7347/b"] ", Dec. 18, 2025, " ["139 Stat. 1781" -> "/us/stat/139/1781"] ", provided that:"
+    quoted "/us/pl/119/60/dG/tLXXIII/s7347/b" {
+      p "“The Secretary of the department in which the Coast Guard is operating, in consultation with the Secretary of the Army, acting through the Chief of Engineers, and the Secretary of Commerce, acting through the Under Secretary for Oceans and Atmosphere, shall issue regulations with respect to the procedures for determining that a vessel is abandoned for the purposes of subchapter II of chapter 47 of title 46, United States Code (as added by this section).”"
+    }
+    hash "32cb329eb6b4c28822fd8b0114277ee77e05ba24ee1e8a328841ce7df9a96837"
+  }
+  definition "/us/usc/t46/s4710/1" {
+    term "abandon"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t46/stII/ptB/ch47/schII"
+    basis enacted
+  }
+  definition "/us/usc/t46/s4710/2" {
+    term "covered vessel"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t46/stII/ptB/ch47/schII"
+    basis enacted
+  }
+  definition "/us/usc/t46/s4710/3" {
+    term "Indian Tribe"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t46/stII/ptB/ch47/schII"
+    basis enacted
+    borrowed_from "/us/usc/t25/s5304"
+  }
+  definition "/us/usc/t46/s4710/4" {
+    term "Native Hawaiian organization"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t46/stII/ptB/ch47/schII"
+    basis enacted
+    borrowed_from "/us/usc/t20/s7517"
+  }
+  layers {
+    operative "d1f8158389e38f847a4341a1f32e15e54a1da28f0f67298b0806e86424392e6f"
+    enacted "24165de0b4369b412a1a0209c1386d3b83450594c55f9d88b481ca0227da246d"
+    editorial "e03a9808099375efa87dd79f176b1adddbb4434ab92b471de325c438aa91d6be"
+  }
+}

@@ -41,8 +41,29 @@ module "/us/usc/t33/s3041" {
     provision "/us/usc/t33/s3041/c" subsection {
       num "c" "(c)"
       heading "Effective date of retirements and separations"
-      content "A retirement or separation under subsection (a) shall take effect on the first day of the sixth month beginning after the date on which the Secretary approves the retirement or separation, except that if the officer concerned requests an earlier retirement or separation date, the date shall be as determined by the Secretary."
-      hash "21e2098b964b17d97155797716fe41a1f161c222faa5e9e1ad7cdb79451b97b4"
+      provision "/us/usc/t33/s3041/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Subject to paragraph (2), a retirement or separation under subsection (a) shall take effect on such date as is determined by the Secretary."
+        hash "ad241d58004995c58929d46e341ccb3f079760ff674afef83739ced64869794e"
+      }
+      provision "/us/usc/t33/s3041/c/2" paragraph {
+        num "2" "(2)"
+        heading "Determination of date"
+        chapeau "The effective date determined under paragraph (1) for a retirement or separation under subsection (a) shall be—"
+        provision "/us/usc/t33/s3041/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "except as provided by subparagraph (B), not earlier than 60 days after the date on which the Secretary approves the retirement or separation; or"
+          hash "6811c1e36533119179cbc936c214c1f746a7aee2391463d266348cbc39c40fb6"
+        }
+        provision "/us/usc/t33/s3041/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "if the officer concerned requests an earlier effective date, such earlier date as is determined by the Secretary."
+          hash "a6f325d6edfe7369ff1096dfce120ae18b9ae9ac8d60dd511be63671bcf934b0"
+        }
+        hash "0d0646b8bdd269a5eaf6012618e0ee12f14c68d70f3596511d7fabd7d4b11ca6"
+      }
+      hash "fef315b4c4cd382f097fe7e1f7fd31114197fd726c07bb96db54b7721f60e280"
     }
     provision "/us/usc/t33/s3041/d" subsection {
       num "d" "(d)"
@@ -67,9 +88,9 @@ module "/us/usc/t33/s3041" {
       }
       hash "c96cf26d504efd43a6456548fa2f0d8d954c8ec2bf10f3674eaeefedba0829c5"
     }
-    hash "acb69a17de5f071e96ac8f4eb1aabc48e49ab4a0c07db7e6428c49884e23b78a"
+    hash "53fab502c1dcc5dabe75e0d737290081a8763c0e3d36425cac6db2db3960474d"
   }
-  credit "(" ["Pub. L. 107–372, title II, § 241" -> "/us/pl/107/372/tII/s241"] ", Dec. 19, 2002, " ["116 Stat. 3088" -> "/us/stat/116/3088"] "; " ["Pub. L. 116–259, title IV, § 401" -> "/us/pl/116/259/tIV/s401"] ", Dec. 23, 2020, " ["134 Stat. 1177" -> "/us/stat/134/1177"] "; " ["Pub. L. 117–263, div. K, title CXVII, § 11705(a)" -> "/us/pl/117/263/dK/tCXVII/s11705/a"] ", Dec. 23, 2022, " ["136 Stat. 4157" -> "/us/stat/136/4157"] ".)"
+  credit "(" ["Pub. L. 107–372, title II, § 241" -> "/us/pl/107/372/tII/s241"] ", Dec. 19, 2002, " ["116 Stat. 3088" -> "/us/stat/116/3088"] "; " ["Pub. L. 116–259, title IV, § 401" -> "/us/pl/116/259/tIV/s401"] ", Dec. 23, 2020, " ["134 Stat. 1177" -> "/us/stat/134/1177"] "; " ["Pub. L. 117–263, div. K, title CXVII, § 11705(a)" -> "/us/pl/117/263/dK/tCXVII/s11705/a"] ", Dec. 23, 2022, " ["136 Stat. 4157" -> "/us/stat/136/4157"] "; " ["Pub. L. 119–60, div. H, title LXXXIV, § 8406" -> "/us/pl/119/60/dH/tLXXXIV/s8406"] ", Dec. 18, 2025, " ["139 Stat. 1913" -> "/us/stat/139/1913"] ".)"
   note "/us/usc/t33/s3041/note/editorialNotes/pl.107.372/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -77,17 +98,18 @@ module "/us/usc/t33/s3041" {
     p "Provisions similar to those in this section were contained in " ["section 853g of this title" -> "/us/usc/t33/s853g"] " prior to repeal by " ["Pub. L. 107–372" -> "/us/pl/107/372"] "."
     hash "1e2b665d6519cdd56324d5cae9740fab2bb6ccd88a55ad9e95e744d27700a23f"
   }
-  note "/us/usc/t33/s3041/note/editorialNotes/pl.117.263/amendments" editorial {
+  note "/us/usc/t33/s3041/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (c). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " amended subsec. (c) generally. Prior to amendment, text read as follows: “A retirement or separation under subsection (a) shall take effect on the first day of the sixth month beginning after the date on which the Secretary approves the retirement or separation, except that if the officer concerned requests an earlier retirement or separation date, the date shall be as determined by the Secretary.”"
     p "2022—Subsec. (a)(1). " ["Pub. L. 117–263" -> "/us/pl/117/263"] " amended par. (1) generally. Prior to amendment, par. (1) read as follows: “an officer in the permanent grade of captain or commander may be transferred to the retired list; and”."
     p "2020—Subsec. (d). " ["Pub. L. 116–259" -> "/us/pl/116/259"] " added subsec. (d)."
-    hash "4576726880a30067ed1ff0e61d19f6b3e2a2095adf803b057ea0178c8a2c3ba8"
+    hash "243ad288b4f3f7cdefcce28e142e9551911eebfb31b20025c75e4afb5f13b61b"
   }
   layers {
-    operative "acb69a17de5f071e96ac8f4eb1aabc48e49ab4a0c07db7e6428c49884e23b78a"
+    operative "53fab502c1dcc5dabe75e0d737290081a8763c0e3d36425cac6db2db3960474d"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "5a1aac6d081c5b66ec33d5c32961f1c8b74238981fa44fc67a99c6c81390b8be"
+    editorial "62a553c304dfdaa1defe79207def4b98b382cb34472003b5c81a3dfcd1a79c4f"
   }
 }

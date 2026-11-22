@@ -9,47 +9,59 @@ module "/us/usc/t41/s1501" {
     provision "/us/usc/t41/s1501/a" subsection {
       num "a" "(a)"
       heading "Organization.—"
-      content "The Cost Accounting Standards Board is an independent board in the Office of Federal Procurement Policy."
-      hash "7c6837fd3ff6a47ff410006c4e770e7b3b372aa182ab49ee91d84bd4a92c3319"
+      content "The Cost Accounting Standards Board is an independent board in the Office of Management and Budget."
+      hash "e8cd5d626687208100c5f3c8046e2e64f528f1a09286f1707619eeec2f488d0b"
     }
     provision "/us/usc/t41/s1501/b" subsection {
       num "b" "(b)"
       heading "Membership.—"
       provision "/us/usc/t41/s1501/b/1" paragraph {
         num "1" "(1)"
-        heading "Number of members, chairman, and appointment.—"
-        chapeau "The Board consists of 5 members. One member is the Administrator, who serves as Chairman. The other 4 members, all of whom shall have experience in Federal Government contract cost accounting, are as follows:"
+        heading "Members, chairman, and appointment.—"
+        chapeau "The Board shall consist of 5 voting members and 2 nonvoting members."
         provision "/us/usc/t41/s1501/b/1/A" subparagraph {
           num "A" "(A)"
-          chapeau "2 representatives of the Federal Government—"
+          heading "Voting members.—"
+          chapeau "One voting member is the Administrator of Federal Procurement Policy, who serves as Chairman. The other 4 members, all of whom shall have experience in Federal Government contract cost accounting, are as follows:"
           provision "/us/usc/t41/s1501/b/1/A/i" clause {
             num "i" "(i)"
-            content "one of whom is a representative of the Department of Defense appointed by the Secretary of Defense; and"
-            hash "60e1d0e4b86e74d4254b565af06972b72a5b32f9c0253da6cf115730a2a9aecd"
+            chapeau "2 representatives of the Federal Government, each of whom has substantial experience in administering and managing covered contracts—"
+            provision "/us/usc/t41/s1501/b/1/A/i/I" subclause {
+              num "I" "(I)"
+              content "one of whom is a representative of the Department of Defense appointed by the Secretary of Defense; and"
+              hash "d42c7b9da42cdd3210f0da26bbd25dba9f32d140ae417003ded31cfdb3368135"
+            }
+            provision "/us/usc/t41/s1501/b/1/A/i/II" subclause {
+              num "II" "(II)"
+              content "one of whom is an officer or employee of the General Services Administration appointed by the Administrator of General Services."
+              hash "48b30c63a33292949658a410ba86e60739f689a9ec0952493b3b669670f7292c"
+            }
+            hash "6b4512b2c15f9c1f5804e25d1e48e1e954872cb149a151591cf2c0152b07dd54"
           }
           provision "/us/usc/t41/s1501/b/1/A/ii" clause {
             num "ii" "(ii)"
-            content "one of whom is an officer or employee of the General Services Administration appointed by the Administrator of General Services."
-            hash "a03ab4107e789bcc57ede8a0be438f9b1fc1a4ec308504446338576bd058313b"
+            chapeau "2 individuals from the private sector, each of whom is appointed by the Director of the Office of Management and Budget—"
+            provision "/us/usc/t41/s1501/b/1/A/ii/I" subclause {
+              num "I" "(I)"
+              content "one of whom is a senior employee or retired senior employee of a Government contractor with substantial experience in the private sector involving administration and management of covered contracts; and"
+              hash "0e938ab674ef09f96eaeed578ebd980fd3b98c2453dd637838bebdcd84da3800"
+            }
+            provision "/us/usc/t41/s1501/b/1/A/ii/II" subclause {
+              num "II" "(II)"
+              content "one member of the accounting profession, with substantial experience as an accountant."
+              hash "aa22f2a53a70a8e3c801bd35a68ae7435326bc071e7245d1916b29a49b21ec03"
+            }
+            hash "d46958a5b19d9b130ffcf399e643943c2fb0048065ec9cc8e9bb9487f0d43f5c"
           }
-          hash "0c92bbd4694015cb4035553e8370e64d0d18e0cd0e736ddaf652cf067bf1f992"
+          hash "a3e9193faa8ece5793e1e5cfebfc88387d48135e271095b5f5284fdf2da9d242"
         }
         provision "/us/usc/t41/s1501/b/1/B" subparagraph {
           num "B" "(B)"
-          chapeau "2 individuals from the private sector, each of whom is appointed by the Administrator, and—"
-          provision "/us/usc/t41/s1501/b/1/B/i" clause {
-            num "i" "(i)"
-            content "one of whom is a representative of industry; and"
-            hash "4128798bcaa59b94b4fb652c0369443ed1a70875a7934bbd6fd070f54d29cb87"
-          }
-          provision "/us/usc/t41/s1501/b/1/B/ii" clause {
-            num "ii" "(ii)"
-            content "one of whom is particularly knowledgeable about cost accounting problems and systems and, if possible, is a representative of a public accounting firm."
-            hash "ba782fadc60775368b70473c3c0278ebd65f23449afe2232377cb516dcabde93"
-          }
-          hash "b777cc69b41a451511834264111de102ed5e31e364167058504923840b3b7e45"
+          heading "Nonvoting members.—"
+          content "There may be up to 2 nonvoting members appointed by the Board from academia, a nonprofit organization, or a private entity with substantial experience in establishing financial accounting and reporting standards in compliance with Generally Accepted Accounting Principles."
+          hash "fe3b2e7fc709e253d11046c54e666595a3d0d7d1da3cafae9bb2d9b05e38cecb"
         }
-        hash "4e34f2c367c021d0e9a3abb3bd356d52d384c3010f724065d57c33e8db7b469b"
+        hash "c6cca41932517e72272739762a97998b66285fd97164844e2418e0a4f102596f"
       }
       provision "/us/usc/t41/s1501/b/2" paragraph {
         num "2" "(2)"
@@ -57,16 +69,16 @@ module "/us/usc/t41/s1501" {
         provision "/us/usc/t41/s1501/b/2/A" subparagraph {
           num "A" "(A)"
           heading "Length of term.—"
-          content "The term of office of each member, other than the Administrator, is 4 years. The terms are staggered, with the terms of 2 members expiring in the same year, the term of another member expiring the next year, and the term of the last member expiring the year after that."
-          hash "e86df64f1762e50e91e028c5a0b6ece0809b52b3fb8e864b1c2258b8852ae863"
+          content "The term of office of each member, other than the Administrator, is 4 years, which may be extended for an additional 4-year period by the individual who appointed such member under paragraph (1). The terms are staggered, with the terms of 2 members expiring in the same year, the term of another member expiring the next year, and the term of the last member expiring the year after that."
+          hash "9d54086969e0616ba0cea2b8fce3136cd79d02d0efef24d00ac49464ac387a79"
         }
         provision "/us/usc/t41/s1501/b/2/B" subparagraph {
           num "B" "(B)"
           heading "Individual required to remain with appointing agency.—"
-          content "A member appointed under paragraph (1)(A) may not continue to serve after ceasing to be an officer or employee of the agency from which that member was appointed."
-          hash "99fb56bcf24d259b4c1e3813e58c176ae349d17e4c16be1f5eb5050858bf586e"
+          content "A member appointed under paragraph (1)(A)(i) may not continue to serve after ceasing to be an officer or employee of the agency from which that member was appointed."
+          hash "28940f753fceb502414e65f038c26304d6836c5dd44932e600b522be0dac59e1"
         }
-        hash "73c045fe9e235a597d67d83fac4512f6d62d31536cdccceb59ef64f1c714b8cf"
+        hash "815941d0e3c5b4b712da3ca728cd7f7fa1f75e960c40d3631a00054211dfce00"
       }
       provision "/us/usc/t41/s1501/b/3" paragraph {
         num "3" "(3)"
@@ -74,7 +86,13 @@ module "/us/usc/t41/s1501" {
         content "A vacancy on the Board shall be filled in the same manner in which the original appointment was made. A member appointed to fill a vacancy serves for the remainder of the term for which that member’s predecessor was appointed."
         hash "51f109e7145a95d3bee53f3cc1d121f52b836d7657b4c53f04767ff325424b66"
       }
-      hash "7e61870e7d5be9a2252e4747dfcddc6588e9cc28a459cdac46e008f74452959e"
+      provision "/us/usc/t41/s1501/b/4" paragraph {
+        num "4" "(4)"
+        heading "Ineligibility.—"
+        content "Beginning on January 1, 2028, an individual who is a member of an audit entity of an executive agency is not eligible to serve as a member of the Board."
+        hash "c04d738907a085a40d424af711cbc0055d01a93a604a49d26af52784d1a9f953"
+      }
+      hash "40a9f275cada0ca8133c8498fcc1e99e3b78afc42477ad12a2e820ee6ba11f4e"
     }
     provision "/us/usc/t41/s1501/c" subsection {
       num "c" "(c)"
@@ -87,15 +105,20 @@ module "/us/usc/t41/s1501" {
       }
       provision "/us/usc/t41/s1501/c/2" paragraph {
         num "2" "(2)"
-        content "within one year after the date of enactment of this subsection, and on an ongoing basis thereafter, review any cost accounting standards established under " ["section 1502 of this title" -> "/us/usc/t41/s1502"] " and conform such standards, where practicable, to Generally Accepted Accounting Principles; and"
-        hash "af758d7fa560918dd17cfb3bcc13421a7f125ea7669ad3e48a07b350763eeda6"
+        content "not later than 180 days after the date of enactment of this paragraph, and biennially thereafter, review any cost accounting standards established under " ["section 1502 of this title" -> "/us/usc/t41/s1502"] " and eliminate or conform such standards, where practicable, to Generally Accepted Accounting Principles;"
+        hash "ce4c50bb17ab35d7a0e0634e0747b0141da95e3f92c0dfadfb77596535c6b3b3"
       }
       provision "/us/usc/t41/s1501/c/3" paragraph {
         num "3" "(3)"
-        content "annually review disputes involving such standards brought to the boards established in " ["section 7105 of this title" -> "/us/usc/t41/s7105"] " or Federal courts, and consider whether greater clarity in such standards could avoid such disputes."
-        hash "5394ad48b7e6ffc6e3bbfd2233c3508f6f498ac021707ccca66773f9e7ad1152"
+        content "annually review disputes involving such standards brought to the boards established in " ["section 7105 of this title" -> "/us/usc/t41/s7105"] " or Federal courts, and consider whether greater clarity in such standards could avoid such disputes, and take necessary action to clarify or improve such standards if misinterpretation or lack of clarity in a standard was a primary component of such dispute; and"
+        hash "084e82f3aea63c2c045dd8edad689b870907752f45b468360ea5b89397c5894f"
       }
-      hash "21de9b4432afc14204bab7c748163d03b587ee76cece18a90e5f2702a014f2ac"
+      provision "/us/usc/t41/s1501/c/4" paragraph {
+        num "4" "(4)"
+        content "ensure that any action taken pursuant to paragraph (3) is not taken solely for the purpose of tailoring such standard to favor a party in the dispute."
+        hash "edcd4fa663b6654c2a74b09736945dd9636405a7685ef821a5def63a5297db89"
+      }
+      hash "6eb8a776d53948b02b570a4a9b92ad61ae7d960b71f3783e9be02ef9577129d1"
     }
     provision "/us/usc/t41/s1501/d" subsection {
       num "d" "(d)"
@@ -109,15 +132,20 @@ module "/us/usc/t41/s1501" {
       chapeau "The Board shall annually submit a report to the congressional defense committees, the Committee on Oversight and Government Reform of the House of Representatives, and the Committee on Homeland Security and Governmental Affairs of the Senate describing the actions taken during the prior year—"
       provision "/us/usc/t41/s1501/e/1" paragraph {
         num "1" "(1)"
-        content "to conform the cost accounting standards established under " ["section 1502 of this title" -> "/us/usc/t41/s1502"] " with Generally Accepted Accounting Principles; and"
-        hash "5b137ae838e590a42814c44022e9bb5a71c1e256898e58af241f8aa1ac88fc19"
+        content "to conform the cost accounting standards established under " ["section 1502 of this title" -> "/us/usc/t41/s1502"] " with Generally Accepted Accounting Principles;"
+        hash "4d3dae1b32a243196237887703c0f827bc21d79ea20ea74ac50b3b31dd96933c"
       }
       provision "/us/usc/t41/s1501/e/2" paragraph {
         num "2" "(2)"
-        content "to minimize the burden on contractors while protecting the interests of the Federal Government."
-        hash "c5f2e6b9f5aaf277be7ed4c94dd16d101719ea5080a3431d9cd4bb838fadeaba"
+        content "to minimize the burden on contractors while protecting the interests of the Federal Government; and"
+        hash "67ab930928c0b729fb5005c6f8019d9bd35680e1e63339b77257dc146ca0c40c"
       }
-      hash "4000887c889f745add05da91a6118117cd0d48dc6a8c7655724f2a6db37937e7"
+      provision "/us/usc/t41/s1501/e/3" paragraph {
+        num "3" "(3)"
+        content "including a summary of rulemaking activities related to any changes to such standards and any associated timelines for such activities."
+        hash "4205402581c8a96f39486f7f94b985939f238ee1d51271eeddfff20b1bcc2e54"
+      }
+      hash "84dd96345187e5b749cca419ae465715e37c0410b37004b549164d9ced97078c"
     }
     provision "/us/usc/t41/s1501/f" subsection {
       num "f" "(f)"
@@ -133,17 +161,17 @@ module "/us/usc/t41/s1501" {
         }
         provision "/us/usc/t41/s1501/f/1/B" subparagraph {
           num "B" "(B)"
-          content "may appoint, or detail pursuant to " ["section 3341 of title 5" -> "/us/usc/t5/s3341"] ", two additional staff members; and"
-          hash "b77a30d69a293e1341778a94f4d5bacae8d4d695f65fa684b54ba10b20d6fe65"
+          content "shall appoint, or detail pursuant to " ["section 3341 of title 5" -> "/us/usc/t5/s3341"] ", not less than four additional staff members; and"
+          hash "1e21505e1e7019f14ba622302c5514c45da2e3418363aab7c9f3a800e2eb7c59"
         }
-        hash "8562f7b672d4d943ceab6aa9105dd9d83edd82730131c3df16ddb1ef13cdd686"
+        hash "cb76f0d400149030b41d55f347e28710ac91547184e95f9a2f352b0567ef8adc"
       }
       provision "/us/usc/t41/s1501/f/2" paragraph {
         num "2" "(2)"
         content "may pay those employees without regard to the provisions of chapter 51 and subchapter III of chapter 53 of title 5 relating to classification and General Schedule pay rates, except that those employees may not receive pay in excess of the maximum rate of basic pay payable for level IV of the Executive Schedule."
         hash "20c4e262bf355720c21729048dd81139ad66f07c0d70cedcfb0745d4ffa61370"
       }
-      hash "f2dbe0b01b98d0908f836f8d6d6691322d3d2f67e93a4a80ecd7a59363791a5b"
+      hash "ddd4de7c2a5988f54fe6651e742a654a5c2044f23611b293b600556ce5287892"
     }
     provision "/us/usc/t41/s1501/g" subsection {
       num "g" "(g)"
@@ -196,9 +224,15 @@ module "/us/usc/t41/s1501" {
       }
       hash "c9a23da805820a76729ff1f02977ff04d263a1e24866135d412e7378254d99e5"
     }
-    hash "fa7a08e7d9ae1c5de30f1be73436be1a72ab4f6141e8ea7a6740da60ec0b4f0f"
+    provision "/us/usc/t41/s1501/j" subsection {
+      num "j" "(j)"
+      heading "Covered Contract Defined.—"
+      content "In this section, the term “covered contract” means a contract that is subject to the cost accounting standards issued pursuant to " ["section 1502 of this title" -> "/us/usc/t41/s1502"] "."
+      hash "4688bc6f0a75ebb327252a8eba8f24e88f3c3b81a835c593fe9b768ec52dabf8"
+    }
+    hash "38a09fe173c9576e3d943ee62f17696a95e2ba36d071dfede7936907aeb018cd"
   }
-  credit "(" ["Pub. L. 111–350, § 3" -> "/us/pl/111/350/s3"] ", Jan. 4, 2011, " ["124 Stat. 3695" -> "/us/stat/124/3695"] "; " ["Pub. L. 114–328, div. A, title VIII, § 820(a)(1)" -> "/us/pl/114/328/dA/tVIII/s820/a/1"] ", (3), Dec. 23, 2016, " ["130 Stat. 2273" -> "/us/stat/130/2273"] ", 2274.)"
+  credit "(" ["Pub. L. 111–350, § 3" -> "/us/pl/111/350/s3"] ", Jan. 4, 2011, " ["124 Stat. 3695" -> "/us/stat/124/3695"] "; " ["Pub. L. 114–328, div. A, title VIII, § 820(a)(1)" -> "/us/pl/114/328/dA/tVIII/s820/a/1"] ", (3), Dec. 23, 2016, " ["130 Stat. 2273" -> "/us/stat/130/2273"] ", 2274; " ["Pub. L. 119–60, div. A, title XVIII, § 1806(b)(1)" -> "/us/pl/119/60/dA/tXVIII/s1806/b/1"] "–(6), Dec. 18, 2025, " ["139 Stat. 1237–1239" -> "/us/stat/139/1237-1239"] ".)"
   note "/us/usc/t41/s1501/note/ungrouped/pl.101.509/noheading" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -260,18 +294,29 @@ module "/us/usc/t41/s1501" {
     p "In subsec. (c)(2), “for level IV of the Executive Schedule” substituted for “under " ["section 5376 of title 5" -> "/us/usc/t5/s5376"] "” by S. Amdt. 4726 (111th Cong.). See 156 Cong. Rec. 18682 (2010)."
     hash "afcd2fcbc9b32df0872a54fce0897335939992e630c5ddc833e9aa61ec839755"
   }
-  note "/us/usc/t41/s1501/note/editorialNotes/pl.114.328/references-in-text" editorial {
+  note "/us/usc/t41/s1501/note/editorialNotes/pl.119.60/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
-    p "The date of enactment of this subsection, referred to in subsec. (c)(2), is the date of enactment of " ["Pub. L. 114–328" -> "/us/pl/114/328"] ", which was approved Dec. 23, 2016."
+    p "The date of enactment of this paragraph, referred to in subsec. (c)(2), is the date of enactment of " ["Pub. L. 119–60" -> "/us/pl/119/60"] ", which was approved Dec. 18, 2025."
     p "Level IV of the Executive Schedule, referred to in subsec. (f)(2), is set out under " ["section 5315 of Title 5" -> "/us/usc/t5/s5315"] ", Government Organization and Employees."
-    hash "07dd66d04298cc0e023c4f71beed508fa0d407dfe3990fb999f1f31e352552b9"
+    hash "f9f5a5967a3d91a2924f64f49c44116a1480183f1c295c00e2535090e827273d"
   }
-  note "/us/usc/t41/s1501/note/editorialNotes/pl.114.328/amendments" editorial {
+  note "/us/usc/t41/s1501/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 1806(b)(1)" -> "/us/pl/119/60/s1806/b/1"] ", substituted “Office of Management and Budget” for “Office of Federal Procurement Policy”."
+    p "Subsec. (b)(1). " ["Pub. L. 119–60, § 1806(b)(2)(A)" -> "/us/pl/119/60/s1806/b/2/A"] ", amended par. (1) generally. Prior to amendment, par. (1) related to the configuration of the Cost Accounting Standards Board."
+    p "Subsec. (b)(2)(A). " ["Pub. L. 119–60, § 1806(b)(2)(B)(i)" -> "/us/pl/119/60/s1806/b/2/B/i"] ", inserted “, which may be extended for an additional 4-year period by the individual who appointed such member under paragraph (1)” after “4 years”."
+    p "Subsec. (b)(2)(B). " ["Pub. L. 119–60, § 1806(b)(2)(B)(ii)" -> "/us/pl/119/60/s1806/b/2/B/ii"] ", substituted “paragraph (1)(A)(i)” for “paragraph (1)(A)”."
+    p "Subsec. (b)(4). " ["Pub. L. 119–60, § 1806(b)(2)(C)" -> "/us/pl/119/60/s1806/b/2/C"] ", added par. (4)."
+    p "Subsec. (c)(2). " ["Pub. L. 119–60, § 1806(b)(3)(A)" -> "/us/pl/119/60/s1806/b/3/A"] ", substituted “not later than 180 days after the date of enactment of this paragraph, and biennially thereafter, review any cost accounting standards established under " ["section 1502 of this title" -> "/us/usc/t41/s1502"] " and eliminate or conform such standards” for “within one year after the date of enactment of this subsection, and on an ongoing basis thereafter, review any cost accounting standards established under " ["section 1502 of this title" -> "/us/usc/t41/s1502"] " and conform such standards”."
+    p "Subsec. (c)(3). " ["Pub. L. 119–60, § 1806(b)(3)(B)" -> "/us/pl/119/60/s1806/b/3/B"] ", substituted “disputes, and take necessary action to clarify or improve such standards if misinterpretation or lack of clarity in a standard was a primary component of such dispute; and” for “disputes.”."
+    p "Subsec. (c)(4). " ["Pub. L. 119–60, § 1806(b)(3)(C)" -> "/us/pl/119/60/s1806/b/3/C"] ", added par. (4)."
+    p "Subsec. (e)(3). " ["Pub. L. 119–60, § 1806(b)(4)" -> "/us/pl/119/60/s1806/b/4"] ", added par. (3)."
+    p "Subsec. (f)(1)(B). " ["Pub. L. 119–60, § 1806(b)(5)" -> "/us/pl/119/60/s1806/b/5"] ", substituted “shall appoint” for “may appoint” and “not less than four” for “two”."
+    p "Subsec. (j). " ["Pub. L. 119–60, § 1806(b)(6)" -> "/us/pl/119/60/s1806/b/6"] ", added subsec. (j)."
     p "2016—Subsec. (b)(1)(B)(ii). " ["Pub. L. 114–328, § 820(a)(1)(A)" -> "/us/pl/114/328/s820/a/1/A"] ", inserted “and, if possible, is a representative of a public accounting firm” after “systems”."
     p "Subsecs. (c) to (e). " ["Pub. L. 114–328, § 820(a)(1)(C)" -> "/us/pl/114/328/s820/a/1/C"] ", added subsecs. (c) to (e). Former subsecs. (c) to (e) redesignated (f) to (h), respectively."
     p "Subsec. (f). " ["Pub. L. 114–328, § 820(a)(1)(B)" -> "/us/pl/114/328/s820/a/1/B"] ", (D), redesignated subsec. (c) as (f) and amended it generally. Prior to amendment, text read as follows: “The Administrator, after consultation with the Board, may—"
@@ -280,7 +325,7 @@ module "/us/usc/t41/s1501" {
     p "Subsecs. (g) to (i). " ["Pub. L. 114–328, § 820(a)(1)(B)" -> "/us/pl/114/328/s820/a/1/B"] ", redesignated subsecs. (d) to (f) as (g) to (i), respectively."
     p "Subsec. (i)(1). " ["Pub. L. 114–328, § 820(a)(3)(A)" -> "/us/pl/114/328/s820/a/3/A"] ", substituted “subsection (h)(1)” for “subsection (e)(1)”."
     p "Subsec. (i)(3). " ["Pub. L. 114–328, § 820(a)(3)(B)" -> "/us/pl/114/328/s820/a/3/B"] ", substituted “subsection (h)(2)” for “subsection (e)(2)”."
-    hash "e5fc3855e878cf18e12b518189fb90fbe431e9ac36146380fb3c8e59965975db"
+    hash "3eb167b48492efa0cde3fe0fa54134590b894ece27ac511b5f859321b907ff8a"
   }
   note "/us/usc/t41/s1501/note/statutoryNotes/nolaw/change-of-name" enacted {
     group statutoryNotes
@@ -299,9 +344,36 @@ module "/us/usc/t41/s1501" {
     }
     hash "294f6051a40c726cae53ccd8d87a0af18e3182f9ed40be72af28d41f24626c43"
   }
+  note "/us/usc/t41/s1501/note/statutoryNotes/pl.119.60/deadline" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Deadline"
+    p ["Pub. L. 119–60, div. A, title XVIII, § 1806(b)(7)" -> "/us/pl/119/60/dA/tXVIII/s1806/b/7"] ", Dec. 18, 2025, " ["139 Stat. 1239" -> "/us/stat/139/1239"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tXVIII/s1806/b/7" {
+      p "“Not later than 90 days after the date of the enactment of this Act [Dec. 18, 2025], the Director of the Office of Management and Budget, the Secretary of Defense, and the Administrator of General Services shall implement the amendments made by this subsection [amending this section], including making the appointments under " ["section 1501(b) of title 41" -> "/us/usc/t41/s1501/b"] ", United States Code, as amended by this subsection .”"
+    }
+    hash "9aa3e1467595b6d49ef3f06e8f6fb3ed799693b96e6b2fc69843fb16b91d969a"
+  }
+  note "/us/usc/t41/s1501/note/statutoryNotes/pl.119.60/cooperation-with-the-comptroller-general" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Cooperation With the Comptroller General"
+    p ["Pub. L. 119–60, div. A, title XVIII, § 1806(c)" -> "/us/pl/119/60/dA/tXVIII/s1806/c"] ", Dec. 18, 2025, " ["139 Stat. 1239" -> "/us/stat/139/1239"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tXVIII/s1806/c" {
+      p "“The Secretary of Defense and the Cost Accounting Standards Board established under " ["section 1501 of title 41" -> "/us/usc/t41/s1501"] ", United States Code (as amended by this section), shall cooperate in full and in a timely manner with the Comptroller General of the United States, including providing any analysis, briefings, or other information requested by the Comptroller General related to requirements of this section [amending this section and sections 1502 and 1503 of this title, and enacting provisions set out as notes under this section and sections 1502 and 1503 of this title] and the amendments made by this section.”"
+    }
+    hash "da90bba233e32c37be6135345f981462a09227621234f4344f253e196ee87598"
+  }
+  definition "/us/usc/t41/s1501/j" {
+    term "covered contract"
+    kind means
+    words "In this section"
+    region "/us/usc/t41/s1501"
+    basis enacted
+  }
   layers {
-    operative "fa7a08e7d9ae1c5de30f1be73436be1a72ab4f6141e8ea7a6740da60ec0b4f0f"
-    enacted "005ee1f08bda8123a57fc603c2a49f0ea56f1fc54adcf50d0ebed51a23a28e14"
-    editorial "ebad51f45b381a0f8096d254dd666008b0e4f76a0dd87ec552a9843076e6438f"
+    operative "38a09fe173c9576e3d943ee62f17696a95e2ba36d071dfede7936907aeb018cd"
+    enacted "e417e2bc1517fcc4b84be6977795ecddf907fb7daeff34b4e2f91dd16ebfc0e1"
+    editorial "ec75a07b77d64a6430667f194a8d9ade55b90093485a0010aa339e77e4bf0b24"
   }
 }

@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t10/s3459" {
+  within "/us/usc/t10/stA/ptV/sptC/ch247"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s3459" section {
+    num "3459" "§ 3459."
+    heading "Limitation on required flowdown of contract clauses to subcontractors providing commercial products or commercial services"
+    provision "/us/usc/t10/s3459/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary of Defense may not require that a clause be included in a subcontract for the acquisition of commercial products or commercial services other than a clause that is on the lists required by " ["section 3452 of this title" -> "/us/usc/t10/s3452"] " or unless otherwise applicable pursuant to subsection (e) of such section."
+      hash "cbbef8dfe2973e368c0a8a45c71710a59462b0a093dab0d9f478e460c1c8d500"
+    }
+    provision "/us/usc/t10/s3459/b" subsection {
+      num "b" "(b)"
+      heading "Applicability to Other Supply Agreements.—"
+      content "The Secretary of Defense may not require the application of any contract clauses to other supply agreements unless otherwise applicable pursuant to subsection (e) of " ["section 3452 of this title" -> "/us/usc/t10/s3452"] "."
+      hash "5c191f708a63bc80bae4ef9ebf8f7e885a94276e4c78c2eb9dd362ca384d9bcb"
+    }
+    provision "/us/usc/t10/s3459/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      content "In this section, the terms “other supply agreement” and “subcontract” have the meanings given such terms, respectively, in " ["section 3452(c)(2) of this title" -> "/us/usc/t10/s3452/c/2"] "."
+      hash "cfdd92987d2fef271b2a20b8668fd6fd43a7da8e922396aaaa0e16153c11f42d"
+    }
+    provision "/us/usc/t10/s3459/d" subsection {
+      num "d" "(d)"
+      heading "Applicability.—"
+      content "Subsection (a) shall apply only with respect to subcontracts entered into after the earliest date on which the lists required by " ["section 3452 of this title" -> "/us/usc/t10/s3452"] " are published in the Defense Federal Acquisition Regulation Supplement."
+      hash "59bf5fca97ec1d696103b50bb4058ac9833aabbe28ca9443538facceb0b1135e"
+    }
+    hash "483e565fbe924079ceda7cd5dd783eab332974e37ade1062cc0c54d1aab9d35d"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. A, title XVIII, § 1824" -> "/us/pl/119/60/dA/tXVIII/s1824"] ", Dec. 18, 2025, " ["139 Stat. 1248" -> "/us/stat/139/1248"] ".)"
+  definition "/us/usc/t10/s3459/c" {
+    term "other supply agreement"
+    term "subcontract"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s3459"
+    basis enacted
+    borrowed_from "/us/usc/t10/s3452/c/2"
+  }
+  layers {
+    operative "483e565fbe924079ceda7cd5dd783eab332974e37ade1062cc0c54d1aab9d35d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c928f566c0b62aaaba63342a7f3ee6e7110a573ef574b324b001f9d62525e044"
+  }
+}
