@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t15/s7507" {
+  within "/us/usc/t15/ch101"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7507" section {
+    num "7507" "§ 7507."
+    heading "Department of Energy programs"
+    provision "/us/usc/t15/s7507/a" subsection {
+      num "a" "(a)"
+      heading "Research consortia"
+      provision "/us/usc/t15/s7507/a/1" paragraph {
+        num "1" "(1)"
+        heading "Department of Energy program"
+        content "The Secretary of Energy shall establish a program to support, on a merit-reviewed and competitive basis, consortia to conduct interdisciplinary nanotechnology research and development designed to integrate newly developed nanotechnology and microfluidic tools with systems biology and molecular imaging."
+        hash "3310bdea19f96bed6ff85e2393fe70bf62f806603596f13020cc2cb31bd9e8a4"
+      }
+      provision "/us/usc/t15/s7507/a/2" paragraph {
+        num "2" "(2)"
+        heading "Authorization of appropriations"
+        content "Of the sums authorized for the Department of Energy under " ["section 7505(b) of this title" -> "/us/usc/t15/s7505/b"] ", $25,000,000 shall be used for each fiscal year 2005 through 2008 to carry out this section. Of these amounts, not less than $10,000,000 shall be provided to at least 1 consortium for each fiscal year."
+        hash "004204b8f53fbaa080e79b78c047a0823f53226fe68136088258a6cc5571d138"
+      }
+      hash "77945e9253635bcb64a9e5daed9780d73ddf26a421fc9ed8f74bbd243563eb3a"
+    }
+    provision "/us/usc/t15/s7507/b" subsection {
+      num "b" "(b)"
+      heading "Research centers and major instrumentation"
+      content "The Secretary of Energy shall carry out projects to develop, plan, construct, acquire, operate, or support special equipment, instrumentation, or facilities for investigators conducting research and development in nanotechnology."
+      hash "4ce93df5f85981fd91b1e3123a86d7a1421b8f6e7a5896d0fc658d97d843eebd"
+    }
+    hash "193058c6afac694c9ce71ce71d98c51d400370413966b0f9e7e4f22edbfcad6f"
+  }
+  credit "(" ["Pub. L. 108–153, § 8" -> "/us/pl/108/153/s8"] ", Dec. 3, 2003, " ["117 Stat. 1930" -> "/us/stat/117/1930"] ".)"
+  layers {
+    operative "193058c6afac694c9ce71ce71d98c51d400370413966b0f9e7e4f22edbfcad6f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ea5d90042baf989bf0a51b85608fb026049f17508b50f6aff98179533cd81a9f"
+  }
+}

@@ -1,0 +1,96 @@
+edition 2
+module "/us/usc/t7/s7485" {
+  within "/us/usc/t7/ch101/schV"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7485" section {
+    num "7485" "§ 7485."
+    heading "Referenda"
+    provision "/us/usc/t7/s7485/a" subsection {
+      num "a" "(a)"
+      heading "Initial referendum"
+      provision "/us/usc/t7/s7485/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Within the 60-day period immediately preceding the effective date of an order, as provided in " ["section 7483(b)(3) of this title" -> "/us/usc/t7/s7483/b/3"] ", the Secretary shall conduct a referendum among processors who, during a representative period as determined by the Secretary, have been engaged in processing, for the purpose of ascertaining whether the order shall go into effect."
+        hash "661a7bbb0be974c02d384d20b59d9eaa4124f5c5a99fe22d4a00047c0d825591"
+      }
+      provision "/us/usc/t7/s7485/a/2" paragraph {
+        num "2" "(2)"
+        heading "Approval of order"
+        content "The order shall become effective, as provided in " ["section 7483(b) of this title" -> "/us/usc/t7/s7483/b"] ", only if the Secretary determines that the order has been approved by not less than a majority of the processors voting in the referendum and if the majority processed more than 50 percent of the popcorn certified as having been processed, during the representative period, by the processors voting."
+        hash "06c0e1bbd5060863d8e256952408af2e88f42d0571e76eef2f14a862b601997a"
+      }
+      hash "cd6942d6df8bc650c8ffb98b09fe6a4ecabe060556de1c329296e536034679ad"
+    }
+    provision "/us/usc/t7/s7485/b" subsection {
+      num "b" "(b)"
+      heading "Additional referenda"
+      provision "/us/usc/t7/s7485/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Not earlier than 3 years after the effective date of an order approved under subsection (a), on the request of the Board or a representative group of processors, as described in paragraph (2), the Secretary may conduct additional referenda to determine whether processors favor the suspension or termination of the order."
+        hash "9088fcdd190b79002ebf025e5e8e686af60c7cd514a99b2b3f0504c2fc89e02b"
+      }
+      provision "/us/usc/t7/s7485/b/2" paragraph {
+        num "2" "(2)"
+        heading "Representative group of processors"
+        content "An additional referendum on an order shall be conducted if the referendum is requested by 30 percent or more of the number of processors who, during a representative period as determined by the Secretary, have been engaged in processing."
+        hash "96a0eb25ff771ccf187bf18b619654453fa2bddbb691b2afc4221493133731ae"
+      }
+      provision "/us/usc/t7/s7485/b/3" paragraph {
+        num "3" "(3)"
+        heading "Disapproval of order"
+        chapeau "If the Secretary determines, in a referendum conducted under paragraph (1), that suspension or termination of the order is favored by at least ⅔ of the processors voting in the referendum, the Secretary shall—"
+        provision "/us/usc/t7/s7485/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "suspend or terminate, as appropriate, collection of assessments under the order not later than 180 days after the date of determination; and"
+          hash "782f5e7ae9bc2abdba03a38d5467bffd77a9215bd8bf044814c8402c1d45621e"
+        }
+        provision "/us/usc/t7/s7485/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "suspend or terminate the order, as appropriate, in an orderly manner as soon as practicable after the date of determination."
+          hash "6f0531e475289d5bd22fdf8c4b683756699f41e436a3f5b7d1cc916a87efeee6"
+        }
+        hash "d13ba335d61d8fdda96ac9862cb923befc5f044f616c9bafb89ec6623eaf0ee0"
+      }
+      hash "121b1e12d6cc3b88b5e5c681cadfad98d8de7c2530c58b1d23fdd13d5312d71d"
+    }
+    provision "/us/usc/t7/s7485/c" subsection {
+      num "c" "(c)"
+      heading "Costs of referendum"
+      content "The Secretary shall be reimbursed from assessments collected by the Board for any expenses incurred by the Secretary in connection with the conduct of any referendum under this section."
+      hash "2513995f3aadce15336098510ec14ffd9db2d3b753219e55e046eb03d652abf2"
+    }
+    provision "/us/usc/t7/s7485/d" subsection {
+      num "d" "(d)"
+      heading "Method of conducting referendum"
+      content "Subject to this section, a referendum conducted under this section shall be conducted in such manner as is determined by the Secretary."
+      hash "e19713d954d85fb38d8d40f67770bb3efbf538945fcdecaa7cc887cef1dfca6c"
+    }
+    provision "/us/usc/t7/s7485/e" subsection {
+      num "e" "(e)"
+      heading "Confidentiality of ballots and other information"
+      provision "/us/usc/t7/s7485/e/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The ballots and other information or reports that reveal or tend to reveal the vote of any processor, or any business operation of a processor, shall be considered to be strictly confidential and shall not be disclosed."
+        hash "f3cde082d9956397d4af81a51afc3512fe2f572d796dfb74a5a0eaa799fec299"
+      }
+      provision "/us/usc/t7/s7485/e/2" paragraph {
+        num "2" "(2)"
+        heading "Penalty for violations"
+        content "An officer or employee of the Department who knowingly violates paragraph (1) shall be subject to the penalties described in " ["section 7484(i)(3)(C)(ii) of this title" -> "/us/usc/t7/s7484/i/3/C/ii"] "."
+        hash "1f4e2bc351cc67491c3f36cb5b6ac25dfceb41e2b3c6308f0bf8d6ad5ea1c618"
+      }
+      hash "73670e8a99d0679e0d4ceb60580d11eb7b66608eefd7945c2a14f3ebeea64a21"
+    }
+    hash "db78922fc3b8b5dfdecdc6ae08d67f8cd7659901be3403e05a45b79e773373d2"
+  }
+  credit "(" ["Pub. L. 104–127, title V, § 576" -> "/us/pl/104/127/tV/s576"] ", Apr. 4, 1996, " ["110 Stat. 1081" -> "/us/stat/110/1081"] ".)"
+  layers {
+    operative "db78922fc3b8b5dfdecdc6ae08d67f8cd7659901be3403e05a45b79e773373d2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "026d2b279395de883c943c28520024876b1bb0a5368dc2cdb27d71d2e8b439b9"
+  }
+}

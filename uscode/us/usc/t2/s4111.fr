@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t2/s4111" {
+  within "/us/usc/t2/ch41/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s4111" section {
+    num "4111" "§ 4111."
+    heading "Annual report by Comptroller General of the United States on cybersecurity and surveillance threats to Congress"
+    provision "/us/usc/t2/s4111/a" subsection {
+      num "a" "(a)"
+      heading "Annual report required"
+      content "Not later than 180 days after December 20, 2019, and not less frequently than once each year thereafter, the Comptroller General of the United States shall submit to the congressional intelligence committees a report on cybersecurity and surveillance threats to Congress."
+      hash "ab1b681ab8117c41534c9e15cb4dd066d7ed222b44ca2f0b032dc1ec655ff133"
+    }
+    provision "/us/usc/t2/s4111/b" subsection {
+      num "b" "(b)"
+      heading "Statistics"
+      content "Each report submitted under subsection (a) shall include statistics on cyber attacks and other incidents of espionage or surveillance targeted against Senators or the immediate families or staff of the Senators, and Representatives, Delegates, and the Resident Commissioner, or the immediate families or staff of the Representatives, Delegates, and the Resident Commissioner, in which the nonpublic communications and other private information of such targeted individuals were lost, stolen, or otherwise subject to unauthorized access."
+      hash "b8020e0375863f7b16d2583d236492a4bcf175da2200d8cb59cc289388ebc154"
+    }
+    provision "/us/usc/t2/s4111/c" subsection {
+      num "c" "(c)"
+      heading "Consultation"
+      content "In preparing a report to be submitted under subsection (a), the Comptroller General shall consult with the Director of National Intelligence, the Secretary of Homeland Security, the Sergeant at Arms of the House of Representatives, and the Sergeant at Arms and Doorkeeper of the Senate."
+      hash "5237a18869dc9c765bc8cbccabdaf30579bba234f7689eec0e612115982b9a26"
+    }
+    provision "/us/usc/t2/s4111/d" subsection {
+      num "d" "(d)"
+      heading "Form"
+      content "The report under subsection (a), including the contents of the report in subsection (b), shall be submitted in unclassified form, but may include a classified annex to protect sources and methods and any appropriate redactions of personally identifiable information."
+      hash "153ad6d1227b70db19ea0c140e911d42481cbc1eca7171a6977a2ecd8a0bb1a4"
+    }
+    hash "6ab8bc0fb4a1995f5543321137a1c91e56d4107511149b0420cd8bbbdad8a8e9"
+  }
+  credit "(" ["Pub. L. 116–92, div. E, title LVII, § 5710" -> "/us/pl/116/92/dE/tLVII/s5710"] ", Dec. 20, 2019, " ["133 Stat. 2170" -> "/us/stat/133/2170"] ".)"
+  note "/us/usc/t2/s4111/note/statutoryNotes/pl.116.92/definitions" enacted {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "For definition of “congressional intelligence committees” as used in this section, see " ["section 5003 of div. E of Pub. L. 116–92" -> "/us/pl/116/92/dE/s5003"] ", set out as a note under " ["section 3003 of Title 50" -> "/us/usc/t50/s3003"] ", War and National Defense."
+    hash "5f6678eddb443468d86933118b24771b4cb40450f22ccabf168ac6fce2c3852e"
+  }
+  layers {
+    operative "6ab8bc0fb4a1995f5543321137a1c91e56d4107511149b0420cd8bbbdad8a8e9"
+    enacted "7fd054a671929cdab04cdf35cf6f9434908e838d30657d33b51682563ee9108a"
+    editorial "6580c4c77fd78712c0232bc33774ccc68ab3dfeaf1a6ca0572275d16cc40cd70"
+  }
+}

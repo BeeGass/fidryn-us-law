@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t34/s21701" {
+  within "/us/usc/t34/stII/ch217"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s21701" section {
+    num "21701" "§ 21701."
+    heading "Definitions"
+    chapeau "In this chapter—"
+    provision "/us/usc/t34/s21701/1" paragraph {
+      num "1" "(1)"
+      content "the terms “abuse”, “adult protective services”, “elder”, “elder justice”, “exploitation”, “law enforcement”, and “neglect” have the meanings given those terms in " ["section 1397j of title 42" -> "/us/usc/t42/s1397j"] ";"
+      hash "bcceaa8397fcffa7008c3604eabf502530c1abb148c7c106539010ccf8c35dc9"
+    }
+    provision "/us/usc/t34/s21701/2" paragraph {
+      num "2" "(2)"
+      content "the term “elder abuse” includes abuse, neglect, and exploitation of an elder; and"
+      hash "fe0a930bb2449de8d52fcd1c804a326a9aa82ee8f8deae3c54e6c71219ffc831"
+    }
+    provision "/us/usc/t34/s21701/3" paragraph {
+      num "3" "(3)"
+      content "the term “State” means each of the several States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, and any other territory or possession of the United States."
+      hash "9d30854ec51c9990a49db01feaaeeeefa4244fa77a33ba6858e1c7bf961d03df"
+    }
+    hash "b0bf250fe88c89b72751d9de4d4b9b18ea6161767a5170efb3e9892c1f699b55"
+  }
+  credit "(" ["Pub. L. 115–70, § 2" -> "/us/pl/115/70/s2"] ", Oct. 18, 2017, " ["131 Stat. 1208" -> "/us/stat/131/1208"] ".)"
+  note "/us/usc/t34/s21701/note/editorialNotes/pl.115.70/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 115–70" -> "/us/pl/115/70"] ", Oct. 18, 2017, " ["131 Stat. 1208" -> "/us/stat/131/1208"] ", known as the Elder Abuse Prevention and Prosecution Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title of 2017 Amendment note set out under " ["section 10101 of this title" -> "/us/usc/t34/s10101"] " and Tables."
+    hash "f65d41a569cc4a0e20293a1b4147a1fefb6281caf016fb3b5fd4dd0d5a8420a4"
+  }
+  definition "/us/usc/t34/s21701/1" {
+    term "abuse"
+    term "adult protective services"
+    term "elder"
+    term "elder justice"
+    term "exploitation"
+    term "law enforcement"
+    term "neglect"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t34/stII/ch217"
+    basis restated
+    borrowed_from "/us/usc/t42/s1397j"
+    see_note "/us/usc/t34/s21701/note/editorialNotes/pl.115.70/references-in-text"
+  }
+  definition "/us/usc/t34/s21701/2" {
+    term "elder abuse"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t34/stII/ch217"
+    basis restated
+    see_note "/us/usc/t34/s21701/note/editorialNotes/pl.115.70/references-in-text"
+  }
+  definition "/us/usc/t34/s21701/3" {
+    term "State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t34/stII/ch217"
+    basis restated
+    see_note "/us/usc/t34/s21701/note/editorialNotes/pl.115.70/references-in-text"
+  }
+  layers {
+    operative "b0bf250fe88c89b72751d9de4d4b9b18ea6161767a5170efb3e9892c1f699b55"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "85f393dccfc833dacd955c990afae5317484a5da6b64bb627b2f991e9ddcd7b6"
+  }
+}

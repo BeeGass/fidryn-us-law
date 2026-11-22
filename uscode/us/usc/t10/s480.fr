@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t10/s480" {
+  within "/us/usc/t10/stA/ptI/ch23"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s480" section {
+    num "480" "§ 480."
+    heading "Reports to Congress: submission in electronic form"
+    provision "/us/usc/t10/s480/a" subsection {
+      num "a" "(a)"
+      heading "Requirement.—"
+      content "Whenever the Secretary of Defense or any other official of the Department of Defense submits to Congress (or any committee of either House of Congress) a report that the Secretary (or other official) is required by law to submit, the Secretary (or other official) shall provide to Congress (or such committee) a copy of the report in an electronic medium."
+      hash "dd52075f1d3af3d64ee2e9bae76da1a885dc588533a6eef30e8fca21ef286398"
+    }
+    provision "/us/usc/t10/s480/b" subsection {
+      num "b" "(b)"
+      heading "Exception.—"
+      content "Subsection (a) does not apply to a report submitted in classified form."
+      hash "505558735115aabb98c10fa45988bebde5e284be10c17a4e0d107b52b7aabd9b"
+    }
+    provision "/us/usc/t10/s480/c" subsection {
+      num "c" "(c)"
+      heading "Definition.—"
+      content "In this section, the term “report” includes any certification, notification, or other communication in writing."
+      hash "4d6bcfd6b8e29decbafb60c6cbfb87fae167da0ee7cb0f4ce71c43bfbfad9ace"
+    }
+    hash "8274af3946f0f54bd84851a7721c99b244092cde7a86db7c96894dd67a9bc1b6"
+  }
+  credit "(Added " ["Pub. L. 107–107, div. A, title X, § 1042(a)" -> "/us/pl/107/107/dA/tX/s1042/a"] ", Dec. 28, 2001, " ["115 Stat. 1218" -> "/us/stat/115/1218"] "; amended " ["Pub. L. 107–314, div. A, title X, § 1042" -> "/us/pl/107/314/dA/tX/s1042"] ", Dec. 2, 2002, " ["116 Stat. 2646" -> "/us/stat/116/2646"] ".)"
+  note "/us/usc/t10/s480/note/editorialNotes/pl.107.314/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—Subsec. (a). " ["Pub. L. 107–314" -> "/us/pl/107/314"] " substituted “shall provide to Congress (or” for “shall, upon request by any committee of Congress to which the report is submitted or referred, provide to Congress (or each”."
+    hash "2c193b2384f68978744b1086bbfa11ba20f8e703aa82048073bbb6a3d76aea9c"
+  }
+  definition "/us/usc/t10/s480/c" {
+    term "report"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s480"
+    basis enacted
+  }
+  layers {
+    operative "8274af3946f0f54bd84851a7721c99b244092cde7a86db7c96894dd67a9bc1b6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "443d2642a202c4f483e69fe1f9bae3c4b4e69a973260ebbe06158322d4760179"
+  }
+}

@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t10/s508" {
+  within "/us/usc/t10/stA/ptII/ch31"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s508" section {
+    num "508" "§ 508."
+    heading "Reenlistment: qualifications"
+    provision "/us/usc/t10/s508/a" subsection {
+      num "a" "(a)"
+      content "No person whose service during his last term of enlistment was not honest and faithful may be reenlisted in an armed force. However, the Secretary concerned may authorize the reenlistment in the armed force under his jurisdiction of such a person if his conduct after that service has been good."
+      hash "fc2bc3ca122698249062f99aaf6c31bcceb2903771ef81ecee6e1f085c2d7e7b"
+    }
+    provision "/us/usc/t10/s508/b" subsection {
+      num "b" "(b)"
+      content "A person discharged from a Regular component may be reenlisted in the Regular Army, Regular Navy, Regular Air Force, Regular Marine Corps, Space Force, or Regular Coast Guard, as the case may be, under such regulations as the Secretary concerned may prescribe."
+      hash "8777d22e980821a3f73fc40d0bfb0cfbcbfda51919296d2e45b9d56e7bfa4aae"
+    }
+    provision "/us/usc/t10/s508/c" subsection {
+      num "c" "(c)"
+      content "This section does not deprive a person of any right to be reenlisted in the Regular Army, Regular Navy, Regular Air Force, Regular Marine Corps, Space Force, or Regular Coast Guard under any other provision of law."
+      hash "65acd6fbc0b929871dd5598672b97c653a8d4df0bc7f3fda299098466f50da44"
+    }
+    hash "c9bc54a60e2241fcb04bf5888aef609153c61d5023414f98a26ff723f896baeb"
+  }
+  credit "(Added " ["Pub. L. 90–235, § 2(a)(1)(B)" -> "/us/pl/90/235/s2/a/1/B"] ", Jan. 2, 1968, " ["81 Stat. 755" -> "/us/stat/81/755"] "; amended " ["Pub. L. 116–283, div. A, title IX, § 924(b)(5)(C)" -> "/us/pl/116/283/dA/tIX/s924/b/5/C"] ", Jan. 1, 2021, " ["134 Stat. 3822" -> "/us/stat/134/3822"] "; " ["Pub. L. 118–31, div. A, title XVII, § 1717(b)(4)" -> "/us/pl/118/31/dA/tXVII/s1717/b/4"] ", Dec. 22, 2023, " ["137 Stat. 655" -> "/us/stat/137/655"] ".)"
+  note "/us/usc/t10/s508/note/editorialNotes/pl.118.31/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2023—Subsecs. (b), (c). " ["Pub. L. 118–31" -> "/us/pl/118/31"] " struck out “Regular” before “Space Force”."
+    p "2021—Subsecs. (b), (c). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " substituted “Regular Marine Corps, Regular Space Force,” for “Regular Marine Corps,”."
+    hash "b85827a2774a70fcbc16a395eae430491c46526eda3402279ad883e562597d64"
+  }
+  note "/us/usc/t10/s508/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under " ["section 542 of Title 6" -> "/us/usc/t6/s542"] "."
+    hash "244b4eafc950819104af2c94398e49d56b4283d14e015ac22981fb1b950f338e"
+  }
+  layers {
+    operative "c9bc54a60e2241fcb04bf5888aef609153c61d5023414f98a26ff723f896baeb"
+    enacted "94825b49e69f9f17f4ca2b858fc86bb959fe3e316680f9290d21963c35328678"
+    editorial "b0cfe86195d2746a4cc5d6fffb3b5eed29752ebc9f41353594cc4fcd88fe64fc"
+  }
+}

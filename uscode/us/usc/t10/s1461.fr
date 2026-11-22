@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t10/s1461" {
+  within "/us/usc/t10/stA/ptII/ch74"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1461" section {
+    num "1461" "§ 1461."
+    heading "Establishment and purpose of Fund; definition"
+    provision "/us/usc/t10/s1461/a" subsection {
+      num "a" "(a)"
+      content "There is established on the books of the Treasury a fund to be known as the Department of Defense Military Retirement Fund (hereinafter in this chapter referred to as the “Fund”), which shall be administered by the Secretary of the Treasury. The Fund shall be used for the accumulation of funds in order to finance on an actuarially sound basis liabilities of the Department of Defense and the Coast Guard under military retirement and survivor benefit programs."
+      hash "b6b42a2f5307f6f67925a9f1c98c6b5cf332b440f39cfa3a62a4817b939a0b41"
+    }
+    provision "/us/usc/t10/s1461/b" subsection {
+      num "b" "(b)"
+      chapeau "In this chapter, the term “military retirement and survivor benefit programs” means—"
+      provision "/us/usc/t10/s1461/b/1" paragraph {
+        num "1" "(1)"
+        content "the provisions of this title creating entitlement to, or determining the amount of, retired or retainer pay;"
+        hash "e73c07c9bcbc3a80fefd74e0a0cabe243abe23bf40e8c24722cb2c9844c63510"
+      }
+      provision "/us/usc/t10/s1461/b/2" paragraph {
+        num "2" "(2)"
+        content "the programs under the jurisdiction of the Department of Defense providing annuities for survivors of members and former members of the armed forces, including chapter 73 of this title, " ["section 4 of Public Law 92–425" -> "/us/pl/92/425/s4"] ", and " ["section 5 of Public Law 96–402" -> "/us/pl/96/402/s5"] "; and"
+        hash "79166a178ccd5171a621e279fc156fb3fb1c7e3c08a5f0ca4f8fce2a14b3a539"
+      }
+      provision "/us/usc/t10/s1461/b/3" paragraph {
+        num "3" "(3)"
+        content "the authority provided in " ["section 1408(h) of this title" -> "/us/usc/t10/s1408/h"] "."
+        hash "c864ba9a2cb8d5786b881b6fe99c35309bc2268e985adf9bbbf028cccad814f1"
+      }
+      hash "bf11b0fd544a54f27e0d5c39ac99392d3d014ca707d22db3ad17b57bdd43fa52"
+    }
+    hash "6a52d0a59a031f3d7c34b644db0f20c221a267c1c9fa5f09d67598c35ebe069a"
+  }
+  credit "(Added " ["Pub. L. 98–94, title IX, § 925(a)(1)" -> "/us/pl/98/94/tIX/s925/a/1"] ", Sept. 24, 1983, " ["97 Stat. 644" -> "/us/stat/97/644"] "; amended " ["Pub. L. 101–189, div. A, title XVI, § 1622(e)(7)" -> "/us/pl/101/189/dA/tXVI/s1622/e/7"] ", Nov. 29, 1989, " ["103 Stat. 1605" -> "/us/stat/103/1605"] "; " ["Pub. L. 102–484, div. A, title VI, § 653(b)(1)" -> "/us/pl/102/484/dA/tVI/s653/b/1"] ", Oct. 23, 1992, " ["106 Stat. 2428" -> "/us/stat/106/2428"] "; " ["Pub. L. 116–283, div. G, title LVXXXII" -> "/us/pl/116/283/dG/tLVXXXII"] " [LXXXII], § 8222, Jan. 1, 2021, " ["134 Stat. 4658" -> "/us/stat/134/4658"] ".)"
+  note "/us/usc/t10/s1461/note/editorialNotes/pl.92.425/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 4 of Public Law 92–425" -> "/us/pl/92/425/s4"] ", referred to in subsec. (b)(2), is set out as a note under " ["section 1448 of this title" -> "/us/usc/t10/s1448"] "."
+    p ["Section 5 of Public Law 96–402" -> "/us/pl/96/402/s5"] ", referred to in subsec. (b)(2), is set out as a note under " ["section 1448 of this title" -> "/us/usc/t10/s1448"] "."
+    hash "28a1f9f1fd0c2860ef69856f22a2db03d7c22940513e2037a87667545a099b76"
+  }
+  note "/us/usc/t10/s1461/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (a). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " inserted “and the Coast Guard” after “liabilities of the Department of Defense”."
+    p "1992—Subsec. (b)(3). " ["Pub. L. 102–484" -> "/us/pl/102/484"] " added par. (3)."
+    p "1989—Subsec. (b). " ["Pub. L. 101–189" -> "/us/pl/101/189"] " inserted “the term” after “In this chapter,”."
+    hash "ff621b503f827171508815ab425cf02862a6443846c8665a5316d1296e035460"
+  }
+  definition "/us/usc/t10/s1461/b" {
+    term "military retirement and survivor benefit programs"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptII/ch74"
+    basis enacted
+  }
+  layers {
+    operative "6a52d0a59a031f3d7c34b644db0f20c221a267c1c9fa5f09d67598c35ebe069a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "753ab10d6c78ec22153e0cccbbb41bf31eddaeea4a23116c35b41d0d80576dfc"
+  }
+}

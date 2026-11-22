@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t47/s260" {
+  within "/us/usc/t47/ch5/schII/ptII"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s260" section {
+    num "260" "§ 260."
+    heading "Provision of telemessaging service"
+    provision "/us/usc/t47/s260/a" subsection {
+      num "a" "(a)"
+      heading "Nondiscrimination safeguards"
+      chapeau "Any local exchange carrier subject to the requirements of " ["section 251(c) of this title" -> "/us/usc/t47/s251/c"] " that provides telemessaging service—"
+      provision "/us/usc/t47/s260/a/1" paragraph {
+        num "1" "(1)"
+        content "shall not subsidize its telemessaging service directly or indirectly from its telephone exchange service or its exchange access; and"
+        hash "37ca8573f28d2f168755bbbf89d615e85726fe8279336a1025f286b7667f2336"
+      }
+      provision "/us/usc/t47/s260/a/2" paragraph {
+        num "2" "(2)"
+        content "shall not prefer or discriminate in favor of its telemessaging service operations in its provision of telecommunications services."
+        hash "1c270c73e8b1441f153a36433a540607d88e60f33a3720c8046ab026e1bfcc9d"
+      }
+      hash "a9bac3ad1ed059988b2774bfa126067fd78e8215c7b9c7378e1b520c058c2e16"
+    }
+    provision "/us/usc/t47/s260/b" subsection {
+      num "b" "(b)"
+      heading "Expedited consideration of complaints"
+      content "The Commission shall establish procedures for the receipt and review of complaints concerning violations of subsection (a) or the regulations thereunder that result in material financial harm to a provider of telemessaging service. Such procedures shall ensure that the Commission will make a final determination with respect to any such complaint within 120 days after receipt of the complaint. If the complaint contains an appropriate showing that the alleged violation occurred, the Commission shall, within 60 days after receipt of the complaint, order the local exchange carrier and any affiliates to cease engaging in such violation pending such final determination."
+      hash "3a23e13305b8f409f2679d06b0c6c95ceeceee1c96b8d545d1b53f4d5345be63"
+    }
+    provision "/us/usc/t47/s260/c" subsection {
+      num "c" "(c)"
+      heading "“Telemessaging service” defined"
+      content "As used in this section, the term “telemessaging service” means voice mail and voice storage and retrieval services, any live operator services used to record, transcribe, or relay messages (other than telecommunications relay services), and any ancillary services offered in combination with these services."
+      hash "f78030b42a9ac705f6deae433b396308bc43753fb4bf546ee9443025286ea716"
+    }
+    hash "eb7a606394acf49a0e0e72cbcc989ab3f8d261c3e06ba402f6b3b59a11cdb96e"
+  }
+  credit "(" ["June 19, 1934, ch. 652" -> "/us/act/1934-06-19/ch652"] ", title II, § 260, as added " ["Pub. L. 104–104, title I, § 101(a)" -> "/us/pl/104/104/tI/s101/a"] ", Feb. 8, 1996, " ["110 Stat. 79" -> "/us/stat/110/79"] ".)"
+  definition "/us/usc/t47/s260/c" {
+    term "telemessaging service"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t47/s260"
+    basis restated
+  }
+  layers {
+    operative "eb7a606394acf49a0e0e72cbcc989ab3f8d261c3e06ba402f6b3b59a11cdb96e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "42d9b65f2bd9cf886bb7180b31da5c2d453701fe38214c41464337d96786dbaa"
+  }
+}

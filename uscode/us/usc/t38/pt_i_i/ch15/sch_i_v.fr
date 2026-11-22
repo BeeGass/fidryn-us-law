@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t38/ptII/ch15/schIV" {
+  within "/us/usc/t38/ptII/ch15"
+  source "usc38.xml"
+  positive_law true
+  container "/us/usc/t38/ptII/ch15/schIV" subchapter {
+    num "IV" "SUBCHAPTER IV—"
+    heading "ARMY, NAVY, AIR FORCE, AND COAST GUARD MEDAL OF HONOR ROLL"
+    member "/us/usc/t38/s1560"
+    member "/us/usc/t38/s1562"
+    hash "f9e99a1626a8b3b86d04fd74ab4fc241fa8af6959b70cc77ae443def3d50816c"
+  }
+  note "/us/usc/t38/ptII/ch15/schIV/note/editorialNotes/pl.88.77/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1963—" ["Pub. L. 88–77, § 5(3)" -> "/us/pl/88/77/s5/3"] ", July 25, 1963, " ["77 Stat. 96" -> "/us/stat/77/96"] ", substituted “ARMY, NAVY, AIR FORCE, AND COAST GUARD” for “ARMY, NAVY, AND AIR FORCE” in subchapter heading."
+    hash "1ce495dea9bff2729f2ed900d5a0c7b47b5566d88367c3894f22b068ae3aa33a"
+  }
+  layers {
+    operative "f9e99a1626a8b3b86d04fd74ab4fc241fa8af6959b70cc77ae443def3d50816c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "980115f2d322fad83df447497e0f33c762c6868e48e77de45d067f0a7d1e2d75"
+  }
+}

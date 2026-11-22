@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t19/s4323" {
+  within "/us/usc/t19/ch28/schI"
+  source "usc19.xml"
+  positive_law false
+  provision "/us/usc/t19/s4323" section {
+    num "4323" "§ 4323."
+    heading "Appropriate congressional committees defined"
+    chapeau "In this subchapter, the term “appropriate congressional committees” means—"
+    provision "/us/usc/t19/s4323/1" paragraph {
+      num "1" "(1)"
+      content "the Committee on Finance and the Committee on Homeland Security and Governmental Affairs of the Senate; and"
+      hash "253207b2e8f9a89623796abf18ff2d9fcf8b050243a8e8a07a310f33423c6db6"
+    }
+    provision "/us/usc/t19/s4323/2" paragraph {
+      num "2" "(2)"
+      content "the Committee on Ways and Means and the Committee on Homeland Security of the House of Representatives."
+      hash "2065e503cdefed4804681c23920e5e1b4eb3cd5a8877e3cf55c8309d4f429d9b"
+    }
+    hash "f5824913380e0a1dc67328042a36e82f1cce8c9fb23ec0e86279f8ca248e8943"
+  }
+  credit "(" ["Pub. L. 114–125, title I, § 118" -> "/us/pl/114/125/tI/s118"] ", Feb. 24, 2016, " ["130 Stat. 145" -> "/us/stat/130/145"] ".)"
+  note "/us/usc/t19/s4323/note/editorialNotes/pl.114.125/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this title”, meaning title I of " ["Pub. L. 114–125" -> "/us/pl/114/125"] ", Feb. 24, 2016, " ["130 Stat. 127" -> "/us/stat/130/127"] ", which is classified principally to this subchapter. For complete classification of title I to the Code, see Tables."
+    hash "7801081ebb4d8939ed9d7d2d183add90cb49318fddb972903445886a22fc62ac"
+  }
+  definition "/us/usc/t19/s4323" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t19/ch28/schI"
+    basis restated
+    see_note "/us/usc/t19/s4323/note/editorialNotes/pl.114.125/references-in-text"
+  }
+  layers {
+    operative "f5824913380e0a1dc67328042a36e82f1cce8c9fb23ec0e86279f8ca248e8943"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c3490a2f47feff59febfaf9e8fb0265b573dccad3d56f5e34fa4c20a5d20dbc9"
+  }
+}

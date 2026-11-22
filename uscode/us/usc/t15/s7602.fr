@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t15/s7602" {
+  within "/us/usc/t15/ch102"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7602" section {
+    num "7602" "§ 7602."
+    heading "Immediate payment of fees in limited circumstances"
+    content "A prescriber may require payment of fees for an eye examination, fitting, and evaluation before the release of a contact lens prescription, but only if the prescriber requires immediate payment in the case of an examination that reveals no requirement for ophthalmic goods. For purposes of the preceding sentence, presentation of proof of insurance coverage for that service shall be deemed to be a payment."
+    hash "a518e18219564cbae22a6b2aa4f4a559307c242d7bcf43f6d5839a1afbb16702"
+  }
+  credit "(" ["Pub. L. 108–164, § 3" -> "/us/pl/108/164/s3"] ", Dec. 6, 2003, " ["117 Stat. 2024" -> "/us/stat/117/2024"] ".)"
+  note "/us/usc/t15/s7602/note/statutoryNotes/pl.108.164/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 60 days after Dec. 6, 2003, see " ["section 12 of Pub. L. 108–164" -> "/us/pl/108/164/s12"] ", set out as a note under " ["section 7601 of this title" -> "/us/usc/t15/s7601"] "."
+    hash "79717cb4f4db379efe8503c8061c787174d3aa961f6cd5c97fd1057dfeeca769"
+  }
+  layers {
+    operative "a518e18219564cbae22a6b2aa4f4a559307c242d7bcf43f6d5839a1afbb16702"
+    enacted "872faf06e355ab542845124faca2ddfed486c519e23b3824b4af6fed26566b4b"
+    editorial "aaa2c348986839d31bb813ae7a0cac7ed34561945160ec96ea3299fea7b5e86b"
+  }
+}

@@ -1,0 +1,221 @@
+edition 2
+module "/us/usc/t10/s1402a" {
+  within "/us/usc/t10/stA/ptII/ch71"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1402a" section {
+    num "1402a" "§ 1402a."
+    heading "Recomputation of retired or retainer pay to reflect later active duty of members who first became members after September 7, 1980"
+    provision "/us/usc/t10/s1402a/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "A member of an armed force—"
+      provision "/us/usc/t10/s1402a/a/1" paragraph {
+        num "1" "(1)"
+        content "who first became a member of a uniformed service after September 7, 1980;"
+        hash "8ed492153c7acf28178741e0bec81fc3ce2a2435fc481c06ebbde56786e5bdc9"
+      }
+      provision "/us/usc/t10/s1402a/a/2" paragraph {
+        num "2" "(2)"
+        content "who has become entitled to retired pay or retainer pay; and"
+        hash "34cdb284a5867fc71cb861d2cb375770cfa56107bcf6bb7413489a32ad5724aa"
+      }
+      provision "/us/usc/t10/s1402a/a/3" paragraph {
+        num "3" "(3)"
+        content "who thereafter serves on active duty (other than for training),"
+        hash "13b4a5653e5417cad5e46f2381e1a1d8330196fbca52ebac7b8e66610e938c70"
+      }
+      continuation {
+        p "is entitled to recompute his retired pay or retainer pay upon release from that duty according to the following table."
+        table {
+          head {
+            th {
+              p "Column 1"
+              p "Take"
+            }
+            th {
+              p "Column 2"
+              p "Multiply by"
+            }
+          }
+          body {
+            td "Retired pay base or retainer pay base under section 1407 which he would be entitled to use if—"
+            td "The retired pay multiplier or retainer pay multiplier prescribed in section 1409 for the sum of—"
+          }
+          body {
+            td "(1) he were retiring upon release from that active duty; or"
+            td "(1) the years of service that may be credited to him in computing retired pay or retainer pay; and"
+          }
+          body {
+            td "(2) he were transferring to the Fleet Reserve or Fleet Marine Corps Reserve upon that release from active duty."
+            td "(2) his years of active service after becoming entitled to retired pay or retainer pay."
+          }
+        }
+      }
+      hash "6a309ae7ba8c9a6c7327470c58d3cfe50b2eb3fd2377f961820bb43fb1c1cf55"
+    }
+    provision "/us/usc/t10/s1402a/b" subsection {
+      num "b" "(b)"
+      heading "New Disability Incurred During Later Active Duty.—"
+      content "A member of an armed force who first became a member of a uniformed service after September 7, 1980, who has been retired other than for physical disability and who while on active duty incurs a physical disability of at least 30 percent for which he would otherwise be eligible for retired pay under chapter 61 of this title, is entitled, upon his release from active duty, to retired pay under subsection (d)."
+      hash "93d524e67cabb69dd082648f469d00f74059900b4befe111a10d056acc0bfbdc"
+    }
+    provision "/us/usc/t10/s1402a/c" subsection {
+      num "c" "(c)"
+      heading "Additional or Aggravated Disability Incurred During Later Active Duty.—"
+      chapeau "A member of an armed force who first became a member of a uniformed service after September 7, 1980, and who—"
+      provision "/us/usc/t10/s1402a/c/1" paragraph {
+        num "1" "(1)"
+        content "was retired for physical disability under section 1201 or 1204 of this title or any other law or whose name is on the temporary disability retired list;"
+        hash "0c1587fc791b848aae45cb990fab7d5c76306dafc6fbb08fbae1cf111b891564"
+      }
+      provision "/us/usc/t10/s1402a/c/2" paragraph {
+        num "2" "(2)"
+        content "incurs, while on active duty after retirement or after his name was placed on the temporary disability retired list, a physical disability that is in addition to or that aggravates the physical disability for which he was retired or for which his name was placed on that list; and"
+        hash "0b0e4ab0afe02b0e2df0870688f5e0f3cd1aeaf01b5a6da71817d196f056bf15"
+      }
+      provision "/us/usc/t10/s1402a/c/3" paragraph {
+        num "3" "(3)"
+        content "is qualified under section 1201, 1202, 1204, or 1205 of this title;"
+        hash "f5a42a51b1957184307a10db1f67865816e25d3814f599bc4b0d6b7bbcb7d24f"
+      }
+      continuation "is entitled, upon his release from active duty, to retired pay under subsection (d)."
+      hash "246ecbef3f417d728b596c13a6156877b39e4b9487638cae6f4c9c14c9f92aad"
+    }
+    provision "/us/usc/t10/s1402a/d" subsection {
+      num "d" "(d)"
+      heading "Computation for Later Disability.—"
+      content {
+        p "A member of an armed force covered by subsection (b) or (c) may elect to receive either (1) the retired pay to which he became entitled when he retired, increased by any applicable adjustments in that pay under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] " after he initially became entitled to that pay, or (2) retired pay computed according to the following table."
+        table {
+          head {
+            th {
+              p "Column 1"
+              p "Take"
+            }
+            th {
+              p "Column 2"
+              p "Multiply by"
+            }
+            th {
+              p "Column 3"
+              p "Add"
+            }
+          }
+          foot {
+            td span 3 1 sup "1" " Before applying percentage factor, credit each full month of service that is in addition to the number of full years of service creditable to the member as one-twelfth of a year and disregard any remaining fractional part of a month."
+          }
+          body {
+            td "The retired pay base computed under section 1407(b) of this title."
+            td {
+              p "As member elects—"
+              p "(1) 2½ percent of years of service credited under section 1208 of this title; " sup "1" " or"
+              p "(2) the highest percentage of disability, not to exceed 75 percent, attained while on active duty after retirement or after the date when his name was placed on temporary disability retired list, as the case may be."
+            }
+            td "Amount necessary to increase product of columns 1 and 2 to 50 percent of pay upon which computation is based, if member is on temporary disability retired list."
+          }
+        }
+      }
+      hash "aadbc61bf3df6209a4db9026220decaa55d1dd9233f234ce59de4d34f936e5b4"
+    }
+    provision "/us/usc/t10/s1402a/e" subsection {
+      num "e" "(e)"
+      heading "Alternative Recomputation to Subsection (a) Formula.—"
+      chapeau "Notwithstanding subsection (a), a member covered by that subsection may elect, upon his release from that active duty, to have his retired pay or retainer pay—"
+      provision "/us/usc/t10/s1402a/e/1" paragraph {
+        num "1" "(1)"
+        content "computed according to the formula set forth in subsection (a) but using the monthly retired pay base under which his retired pay or retainer pay was computed when he entered on that active duty; and"
+        hash "89d97b271a7894ff9d9f895bcb537142de54dc7a089c23bc1736a120ea3f912a"
+      }
+      provision "/us/usc/t10/s1402a/e/2" paragraph {
+        num "2" "(2)"
+        content "increased by any applicable adjustments in that pay under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] " after he initially became entitled to that pay."
+        hash "e3473b0b1edf4672a77360a10898046fa10278b10651fbcfc71409b9f0e90d8a"
+      }
+      hash "75d05c89539bc0fb3e9602020dfc7499967c43e56fe5909727d215daee4a5556"
+    }
+    provision "/us/usc/t10/s1402a/f" subsection {
+      num "f" "(f)"
+      heading "Additional 10 Percent for Certain Enlisted Members Credited With Extraordinary Heroism.—"
+      provision "/us/usc/t10/s1402a/f/1" paragraph {
+        num "1" "(1)"
+        content "In the case of a member who is entitled to recompute retired pay under this section upon release from active duty served after retiring under section 7314 or 9314 of this title, the member’s retired pay as recomputed under another provision of this section shall be increased by 10 percent of the amount so recomputed if the member has been credited by the Secretary concerned with extraordinary heroism in the line of duty during any period of active duty service in the armed forces."
+        hash "07c804db7abee9c5c8dcea1cfe2338e4ab1454433bed3000436e247003c321c5"
+      }
+      provision "/us/usc/t10/s1402a/f/2" paragraph {
+        num "2" "(2)"
+        content "The amount of the retired pay as recomputed under another provision of this section and as increased under paragraph (1) may not exceed the amount equal to 75 percent of the retired pay base upon which the recomputation of such retired pay is based."
+        hash "2aa2878ea836351c4c072378aaadf9d84de08c96aaaa17e62071227e46acd3cf"
+      }
+      provision "/us/usc/t10/s1402a/f/3" paragraph {
+        num "3" "(3)"
+        content "The determination of the Secretary concerned as to extraordinary heroism is conclusive for all purposes."
+        hash "c4ebab125c5fe2714b01efc350d50b9863b06cd6dfd379726e60b14aa9db8b9e"
+      }
+      hash "ff97291191d3b83ad0f5d9e41abff593dfd417a9b0fd7d71901ad482a2fd9451"
+    }
+    hash "381e6af9a9d71059448a43576f2a72b5d647ee282ffe1642e7a9443f045628a8"
+  }
+  credit "(Added " ["Pub. L. 96–342, title VIII, § 813(b)(3)(A)" -> "/us/pl/96/342/tVIII/s813/b/3/A"] ", Sept. 8, 1980, " ["94 Stat. 1102" -> "/us/stat/94/1102"] "; amended " ["Pub. L. 96–513, title V, § 511(51)(A)" -> "/us/pl/96/513/tV/s511/51/A"] ", (B), Dec. 12, 1980, " ["94 Stat. 2924" -> "/us/stat/94/2924"] "; " ["Pub. L. 98–94, title IX" -> "/us/pl/98/94/tIX"] ", §§ 922(a)(5), (6), 923(a)(1), (2)(D), (E), Sept. 24, 1983, " ["97 Stat. 641" -> "/us/stat/97/641"] ", 642; " ["Pub. L. 99–348, title II, § 201(b)(1)" -> "/us/pl/99/348/tII/s201/b/1"] ", (2), July 1, 1986, " ["100 Stat. 693" -> "/us/stat/100/693"] "; " ["Pub. L. 102–484, div. A, title VI, § 642(b)" -> "/us/pl/102/484/dA/tVI/s642/b"] ", Oct. 23, 1992, " ["106 Stat. 2425" -> "/us/stat/106/2425"] "; " ["Pub. L. 111–383, div. A, title VI, § 631(c)" -> "/us/pl/111/383/dA/tVI/s631/c"] ", Jan. 7, 2011, " ["124 Stat. 4239" -> "/us/stat/124/4239"] "; " ["Pub. L. 115–232, div. A, title VIII, § 809(a)" -> "/us/pl/115/232/dA/tVIII/s809/a"] ", Aug. 13, 2018, " ["132 Stat. 1840" -> "/us/stat/132/1840"] ".)"
+  note "/us/usc/t10/s1402a/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (f)(1). " ["Pub. L. 115–232" -> "/us/pl/115/232"] " substituted “section 7314 or 9314” for “section 3914 or 8914”."
+    p "2011—Subsec. (d). " ["Pub. L. 111–383" -> "/us/pl/111/383"] ", in column 2 of table, inserted “, not to exceed 75%,” after “percentage of disability” and struck out column 4 of table which related to subtraction of excess over 75 percent of retired or retainer pay base upon which computation is based."
+    p "1992—Subsec. (f). " ["Pub. L. 102–484" -> "/us/pl/102/484"] " added subsec. (f)."
+    p "1986—Subsec. (a). " ["Pub. L. 99–348, § 201(b)(1)" -> "/us/pl/99/348/s201/b/1"] ", amended subsec. (a) generally. Prior to the amendment, subsec. (a) read as follows: “A member of an armed force who first became a member of a uniformed service (as defined in " ["section 1407(a)(2) of this title" -> "/us/usc/t10/s1407/a/2"] ") after September 7, 1980, who has become entitled to retired pay or retainer pay, and who thereafter serves on active duty (other than for training), is entitled to recompute his retired pay or retainer pay upon his release from that duty according to the following table. The amount recomputed, if not a multiple of $1, shall be rounded to the next lower multiple of $1.”"
+    p "Subsec. (b). " ["Pub. L. 99–348, § 201(b)(2)(A)" -> "/us/pl/99/348/s201/b/2/A"] ", inserted heading."
+    p "Subsec. (c). " ["Pub. L. 99–348, § 201(b)(2)(B)" -> "/us/pl/99/348/s201/b/2/B"] ", inserted heading."
+    p "Subsec. (d). " ["Pub. L. 99–348, § 201(b)(2)(C)" -> "/us/pl/99/348/s201/b/2/C"] ", inserted heading, struck out provision that if the amount recomputed is not a multiple of $1, it be rounded to the next lower multiple of $1, and in column 1 of table struck out “monthly” before “retired pay” and in column 4 of table struck out “monthly” before “retired or”."
+    p "Subsec. (e). " ["Pub. L. 99–348, § 201(b)(2)(D)" -> "/us/pl/99/348/s201/b/2/D"] ", inserted heading."
+    p "1983—Subsec. (a). " ["Pub. L. 98–94, § 922(a)(5)" -> "/us/pl/98/94/s922/a/5"] ", substituted “according to the following table. The amount recomputed, if not a multiple of $1, shall be rounded to the next lower multiple of $1.” for “as follows:”."
+    p ["Pub. L. 98–94, § 923(a)(1)" -> "/us/pl/98/94/s923/a/1"] ", (2)(D), in footnote 1 of table, substituted “Before applying percentage factor, credit each full month of service that is in addition to the number of full years of service creditable to the member as one-twelfth of a year and disregard any remaining fractional part of a month” for “Before applying percentage factor, credit a part of a year that is six months or more as a whole year, and disregard a part of a year that is less than six months”."
+    p "Subsec. (d). " ["Pub. L. 98–94, § 922(a)(6)" -> "/us/pl/98/94/s922/a/6"] ", substituted “according to the following table. The amount computed, if not a multiple of $1, shall be rounded to the next lower multiple of $1.” for “as follows:”."
+    p ["Pub. L. 98–94, § 923(a)(1)" -> "/us/pl/98/94/s923/a/1"] ", (2)(E), in footnote 1 of table, substituted “Before applying percentage factor, credit each full month of service that is in addition to the number of full years of service creditable to the member as one-twelfth of a year and disregard any remaining fractional part of a month” for “Before applying percentage factor, credit a part of a year that is six months or more as a whole year, and disregard a part of a year that is less than six months”."
+    p "1980—" ["Pub. L. 96–513, § 511(51)(B)" -> "/us/pl/96/513/s511/51/B"] ", substituted “of members who first became members after September 7, 1980” for “in case of members who first became members after the enactment of the Department of Defense Authorization Act, 1981” in section catchline."
+    p "Subsecs. (a) to (c). " ["Pub. L. 96–513, § 511(51)(A)" -> "/us/pl/96/513/s511/51/A"] ", substituted “after September 7, 1980” for “on or after the date of the enactment of the Department of Defense Authorization Act, 1981” wherever appearing."
+    hash "e5d8f2b74e054df0f7842a8cb1a07ce29f3e54b562eb8768ac3954b5c0209874"
+  }
+  note "/us/usc/t10/s1402a/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  note "/us/usc/t10/s1402a/note/statutoryNotes/pl.111.383/effective-date-of-2011-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2011 Amendment"
+    p "Amendment by " ["Pub. L. 111–383" -> "/us/pl/111/383"] " applicable to persons who first become entitled to retired or retainer pay under subtitle A of this title after Jan. 7, 2011, and table in subsec. (d) of this section, in effect on the day before Jan. 7, 2011, applicable to the computation or recomputation of retired or retainer pay for persons who first became entitled to retired or retainer pay under subtitle A on or before Jan. 7, 2011, see " ["section 631(d) of Pub. L. 111–383" -> "/us/pl/111/383/s631/d"] ", set out as a note under " ["section 1401 of this title" -> "/us/usc/t10/s1401"] "."
+    hash "ba0014fbd597d396d6c61e41df122daecd7565643e1444b9427862185faa3f87"
+  }
+  note "/us/usc/t10/s1402a/note/statutoryNotes/pl.98.94/effective-date-of-1983-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1983 Amendment"
+    p "Amendment by " ["section 922 of Pub. L. 98–94" -> "/us/pl/98/94/s922"] " effective Oct. 1, 1983, see " ["section 922(e) of Pub. L. 98–94" -> "/us/pl/98/94/s922/e"] ", set out as a note under " ["section 1401 of this title" -> "/us/usc/t10/s1401"] "."
+    p "Amendment by " ["section 923 of Pub. L. 98–94" -> "/us/pl/98/94/s923"] " applicable with respect to (1) the computation of retired or retainer pay of any individual who becomes entitled to that pay after Sept. 30, 1983, and (2) the recomputation of retired pay under this section, of any individual who after Sept. 30, 1983, becomes entitled to recompute retired pay under this section, see " ["section 923(g) of Pub. L. 98–94" -> "/us/pl/98/94/s923/g"] ", set out as a note under " ["section 1174 of this title" -> "/us/usc/t10/s1174"] "."
+    hash "58b62a05ac20bc5fa3e69a76ac50e50f3cd803263556b9adfce80a79685b69cd"
+  }
+  note "/us/usc/t10/s1402a/note/statutoryNotes/pl.96.513/effective-date-of-1980-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1980 Amendment"
+    p "Amendment by " ["Pub. L. 96–513" -> "/us/pl/96/513"] " effective Dec. 12, 1980, see " ["section 701(b)(3) of Pub. L. 96–513" -> "/us/pl/96/513/s701/b/3"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t10/s101"] "."
+    hash "9c389dbefe9e83ffe4e8787b0228bf5be1806983c4b94070367df5f334ab5115"
+  }
+  note "/us/usc/t10/s1402a/note/statutoryNotes/pl.102.484/accrual-of-benefits-prospective-applicability" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Accrual of Benefits; Prospective Applicability"
+    p "No benefits to accrue for months beginning before Oct. 23, 1992, by reason of the amendment by " ["Pub. L. 102–484" -> "/us/pl/102/484"] ", see " ["section 642(c) of Pub. L. 102–484" -> "/us/pl/102/484/s642/c"] ", set out as a note under " ["section 1402 of this title" -> "/us/usc/t10/s1402"] "."
+    hash "58a66313c50bb87b4819a179d484e736530b3cbba89af9134f360b6abd4125fb"
+  }
+  layers {
+    operative "381e6af9a9d71059448a43576f2a72b5d647ee282ffe1642e7a9443f045628a8"
+    enacted "f58ca050fa520c3d32a76cbb2b429fcb208d98989f69dc85b03f03dbf51a9a45"
+    editorial "de1a67feefa0765facdf9770cc7db728513f7c93dbb86997fa627dfc09387686"
+  }
+}

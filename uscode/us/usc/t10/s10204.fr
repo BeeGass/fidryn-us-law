@@ -1,0 +1,90 @@
+edition 2
+module "/us/usc/t10/s10204" {
+  within "/us/usc/t10/stE/ptI/ch1007"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s10204" section {
+    num "10204" "§ 10204."
+    heading "Personnel records"
+    provision "/us/usc/t10/s10204/a" subsection {
+      num "a" "(a)"
+      chapeau "The Secretary concerned shall maintain adequate and current personnel records of each member of the reserve components under the Secretary’s jurisdiction showing the following with respect to the member:"
+      provision "/us/usc/t10/s10204/a/1" paragraph {
+        num "1" "(1)"
+        content "Physical condition."
+        hash "ff8d91a1489f57faf69032c457ef6a2066844a562c4c713ecfa81a389d025af4"
+      }
+      provision "/us/usc/t10/s10204/a/2" paragraph {
+        num "2" "(2)"
+        content "Dependency status."
+        hash "601b829c10404b650e994d2aae275fb20c7ec8f9d1bafd428a6aa60fc0de6e7e"
+      }
+      provision "/us/usc/t10/s10204/a/3" paragraph {
+        num "3" "(3)"
+        content "Military qualifications."
+        hash "561d2f603a0d07226d1d8fc851a0a114c3004631b739d8d1ec34112c892d36cf"
+      }
+      provision "/us/usc/t10/s10204/a/4" paragraph {
+        num "4" "(4)"
+        content "Civilian occupational skills."
+        hash "897c8c8daca112d335c3fba596335d01020841d0bf224a7a549e4c35bd6b9a2a"
+      }
+      provision "/us/usc/t10/s10204/a/5" paragraph {
+        num "5" "(5)"
+        content "Availability for service."
+        hash "ebcd0b4bdff8418e98be548398426bf181c38edb84aa78b4bd1e29c0973d8e48"
+      }
+      provision "/us/usc/t10/s10204/a/6" paragraph {
+        num "6" "(6)"
+        content "Such other information as the Secretary concerned may prescribe."
+        hash "3bc43f2f2479437c00e24bc5db7e4b6555432ff0dae83eb77b69e2018687b652"
+      }
+      hash "86c3bd191d70f5bef0816305fba90de0be606affb5e9a2724e2ae1b1baecb014"
+    }
+    provision "/us/usc/t10/s10204/b" subsection {
+      num "b" "(b)"
+      content "Under regulations to be prescribed by the Secretary of Defense, the Secretary of each military department shall maintain a record of the number of members of each class of each reserve component who, during each fiscal year, have participated satisfactorily in active duty for training and inactive duty training with pay."
+      hash "333cd2d8be7ab5d24e849130b6c15cd8715446955be6d6d1554b24855dce91ef"
+    }
+    hash "64cb48f820a0eb2e672c574757227507cf4816dcab0d7247ef2f3fdcbab56538"
+  }
+  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)" -> "/us/pl/103/337/dA/tXVI/s1661/a/1"] ", Oct. 5, 1994, " ["108 Stat. 2977" -> "/us/stat/108/2977"] ".)"
+  note "/us/usc/t10/s10204/note/editorialNotes/pl.103.337/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 275 of this title" -> "/us/usc/t10/s275"] ", prior to repeal by " ["Pub. L. 103–337, § 1661(a)(2)(A)" -> "/us/pl/103/337/s1661/a/2/A"] "."
+    hash "68cbe6e0ad9f893cf325cfe70edd2deb79a6545d9d8753b3cd193da334b9380f"
+  }
+  note "/us/usc/t10/s10204/note/statutoryNotes/pl.103.337/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Dec. 1, 1994, except as otherwise provided, see " ["section 1691 of Pub. L. 103–337" -> "/us/pl/103/337/s1691"] ", set out as a note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "759be3f6557d4312ec8a7631c7928e106dbc2c966ad612a7ce42addf1068dfb4"
+  }
+  note "/us/usc/t10/s10204/note/statutoryNotes/pl.116.92/records-of-service-for-reserves" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Records of Service for Reserves"
+    p ["Pub. L. 116–92, div. A, title V, § 570" -> "/us/pl/116/92/dA/tV/s570"] ", Dec. 20, 2019, " ["133 Stat. 1397" -> "/us/stat/133/1397"] ", provided that:"
+    quoted "/us/pl/116/92/dA/tV/s570" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Establishment.—"
+        content "Not later than September 30, 2020, the Secretary of Defense shall establish and implement a standard record of service for members of the reserve components of the Armed Forces, similar to DD Form 214, that summarizes the record of service of each such member, including dates of active duty service."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Coordination.—"
+        content "In carrying out this section, the Secretary of Defense shall coordinate with the Secretary of Veterans Affairs to ensure that the record established under this section is acceptable as proof of service for former members of the reserve components of the Armed Forces who are eligible for benefits under laws administered by the Secretary of Veterans Affairs to receive such benefits.”"
+      }
+    }
+    hash "7c2d11f52e2a429bf4cd160d1179d8178711f81dd6ba7ca87a1bc78125dce2c1"
+  }
+  layers {
+    operative "64cb48f820a0eb2e672c574757227507cf4816dcab0d7247ef2f3fdcbab56538"
+    enacted "592b5f9159f22e1abf806b39e05e33463210531250f5879d00803f3bdae1b9e1"
+    editorial "7e46feb9e1220870ed7aab356a330ebf039fda903cd990611b983144a63b2322"
+  }
+}

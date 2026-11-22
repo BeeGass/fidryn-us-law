@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s5713" {
+  within "/us/usc/t42/ch72/schIII/ptA"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5713" section {
+    num "5713" "§ 5713."
+    heading "Transferred"
+    status transferred
+    hash "d22d4c64197f9c75e7e7d9ab11a3718d2201dd5c6a56b3a5f46eab4f79e65a09"
+  }
+  note "/us/usc/t42/s5713/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5713 was editorially reclassified as " ["section 11213 of Title 34" -> "/us/usc/t34/s11213"] ", Crime Control and Law Enforcement."
+    hash "91687b2ae47dfbfededf2e4f5fd3a8563fe50775ed93336e1466abce089e5f91"
+  }
+  layers {
+    operative "d22d4c64197f9c75e7e7d9ab11a3718d2201dd5c6a56b3a5f46eab4f79e65a09"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f93eb5c7316927a8b4719064dc55847d59bbff405931a380b1d2c0d254c5df83"
+  }
+}

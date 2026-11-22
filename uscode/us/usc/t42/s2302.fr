@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t42/s2302" {
+  within "/us/usc/t42/ch24/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s2302" section {
+    num "2302" "§ 2302."
+    heading "Congressional findings"
+    chapeau "The Congress of the United States makes the following findings concerning the communities owned by the Atomic Energy Commission:"
+    provision "/us/usc/t42/s2302/a" subsection {
+      num "a" "(a)"
+      content "The continued morale of project-connected persons is essential to the common defense and security of the United States."
+      hash "1d46b2bf4f16f79ff7a50cb950b1ff90c50a3092dfd59400efd6fce34ed92b15"
+    }
+    provision "/us/usc/t42/s2302/b" subsection {
+      num "b" "(b)"
+      content "In issuing rules and regulations required or permitted under this chapter for the disposal of the communities and in disposing of the communities in accordance with the provisions of this chapter and in accordance with the rules and regulations required or permitted by this chapter, the Commission is acting under authority delegated to it by the Congress."
+      hash "b6e417ffb8bbe71fc3be649744c76111c7445770fc7dc4d668e5ba2d704a05e5"
+    }
+    provision "/us/usc/t42/s2302/c" subsection {
+      num "c" "(c)"
+      content "Funds of the United States may be provided for the disposal of the communities and for assistance in the operation of the communities thereafter under conditions which will provide for the common defense and promote the general welfare."
+      hash "f0bafe54a4598b3e357fa5281f5f6f444759fd1da7113fc560c6f1ce8b559c7a"
+    }
+    hash "8f09dcb0b8e06fd39eb4dd3b67bf2885b7d7cf6c9af0fa4553a0145ff4b18da3"
+  }
+  credit "(" ["Aug. 4, 1955, ch. 543" -> "/us/act/1955-08-04/ch543"] ", ch. 1, § 12, " ["69 Stat. 472" -> "/us/stat/69/472"] ".)"
+  note "/us/usc/t42/s2302/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections."
+    hash "3967cc43b7cc3d0f19bfdbb1072b5da0fb7f59bc321843531e63e563aa5bf8f3"
+  }
+  layers {
+    operative "8f09dcb0b8e06fd39eb4dd3b67bf2885b7d7cf6c9af0fa4553a0145ff4b18da3"
+    enacted "4c2abb3775ad5063e1d0cee73a9db0d28e61ed3973dff469cd07e68bc7f83f87"
+    editorial "fcb00a9e01406857e28ba32c30f1a89056900840981a9802a428cb4e215caf02"
+  }
+}

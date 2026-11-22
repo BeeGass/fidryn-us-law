@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t10/s2259" {
+  within "/us/usc/t10/stA/ptIV/ch134/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2259" section {
+    num "2259" "§ 2259."
+    heading "Transit pass program: personnel in poor air quality areas"
+    provision "/us/usc/t10/s2259/a" subsection {
+      num "a" "(a)"
+      heading "Establishment of Program.—"
+      content "To encourage Department of Defense personnel assigned to duty, or employed, in poor air quality areas to use means other than single-occupancy motor vehicles to commute to or from the location of their duty assignments, the Secretary of Defense shall exercise the authority provided in " ["section 7905 of title 5" -> "/us/usc/t5/s7905"] " to establish a program to provide a transit pass benefit under subsection (b)(2)(A) of that section for members of the Army, Navy, Air Force, Marine Corps, and Space Force who are assigned to duty, and to Department of Defense civilian officers and employees who are employed, in a poor air quality area."
+      hash "0ef71eeba810068c88c97afd2b3c8450dc5659c78efca1dc9d89f805005b25b5"
+    }
+    provision "/us/usc/t10/s2259/b" subsection {
+      num "b" "(b)"
+      heading "Poor Air Quality Areas.—"
+      chapeau "In this section, the term “poor air quality area” means an area—"
+      provision "/us/usc/t10/s2259/b/1" paragraph {
+        num "1" "(1)"
+        content "that is subject to the national ambient air quality standards promulgated by the Administrator of the Environmental Protection Agency under section 109 of the Clean Air Act (" ["42 U.S.C. 7409" -> "/us/usc/t42/s7409"] "); and"
+        hash "ddbbe2aed891dba4350f418c86ebe27533476ce7b2c7b02e23ad5a08e866d5d1"
+      }
+      provision "/us/usc/t10/s2259/b/2" paragraph {
+        num "2" "(2)"
+        content "that, as determined by the Administrator of the Environmental Protection Agency, is a nonattainment area with respect to any of those standards."
+        hash "8ad837e2ac2945b668c589de89a90c0439ba0a338efeb2061bce8ba971522dd6"
+      }
+      hash "2c2b037c45b4ee9a6f0528061361f658832783defcb689e4723976702d06394c"
+    }
+    hash "a45e1b80666863a977099f6982f347440b32ea68ba3493e412f2b0985cb8a907"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title X, § 1082(a)(1)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–285; amended " ["Pub. L. 116–283, div. A, title IX, § 924(b)(1)(O)" -> "/us/pl/116/283/dA/tIX/s924/b/1/O"] ", Jan. 1, 2021, " ["134 Stat. 3820" -> "/us/stat/134/3820"] ".)"
+  note "/us/usc/t10/s2259/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (a). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " substituted “Marine Corps, and Space Force” for “and Marine Corps”."
+    hash "035221b39272e92e0f12fdb607d9cac7d24ce98ac2edc2a01936c58f54b162ed"
+  }
+  note "/us/usc/t10/s2259/note/statutoryNotes/pl.106.398/time-for-implementation" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Time for Implementation"
+    p ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title X, § 1082(b)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–285, provided that:"
+    quoted "/us/pl/106/398/s1/dA" {
+      p "“The Secretary of Defense shall prescribe the effective date for the transit pass program required under " ["section 2259 of title 10" -> "/us/usc/t10/s2259"] ", United States Code, as added by subsection (a). The effective date so prescribed may not be later than the first day of the first month that begins on or after the date that is 180 days after the date of the enactment of this Act [Oct. 30, 2000].”"
+    }
+    hash "dd9001594a577e28dcee8895d211aa561cba19a5c7aaccbe3536bdd0d2617040"
+  }
+  definition "/us/usc/t10/s2259/b" {
+    term "poor air quality area"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2259"
+    basis enacted
+  }
+  layers {
+    operative "a45e1b80666863a977099f6982f347440b32ea68ba3493e412f2b0985cb8a907"
+    enacted "a859ac4577d6642800e099051021ceb53e124f658c2f96d1581ddcbb16a9cc2f"
+    editorial "d5337aab9608fa33f63f3c8fc5453a49188d4c1a88781f376551016003e82453"
+  }
+}

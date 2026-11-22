@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t29/s1164" {
+  within "/us/usc/t29/ch18/schI/stB/pt6"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s1164" section {
+    num "1164" "§ 1164."
+    heading "Applicable premium"
+    chapeau "For purposes of this part—"
+    provision "/us/usc/t29/s1164/1" paragraph {
+      num "1" "(1)"
+      heading "In general"
+      content "The term “applicable premium” means, with respect to any period of continuation coverage of qualified beneficiaries, the cost to the plan for such period of the coverage for similarly situated beneficiaries with respect to whom a qualifying event has not occurred (without regard to whether such cost is paid by the employer or employee)."
+      hash "8978649256e093da0c011be188881eff5e8baa3a920375d6bbfabe3cee7d03e4"
+    }
+    provision "/us/usc/t29/s1164/2" paragraph {
+      num "2" "(2)"
+      heading "Special rule for self-insured plans"
+      chapeau "To the extent that a plan is a self-insured plan—"
+      provision "/us/usc/t29/s1164/2/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        chapeau "Except as provided in subparagraph (B), the applicable premium for any period of continuation coverage of qualified beneficiaries shall be equal to a reasonable estimate of the cost of providing coverage for such period for similarly situated beneficiaries which—"
+        provision "/us/usc/t29/s1164/2/A/i" clause {
+          num "i" "(i)"
+          content "is determined on an actuarial basis, and"
+          hash "948035bfc29f4f97d4eaceb368c185f57426f47cfa6c2e3ef7a880923a7b6f97"
+        }
+        provision "/us/usc/t29/s1164/2/A/ii" clause {
+          num "ii" "(ii)"
+          content "takes into account such factors as the Secretary may prescribe in regulations."
+          hash "2f2485708642449858dec067a1b38fc45ed53d8e420dcbf8a52746d89dff0100"
+        }
+        hash "60b7912e9fc6ce451c786c69ce92d237a04e48229c678b1273b3a4065d9844f3"
+      }
+      provision "/us/usc/t29/s1164/2/B" subparagraph {
+        num "B" "(B)"
+        heading "Determination on basis of past cost"
+        chapeau "If an administrator elects to have this subparagraph apply, the applicable premium for any period of continuation coverage of qualified beneficiaries shall be equal to—"
+        provision "/us/usc/t29/s1164/2/B/i" clause {
+          num "i" "(i)"
+          content "the cost to the plan for similarly situated beneficiaries for the same period occurring during the preceding determination period under paragraph (3), adjusted by"
+          hash "b390b2051dea517d16365a2607ad5460a78aa44f999e0b28f31c6c8cc7973d3b"
+        }
+        provision "/us/usc/t29/s1164/2/B/ii" clause {
+          num "ii" "(ii)"
+          content "the percentage increase or decrease in the implicit price deflator of the gross national product (calculated by the Department of Commerce and published in the Survey of Current Business) for the 12-month period ending on the last day of the sixth month of such preceding determination period."
+          hash "e5ebeaa372f80277273df344e1707990f79abf616f92869f434173407a4d74cc"
+        }
+        hash "b1b5b6022faf528d58e20f2a93bbac7574f861d9edd56582e365f912f16483e4"
+      }
+      provision "/us/usc/t29/s1164/2/C" subparagraph {
+        num "C" "(C)"
+        heading "Subparagraph (B) not to apply where significant change"
+        content "An administrator may not elect to have subparagraph (B) apply in any case in which there is any significant difference, between the determination period and the preceding determination period, in coverage under, or in employees covered by, the plan. The determination under the preceding sentence for any determination period shall be made at the same time as the determination under paragraph (3)."
+        hash "7e535b9ca134ad62954d22de2b516be87cd1fa30a8dff74dae33d87c2bc1858d"
+      }
+      hash "13cdb8f4072f2161bd2a2f1c986e9bbb4265803b6b414c2b21d7a2064dac4527"
+    }
+    provision "/us/usc/t29/s1164/3" paragraph {
+      num "3" "(3)"
+      heading "Determination period"
+      content "The determination of any applicable premium shall be made for a period of 12 months and shall be made before the beginning of such period."
+      hash "1fa9a14a3454a4decb5f130880fd6ca36b32176ceb370326825d1af0ecb5f76b"
+    }
+    hash "2ba2b415240ccb70e66266a852802b8bed89f5513aa711cfcff8d9078c7ce2e8"
+  }
+  credit "(" ["Pub. L. 93–406, title I, § 604" -> "/us/pl/93/406/tI/s604"] ", as added " ["Pub. L. 99–272, title X, § 10002(a)" -> "/us/pl/99/272/tX/s10002/a"] ", Apr. 7, 1986, " ["100 Stat. 229" -> "/us/stat/100/229"] ".)"
+  definition "/us/usc/t29/s1164/1" {
+    term "applicable premium"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t29/ch18/schI/stB/pt6"
+    basis restated
+  }
+  layers {
+    operative "2ba2b415240ccb70e66266a852802b8bed89f5513aa711cfcff8d9078c7ce2e8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ab24f8033557973fd9894bee4c208728ed2462cc417d28a22676a8c097dbec17"
+  }
+}

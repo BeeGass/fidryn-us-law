@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t10/s2264" {
+  within "/us/usc/t10/stA/ptIV/ch134/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2264" section {
+    num "2264" "§ 2264."
+    heading "Reimbursement for assistance provided to nongovernmental entertainment-oriented media producers"
+    provision "/us/usc/t10/s2264/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "There shall be credited to the applicable appropriations account or fund from which the expenses described in subsection (b) were charged any amounts received by the Department of Defense as reimbursement for such expenses."
+      hash "eab1db189947494cdfed3954063dbaed1732b309dd03ca770803375eac63e686"
+    }
+    provision "/us/usc/t10/s2264/b" subsection {
+      num "b" "(b)"
+      heading "Description of Expenses.—"
+      chapeau "The expenses referred to in subsection (a) are any expenses—"
+      provision "/us/usc/t10/s2264/b/1" paragraph {
+        num "1" "(1)"
+        content "incurred by the Department of Defense as a result of providing assistance to a nongovernmental entertainment-oriented media producer;"
+        hash "280f9ce234ba2ec19d7e04e85e5e817a2dbce2ff316b66e42d2a0c1d77a59733"
+      }
+      provision "/us/usc/t10/s2264/b/2" paragraph {
+        num "2" "(2)"
+        content "for which the Department of Defense requires reimbursement under " ["section 9701 of title 31" -> "/us/usc/t31/s9701"] " or any other provision of law; and"
+        hash "356c9ffe80d2dcf0cf633ea3963fc01d98963edf8090c5c1da54f49cee1ea01d"
+      }
+      provision "/us/usc/t10/s2264/b/3" paragraph {
+        num "3" "(3)"
+        content "for which the Department of Defense received reimbursement after December 19, 2014."
+        hash "76ae162ce6a8193bd31d1f5fc296299425f078ce7ad278989938986da672b224"
+      }
+      hash "df5cd2c8a3a157a6964a8cacf443d3baabc3bc2b8b6be453167d755657cd869f"
+    }
+    hash "0ca30776e7b72bbdb9346c6d5d879f265b2fc423650a10aeaa2cfe9c1d8da6f3"
+  }
+  credit "(Added " ["Pub. L. 113–291, div. A, title VIII, § 859(a)" -> "/us/pl/113/291/dA/tVIII/s859/a"] ", Dec. 19, 2014, " ["128 Stat. 3461" -> "/us/stat/128/3461"] "; amended " ["Pub. L. 115–91, div. A, title X, § 1081(a)(29)" -> "/us/pl/115/91/dA/tX/s1081/a/29"] ", Dec. 12, 2017, " ["131 Stat. 1595" -> "/us/stat/131/1595"] ".)"
+  note "/us/usc/t10/s2264/note/editorialNotes/pl.115.91/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Subsec. (b)(3). " ["Pub. L. 115–91" -> "/us/pl/115/91"] " substituted “December 19, 2014” for “the date of the enactment of the Carl Levin and Howard P. ‘Buck’ McKeon National Defense Authorization Act for Fiscal Year 2015”."
+    hash "6f0ea795bff51ab567728a4378b15275a859896769af3d281b9aaedb54800f76"
+  }
+  layers {
+    operative "0ca30776e7b72bbdb9346c6d5d879f265b2fc423650a10aeaa2cfe9c1d8da6f3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "eaf1d310f530e3701a3c35c9abbc0923bd827e25b65cb8ea6701ec28e592c319"
+  }
+}

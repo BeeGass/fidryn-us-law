@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t39/s1204" {
+  within "/us/usc/t39/ptII/ch12"
+  source "usc39.xml"
+  positive_law true
+  provision "/us/usc/t39/s1204" section {
+    num "1204" "§ 1204."
+    heading "Elections"
+    provision "/us/usc/t39/s1204/a" subsection {
+      num "a" "(a)"
+      content "All elections authorized under this chapter shall be conducted under the supervision of the National Labor Relations Board, or persons designated by it, and shall be by secret ballot. Each employee eligible to vote shall be provided the opportunity to choose the labor organization he wishes to represent him, from among those on the ballot, or “no union”."
+      hash "fb3f238a557317077565baaf23ff5336808bef10a4cc955a3e305fb1c6b57dda"
+    }
+    provision "/us/usc/t39/s1204/b" subsection {
+      num "b" "(b)"
+      content "In any election where none of the choices on the ballot receives a majority, a runoff shall be conducted, the ballot providing for a selection between the 2 choices receiving the largest and second largest number of valid votes cast in the election. In the event of a tie vote, additional runoff elections shall be conducted until one of the choices has received a majority of the votes."
+      hash "0376c7b5203bd251ba66e42f7525ae24bf5c7781b23011c458312e015c405302"
+    }
+    provision "/us/usc/t39/s1204/c" subsection {
+      num "c" "(c)"
+      content "No election shall be held in any bargaining unit within which, in the preceding 12-month period, a valid election has been held."
+      hash "b3fe63b9d23b18c2a1498acfc6f5f1d67ba521df09098a790ea1395ff421a171"
+    }
+    hash "7d7823d016691184a3d05533c876e62cfb36ac3c4dcbc7416a2f3e3f84a1a265"
+  }
+  credit "(" ["Pub. L. 91–375" -> "/us/pl/91/375"] ", Aug. 12, 1970, " ["84 Stat. 735" -> "/us/stat/84/735"] ".)"
+  note "/us/usc/t39/s1204/note/statutoryNotes/pl.91.375/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See " ["section 15(a) of Pub. L. 91–375" -> "/us/pl/91/375/s15/a"] ", set out as a note preceding " ["section 101 of this title" -> "/us/usc/t39/s101"] "."
+    hash "d52a0d4226146a1da5ae162cc047aae5dbf039173d175b56a22e74e3bfa49ccd"
+  }
+  layers {
+    operative "7d7823d016691184a3d05533c876e62cfb36ac3c4dcbc7416a2f3e3f84a1a265"
+    enacted "abaef55b7fd806948d4f585dc245f9d49459f93b3063d228fe55b1d6c7a1b3ee"
+    editorial "8eb519e698d136e6a624653cc94d97236d8785b780a030c16eb398295fed6c61"
+  }
+}

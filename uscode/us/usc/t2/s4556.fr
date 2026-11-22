@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t2/s4556" {
+  within "/us/usc/t2/ch45/schII/ptB"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s4556" section {
+    num "4556" "§ 4556."
+    heading "State income tax withholding; definitions"
+    chapeau "For purposes of " ["section 4555 of this title" -> "/us/usc/t2/s4555"] " and this section—"
+    provision "/us/usc/t2/s4556/1" paragraph {
+      num "1" "(1)"
+      content "the term “State” means any of the several States, the District of Columbia, the Commonwealth of Puerto Rico, or any other territory or possession of the United States;"
+      hash "d13417f89f46075809db36a272d73004e2974b463b046df8d7477aa29d47e342"
+    }
+    provision "/us/usc/t2/s4556/2" paragraph {
+      num "2" "(2)"
+      content "the term “Member” means a Member of the House of Representatives, the Delegates from the District of Columbia, Guam, and the Virgin Islands, and the Resident Commissioner from Puerto Rico; and"
+      hash "789eb0f2523e527a2d5b6b1536bc847e541f34f98f6d7bfbc2535193bdcebac4"
+    }
+    provision "/us/usc/t2/s4556/3" paragraph {
+      num "3" "(3)"
+      content "the term “legislative days” does not include any calendar day on which the House of Representatives is not in session."
+      hash "8c6de16f48be55765e2948041509d04296a8a7cd6e567c79576bb67d8de9a270"
+    }
+    hash "8020dd330c8901ad1ece42514f421525d0722e38294585c08d6fe9bed77581c5"
+  }
+  credit "(" ["Pub. L. 94–440, title II, § 101" -> "/us/pl/94/440/tII/s101"] ", Oct. 1, 1976, " ["90 Stat. 1448" -> "/us/stat/90/1448"] ".)"
+  note "/us/usc/t2/s4556/note/editorialNotes/pl.94.440/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 60e–1b of this title" -> "/us/usc/t2/s60e–1b"] " prior to editorial reclassification and renumbering as this section."
+    p "Section is based on section 2 of House Resolution No. 732, Ninety-fourth Congress, Nov. 4, 1975, which was enacted into permanent law by " ["Pub. L. 94–440" -> "/us/pl/94/440"] "."
+    hash "53bdb52e05474ee3fafbca7450e750cca7bd8007a247d7ff36a4dc519107df4a"
+  }
+  definition "/us/usc/t2/s4556/1" {
+    term "State"
+    kind means
+    words "For purposes of section 4555 of this title and this section"
+    basis unresolved
+  }
+  definition "/us/usc/t2/s4556/2" {
+    term "Member"
+    kind means
+    words "For purposes of section 4555 of this title and this section"
+    basis unresolved
+  }
+  definition "/us/usc/t2/s4556/3" {
+    term "legislative days"
+    kind does_not_include
+    words "For purposes of section 4555 of this title and this section"
+    basis unresolved
+  }
+  layers {
+    operative "8020dd330c8901ad1ece42514f421525d0722e38294585c08d6fe9bed77581c5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1a200a40050b5f6edac037988008d875f281b466c632cdf956dc02fa879ff4e5"
+  }
+}

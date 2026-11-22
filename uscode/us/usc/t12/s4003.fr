@@ -1,0 +1,329 @@
+edition 2
+module "/us/usc/t12/s4003" {
+  within "/us/usc/t12/ch41"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4003" section {
+    num "4003" "§ 4003."
+    heading "Safeguard exceptions"
+    provision "/us/usc/t12/s4003/a" subsection {
+      num "a" "(a)"
+      heading "New accounts"
+      chapeau "Notwithstanding " ["section 4002 of this title" -> "/us/usc/t12/s4002"] ", in the case of any account established at a depository institution by a new depositor, the following provisions shall apply with respect to any deposit in such account during the 30-day period (or such shorter period as the Board, jointly with the Director of the Bureau of Consumer Financial Protection, may establish) beginning on the date such account is established—"
+      provision "/us/usc/t12/s4003/a/1" paragraph {
+        num "1" "(1)"
+        heading "Next business day availability of cash and certain items"
+        chapeau "Except as provided in paragraph (3), in the case of—"
+        provision "/us/usc/t12/s4003/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "any cash deposited in such account;"
+          hash "13e52f4978d71a921378dc16ae565b603c42afff08bd5fd8fde023330eaac146"
+        }
+        provision "/us/usc/t12/s4003/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "any funds received by such depository institution by wire transfer for deposit in such account;"
+          hash "aae93704cc9bf15c83221bbf9fdbca9e5c18a4fc64827d0e5dfaf4f27cb1b569"
+        }
+        provision "/us/usc/t12/s4003/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "any funds deposited in such account by cashier’s check, certified check, teller’s check, depository check, or traveler’s check; and"
+          hash "49ef6f7850e2189830c76c44ff492bece6a1327ce4122c56b91619507cb60f1c"
+        }
+        provision "/us/usc/t12/s4003/a/1/D" subparagraph {
+          num "D" "(D)"
+          content "any funds deposited by a government check which is described in subparagraph (A), (B), or (C) of " ["section 4002(a)(2) of this title" -> "/us/usc/t12/s4002/a/2"] ","
+          hash "2f2df2d0e038d7eb1e7e6858ba0ad52c3c311f6e78f842c9eee59f4f8da61e24"
+        }
+        continuation "such cash or funds shall be available for withdrawal on the business day after the business day on which such cash or funds are deposited or, in the case of a wire transfer, on the business day after the business day on which such funds are received for deposit."
+        hash "1af2497d728975503cf55fb967683e4c5d49797126d41f63475a1103066d112d"
+      }
+      provision "/us/usc/t12/s4003/a/2" paragraph {
+        num "2" "(2)"
+        heading "Availability of other items"
+        content "In the case of any funds deposited in such account by a check (other than a check described in subparagraph (C) or (D) of paragraph (1)), the availability for withdrawal of such funds shall not be subject to the provisions of section 4002(b), 4002(c), or paragraphs" mark "1" 1 " (1) of " ["section 4002(e) of this title" -> "/us/usc/t12/s4002/e"] "."
+        hash "0f750ec086adc0e3826456d6799590d34218b6960403240b38355eee41fa50d9"
+      }
+      provision "/us/usc/t12/s4003/a/3" paragraph {
+        num "3" "(3)"
+        heading "Limitation relating to certain checks in excess of $5,000"
+        chapeau "In the case of funds deposited in such account during such period by checks described in subparagraph (C) or (D) of paragraph (1) the aggregate amount of which exceeds $5,000—"
+        provision "/us/usc/t12/s4003/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "paragraph (1) shall apply only with respect to the first $5,000 of such aggregate amount; and"
+          hash "77be67804552d414f8b4be093877e36dcc5c2b9b24956693fdf00c72339f7fe3"
+        }
+        provision "/us/usc/t12/s4003/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "not more than 8 business days shall intervene between the business day on which any such funds are deposited and the business day on which such excess amount shall be available for withdrawal."
+          hash "41cef23798dcafd90105ba1d507e28765f52c82cadb13c6131eae5f5ab93cde5"
+        }
+        hash "57ad10036fb817a0caa8d9f14d78c1d119f290459e88ab47b2da2b7e97b7e9d6"
+      }
+      hash "89337f3dfb70c3332fe5032af05d8dbee6b5da3fe1bc02074d91a29cb0a53a68"
+    }
+    provision "/us/usc/t12/s4003/b" subsection {
+      num "b" "(b)"
+      heading "Large or redeposited checks; repeated overdrafts"
+      chapeau "The Board, jointly with the Director of the Bureau of Consumer Financial Protection, may, by regulation, establish reasonable exceptions to any time limitation established under subsection (a)(2), (b), (c), or (e) of " ["section 4002 of this title" -> "/us/usc/t12/s4002"] " for—"
+      provision "/us/usc/t12/s4003/b/1" paragraph {
+        num "1" "(1)"
+        content "the amount of deposits by one or more checks that exceeds the amount of $5,000 in any one day;"
+        hash "a593268ff4038731681d5894e6c5d7df54cf3fd7f233dbae888b74c91da8fed3"
+      }
+      provision "/us/usc/t12/s4003/b/2" paragraph {
+        num "2" "(2)"
+        content "checks that have been returned unpaid and redeposited; and"
+        hash "e0cc52e4a860d0208bdcdfe22dff0a8eb83d8c20c504c0a05a5910f7b15da96f"
+      }
+      provision "/us/usc/t12/s4003/b/3" paragraph {
+        num "3" "(3)"
+        content "deposit accounts which have been overdrawn repeatedly."
+        hash "91dcd0a2235d59947f0c88f58ff8720eb3484901e6e3f0c39c8ed2a2fcc48ed4"
+      }
+      hash "7482831b40004ed09c74fc1f5caa32fb9d5d5c6b958fff856cb6cd665b91a6b5"
+    }
+    provision "/us/usc/t12/s4003/c" subsection {
+      num "c" "(c)"
+      heading "Reasonable cause exception"
+      provision "/us/usc/t12/s4003/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "In accordance with regulations which the Board, jointly with the Director of the Bureau of Consumer Financial Protection, shall prescribe, subsections (a)(2), (b), (c), and (e) of " ["section 4002 of this title" -> "/us/usc/t12/s4002"] " shall not apply with respect to any check deposited in an account at a depository institution if the receiving depository institution has reasonable cause to believe that the check is uncollectible from the originating depository institution. For purposes of the preceding sentence, reasonable cause to believe requires the existence of facts which would cause a well-grounded belief in the mind of a reasonable person. Such reasons shall be included in the notice required under subsection (f)."
+        hash "3fb2fdfd44ad1c39b2fa2c0e65548b44911b44f76b2618997f6487293b7fecb1"
+      }
+      provision "/us/usc/t12/s4003/c/2" paragraph {
+        num "2" "(2)"
+        heading "Basis for determination"
+        content "No determination under this subsection may be based on any class of checks or persons."
+        hash "f51ae29a66154495d65347477e55288c83e0fdb65fea0637b63b19527fca9260"
+      }
+      provision "/us/usc/t12/s4003/c/3" paragraph {
+        num "3" "(3)"
+        heading "Overdraft fees"
+        chapeau "If the receiving depository institution determines that a check deposited in an account is a check described in paragraph (1), the receiving depository institution shall not assess any fee for any subsequent overdraft with respect to such account, if—"
+        provision "/us/usc/t12/s4003/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "the depositor was not provided with the written notice required under subsection (f) (with respect to such determination) at the time the deposit was made;"
+          hash "16fe73a1e79ad1df0842f34cf1c2b31fb72a6f422a9c3e988c9e7ea0e955fbd1"
+        }
+        provision "/us/usc/t12/s4003/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "the overdraft would not have occurred but for the fact that the funds so deposited are not available; and"
+          hash "a3b22925a2743868a4e709288ae434f187466100b6a8d0cab314db8115d11ef4"
+        }
+        provision "/us/usc/t12/s4003/c/3/C" subparagraph {
+          num "C" "(C)"
+          content "the amount of the check is collected from the originating depository institution."
+          hash "0610c4bdd58a0847a997a3831403e69a184edf4ffb1ab4de81cc68e0a98f6041"
+        }
+        hash "cc7a09b89cc826789836bc6f0a1691933cb815e254702d863362e0a9476a6adf"
+      }
+      provision "/us/usc/t12/s4003/c/4" paragraph {
+        num "4" "(4)"
+        heading "Compliance"
+        content "Each agency referred to in " ["section 4009(a) of this title" -> "/us/usc/t12/s4009/a"] " shall monitor compliance with the requirements of this subsection in each regular examination of a depository institution and shall describe in each report to the Congress the extent to which this subsection is being complied with. For the purpose of this paragraph, each depository institution shall retain a record of each notice provided under subsection (f) as a result of the application of this subsection."
+        hash "fd599784e77b5e62d79c1dcb6e744169876672de55e0fd68827231ec3179d8c2"
+      }
+      hash "fc7b33132c67dbdefb6ef753d7f3b773b26be00ae5fe47498407bd5112ec5023"
+    }
+    provision "/us/usc/t12/s4003/d" subsection {
+      num "d" "(d)"
+      heading "Emergency conditions"
+      chapeau "Subject to such regulations as the Board, jointly with the Director of the Bureau of Consumer Financial Protection, may prescribe, subsections (a)(2), (b), (c), and (e) of " ["section 4002 of this title" -> "/us/usc/t12/s4002"] " shall not apply to funds deposited by check in any receiving depository institution in the case of—"
+      provision "/us/usc/t12/s4003/d/1" paragraph {
+        num "1" "(1)"
+        content "any interruption of communication facilities;"
+        hash "a41cde602e937acb813950b254df06fbcad205b9c2f8a9d42396ff74dca28f48"
+      }
+      provision "/us/usc/t12/s4003/d/2" paragraph {
+        num "2" "(2)"
+        content "suspension of payments by another depository institution;"
+        hash "0d30b4d12c0e5979c5c03417c99d8a09da3e69479781073aa82053977064fc94"
+      }
+      provision "/us/usc/t12/s4003/d/3" paragraph {
+        num "3" "(3)"
+        content "any war; or"
+        hash "440602b7d5f6aa10aa474971fe90798019b1cc159ea80ffa61e646cf878c3e4f"
+      }
+      provision "/us/usc/t12/s4003/d/4" paragraph {
+        num "4" "(4)"
+        content "any emergency condition beyond the control of the receiving depository institution,"
+        hash "0187047b9e74328ea2fe9e8360a0f2d39a2d75cb4d7f42e7d4f48ef46a9b6547"
+      }
+      continuation "if the receiving depository institution exercises such diligence as the circumstances require."
+      hash "96d53c1ef4a3c3bda5f7563a2443e6e82c96b66a27b24e43430dd46853c57403"
+    }
+    provision "/us/usc/t12/s4003/e" subsection {
+      num "e" "(e)"
+      heading "Prevention of fraud losses"
+      provision "/us/usc/t12/s4003/e/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The Board, jointly with the Director of the Bureau of Consumer Financial Protection, may, by regulation or order, suspend the applicability of this chapter, or any portion thereof, to any classification of checks if the Board, jointly with the Director of the Bureau of Consumer Financial Protection, determines that—"
+        provision "/us/usc/t12/s4003/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "depository institutions are experiencing an unacceptable level of losses due to check-related fraud, and"
+          hash "73fc3cddc28450e50a501918e52077b05b8e1ddc0e9bd14885c092fae25e2718"
+        }
+        provision "/us/usc/t12/s4003/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "suspension of this chapter, or such portion of this chapter, with regard to the classification of checks involved in such fraud is necessary to diminish the volume of such fraud."
+          hash "fc81c3846fee72bf2200ee0b31858bfe9c1aaafb9421ca2aceebd29ae2cb1f94"
+        }
+        hash "c42d3e06e8d2f6f85defe15a66691b5e2579e907f36882713558b0c4f33bc362"
+      }
+      provision "/us/usc/t12/s4003/e/2" paragraph {
+        num "2" "(2)"
+        heading "Sunset provision"
+        content "No regulation prescribed or order issued under paragraph (1) shall remain in effect for more than 45 days (excluding Saturdays, Sundays, legal holidays, or any day either House of Congress is not in session)."
+        hash "b5bf12aba8178199e8d2041f378a63eddb5fff250bd81ecdabcb05311c4f67f6"
+      }
+      provision "/us/usc/t12/s4003/e/3" paragraph {
+        num "3" "(3)"
+        heading "Report to Congress"
+        provision "/us/usc/t12/s4003/e/3/A" subparagraph {
+          num "A" "(A)"
+          heading "Notice of each suspension"
+          content "Within 10 days of prescribing any regulation or issuing any order under paragraph (1), the Board, jointly with the Director of the Bureau of Consumer Financial Protection, shall transmit a report of such action to the Committee on Banking, Finance and Urban Affairs of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate."
+          hash "6e653ddfac60743ef372e5f8ed8d753b66dded7ff6837202106ee9d8ee375562"
+        }
+        provision "/us/usc/t12/s4003/e/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Contents of report"
+          chapeau "Each report under subparagraph (A) shall contain—"
+          provision "/us/usc/t12/s4003/e/3/B/i" clause {
+            num "i" "(i)"
+            content "the specific reason for prescribing the regulation or issuing the order;"
+            hash "5bd3c057ee68d544ee3841ad9f715301fc6265ec25eceb4c8f082594c9863678"
+          }
+          provision "/us/usc/t12/s4003/e/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "evidence considered by the Board, jointly with the Director of the Bureau of Consumer Financial Protection, in making the determination under paragraph (1) with respect to such regulation or order; and"
+            hash "cea7490e28a5d44b7520e7d33cf0a6f7e0b2801b4847c0e4e7afa6ab63566c21"
+          }
+          provision "/us/usc/t12/s4003/e/3/B/iii" clause {
+            num "iii" "(iii)"
+            content "specific examples of the check-related fraud giving rise to such regulation or order."
+            hash "f0be1802330d32646c22eb221597ab83b54f9c87a7b02ccc5d953f04f2a08c70"
+          }
+          hash "b7a3e15b26ef3e0775f148897901f7dc9d80474133a62a85cfb4900313fce844"
+        }
+        hash "b2d7d7c7d3f84780bc9fee4bbb98d54895e8e1ca686e4b7644cb77a8b24c5394"
+      }
+      hash "691644530bc7dd391ff62d1a8631c89997c5bf1d2611df2bb1d270258a5e7263"
+    }
+    provision "/us/usc/t12/s4003/f" subsection {
+      num "f" "(f)"
+      heading "Notice of exception; availability within reasonable time"
+      provision "/us/usc/t12/s4003/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "If any exception contained in this section (other than subsection (a)) applies with respect to funds deposited in an account at a depository institution—"
+        provision "/us/usc/t12/s4003/f/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "the depository institution shall provide notice in the manner provided in paragraph (2) of—"
+          provision "/us/usc/t12/s4003/f/1/A/i" clause {
+            num "i" "(i)"
+            content "the time period within which the funds shall be made available for withdrawal; and"
+            hash "03712b2e346f37e9fbe312ea25931c7d4d33c5e9844fc10f6eb0e1b34769863f"
+          }
+          provision "/us/usc/t12/s4003/f/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "the reason the exception was invoked; and"
+            hash "a030b6d493328af5dfad0890a752d61ef93fd092733589b1c9b04a2c70fd2e4a"
+          }
+          hash "4f2fc770c7b955b903e795e848a48de07f04be801093256ff390218bd73e2f61"
+        }
+        provision "/us/usc/t12/s4003/f/1/B" subparagraph {
+          num "B" "(B)"
+          content "except where other time periods are specifically provided in this chapter, the availability of the funds deposited shall be governed by the policy of the receiving depository institution, but shall not exceed a reasonable period of time as determined by the Board, jointly with the Director of the Bureau of Consumer Financial Protection."
+          hash "809a6bb4e01968a427df7a221e58fa73c6c1e5796718bf6d34d368041e8654bd"
+        }
+        hash "5a6a1c7b11ce21251c2ac7a51b30fed0ad052cd88a164d98ce210f1d3ba93c26"
+      }
+      provision "/us/usc/t12/s4003/f/2" paragraph {
+        num "2" "(2)"
+        heading "Time for notice"
+        chapeau "The notice required under paragraph (1)(A) with respect to a deposit to which an exception contained in this section applies shall be made by the time provided in the following subparagraphs:"
+        provision "/us/usc/t12/s4003/f/2/A" subparagraph {
+          num "A" "(A)"
+          content "In the case of a deposit made in person by the depositor at the receiving depository institution, the depository institution shall immediately provide such notice in writing to the depositor."
+          hash "f772c376a7db23fac026a900be69097fa2289ae1bd2a697c1c04ad4ae699ebda"
+        }
+        provision "/us/usc/t12/s4003/f/2/B" subparagraph {
+          num "B" "(B)"
+          content "In the case of any other deposit (other than a deposit described in subparagraph (C)), the receiving depository institution shall mail the notice to the depositor not later than the close of the next business day following the business day on which the deposit is received."
+          hash "c318380e581e82ac85a91f3d1c7d190dd8e74d77d60e5ba3ba1604944aeafdde"
+        }
+        provision "/us/usc/t12/s4003/f/2/C" subparagraph {
+          num "C" "(C)"
+          content "In the case of a deposit to which subsection (d) or (e) applies, notice shall be provided by the depository institution in accordance with regulations of the Board, jointly with the Director of the Bureau of Consumer Financial Protection."
+          hash "7f2c6f75e92e859d18720fdc0a35d6e22237c30806ce22de1e7b56b77d87e528"
+        }
+        provision "/us/usc/t12/s4003/f/2/D" subparagraph {
+          num "D" "(D)"
+          content "In the case of a deposit to which subsection (b)(1) or (b)(2) applies, the depository institution may, for nonconsumer accounts and other classes of accounts, as defined by the Board, that generally have a large number of such deposits, provide notice at or before the time it first determines that the subsection applies."
+          hash "6eb524b35d76375d4d38ea71a29e8277ad662b452b7fc911f7dad0956dcff3d1"
+        }
+        provision "/us/usc/t12/s4003/f/2/E" subparagraph {
+          num "E" "(E)"
+          content "In the case of a deposit to which subsection (b)(3) applies, the depository institution may, subject to regulations of the Board, provide notice at the beginning of each time period it determines that the subsection applies. In addition to the requirements contained in paragraph (1)(A), the notice shall specify the time period for which the exception will apply."
+          hash "974cc63d79411ebc696e938dca852a0266e9e9322a1461868dbefe37f4ff3f05"
+        }
+        hash "d316e57f050e006f3897ccd650b7f16f9ea29f2431b283f81ad7011a5e561025"
+      }
+      provision "/us/usc/t12/s4003/f/3" paragraph {
+        num "3" "(3)"
+        heading "Subsequent determinations"
+        content "If the facts upon which the determination of the applicability of an exception contained in subsection (b) or (c) to any deposit only become known to the receiving depository institution after the time notice is required under paragraph (2) with respect to such deposit, the depository institution shall mail such notice to the depositor as soon as practicable, but not later than the first business day following the day such facts become known to the depository institution."
+        hash "5c1ddc099c6e547057b2efd64603582fd8b52dc1712eba596bfb5b2460db4b3d"
+      }
+      hash "703467c2658d1f1482965ba902e008104b748d2090ff883f466bff0b2bdc2b63"
+    }
+    hash "78d4ed8239e2e719a086ea75519e5866fed8f4ffbb1b8626bf06f0134a536418"
+  }
+  credit "(" ["Pub. L. 100–86, title VI, § 604" -> "/us/pl/100/86/tVI/s604"] ", Aug. 10, 1987, " ["101 Stat. 642" -> "/us/stat/101/642"] "; " ["Pub. L. 102–242, title II" -> "/us/pl/102/242/tII"] ", §§ 225, 227(b)(2), Dec. 19, 1991, " ["105 Stat. 2307" -> "/us/stat/105/2307"] ", 2308; " ["Pub. L. 111–203, title X, § 1086(b)" -> "/us/pl/111/203/tX/s1086/b"] ", July 21, 2010, " ["124 Stat. 2085" -> "/us/stat/124/2085"] ".)"
+  note "/us/usc/t12/s4003/note/editorialNotes/pl.111.203/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2010—Subsecs. (a) to (e). " ["Pub. L. 111–203, § 1086(b)(1)" -> "/us/pl/111/203/s1086/b/1"] ", inserted “, jointly with the Director of the Bureau of Consumer Financial Protection,” after “Board” wherever appearing."
+    p "Subsec. (f)(1)(B), (2)(C). " ["Pub. L. 111–203, § 1086(b)(2)" -> "/us/pl/111/203/s1086/b/2"] ", substituted “Board, jointly with the Director of the Bureau of Consumer Financial Protection.” for “Board.”"
+    p "1991—Subsec. (a)(2). " ["Pub. L. 102–242, § 227(b)(2)" -> "/us/pl/102/242/s227/b/2"] ", struck out “and (2)” after “paragraphs (1)”."
+    p "Subsec. (b). " ["Pub. L. 102–242, § 225(1)" -> "/us/pl/102/242/s225/1"] ", inserted “(a)(2),” after “subsection”."
+    p "Subsec. (c)(1). " ["Pub. L. 102–242, § 225(2)" -> "/us/pl/102/242/s225/2"] ", substituted “(a)(2)” for “(a)(2)(F)”."
+    p "Subsec. (d). " ["Pub. L. 102–242, § 225(3)" -> "/us/pl/102/242/s225/3"] ", inserted “(a)(2),” after “subsections”."
+    p "Subsec. (f)(1)(A)(i). " ["Pub. L. 102–242, § 225(4)" -> "/us/pl/102/242/s225/4"] ", substituted “time period within which” for “day”."
+    p "Subsec. (f)(2)(D), (E). " ["Pub. L. 102–242, § 225(5)" -> "/us/pl/102/242/s225/5"] ", added subpars. (D) and (E)."
+    hash "725d7704361ad12816b260551454c60e48fc29da574fc1e3cf6fd82f631bd21f"
+  }
+  note "/us/usc/t12/s4003/note/statutoryNotes/pl.104.14/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Banking, Finance and Urban Affairs of House of Representatives treated as referring to Committee on Banking and Financial Services of House of Representatives by " ["section 1(a) of Pub. L. 104–14" -> "/us/pl/104/14/s1/a"] ", set out as a note preceding " ["section 21 of Title 2" -> "/us/usc/t2/s21"] ", The Congress. Committee on Banking and Financial Services of House of Representatives abolished and replaced by Committee on Financial Services of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred from Committee on Energy and Commerce of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001."
+    hash "ddc414725f141968d08ee5461c3a1f0ceb2b825b06ce758a02c300e70a203085"
+  }
+  note "/us/usc/t12/s4003/note/statutoryNotes/pl.111.203/effective-date-of-2010-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2010 Amendment"
+    p "Amendment by " ["Pub. L. 111–203" -> "/us/pl/111/203"] " effective on the designated transfer date, see " ["section 1100H of Pub. L. 111–203" -> "/us/pl/111/203/s1100H"] ", set out as a note under " ["section 552a of Title 5" -> "/us/usc/t5/s552a"] ", Government Organization and Employees."
+    hash "2c73dbe47d61ccc9635552e2c9fead06e571d3e77158b673e5a564e8b01dea87"
+  }
+  note "/us/usc/t12/s4003/note/statutoryNotes/pl.100.86/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Sept. 1, 1988, see " ["section 613(b) of Pub. L. 100–86" -> "/us/pl/100/86/s613/b"] ", set out as a note under " ["section 4001 of this title" -> "/us/usc/t12/s4001"] "."
+    hash "2caef61b577e0978f3ca4921abff6c49b344dbdb07ef3ccbb13efaf67aa620fd"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “paragraph”."
+  }
+  layers {
+    operative "78d4ed8239e2e719a086ea75519e5866fed8f4ffbb1b8626bf06f0134a536418"
+    enacted "f4bf63c40fd92bf703e28754b869bfb8fb87be9ac882a79ae30482d8f44367e0"
+    editorial "001d5dec796593604fc53740fa385fbc59656e5204891888b6c9b93fb070775a"
+  }
+}

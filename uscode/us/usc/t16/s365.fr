@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t16/s365" {
+  within "/us/usc/t16/ch1/schXL"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s365" section {
+    num "365" "§ 365."
+    heading "Taxation, under State laws"
+    content "The consent of the United States is given for the taxation, under the authority of the laws of the State of Arkansas applicable to the equal taxation of personal property in that State, as personal property of all structures and other property in private ownership on the Hot Springs National Park."
+    hash "d81be60da167042d691bdfced60c439b283f8775fd52092bdbcb31e027d8906b"
+  }
+  credit "(" ["Mar. 3, 1891, ch. 533, § 5" -> "/us/act/1891-03-03/ch533/s5"] ", " ["26 Stat. 844" -> "/us/stat/26/844"] "; " ["Mar. 4, 1921, ch. 161, § 1" -> "/us/act/1921-03-04/ch161/s1"] ", " ["41 Stat. 1407" -> "/us/stat/41/1407"] ".)"
+  note "/us/usc/t16/s365/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "“Hot Springs National Park” substituted in text for “Hot Springs Reservation” pursuant to act Mar. 4, 1921."
+    hash "f583f126c4c5537d86545488118273a7f4f3393442fdffef43228f45573df895"
+  }
+  layers {
+    operative "d81be60da167042d691bdfced60c439b283f8775fd52092bdbcb31e027d8906b"
+    enacted "90acc134ad3aa928962d9c1b7a52513f582849e8e60c7cb4935e46ccb1cc9641"
+    editorial "607718e2bfa31394b2b854bd06faf76d9ae075c37038e00034a445ab64cd88cb"
+  }
+}

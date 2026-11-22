@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t11/s749" {
+  within "/us/usc/t11/ch7/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s749" section {
+    num "749" "§ 749."
+    heading "Voidable transfers"
+    provision "/us/usc/t11/s749/a" subsection {
+      num "a" "(a)"
+      content "Except as otherwise provided in this section, any transfer of property that, but for such transfer, would have been customer property, may be avoided by the trustee, and such property shall be treated as customer property, if and to the extent that the trustee avoids such transfer under section 544, 545, 547, 548, or 549 of this title. For the purpose of such sections, the property so transferred shall be deemed to have been property of the debtor and, if such transfer was made to a customer or for a customer’s benefit, such customer shall be deemed, for the purposes of this section, to have been a creditor."
+      hash "4cc7193ef2c0f7e16752310cd0238e85f53f12b9190ae590b816d08e0e29601e"
+    }
+    provision "/us/usc/t11/s749/b" subsection {
+      num "b" "(b)"
+      chapeau "Notwithstanding sections 544, 545, 547, 548, and 549 of this title, the trustee may not avoid a transfer made before seven days after the order for relief if such transfer is approved by the Commission by rule or order, either before or after such transfer, and if such transfer is—"
+      provision "/us/usc/t11/s749/b/1" paragraph {
+        num "1" "(1)"
+        content "a transfer of a securities contract entered into or carried by or through the debtor on behalf of a customer, and of any cash, security, or other property margining or securing such securities contract; or"
+        hash "adc95e8f27371e06f54e78b1637654607f0c24c0c50a835e380bcbd1089f4211"
+      }
+      provision "/us/usc/t11/s749/b/2" paragraph {
+        num "2" "(2)"
+        content "the liquidation of a securities contract entered into or carried by or through the debtor on behalf of a customer."
+        hash "1dc5eee5fb1329afcdec49ba1793ab4f732727db2157dd59c79f03b3bbe24c0a"
+      }
+      hash "9d2dda839a243737bad648c09e9ffca66bd51ee81dd2e065a73fac9104e764da"
+    }
+    hash "02fc41c3a31ffae1b8e1696cb5adfaa7a57aec64dffb53f36bdb3f94ff46ffb5"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2614" -> "/us/stat/92/2614"] "; " ["Pub. L. 97–222, § 14" -> "/us/pl/97/222/s14"] ", July 27, 1982, " ["96 Stat. 238" -> "/us/stat/96/238"] "; " ["Pub. L. 111–16, § 2(8)" -> "/us/pl/111/16/s2/8"] ", May 7, 2009, " ["123 Stat. 1607" -> "/us/stat/123/1607"] ".)"
+  note "/us/usc/t11/s749/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s749/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 749 indicates that if the trustee avoids a transfer, property recovered is customer property to any extent it would have been customer property but for the transfer. The section clarifies that a customer who receives a transfer of property of the debtor is a creditor and that property in a customer’s account is property of a creditor for purposes of the avoiding powers."
+    hash "87bc9206202327058b333c22aab16e364f9dc59930b7598dfcba0e9cbf683975"
+  }
+  note "/us/usc/t11/s749/note/editorialNotes/pl.111.16/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2009—Subsec. (b). " ["Pub. L. 111–16" -> "/us/pl/111/16"] " substituted “seven days” for “five days” in introductory provisions."
+    p "1982—" ["Pub. L. 97–222" -> "/us/pl/97/222"] " substituted “(a) Except as otherwise provided in this section, any” for “Any”, and “but” for “except”, inserted “such property”, substituted “or 549” for “549, or 724(a)”, and added subsec. (b)."
+    hash "5d4e6657af3c7922a982ce5f5e24504dfecc6366679dc955b7800cfe771d37b6"
+  }
+  note "/us/usc/t11/s749/note/statutoryNotes/pl.111.16/effective-date-of-2009-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2009 Amendment"
+    p "Amendment by " ["Pub. L. 111–16" -> "/us/pl/111/16"] " effective Dec. 1, 2009, see " ["section 7 of Pub. L. 111–16" -> "/us/pl/111/16/s7"] ", set out as a note under " ["section 109 of this title" -> "/us/usc/t11/s109"] "."
+    hash "9ddce57e11090aa8ac5d56b29d42be23a0f82e1b3155cbdacb1eaaef62f07136"
+  }
+  layers {
+    operative "02fc41c3a31ffae1b8e1696cb5adfaa7a57aec64dffb53f36bdb3f94ff46ffb5"
+    enacted "92c8cfff85d3c86909cd5eadb4c5783434f29e7626c05d8722f4192c66d1990e"
+    editorial "9f5f358efd9d6e2a951aa777bea9b7b818ce6344e28a6efec20d2bc9bfad9a54"
+  }
+}

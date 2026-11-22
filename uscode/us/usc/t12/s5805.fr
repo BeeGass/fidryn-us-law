@@ -1,0 +1,115 @@
+edition 2
+module "/us/usc/t12/s5805" {
+  within "/us/usc/t12/ch55"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5805" section {
+    num "5805" "§ 5805."
+    heading "Benchmark for loans"
+    provision "/us/usc/t12/s5805/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t12/s5805/a/1" paragraph {
+        num "1" "(1)"
+        heading "Bank"
+        content "The term “bank” means an institution subject to examination by a Federal financial institutions regulatory agency."
+        hash "82e613139d8f12914e6db66d03f58975e246b926c02bf00f7a4a993ea08a4716"
+      }
+      provision "/us/usc/t12/s5805/a/2" paragraph {
+        num "2" "(2)"
+        heading "Covered action"
+        chapeau "The term “covered action” means—"
+        provision "/us/usc/t12/s5805/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "the initiation by a Federal supervisory agency of an enforcement action, including the issuance of a cease-and-desist order; or"
+          hash "ef7820b9aa57bfa83c1bae3f70bb76c7ac4da6faa5d23576b647db122d957977"
+        }
+        provision "/us/usc/t12/s5805/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "the issuance by a Federal supervisory agency of a matter requiring attention, a matter requiring immediate attention; or a matter requiring board attention resulting from a supervisory activity conducted by the Federal supervisory agency."
+          hash "efbf1d93293f6d8e8447f57b4f371e471ffe538431f68574e3d4ef7db5c6555a"
+        }
+        hash "97a64d82e091b55eb1ec139b8a8d9c8890f1b7665021993127e02fc6b6d122e7"
+      }
+      provision "/us/usc/t12/s5805/a/3" paragraph {
+        num "3" "(3)"
+        heading "Federal financial institutions regulatory agency"
+        content "The term “Federal financial institutions regulatory agencies” has the meaning given the term in " ["section 3302 of this title" -> "/us/usc/t12/s3302"] "."
+        hash "4f8ad9c126e56aaf4f952c0a2e88ff3ff8aa911d5e4dc35067fab894cccd9d8a"
+      }
+      provision "/us/usc/t12/s5805/a/4" paragraph {
+        num "4" "(4)"
+        heading "Federal supervisory agency"
+        content "The term “Federal supervisory agency” means an agency listed in subparagraphs (A) through (H) of " ["section 3401(7) of this title" -> "/us/usc/t12/s3401/7"] "."
+        hash "62c176f7deae730359e205478a55f24d4facbbec5cc1895030cfcd32a66827c0"
+      }
+      provision "/us/usc/t12/s5805/a/5" paragraph {
+        num "5" "(5)"
+        heading "Non-IBOR loan"
+        content "The term “non-IBOR loan” means any loan that, by its terms, does not use in any way LIBOR, any tenor of non-U.S. dollar currency rates formerly known as the London interbank offered rate as administered by ICE Benchmark Administration Limited (or any predecessor or successor administrator thereof), and any other interbank offered rates that are expected to cease, as a benchmark."
+        hash "56a44bf211defa5bc9479e9a76777447eeae287cbacef70312d5f73526749526"
+      }
+      hash "0880df018b9b09f8e463e6d7948957eaeccb3dd1dc2b300cd166d59e64e639d6"
+    }
+    provision "/us/usc/t12/s5805/b" subsection {
+      num "b" "(b)"
+      heading "Benchmarks used by banks"
+      chapeau "With respect to a benchmark used by a bank—"
+      provision "/us/usc/t12/s5805/b/1" paragraph {
+        num "1" "(1)"
+        content "the bank, in any non-IBOR loan made before, on, or after March 15, 2022, may use any benchmark, including a benchmark that is not SOFR, that the bank determines to be appropriate for the funding model of the bank; the needs of the customers of the bank; and the products, risk profile, risk management capabilities, and operational capabilities of the bank; provided, however, that the use of any benchmark shall remain subject to the terms of the non-IBOR loan, and applicable law; and"
+        hash "8d9de421635b4ba05c3b5162acc05d85efce5820eb4c64414c0bd584a2934fa9"
+      }
+      provision "/us/usc/t12/s5805/b/2" paragraph {
+        num "2" "(2)"
+        content "no Federal supervisory agency may take any covered action against the bank solely because that benchmark is not SOFR."
+        hash "b5d96a8fecaf581073ca25faee52750a991683adc17d3b587df35fcd87063828"
+      }
+      hash "e85da912f1ffa68ea02a811b1d3ee4811dea6eebaa907b315f65846fe7027e05"
+    }
+    hash "92d9dea48c648642caeb08be58e97e5c2a94d41a1db906154c89a60215fc2dec"
+  }
+  credit "(" ["Pub. L. 117–103, div. U, § 106" -> "/us/pl/117/103/dU/s106"] ", Mar. 15, 2022, " ["136 Stat. 831" -> "/us/stat/136/831"] ".)"
+  definition "/us/usc/t12/s5805/a/1" {
+    term "bank"
+    kind means
+    words "In this section"
+    region "/us/usc/t12/s5805"
+    basis restated
+  }
+  definition "/us/usc/t12/s5805/a/2" {
+    term "covered action"
+    kind means
+    words "In this section"
+    region "/us/usc/t12/s5805"
+    basis restated
+  }
+  definition "/us/usc/t12/s5805/a/3" {
+    term "Federal financial institutions regulatory agencies"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t12/s5805"
+    basis restated
+    borrowed_from "/us/usc/t12/s3302"
+  }
+  definition "/us/usc/t12/s5805/a/4" {
+    term "Federal supervisory agency"
+    kind means
+    words "In this section"
+    region "/us/usc/t12/s5805"
+    basis restated
+  }
+  definition "/us/usc/t12/s5805/a/5" {
+    term "non-IBOR loan"
+    kind means
+    words "In this section"
+    region "/us/usc/t12/s5805"
+    basis restated
+  }
+  layers {
+    operative "92d9dea48c648642caeb08be58e97e5c2a94d41a1db906154c89a60215fc2dec"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b1e83b32a9345a3f4fbee23c41f4205d0c4fac67cc7db9d921be957659b08d13"
+  }
+}

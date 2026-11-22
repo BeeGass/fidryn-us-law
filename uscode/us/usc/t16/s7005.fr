@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t16/s7005" {
+  within "/us/usc/t16/ch89"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7005" section {
+    num "7005" "§ 7005."
+    heading "United States representation on advisory panel"
+    provision "/us/usc/t16/s7005/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      provision "/us/usc/t16/s7005/a/1" paragraph {
+        num "1" "(1)"
+        heading "Appointment"
+        chapeau "The Secretary, in consultation with the Secretary of State, shall appoint at least 6 but not more than 12 individuals to serve as members of the advisory panel, selected from among individuals who are—"
+        provision "/us/usc/t16/s7005/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "knowledgeable or experienced in the harvesting, processing, marketing, management, conservation, or research of the offshore whiting resource; and"
+          hash "8776df1ca9088de66739b650aaef50f29ec6d56413a9e0aad7dce86d4735dbe1"
+        }
+        provision "/us/usc/t16/s7005/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "not employees of the United States."
+          hash "388853ceded47a77dc6a72d77781b9ca771407d66ca374228c91009b025ae05e"
+        }
+        hash "f0f49c5a7e9b30938877deae9ddc12903288a6c206ffd78da635871126a7a551"
+      }
+      provision "/us/usc/t16/s7005/a/2" paragraph {
+        num "2" "(2)"
+        heading "Term of office"
+        content "An individual appointed under paragraph (1) shall be appointed for a term of not to exceed 4 years, but shall be eligible for reappointment. An individual appointed to fill a vacancy occurring prior to the expiration of the term of office of that individual’s predecessor shall be appointed for the remainder of that term."
+        hash "0a6cf5eb5b518a073ab7171e58022739ed28cf10d0c408a5f748ee2918c7ac72"
+      }
+      hash "47fbbca58ae6f2555154f6060470b8dda8b501f13426bc3060a69aa231e060d2"
+    }
+    hash "1d57f31279a5381ec0f8d04cd097b56d14a7041d517d164e88220fef21b0bf65"
+  }
+  credit "(" ["Pub. L. 109–479, title VI, § 606" -> "/us/pl/109/479/tVI/s606"] ", Jan. 12, 2007, " ["120 Stat. 3646" -> "/us/stat/120/3646"] ".)"
+  layers {
+    operative "1d57f31279a5381ec0f8d04cd097b56d14a7041d517d164e88220fef21b0bf65"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "076b3d58f5325f566e1e8ba1f1b00518f8ab451f427d9aa799551752342566cb"
+  }
+}

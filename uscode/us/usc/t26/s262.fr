@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t26/s262" {
+  within "/us/usc/t26/stA/ch1/schB/ptIX"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s262" section {
+    num "262" "§ 262."
+    heading "Personal, living, and family expenses"
+    provision "/us/usc/t26/s262/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "Except as otherwise expressly provided in this chapter, no deduction shall be allowed for personal, living, or family expenses."
+      hash "19fb9db0d9645474cadb178092989b4f7d293a8034f9b7724cd90593828d98d3"
+    }
+    provision "/us/usc/t26/s262/b" subsection {
+      num "b" "(b)"
+      heading "Treatment of certain phone expenses"
+      content "For purposes of subsection (a), in the case of an individual, any charge (including taxes thereon) for basic local telephone service with respect to the 1st telephone line provided to any residence of the taxpayer shall be treated as a personal expense."
+      hash "fdd05d9a2fcb2a91a22e6418e03c2f0d35881fe50b9b0bb0046899c42df0d5d5"
+    }
+    hash "509586ecb853beee5c13def511f67aa11c98f4bb85bdf551862d4b13f51da647"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 76" -> "/us/stat/68A/76"] "; " ["Pub. L. 100–647, title V, § 5073(a)" -> "/us/pl/100/647/tV/s5073/a"] ", Nov. 10, 1988, " ["102 Stat. 3682" -> "/us/stat/102/3682"] ".)"
+  note "/us/usc/t26/s262/note/editorialNotes/pl.100.647/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—" ["Pub. L. 100–647" -> "/us/pl/100/647"] " amended section generally. Prior to amendment, section read as follows: “Except as otherwise expressly provided in this chapter, no deduction shall be allowed for personal, living, or family expenses.”"
+    hash "737814c913691b51f2e5c2e1fb97d8a5e12b135675797ff6ccdaffd737610b1d"
+  }
+  note "/us/usc/t26/s262/note/statutoryNotes/pl.100.647/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p ["Pub. L. 100–647, title V, § 5073(b)" -> "/us/pl/100/647/tV/s5073/b"] ", Nov. 10, 1988, " ["102 Stat. 3682" -> "/us/stat/102/3682"] ", provided that:"
+    quoted "/us/pl/100/647/tV/s5073/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall apply to taxable years beginning after December 31, 1988.”"
+    }
+    hash "4b2d16e599159eb5873e84c949b1bbe3f2009b793308974a61d72a9581c3a668"
+  }
+  layers {
+    operative "509586ecb853beee5c13def511f67aa11c98f4bb85bdf551862d4b13f51da647"
+    enacted "3bcaafd00b575ce2756d62926cab83ec1908b4a5678dbf657c34181b1db4169e"
+    editorial "3ad886bc1a8f8f0ebd0b5c943451de9bd82a7c0d15d7760efff93acd525764b4"
+  }
+}

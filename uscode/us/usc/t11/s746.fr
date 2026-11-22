@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t11/s746" {
+  within "/us/usc/t11/ch7/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s746" section {
+    num "746" "§ 746."
+    heading "Extent of customer claims"
+    provision "/us/usc/t11/s746/a" subsection {
+      num "a" "(a)"
+      content "If, after the date of the filing of the petition, an entity enters into a transaction with the debtor, in a manner that would have made such entity a customer had such transaction occurred before the date of the filing of the petition, and such transaction was entered into by such entity in good faith and before the qualification under " ["section 322 of this title" -> "/us/usc/t11/s322"] " of a trustee, such entity shall be deemed a customer, and the date of such transaction shall be deemed to be the date of the filing of the petition for the purpose of determining such entity’s net equity."
+      hash "108c6ded7f2d733a210830df5e309a70805a4d83eafa2c8fa6dbf2e03471a989"
+    }
+    provision "/us/usc/t11/s746/b" subsection {
+      num "b" "(b)"
+      chapeau "An entity does not have a claim as a customer to the extent that such entity transferred to the debtor cash or a security that, by contract, agreement, understanding, or operation of law, is—"
+      provision "/us/usc/t11/s746/b/1" paragraph {
+        num "1" "(1)"
+        content "part of the capital of the debtor; or"
+        hash "9c22d2d9aabaa055524c8359246a4a990cdc8368476fd665dfb2944b22a7717b"
+      }
+      provision "/us/usc/t11/s746/b/2" paragraph {
+        num "2" "(2)"
+        content "subordinated to the claims of any or all creditors."
+        hash "68fdddc3f41c3b09e6d16b93c563fd5f0a21ea9d86a13acfbc10116a5709477d"
+      }
+      hash "165d8b913bff7a04a706696db2c9fa8b6108758969cc4f8f2118cf0886c04c1e"
+    }
+    hash "3846733bab9a8f540321fc394b5dc7517d8527dbc1475ce4af7216f5be52492b"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2613" -> "/us/stat/92/2613"] "; " ["Pub. L. 97–222, § 12" -> "/us/pl/97/222/s12"] ", July 27, 1982, " ["96 Stat. 238" -> "/us/stat/96/238"] ".)"
+  note "/us/usc/t11/s746/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s746/note/ungrouped/nolaw/senate-report-no-95-989" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 746(a) protects entities who deal in good faith with the debtor after the filing of the petition and before a trustee is appointed by deeming such entities to be customers. The principal application of this section will be in an involuntary case before the order for relief, because § 701(b) requires prompt appointment of an interim trustee after the order for relief."
+    p "Subsection (b) indicates that an entity who holds securities that are either part of the capital of the debtor or that are subordinated to the claims of any creditor of the debtor is not a customer with respect to those securities. This subsection will apply when the stockbroker has sold securities in itself to the customer or when the customer has otherwise placed such securities in an account with the stockbroker."
+    hash "392b8a94c97bdabf0299620eb3b8651fff5a7c1fccc5ed39d0faf34d712c60be"
+  }
+  note "/us/usc/t11/s746/note/editorialNotes/pl.97.222/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1982—" ["Pub. L. 97–222, § 12(c)" -> "/us/pl/97/222/s12/c"] ", substituted “claims” for “claim” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 97–222, § 12(a)" -> "/us/pl/97/222/s12/a"] ", substituted “enters into” for “effects, with respect to cash or a security,”, struck out “with respect to such cash or security” wherever appearing, and substituted “the date of the filing of the petition” for “such date”, and “entered into” for “effected”."
+    p "Subsec. (b). " ["Pub. L. 97–222, § 12(b)" -> "/us/pl/97/222/s12/b"] ", substituted “transferred to the debtor” for “has a claim for” in provisions preceding par. (1), and struck out “is” in par. (2)."
+    hash "871b876411c8c3f4e5c9ec6dae184ff940e2c1118121106c5b13c28f21cc07b8"
+  }
+  layers {
+    operative "3846733bab9a8f540321fc394b5dc7517d8527dbc1475ce4af7216f5be52492b"
+    enacted "cf9e22ad3105784c97fb6b9fef0916f0b29e885276708bc3c831c2fd50d19722"
+    editorial "33561b182fe03f0778920aa3fea430f0e6e3219173103bfdb39235fb3a40c311"
+  }
+}

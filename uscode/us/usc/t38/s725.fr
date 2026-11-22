@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t38/s725" {
+  within "/us/usc/t38/ptI/ch7/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s725" section {
+    num "725" "§ 725."
+    heading "Annual performance plan for political appointees"
+    provision "/us/usc/t38/s725/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary shall conduct an annual performance plan for each political appointee of the Department that is similar to the annual performance plan conducted for an employee of the Department who is appointed as a career appointee (as that term is defined in " ["section 3132(a) of title 5" -> "/us/usc/t5/s3132/a"] ") within the Senior Executive Service at the Department."
+      hash "270579cb325647998bdf75773b7aa1d00b38ba4d0fba92330db54d8f25029d27"
+    }
+    provision "/us/usc/t38/s725/b" subsection {
+      num "b" "(b)"
+      heading "Elements of Plan.—"
+      chapeau "Each annual performance plan conducted under subsection (a) with respect to a political appointee of the Department shall include an assessment of whether the appointee is meeting the following goals:"
+      provision "/us/usc/t38/s725/b/1" paragraph {
+        num "1" "(1)"
+        content "Recruiting, selecting, and retaining well-qualified individuals for employment at the Department."
+        hash "475710fdbec3358847210f864d22e8476e886dbccc03a884b5e0ca9511bdf103"
+      }
+      provision "/us/usc/t38/s725/b/2" paragraph {
+        num "2" "(2)"
+        content "Engaging and motivating employees."
+        hash "064480ac1689bea6e404b65170b5d20749ca7ba86ef02c3f6c4c60677803852d"
+      }
+      provision "/us/usc/t38/s725/b/3" paragraph {
+        num "3" "(3)"
+        content "Training and developing employees and preparing those employees for future leadership roles within the Department."
+        hash "bdbdfebacc90af058d08d7cef90f8375fa3b085c2bee5a2f187b883b34101b95"
+      }
+      provision "/us/usc/t38/s725/b/4" paragraph {
+        num "4" "(4)"
+        content "Holding each employee of the Department that is a manager accountable for addressing issues relating to performance, in particular issues relating to the performance of employees that report to the manager."
+        hash "8c4f156dcf63390e64ee70773b9103aefcd5899c5454f7e4c74867b833dfcb85"
+      }
+      hash "5fd3accfb6b28d282b7a3d9e3e14166987d7c9d2a4249061c4503c75b3791eec"
+    }
+    provision "/us/usc/t38/s725/c" subsection {
+      num "c" "(c)"
+      heading "Definition of Political Appointee.—"
+      chapeau "In this section, the term “political appointee” means an employee of the Department who holds—"
+      provision "/us/usc/t38/s725/c/1" paragraph {
+        num "1" "(1)"
+        content "a position which has been excepted from the competitive service by reason of its confidential, policy-determining, policy-making, or policy-advocating character; or"
+        hash "ea40c92e5ffe9969da1f3d55868d6aea59847c6aaac86451dfccb7f16dca53c4"
+      }
+      provision "/us/usc/t38/s725/c/2" paragraph {
+        num "2" "(2)"
+        content "a position in the Senior Executive Service as a noncareer appointee (as such term is defined in " ["section 3132(a) of title 5" -> "/us/usc/t5/s3132/a"] ")."
+        hash "8c04fc04968cfe6dd066fc353f9c58e578ff11c6488aeb9fc992d5ec0d62d7cd"
+      }
+      hash "4f92f302554957bb13d97f0dda4f53cabe5b5a70138ad7b0a3fbc1a36fff8856"
+    }
+    hash "05fdd24b346e38b83b60acfb836ef4b718f1f33bb2ee2e3fe5163104c57f04fc"
+  }
+  credit "(Added " ["Pub. L. 115–46, title II, § 203(a)" -> "/us/pl/115/46/tII/s203/a"] ", Aug. 12, 2017, " ["131 Stat. 962" -> "/us/stat/131/962"] ".)"
+  definition "/us/usc/t38/s725/c" {
+    term "political appointee"
+    kind means
+    words "In this section"
+    region "/us/usc/t38/s725"
+    basis enacted
+  }
+  layers {
+    operative "05fdd24b346e38b83b60acfb836ef4b718f1f33bb2ee2e3fe5163104c57f04fc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9a46d5d845b0fbd1439e0f6218e392f1e1f211305f3548b533a4eb1bb5a6fd86"
+  }
+}

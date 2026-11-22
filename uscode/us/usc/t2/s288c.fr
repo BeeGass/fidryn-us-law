@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t2/s288c" {
+  within "/us/usc/t2/ch9D"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s288c" section {
+    num "288c" "§ 288c."
+    heading "Defending the Senate, committee, subcommittee, member, officer, or employee of Senate"
+    provision "/us/usc/t2/s288c/a" subsection {
+      num "a" "(a)"
+      chapeau "Except as otherwise provided in subsection (b), when directed to do so pursuant to " ["section 288b(a) of this title" -> "/us/usc/t2/s288b/a"] ", the Counsel shall—"
+      provision "/us/usc/t2/s288c/a/1" paragraph {
+        num "1" "(1)"
+        content "defend the Senate, a committee, subcommittee, Member, officer, or employee of the Senate in any civil action pending in any court of the United States or of a State or political subdivision thereof, in which the Senate, such committee, subcommittee, Member, officer, or employee is made a party defendant and in which there is placed in issue the validity of any proceeding of, or action, including issuance of any subpena or order, taken by the Senate, or such committee, subcommittee, Member, officer, or employee in its or his official or representative capacity; or"
+        hash "0c08b361529d772ba091a946299310ec86685e1afd00ac158067a5d966f75084"
+      }
+      provision "/us/usc/t2/s288c/a/2" paragraph {
+        num "2" "(2)"
+        content "defend the Senate or a committee, subcommittee, Member, officer, or employee of the Senate in any proceeding with respect to any subpena or order directed to the Senate or such committee, subcommittee, Member, officer, or employee in its or his official or representative capacity."
+        hash "01e58493d5e2146308dbe2259b1e39e8e601bf505fb6fc96f2ed3e2e2ace66c6"
+      }
+      hash "db47535f1a22e02274675f4969da9f99a7eed5a735acd6d834ab3f2bed7ebff2"
+    }
+    provision "/us/usc/t2/s288c/b" subsection {
+      num "b" "(b)"
+      content "Representation of a Member, officer, or employee under subsection (a) shall be undertaken by the Counsel only upon the consent of such Member, officer, or employee."
+      hash "dab6c7d36e6e37c7c5c1e5cac7f2c6df503c6c8898476e51cf2d9ec4d61cbcb8"
+    }
+    hash "5ad6027785d68265ac6b4c166b660c98f24eefc05af7bb446cf22bc2a78e76cd"
+  }
+  credit "(" ["Pub. L. 95–521, title VII, § 704" -> "/us/pl/95/521/tVII/s704"] ", Oct. 26, 1978, " ["92 Stat. 1877" -> "/us/stat/92/1877"] ".)"
+  note "/us/usc/t2/s288c/note/statutoryNotes/pl.95.521/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 3, 1979, see " ["section 717 of Pub. L. 95–521" -> "/us/pl/95/521/s717"] ", set out as a note under " ["section 288 of this title" -> "/us/usc/t2/s288"] "."
+    hash "aeaf82e887600a638e1946e5e254d12f047b9deb1cac10398bc495bfe9461662"
+  }
+  layers {
+    operative "5ad6027785d68265ac6b4c166b660c98f24eefc05af7bb446cf22bc2a78e76cd"
+    enacted "be045d9f251175287e158506d081eac1d8a68cd765904a001d13e06d72433838"
+    editorial "6d71f4f0fbddc678282b34600f42392a989ef8427eee9455afaf617904e897d9"
+  }
+}

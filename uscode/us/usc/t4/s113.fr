@@ -1,0 +1,103 @@
+edition 2
+module "/us/usc/t4/s113" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s113" section {
+    num "113" "§ 113."
+    heading "Residence of Members of Congress for State income tax laws"
+    provision "/us/usc/t4/s113/a" subsection {
+      num "a" "(a)"
+      chapeau "No State, or political subdivision thereof, in which a Member of Congress maintains a place of abode for purposes of attending sessions of Congress may, for purposes of any income tax (as defined in " ["section 110(c) of this title" -> "/us/usc/t4/s110/c"] ") levied by such State or political subdivision thereof—"
+      provision "/us/usc/t4/s113/a/1" paragraph {
+        num "1" "(1)"
+        content "treat such Member as a resident or domiciliary of such State or political subdivision thereof; or"
+        hash "f1022cd0acab2acef233318594468617c4541ed52f560340f7894830aeeca643"
+      }
+      provision "/us/usc/t4/s113/a/2" paragraph {
+        num "2" "(2)"
+        content "treat any compensation paid by the United States to such Member as income for services performed within, or from sources within, such State or political subdivision thereof,"
+        hash "290af77a94ba852d7dafb353297fee19d9ab41b06c28b325656765a25c93b919"
+      }
+      continuation "unless such Member represents such State or a district in such State."
+      hash "fea543824f7d424f85c4f6a2c096d74d73810b02242322f7b83b554874eed7a7"
+    }
+    provision "/us/usc/t4/s113/b" subsection {
+      num "b" "(b)"
+      chapeau "For purposes of subsection (a)—"
+      provision "/us/usc/t4/s113/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “Member of Congress” includes the delegates from the District of Columbia, Guam, and the Virgin Islands, and the Resident Commissioner from Puerto Rico; and"
+        hash "6975ce60ca2122c9c7e01a3b398c9a3466a9ddf47d4d161d58134f4fca25d8a2"
+      }
+      provision "/us/usc/t4/s113/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “State” includes the District of Columbia."
+        hash "d69a1cf3c771666b4ee35572fce20c7d97f7b77e656b11d6ababe8b9417efb88"
+      }
+      hash "164d0acf4986a04567d25b7bf5b6418081a26832a4345627d79784e6f76189ac"
+    }
+    hash "cf978fc4b3e6d144765380a12afc9f6ac8053a3a1857720a26c0bc204f323320"
+  }
+  credit "(Added " ["Pub. L. 95–67, § 1(a)" -> "/us/pl/95/67/s1/a"] ", July 19, 1977, " ["91 Stat. 271" -> "/us/stat/91/271"] ".)"
+  note "/us/usc/t4/s113/note/statutoryNotes/pl.95.67/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 95–67, § 1(c)" -> "/us/pl/95/67/s1/c"] ", July 19, 1977, " ["91 Stat. 271" -> "/us/stat/91/271"] ", provided that:"
+    quoted "/us/pl/95/67/s1/c" {
+      p "“The amendments made by subsections (a) and (b) [enacting this section and amending analysis preceding " ["section 101 of this title" -> "/us/usc/t4/s101"] "] shall be effective with respect to all taxable years, whether beginning before, on, or after the date of the enactment of this Act [July 19, 1977].”"
+    }
+    hash "11ceb3f47d19dc8c9eeb1e802f01512aebeec68c4b1483ea209d794d32d72456"
+  }
+  note "/us/usc/t4/s113/note/statutoryNotes/pl.100.202/residence-of-members-of-congress-for-state-personal-property" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Residence of Members of Congress for State Personal Property Tax on Motor Vehicles"
+    p ["Pub. L. 99–190, § 101(c) [H.R. 3067, § 131]" -> "/us/pl/99/190/s101/c/s3067"] ", Dec. 19, 1985, " ["99 Stat. 1224" -> "/us/stat/99/1224"] "; " ["Pub. L. 100–202, § 106" -> "/us/pl/100/202/s106"] ", Dec. 22, 1987, " ["101 Stat. 1329–433" -> "/us/stat/101/1329-433"] ", provided that:"
+    quoted "/us/pl/100/202/s106" {
+      level subsection {
+        num "a" "“(a)"
+        content "No State, or political subdivision thereof, in which a Member of Congress maintains a place of abode for purposes of attending sessions of Congress may impose a personal property tax with respect to any motor vehicle owned by such Member (or by the spouse of such Member) unless such Member represents such State or a district in such State."
+      }
+      level subsection {
+        num "b" "“(b)"
+        chapeau "For purposes of this section—"
+        level paragraph {
+          num "1" "“(1)"
+          content "the term ‘Member of Congress’ includes the delegates from the District of Columbia, Guam, and the Virgin Islands, and the Resident Commissioner from Puerto Rico;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the term ‘State’ includes the District of Columbia; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "the term ‘personal property tax’ means any tax imposed on an annual basis and levied on, with respect to, or measured by, the market value or assessed value of an item of personal property."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        content "This section shall apply to all taxable periods beginning on or after January 1, 1985.”"
+      }
+    }
+    hash "6ca2fd213285de0dcb692c9730d457287f7d93dcd26b54a1ca02f9b2f6de31c4"
+  }
+  definition "/us/usc/t4/s113/b/1" {
+    term "Member of Congress"
+    kind includes
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  definition "/us/usc/t4/s113/b/2" {
+    term "State"
+    kind includes
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "cf978fc4b3e6d144765380a12afc9f6ac8053a3a1857720a26c0bc204f323320"
+    enacted "a116bb86195618853b2e41f14f548da41425d9c5a5ea21d98a164be04f6e73f0"
+    editorial "0c5ba4a1b93ce22a33e19dcd784ca84c43efc9db5b541b594fb0dbe4391c0bf7"
+  }
+}

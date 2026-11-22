@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t12/s16" {
+  within "/us/usc/t12/ch1"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s16" section {
+    num "16" "§ 16."
+    heading "Funding of Office"
+    content {
+      p "The Comptroller of the Currency may collect an assessment, fee, or other charge from any entity described in " ["section 1813(q)(1) of this title" -> "/us/usc/t12/s1813/q/1"] ", as the Comptroller determines is necessary or appropriate to carry out the responsibilities of the Office of the Comptroller of the Currency. In establishing the amount of an assessment, fee, or charge collected from an entity under this section, the Comptroller of the Currency may take into account the nature and scope of the activities of the entity, the amount and type of assets that the entity holds, the financial and managerial condition of the entity, and any other factor, as the Comptroller of the Currency determines is appropriate. Funds derived from any assessment, fee, or charge collected or payment made pursuant to this section may be deposited by the Comptroller of the Currency in accordance with the provisions of " ["section 192 of this title" -> "/us/usc/t12/s192"] ". Such funds shall not be construed to be Government funds or appropriated monies, and shall not be subject to apportionment for purposes of chapter 15 of title 31 or any other provision of law. The authority of the Comptroller of the Currency under this section shall be in addition to the authority under subchapter XV of chapter 3."
+      p "The Comptroller of the Currency shall have sole authority to determine the manner in which the obligations of the Office of the Comptroller of the Currency shall be incurred and its disbursements and expenses allowed and paid, in accordance with this section, except as provided in chapter 71 of title 5 (with respect to compensation)."
+    }
+    hash "3b53b4d854ef08f511493eb3473c17d93f4bf8d3bcf2604248679a15e5d39458"
+  }
+  credit "(R.S. § 5240A, as added " ["Pub. L. 111–203, title III, § 318(b)" -> "/us/pl/111/203/tIII/s318/b"] ", July 21, 2010, " ["124 Stat. 1526" -> "/us/stat/124/1526"] ".)"
+  note "/us/usc/t12/s16/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Subchapter XV of chapter 3, referred to in first par., was in the original a reference to section 5240 of the Revised Statutes."
+    hash "620546cce07f9727a6243046d8cf20714c721fd0ff116e64da296e97a9fc0346"
+  }
+  note "/us/usc/t12/s16/note/statutoryNotes/pl.111.203/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 111–203, title III, § 318(e)" -> "/us/pl/111/203/tIII/s318/e"] ", July 21, 2010, " ["124 Stat. 1527" -> "/us/stat/124/1527"] ", provided that:"
+    quoted "/us/pl/111/203/tIII/s318/e" {
+      p "“This section [enacting this section and amending sections 248, 481, 482, and 1820 of this title], and the amendments made by this section, shall take effect on the transfer date.”"
+    }
+    p "[For definition of “transfer date” as used in " ["section 318(e) of Pub. L. 111–203" -> "/us/pl/111/203/s318/e"] ", set out above, see " ["section 5301 of this title" -> "/us/usc/t12/s5301"] ".]"
+    hash "0670be13ed34b246d29424aa61c894eb4daed2dd23926887c80f1bc1bd804de7"
+  }
+  layers {
+    operative "3b53b4d854ef08f511493eb3473c17d93f4bf8d3bcf2604248679a15e5d39458"
+    enacted "68d4a46bfe294088f5408f3c963181e4544498ca56dbac83a9efb3bd864698b6"
+    editorial "8b75cd15f37f306a582879d8102805ac88860685fb93c83408673793fef2590a"
+  }
+}

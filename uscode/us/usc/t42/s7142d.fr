@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t42/s7142d" {
+  within "/us/usc/t42/ch84/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7142d" section {
+    num "7142d" "§ 7142d."
+    heading "Definitions"
+    chapeau "For purposes of sections 7142a to 7142d of this title:"
+    provision "/us/usc/t42/s7142d/1" paragraph {
+      num "1" "(1)"
+      heading "Museum"
+      content "The term “Museum” means the museum operated by the Secretary of Energy and located at 300 South Tulane Avenue in Oak Ridge, Tennessee."
+      hash "7376357c57998c18161fbabef0359c2cc15e04c5c2aad3351d0c9c22b97b382b"
+    }
+    provision "/us/usc/t42/s7142d/2" paragraph {
+      num "2" "(2)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Energy or a designated representative of the Secretary."
+      hash "23829fe614545afd95a3b749ff4cd77ab71a0da99ba911087d08de3d6e50fe94"
+    }
+    hash "a542737aeadb5a8862dd00b425683680f5d3cb2d86a5fce0adb47d657863d22b"
+  }
+  credit "(" ["Pub. L. 106–554, § 1(a)(4) [div. B, title IV, § 404]" -> "/us/pl/106/554/s1/a/4/dB/tIV/s404"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–268.)"
+  note "/us/usc/t42/s7142d/note/editorialNotes/pl.106.554/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Sections 7142a to 7142d of this title, referred to in text, was in the original “this Act”, and was translated as reading “this title”, meaning § 1(a)(4) [div. B, title IV] of " ["Pub. L. 106–554" -> "/us/pl/106/554"] ", which enacted sections 7142a to 7142d of this title, to reflect the probable intent of Congress."
+    hash "6863a15ac2209a490c3f5c63746218f8084fe3481ecbeff24f1b94608eccdad8"
+  }
+  note "/us/usc/t42/s7142d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Miscellaneous Appropriations Act, 2001, and also as part of the Consolidated Appropriations Act, 2001, and not as part of the Department of Energy Organization Act which comprises this chapter."
+    hash "c2e9046b9ce549550a55cc62f2c0fcb19a4d7babd2ace44e637686944758d88e"
+  }
+  definition "/us/usc/t42/s7142d/1" {
+    term "Museum"
+    kind means
+    words "For purposes of sections 7142a to 7142d of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t42/s7142d/2" {
+    term "Secretary"
+    kind means
+    words "For purposes of sections 7142a to 7142d of this title"
+    basis unresolved
+  }
+  layers {
+    operative "a542737aeadb5a8862dd00b425683680f5d3cb2d86a5fce0adb47d657863d22b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8796e672fffb3f9772bedfebb45e4eaa26a5bd2630fef3ddfd9afc4d5d5b9ee9"
+  }
+}

@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t38/s7732A" {
+  within "/us/usc/t38/ptV/ch77/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7732A" section {
+    num "7732A" "§ 7732A."
+    heading "Employee certification"
+    provision "/us/usc/t38/s7732A/a" subsection {
+      num "a" "(a)"
+      heading "Development of Certification Examination.—"
+      provision "/us/usc/t38/s7732A/a/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary shall provide for an examination of appropriate employees and managers of the Veterans Benefits Administration who are responsible for processing claims for compensation and pension benefits under the laws administered by the Secretary."
+        hash "e6ec4e8036cab657b4ca0134423d6e52539c079618b9b6854204da480019145e"
+      }
+      provision "/us/usc/t38/s7732A/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "In developing the examination required by paragraph (1), the Secretary shall—"
+        provision "/us/usc/t38/s7732A/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "consult with appropriate individuals or entities, including examination development experts, interested stakeholders, and employee representatives; and"
+          hash "e1e1f69dfbb477e024f4e7062de662221d35e43708adccbe9fde9b463af10f44"
+        }
+        provision "/us/usc/t38/s7732A/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "consider the data gathered and produced under " ["section 7731(c)(3) of this title" -> "/us/usc/t38/s7731/c/3"] "."
+          hash "7a5d0def06ba5024c969816b55708738c1401036ce73ba4075dee4618fde9042"
+        }
+        hash "89f9212efe839a44246b4fe1a667e22111caec70073b4b161e8b019d49c93e6c"
+      }
+      hash "d909fdb53468e9a9894dd65a78e04c7b38d77c741bc99b3287011660b6f116c9"
+    }
+    provision "/us/usc/t38/s7732A/b" subsection {
+      num "b" "(b)"
+      heading "Employee and Manager Requirement.—"
+      content "The Secretary shall require appropriate employees and managers of the Veterans Benefits Administration who are responsible for processing claims for compensation and pension benefits under the laws administered by the Secretary to take the examination provided under subsection (a)."
+      hash "3a1612eeef6167a86c81edfbe5b40993134f4d9a2366e7dfe770ddf471982c6b"
+    }
+    hash "20eb4f63e20a4209905a1c914b0991dc0290760cb4cc601edf7a13824bc2674b"
+  }
+  credit "(Added " ["Pub. L. 110–389, title II, § 225(a)(1)" -> "/us/pl/110/389/tII/s225/a/1"] ", Oct. 10, 2008, " ["122 Stat. 4158" -> "/us/stat/122/4158"] ".)"
+  note "/us/usc/t38/s7732A/note/statutoryNotes/pl.110.389/deadlines-for-implementation" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Deadlines for Implementation"
+    p ["Pub. L. 110–389, title II, § 225(a)(3)" -> "/us/pl/110/389/tII/s225/a/3"] ", Oct. 10, 2008, " ["122 Stat. 4158" -> "/us/stat/122/4158"] ", provided that:"
+    quoted "/us/pl/110/389/tII/s225/a/3" {
+      p "“The Secretary of Veterans Affairs shall—"
+      level subparagraph {
+        num "A" "“(A)"
+        content "develop an updated certification examination required under " ["section 7732A of title 38" -> "/us/usc/t38/s7732A"] ", United States Code, as added by subsection (a), not later than one year after the date of the enactment of this Act [Oct. 10, 2008]; and"
+      }
+      level subparagraph {
+        num "B" "“(B)"
+        content "begin administering such certification examination required under such section not later than 90 days after the date on which the development of such certification examination is complete.”"
+      }
+    }
+    hash "20d5192a07567fe690fabfd8be9ddb85850c43987f02af5ba1dd3deb9d7bb137"
+  }
+  layers {
+    operative "20eb4f63e20a4209905a1c914b0991dc0290760cb4cc601edf7a13824bc2674b"
+    enacted "daad46921b4473771f8ce56ec07dbd5f3192352c79611210df142bc354cae14d"
+    editorial "e07b2c925ae3c2c6944942c1c44acd539da1866d1c29497ec7ed42c87bdd9ba5"
+  }
+}

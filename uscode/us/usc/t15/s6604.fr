@@ -1,0 +1,119 @@
+edition 2
+module "/us/usc/t15/s6604" {
+  within "/us/usc/t15/ch92"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s6604" section {
+    num "6604" "§ 6604."
+    heading "Punitive damages limitations"
+    provision "/us/usc/t15/s6604/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "In any Y2K action in which punitive damages are permitted by applicable law, the defendant shall not be liable for punitive damages unless the plaintiff proves by clear and convincing evidence that the applicable standard for awarding damages has been met."
+      hash "67678c55c34211b8916a2f82fd7e54753396017d24937edfedf2a58512b7150a"
+    }
+    provision "/us/usc/t15/s6604/b" subsection {
+      num "b" "(b)"
+      heading "Caps on punitive damages"
+      provision "/us/usc/t15/s6604/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Subject to the evidentiary standard established by subsection (a), punitive damages permitted under applicable law against a defendant described in paragraph (2) in a Y2K action may not exceed the lesser of—"
+        provision "/us/usc/t15/s6604/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "three times the amount awarded for compensatory damages; or"
+          hash "c06db982b1bc4bcc59c296ad814cfdecf0727e62d7ec11a279333b731b85215a"
+        }
+        provision "/us/usc/t15/s6604/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "$250,000."
+          hash "eaceb7dd70322bfe81bba379b7ef69267763f5fea6d89b9ef9ffd50f0771cb8f"
+        }
+        hash "9f1410a43770b65e5593dfa9f7beb3a6812c8ff0c834e1aa1ee4db9983c42156"
+      }
+      provision "/us/usc/t15/s6604/b/2" paragraph {
+        num "2" "(2)"
+        heading "Defendant described"
+        chapeau "A defendant described in this paragraph is a defendant—"
+        provision "/us/usc/t15/s6604/b/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "who—"
+          provision "/us/usc/t15/s6604/b/2/A/i" clause {
+            num "i" "(i)"
+            content "is sued in his or her capacity as an individual; and"
+            hash "e1b3a194be4943bb3dffab302a53bf97a2e918b59f54c4567debe1cd16a093b2"
+          }
+          provision "/us/usc/t15/s6604/b/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "whose net worth does not exceed $500,000; or"
+            hash "2176581cbf2633d5268cdffaa46c74dd66ce5c9fe4b7d49c3dc43c16ecefef4d"
+          }
+          hash "0882c8171aa999550e0b5060b3e6c2ff1cf3b9c2bc785133588218b672baa5e4"
+        }
+        provision "/us/usc/t15/s6604/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "that is an unincorporated business, a partnership, corporation, association, or organization, with fewer than 50 full-time employees."
+          hash "666939c5116d0dd275d8fdbaf26052880ca90deeeb3b6caace0395a46654ce83"
+        }
+        hash "704a8052f67d9f56dbe293f57648598018258843c53c54be28f7c1159c940a9a"
+      }
+      provision "/us/usc/t15/s6604/b/3" paragraph {
+        num "3" "(3)"
+        heading "No cap if injury specifically intended"
+        content "Paragraph (1) does not apply if the plaintiff establishes by clear and convincing evidence that the defendant acted with specific intent to injure the plaintiff."
+        hash "f53e3ebdf71aec8e8d4ef06fdfddf593a301e28ace4e28186e352fdd30bb960b"
+      }
+      hash "f5382aa5b423953c5f7f86b6cfea949ca92b3449426058cd8766a16f25875b8d"
+    }
+    provision "/us/usc/t15/s6604/c" subsection {
+      num "c" "(c)"
+      heading "Government entities"
+      content "Punitive damages in a Y2K action may not be awarded against a government entity."
+      hash "adf84cb409e16d543e2465dd6c6d1b473f0ad4a7665944508b71c2b9172b1ee8"
+    }
+    provision "/us/usc/t15/s6604/d" subsection {
+      num "d" "(d)"
+      heading "Institutions of higher education"
+      provision "/us/usc/t15/s6604/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Subject to paragraph (2), punitive damages in a Y2K action may not be awarded against an instituion" mark "1" 1 " of higher education as defined in " ["section 1001(a) of title 20" -> "/us/usc/t20/s1001/a"] "."
+        hash "12be61898040103b7dda82eaa70563fafb78e8691c9c193e48744fa6e2536fe6"
+      }
+      provision "/us/usc/t15/s6604/d/2" paragraph {
+        num "2" "(2)"
+        heading "Exception"
+        chapeau "Paragraph (1) shall not apply to an institution of higher education if the Y2K failure in the Y2K action occurred in a computer-based student financial aid system of that institution of higher education, and the institution—"
+        provision "/us/usc/t15/s6604/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "has passed Y2K data exchange testing with the Department of Education; or"
+          hash "39681d01f21641782113ce498a8a35763bc3037d9d3bd0a07cc9fee646aeb4d6"
+        }
+        provision "/us/usc/t15/s6604/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "is not or was not in the process of performing data exchange testing with the Department of Education at the time the Department terminates such testing."
+          hash "1e900bdcc3ebb46bc75e683ecdfbaa076982af7c7388751594ebbc3db96f7d05"
+        }
+        hash "abdb2f1cb17ea0681dfae71c1b4482f08e8b489c748c92e546a9e9c7694d12b4"
+      }
+      hash "c5cc782a0a8cd943b3dc21a08e5336287df06d77875e84e61f3d132242d997b8"
+    }
+    hash "85e58778f7f2a66d29e16ef26b2a894da61bb4a7a161d0018d5f696412e81783"
+  }
+  credit "(" ["Pub. L. 106–37, § 5" -> "/us/pl/106/37/s5"] ", July 20, 1999, " ["113 Stat. 192" -> "/us/stat/113/192"] "; " ["Pub. L. 106–113, div. B, § 1000(a)(4) [title III, § 311]" -> "/us/pl/106/113/dB/s1000/a/4/tIII/s311"] ", Nov. 29, 1999, " ["113 Stat. 1535" -> "/us/stat/113/1535"] ", 1501A–265.)"
+  note "/us/usc/t15/s6604/note/editorialNotes/pl.106.113/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1999—Subsec. (d). " ["Pub. L. 106–113" -> "/us/pl/106/113"] " added subsec. (d)."
+    hash "b40b8585677b7da723bc5ae6f25cf8b5f181105cab8543fd7096f17b4bf195f8"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “institution”."
+  }
+  layers {
+    operative "85e58778f7f2a66d29e16ef26b2a894da61bb4a7a161d0018d5f696412e81783"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5688e1dae9ec79e2de9d1f156b1c0d8155cd4eb84a8c605748c98614817e4f20"
+  }
+}

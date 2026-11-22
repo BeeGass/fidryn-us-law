@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t15/s7604" {
+  within "/us/usc/t15/ch102"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7604" section {
+    num "7604" "§ 7604."
+    heading "Expiration of contact lens prescriptions"
+    provision "/us/usc/t15/s7604/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "A contact lens prescription shall expire—"
+      provision "/us/usc/t15/s7604/a/1" paragraph {
+        num "1" "(1)"
+        content "on the date specified by the law of the State in which the prescription was written, if that date is one year or more after the issue date of the prescription;"
+        hash "3c63625061596568d3aac616d40c22a534a7e69238f811edf8337a4532f29ee3"
+      }
+      provision "/us/usc/t15/s7604/a/2" paragraph {
+        num "2" "(2)"
+        content "not less than one year after the issue date of the prescription if such State law specifies no date or a date that is less than one year after the issue date of the prescription; or"
+        hash "705d787dd1bf3d548dd612f7e5c1edeb1d95e47370b29a6f3292397a6f38f87d"
+      }
+      provision "/us/usc/t15/s7604/a/3" paragraph {
+        num "3" "(3)"
+        content "notwithstanding paragraphs (1) and (2), on the date specified by the prescriber, if that date is based on the medical judgment of the prescriber with respect to the ocular health of the patient."
+        hash "50cd248782b338dc3c343e1bb5486e00035ac5ef226601d468b8d1276bfd8dfc"
+      }
+      hash "4462e8afc80d4b065d6dbf058abe58608f8107831d892ed2f25f28d53534a9ab"
+    }
+    provision "/us/usc/t15/s7604/b" subsection {
+      num "b" "(b)"
+      heading "Special rules for prescriptions of less than 1 year"
+      content "If a prescription expires in less than 1 year, the reasons for the judgment referred to in subsection (a)(3) shall be documented in the patient’s medical record. In no circumstance shall the prescription expiration date be less than the period of time recommended by the prescriber for a reexamination of the patient that is medically necessary."
+      hash "c55ac59834534738572817138d525a5fadc5efc0a8fdc5e980fbc07dda9d2066"
+    }
+    provision "/us/usc/t15/s7604/c" subsection {
+      num "c" "(c)"
+      heading "Definition"
+      content "As used in this section, the term “issue date” means the date on which the patient receives a copy of the prescription."
+      hash "0c76e69f62f221dd29a974f93a92eb3dcb1898092338cc4074a27230cb5f5e5b"
+    }
+    hash "d5d0505f6700ca28f1e4ebeb7391608c7502bbe27d124f2835ade40ba200dc12"
+  }
+  credit "(" ["Pub. L. 108–164, § 5" -> "/us/pl/108/164/s5"] ", Dec. 6, 2003, " ["117 Stat. 2025" -> "/us/stat/117/2025"] ".)"
+  note "/us/usc/t15/s7604/note/statutoryNotes/pl.108.164/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 60 days after Dec. 6, 2003, see " ["section 12 of Pub. L. 108–164" -> "/us/pl/108/164/s12"] ", set out as a note under " ["section 7601 of this title" -> "/us/usc/t15/s7601"] "."
+    hash "79717cb4f4db379efe8503c8061c787174d3aa961f6cd5c97fd1057dfeeca769"
+  }
+  definition "/us/usc/t15/s7604/c" {
+    term "issue date"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t15/s7604"
+    basis restated
+  }
+  layers {
+    operative "d5d0505f6700ca28f1e4ebeb7391608c7502bbe27d124f2835ade40ba200dc12"
+    enacted "81a3063eae81d17e83460985871c479f0e5a8cb273aabf25addd9077fc28c56b"
+    editorial "80d423582bf5da9ab7a06e4c958d7c5aa3d1fd9811dcb33f6c3bc85381a4462c"
+  }
+}

@@ -1,0 +1,284 @@
+edition 2
+module "/us/usc/t26/s2" {
+  within "/us/usc/t26/stA/ch1/schA/ptI"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s2" section {
+    num "2" "§ 2."
+    heading "Definitions and special rules"
+    provision "/us/usc/t26/s2/a" subsection {
+      num "a" "(a)"
+      heading "Definition of surviving spouse"
+      provision "/us/usc/t26/s2/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "For purposes of section 1, the term “surviving spouse” means a taxpayer—"
+        provision "/us/usc/t26/s2/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "whose spouse died during either of his two taxable years immediately preceding the taxable year, and"
+          hash "9cb0ed02016ace1e8d9cce6f1018b34d1a2ee5ddef2410c93dba4ddc268bf3b2"
+        }
+        provision "/us/usc/t26/s2/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "who maintains as his home a household which constitutes for the taxable year the principal place of abode (as a member of such household) of a dependent (i) who (within the meaning of section 152, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof) is a son, stepson, daughter, or stepdaughter of the taxpayer, and (ii) with respect to whom the taxpayer is entitled to a deduction for the taxable year under section 151."
+          hash "fc266d4ad1d80da218ba321e5191420bb350751f46b1a48b1f11d3b2ad665740"
+        }
+        continuation "For purposes of this paragraph, an individual shall be considered as maintaining a household only if over half of the cost of maintaining the household during the taxable year is furnished by such individual."
+        hash "6685078cad7f80df1d8322257410abe261455e58b56e6ca72caa6a47696eb015"
+      }
+      provision "/us/usc/t26/s2/a/2" paragraph {
+        num "2" "(2)"
+        heading "Limitations"
+        chapeau "Notwithstanding paragraph (1), for purposes of section 1 a taxpayer shall not be considered to be a surviving spouse—"
+        provision "/us/usc/t26/s2/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "if the taxpayer has remarried at any time before the close of the taxable year, or"
+          hash "32b9875ff646b09d197dce8c188c38f3699afb91f7940385501ba5fb8733917a"
+        }
+        provision "/us/usc/t26/s2/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "unless, for the taxpayer’s taxable year during which his spouse died, a joint return could have been made under the provisions of section 6013 (without regard to subsection (a)(3) thereof)."
+          hash "4c964da7a8635fb10d86ed56de15d957e35ff7c3bdfc756921b983e4df80c908"
+        }
+        hash "a48f99f41435f5d0372a919538374e2abc3a013301db0a0b47f30381a8f5d885"
+      }
+      provision "/us/usc/t26/s2/a/3" paragraph {
+        num "3" "(3)"
+        heading "Special rule where deceased spouse was in missing status"
+        chapeau "If an individual was in a missing status (within the meaning of section 6013(f)(3)) as a result of service in a combat zone (as determined for purposes of section 112) and if such individual remains in such status until the date referred to in subparagraph (A) or (B), then, for purposes of paragraph (1)(A), the date on which such individual died shall be treated as the earlier of the date determined under subparagraph (A) or the date determined under subparagraph (B):"
+        provision "/us/usc/t26/s2/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "the date on which the determination is made under " ["section 556 of title 37" -> "/us/usc/t37/s556"] " of the United States Code or under " ["section 5566 of title 5" -> "/us/usc/t5/s5566"] " of such Code (whichever is applicable) that such individual died while in such missing status, or"
+          hash "28edfac69226fc64338a837813c3d88ad68a36a19cb0b83bab0eece2bde891a5"
+        }
+        provision "/us/usc/t26/s2/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "except in the case of the combat zone designated for purposes of the Vietnam conflict, the date which is 2 years after the date designated under section 112 as the date of termination of combatant activities in that zone."
+          hash "234f1cfef4620b2d2d67deb2f21620d16dbe086f924fb8792017b4bd7f9d0479"
+        }
+        hash "6509c91f5674bd7d013cdc60430d2fbd7f755cd2b15974e7926e7dd81eea510c"
+      }
+      hash "3421ce6282b1ada0f24f8cd53bf21802a7409ed652dc7c29bb21f568b0d491ba"
+    }
+    provision "/us/usc/t26/s2/b" subsection {
+      num "b" "(b)"
+      heading "Definition of head of household"
+      provision "/us/usc/t26/s2/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "For purposes of this subtitle, an individual shall be considered a head of a household if, and only if, such individual is not married at the close of his taxable year, is not a surviving spouse (as defined in subsection (a)), and either—"
+        provision "/us/usc/t26/s2/b/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "maintains as his home a household which constitutes for more than one-half of such taxable year the principal place of abode, as a member of such household, of—"
+          provision "/us/usc/t26/s2/b/1/A/i" clause {
+            num "i" "(i)"
+            chapeau "a qualifying child of the individual (as defined in section 152(c), determined without regard to section 152(e)), but not if such child—"
+            provision "/us/usc/t26/s2/b/1/A/i/I" subclause {
+              num "I" "(I)"
+              content "is married at the close of the taxpayer’s taxable year, and"
+              hash "539afedc265781ff55127ae4e86c8c6ca6297148151a10c03622ffbf2e9e04be"
+            }
+            provision "/us/usc/t26/s2/b/1/A/i/II" subclause {
+              num "II" "(II)"
+              content "is not a dependent of such individual by reason of section 152(b)(2) or 152(b)(3), or both, or"
+              hash "8136e1a14f441b88dda76d74a6c425cc98ffb54ce795c082dc05249a7e034526"
+            }
+            hash "0bc853c389d4659a3af1977d31eb62a32a58d2aeb6ea3e8555979e58458e44d3"
+          }
+          provision "/us/usc/t26/s2/b/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "any other person who is a dependent of the taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such person under section 151, or"
+            hash "2a7ac58e8e3997213ac3a7a7402a0f385ead13004ac028ad5a60cf1edf620145"
+          }
+          hash "6ec5acd50cc5c0c7a62c0a36e3dff550355b7b8313097973f4a84f081b812d7e"
+        }
+        provision "/us/usc/t26/s2/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "maintains a household which constitutes for such taxable year the principal place of abode of the father or mother of the taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such father or mother under section 151."
+          hash "3c1951de0fc509abbb671cda8cf113a58b63cc64eca0fb6cbfafc71f055b64fc"
+        }
+        continuation "For purposes of this paragraph, an individual shall be considered as maintaining a household only if over half of the cost of maintaining the household during the taxable year is furnished by such individual."
+        hash "eb30e19f1fab5621e1d75d26f12c7421a116feb78340734fc2c5560571c05be9"
+      }
+      provision "/us/usc/t26/s2/b/2" paragraph {
+        num "2" "(2)"
+        heading "Determination of status"
+        chapeau "For purposes of this subsection—"
+        provision "/us/usc/t26/s2/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "an individual who is legally separated from his spouse under a decree of divorce or of separate maintenance shall not be considered as married;"
+          hash "2859590cce7717c452129d83cb8828d5111b6920cca02de6fe4dccfe521638bd"
+        }
+        provision "/us/usc/t26/s2/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "a taxpayer shall be considered as not married at the close of his taxable year if at any time during the taxable year his spouse is a nonresident alien; and"
+          hash "0335e3874ac3e6f1a80b9b1571319885ecfdd41c9dfebc300f4117deba2f752d"
+        }
+        provision "/us/usc/t26/s2/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "a taxpayer shall be considered as married at the close of his taxable year if his spouse (other than a spouse described in subparagraph (B)) died during the taxable year."
+          hash "64dbab501b18543094cfff3eba3f559b2799977bcfa219b839e3ef25105edd17"
+        }
+        hash "f25550948a8fffdbc4627816e4551e843318f845282ff16d89154ad9a656e36a"
+      }
+      provision "/us/usc/t26/s2/b/3" paragraph {
+        num "3" "(3)"
+        heading "Limitations"
+        chapeau "Notwithstanding paragraph (1), for purposes of this subtitle a taxpayer shall not be considered to be a head of a household—"
+        provision "/us/usc/t26/s2/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "if at any time during the taxable year he is a nonresident alien; or"
+          hash "9ea95021f21819e3a33b8c026baa9c6af16c1f1cabad17ed9a29da33458e8ac5"
+        }
+        provision "/us/usc/t26/s2/b/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "by reason of an individual who would not be a dependent for the taxable year but for—"
+          provision "/us/usc/t26/s2/b/3/B/i" clause {
+            num "i" "(i)"
+            content "subparagraph (H) of section 152(d)(2), or"
+            hash "daac8e1e685b4c38522530e5535ef2aab455d7bc0571278c9d4345b0f4f2aa1d"
+          }
+          provision "/us/usc/t26/s2/b/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "paragraph (3) of section 152(d)."
+            hash "2661500eb40a9e14b63fbd3bf66342ea963c4b31e11f446f1299403593910cb3"
+          }
+          hash "9e3b9b96c7220df1645ca081ddd0a6d8542e3766ae77cecb48334e1b67a6bbef"
+        }
+        hash "47351b94f7242ccd5a53cdd2b37d87ca231bf01348ed63212af717465d9b0829"
+      }
+      hash "dac051776da34516ed9cb71f2b9c2ab734b23ea9c1a120c1624a02733017b203"
+    }
+    provision "/us/usc/t26/s2/c" subsection {
+      num "c" "(c)"
+      heading "Certain married individuals living apart"
+      content "For purposes of this part, an individual shall be treated as not married at the close of the taxable year if such individual is so treated under the provisions of section 7703(b)."
+      hash "c5aee67a8829271c4a595b2ad844f009dfe4ae0397c98d864d4da0b167bea532"
+    }
+    provision "/us/usc/t26/s2/d" subsection {
+      num "d" "(d)"
+      heading "Nonresident aliens"
+      content "In the case of a nonresident alien individual, the taxes imposed by sections 1 and 55 shall apply only as provided by section 871 or 877."
+      hash "49286d56577fb9b7a0663325802414ff9d9c5b675dacbf8c132f9f57a335810e"
+    }
+    provision "/us/usc/t26/s2/e" subsection {
+      num "e" "(e)"
+      heading "Cross reference"
+      content "For definition of taxable income, see section 63."
+      hash "9971f46c26bfa5a2e6d6d88c8b288524b654b463f88e25f441346061e37e6405"
+    }
+    hash "90b057f7697110c23971adc976b79f3604fb1b9ba2179ae90826fbfe710361bb"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 8" -> "/us/stat/68A/8"] "; " ["Pub. L. 88–272, title I, § 112(b)" -> "/us/pl/88/272/tI/s112/b"] ", Feb. 26, 1964, " ["78 Stat. 24" -> "/us/stat/78/24"] "; " ["Pub. L. 91–172, title VIII, § 803(b)" -> "/us/pl/91/172/tVIII/s803/b"] ", Dec. 30, 1969, " ["83 Stat. 682" -> "/us/stat/83/682"] "; " ["Pub. L. 93–597, § 3(b)" -> "/us/pl/93/597/s3/b"] ", Jan. 2, 1975, " ["88 Stat. 1951" -> "/us/stat/88/1951"] "; " ["Pub. L. 94–455, title XIX, § 1901(a)(1)" -> "/us/pl/94/455/tXIX/s1901/a/1"] ", (b)(9), Oct. 4, 1976, " ["90 Stat. 1764" -> "/us/stat/90/1764"] ", 1795; " ["Pub. L. 94–569, § 3(a)" -> "/us/pl/94/569/s3/a"] ", Oct. 20, 1976, " ["90 Stat. 2699" -> "/us/stat/90/2699"] "; " ["Pub. L. 97–448, title III, § 307(a)" -> "/us/pl/97/448/tIII/s307/a"] ", Jan. 12, 1983, " ["96 Stat. 2407" -> "/us/stat/96/2407"] "; " ["Pub. L. 98–369, div. A, title IV, § 423(c)(2)" -> "/us/pl/98/369/dA/tIV/s423/c/2"] ", July 18, 1984, " ["98 Stat. 801" -> "/us/stat/98/801"] "; " ["Pub. L. 99–514, title XIII, § 1301(j)(10)" -> "/us/pl/99/514/tXIII/s1301/j/10"] ", title XVII, § 1708(a)(1), Oct. 22, 1986, " ["100 Stat. 2658" -> "/us/stat/100/2658"] ", 2782; " ["Pub. L. 100–647, title I, § 1007(g)(13)(A)" -> "/us/pl/100/647/tI/s1007/g/13/A"] ", Nov. 10, 1988, " ["102 Stat. 3436" -> "/us/stat/102/3436"] "; " ["Pub. L. 108–311, title II" -> "/us/pl/108/311/tII"] ", §§ 202, 207(1), Oct. 4, 2004, " ["118 Stat. 1175" -> "/us/stat/118/1175"] ", 1177; " ["Pub. L. 109–135, title IV, § 412(a)" -> "/us/pl/109/135/tIV/s412/a"] ", Dec. 21, 2005, " ["119 Stat. 2636" -> "/us/stat/119/2636"] ".)"
+  note "/us/usc/t26/s2/note/editorialNotes/pl.109.135/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2005—Subsec. (b)(2)(C). " ["Pub. L. 109–135" -> "/us/pl/109/135"] " substituted “subparagraph (B)” for “subparagraph (C)”."
+    p "2004—Subsec. (a)(1)(B)(i). " ["Pub. L. 108–311, § 207(1)" -> "/us/pl/108/311/s207/1"] ", inserted “, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof” after “section 152”."
+    p "Subsec. (b)(1)(A)(i). " ["Pub. L. 108–311, § 202(a)" -> "/us/pl/108/311/s202/a"] ", amended cl. (i) generally. Prior to amendment, cl. (i) read as follows: “a son, stepson, daughter, or stepdaughter of the taxpayer, or a descendant of a son or daughter of the taxpayer, but if such son, stepson, daughter, stepdaughter, or descendant is married at the close of the taxpayer’s taxable year, only if the taxpayer is entitled to a deduction for the taxable year for such person under section 151 (or would be so entitled but for paragraph (2) or (4) of section 152(e)), or”."
+    p "Subsec. (b)(2). " ["Pub. L. 108–311, § 202(b)(1)" -> "/us/pl/108/311/s202/b/1"] ", redesignated subpars. (B) to (D) as (A) to (C), respectively, and struck out former subpar. (A) which read as follows: “a legally adopted child of a person shall be considered a child of such person by blood;”."
+    p "Subsec. (b)(3)(B)(i), (ii). " ["Pub. L. 108–311, § 202(b)(2)" -> "/us/pl/108/311/s202/b/2"] ", amended cls. (i) and (ii) generally. Prior to amendment, cls. (i) and (ii) read as follows:"
+    p "“(i) paragraph (9) of section 152(a), or"
+    p "“(ii) subsection (c) of section 152.”"
+    p "1988—Subsec. (d). " ["Pub. L. 100–647" -> "/us/pl/100/647"] " substituted “the taxes imposed by sections 1 and 55” for “the tax imposed by section 1”."
+    p "1986—Subsec. (a)(3)(B). " ["Pub. L. 99–514, § 1708(a)(1)" -> "/us/pl/99/514/s1708/a/1"] ", amended subpar. (B) generally. Prior to amendment, subpar. (B) read as follows: “the date which is—"
+    p "“(i) December 31, 1982, in the case of service in the combat zone designated for purposes of the Vietnam conflict, or"
+    p "“(ii) 2 years after the date designated under section 112 as the date of termination of combatant activities in that zone, in the case of any combat zone other than that referred to in clause (i).”"
+    p "Subsec. (c). " ["Pub. L. 99–514, § 1301(j)(10)" -> "/us/pl/99/514/s1301/j/10"] ", substituted “section 7703(b)” for “section 143(b)”."
+    p "1984—Subsec. (b)(1)(A). " ["Pub. L. 98–369, § 423(c)(2)(A)" -> "/us/pl/98/369/s423/c/2/A"] ", substituted “which constitutes for more than one-half of such taxable year” for “which constitutes for such taxable year”."
+    p "Subsec. (b)(1)(A)(i). " ["Pub. L. 98–369, § 423(c)(2)(B)" -> "/us/pl/98/369/s423/c/2/B"] ", inserted “(or would be so entitled but for paragraph (2) or (4) of section 152(e))”."
+    p "1983—Subsec. (a)(3)(B)(i). " ["Pub. L. 97–448" -> "/us/pl/97/448"] " substituted “December 31, 1982” for “January 2, 1978”."
+    p "1976—Subsec. (a)(3)(B). " ["Pub. L. 94–569" -> "/us/pl/94/569"] " substituted “the date which is” for “the date which is 2 years after” in provisions preceding cl. (i), substituted “January 2, 1978” for “the date of the enactment of this paragraph” in cl. (i), and substituted “2 years after the date” for “the date” in cl. (ii)."
+    p "Subsec. (b)(3)(B)(ii). " ["Pub. L. 94–455, § 1901(b)(9)" -> "/us/pl/94/455/s1901/b/9"] ", redesignated cl. (iii) as (ii) and struck out former cl. (ii) which provided that an individual who was a dependent solely by reason of par. (10) of section 152(a) would not be considered as a head of a household."
+    p "Subsec. (c). " ["Pub. L. 94–455, § 1901(a)(1)" -> "/us/pl/94/455/s1901/a/1"] ", substituted “shall be treated as not married at the close of the taxable year” for “shall not be considered as married”."
+    p "1975—Subsec. (a)(3). " ["Pub. L. 93–597" -> "/us/pl/93/597"] " added par. (3)."
+    p "1969—Subsec. (a). " ["Pub. L. 91–172" -> "/us/pl/91/172"] " redesignated subsec. (b) as (a). See sec. 1(a) of this title."
+    p "Subsec. (b). " ["Pub. L. 91–172" -> "/us/pl/91/172"] " redesignated provisions of former section 1(b)(2) to (4) of this title as subsec. (b). Former subsec. (b) redesignated (a), with minor changes."
+    p "Subsec. (c). " ["Pub. L. 91–172" -> "/us/pl/91/172"] " added subsec. (c)."
+    p "Subsec. (d). " ["Pub. L. 91–172" -> "/us/pl/91/172"] " redesignated as subsec. (d) provisions of former section 1(d) with minor changes."
+    p "Subsec. (e). " ["Pub. L. 91–172" -> "/us/pl/91/172"] " redesignated as subsec. (e) provisions of former section 1(e)."
+    p "1964—Subsec. (a). " ["Pub. L. 88–272" -> "/us/pl/88/272"] " inserted reference to section 141."
+    hash "659045f465bff407f1e5a77b549b7f2e1bf77df6f57e761bac25c313ddbb0f0c"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.108.311/effective-date-of-2004-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2004 Amendment"
+    p ["Pub. L. 108–311, title II, § 208" -> "/us/pl/108/311/tII/s208"] ", Oct. 4, 2004, " ["118 Stat. 1178" -> "/us/stat/118/1178"] ", provided that:"
+    quoted "/us/pl/108/311/tII/s208" {
+      p "“The amendments made by this title [amending this section and sections 21, 24, 25B, 32, 42, 51, 72, 105, 120, 125, 129, 132, 151 to 153, 170, 213, 220, 221, 529, 2032A, 2057, 7701, 7702B, and 7703 of this title] shall apply to taxable years beginning after December 31, 2004.”"
+    }
+    hash "45247e0ac3b089945fcfdf7460bd21756e72f2609039618e7fb5017bb7d31be8"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.100.647/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p "Amendment by " ["Pub. L. 100–647" -> "/us/pl/100/647"] " effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", to which such amendment relates, see " ["section 1019(a) of Pub. L. 100–647" -> "/us/pl/100/647/s1019/a"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "24d93af6b2e64bff540eabad2e859e9bf975d750b631b3a2060904a93ad7b935"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.99.514/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["section 1301(j)(10) of Pub. L. 99–514" -> "/us/pl/99/514/s1301/j/10"] " applicable to bonds issued after Aug. 15, 1986, except as otherwise provided, see sections 1311 to 1318 of " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", set out as an Effective Date; Transitional Rules note under " ["section 141 of this title" -> "/us/usc/t26/s141"] "."
+    p ["Pub. L. 99–514, title XVII, § 1708(b)" -> "/us/pl/99/514/tXVII/s1708/b"] ", Oct. 22, 1986, " ["100 Stat. 2783" -> "/us/stat/100/2783"] ", provided that:"
+    quoted "/us/pl/99/514/tXVII/s1708/b" {
+      p "“The amendments made by this section [amending this section and sections 692, 6013, and 7508 of this title] shall apply to taxable years beginning after December 31, 1982.”"
+    }
+    hash "8ea3a27fafe8db7d516e388a3d42fcd9804a128a2bf7cb9c89ee21d9b80fc6e0"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.98.369/effective-date-of-1984-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p ["Pub. L. 98–369, div. A, title IV, § 423(d)" -> "/us/pl/98/369/dA/tIV/s423/d"] ", July 18, 1984, " ["98 Stat. 801" -> "/us/stat/98/801"] ", provided that:"
+    quoted "/us/pl/98/369/dA/tIV/s423/d" {
+      p "“The amendments made by this section [amending this section and sections 43, 44A, 105, 143, 152, and 213 of this title] shall apply to taxable years beginning after December 31, 1984.”"
+    }
+    hash "493489bd141714b269d22e30bf25e659c97ba9879dde8303a7e9556a1c030c2f"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.94.455/effective-date-of-1976-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1976 Amendment"
+    p ["Pub. L. 94–455, title XIX, § 1901(d)" -> "/us/pl/94/455/tXIX/s1901/d"] ", Oct. 4, 1976, " ["90 Stat. 1803" -> "/us/stat/90/1803"] ", provided that:"
+    quoted "/us/pl/94/455/tXIX/s1901/d" {
+      p "“Except as otherwise expressly provided in this section, the amendments made by this section [see Tables for classification] shall apply with respect to taxable years beginning after December 31, 1976. The amendments made by subsections (a)(29) and (b)(10) shall apply with respect to taxable years ending after the date of the enactment of this Act [Oct. 4, 1976].”"
+    }
+    hash "04b7a7e23460d3d7961a7eda2db5058390013555aff89a4acb274c454b2e74a5"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.93.597/effective-date-of-1975-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1975 Amendment"
+    p "Amendment by " ["Pub. L. 93–597" -> "/us/pl/93/597"] " applicable to taxable years ending on or after Feb. 28, 1961, see " ["section 3(c) of Pub. L. 93–597" -> "/us/pl/93/597/s3/c"] ", set out as a note under " ["section 6013 of this title" -> "/us/usc/t26/s6013"] "."
+    hash "37d7c6eafa3b2bf5601cdf92bf95015f997f2b246ea27dace69ecd4941c93892"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.91.172/effective-date-of-1969-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1969 Amendment"
+    p "Amendment by " ["Pub. L. 91–172" -> "/us/pl/91/172"] " applicable to taxable years beginning after Dec. 31, 1970, except that subsec. (c) is applicable to taxable years beginning after Dec. 31, 1969, see " ["section 803(f) of Pub. L. 91–172" -> "/us/pl/91/172/s803/f"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "12e5d84554c58dabce44e16be4b647d2ec2b810f26c89c0e472ccb1ae9ae2942"
+  }
+  note "/us/usc/t26/s2/note/statutoryNotes/pl.88.272/effective-date-of-1964-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1964 Amendment"
+    p "Amendment by " ["Pub. L. 88–272" -> "/us/pl/88/272"] ", except for purposes of " ["section 21 of this title" -> "/us/usc/t26/s21"] ", effective with respect to taxable years beginning after Dec. 31, 1963, see " ["section 131 of Pub. L. 88–272" -> "/us/pl/88/272/s131"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "21483972c36cffd6cd4673e9265c531126a0a08495107656d2ef7aff418a0db6"
+  }
+  definition "/us/usc/t26/s2/a/1" {
+    term "surviving spouse"
+    kind means
+    words "For purposes of section 1"
+    basis unresolved
+  }
+  layers {
+    operative "90b057f7697110c23971adc976b79f3604fb1b9ba2179ae90826fbfe710361bb"
+    enacted "1347714f2068d3dc24bd694058d1f535ba5a41674f3fd5bb63038d175bddd0fe"
+    editorial "a2c05bef2ab9597a1327ceb34ea881d4057a1d92367df8048f0021f6424535da"
+  }
+}

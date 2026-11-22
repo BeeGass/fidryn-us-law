@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s130l" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s130l" section {
+    num "130l" "§ 130l."
+    heading "Transferred"
+    status transferred
+    hash "2c6c5c1c59fe5010553cca13028bbcabb0d499fa1aa4b848b98b8ff07181eeb3"
+  }
+  note "/us/usc/t2/s130l/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 130l was editorially reclassified as " ["section 5591 of this title" -> "/us/usc/t2/s5591"] "."
+    hash "da1e0a2ddf19031f647c60b58e467588ceedbaf0b5bea18c41cae0694cb9df19"
+  }
+  layers {
+    operative "2c6c5c1c59fe5010553cca13028bbcabb0d499fa1aa4b848b98b8ff07181eeb3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c46f7e5d8a5ea8060b68b3bb82aca8678be3cc213fe6d586141e197ef87db64d"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s490" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s490" section {
+    num "490" "§ 490."
+    heading "Transferred"
+    status transferred
+    hash "a7d14fd233ed38d18693b0b25c7bdf58d92903269f0bc29801fb704ffc1f2887"
+  }
+  note "/us/usc/t25/s490/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 490 was editorially reclassified as " ["section 5139 of this title" -> "/us/usc/t25/s5139"] "."
+    hash "0b8a35dd75abe65a678aa68eef723d8353eece1545687ffc0d3c8ab0ca1e899f"
+  }
+  layers {
+    operative "a7d14fd233ed38d18693b0b25c7bdf58d92903269f0bc29801fb704ffc1f2887"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3de9fcd456e6d01f8dc0570b40e21bdef9f515d4ed8c86dc1813810e6a6f825d"
+  }
+}

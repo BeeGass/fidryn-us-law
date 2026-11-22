@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t10/stA/ptV/sptB" {
+  within "/us/usc/t10/stA/ptV"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptV/sptB" subpart {
+    num "B" "Subpart B—"
+    heading "Acquisition Planning"
+    member "/us/usc/t10/stA/ptV/sptB/ch221"
+    member "/us/usc/t10/stA/ptV/sptB/ch222"
+    member "/us/usc/t10/stA/ptV/sptB/ch223"
+    member "/us/usc/t10/stA/ptV/sptB/ch225"
+    hash "bafd5922764361a2321be462401deaed2df319c670e2d8256d702c5fe9c30ab1"
+  }
+  note "/us/usc/t10/stA/ptV/sptB/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232, div. A, title VIII, § 801(a)" -> "/us/pl/115/232/dA/tVIII/s801/a"] ", Aug. 13, 2018, " ["132 Stat. 1827" -> "/us/stat/132/1827"] ", added subpart heading."
+    hash "56bbebc9b474b317d952e2f39295203fbb23e71781efd5abd81ad33b2bf6a063"
+  }
+  layers {
+    operative "bafd5922764361a2321be462401deaed2df319c670e2d8256d702c5fe9c30ab1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "02cf7af56b99c486ef48a4febf33a2e92906fa9570c6c783e2a00acdb62cabd5"
+  }
+}

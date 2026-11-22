@@ -1,0 +1,286 @@
+edition 2
+module "/us/usc/t42/s1320d" {
+  within "/us/usc/t42/ch7/schXI/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s1320d" section {
+    num "1320d" "§ 1320d."
+    heading "Definitions"
+    chapeau "For purposes of this part:"
+    provision "/us/usc/t42/s1320d/1" paragraph {
+      num "1" "(1)"
+      heading "Code set"
+      content "The term “code set” means any set of codes used for encoding data elements, such as tables of terms, medical concepts, medical diagnostic codes, or medical procedure codes."
+      hash "601a98b8bf575c10709f677b6bb6fff0a77ba48a6ad2b4c3e21c2e8d88d8e87b"
+    }
+    provision "/us/usc/t42/s1320d/2" paragraph {
+      num "2" "(2)"
+      heading "Health care clearinghouse"
+      content "The term “health care clearinghouse” means a public or private entity that processes or facilitates the processing of nonstandard data elements of health information into standard data elements."
+      hash "8252120b7ca3c0a706de5b587654b1c51ae3c0a16a0a224e4db87e6a85481e30"
+    }
+    provision "/us/usc/t42/s1320d/3" paragraph {
+      num "3" "(3)"
+      heading "Health care provider"
+      content "The term “health care provider” includes a provider of services (as defined in " ["section 1395x(u) of this title" -> "/us/usc/t42/s1395x/u"] "), a provider of medical or other health services (as defined in " ["section 1395x(s) of this title" -> "/us/usc/t42/s1395x/s"] "), and any other person furnishing health care services or supplies."
+      hash "818dad8a5baf0ae3733d55d8b9242ff8605bd60b59782c2a157664688ca80b7b"
+    }
+    provision "/us/usc/t42/s1320d/4" paragraph {
+      num "4" "(4)"
+      heading "Health information"
+      chapeau "The term “health information” means any information, whether oral or recorded in any form or medium, that—"
+      provision "/us/usc/t42/s1320d/4/A" subparagraph {
+        num "A" "(A)"
+        content "is created or received by a health care provider, health plan, public health authority, employer, life insurer, school or university, or health care clearinghouse; and"
+        hash "65c728345924c54390f4c4c406f4063157c1f2714bf20ea6fb1f3a261de8f3d7"
+      }
+      provision "/us/usc/t42/s1320d/4/B" subparagraph {
+        num "B" "(B)"
+        content "relates to the past, present, or future physical or mental health or condition of an individual, the provision of health care to an individual, or the past, present, or future payment for the provision of health care to an individual."
+        hash "7348e942fb5735c7b1e3e54b2392c1ee386d31bbe843ec8a9d591cd48ff62244"
+      }
+      hash "f895addc9d9de6fc4199c6cc528981b09ef3a7e989c80f0ded180fbd554b3be4"
+    }
+    provision "/us/usc/t42/s1320d/5" paragraph {
+      num "5" "(5)"
+      heading "Health plan"
+      chapeau "The term “health plan” means an individual or group plan that provides, or pays the cost of, medical care (as such term is defined in " ["section 300gg–91 of this title" -> "/us/usc/t42/s300gg–91"] "). Such term includes the following, and any combination thereof:"
+      provision "/us/usc/t42/s1320d/5/A" subparagraph {
+        num "A" "(A)"
+        chapeau "A group health plan (as defined in " ["section 300gg–91(a) of this title" -> "/us/usc/t42/s300gg–91/a"] "), but only if the plan—"
+        provision "/us/usc/t42/s1320d/5/A/i" clause {
+          num "i" "(i)"
+          content "has 50 or more participants (as defined in " ["section 1002(7) of title 29" -> "/us/usc/t29/s1002/7"] "); or"
+          hash "aac9762b884b951c2a3c2126079543a33aced444e85734ddcb3a7ca212ae6c0a"
+        }
+        provision "/us/usc/t42/s1320d/5/A/ii" clause {
+          num "ii" "(ii)"
+          content "is administered by an entity other than the employer who established and maintains the plan."
+          hash "d0842ff3bd1630467c4d8e350520251eb4539eeace3c14f68dd84777fc2961a3"
+        }
+        hash "3c1d36e9925249af83fdce6846884c9cb8e7b983827587717f1e26d79b625b6b"
+      }
+      provision "/us/usc/t42/s1320d/5/B" subparagraph {
+        num "B" "(B)"
+        content "A health insurance issuer (as defined in " ["section 300gg–91(b) of this title" -> "/us/usc/t42/s300gg–91/b"] ")."
+        hash "8f0812cf9d4b68e068fe44e162ca4e532a00ef69f2a94d6d85e5296a7fee7d2e"
+      }
+      provision "/us/usc/t42/s1320d/5/C" subparagraph {
+        num "C" "(C)"
+        content "A health maintenance organization (as defined in " ["section 300gg–91(b) of this title" -> "/us/usc/t42/s300gg–91/b"] ")."
+        hash "e68f0eb82f80cad08afe5e6305ae5307d170e48fada9407eef2f54a9f8e85c51"
+      }
+      provision "/us/usc/t42/s1320d/5/D" subparagraph {
+        num "D" "(D)"
+        content "Parts" mark "1" 1 " A, B, C, or D of the Medicare program under subchapter XVIII."
+        hash "db0b826f8011442344fb825d6b78ad91153d2d1bd56cd39e5240b349950b8d59"
+      }
+      provision "/us/usc/t42/s1320d/5/E" subparagraph {
+        num "E" "(E)"
+        content "The medicaid program under subchapter XIX."
+        hash "a97298654fc1121bbcafc2ad801542577a56c6e95ff5c720f0e0ff0a428e2e8d"
+      }
+      provision "/us/usc/t42/s1320d/5/F" subparagraph {
+        num "F" "(F)"
+        content "A Medicare supplemental policy (as defined in " ["section 1395ss(g)(1) of this title" -> "/us/usc/t42/s1395ss/g/1"] ")."
+        hash "18d3f956fc37b8fc0a56d4c79ae4a362dbcf6d624c1030705771c86de3c6a86d"
+      }
+      provision "/us/usc/t42/s1320d/5/G" subparagraph {
+        num "G" "(G)"
+        content "A long-term care policy, including a nursing home fixed indemnity policy (unless the Secretary determines that such a policy does not provide sufficiently comprehensive coverage of a benefit so that the policy should be treated as a health plan)."
+        hash "8e2d76a3e711938fe24b9f3bf7c3eaecb9dec47f8e75e82edab945f08122388c"
+      }
+      provision "/us/usc/t42/s1320d/5/H" subparagraph {
+        num "H" "(H)"
+        content "An employee welfare benefit plan or any other arrangement which is established or maintained for the purpose of offering or providing health benefits to the employees of 2 or more employers."
+        hash "c35b94d95a2bb0bc9629b6c5ff98588b2c4e14f9335a456ab315922987ee00e9"
+      }
+      provision "/us/usc/t42/s1320d/5/I" subparagraph {
+        num "I" "(I)"
+        content "The health care program for active military personnel under title 10."
+        hash "0d37d475e0c1f4fa694ee7e3c3fc0f46ce4fdae6f786f9fe0c1db7529fc73faf"
+      }
+      provision "/us/usc/t42/s1320d/5/J" subparagraph {
+        num "J" "(J)"
+        content "The veterans health care program under chapter 17 of title 38."
+        hash "ecb1d74f90caae7f97dd7677c146097583665a8c3fbfa554477fdba70cae305d"
+      }
+      provision "/us/usc/t42/s1320d/5/K" subparagraph {
+        num "K" "(K)"
+        content "The Civilian Health and Medical Program of the Uniformed Services (CHAMPUS), as defined in " ["section 1072(4) of title 10" -> "/us/usc/t10/s1072/4"] "."
+        hash "411068bd5a6f6034e5694d746cff6c053e6553bfa8653fc82edd9424cb12cc37"
+      }
+      provision "/us/usc/t42/s1320d/5/L" subparagraph {
+        num "L" "(L)"
+        content "The Indian health service program under the Indian Health Care Improvement Act (" ["25 U.S.C. 1601" -> "/us/usc/t25/s1601"] " et seq.)."
+        hash "f2f0e7365dca42a0a05686f2033d8bdd997816e4932b5f7f5e5b800466171d2c"
+      }
+      provision "/us/usc/t42/s1320d/5/M" subparagraph {
+        num "M" "(M)"
+        content "The Federal Employees Health Benefit Plan under chapter 89 of title 5."
+        hash "e9aa33f6552883a3a37a3ca29738306c3a67df4e1119f2018a350c2061e8ceee"
+      }
+      hash "22a05c97c449d504f41176e0617e8a9d644d068b5d16d7b73e32dead649b3eca"
+    }
+    provision "/us/usc/t42/s1320d/6" paragraph {
+      num "6" "(6)"
+      heading "Individually identifiable health information"
+      chapeau "The term “individually identifiable health information” means any information, including demographic information collected from an individual, that—"
+      provision "/us/usc/t42/s1320d/6/A" subparagraph {
+        num "A" "(A)"
+        content "is created or received by a health care provider, health plan, employer, or health care clearinghouse; and"
+        hash "6b7db784c0d0f63948d4642680916b66667a9f8bb626d4a5561caa126a664215"
+      }
+      provision "/us/usc/t42/s1320d/6/B" subparagraph {
+        num "B" "(B)"
+        chapeau "relates to the past, present, or future physical or mental health or condition of an individual, the provision of health care to an individual, or the past, present, or future payment for the provision of health care to an individual, and—"
+        provision "/us/usc/t42/s1320d/6/B/i" clause {
+          num "i" "(i)"
+          content "identifies the individual; or"
+          hash "c82bd82053b6ccda17983afc794dcef03590492c2f47b209eba83cf66bb935e3"
+        }
+        provision "/us/usc/t42/s1320d/6/B/ii" clause {
+          num "ii" "(ii)"
+          content "with respect to which there is a reasonable basis to believe that the information can be used to identify the individual."
+          hash "663d06fd5e74942ae115879ff74baa63d302a96e92fef967ed8dba99baba905e"
+        }
+        hash "8e46c74b6fcac1921c3ddcb9c93a0f8b1c0294fe32e67827fbce5290829a0699"
+      }
+      hash "41498ceb4a1ef5959e7aa3d3ae9886f4953a7f187f33b2cf75f392a9e1058a25"
+    }
+    provision "/us/usc/t42/s1320d/7" paragraph {
+      num "7" "(7)"
+      heading "Standard"
+      content "The term “standard”, when used with reference to a data element of health information or a transaction referred to in " ["section 1320d–2(a)(1) of this title" -> "/us/usc/t42/s1320d–2/a/1"] ", means any such data element or transaction that meets each of the standards and implementation specifications adopted or established by the Secretary with respect to the data element or transaction under sections 1320d–1 through 1320d–3 of this title."
+      hash "785ca841e706da5d16e58b78c6e1802c161b418465ce25c79defa82d487862a4"
+    }
+    provision "/us/usc/t42/s1320d/8" paragraph {
+      num "8" "(8)"
+      heading "Standard setting organization"
+      content "The term “standard setting organization” means a standard setting organization accredited by the American National Standards Institute, including the National Council for Prescription Drug Programs, that develops standards for information transactions, data elements, or any other standard that is necessary to, or will facilitate, the implementation of this part."
+      hash "5ea3336b0cd77691eea88ae6061db46eedfc95ec12f835e5b37004251ecbcea2"
+    }
+    provision "/us/usc/t42/s1320d/9" paragraph {
+      num "9" "(9)"
+      heading "Operating rules"
+      content "The term “operating rules” means the necessary business rules and guidelines for the electronic exchange of information that are not defined by a standard or its implementation specifications as adopted for purposes of this part."
+      hash "3ef9471403cfa352939ecf71f5cac982b244b19c1f2db6406a7158b9d5620264"
+    }
+    hash "38c1216d1006f119d62aa35f0fffa3eb55cf8778a6f7868ba4b9266705bd3007"
+  }
+  credit "(" ["Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", title XI, § 1171, as added " ["Pub. L. 104–191, title II, § 262(a)" -> "/us/pl/104/191/tII/s262/a"] ", Aug. 21, 1996, " ["110 Stat. 2021" -> "/us/stat/110/2021"] "; amended " ["Pub. L. 107–105, § 4" -> "/us/pl/107/105/s4"] ", Dec. 27, 2001, " ["115 Stat. 1007" -> "/us/stat/115/1007"] "; " ["Pub. L. 111–5, div. A, title XIII, § 13102" -> "/us/pl/111/5/dA/tXIII/s13102"] ", Feb. 17, 2009, " ["123 Stat. 242" -> "/us/stat/123/242"] "; " ["Pub. L. 111–148, title I, § 1104(b)(1)" -> "/us/pl/111/148/tI/s1104/b/1"] ", Mar. 23, 2010, " ["124 Stat. 146" -> "/us/stat/124/146"] ".)"
+  note "/us/usc/t42/s1320d/note/editorialNotes/pl.94.437/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Indian Health Care Improvement Act, referred to in par. (5)(L), is " ["Pub. L. 94–437" -> "/us/pl/94/437"] ", Sept. 30, 1976, " ["90 Stat. 1400" -> "/us/stat/90/1400"] ", which is classified principally to chapter 18 (§ 1601 et seq.) of Title 25, Indians. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1601 of Title 25" -> "/us/usc/t25/s1601"] " and Tables."
+    hash "b6e9b5a33abe08159540fb7517528dab196a42dd5a0b7e113bd5293985060860"
+  }
+  note "/us/usc/t42/s1320d/note/editorialNotes/pl.97.35/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1171 of act Aug. 14, 1935, was classified to " ["section 1320c–20 of this title" -> "/us/usc/t42/s1320c–20"] " prior to repeal by " ["Pub. L. 97–35" -> "/us/pl/97/35"] "."
+    hash "6135dfc59d0ec9f39abdd0459212c03b058d6db6be6e243950a2016993108e4f"
+  }
+  note "/us/usc/t42/s1320d/note/editorialNotes/pl.111.148/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2010—Par. (9). " ["Pub. L. 111–148" -> "/us/pl/111/148"] " added par. (9)."
+    p "2009—Par. (5)(D). " ["Pub. L. 111–5" -> "/us/pl/111/5"] " substituted “C, or D” for “or C”."
+    p "2001—Par. (5)(D). " ["Pub. L. 107–105" -> "/us/pl/107/105"] " substituted “Parts A, B, or C” for “Part A or part B”."
+    hash "01776083ba116d130503958a71e1d7d3e91c25ba6bb4dcd4e30c090c924af07d"
+  }
+  note "/us/usc/t42/s1320d/note/statutoryNotes/pl.111.148/effective-date-of-2010-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2010 Amendment"
+    p ["Pub. L. 111–148, title I, § 1105" -> "/us/pl/111/148/tI/s1105"] ", Mar. 23, 2010, " ["124 Stat. 154" -> "/us/stat/124/154"] ", provided that:"
+    quoted "/us/pl/111/148/tI/s1105" {
+      p "“This subtitle [subtitle B (§§ 1101–1105) of title I of " ["Pub. L. 111–148" -> "/us/pl/111/148"] ", enacting subchapter I of chapter 157 of this title, amending this section and sections 1320d–2 and 1395y of this title, enacting provisions set out as a note under " ["section 1320d–2 of this title" -> "/us/usc/t42/s1320d–2"] ", and amending provisions set out as a note under this section] shall take effect on the date of enactment of this Act [Mar. 23, 2010].”"
+    }
+    hash "17482cfa351ecdf1bfb28c268299a961d5a63274ecc40384336fca5b396160a0"
+  }
+  note "/us/usc/t42/s1320d/note/statutoryNotes/pl.111.148/purpose" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Purpose"
+    p ["Pub. L. 104–191, title II, § 261" -> "/us/pl/104/191/tII/s261"] ", Aug. 21, 1996, " ["110 Stat. 2021" -> "/us/stat/110/2021"] ", as amended by " ["Pub. L. 111–148, title I, § 1104(a)" -> "/us/pl/111/148/tI/s1104/a"] ", Mar. 23, 2010, " ["124 Stat. 146" -> "/us/stat/124/146"] ", provided that:"
+    quoted "/us/pl/111/148/tI/s1104/a" {
+      p "“It is the purpose of this subtitle [subtitle F (§§ 261–264) of title II of " ["Pub. L. 104–191" -> "/us/pl/104/191"] ", enacting this part, amending sections 242k and 1395cc of this title, and enacting provisions set out as a note under " ["section 1320d–2 of this title" -> "/us/usc/t42/s1320d–2"] "] to improve the Medicare program under title XVIII of the Social Security Act [" ["42 U.S.C. 1395" -> "/us/usc/t42/s1395"] " et seq.], the medicaid program under title XIX of such Act [" ["42 U.S.C. 1396" -> "/us/usc/t42/s1396"] " et seq.], and the efficiency and effectiveness of the health care system, by encouraging the development of a health information system through the establishment of uniform standards and requirements for the electronic transmission of certain health information and to reduce the clerical burden on patients, health care providers, and health plans.”"
+    }
+    hash "0a3446262cfdee7d469ff733254db58439d4a61fa51e2309d141cacef74c8781"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “Part”."
+  }
+  definition "/us/usc/t42/s1320d/1" {
+    term "code set"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/2" {
+    term "health care clearinghouse"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/3" {
+    term "health care provider"
+    kind includes
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/4" {
+    term "health information"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/5" {
+    term "health plan"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/6" {
+    term "individually identifiable health information"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/7" {
+    term "standard"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/8" {
+    term "standard setting organization"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s1320d/9" {
+    term "operating rules"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch7/schXI/ptC"
+    basis restated
+  }
+  layers {
+    operative "38c1216d1006f119d62aa35f0fffa3eb55cf8778a6f7868ba4b9266705bd3007"
+    enacted "4121a54f0b6e8365cdc7879bd0a7195e8ca0b1b99a183cb9c4f250593d9018ad"
+    editorial "8f6081c59e79213273eb8414fbcbc236732892afa6b496dfe7b317c00122c016"
+  }
+}

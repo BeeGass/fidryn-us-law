@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s500k" {
+  within "/us/usc/t25/ch14/schVII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s500k" section {
+    num "500k" "§ 500k."
+    heading "Omitted"
+    status omitted
+    hash "6ce6e7ce54686de4640a0b2ddd7515fe748411276ec145ffb612d048548dd8a9"
+  }
+  note "/us/usc/t25/s500k/note/editorialNotes/act.1937-09-01.ch897/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section, " ["act Sept. 1, 1937, ch. 897, § 12" -> "/us/act/1937-09-01/ch897/s12"] ", " ["50 Stat. 902" -> "/us/stat/50/902"] ", which authorized Secretary to promulgate rules and regulations, was omitted from the Code as being of special and not general application."
+    hash "aac7fede337ddfc16690b127d10a10b69448897c03b23cea26a1c746aa923f8f"
+  }
+  layers {
+    operative "6ce6e7ce54686de4640a0b2ddd7515fe748411276ec145ffb612d048548dd8a9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ae7fd6def8c507f116bb0563dedebeb8abe4d07f26a5f13f355a3b1926bcba6d"
+  }
+}

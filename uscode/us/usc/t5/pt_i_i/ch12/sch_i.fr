@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t5/ptII/ch12/schI" {
+  within "/us/usc/t5/ptII/ch12"
+  source "usc05.xml"
+  positive_law true
+  container "/us/usc/t5/ptII/ch12/schI" subchapter {
+    num "I" "SUBCHAPTER I—"
+    heading "MERIT SYSTEMS PROTECTION BOARD"
+    member "/us/usc/t5/s1201"
+    member "/us/usc/t5/s1202"
+    member "/us/usc/t5/s1203"
+    member "/us/usc/t5/s1204"
+    member "/us/usc/t5/s1205"
+    member "/us/usc/t5/s1206"
+    member "/us/usc/t5/s1207"
+    member "/us/usc/t5/s1209"
+    hash "e806ad83de46c2ddbe0628f61083b9f8a096d94d787d200c61d10ebea2759ec2"
+  }
+  note "/us/usc/t5/ptII/ch12/schI/note/editorialNotes/pl.101.12/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1989—" ["Pub. L. 101–12, § 3(b)(4)" -> "/us/pl/101/12/s3/b/4"] ", Apr. 10, 1989, " ["103 Stat. 31" -> "/us/stat/103/31"] ", inserted subchapter heading."
+    hash "606c23e6357c7bfea8d6d7edac176c558a02866dc463cdaf2ad948a4bdc3c468"
+  }
+  layers {
+    operative "e806ad83de46c2ddbe0628f61083b9f8a096d94d787d200c61d10ebea2759ec2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ccbe4e0e9b7d8cda80062603cd98f1c59d8464dbb4be82963342cef84ef0d94a"
+  }
+}

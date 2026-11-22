@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t10/s1252" {
+  within "/us/usc/t10/stA/ptII/ch63"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1252" section {
+    num "1252" "§ 1252."
+    heading "Age 64: permanent professors at academies"
+    provision "/us/usc/t10/s1252/a" subsection {
+      num "a" "(a)"
+      heading "Mandatory Retirement for Age.—"
+      content "Unless retired or separated earlier, each regular commissioned officer of the Army, Navy, Air Force, Marine Corps, or Space Force covered by subsection (b) shall be retired on the first day of the month following the month in which the officer becomes 64 years of age."
+      hash "e59e2a158981fcece57345eb90fd3a0274b31dcbc792ae3895ae44264ed44bbe"
+    }
+    provision "/us/usc/t10/s1252/b" subsection {
+      num "b" "(b)"
+      heading "Covered Officers.—"
+      chapeau "This section applies to the following officers:"
+      provision "/us/usc/t10/s1252/b/1" paragraph {
+        num "1" "(1)"
+        content "An officer who is a permanent professor or the director of admissions of the United States Military Academy."
+        hash "6c52ecdb3ee8841a9d88698f07297a1408975175b5b398fa8f747b626d4f9b29"
+      }
+      provision "/us/usc/t10/s1252/b/2" paragraph {
+        num "2" "(2)"
+        content "An officer who is a permanent professor at the United States Naval Academy."
+        hash "501c19a8139db29b0172656cf940143e359c73efbab09e0a0499e78d8863a7a5"
+      }
+      provision "/us/usc/t10/s1252/b/3" paragraph {
+        num "3" "(3)"
+        content "An officer who is a permanent professor or the registrar of the United States Air Force Academy."
+        hash "4c8702112f79f77f2bb7b0f36995dc28bfa2c4bccb801cd5415f19814926266c"
+      }
+      hash "c58473339d5a5f4a723b33ecdb070a2c77c471d37f7a82e161a7a8b3c8d30cf4"
+    }
+    hash "e73b4fefbb400ced0220c1606bcfb3c917bffd81104c479101b29bf5520ab1ab"
+  }
+  credit "(Added " ["Pub. L. 109–163, div. A, title V, § 509(c)(1)" -> "/us/pl/109/163/dA/tV/s509/c/1"] ", Jan. 6, 2006, " ["119 Stat. 3230" -> "/us/stat/119/3230"] "; amended " ["Pub. L. 116–283, div. A, title IX, § 924(b)(3)(U)" -> "/us/pl/116/283/dA/tIX/s924/b/3/U"] ", Jan. 1, 2021, " ["134 Stat. 3821" -> "/us/stat/134/3821"] ".)"
+  note "/us/usc/t10/s1252/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (a). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " substituted “Marine Corps, or Space Force” for “or Marine Corps”."
+    hash "b7153dad585d968c3e3a7193a3379937b10bf16f75177233e5d39ff04a4ce0ac"
+  }
+  layers {
+    operative "e73b4fefbb400ced0220c1606bcfb3c917bffd81104c479101b29bf5520ab1ab"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "80dad5f7ecd6911576f3bf7d27b84529eae89a4c2088a3f3c48c4bfe1f737da9"
+  }
+}

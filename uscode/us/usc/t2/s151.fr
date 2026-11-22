@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t2/s151" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s151" section {
+    num "151" "§ 151."
+    heading "Smithsonian Library"
+    content "The library collected by the Smithsonian Institution under the provisions of the Act of August 10, 1846, chapter 25, and removed from the building of that institution, with the consent of the Regents thereof, to the Library of Congress, shall, while there deposited, be subject to the same regulations as the Library of Congress, except as hereinafter provided."
+    hash "5d04bfeb99105bfc138d4a696d0073fcff37e42d089c02223ea8a4511cfecf79"
+  }
+  credit "(R.S. § 99.)"
+  note "/us/usc/t2/s151/note/editorialNotes/act.1846-08-10.ch178/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Act of August 10, 1846, chapter 25, referred to in text, probably should be " ["act Aug. 10, 1846, ch. 178" -> "/us/act/1846-08-10/ch178"] ", " ["9 Stat. 102" -> "/us/stat/9/102"] ", which was entitled “An Act to establish the ‘Smithsonian Institution’, for the increase and diffusion of knowledge among men”."
+    hash "067f094c0a34bafacfa825fdcddd6c0080de8f5a1e6f4c8e93b5a7b238993064"
+  }
+  note "/us/usc/t2/s151/note/editorialNotes/act.1866-04-05.ch25/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 99 derived from " ["act Apr. 5, 1866, ch. 25, § 1" -> "/us/act/1866-04-05/ch25/s1"] ", " ["14 Stat. 13" -> "/us/stat/14/13"] "."
+    hash "c86378393dbeba2446d5bff5ea15e1eae62c70190009530121a15072b6adc3d0"
+  }
+  layers {
+    operative "5d04bfeb99105bfc138d4a696d0073fcff37e42d089c02223ea8a4511cfecf79"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cbfb8e1542dc0acac06e873db6c1a1c2dbf0545c9c9573cf4b4020909086a8d5"
+  }
+}

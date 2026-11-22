@@ -1,0 +1,37 @@
+edition 2
+module "/us/usc/t43/s1600d" {
+  within "/us/usc/t43/ch32B"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s1600d" section {
+    num "1600d" "§ 1600d."
+    heading "Limitations on Federal expenditures affecting Floodway"
+    provision "/us/usc/t43/s1600d/a" subsection {
+      num "a" "(a)"
+      content "Except as provided in " ["section 1600e of this title" -> "/us/usc/t43/s1600e"] ", no new expenditures or new financial assistance may be made available under authority of any Federal law for any purpose within the Floodway established under " ["section 1600c of this title" -> "/us/usc/t43/s1600c"] "."
+      hash "bc02ae24700c139b561507e7d64b4d6a4f2956d2e98982393553454c6d11bd77"
+    }
+    provision "/us/usc/t43/s1600d/b" subsection {
+      num "b" "(b)"
+      chapeau "An expenditure or financial assistance made available under authority of Federal law shall, for purposes of this chapter, be a new expenditure or new financial assistance if—"
+      provision "/us/usc/t43/s1600d/b/1" paragraph {
+        num "1" "(1)"
+        content "in any case with respect to which specific appropriations are required, no money for construction or purchase purposes was appropriated before October 8, 1986; or"
+        hash "15d07d9ad5092869ab6523f54c5ca1bb50291cea1701ed51e7f3e51e29f84350"
+      }
+      provision "/us/usc/t43/s1600d/b/2" paragraph {
+        num "2" "(2)"
+        content "no legally binding commitment for the expenditure or financial assistance was made before October 8, 1986."
+        hash "cd8d86cc16875d83b0ce85d2e90f1655b888bd80d415dc1897e8b0c6670109ef"
+      }
+      hash "27b75980e0782435d5d76e2085a7660482d5daebcad57232342515f00af34ea4"
+    }
+    hash "dc505eab58377a10d868ec0434dfec55aeea48927be7ce4262edb42f9a9f741c"
+  }
+  credit "(" ["Pub. L. 99–450, § 6" -> "/us/pl/99/450/s6"] ", Oct. 8, 1986, " ["100 Stat. 1132" -> "/us/stat/100/1132"] ".)"
+  layers {
+    operative "dc505eab58377a10d868ec0434dfec55aeea48927be7ce4262edb42f9a9f741c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e480b6b95a4e811e5df82d2d99bf350e0fb56ee6c006d804712c15123c616a53"
+  }
+}

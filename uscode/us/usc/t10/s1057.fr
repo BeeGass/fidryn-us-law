@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t10/s1057" {
+  within "/us/usc/t10/stA/ptII/ch53"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1057" section {
+    num "1057" "§ 1057."
+    heading "Use of armed forces insignia on State license plates"
+    provision "/us/usc/t10/s1057/a" subsection {
+      num "a" "(a)"
+      content "The Secretary concerned may approve an application by a State to use or imitate the seal or other insignia of the department (under the jurisdiction of such Secretary) or of armed forces (under the jurisdiction of such Secretary) on motor vehicle license plates issued by the State to an individual who is a member or former member of the armed forces."
+      hash "4ed7fd18579af5956d37490dcc3cde7d9ed4ca9e978502266e6ce0ef88981630"
+    }
+    provision "/us/usc/t10/s1057/b" subsection {
+      num "b" "(b)"
+      content "The Secretary concerned may prescribe any regulations necessary regarding the display of the seal or other insignia of the department (under the jurisdiction of such Secretary) or of armed forces (under the jurisdiction of such Secretary) on the license plates described in subsection (a)."
+      hash "2b1faf449e6b5a598366968a3335adfa374be2c42333a7b46f95a335c5f58c22"
+    }
+    provision "/us/usc/t10/s1057/c" subsection {
+      num "c" "(c)"
+      content "In this section, the term “State” includes the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, Guam, the Virgin Islands, and American Samoa."
+      hash "0e63afc1ce74a2df6fe13361fc08a82972b21efad1b443c67e8327d9ebc9bfa9"
+    }
+    hash "1952a49b9d066925e75f19989c1652de946d65608a267b527792559eeb9dcf6e"
+  }
+  credit "(Added " ["Pub. L. 102–484, div. A, title X, § 1080(a)" -> "/us/pl/102/484/dA/tX/s1080/a"] ", Oct. 23, 1992, " ["106 Stat. 2514" -> "/us/stat/106/2514"] ".)"
+  definition "/us/usc/t10/s1057/c" {
+    term "State"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1057"
+    basis enacted
+  }
+  layers {
+    operative "1952a49b9d066925e75f19989c1652de946d65608a267b527792559eeb9dcf6e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3a58045490b690b2c055b11c12a284f551d17ffa24f782a12c2124afc24dbefc"
+  }
+}

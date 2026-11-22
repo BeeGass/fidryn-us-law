@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t46/s110" {
+  within "/us/usc/t46/stI/ch1"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s110" section {
+    num "110" "§ 110."
+    heading "Foreign vessel"
+    content "In this title, the term “foreign vessel” means a vessel of foreign registry or operated under the authority of a foreign country."
+    hash "5e4fc964f7c1fe751a1421600e726507514b6389ff8654961d0474fd9988884a"
+  }
+  credit "(" ["Pub. L. 109–304, § 4" -> "/us/pl/109/304/s4"] ", Oct. 6, 2006, " ["120 Stat. 1487" -> "/us/stat/120/1487"] ".)"
+  note "/us/usc/t46/s110/note/ungrouped/nolaw/h.5c785df3c5dd29f8" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "110"
+        td "46:2101(12)."
+        td ""
+      }
+    }
+    hash "5c785df3c5dd29f82f6fea086b6c036d2a55d20e0d17447c448f9dec803e7b61"
+  }
+  definition "/us/usc/t46/s110" {
+    term "foreign vessel"
+    kind means
+    words "In this title"
+    region "/us/usc/t46"
+    basis enacted
+  }
+  layers {
+    operative "5e4fc964f7c1fe751a1421600e726507514b6389ff8654961d0474fd9988884a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9603906137f88dff55dbe52551800943f7e58222af6e8e6231d366e97bc69538"
+  }
+}

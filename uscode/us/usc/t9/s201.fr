@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t9/s201" {
+  within "/us/usc/t9/ch2"
+  source "usc09.xml"
+  positive_law true
+  provision "/us/usc/t9/s201" section {
+    num "201" "§ 201."
+    heading "Enforcement of Convention"
+    content "The Convention on the Recognition and Enforcement of Foreign Arbitral Awards of June 10, 1958, shall be enforced in United States courts in accordance with this chapter."
+    hash "9f1cccaac8ab46b13b49a5136443b3b649ec3c4accd8c44703cb722ecba41d58"
+  }
+  credit "(Added " ["Pub. L. 91–368, § 1" -> "/us/pl/91/368/s1"] ", July 31, 1970, " ["84 Stat. 692" -> "/us/stat/84/692"] ".)"
+  note "/us/usc/t9/s201/note/statutoryNotes/pl.91.368/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 91–368, § 4" -> "/us/pl/91/368/s4"] ", July 31, 1970, " ["84 Stat. 693" -> "/us/stat/84/693"] ", provided that:"
+    quoted "/us/pl/91/368/s4" {
+      p "“This Act [enacting this chapter] shall be effective upon the entry into force of the Convention on Recognition and Enforcement of Foreign Arbitral Awards with respect to the United States.”"
+    }
+    p "The Convention entered into force for the United States on Dec. 29, 1970."
+    hash "5e0ba2cfa1061e427b34df29840b834ae41332827d78d456bb68924645dbe544"
+  }
+  layers {
+    operative "9f1cccaac8ab46b13b49a5136443b3b649ec3c4accd8c44703cb722ecba41d58"
+    enacted "2630c4dfb2e5de7476118195e8d1c7eaa35ec445db2e478ada4dd1c43957df17"
+    editorial "7b85d1100e3e77138e8f29686aac8809c0c82345ecfeee07d804fa8c852e2d61"
+  }
+}

@@ -1,0 +1,316 @@
+edition 2
+module "/us/usc/t42/s405b" {
+  within "/us/usc/t42/ch7/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s405b" section {
+    num "405b" "§ 405b."
+    heading "Reducing identity fraud"
+    provision "/us/usc/t42/s405b/a" subsection {
+      num "a" "(a)"
+      heading "Purpose"
+      content "The purpose of this section is to reduce the prevalence of synthetic identity fraud, which disproportionally affects vulnerable populations, such as minors and recent immigrants, by facilitating the validation by permitted entities of fraud protection data, pursuant to electronically received consumer consent, through use of a database maintained by the Commissioner."
+      hash "5226a49864d2688ac171b327709a703b287a6b8419baf2bde87749097b328de9"
+    }
+    provision "/us/usc/t42/s405b/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t42/s405b/b/1" paragraph {
+        num "1" "(1)"
+        heading "Commissioner"
+        content "The term “Commissioner” means the Commissioner of the Social Security Administration."
+        hash "abe1818064acb91373fb62a25b45029cded197d63f2789ecb331bca3c44bd31f"
+      }
+      provision "/us/usc/t42/s405b/b/2" paragraph {
+        num "2" "(2)"
+        heading "Financial institution"
+        content "The term “financial institution” has the meaning given the term in section 509 of the Gramm-Leach-Bliley Act (" ["15 U.S.C. 6809" -> "/us/usc/t15/s6809"] ")."
+        hash "3494e9af474f05850a1fc578cfac0727952cdbe4cae349aa3d3d5b9cdaec7d1a"
+      }
+      provision "/us/usc/t42/s405b/b/3" paragraph {
+        num "3" "(3)"
+        heading "Fraud protection data"
+        chapeau "The term “fraud protection data” means a combination of the following information with respect to an individual:"
+        provision "/us/usc/t42/s405b/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "The name of the individual (including the first name and any family forename or surname of the individual)."
+          hash "529411e46a9a64681029dcd67774faebf8c2d94a1332b400337ee2fc14328055"
+        }
+        provision "/us/usc/t42/s405b/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "The social security number of the individual."
+          hash "e2d46a69e7cd4fc6b46f340dcf776efaad89995219833065ea0f79618e72c873"
+        }
+        provision "/us/usc/t42/s405b/b/3/C" subparagraph {
+          num "C" "(C)"
+          content "The date of birth (including the month, day, and year) of the individual."
+          hash "07e434f193f7594bb886567f4e774de24bf1ec4633563c1b6f13ca7db98903b1"
+        }
+        hash "c322a9aee00ed7bd33791ed8e02ae11b75c8468db6ef871e7c36162426d51896"
+      }
+      provision "/us/usc/t42/s405b/b/4" paragraph {
+        num "4" "(4)"
+        heading "Permitted entity"
+        content "The term “permitted entity” means a financial institution or a service provider, subsidiary, affiliate, agent, subcontractor, or assignee of a financial institution."
+        hash "24b36aa2aa31e2af24dc08bb2a38a900dfa3a5b29549bae68a1e3604d7237b7a"
+      }
+      hash "56078833d983bbb044e4aa771764d4c4ba99f2fcbb7d5ebb9c95e67c2fe33e9a"
+    }
+    provision "/us/usc/t42/s405b/c" subsection {
+      num "c" "(c)"
+      heading "Efficiency"
+      provision "/us/usc/t42/s405b/c/1" paragraph {
+        num "1" "(1)"
+        heading "Reliance on existing methods"
+        chapeau "The Commissioner shall evaluate the feasibility of making modifications to any database that is in existence as of May 24, 2018, or a similar resource such that the database or resource—"
+        provision "/us/usc/t42/s405b/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "is reasonably designed to effectuate the purpose of this section; and"
+          hash "bc571e207f09bbcb6d3f6910faa33ba5f74752db503a32b29e0d495e0dcf91d6"
+        }
+        provision "/us/usc/t42/s405b/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "meets the requirements of subsection (d)."
+          hash "7bb9d86d88beb83f7c7af194ce7db437180a9584399b4f5a1a8076ad1499d7b9"
+        }
+        hash "2237925846a1b7f9661a12055b5c7caacdfbd41dd1d782b513eec71c1d851817"
+      }
+      provision "/us/usc/t42/s405b/c/2" paragraph {
+        num "2" "(2)"
+        heading "Execution"
+        content "The Commissioner shall make the modifications necessary to any database that is in existence as of May 24, 2018, or similar resource, or develop a database or similar resource, to effectuate the requirements described in paragraph (1)."
+        hash "506c0dfb99c7e2d0b953c56bf066ac38a9e17b2a3fa404e9c95522f2962dce82"
+      }
+      hash "ac44b03b1d8219f57976f11d15a0b4d7a14a81328bdaba9fe4528f9e93d55029"
+    }
+    provision "/us/usc/t42/s405b/d" subsection {
+      num "d" "(d)"
+      heading "Protection of vulnerable consumers"
+      chapeau "The database or similar resource described in subsection (c) shall—"
+      provision "/us/usc/t42/s405b/d/1" paragraph {
+        num "1" "(1)"
+        content "compare fraud protection data provided in an inquiry by a permitted entity against such information maintained by the Commissioner in order to confirm (or not confirm) the validity of the information provided;"
+        hash "0e88b1fcec85097283a05ca2fa29e84578c18e38d10e89fe9cf40e7ecb7836a3"
+      }
+      provision "/us/usc/t42/s405b/d/2" paragraph {
+        num "2" "(2)"
+        content "be scalable and accommodate reasonably anticipated volumes of verification requests from permitted entities with commercially reasonable uptime and availability; and"
+        hash "601482d4a6c4e2357cf4ae276184e70c9090fcfbc3ec64f7b54f0467f0a035d4"
+      }
+      provision "/us/usc/t42/s405b/d/3" paragraph {
+        num "3" "(3)"
+        chapeau "allow permitted entities to submit—"
+        provision "/us/usc/t42/s405b/d/3/A" subparagraph {
+          num "A" "(A)"
+          content "1 or more individual requests electronically for real-time machine-to-machine (or similar functionality) accurate responses; and"
+          hash "cced41bd4e4b3aca478a56a4d66458c795f414f3d308e8fb1f854818d4603055"
+        }
+        provision "/us/usc/t42/s405b/d/3/B" subparagraph {
+          num "B" "(B)"
+          content "multiple requests electronically, such as those provided in a batch format, for accurate electronic responses within a reasonable period of time from submission, not to exceed 24 hours."
+          hash "5e598a1ce1af0110cf99c8c28d6aaecf63042e629d3bcc634f5c392e96ff4a5f"
+        }
+        hash "a2d7a432cc21134c57ee224828f0fccd6b391ee4a66dec75fc630c44492be6e3"
+      }
+      hash "1426e0bc9d233880c71132d00603f191e99d43b6b7809e7c37edef257636a7f3"
+    }
+    provision "/us/usc/t42/s405b/e" subsection {
+      num "e" "(e)"
+      heading "Certification required"
+      chapeau "Before providing confirmation of fraud protection data to a permitted entity, the Commissioner shall ensure that the Commissioner has a certification from the permitted entity that is dated not more than 2 years before the date on which that confirmation is provided that includes the following declarations:"
+      provision "/us/usc/t42/s405b/e/1" paragraph {
+        num "1" "(1)"
+        content "The entity is a permitted entity."
+        hash "13beedb2cd683dc7a0eb46f6f04f9a5ce49b5a3fe9d2d73d0c7b8b333c29e3ce"
+      }
+      provision "/us/usc/t42/s405b/e/2" paragraph {
+        num "2" "(2)"
+        content "The entity is in compliance with this section."
+        hash "2d9d35a2e1b7155f2aec034b8f293a5363924427712fe7fb4c9f687365dc7128"
+      }
+      provision "/us/usc/t42/s405b/e/3" paragraph {
+        num "3" "(3)"
+        content "The entity is, and will remain, in compliance with its privacy and data security requirements, as described in title V of the Gramm-Leach-Bliley Act (" ["15 U.S.C. 6801" -> "/us/usc/t15/s6801"] " et seq.), with respect to information the entity receives from the Commissioner pursuant to this section."
+        hash "2d0cdaf5483901a9b9088ffe0eaa0e24c7ee3c6eb808cc5bfd34922f01833c3d"
+      }
+      provision "/us/usc/t42/s405b/e/4" paragraph {
+        num "4" "(4)"
+        content "The entity will retain sufficient records to demonstrate its compliance with its certification and this section for a period of not less than 2 years."
+        hash "ba26f1a56844014c9a64baf418186c70f251b5311814d8d9c88f82522da7b326"
+      }
+      hash "03925e97368955f041d3fbfa01edd62fcd04f7cdcc9240bbb617c3c1aa409e85"
+    }
+    provision "/us/usc/t42/s405b/f" subsection {
+      num "f" "(f)"
+      heading "Consumer consent"
+      provision "/us/usc/t42/s405b/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Notwithstanding any other provision of law or regulation, a permitted entity may submit a request to the database or similar resource described in subsection (c) only—"
+        provision "/us/usc/t42/s405b/f/1/A" subparagraph {
+          num "A" "(A)"
+          content "pursuant to the written, including electronic, consent received by a permitted entity from the individual who is the subject of the request; and"
+          hash "92e6ca0bf4a2a3c8056f6ae089e7b27f258eda006cabb41a703e031663197085"
+        }
+        provision "/us/usc/t42/s405b/f/1/B" subparagraph {
+          num "B" "(B)"
+          content "in connection with a credit transaction or any circumstance described in " ["section 1681b of title 15" -> "/us/usc/t15/s1681b"] "."
+          hash "ff6e355523aa82d0d7e072563c55f450aa24cadbc988cfeb1026c8f8ed7816c4"
+        }
+        hash "373a873caf64f56b0b7bb3e50fcb667daf8485aeeeca6d185539abe33aa68440"
+      }
+      provision "/us/usc/t42/s405b/f/2" paragraph {
+        num "2" "(2)"
+        heading "Electronic consent requirements"
+        content "For a permitted entity to use the consent of an individual received electronically pursuant to paragraph (1)(A), the permitted entity must obtain the individual’s electronic signature, as defined in " ["section 7006 of title 15" -> "/us/usc/t15/s7006"] "."
+        hash "22d6d92082a6503edbb130584f15495ff0ee8aa060a42b34a22846e55abd224c"
+      }
+      provision "/us/usc/t42/s405b/f/3" paragraph {
+        num "3" "(3)"
+        heading "Effectuating electronic consent"
+        content "No provision of law or requirement, including " ["section 552a of title 5" -> "/us/usc/t5/s552a"] ", shall prevent the use of electronic consent for purposes of this subsection or for use in any other consent based verification under the discretion of the Commissioner."
+        hash "4306f33365ed4c235629dbc5a1bb82ce5460a4acf18799ea3c9dbe0649783f18"
+      }
+      hash "9f5aac39b20812e92cb5f9a2e8caf4af9f566b30a5f6b9c76bb6f564829f7b87"
+    }
+    provision "/us/usc/t42/s405b/g" subsection {
+      num "g" "(g)"
+      heading "Compliance and enforcement"
+      provision "/us/usc/t42/s405b/g/1" paragraph {
+        num "1" "(1)"
+        heading "Audits and monitoring"
+        chapeau "The Commissioner may—"
+        provision "/us/usc/t42/s405b/g/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "conduct audits and monitoring to—"
+          provision "/us/usc/t42/s405b/g/1/A/i" clause {
+            num "i" "(i)"
+            content "ensure proper use by permitted entities of the database or similar resource described in subsection (c); and"
+            hash "cf48dc7db273f90d10b0e1b4966c871f9bf0c3e5fe7b37012212a480bfac8bfa"
+          }
+          provision "/us/usc/t42/s405b/g/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "deter fraud and misuse by permitted entities with respect to the database or similar resource described in subsection (c); and"
+            hash "b99e624b28ddeff653c42587f275b007625a770166e3a2cb8d16d7c7dd925507"
+          }
+          hash "4dd7f31c871ef6c74351fa281da682464250c8207cc6e7b1a5efc73b4fc1f3bb"
+        }
+        provision "/us/usc/t42/s405b/g/1/B" subparagraph {
+          num "B" "(B)"
+          content "terminate services for any permitted entity that prevents or refuses to allow the Commissioner to carry out the activities described in subparagraph (A)."
+          hash "38f920c68c5cda919cd8370f0377e7529ad82e6c11bb956678adf72d6fd6a133"
+        }
+        hash "a862140629e65252a2261102d916d4c098c82923cc4cb1ed7b788a0497fe7586"
+      }
+      provision "/us/usc/t42/s405b/g/2" paragraph {
+        num "2" "(2)"
+        heading "Enforcement"
+        provision "/us/usc/t42/s405b/g/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Notwithstanding any other provision of law, including the matter preceding paragraph (1) of section 505(a) of the Gramm-Leach-Bliley Act (" ["15 U.S.C. 6805(a)" -> "/us/usc/t15/s6805/a"] "), any violation of this section and any certification made under this section shall be enforced in accordance with paragraphs (1) through (7) of such section 505(a) by the agencies described in those paragraphs."
+          hash "b54018ea814d35bc695757b099deeb644283e26dc7a2661315877f81c8599567"
+        }
+        provision "/us/usc/t42/s405b/g/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Relevant information"
+          content "Upon discovery by the Commissioner, pursuant to an audit described in paragraph (1), of any violation of this section or any certification made under this section, the Commissioner shall forward any relevant information pertaining to that violation to the appropriate agency described in subparagraph (A) for evaluation by the agency for purposes of enforcing this section."
+          hash "0a50fb959eb3a3ac120a4a404148127c1f36f66a2d4048318ee55e3392845882"
+        }
+        hash "a3101323cc948e3497f50573a5766d2e6fbddeafa3f246ed1410e270d1c7b5c7"
+      }
+      hash "40f203f473e500dc72e8f6975f49f096b118834723983a45be4b1c8c8d142cb3"
+    }
+    provision "/us/usc/t42/s405b/h" subsection {
+      num "h" "(h)"
+      heading "Recovery of costs"
+      provision "/us/usc/t42/s405b/h/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        provision "/us/usc/t42/s405b/h/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Amounts obligated to carry out this section shall be fully recovered from the users of the database or verification system by way of advances, reimbursements, user fees, or other recoveries as determined by the Commissioner. The funds recovered under this paragraph shall be deposited as an offsetting collection to the account providing appropriations for the Social Security Administration, to be used for the administration of this section without fiscal year limitation."
+          hash "5a75c388395aad4411603bcfc33abba2c296f2768095645557d0ba8fb967e4d9"
+        }
+        provision "/us/usc/t42/s405b/h/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Prices fixed by Commissioner"
+          content "The Commissioner shall establish the amount to be paid by the users under this paragraph, including the costs of any services or work performed, such as any appropriate upgrades, maintenance, and associated direct and indirect administrative costs, in support of carrying out the purposes described in this section, by reimbursement or in advance as determined by the Commissioner. The amount of such prices shall be periodically adjusted by the Commissioner to ensure that amounts collected are sufficient to fully offset the cost of the administration of this section."
+          hash "0c80a01815db6712d8b4fe9a203ca929144fb4d6aefb6683c8f34ad0fad35c99"
+        }
+        hash "3ffa10d26e1d77a56ff24e8b9cd703391833538874b314a2a3efb31ee69ab4c7"
+      }
+      provision "/us/usc/t42/s405b/h/2" paragraph {
+        num "2" "(2)"
+        heading "Initial development"
+        content "The Commissioner shall not begin development of a verification system to carry out this section until the Commissioner determines that amounts equal to at least 50 percent of program start-up costs have been collected under paragraph (1)."
+        hash "dd6f8f742f053e1c04da2290b773999736bf7835452e9e1b1220863245bf9af8"
+      }
+      provision "/us/usc/t42/s405b/h/3" paragraph {
+        num "3" "(3)"
+        heading "Existing resources"
+        content "The Commissioner may use funds designated for information technology modernization to carry out this section."
+        hash "f1a585fd04f7f772fd5060b1b88f725a348d15c11014d5536d86123b4fba1a2e"
+      }
+      provision "/us/usc/t42/s405b/h/4" paragraph {
+        num "4" "(4)"
+        heading "Annual report"
+        content "The Commissioner shall annually submit to the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate a report on the amount of indirect costs to the Social Security Administration arising as a result of the implementation of this section."
+        hash "6669bf9fd440e921ea1f7d23852539329e348262bfef4084456032cc4ee89fe8"
+      }
+      hash "5894756006c928ae757f08e89fee9ab9922a2b43646670fdf8231e17835c3d3a"
+    }
+    hash "c64804b8943c048528bc30572818a9a628cfeb5be9664ed68468bb355ec2ec91"
+  }
+  credit "(" ["Pub. L. 115–174, title II, § 215" -> "/us/pl/115/174/tII/s215"] ", May 24, 2018, " ["132 Stat. 1323" -> "/us/stat/132/1323"] ".)"
+  note "/us/usc/t42/s405b/note/editorialNotes/pl.106.102/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Gramm-Leach-Bliley Act, referred to in subsec. (e)(3), is " ["Pub. L. 106–102" -> "/us/pl/106/102"] ", Nov. 12, 1999, " ["113 Stat. 1338" -> "/us/stat/113/1338"] ". Title V of the Act is classified principally to chapter 94 (§ 6801 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title of 1999 Amendment note set out under " ["section 1811 of Title 12" -> "/us/usc/t12/s1811"] ", Banks and Banking, and Tables."
+    hash "9c9af502f9abdf840cacfa5873c37d2a8bd2ff9276fcb2999b9efd6b4a32a326"
+  }
+  note "/us/usc/t42/s405b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Economic Growth, Regulatory Relief, and Consumer Protection Act, and not as part of the Social Security Act which comprises this chapter."
+    hash "0caa1a87e8f0c0c66ca5bb5bc8115e57a0c1b4036c83bbb67f838870c9ea84e4"
+  }
+  definition "/us/usc/t42/s405b/b/1" {
+    term "Commissioner"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s405b"
+    basis restated
+  }
+  definition "/us/usc/t42/s405b/b/2" {
+    term "financial institution"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t42/s405b"
+    basis restated
+    borrowed_from "/us/usc/t15/s6809"
+  }
+  definition "/us/usc/t42/s405b/b/3" {
+    term "fraud protection data"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s405b"
+    basis restated
+  }
+  definition "/us/usc/t42/s405b/b/4" {
+    term "permitted entity"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s405b"
+    basis restated
+  }
+  layers {
+    operative "c64804b8943c048528bc30572818a9a628cfeb5be9664ed68468bb355ec2ec91"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f1d446140b6717bbeb5e3d54c22feba1f235260a9c5d1e0907ee04053291cf09"
+  }
+}

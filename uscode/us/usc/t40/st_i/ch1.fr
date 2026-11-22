@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t40/stI/ch1" {
+  within "/us/usc/t40/stI"
+  source "usc40.xml"
+  positive_law true
+  container "/us/usc/t40/stI/ch1" chapter {
+    num "1" "CHAPTER 1—"
+    heading "GENERAL"
+    member "/us/usc/t40/stI/ch1/schI"
+    member "/us/usc/t40/stI/ch1/schII"
+    member "/us/usc/t40/stI/ch1/schIII"
+    hash "edce1284290b4d710488673888095ee6b078afb946839cbf36ab500b975faa78"
+  }
+  note "/us/usc/t40/stI/ch1/note/editorialNotes/pl.111.350/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2011—" ["Pub. L. 111–350, § 5" -> "/us/pl/111/350/s5"] "(l)(1), Jan. 4, 2011, " ["124 Stat. 3850" -> "/us/stat/124/3850"] ", substituted “division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “Federal Property and Administrative Services Act of 1949” in item 111."
+    hash "b9d1140679e5c79da73fc95ddcd4ed2e23d0a2332b75477242b68a9032283e99"
+  }
+  layers {
+    operative "edce1284290b4d710488673888095ee6b078afb946839cbf36ab500b975faa78"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9a66950138ca0b1604532617b79b134508a09c8183831784471b7bd539eafa61"
+  }
+}

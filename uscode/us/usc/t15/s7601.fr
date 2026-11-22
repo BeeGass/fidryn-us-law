@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t15/s7601" {
+  within "/us/usc/t15/ch102"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7601" section {
+    num "7601" "§ 7601."
+    heading "Availability of contact lens prescriptions to patients"
+    provision "/us/usc/t15/s7601/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "When a prescriber completes a contact lens fitting, the prescriber—"
+      provision "/us/usc/t15/s7601/a/1" paragraph {
+        num "1" "(1)"
+        content "whether or not requested by the patient, shall provide to the patient a copy of the contact lens prescription; and"
+        hash "88d1ef9a2081b832fda32b0fbbb67d1bd83c3d12fa068217258f2a73430e228f"
+      }
+      provision "/us/usc/t15/s7601/a/2" paragraph {
+        num "2" "(2)"
+        content "shall, as directed by any person designated to act on behalf of the patient, provide or verify the contact lens prescription by electronic or other means."
+        hash "040f86944548a97c4e8a2cc4d0ccd366649a47b885ac5b29c68babd927ec129e"
+      }
+      hash "5be1ba1d4530d929f6b119e1f17c91867e077f4d15ea4b22b49a87efa3b54dad"
+    }
+    provision "/us/usc/t15/s7601/b" subsection {
+      num "b" "(b)"
+      heading "Limitations"
+      chapeau "A prescriber may not—"
+      provision "/us/usc/t15/s7601/b/1" paragraph {
+        num "1" "(1)"
+        content "require purchase of contact lenses from the prescriber or from another person as a condition of providing a copy of a prescription under subsection (a)(1) or (a)(2) or verification of a prescription under subsection (a)(2);"
+        hash "40bd18f086f5d729b28c1fb2337ec0b5bf610059b7021e89d98fe6aade49aba0"
+      }
+      provision "/us/usc/t15/s7601/b/2" paragraph {
+        num "2" "(2)"
+        content "require payment in addition to, or as part of, the fee for an eye examination, fitting, and evaluation as a condition of providing a copy of a prescription under subsection (a)(1) or (a)(2) or verification of a prescription under subsection (a)(2); or"
+        hash "7fb33fdee9ecc6ffa2446fff423891f6c26c76649626de57066de78737c4a039"
+      }
+      provision "/us/usc/t15/s7601/b/3" paragraph {
+        num "3" "(3)"
+        content "require the patient to sign a waiver or release as a condition of verifying or releasing a prescription."
+        hash "528b375b3ee6c6965067c6c6f7f96ff6000ce2c8618bb86a1a018e75edef2229"
+      }
+      hash "36c9a87a0f6305b9efba4a07b4f905b4d85dbb0028a5220b5d7127f881cedce0"
+    }
+    hash "dcfd9124972c6aec00ee419892a0d802dedf7a1e42534ed109feced1bccc55fc"
+  }
+  credit "(" ["Pub. L. 108–164, § 2" -> "/us/pl/108/164/s2"] ", Dec. 6, 2003, " ["117 Stat. 2024" -> "/us/stat/117/2024"] ".)"
+  note "/us/usc/t15/s7601/note/statutoryNotes/pl.108.164/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 108–164, § 12" -> "/us/pl/108/164/s12"] ", Dec. 6, 2003, " ["117 Stat. 2028" -> "/us/stat/117/2028"] ", provided that:"
+    quoted "/us/pl/108/164/s12" {
+      p "“This Act [enacting this chapter and provisions set out as a note below] shall take effect 60 days after the date of the enactment of this Act [Dec. 6, 2003].”"
+    }
+    hash "f276260c0ad42ebb2eb21d067046ee601d90e0df3f6499be320263b815624a37"
+  }
+  note "/us/usc/t15/s7601/note/statutoryNotes/pl.108.164/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 108–164, § 1" -> "/us/pl/108/164/s1"] ", Dec. 6, 2003, " ["117 Stat. 2024" -> "/us/stat/117/2024"] ", provided that:"
+    quoted "/us/pl/108/164/s1" {
+      p "“This Act [enacting this chapter and provisions set out as a note above] may be cited as the ‘Fairness to Contact Lens Consumers Act’.”"
+    }
+    hash "dba6ed2003431e304f14abe4d723a089f9c4cfcda4804d6bb2bc20a709642a11"
+  }
+  layers {
+    operative "dcfd9124972c6aec00ee419892a0d802dedf7a1e42534ed109feced1bccc55fc"
+    enacted "2eb0f493347ba0ce3e1a80d8b8902b296740bce50b0132b652fb3f5c89d916eb"
+    editorial "5afba59aa48c4cef72322b5c60dd06bb68c00e052e24a8583b123aa923cc03b8"
+  }
+}

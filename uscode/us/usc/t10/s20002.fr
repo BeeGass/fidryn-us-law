@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t10/s20002" {
+  within "/us/usc/t10/stF/ptI/ch2001"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s20002" section {
+    num "20002" "§ 20002."
+    heading "Members: duty status"
+    chapeau "Under regulations prescribed by the Secretary of the Air Force, each member of the Space Force shall be placed in one of the following duty statuses:"
+    provision "/us/usc/t10/s20002/1" paragraph {
+      num "1" "(1)"
+      content "Space Force active status."
+      hash "bd2ed508c9a5a8409906dd9cc199fb68ae2002ca92086f2b06af55da3e98af8d"
+    }
+    provision "/us/usc/t10/s20002/2" paragraph {
+      num "2" "(2)"
+      content "Space Force inactive status."
+      hash "7d167f68b5e7991aaf62e31aa7ed2205168aeea954a00adcc9e81db47ecc8095"
+    }
+    provision "/us/usc/t10/s20002/3" paragraph {
+      num "3" "(3)"
+      content "Space Force retired status."
+      hash "25c5c262dbd733b0bef0c2cf4f25cdb14537e3171469cbbda44bd3ad8d0dd6d7"
+    }
+    hash "85934192fd65ee7c1c9026c68e83049a91440bb28fd54397e5f1a3f6f46e70a5"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title XVII, § 1714" -> "/us/pl/118/31/dA/tXVII/s1714"] ", Dec. 22, 2023, " ["137 Stat. 626" -> "/us/stat/137/626"] ".)"
+  layers {
+    operative "85934192fd65ee7c1c9026c68e83049a91440bb28fd54397e5f1a3f6f46e70a5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0dafdeda3a8c754e411dd78519b3c92d049f42786ca06daa3686b46033619def"
+  }
+}

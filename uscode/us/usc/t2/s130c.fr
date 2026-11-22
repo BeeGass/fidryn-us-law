@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s130c" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s130c" section {
+    num "130c" "§ 130c."
+    heading "Transferred"
+    status transferred
+    hash "41f687ee1122e03bba20abaded5ebca96979608b550ce725cd79053a7b1ca343"
+  }
+  note "/us/usc/t2/s130c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 130c was editorially reclassified as " ["section 4593 of this title" -> "/us/usc/t2/s4593"] "."
+    hash "abf7a49a2f7b3cd14b0d704c0d943313c2360478add9f85538f09eba0bdfc8ff"
+  }
+  layers {
+    operative "41f687ee1122e03bba20abaded5ebca96979608b550ce725cd79053a7b1ca343"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e67f09a2491362bc6f2f760dae7cfcc4d93d825a2c16fe8f5fcede1611d53e25"
+  }
+}

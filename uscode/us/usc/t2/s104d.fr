@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s104d" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s104d" section {
+    num "104d" "§ 104d."
+    heading "Transferred"
+    status transferred
+    hash "ff7e7eedd306a57d5479a1dc3b4dfe6d561f33ab3ccb0d5678c82e6420cb6d16"
+  }
+  note "/us/usc/t2/s104d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 104d was editorially reclassified as " ["section 4702 of this title" -> "/us/usc/t2/s4702"] "."
+    hash "cd4da516026875c14878d3db26809c7ae3b888089b4977e4834cff9daf631ee1"
+  }
+  layers {
+    operative "ff7e7eedd306a57d5479a1dc3b4dfe6d561f33ab3ccb0d5678c82e6420cb6d16"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "66ff56b9cc22a5e2d0f7e67e7e869c70801d8ddf72d90c52706c2f4ff2ce41d4"
+  }
+}

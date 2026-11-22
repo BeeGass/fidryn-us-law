@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/s21" {
+  within "/us/usc/t2/ch2"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s21" section {
+    num "21" "§ 21."
+    heading "Oath of Senators"
+    content "The oath of office shall be administered by the President of the Senate to each Senator who shall be elected, previous to his taking his seat."
+    hash "20d8581280a2302418b1183b157a568173d570f295e171f5266acedd6dd2c3f8"
+  }
+  credit "(R.S. § 28.)"
+  note "/us/usc/t2/s21/note/editorialNotes/act.1789-06-01.ch1/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 28 derived from " ["act June 1, 1789, ch. 1, § 2" -> "/us/act/1789-06-01/ch1/s2"] ", " ["1 Stat. 23" -> "/us/stat/1/23"] "."
+    hash "1c3a9e09ed73f6baff08399e824ebc3499511b4e885266d7c92d9d8a29112eb3"
+  }
+  layers {
+    operative "20d8581280a2302418b1183b157a568173d570f295e171f5266acedd6dd2c3f8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "98c63a4eed7e48bb4097a296c9acdf316a421f4cfbc8845f8ba8c06039fe63b5"
+  }
+}

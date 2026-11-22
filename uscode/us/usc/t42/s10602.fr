@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s10602" {
+  within "/us/usc/t42/ch112"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s10602" section {
+    num "10602" "§ 10602."
+    heading "Transferred"
+    status transferred
+    hash "cab74f8113931ebf584a0844197a124e2fc42658047cf4f47c5e255cbf17fe4d"
+  }
+  note "/us/usc/t42/s10602/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 10602 was editorially reclassified as " ["section 20102 of Title 34" -> "/us/usc/t34/s20102"] ", Crime Control and Law Enforcement."
+    hash "89c07d1d7e24c98e7aedc87c29d6aa4cefdd912063b7db433c3c3770b6dc935d"
+  }
+  layers {
+    operative "cab74f8113931ebf584a0844197a124e2fc42658047cf4f47c5e255cbf17fe4d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4484b23de53a08b3f27e6b95292dc58e193b28ca467483940f2a18dc2a9b917f"
+  }
+}

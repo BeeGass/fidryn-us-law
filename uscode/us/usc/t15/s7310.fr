@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t15/s7310" {
+  within "/us/usc/t15/ch99"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7310" section {
+    num "7310" "§ 7310."
+    heading "Advisory committee"
+    provision "/us/usc/t15/s7310/a" subsection {
+      num "a" "(a)"
+      heading "Establishment and functions"
+      content "The Director, in consultation with the United States Fire Administration and other appropriate Federal agencies, shall establish an advisory committee to advise the Director on carrying out this chapter and to review the procedures developed under " ["section 7301(c)(1) of this title" -> "/us/usc/t15/s7301/c/1"] " and the reports issued under " ["section 7307 of this title" -> "/us/usc/t15/s7307"] "."
+      hash "cb36b1a6d248a119631f6426b38a49c166236ba1dc6d1949dcdbadef12673e46"
+    }
+    provision "/us/usc/t15/s7310/b" subsection {
+      num "b" "(b)"
+      heading "Annual report"
+      chapeau "On January 1 of each year, the advisory committee shall transmit to the Committee on Science of the House of Representatives and to the Committee on Commerce, Science, and Transportation of the Senate a report that includes—"
+      provision "/us/usc/t15/s7310/b/1" paragraph {
+        num "1" "(1)"
+        content "an evaluation of Team activities, along with recommendations to improve the operation and effectiveness of Teams; and"
+        hash "4a1cbf1139271f4fa2a529e41ab735f4dafb6626fdb2520b707279ccf7ce7873"
+      }
+      provision "/us/usc/t15/s7310/b/2" paragraph {
+        num "2" "(2)"
+        content "an assessment of the implementation of the recommendations of Teams and of the advisory committee."
+        hash "dc6e85eb75b97e2d370542ae9f38346751a5bf691f55649bfbafb418a825b1e5"
+      }
+      hash "c84df9cb23f7b8ff7f72b79e16dc8c0dac2b7dc9061daf5d5deea494df71235e"
+    }
+    provision "/us/usc/t15/s7310/c" subsection {
+      num "c" "(c)"
+      heading "Duration of advisory committee"
+      content ["Section 1013 of title 5" -> "/us/usc/t5/s1013"] " shall not apply to the advisory committee established under this section."
+      hash "4df04e6bd84b97541d8d620108e99c2ac8d515b8e2233d2d3e6f18a47d01b58d"
+    }
+    hash "da8d5d28b624d3b133eb2b2a4faecc89a4924e15f6de12caec794b23d93cee5d"
+  }
+  credit "(" ["Pub. L. 107–231, § 11" -> "/us/pl/107/231/s11"] ", Oct. 1, 2002, " ["116 Stat. 1476" -> "/us/stat/116/1476"] "; " ["Pub. L. 117–286, § 4(a)(77)" -> "/us/pl/117/286/s4/a/77"] ", Dec. 27, 2022, " ["136 Stat. 4314" -> "/us/stat/136/4314"] ".)"
+  note "/us/usc/t15/s7310/note/editorialNotes/pl.107.231/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a), was in the original “this Act”, meaning " ["Pub. L. 107–231" -> "/us/pl/107/231"] ", Oct. 1, 2002, " ["116 Stat. 1471" -> "/us/stat/116/1471"] ", known as the National Construction Safety Team Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 7301 of this title" -> "/us/usc/t15/s7301"] " and Tables."
+    hash "4ad67195d79eb5614fc39f8c76502125b6104ecef014d7ae975a8e618f6e0c0c"
+  }
+  note "/us/usc/t15/s7310/note/editorialNotes/pl.117.286/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—Subsec. (c). " ["Pub. L. 117–286" -> "/us/pl/117/286"] " substituted “" ["Section 1013 of title 5" -> "/us/usc/t5/s1013"] "” for “Section 14 of the Federal Advisory Committee Act”."
+    hash "293cb8b4c7cdb17a9ceb78ced70ace0d006bc472dea09a8caff7cc35eff0133f"
+  }
+  note "/us/usc/t15/s7310/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011."
+    hash "f65b516cd36f3f6a1e0ff467e7507cf17d6c88f83dcc2aef7a146886053948ba"
+  }
+  layers {
+    operative "da8d5d28b624d3b133eb2b2a4faecc89a4924e15f6de12caec794b23d93cee5d"
+    enacted "a3102016f9f47c2736516cd477c9af7efd31a2a20f106d585686dc84dc3d1e0b"
+    editorial "5e0a18832b78984b0260d29091cc6481b4f4d073f3019162115860b1a0f8d598"
+  }
+}

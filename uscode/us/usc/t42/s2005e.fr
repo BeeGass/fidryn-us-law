@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t42/s2005e" {
+  within "/us/usc/t42/ch22/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s2005e" section {
+    num "2005e" "§ 2005e."
+    heading "Definitions"
+    chapeau "As used in this subchapter:"
+    provision "/us/usc/t42/s2005e/a" subsection {
+      num "a" "(a)"
+      content "“Hospital” includes diagnostic or treatment centers and general hospitals, and related facilities, such as laboratories, outpatient departments, nurses’ home and training facilities, and central service facilities operated in connection with hospitals, but does not include any hospital furnishing primarily domiciliary care;"
+      hash "3bc2a7bb7350f5269a14ba26316dc14190e427dd0456ee162a5d5141afd6f126"
+    }
+    provision "/us/usc/t42/s2005e/b" subsection {
+      num "b" "(b)"
+      chapeau "“Diagnostic or treatment center” means a facility for the diagnosis or diagnosis and treatment of ambulatory patients—"
+      provision "/us/usc/t42/s2005e/b/1" paragraph {
+        num "1" "(1)"
+        content "which is operated in connection with a hospital, or"
+        hash "b43c4691661dc7d831a9a87ade19de8399187f45bbeabb295a3d2687d6fe885f"
+      }
+      provision "/us/usc/t42/s2005e/b/2" paragraph {
+        num "2" "(2)"
+        content "in which patient care is under the professional supervision of persons licensed to practice medicine or surgery in the State, or, in the case of dental diagnosis or treatment, under the professional supervision of persons licensed to practice dentistry in the State."
+        hash "2381c5dcc3d0f603c9415a331b02c9bf2ab9002691ee0f9307b07c5a598a2b86"
+      }
+      hash "d389f486e8fce1fd4d96453027a855111d5be91a34d6052db4a6ee8ad046b621"
+    }
+    provision "/us/usc/t42/s2005e/c" subsection {
+      num "c" "(c)"
+      content "“Nonprofit” means owned or operated by one or more corporations or associations no part of the net earnings of which inures, or may lawfully inure, to the benefit of any private shareholder or individual."
+      hash "d3465233064d6795763f753e3487d325d0a17b89c1cf62e975f128732d1a57cc"
+    }
+    provision "/us/usc/t42/s2005e/d" subsection {
+      num "d" "(d)"
+      content "“Construction” means construction of new buildings, expansion, remodeling, and alteration of existing buildings, and initial equipment of any such buildings (including medical transportation facilities), including architects and engineering fees, but excluding legal fees, the cost of off-site improvements and the cost of the acquisition of land."
+      hash "f5b349a8113319800ba53873290c140d2a0d3b51e6950977d1ac398fc40c1488"
+    }
+    hash "594ef32472f00ba930789b80d586716e4a40eeb910eef2b2289016ac3f27e975"
+  }
+  credit "(" ["Pub. L. 85–151, § 6" -> "/us/pl/85/151/s6"] ", Aug. 16, 1957, " ["71 Stat. 371" -> "/us/stat/71/371"] ".)"
+  definition "/us/usc/t42/s2005e/a" {
+    term "Hospital"
+    kind includes
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch22/schII"
+    basis restated
+  }
+  definition "/us/usc/t42/s2005e/b" {
+    term "Diagnostic or treatment center"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch22/schII"
+    basis restated
+  }
+  definition "/us/usc/t42/s2005e/c" {
+    term "Nonprofit"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch22/schII"
+    basis restated
+  }
+  definition "/us/usc/t42/s2005e/d" {
+    term "Construction"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch22/schII"
+    basis restated
+  }
+  layers {
+    operative "594ef32472f00ba930789b80d586716e4a40eeb910eef2b2289016ac3f27e975"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9baf90356bcfba8106cb35f7e4615d0d483a07bc9906be567dfb093b56723738"
+  }
+}

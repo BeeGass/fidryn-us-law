@@ -1,0 +1,18 @@
+edition 2
+module "/us/usc/t12/s42" {
+  within "/us/usc/t12/ch2/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s42" section {
+    num "42" "§ 42."
+    heading "Territorial application"
+    content "The provisions of all Acts of Congress relating to national banks shall apply in the several States, the District of Columbia, the several Territories and possessions of the United States, and the Commonwealth of Puerto Rico."
+    hash "011cfe86d133c07262d0ec66f2c435fc3c35f7df2bdbb3078577a7d8b1d0b262"
+  }
+  credit "(" ["Pub. L. 86–230, § 14" -> "/us/pl/86/230/s14"] ", Sept. 8, 1959, " ["73 Stat. 458" -> "/us/stat/73/458"] ".)"
+  layers {
+    operative "011cfe86d133c07262d0ec66f2c435fc3c35f7df2bdbb3078577a7d8b1d0b262"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "51e2fc993d97f0f4c5f5dd924b0fa51120519bf9131dc78319b31e6464dc86d3"
+  }
+}

@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t42/s7385e" {
+  within "/us/usc/t42/ch84/schXVI/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7385e" section {
+    num "7385e" "§ 7385e."
+    heading "Certification of treatment of payments under other laws"
+    chapeau "Compensation or benefits provided to an individual under this subchapter—"
+    provision "/us/usc/t42/s7385e/1" paragraph {
+      num "1" "(1)"
+      content "shall be treated for purposes of the internal revenue laws of the United States as damages for human suffering; and"
+      hash "225a6b78a23b4385c3ad6ac31378cf3377f2d9477df4fecc6f908f1f0e8ab51e"
+    }
+    provision "/us/usc/t42/s7385e/2" paragraph {
+      num "2" "(2)"
+      content "shall not be included as income or resources for purposes of determining eligibility to receive benefits described in " ["section 3803(c)(2)(C) of title 31" -> "/us/usc/t31/s3803/c/2/C"] " or the amount of such benefits."
+      hash "340a084ca32ecf0a0653413112e1c53fc9db78a8257279b9ae08f8d871123ef5"
+    }
+    hash "db9210ba20c26dc369babcc1c7f6325aff064324fb222f6a9a56707a9933304e"
+  }
+  credit "(" ["Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3646]" -> "/us/pl/106/398/s1/dC/tXXXVI/s3646"] ", Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–510; " ["Pub. L. 108–375, div. C, title XXXI, § 3162(e)" -> "/us/pl/108/375/dC/tXXXI/s3162/e"] ", Oct. 28, 2004, " ["118 Stat. 2186" -> "/us/stat/118/2186"] ".)"
+  note "/us/usc/t42/s7385e/note/editorialNotes/pl.108.375/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—" ["Pub. L. 108–375" -> "/us/pl/108/375"] " substituted “this subchapter” for “part B”."
+    hash "faa123fc6b4571a5d4d31816a2ffeb37cba37c2f0dcb8b37be99e91d1391a95a"
+  }
+  layers {
+    operative "db9210ba20c26dc369babcc1c7f6325aff064324fb222f6a9a56707a9933304e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c1d2b935e3b6e1f90794f043fe08b9143bb9899f8fb51e2369e14a4c86728716"
+  }
+}

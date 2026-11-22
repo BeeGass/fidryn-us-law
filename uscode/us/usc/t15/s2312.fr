@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t15/s2312" {
+  within "/us/usc/t15/ch50"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s2312" section {
+    num "2312" "§ 2312."
+    heading "Effective dates"
+    provision "/us/usc/t15/s2312/a" subsection {
+      num "a" "(a)"
+      heading "Effective date of chapter"
+      content "Except as provided in subsection (b) of this section, this chapter shall take effect 6 months after January 4, 1975, but shall not apply to consumer products manufactured prior to such date."
+      hash "0bc7b62038bc60d14121b134014cc34582b9c0f9272ed4ad2f261eb228fef33b"
+    }
+    provision "/us/usc/t15/s2312/b" subsection {
+      num "b" "(b)"
+      heading "Effective date of section 2302(a)"
+      content ["Section 2302(a) of this title" -> "/us/usc/t15/s2302/a"] " shall take effect 6 months after the final publication of rules respecting such section; except that the Commission, for good cause shown, may postpone the applicability of such sections until one year after such final publication in order to permit any designated classes of suppliers to bring their written warranties into compliance with rules promulgated pursuant to this chapter."
+      hash "6439d9eba201eca3b62620b0ec3b69ec1e5ea889f8b0dc77a740e789ec4c088a"
+    }
+    provision "/us/usc/t15/s2312/c" subsection {
+      num "c" "(c)"
+      heading "Promulgation of rules"
+      content "The Commission shall promulgate rules for initial implementation of this chapter as soon as possible after January 4, 1975, but in no event later than one year after such date."
+      hash "d4cc86614f01ef9441eeb637446402665e4cbdb95851c5c9e315ecd9d7e01ddc"
+    }
+    hash "c483e5b6a0513c7fd02195cb9af15027c156d5fa4d1ed554728ffdfceb2fc3b2"
+  }
+  credit "(" ["Pub. L. 93–637, title I, § 112" -> "/us/pl/93/637/tI/s112"] ", Jan. 4, 1975, " ["88 Stat. 2192" -> "/us/stat/88/2192"] ".)"
+  layers {
+    operative "c483e5b6a0513c7fd02195cb9af15027c156d5fa4d1ed554728ffdfceb2fc3b2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "afe653a591e85bfce6eb847e4ae73b75f8ae0b88ab363c8561275e263d89a61e"
+  }
+}

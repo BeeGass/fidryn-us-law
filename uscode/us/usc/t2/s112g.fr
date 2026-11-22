@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s112g" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s112g" section {
+    num "112g" "§ 112g."
+    heading "Transferred"
+    status transferred
+    hash "12ca447a5d668db8e1b5b186b8727569d27b4824f2060d34fc6528d5b747d44c"
+  }
+  note "/us/usc/t2/s112g/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 112g was editorially reclassified as " ["section 5537 of this title" -> "/us/usc/t2/s5537"] "."
+    hash "7fc2fee1b0c590cd08ac59d0d8b0be0c48b3afc4395a7661fa033ac5347cafd3"
+  }
+  layers {
+    operative "12ca447a5d668db8e1b5b186b8727569d27b4824f2060d34fc6528d5b747d44c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f3322393f1dc0adf57d5c75d212422ed1ad7da3b243da3ffbe40fa63e39d9cdb"
+  }
+}

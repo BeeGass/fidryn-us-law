@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t18/s18" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s18" section {
+    num "18" "§ 18."
+    heading "Organization defined"
+    content "As used in this title, the term “organization” means a person other than an individual."
+    hash "a9fff6aa2aa295a40b1767478e9631186c80f526aefed73ea6c40e097b84ff9b"
+  }
+  credit "(Added " ["Pub. L. 99–646, § 38(a)" -> "/us/pl/99/646/s38/a"] ", Nov. 10, 1986, " ["100 Stat. 3599" -> "/us/stat/100/3599"] "; amended " ["Pub. L. 100–185, § 4(c)" -> "/us/pl/100/185/s4/c"] ", Dec. 11, 1987, " ["101 Stat. 1279" -> "/us/stat/101/1279"] "; " ["Pub. L. 100–690, title VII, § 7012" -> "/us/pl/100/690/tVII/s7012"] ", Nov. 18, 1988, " ["102 Stat. 4395" -> "/us/stat/102/4395"] ".)"
+  note "/us/usc/t18/s18/note/editorialNotes/pl.100.690/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—" ["Pub. L. 100–690" -> "/us/pl/100/690"] " made technical correction of directory language of " ["Pub. L. 99–646, § 38(a)" -> "/us/pl/99/646/s38/a"] ", similar to that made by " ["Pub. L. 100–185" -> "/us/pl/100/185"] "."
+    p "1987—" ["Pub. L. 100–185" -> "/us/pl/100/185"] " made technical correction in directory language of " ["Pub. L. 99–646, § 38(a)" -> "/us/pl/99/646/s38/a"] "."
+    hash "8cfa2f9ef08bec2685180941dcd1aa2524462eb3f31616a19e4c56ec5a3deb57"
+  }
+  definition "/us/usc/t18/s18" {
+    term "organization"
+    kind means
+    words "As used in this title"
+    region "/us/usc/t18"
+    basis enacted
+  }
+  layers {
+    operative "a9fff6aa2aa295a40b1767478e9631186c80f526aefed73ea6c40e097b84ff9b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3257440e362adecccf5cd3ff82311eb783ef04f04e4d1c95b030b0d5b545185f"
+  }
+}

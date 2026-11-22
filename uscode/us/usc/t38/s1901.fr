@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t38/s1901" {
+  within "/us/usc/t38/ptII/ch19/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1901" section {
+    num "1901" "§ 1901."
+    heading "Definitions"
+    chapeau "For the purposes of this subchapter—"
+    provision "/us/usc/t38/s1901/1" paragraph {
+      num "1" "(1)"
+      content "The term “insurance” means National Service Life Insurance."
+      hash "7219cce68604cee13c0dfa4e6dcff4b65547610198daae406a503d0e0ac05e8d"
+    }
+    provision "/us/usc/t38/s1901/2" paragraph {
+      num "2" "(2)"
+      content "The terms “widow” or “widower” mean a person who was the lawful spouse of the insured at the maturity of the insurance."
+      hash "20c86d02c2b2035ee21acc8684fb8b3b5ff246ca968e525bea60f76b6c768774"
+    }
+    provision "/us/usc/t38/s1901/3" paragraph {
+      num "3" "(3)"
+      content "The term “child” means a legitimate child, an adopted child, and, if designated as beneficiary by the insured, a stepchild or an illegitimate child."
+      hash "515576c1996dc83b5846ba594a09d517122ca20889c549cb8f473081696f72c1"
+    }
+    provision "/us/usc/t38/s1901/4" paragraph {
+      num "4" "(4)"
+      content "The terms “parent”, “father”, and “mother” mean a father, mother, father through adoption, mother through adoption, persons who have stood in loco parentis to a member of the military or naval forces at any time before entry into active service for a period of not less than one year, and a step­parent, if designated as beneficiary by the insured."
+      hash "63b6ca6d290d160206296b37464862bfb4816e43ec6d67429f47cc6c18f47a5a"
+    }
+    hash "4bd1d1ec0aab7910a0b75b0148b5bf4eb8b9f9467e6aaa27695f2c077978c7bc"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1148" -> "/us/stat/72/1148"] ", § 701; renumbered § 1901, " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] ".)"
+  note "/us/usc/t38/s1901/note/editorialNotes/pl.85.857/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior section 1901 was renumbered " ["section 3901 of this title" -> "/us/usc/t38/s3901"] "."
+    p "Another prior section 1901, " ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1215" -> "/us/stat/72/1215"] ", as amended by " ["Pub. L. 90–77, title II, § 204(a)" -> "/us/pl/90/77/tII/s204/a"] ", Aug. 31, 1967, " ["81 Stat. 184" -> "/us/stat/81/184"] ", related to veterans eligible for assistance, prior to the general revision of chapter 39 of this title by " ["Pub. L. 91–666" -> "/us/pl/91/666"] ". See sections 3901 and 3902 of this title."
+    hash "dbaf73aa68a6f4896f5b0898023065733b3b071769d0a6241fd32a291eb491e9"
+  }
+  note "/us/usc/t38/s1901/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 701 of this title" -> "/us/usc/t38/s701"] " as this section."
+    hash "e57c510e4ccb06af104255c86d6305e698c32b293ecbef80bd7d63d0cbe06876"
+  }
+  definition "/us/usc/t38/s1901/1" {
+    term "insurance"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptII/ch19/schI"
+    basis enacted
+  }
+  definition "/us/usc/t38/s1901/2" {
+    term "widow"
+    term "widower"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptII/ch19/schI"
+    basis enacted
+  }
+  definition "/us/usc/t38/s1901/3" {
+    term "child"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptII/ch19/schI"
+    basis enacted
+  }
+  definition "/us/usc/t38/s1901/4" {
+    term "parent"
+    term "father"
+    term "mother"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptII/ch19/schI"
+    basis enacted
+  }
+  layers {
+    operative "4bd1d1ec0aab7910a0b75b0148b5bf4eb8b9f9467e6aaa27695f2c077978c7bc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a2485814665202c494bac6d886f2506cf3ffba109d6ac2df6dcc27b641a5473c"
+  }
+}

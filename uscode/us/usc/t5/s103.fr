@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t5/s103" {
+  within "/us/usc/t5/ptI/ch1"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s103" section {
+    num "103" "§ 103."
+    heading "Government corporation"
+    chapeau "For the purpose of this title—"
+    provision "/us/usc/t5/s103/1" paragraph {
+      num "1" "(1)"
+      content "“Government corporation” means a corporation owned or controlled by the Government of the United States; and"
+      hash "cfd704fce40ca41112c567210e064cd9d1238e99140dfe61ca3c8182fc61ba46"
+    }
+    provision "/us/usc/t5/s103/2" paragraph {
+      num "2" "(2)"
+      content "“Government controlled corporation” does not include a corporation owned by the Government of the United States."
+      hash "c548aaba2cb110e3dd274e28151903b3c76d3e875981d7df3f8ba67e7a324542"
+    }
+    hash "24b18e3601b2e23ec2635249a2217e701ae54573ff096119e81a0a942677f805"
+  }
+  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 378" -> "/us/stat/80/378"] ".)"
+  note "/us/usc/t5/s103/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "The section is supplied to avoid the necessity for defining “Government corporation” and “Government controlled corporation” each time it is used in this title."
+    hash "1feb363c2e7e5eb50c072c4dc36bffb5690e941d804cc337a8b75b431a9555ce"
+  }
+  definition "/us/usc/t5/s103/1" {
+    term "Government corporation"
+    kind means
+    words "For the purpose of this title"
+    region "/us/usc/t5"
+    basis enacted
+  }
+  definition "/us/usc/t5/s103/2" {
+    term "Government controlled corporation"
+    kind does_not_include
+    words "For the purpose of this title"
+    region "/us/usc/t5"
+    basis enacted
+  }
+  layers {
+    operative "24b18e3601b2e23ec2635249a2217e701ae54573ff096119e81a0a942677f805"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "16a20faf984f9ba123ecae572bea145ccd8b6b4921eca75ce6591a18a5dc3355"
+  }
+}

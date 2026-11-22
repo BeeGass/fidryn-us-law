@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t43/s390oo" {
+  within "/us/usc/t43/ch12/schI–A"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s390oo" section {
+    num "390oo" "§ 390oo."
+    heading "Temporary supplies of water"
+    provision "/us/usc/t43/s390oo/a" subsection {
+      num "a" "(a)"
+      heading "Limitations inapplicable"
+      chapeau "Neither the ownership limitations of this subchapter nor the ownership limitations of any other provision of Federal reclamation law shall apply to lands which receive only a temporary, not to exceed one year, supply of water made possible as a result of—"
+      provision "/us/usc/t43/s390oo/a/1" paragraph {
+        num "1" "(1)"
+        content "an unusually large water supply not otherwise storable for project purposes; or"
+        hash "13b7baf73e0443fcb9f436af79b1e1c51bc73205249df716939a637f91e20143"
+      }
+      provision "/us/usc/t43/s390oo/a/2" paragraph {
+        num "2" "(2)"
+        content "infrequent and otherwise unmanaged flood flows of short duration."
+        hash "a13821e8e3ad6c1599255dcc124c3e9c08ebe5d125346f3254120f8bcdac6b45"
+      }
+      hash "85da77be6ac2f5cc64b166b945593c9155ee63bb8ba31496cf13c7c4d167315d"
+    }
+    provision "/us/usc/t43/s390oo/b" subsection {
+      num "b" "(b)"
+      heading "Waiver of payment for temporary water supplies"
+      content "The Secretary shall have the authority to waive payments for a supply of water described in subsection (a)."
+      hash "9b6c8e76d60bb9624784f240deb39fa8abf5045b89e16a973d5515b0e85b848d"
+    }
+    hash "ea1d7182189811dbaf4034b6bdabcb786c1406f4f8b4cb2e7300d0ca7f994260"
+  }
+  credit "(" ["Pub. L. 97–293, title II, § 215" -> "/us/pl/97/293/tII/s215"] ", Oct. 12, 1982, " ["96 Stat. 1270" -> "/us/stat/96/1270"] ".)"
+  note "/us/usc/t43/s390oo/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Federal reclamation law, referred to in subsec. (a), is defined in " ["section 390aa of this title" -> "/us/usc/t43/s390aa"] "."
+    hash "d0226b8fa7c444844b5f67a0d8a8ddd4a7a68dd9c0e18da56629e154a8db3afe"
+  }
+  layers {
+    operative "ea1d7182189811dbaf4034b6bdabcb786c1406f4f8b4cb2e7300d0ca7f994260"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b7928ba2f3abaf365deac9074269b0622ff3fbb10de3aafab665870e6ef1a04b"
+  }
+}

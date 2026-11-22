@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t2/s5508" {
+  within "/us/usc/t2/ch55/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s5508" section {
+    num "5508" "§ 5508."
+    heading "Account in House of Representatives for Employees’ Compensation Fund"
+    provision "/us/usc/t2/s5508/a" subsection {
+      num "a" "(a)"
+      heading "Establishment"
+      content "There is hereby established an account in the House of Representatives for purposes of making payments of the House of Representatives to the Employees’ Compensation Fund under " ["section 8147 of title 5" -> "/us/usc/t5/s8147"] ", and for reimbursing the Secretary of Labor for any amounts paid with respect to unemployment compensation payments for former employees of the House."
+      hash "a8d93e1c80fccc670eb5450b627204e8d20becf6d5996141e353c9ce0f796938"
+    }
+    provision "/us/usc/t2/s5508/b" subsection {
+      num "b" "(b)"
+      heading "Payments made from account"
+      content "Notwithstanding any other provision of law, payments may be made from the account established under subsection (a) at any time after October 7, 1997, without regard to the fiscal year for which the obligation to make such payments is incurred."
+      hash "c523ae429480096fa549b6256cec1d77fc2d55b66c825ae45f579d44e0f8bf95"
+    }
+    provision "/us/usc/t2/s5508/c" subsection {
+      num "c" "(c)"
+      heading "Category of allowances and expenses"
+      content "The account established under subsection (a) shall be treated as a category of allowances and expenses for purposes of " ["section 5507(a) of this title" -> "/us/usc/t2/s5507/a"] "."
+      hash "add7d67f1b7048f9356f10510bf94095244d57f85c971289404a7e7e7ff8f04e"
+    }
+    hash "c9b192b1027e455b5e5c3fc01eff090f79cdc8d2157a9e036abe50f9a08b5ae0"
+  }
+  credit "(" ["Pub. L. 105–55, title I, § 109" -> "/us/pl/105/55/tI/s109"] ", Oct. 7, 1997, " ["111 Stat. 1184" -> "/us/stat/111/1184"] "; " ["Pub. L. 113–76, div. I, title I, § 102(a)" -> "/us/pl/113/76/dI/tI/s102/a"] ", Jan. 17, 2014, " ["128 Stat. 422" -> "/us/stat/128/422"] ".)"
+  note "/us/usc/t2/s5508/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 95d of this title" -> "/us/usc/t2/s95d"] " prior to editorial reclassification and renumbering as this section."
+    p "Section is from the Congressional Operations Appropriations Act, 1998, which is title I of the Legislative Branch Appropriations Act, 1998."
+    hash "1234558f62041082e5201dd8831e9c090794af709ab3b1330b907372dc54a3d2"
+  }
+  note "/us/usc/t2/s5508/note/editorialNotes/pl.113.76/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2014—Subsec. (a). " ["Pub. L. 113–76" -> "/us/pl/113/76"] " substituted “, and for reimbursing the Secretary of Labor for any amounts paid with respect to unemployment compensation payments for former employees of the House.” for period at end."
+    hash "d45b2c1babb7dc0539259ca361c157065b3ebba6d53310731d56bb6f498ca83b"
+  }
+  note "/us/usc/t2/s5508/note/statutoryNotes/pl.113.76/effective-date-of-2014-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2014 Amendment"
+    p ["Pub. L. 113–76, div. I, title I, § 102(b)" -> "/us/pl/113/76/dI/tI/s102/b"] ", Jan. 17, 2014, " ["128 Stat. 422" -> "/us/stat/128/422"] ", provided that:"
+    quoted "/us/pl/113/76/dI/tI/s102/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall apply with respect to fiscal year 2014 and each succeeding fiscal year.”"
+    }
+    hash "3357fd901cea141735fb19a6f7a0a4f498612c8fb0a8031353fddc1860b535dd"
+  }
+  layers {
+    operative "c9b192b1027e455b5e5c3fc01eff090f79cdc8d2157a9e036abe50f9a08b5ae0"
+    enacted "c68f1c528174c2398b14ac0cadcec2cad8f8209e08c7eb8747098da4fe6bbadc"
+    editorial "00166d1527ea3a507d634eebd5db6a53c68336d769492fdd015ae326e62be6fe"
+  }
+}

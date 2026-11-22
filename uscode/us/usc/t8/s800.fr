@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t8/s800" {
+  within "/us/usc/t8/ch11/schIV"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s800" section {
+    num "800" "§ 800."
+    heading "Transferred"
+    status transferred
+    hash "3287ecac52e5ac3d1b1005a7a03f58a024eb4330f752c25f337595715a6156a3"
+  }
+  note "/us/usc/t8/s800/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section, R.S. § 1999, is set out as a note under " ["section 1481 of this title" -> "/us/usc/t8/s1481"] "."
+    hash "d560cba3648777d83a702d1e51424d2df6e9af21c6628e66ff77e5e74d8964f6"
+  }
+  layers {
+    operative "3287ecac52e5ac3d1b1005a7a03f58a024eb4330f752c25f337595715a6156a3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c12af289871f1bd86151082d6c53414d214fd821c1cca19d789c061a61535ed2"
+  }
+}

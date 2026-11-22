@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t42/s2365" {
+  within "/us/usc/t42/ch24/schV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s2365" section {
+    num "2365" "§ 2365."
+    heading "Amount of indemnity"
+    chapeau "The indemnity obligation of the Commission specified in " ["section 2363 of this title" -> "/us/usc/t42/s2363"] " shall be for such amount, less the sales price of the property, as would have remained unpaid under a loan entered into on the date of the execution of the original deed by the Commission—"
+    provision "/us/usc/t42/s2365/1" paragraph {
+      num "1" "(1)"
+      content "which was in the amount of the purchase price from the Commission and provided for equal monthly payments of principal and interest over a period of twenty years computed on the basis of the average interest and other charges recorded for property of the same class at the community; and"
+      hash "2e71d87768beba013f1f3c9bb90976966a83219ffaf8fdbe73f2a6eaa6d22c17"
+    }
+    provision "/us/usc/t42/s2365/2" paragraph {
+      num "2" "(2)"
+      content "on which all payments due to the date when notice was received by the Commission had been made."
+      hash "a803a1a96a34d1bfdcff8212527d385b9a5ef0b3b65ce26993800155fc338a95"
+    }
+    hash "54ea546634529c7d9dc77339d212e1799cfc01e1be1daa389b8e0b50c1187439"
+  }
+  credit "(" ["Aug. 4, 1955, ch. 543" -> "/us/act/1955-08-04/ch543"] ", ch. 6, § 65, " ["69 Stat. 479" -> "/us/stat/69/479"] ".)"
+  note "/us/usc/t42/s2365/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections."
+    hash "3967cc43b7cc3d0f19bfdbb1072b5da0fb7f59bc321843531e63e563aa5bf8f3"
+  }
+  layers {
+    operative "54ea546634529c7d9dc77339d212e1799cfc01e1be1daa389b8e0b50c1187439"
+    enacted "0e94b7c2682db6d5d30f94425cf0c7d0266c1d81e82afd7b7653b8ea462b836e"
+    editorial "cf96b0f8aadc6b0860d5d6d051634faa974801d42af8c04dad2e8896828a7a40"
+  }
+}

@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t7/s928" {
+  within "/us/usc/t7/ch31/schII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s928" section {
+    num "928" "§ 928."
+    heading "Prompt processing of telephone loans"
+    chapeau "Within ten days after the end of the second and fourth calendar quarters of each year, the Secretary shall submit to the Committee on Agriculture and the Committee on Appropriations of the House of Representatives, and to the Committee on Agriculture, Nutrition, and Forestry and the Committee on Appropriations of the Senate, a report—"
+    provision "/us/usc/t7/s928/1" paragraph {
+      num "1" "(1)"
+      content "identifying each completed application for a telephone loan under " ["section 935 of this title" -> "/us/usc/t7/s935"] " or a guarantee of a telephone loan under " ["section 936 of this title" -> "/us/usc/t7/s936"] " that has not been finally acted upon within ninety days after the date the completed application is submitted; and"
+      hash "7aa3a51571a024a28cd6db9c1076fdd90480d84b1d1442bfac891b5adec3b0d4"
+    }
+    provision "/us/usc/t7/s928/2" paragraph {
+      num "2" "(2)"
+      content "stating the reasons for the failure to finally act upon the completed applications within such ninety-day period."
+      hash "85dbe856d90dbccb9d216e8f0bb39e21fe07e3c533d84786515579589ac907ec"
+    }
+    hash "386fe77144022fa67a97f8fc115d276eee2b7ca8925e317e15e16ae5ebd82c21"
+  }
+  credit "(" ["May 20, 1936, ch. 432" -> "/us/act/1936-05-20/ch432"] ", title II, § 207, as added " ["Pub. L. 101–624, title XXIII, § 2358" -> "/us/pl/101/624/tXXIII/s2358"] ", Nov. 28, 1990, " ["104 Stat. 4041" -> "/us/stat/104/4041"] "; amended " ["Pub. L. 103–354, title II, § 235(a)(13)" -> "/us/pl/103/354/tII/s235/a/13"] ", Oct. 13, 1994, " ["108 Stat. 3221" -> "/us/stat/108/3221"] "; " ["Pub. L. 115–334, title VI, § 6602(b)(6)" -> "/us/pl/115/334/tVI/s6602/b/6"] ", Dec. 20, 2018, " ["132 Stat. 4776" -> "/us/stat/132/4776"] ".)"
+  note "/us/usc/t7/s928/note/editorialNotes/pl.115.334/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Par. (1). " ["Pub. L. 115–334" -> "/us/pl/115/334"] " substituted “935 of this title or” for “935 of this title,” and struck out “, or a loan under " ["section 948 of this title" -> "/us/usc/t7/s948"] ",” after “a telephone loan under " ["section 936 of this title" -> "/us/usc/t7/s936"] "”."
+    p "1994—" ["Pub. L. 103–354" -> "/us/pl/103/354"] " substituted “Secretary” for “Administrator”."
+    hash "5947acecd6a246a72db6276193fdb1d78b5e80b255b334d808e20235a9cc4498"
+  }
+  layers {
+    operative "386fe77144022fa67a97f8fc115d276eee2b7ca8925e317e15e16ae5ebd82c21"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e36eaccd559185f4bf43de41c6c0cf777ea8bad73c10ce0d70a0997d6d875caa"
+  }
+}

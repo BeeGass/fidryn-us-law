@@ -1,0 +1,104 @@
+edition 2
+module "/us/usc/t47/s303c" {
+  within "/us/usc/t47/ch5/schIII/ptI"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s303c" section {
+    num "303c" "§ 303c."
+    heading "Television program improvement"
+    provision "/us/usc/t47/s303c/a" subsection {
+      num "a" "(a)"
+      heading "Short title"
+      content "This section may be cited as the “Television Program Improvement Act of 1990”."
+      hash "5bba76f947a45979af81062f089588190772c945b247457909e8420db2569124"
+    }
+    provision "/us/usc/t47/s303c/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t47/s303c/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “antitrust laws” has the meaning given it in subsection (a) of " ["section 12 of title 15" -> "/us/usc/t15/s12"] ", except that such term includes " ["section 45 of title 15" -> "/us/usc/t15/s45"] " to the extent that " ["section 45 of title 15" -> "/us/usc/t15/s45"] " applies to unfair methods of competition;"
+        hash "c933d3c6b13b80f92ea3ef8f34ddcfe66cb329d1f5701eeba64c9c20483e7e10"
+      }
+      provision "/us/usc/t47/s303c/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “person in the television industry” means a television network, any entity which produces programming (including theatrical motion pictures) for telecasting or telecasts programming, the National Cable Television Association, the Association of Independent Television Stations, Incorporated, the National Association of Broadcasters, the Motion Picture Association of America, the Community Antenna Television Association, and each of the networks’ affiliate organizations, and shall include any individual acting on behalf of such person; and"
+        hash "1781958064c21f5367acc0d9cac01f1ff8857eedabaa992157a7b8ab8bdbeb51"
+      }
+      provision "/us/usc/t47/s303c/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "the term “telecast” means—"
+        provision "/us/usc/t47/s303c/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "to broadcast by a television broadcast station; or"
+          hash "1c0660c427ea9cb6114d5a05492a44b114cba770aed037f4142b62392599e393"
+        }
+        provision "/us/usc/t47/s303c/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "to transmit by a cable television system or a satellite television distribution service."
+          hash "418f85573c366a5d7d67d9a60e9a14055af9e2b02ad011fe0af016a83b7e9ec4"
+        }
+        hash "624770dbe9ee9d8f1620a8ae56c480067505351a98ae28bcb607e37e39362203"
+      }
+      hash "94380c9878f3ba84ac39e0389fc4a3df55c9e9df434b0e05d4ee62969761e47b"
+    }
+    provision "/us/usc/t47/s303c/c" subsection {
+      num "c" "(c)"
+      heading "Exemption"
+      content "The antitrust laws shall not apply to any joint discussion, consideration, review, action, or agreement by or among persons in the television industry for the purpose of, and limited to, developing and disseminating voluntary guidelines designed to alleviate the negative impact of violence in telecast material."
+      hash "689bde1ff404999b543ea7efc443de18d830aaaa14d5107d140986e864cba073"
+    }
+    provision "/us/usc/t47/s303c/d" subsection {
+      num "d" "(d)"
+      heading "Limitations"
+      provision "/us/usc/t47/s303c/d/1" paragraph {
+        num "1" "(1)"
+        content "The exemption provided in subsection (c) shall not apply to any joint discussion, consideration, review, action, or agreement which results in a boycott of any person."
+        hash "e8006ee05bf6a57eda95c5b623d5922c4279f07f018ad3c024f25b7a9498abde"
+      }
+      provision "/us/usc/t47/s303c/d/2" paragraph {
+        num "2" "(2)"
+        content "The exemption provided in subsection (c) shall apply only to any joint discussion, consideration, review, action, or agreement engaged in only during the 3-year period beginning on December 1, 1990."
+        hash "a58b6e4b7b5313e558389a3c3ac093e977db4d8d7617f6f08be2f8b5a02bad87"
+      }
+      hash "5ca7daab1b5ee46edb55e7d510fd0ebc4eb8ee7c35cdafd4ad098eb076e6cd4b"
+    }
+    hash "88e33ee942d0ef83fbce34c148401ea1133a1d1057edae5565816451f0a682cd"
+  }
+  credit "(" ["Pub. L. 101–650, title V, § 501" -> "/us/pl/101/650/tV/s501"] ", Dec. 1, 1990, " ["104 Stat. 5127" -> "/us/stat/104/5127"] ".)"
+  note "/us/usc/t47/s303c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Television Program Improvement Act of 1990 and also as part of the Judicial Improvements Act of 1990, and not as part of the Communications Act of 1934 which comprises this chapter."
+    hash "897c80deb42a6018c6d56bad8f0017d096239cdd2441566a04ff2e7fca0067bc"
+  }
+  definition "/us/usc/t47/s303c/b/1" {
+    term "antitrust laws"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t47/s303c"
+    basis restated
+    borrowed_from "/us/usc/t15/s12"
+  }
+  definition "/us/usc/t47/s303c/b/2" {
+    term "person in the television industry"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t47/s303c"
+    basis restated
+  }
+  definition "/us/usc/t47/s303c/b/3" {
+    term "telecast"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t47/s303c"
+    basis restated
+  }
+  layers {
+    operative "88e33ee942d0ef83fbce34c148401ea1133a1d1057edae5565816451f0a682cd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "17490073b64b2a7fbf38a9a1d8defe02041f642a971f9ce5267fc19a4451e51d"
+  }
+}

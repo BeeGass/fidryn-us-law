@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t18/s669" {
+  within "/us/usc/t18/ptI/ch31"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s669" section {
+    num "669" "§ 669."
+    heading "Theft or embezzlement in connection with health care"
+    provision "/us/usc/t18/s669/a" subsection {
+      num "a" "(a)"
+      content "Whoever knowingly and willfully embezzles, steals, or otherwise without authority converts to the use of any person other than the rightful owner, or intentionally misapplies any of the moneys, funds, securities, premiums, credits, property, or other assets of a health care benefit program, shall be fined under this title or imprisoned not more than 10 years, or both; but if the value of such property does not exceed the sum of $100 the defendant shall be fined under this title or imprisoned not more than one year, or both."
+      hash "75d502c1d84f6758bc6b106c908a1e2e280b823b16af5763cca2fc52d3c797d2"
+    }
+    provision "/us/usc/t18/s669/b" subsection {
+      num "b" "(b)"
+      content "As used in this section, the term “health care benefit program” has the meaning given such term in " ["section 24(b) of this title" -> "/us/usc/t18/s24/b"] "."
+      hash "b6597115cfb530540bc103687fd55dd987107d9d4b1edbb7f6fec2ef0cdc91c9"
+    }
+    hash "480293a224e673aa8c5d9a67f09893f4e21d978e99d9cb266c9d6e52c3efb7b0"
+  }
+  credit "(Added " ["Pub. L. 104–191, title II, § 243(a)" -> "/us/pl/104/191/tII/s243/a"] ", Aug. 21, 1996, " ["110 Stat. 2017" -> "/us/stat/110/2017"] ".)"
+  definition "/us/usc/t18/s669/b" {
+    term "health care benefit program"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t18/s669"
+    basis enacted
+    borrowed_from "/us/usc/t18/s24/b"
+  }
+  layers {
+    operative "480293a224e673aa8c5d9a67f09893f4e21d978e99d9cb266c9d6e52c3efb7b0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0df3501f0274f57eaa02f5a643fb2301a195e657812209e3df77af68f3eadce4"
+  }
+}

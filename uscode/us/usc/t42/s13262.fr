@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t42/s13262" {
+  within "/us/usc/t42/ch134/schIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s13262" section {
+    num "13262" "§ 13262."
+    heading "Enforcement"
+    provision "/us/usc/t42/s13262/a" subsection {
+      num "a" "(a)"
+      heading "Violation"
+      content "Whoever violates " ["section 13261 of this title" -> "/us/usc/t42/s13261"] " shall be subject to a civil penalty of not more than $5,000 for each violation."
+      hash "6b45d0f924609f9e0f81b13545c917e1a1e4919f04f0abaeadd93b6f9cc563af"
+    }
+    provision "/us/usc/t42/s13262/b" subsection {
+      num "b" "(b)"
+      heading "Willful violation"
+      content "Whoever willfully violates " ["section 13261 of this title" -> "/us/usc/t42/s13261"] " shall be fined not more than $10,000 for each violation."
+      hash "f01d4b8b8cd38838724d68561abaff58abf15b6e93a9aea81963440be072b911"
+    }
+    provision "/us/usc/t42/s13262/c" subsection {
+      num "c" "(c)"
+      heading "Knowing and willful violation following prior violation and penalty"
+      content "Any person who knowingly and willfully violates " ["section 13261 of this title" -> "/us/usc/t42/s13261"] " after having been subjected to a civil penalty for a prior violation of " ["section 13261 of this title" -> "/us/usc/t42/s13261"] " shall be fined not more than $50,000."
+      hash "3e363cbe99af5775e7687f34163355369ae295cb5b156a539cb190fd55240746"
+    }
+    hash "1170148e2464b4c6e252b7eca9a827396ba95688f59ef3ddae25469740288fb4"
+  }
+  credit "(" ["Pub. L. 102–486, title V, § 512" -> "/us/pl/102/486/tV/s512"] ", Oct. 24, 1992, " ["106 Stat. 2899" -> "/us/stat/106/2899"] ".)"
+  layers {
+    operative "1170148e2464b4c6e252b7eca9a827396ba95688f59ef3ddae25469740288fb4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e1e0bd4957bc0d238053992cc59c97b1d87bf5092c5964a5d07ba2c9ecad9d56"
+  }
+}

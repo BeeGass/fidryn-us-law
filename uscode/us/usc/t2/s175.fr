@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t2/s175" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s175" section {
+    num "175" "§ 175."
+    heading "Administrative provisions"
+    chapeau "The Librarian of Congress, in carrying out the Center’s functions, is authorized to—"
+    provision "/us/usc/t2/s175/1" paragraph {
+      num "1" "(1)"
+      content "prescribe such regulations as he deems necessary;"
+      hash "390cfdac924d6ed6896f3ff8fcbbb9f0dd84044029b8f9369fe6ac8a1fa67d34"
+    }
+    provision "/us/usc/t2/s175/2" paragraph {
+      num "2" "(2)"
+      content "receive money and other property donated, bequeathed, or devised for the purposes of the Center, and to use, sell, or otherwise dispose of such property for the purposes of carrying out the Center’s functions, without reference to Federal disposal statutes; and"
+      hash "a4cdf4b344487ff40fd5a14e9b97d19bccc0a88d13f92938b4a05453767aeab0"
+    }
+    provision "/us/usc/t2/s175/3" paragraph {
+      num "3" "(3)"
+      content "accept and utilize the services of voluntary and noncompensated personnel and reimburse them for travel expenses, including per diem, as authorized by " ["section 5703 of title 5" -> "/us/usc/t5/s5703"] "."
+      hash "7f0a91ce7f656d0dc9e9ad188f57ec4fd29d7bf7bb02ed2f35ff3a3e8857adaf"
+    }
+    hash "fb789b438da35ab2e12899761848e4f2f9fa94fcf1b3c22ed8f55e750bf829ba"
+  }
+  credit "(" ["Pub. L. 95–129, § 5" -> "/us/pl/95/129/s5"] ", Oct. 13, 1977, " ["91 Stat. 1152" -> "/us/stat/91/1152"] ".)"
+  layers {
+    operative "fb789b438da35ab2e12899761848e4f2f9fa94fcf1b3c22ed8f55e750bf829ba"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "64ae610f3fdefe6ae2f0c04d56b49f1be46fa1c3d7c0e56ef80e6f86b626318b"
+  }
+}

@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t15/s782" {
+  within "/us/usc/t15/ch16B/schI"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s782" section {
+    num "782" "§ 782."
+    heading "Petrochemical report to Congress"
+    provision "/us/usc/t15/s782/a" subsection {
+      num "a" "(a)"
+      heading "Scope of report"
+      chapeau "Within ninety days after he has entered upon the office of Administrator or has been designated by the President to act in such office, the Administrator, or acting Administrator, as the case may be, with the assistance of the Department of Commerce, the Cost of Living Council, and the United States International Trade Commission shall, by written report, inform the Congress as to the—"
+      provision "/us/usc/t15/s782/a/1" paragraph {
+        num "1" "(1)"
+        content "effect of current petrochemical prices upon the current level of petrochemical exports, and export levels expected for 1975;"
+        hash "57c6ce089fb0c58f4612288f7d89e5c29e2755d75d7be5b91d66e8d6c45d84ba"
+      }
+      provision "/us/usc/t15/s782/a/2" paragraph {
+        num "2" "(2)"
+        content "effect of current and expected 1975 petrochemical export levels upon domestic petrochemical raw materials and products available to petrochemical producers, converters, and fabricators currently and in 1975;"
+        hash "944601731890a433d148b5601c481288ce28d830fb4ecfd75a248f2f1effd7da"
+      }
+      provision "/us/usc/t15/s782/a/3" paragraph {
+        num "3" "(3)"
+        content "current contribution of petrochemical imports to domestic supplies and the expected contributions in 1975;"
+        hash "ea3d910235e9dacae9313f3bc4b789d059bbf9f34b58910fdd895776ebd96171"
+      }
+      provision "/us/usc/t15/s782/a/4" paragraph {
+        num "4" "(4)"
+        content "anticipated economic effects of current and expected 1975 levels of domestic supplies of petrochemicals upon domestic producers, converters, and fabricators of petrochemical raw materials and products; and"
+        hash "c38799837d62827ae2b1967b84baaf4b38722511d3d5228350567e2760039415"
+      }
+      provision "/us/usc/t15/s782/a/5" paragraph {
+        num "5" "(5)"
+        content "exact nature, extent, and sources of data and other information available to the Federal Government regarding the matters set forth in paragraphs (1) through (4) of this subsection, including the exact nature, extent, and sources of such data and information utilized in connection with the report required by this subsection."
+        hash "0fdd9b004002af94f70b0a5efadd5d9eb1b6c4d204dc1423084a8ae47fbfefd6"
+      }
+      hash "8764a8f05d2bc087e14d88699ec1cf7f1848c5908dbae3d9bcfe18089585539a"
+    }
+    provision "/us/usc/t15/s782/b" subsection {
+      num "b" "(b)"
+      heading "“Petrochemical” defined"
+      content "As used in this section, the term “petrochemical” includes organic chemicals, cyclic intermediates, plastics and resins, synthetic fibers, elastomers, organic dyes, organic pigments, detergents, surface active agents, carbon black and ammonia."
+      hash "55950f7fa64258b87bccc9c414de3a9981b6578bbde1bfde6a8b1c2a6a922cc9"
+    }
+    hash "0e1365654d59ddcdec7e931d9c99ccf2a2a4ceb52a698593590afb47b907624e"
+  }
+  credit "(" ["Pub. L. 93–275, § 23" -> "/us/pl/93/275/s23"] ", May 7, 1974, " ["88 Stat. 113" -> "/us/stat/88/113"] "; " ["Pub. L. 93–618, title I, § 171(b)" -> "/us/pl/93/618/tI/s171/b"] ", Jan. 3, 1975, " ["88 Stat. 2009" -> "/us/stat/88/2009"] ".)"
+  note "/us/usc/t15/s782/note/editorialNotes/pl.93.618/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1975—Subsec. (a). " ["Pub. L. 93–618" -> "/us/pl/93/618"] " substituted “United States International Trade Commission” for “United States Tariff Commission”."
+    hash "e8f9b0dcf9fd6cf4aadd9322387f903f7acbc9f9b27910e604746d46ce9378a8"
+  }
+  note "/us/usc/t15/s782/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "Federal Energy Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of Title 42, The Public Health and Welfare."
+    hash "3c1b0a89a7f9d90b778193e12c538c92e74b891ce80431bc8758a0fdeb6dbed6"
+  }
+  note "/us/usc/t15/s782/note/execDoc/nolaw/abolition-of-cost-of-living-council" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Abolition of Cost of Living Council"
+    p "Cost of Living Council abolished July 1, 1974, by Ex. Ord. No. 11788, § 1, June 18, 1974, 39 FR 22113."
+    hash "142702bad93ff07469cbf0159ff44061424191961cf15e2aac399a0b339e4f0d"
+  }
+  definition "/us/usc/t15/s782/b" {
+    term "petrochemical"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t15/s782"
+    basis restated
+  }
+  layers {
+    operative "0e1365654d59ddcdec7e931d9c99ccf2a2a4ceb52a698593590afb47b907624e"
+    enacted "f6610a57b396b1256f203faa0a092a92444ab9eef9dc4590aee43d4d18eb034d"
+    editorial "e6c02026864371fd0308a58b1649c2607295717674f0da6108e8c7c752f9bf0b"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s117k" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s117k" section {
+    num "117k" "§ 117k."
+    heading "Transferred"
+    status transferred
+    hash "3d1d23a7c402ad8b1440c3c6380686043649ad3185fe5daceeef2a59032e6925"
+  }
+  note "/us/usc/t2/s117k/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 117k was editorially reclassified as " ["section 5543 of this title" -> "/us/usc/t2/s5543"] "."
+    hash "e62ce25e6f6847abe1d7a06d2d6ecb816bda57fe70baa00737c6482a5826973c"
+  }
+  layers {
+    operative "3d1d23a7c402ad8b1440c3c6380686043649ad3185fe5daceeef2a59032e6925"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d3a506cf1e6732de0e231bb3da848ed1b0e74e260a1fd162c270456000277c12"
+  }
+}

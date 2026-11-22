@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t42/s10803" {
+  within "/us/usc/t42/ch114/schI/ptA"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s10803" section {
+    num "10803" "§ 10803."
+    heading "Allotments"
+    chapeau "The Secretary shall make allotments under this subchapter to eligible systems to establish and administer systems—"
+    provision "/us/usc/t42/s10803/1" paragraph {
+      num "1" "(1)"
+      content "which meet the requirements of " ["section 10805 of this title" -> "/us/usc/t42/s10805"] "; and"
+      hash "3d5950c8932b6584fc2a0325994be66c9ee7f8711a5ce00a6c26c50f2080a08e"
+    }
+    provision "/us/usc/t42/s10803/2" paragraph {
+      num "2" "(2)"
+      chapeau "which are designed to—"
+      provision "/us/usc/t42/s10803/2/A" subparagraph {
+        num "A" "(A)"
+        content "protect and advocate the rights of individuals with mental illness; and"
+        hash "0fe35c4d4a94beae2da64e86efd3fa03de8ae57876e9554c95d4e5f7997a5d2f"
+      }
+      provision "/us/usc/t42/s10803/2/B" subparagraph {
+        num "B" "(B)"
+        content "investigate incidents of abuse and neglect of individuals with mental illness if the incidents are reported to the system or if there is probable cause to believe that the incidents occurred."
+        hash "fb32571dde7450d719e7fc8411e47e93792e9bf7b5f9ef1e21d97c155347412e"
+      }
+      hash "3e65b129567d85ce4af3317d37fa17ecbccf327c3daf06a66d80cfd0d8aef6bf"
+    }
+    hash "946b0060ae807ca8bad59380e9d2448088eb716c02b97d326cf9cf8ae111917b"
+  }
+  credit "(" ["Pub. L. 99–319, title I, § 103" -> "/us/pl/99/319/tI/s103"] ", May 23, 1986, " ["100 Stat. 479" -> "/us/stat/100/479"] "; " ["Pub. L. 102–173, § 10(2)" -> "/us/pl/102/173/s10/2"] ", Nov. 27, 1991, " ["105 Stat. 1219" -> "/us/stat/105/1219"] ".)"
+  note "/us/usc/t42/s10803/note/editorialNotes/pl.102.173/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—Par. (2). " ["Pub. L. 102–173" -> "/us/pl/102/173"] " substituted “individuals with mental illness” for “mentally ill individuals” in two places."
+    hash "23ba5afac3a60059e1d2f495d0756db16084e4cb141ef21163e623bdfe3fce7c"
+  }
+  layers {
+    operative "946b0060ae807ca8bad59380e9d2448088eb716c02b97d326cf9cf8ae111917b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a729dcbe3654d90a79a51332cab1b0fe336bdb058034ba067b9b6e41c6558a56"
+  }
+}

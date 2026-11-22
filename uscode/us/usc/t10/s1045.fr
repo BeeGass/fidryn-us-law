@@ -1,0 +1,88 @@
+edition 2
+module "/us/usc/t10/s1045" {
+  within "/us/usc/t10/stA/ptII/ch53"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1045" section {
+    num "1045" "§ 1045."
+    heading "Voluntary withholding of State income tax from retired or retainer pay"
+    provision "/us/usc/t10/s1045/a" subsection {
+      num "a" "(a)"
+      content "The Secretary concerned shall enter into an agreement under this section with any State within 120 days of a request for agreement from the proper State official. The agreement shall provide that the Secretary concerned shall withhold State income tax from the monthly retired or retainer pay of any member or former member entitled to such pay who voluntarily requests such withholding in writing. The amounts withheld during any calendar month shall be retained by the Secretary concerned and disbursed to the States during the following calendar month."
+      hash "5d72a127fcb54be81610e195f43ba019db4a19afa614e35f9961d19aa58ac712"
+    }
+    provision "/us/usc/t10/s1045/b" subsection {
+      num "b" "(b)"
+      content "A member or former member may request that the State designated for withholding be changed and that the withholdings be remitted in accordance with such change. A member or former member also may revoke any request of such member or former member for withholding. Any request for a change in the State designated and any revocation is effective on the first day of the month after the month in which the request or revocation is processed by the Secretary concerned, but in no event later than on the first day of the second month beginning after the day on which the request or revocation is received by the Secretary concerned."
+      hash "1fd1442394c175b84f4ac47d2c7422db7cfdfac7ee95ebbd14bb6f7ce0e321c5"
+    }
+    provision "/us/usc/t10/s1045/c" subsection {
+      num "c" "(c)"
+      content "A member or former member may have in effect at any time only one request for withholding under this section and may not have more than two such requests in effect during any one calendar year."
+      hash "c890b61102b8384f53914ce7de13506aeaf9f39bf9a04505cb493c3484cb85cf"
+    }
+    provision "/us/usc/t10/s1045/d" subsection {
+      num "d" "(d)"
+      provision "/us/usc/t10/s1045/d/1" paragraph {
+        num "1" "(1)"
+        content "This section does not give the consent of the United States to the application of a statute that imposes more burdensome requirements on the United States than on employers generally or that subjects the United States or any member or former member entitled to retired or retainer pay to a penalty or liability because of this section."
+        hash "d313de84ea6d6aa68139a29ebacb3bed6e60554a7f1b3a34099666a6a741e216"
+      }
+      provision "/us/usc/t10/s1045/d/2" paragraph {
+        num "2" "(2)"
+        content "The Secretary concerned may not accept pay from a State for services performed in withholding State income taxes from retired or retainer pay."
+        hash "1386c8937629a9d1a0c963b85b9c9a8fba777598aa1d69c4be94d77b39c79aec"
+      }
+      provision "/us/usc/t10/s1045/d/3" paragraph {
+        num "3" "(3)"
+        content "Any amount erroneously withheld from retired or retainer pay and paid to a State by the Secretary concerned shall be repaid by the State in accordance with regulations prescribed by the Secretary concerned."
+        hash "76dd07d3665ec959c96a7ca4ece43062802c802237a941a02ec7baa75843b3a1"
+      }
+      hash "e453fc567515b0771d7c02447b5be378dad3c8e7518f5009f039fa0cd355e5bb"
+    }
+    provision "/us/usc/t10/s1045/e" subsection {
+      num "e" "(e)"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1045/e/1" paragraph {
+        num "1" "(1)"
+        content "The term “State” means any State, the District of Columbia, the Commonwealth of Puerto Rico, and any territory or possession of the United States."
+        hash "76d03837cc711c2a172f805009d7183799a6ad0cdd6df521f3ce49d9fa40fa24"
+      }
+      provision "/us/usc/t10/s1045/e/2" paragraph {
+        num "2" "(2)"
+        content "The term “Secretary concerned” includes the Secretary of Health and Human Services with respect to the commissioned corps of the Public Health Service and the Secretary of Commerce with respect to the commissioned corps of the National Oceanic and Atmospheric Administration."
+        hash "c382ef834f5bdec9be7ed7e7fc470a9768e497a77cfd9cd848b87f4a6bee78fa"
+      }
+      hash "016fe8190062fc67fa60590d44a27055358a8f4aca9e81194f59b9b384128dbd"
+    }
+    hash "f57497216281b191a02308b3a5d41377e814b56538b46965d92924c6fcba0ad6"
+  }
+  credit "(Added " ["Pub. L. 98–525, title VI, § 654(a)" -> "/us/pl/98/525/tVI/s654/a"] ", Oct. 19, 1984, " ["98 Stat. 2551" -> "/us/stat/98/2551"] "; amended " ["Pub. L. 100–26, § 7(k)(2)" -> "/us/pl/100/26/s7/k/2"] ", Apr. 21, 1987, " ["101 Stat. 284" -> "/us/stat/101/284"] "; " ["Pub. L. 109–163, div. A, title VI, § 661" -> "/us/pl/109/163/dA/tVI/s661"] ", Jan. 6, 2006, " ["119 Stat. 3314" -> "/us/stat/119/3314"] ".)"
+  note "/us/usc/t10/s1045/note/editorialNotes/pl.109.163/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Subsec. (a). " ["Pub. L. 109–163" -> "/us/pl/109/163"] ", in third sentence, substituted “any calendar month” for “any calendar quarter” and “during the following calendar month” for “during the month following that calendar quarter”."
+    p "1987—Subsec. (e)(1), (2). " ["Pub. L. 100–26" -> "/us/pl/100/26"] " inserted “The term” after each par. designation."
+    hash "41a30e1b22759971ef6b880df81f7cd26c42b8b67f60d48c9cc2196fe3fd7ca5"
+  }
+  definition "/us/usc/t10/s1045/e/1" {
+    term "State"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1045"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1045/e/2" {
+    term "Secretary concerned"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1045"
+    basis enacted
+  }
+  layers {
+    operative "f57497216281b191a02308b3a5d41377e814b56538b46965d92924c6fcba0ad6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d93c03a5cd53cc5ab8c2f08005ad6611a9b9ffccf95e3a1f70f57b18ecf16b0f"
+  }
+}

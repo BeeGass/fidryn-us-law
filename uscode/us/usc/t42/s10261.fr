@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t42/s10261" {
+  within "/us/usc/t42/ch108/schV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s10261" section {
+    num "10261" "§ 10261."
+    heading "Definitions"
+    chapeau "As used in this subchapter:"
+    provision "/us/usc/t42/s10261/1" paragraph {
+      num "1" "(1)"
+      content "The term “Chairman” means the Chairman of the Nuclear Waste Technical Review Board."
+      hash "1718a7187db3d9b8263d1584349808096af2734bbfceab4d13ccf8d0c005c28d"
+    }
+    provision "/us/usc/t42/s10261/2" paragraph {
+      num "2" "(2)"
+      content "The term “Board” means the Nuclear Waste Technical Review Board established under " ["section 10262 of this title" -> "/us/usc/t42/s10262"] "."
+      hash "f44ab3ab74b832ab61b3d49172ba2957f72bf92c200b206655ec2c9d71648234"
+    }
+    hash "02407cda68c09fe24acfc6872b0cb208130868f8094ebecf6be461e344094659"
+  }
+  credit "(" ["Pub. L. 97–425, title V, § 501" -> "/us/pl/97/425/tV/s501"] ", as added " ["Pub. L. 100–202, § 101(d) [title III]" -> "/us/pl/100/202/s101/d/tIII"] ", Dec. 22, 1987, " ["101 Stat. 1329–104" -> "/us/stat/101/1329-104"] ", 1329–121; " ["Pub. L. 100–203, title V, § 5051" -> "/us/pl/100/203/tV/s5051"] ", Dec. 22, 1987, " ["101 Stat. 1330–248" -> "/us/stat/101/1330-248"] ".)"
+  note "/us/usc/t42/s10261/note/editorialNotes/pl.100.202/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p ["Pub. L. 100–202" -> "/us/pl/100/202"] " and " ["Pub. L. 100–203" -> "/us/pl/100/203"] " added identical sections."
+    hash "3b2143ae17dbc0a9303e3edf1037cf6620c42ee35a3cf8e63ff613a84bda650c"
+  }
+  definition "/us/usc/t42/s10261/1" {
+    term "Chairman"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch108/schV"
+    basis restated
+  }
+  definition "/us/usc/t42/s10261/2" {
+    term "Board"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch108/schV"
+    basis restated
+  }
+  layers {
+    operative "02407cda68c09fe24acfc6872b0cb208130868f8094ebecf6be461e344094659"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "74f45ef23cf5f6db53bb90f5825e2267e04496557f719d7b0fadf58c27de33e2"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t10/s2304a" {
+  within "/us/usc/t10/stA/ptIV/ch137"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2304a" section {
+    num "2304a" "[§ 2304a."
+    heading "Renumbered § 3403]"
+    status renumbered
+    hash "87aacca1f0594b8bdbd12772676a98fa816ed5e65950b83fb4c5e28871e98f8c"
+  }
+  note "/us/usc/t10/s2304a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Another section 2304a was renumbered " ["section 3901 of this title" -> "/us/usc/t10/s3901"] "."
+    hash "22d82fbef38a5e3d9006d8c2c343199b318e253f48225be9c38aaebf2861d1c2"
+  }
+  layers {
+    operative "87aacca1f0594b8bdbd12772676a98fa816ed5e65950b83fb4c5e28871e98f8c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "692d9965fc0084519b162ddd604579cfa78293ff21b3a7882a5639429d5df0ef"
+  }
+}

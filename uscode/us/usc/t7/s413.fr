@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s413" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s413" section {
+    num "413" "§ 413."
+    heading "Transferred"
+    status transferred
+    hash "cd68ab3e3b9c44bfeab57d846a27a6d9c72c16f97f3649d7635eece63878ece5"
+  }
+  note "/us/usc/t7/s413/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 413 was transferred to " ["section 475 of this title" -> "/us/usc/t7/s475"] " and subsequently repealed."
+    hash "c51aedf0ded0deb0c2870cfa714b157d5104c68a81b4027101f4c80ff285d8d2"
+  }
+  layers {
+    operative "cd68ab3e3b9c44bfeab57d846a27a6d9c72c16f97f3649d7635eece63878ece5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e75a2b1b8b05153516a9729be130c0fdbbc7b5bc11d30fe8cc8e3e6ae601ca01"
+  }
+}

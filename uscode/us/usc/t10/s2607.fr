@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t10/s2607" {
+  within "/us/usc/t10/stA/ptIV/ch155"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2607" section {
+    num "2607" "§ 2607."
+    heading "Acceptance of gifts for the Defense Intelligence College"
+    provision "/us/usc/t10/s2607/a" subsection {
+      num "a" "(a)"
+      content "The Secretary of Defense may accept, hold, administer, and use any gift (including any gift of an interest in real property) made for the purpose of aiding and facilitating the work of the Defense Intelligence College and may pay all necessary expenses in connection with the acceptance of such a gift."
+      hash "d070e7f8437d3727e42bc17ab24951188639706aabe4548ab765b8521538ac5b"
+    }
+    provision "/us/usc/t10/s2607/b" subsection {
+      num "b" "(b)"
+      content "Money, and proceeds from the sale of property, received as a gift under subsection (a) shall be deposited in the Treasury and shall be available for disbursement upon the order of the Secretary of Defense to the extent provided in annual appropriation Acts."
+      hash "46d4248639bae29824c4aa56c222eb091cb232d8b10daca5cafda7bb7d1d2be3"
+    }
+    provision "/us/usc/t10/s2607/c" subsection {
+      num "c" "(c)"
+      content "Subsection (c) of " ["section 2601 of this title" -> "/us/usc/t10/s2601"] " applies to property that is accepted under subsection (a) in the same manner that such subsection applies to property that is accepted under subsection (a) of that section."
+      hash "6a280e32339cf6230fbaf3ac020bc7a091fdf7f0e82759a026f7870a574d15bb"
+    }
+    provision "/us/usc/t10/s2607/d" subsection {
+      num "d" "(d)"
+      content "In this section, the term “gift” includes a bequest of personal property or a devise of real property."
+      hash "614ec803640a7e998cc65a8a1cec4032dae8ba250d02650951470aecd1061098"
+    }
+    hash "091eb151370271ddde74dcddb705ba2aa767a6bef90f05569cfafb6f8c4ceb38"
+  }
+  credit "(Added " ["Pub. L. 101–193, title V, § 502(a)" -> "/us/pl/101/193/tV/s502/a"] ", Nov. 30, 1989, " ["103 Stat. 1708" -> "/us/stat/103/1708"] ".)"
+  definition "/us/usc/t10/s2607/d" {
+    term "gift"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s2607"
+    basis enacted
+  }
+  layers {
+    operative "091eb151370271ddde74dcddb705ba2aa767a6bef90f05569cfafb6f8c4ceb38"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ac7c6765bfa5a128e77b8481d585374907b75c0127f153300e399f347f2f1bb0"
+  }
+}

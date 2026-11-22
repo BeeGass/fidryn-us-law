@@ -1,0 +1,37 @@
+edition 2
+module "/us/usc/t10/stF/ptI" {
+  within "/us/usc/t10/stF"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stF/ptI" part {
+    num "I" "PART I—"
+    heading "SPACE FORCE"
+    member "/us/usc/t10/stF/ptI/ch2001"
+    member "/us/usc/t10/stF/ptI/ch2003"
+    member "/us/usc/t10/stF/ptI/ch2005"
+    member "/us/usc/t10/stF/ptI/ch2007"
+    member "/us/usc/t10/stF/ptI/ch2009"
+    member "/us/usc/t10/stF/ptI/ch2011"
+    member "/us/usc/t10/stF/ptI/ch2013"
+    hash "249a0d7112eff49337e4d45791a7f132e2cdb0bddbb872cbcdb8a5d0ab138f64"
+  }
+  note "/us/usc/t10/stF/ptI/note/editorialNotes/pl.118.31/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "As enacted, " ["section 1711 of Pub. L. 118–31" -> "/us/pl/118/31/s1711"] ", which enacted this subtitle, set out, in order, the headings for subtitle F and part I, the heading and table of sections for chapter 2001, the heading and text of section 20001, and a table of chapters consisting of chapters 2001 to 2013. Such table of chapters was executed as the table of chapters for this part."
+    hash "ba2681a1d3ecead22490923f2482ea7bccd2fda9b46336196ec0ef20952b3303"
+  }
+  note "/us/usc/t10/stF/ptI/note/editorialNotes/pl.118.159/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—" ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(48)" -> "/us/pl/118/159/dA/tXVII/s1701/a/48"] ", Dec. 23, 2024, " ["138 Stat. 2206" -> "/us/stat/138/2206"] ", substituted “Voluntary Retirement for Length of Service” for “Retirement” in item for chapter 2013."
+    hash "d9857a58f6e8fb573004ad360df40205f69ae82ac9cea8129b7a7580277a6168"
+  }
+  layers {
+    operative "249a0d7112eff49337e4d45791a7f132e2cdb0bddbb872cbcdb8a5d0ab138f64"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bd7fdf8ab4a8ebf3ce629f07a4b43c46d47d912fda095c4b6799642802fff512"
+  }
+}

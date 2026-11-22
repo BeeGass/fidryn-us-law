@@ -1,0 +1,88 @@
+edition 2
+module "/us/usc/t26/s90" {
+  within "/us/usc/t26/stA/ch1/schB/ptII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s90" section {
+    num "90" "§ 90."
+    heading "Illegal Federal irrigation subsidies"
+    provision "/us/usc/t26/s90/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "Gross income shall include an amount equal to any illegal Federal irrigation subsidy received by the taxpayer during the taxable year."
+      hash "b863a6b4bfc83149b32d3eca988c9114e750972a4eeae786a148b779a13477b8"
+    }
+    provision "/us/usc/t26/s90/b" subsection {
+      num "b" "(b)"
+      heading "Illegal Federal irrigation subsidy"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s90/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The term “illegal Federal irrigation subsidy” means the excess (if any) of—"
+        provision "/us/usc/t26/s90/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "the amount required to be paid for any Federal irrigation water delivered to the taxpayer during the taxpayer year, over"
+          hash "288bc60a4cbdf71e5feb06caaa8f9176713ed8e41a6efee5b955f40651770d06"
+        }
+        provision "/us/usc/t26/s90/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "the amount paid for such water."
+          hash "b0364da77dcc8ae974b46aaac87311807c0306f8230baac7f719a82ca5c17828"
+        }
+        hash "015d137c155eed94d7cd01f894432a2805e6f5b3db06fa4edefa53d3eb4b02d1"
+      }
+      provision "/us/usc/t26/s90/b/2" paragraph {
+        num "2" "(2)"
+        heading "Federal irrigation water"
+        content "The term “Federal irrigation water” means any water made available for agricultural purposes from the operation of any reclamation or irrigation project referred to in paragraph (8) of section 202 of the Reclamation Reform Act of 1982."
+        hash "8b67dfbacadb8abb3ca89ff3585145a919a11745e1c9223e6933f72668b00793"
+      }
+      hash "e78b48a54688d661e722a26c4fb54b6dfc9b0b32184527b4e77289d4c740d789"
+    }
+    provision "/us/usc/t26/s90/c" subsection {
+      num "c" "(c)"
+      heading "Denial of deduction"
+      content "No deduction shall be allowed under this subtitle by reason of any inclusion in gross income under subsection (a)."
+      hash "641f1976282db2a84519dc4193014e760365a0d9e67bd390a32e7d074f668e14"
+    }
+    hash "c5f740d477aec8a5a3af15da5b2d7a4d1bf7e867a866cae0168f0adab1f600df"
+  }
+  credit "(Added " ["Pub. L. 100–203, title X, § 10611(a)" -> "/us/pl/100/203/tX/s10611/a"] ", Dec. 22, 1987, " ["101 Stat. 1330–451" -> "/us/stat/101/1330-451"] ".)"
+  note "/us/usc/t26/s90/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 202 of the Reclamation Reform Act of 1982, referred to in subsec. (b)(2), is classified to " ["section 390bb of Title 43" -> "/us/usc/t43/s390bb"] ", Public Lands."
+    hash "d7a16441531b279c31a4c3334e14780e2b2033510d2506c64ed906587dcd97ca"
+  }
+  note "/us/usc/t26/s90/note/statutoryNotes/pl.100.203/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–203, title X, § 10611(c)" -> "/us/pl/100/203/tX/s10611/c"] ", Dec. 22, 1987, " ["101 Stat. 1330–452" -> "/us/stat/101/1330-452"] ", provided that:"
+    quoted "/us/pl/100/203/tX/s10611/c" {
+      p "“The amendments made by this section [enacting this section] shall apply to water delivered to the taxpayer in months beginning after the date of the enactment of this Act [Dec. 22, 1987].”"
+    }
+    hash "4a0d2eefa627214b1ed74717b7dc11904784ba53e9ef75b07265cf1117f4fa2a"
+  }
+  definition "/us/usc/t26/s90/b/1" {
+    term "illegal Federal irrigation subsidy"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s90"
+    basis restated
+  }
+  definition "/us/usc/t26/s90/b/2" {
+    term "Federal irrigation water"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s90"
+    basis restated
+  }
+  layers {
+    operative "c5f740d477aec8a5a3af15da5b2d7a4d1bf7e867a866cae0168f0adab1f600df"
+    enacted "2e3e2568f4fd4c14bcd1a71653d9ebe8fb8145c21bb36c927915f342f7b2c6b8"
+    editorial "af94842d75448e7438de0d4211d17c639a107b1ece9ce1ab473a2452bcddef38"
+  }
+}

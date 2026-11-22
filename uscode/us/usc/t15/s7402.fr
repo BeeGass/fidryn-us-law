@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t15/s7402" {
+  within "/us/usc/t15/ch100"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7402" section {
+    num "7402" "§ 7402."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t15/s7402/1" paragraph {
+      num "1" "(1)"
+      heading "Director"
+      content "The term “Director” means the Director of the National Science Foundation."
+      hash "0427efe263785692ed96f8b813d04ee3b413c1d35293767fc93935f4e241fb8b"
+    }
+    provision "/us/usc/t15/s7402/2" paragraph {
+      num "2" "(2)"
+      heading "Institution of higher education"
+      content "The term “institution of higher education” has the meaning given that term in " ["section 1001(a) of title 20" -> "/us/usc/t20/s1001/a"] "."
+      hash "1447277553a34d2932d8bc1dd4d327866e35ba51ff23824fef5bfad696f73434"
+    }
+    hash "387d25002b09aa37910ae3279be4f960481c0b437acd9d6bb7c2458a9ffa8b19"
+  }
+  credit "(" ["Pub. L. 107–305, § 3" -> "/us/pl/107/305/s3"] ", Nov. 27, 2002, " ["116 Stat. 2368" -> "/us/stat/116/2368"] ".)"
+  note "/us/usc/t15/s7402/note/editorialNotes/pl.107.305/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 107–305" -> "/us/pl/107/305"] ", Nov. 27, 2002, " ["116 Stat. 2367" -> "/us/stat/116/2367"] ", known as the Cyber Security Research and Development Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 7401 of this title" -> "/us/usc/t15/s7401"] " and Tables."
+    hash "d5d32b2484a72e0dc1aac6423a11a7c5c03dc1c77f16fc312d3b24f9a740414f"
+  }
+  definition "/us/usc/t15/s7402/1" {
+    term "Director"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t15/ch100"
+    basis restated
+    see_note "/us/usc/t15/s7402/note/editorialNotes/pl.107.305/references-in-text"
+  }
+  definition "/us/usc/t15/s7402/2" {
+    term "institution of higher education"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t15/ch100"
+    basis restated
+    borrowed_from "/us/usc/t20/s1001/a"
+    see_note "/us/usc/t15/s7402/note/editorialNotes/pl.107.305/references-in-text"
+  }
+  layers {
+    operative "387d25002b09aa37910ae3279be4f960481c0b437acd9d6bb7c2458a9ffa8b19"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "23f87719cae204759d301a7d52b6e8abdd0cac7f86764aa07c7183931f1c3eb8"
+  }
+}

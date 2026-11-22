@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t10/s2567" {
+  within "/us/usc/t10/stA/ptIV/ch152"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2567" section {
+    num "2567" "§ 2567."
+    heading "Space and services: provision to WIC offices"
+    provision "/us/usc/t10/s2567/a" subsection {
+      num "a" "(a)"
+      heading "Allotment of Space and Provision of Services Authorized.—"
+      chapeau "Upon application by a WIC office, the Secretary of a military department may allot space on a military installation under the jurisdiction of the Secretary to the WIC office without charge for rent or services if the Secretary determines that—"
+      provision "/us/usc/t10/s2567/a/1" paragraph {
+        num "1" "(1)"
+        content "the WIC office provides or will provide services solely to members of the armed forces assigned to the installation, civilian employees of the Department of Defense employed at the installation, or dependents of such members or employees;"
+        hash "b2ccc5675911eb60068b33c9347ec6bc7949b4301def8e06bc9979b8bb51d83a"
+      }
+      provision "/us/usc/t10/s2567/a/2" paragraph {
+        num "2" "(2)"
+        content "space is available on the installation;"
+        hash "088b69df7fde88417e0cadfb0229011d1c6b2b78619896f5ba560726ac0bc5ed"
+      }
+      provision "/us/usc/t10/s2567/a/3" paragraph {
+        num "3" "(3)"
+        content "operation of the WIC office will not hinder military mission requirements; and"
+        hash "b6825a22ff73d590bf246d7aa190bae35da7281de203c589026ceea126632886"
+      }
+      provision "/us/usc/t10/s2567/a/4" paragraph {
+        num "4" "(4)"
+        content "the security situation at the installation permits the presence of a non-Federal entity on the installation."
+        hash "230466e3ceda57338c44e9bf3fd44e7d0c5fdcbd23cee1a0750acf24190f4ffa"
+      }
+      hash "22afd770913b0614c536b531eb64818817f5cd1f4e97a6e0205c313f7c0f2d84"
+    }
+    provision "/us/usc/t10/s2567/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2567/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “services” includes the provision of lighting, heating, cooling, and electricity."
+        hash "9d22745adbeeda066491ab728af2cd89a49f4fee67ca1b7c384d2c721fb805ad"
+      }
+      provision "/us/usc/t10/s2567/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “WIC office” means a local agency (as defined in subsection (b)(6) of section 17 of the Child Nutrition Act of 1966 (" ["42 U.S.C. 1786" -> "/us/usc/t42/s1786"] ")) that participates in the special supplemental nutrition program for women, infants, and children under such section."
+        hash "f127bbba6d0bd13412e301e35c23db15919d5557ca41e4af42e78b3d11fc8d95"
+      }
+      hash "461a508db95542dd8f1bcd40bde645f60a9d6eca3de8e0b9a9b894bcc1eb99c1"
+    }
+    hash "d9cef69479aeb125ea3b0825f8d32b0164c6acdabf85b9e46012ad66be8f13a5"
+  }
+  credit "(Added " ["Pub. L. 114–328, div. B, title XXVIII, § 2812(a)" -> "/us/pl/114/328/dB/tXXVIII/s2812/a"] ", Dec. 23, 2016, " ["130 Stat. 2716" -> "/us/stat/130/2716"] ".)"
+  note "/us/usc/t10/s2567/note/editorialNotes/pl.109.364/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 2567, added " ["Pub. L. 109–364, div. A, title X, § 1076(b)(1)" -> "/us/pl/109/364/dA/tX/s1076/b/1"] ", Oct. 17, 2006, " ["120 Stat. 2405" -> "/us/stat/120/2405"] ", which related to supplies, services, and equipment: provision in major public emergencies, was repealed by " ["Pub. L. 110–181, div. A, title X, § 1068(b)(1)" -> "/us/pl/110/181/dA/tX/s1068/b/1"] ", Jan. 28, 2008, " ["122 Stat. 326" -> "/us/stat/122/326"] "."
+    hash "4c52d2e34733c4e66d07752014f24f5e8209a15a1eb2f976c8658a5e09cb2d1f"
+  }
+  definition "/us/usc/t10/s2567/b/1" {
+    term "services"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s2567"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2567/b/2" {
+    term "WIC office"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2567"
+    basis enacted
+  }
+  layers {
+    operative "d9cef69479aeb125ea3b0825f8d32b0164c6acdabf85b9e46012ad66be8f13a5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "22935685d9bfb220759081c968d88847cba9c40c6e6bf0387d1191e8213cc2ae"
+  }
+}

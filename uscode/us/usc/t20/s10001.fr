@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t20/s10001" {
+  within "/us/usc/t20/ch80"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s10001" section {
+    num "10001" "§ 10001."
+    heading "Allocations"
+    provision "/us/usc/t20/s10001/a" subsection {
+      num "a" "(a)"
+      heading "Outlying areas"
+      content "From the amount appropriated to carry out this chapter, the Secretary of Education shall first allocate up to one-half of 1 percent to the outlying areas on the basis of their respective needs, as determined by the Secretary, in consultation with the Secretary of the Interior, for activities consistent with this chapter under such terms and conditions as the Secretary may determine."
+      hash "95c98498b35ee5518a2163ca810061fdc9ae47f72c10ff136163018772555f3d"
+    }
+    provision "/us/usc/t20/s10001/b" subsection {
+      num "b" "(b)"
+      heading "Administration and oversight"
+      content "The Secretary may, in addition, reserve up to $14,000,000 for administration and oversight of this chapter, including for program evaluation."
+      hash "1bf2b9d03af57616e155722ff14a2917c8f49b3d7377564577b308e00565b186"
+    }
+    provision "/us/usc/t20/s10001/c" subsection {
+      num "c" "(c)"
+      heading "Reservation for additional programs"
+      content "After reserving funds under subsections (a) and (b), the Secretary shall reserve $5,000,000,000 for grants under sections 10006 and 10007 of this title."
+      hash "7775298431bc1872562bb87675033dab3c7a7480cabc9cdf720544b50185b3c1"
+    }
+    provision "/us/usc/t20/s10001/d" subsection {
+      num "d" "(d)"
+      heading "State allocations"
+      chapeau "After carrying out subsections (a), (b), and (c), the Secretary shall allocate the remaining funds made available to carry out this chapter to the States as follows:"
+      provision "/us/usc/t20/s10001/d/1" paragraph {
+        num "1" "(1)"
+        content "61 percent on the basis of their relative population of individuals aged 5 through 24."
+        hash "f141794a3808cbecd88b009ce71f1accbf9d8f2bcb8182b37667ef05e66ab8e1"
+      }
+      provision "/us/usc/t20/s10001/d/2" paragraph {
+        num "2" "(2)"
+        content "39 percent on the basis of their relative total population."
+        hash "be9086dc526ccadab35351d9095f72248e5a3bed424302961009260950bec4f8"
+      }
+      hash "9c703d1b43c16914bc02e289ece9ef21aa427353da2c2c034729a3d095217f12"
+    }
+    provision "/us/usc/t20/s10001/e" subsection {
+      num "e" "(e)"
+      heading "State grants"
+      content "From funds allocated under subsection (d), the Secretary shall make grants to the Governor of each State."
+      hash "2144ef8083d7ebbfa51d8b736dce95b1fe572886fe72ba3f61c3c6018f252604"
+    }
+    provision "/us/usc/t20/s10001/f" subsection {
+      num "f" "(f)"
+      heading "Reallocation"
+      content "The Governor shall return to the Secretary any funds received under subsection (e) that the Governor does not award as subgrants or otherwise commit within two years of receiving such funds, and the Secretary shall reallocate such funds to the remaining States in accordance with subsection (d)."
+      hash "3b1dc70e25e57d259a44148d4585a80e739aeeb3772bf99a67e00e7befd2d3da"
+    }
+    hash "b70f3079d3e392bb7ab9b487891cb374fc3ab3bf70ce0fab34c8cf23649d15db"
+  }
+  credit "(" ["Pub. L. 111–5, div. A, title XIV, § 14001" -> "/us/pl/111/5/dA/tXIV/s14001"] ", Feb. 17, 2009, " ["123 Stat. 279" -> "/us/stat/123/279"] ".)"
+  layers {
+    operative "b70f3079d3e392bb7ab9b487891cb374fc3ab3bf70ce0fab34c8cf23649d15db"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ed347fae8abac0e9ca5790a79048fbdf6f6dd3bac3c2451dddaeb9279cf7fac4"
+  }
+}

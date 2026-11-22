@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t7/s3502" {
+  within "/us/usc/t7/ch66"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s3502" section {
+    num "3502" "§ 3502."
+    heading "Civil penalty"
+    provision "/us/usc/t7/s3502/a" subsection {
+      num "a" "(a)"
+      chapeau "If the Secretary determines that a person—"
+      provision "/us/usc/t7/s3502/a/1" paragraph {
+        num "1" "(1)"
+        content "has failed to submit a report in accordance with the provisions of " ["section 3501 of this title" -> "/us/usc/t7/s3501"] ", or"
+        hash "fb81aef1dae6ea75a6a2cd04dcded18015c9a62445d1c18d907b6af06c4c74a3"
+      }
+      provision "/us/usc/t7/s3502/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "has knowingly submitted a report under " ["section 3501 of this title" -> "/us/usc/t7/s3501"] "—"
+        provision "/us/usc/t7/s3502/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "which does not contain all the information required to be in such report, or"
+          hash "4812e78263309edb40f9ea0ab281ea0798389428bf89dbab2f5e2f406ddf634e"
+        }
+        provision "/us/usc/t7/s3502/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "which contains information that is misleading or false,"
+          hash "4fe0969a1c1cf7ae7314c36cc2cdc370e08a24a43cde702ec335313e22d16f45"
+        }
+        continuation "such person shall be subject to a civil penalty imposed by the Secretary. The amount of any such civil penalty shall be determined in accordance with the provisions of subsection (b) of this section. Any such civil penalty shall be recoverable in a civil action brought by the Attorney General of the United States in an appropriate district court of the United States."
+        hash "18d4bf5a8cf53fba88d81cd74aa521ebe9855c72ee78bc203820d03ff2dd6944"
+      }
+      hash "e2d69957db8eb4681ebcbcee46a1395c2d69784c69d53b16cc6f99a5e4c87e62"
+    }
+    provision "/us/usc/t7/s3502/b" subsection {
+      num "b" "(b)"
+      content "The amount of any civil penalty imposed by the Secretary under subsection (a) of this section shall be such amount as the Secretary determines to be appropriate to carry out the purposes of this chapter, except that such amount shall not exceed 25 percent of the fair market value, on the date of the assessment of such penalty, of the interest in agricultural land with respect to which such violation occurred."
+      hash "855559cd08a9f21f18ed655059398937b11d2fe47ce588626a1c3a4ac92f1662"
+    }
+    hash "83752f99ce605acae564bb0449e0b4150f01df6e21fa0970a3e17c1591a8facd"
+  }
+  credit "(" ["Pub. L. 95–460, § 3" -> "/us/pl/95/460/s3"] ", Oct. 14, 1978, " ["92 Stat. 1265" -> "/us/stat/92/1265"] ".)"
+  layers {
+    operative "83752f99ce605acae564bb0449e0b4150f01df6e21fa0970a3e17c1591a8facd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5b604b53bfa3cb36adea568097b09089639cfb4a438a031da7dd7492ff4ca4b6"
+  }
+}

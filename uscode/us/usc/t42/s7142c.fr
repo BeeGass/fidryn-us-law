@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t42/s7142c" {
+  within "/us/usc/t42/ch84/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7142c" section {
+    num "7142c" "§ 7142c."
+    heading "Museum volunteers"
+    provision "/us/usc/t42/s7142c/a" subsection {
+      num "a" "(a)"
+      heading "Authority to use volunteers"
+      content "The Secretary may recruit, train, and accept the services of individuals or entities as volunteers for services or activities related to the Museum."
+      hash "9eaf4031fbddb9aee276b54a0f497d390b2ab7bf8c3d63bafccb83336057c0ed"
+    }
+    provision "/us/usc/t42/s7142c/b" subsection {
+      num "b" "(b)"
+      heading "Status of volunteers"
+      provision "/us/usc/t42/s7142c/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Except as provided in paragraph (2), service by a volunteer under subsection (a) shall not be considered Federal employment."
+        hash "fb58f09c1a3b2a5bcdafae7bc044021e1aae0c24a82d380c6aa36051997df7f7"
+      }
+      provision "/us/usc/t42/s7142c/b/2" paragraph {
+        num "2" "(2)"
+        heading "Exceptions"
+        provision "/us/usc/t42/s7142c/b/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Federal Tort Claims Act"
+          content "For purposes of chapter 171 of title 28, a volunteer under subsection (a) shall be treated as an employee of the Government (as defined in section 2671 of that title)."
+          hash "be27d5e81a7b67e6149caf9802a498833477d5119a6ee3afdee6dad7a2502ecd"
+        }
+        provision "/us/usc/t42/s7142c/b/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Compensation for work injuries"
+          content "For purposes of subchapter I of chapter 81 of title 5, a volunteer described in subsection (a) shall be treated as an employee (as defined in " ["section 8101 of title 5" -> "/us/usc/t5/s8101"] ")."
+          hash "d21fb700a49d41717db281b2fda88502e67eb29bbd5350c43881113758ca0639"
+        }
+        hash "fd05307c296fbbe5037b099251e45cd79909196d4354c4c738e2e624bd15172b"
+      }
+      hash "255576fe79b203ebb81952be64218f536b36d695db079bb73106784c2bac37c7"
+    }
+    provision "/us/usc/t42/s7142c/c" subsection {
+      num "c" "(c)"
+      heading "Compensation"
+      content "A volunteer under subsection (a) shall serve without pay, but may receive nominal awards and reimbursement for incidental expenses, including expenses for a uniform or transportation in furtherance of Museum activities."
+      hash "8b9a23d55b9ce32a7f6b098ac0311108c515fd4558e5d5cc61bef5d5846206f3"
+    }
+    hash "5884e0054e369eb5230c4570f8b5238345f5f22a095c28f082909e3249c5ca86"
+  }
+  credit "(" ["Pub. L. 106–554, § 1(a)(4) [div. B, title IV, § 403]" -> "/us/pl/106/554/s1/a/4/dB/tIV/s403"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–267.)"
+  note "/us/usc/t42/s7142c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Miscellaneous Appropriations Act, 2001, and also as part of the Consolidated Appropriations Act, 2001, and not as part of the Department of Energy Organization Act which comprises this chapter."
+    hash "c2e9046b9ce549550a55cc62f2c0fcb19a4d7babd2ace44e637686944758d88e"
+  }
+  layers {
+    operative "5884e0054e369eb5230c4570f8b5238345f5f22a095c28f082909e3249c5ca86"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e14d14b8777907148ea7abdbd7b68a0d09d9b8415a1f26c267016dab674125bc"
+  }
+}

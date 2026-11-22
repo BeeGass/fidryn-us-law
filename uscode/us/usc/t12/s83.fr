@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t12/s83" {
+  within "/us/usc/t12/ch2/schIV"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s83" section {
+    num "83" "§ 83."
+    heading "Loans by bank on its own stock"
+    provision "/us/usc/t12/s83/a" subsection {
+      num "a" "(a)"
+      heading "General prohibition"
+      content "No national bank shall make any loan or discount on the security of the shares of its own capital stock."
+      hash "959118655a1c02414740aa4072b939d1353334fa2a7d10bfbedc3563ee098742"
+    }
+    provision "/us/usc/t12/s83/b" subsection {
+      num "b" "(b)"
+      heading "Exclusion"
+      content "For purposes of this section, a national bank shall not be deemed to be making a loan or discount on the security of the shares of its own capital stock if it acquires the stock to prevent loss upon a debt previously contracted for in good faith."
+      hash "8462cb091cc775cbeee4372cca9d548e839c40c0cd8aab20b4d0c678ff061909"
+    }
+    hash "11c912b4ddb1e8a7d621ca375be4c8d96c2d7b4116d24072d5f62489121d3d81"
+  }
+  credit "(R.S. § 5201; " ["Pub. L. 106–569, title XII, § 1207(a)" -> "/us/pl/106/569/tXII/s1207/a"] ", Dec. 27, 2000, " ["114 Stat. 3034" -> "/us/stat/114/3034"] ".)"
+  note "/us/usc/t12/s83/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 5201 derived from " ["act June 3, 1864, ch. 106, § 35" -> "/us/act/1864-06-03/ch106/s35"] ", " ["13 Stat. 110" -> "/us/stat/13/110"] ", which was the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "410b1af316a55697e76569d331144a5f867be6ec8300e074c395b07dfb2ad58c"
+  }
+  note "/us/usc/t12/s83/note/editorialNotes/pl.106.569/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2000—" ["Pub. L. 106–569" -> "/us/pl/106/569"] " amended section catchline and text generally. Prior to amendment, text read as follows: “No association shall make any loan or discount on the security of the shares of its own capital stock, nor be the purchaser or holder of any such shares, unless such security or purchase shall be necessary to prevent loss upon a debt previously contracted in good faith; and stock so purchased or acquired shall, within six months from the time of its purchase, be sold or disposed of at public or private sale; or, in default thereof, a receiver may be appointed to close up the business of the association, according to " ["section 192 of this title" -> "/us/usc/t12/s192"] ".”"
+    hash "256d011ac3c34993c1763457f62edfb0a68508e590e73fc40d44587e134cc1ef"
+  }
+  layers {
+    operative "11c912b4ddb1e8a7d621ca375be4c8d96c2d7b4116d24072d5f62489121d3d81"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "29fe2c08efc23c4c91fd2711637dd2d655c21ad3264ea6a6d9adcc9c86660f7a"
+  }
+}

@@ -1,0 +1,172 @@
+edition 2
+module "/us/usc/t42/s7581" {
+  within "/us/usc/t42/ch85/schII/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7581" section {
+    num "7581" "§ 7581."
+    heading "Definitions"
+    chapeau "For purposes of this part—"
+    provision "/us/usc/t42/s7581/1" paragraph {
+      num "1" "(1)"
+      heading "Terms defined in part A"
+      content "The definitions applicable to part A under " ["section 7550 of this title" -> "/us/usc/t42/s7550"] " shall also apply for purposes of this part."
+      hash "5be4740e11023e5b5dec254c87b78e09fe870c1c7b2c27295a76ada3d9b27fe7"
+    }
+    provision "/us/usc/t42/s7581/2" paragraph {
+      num "2" "(2)"
+      heading "Clean alternative fuel"
+      content "The term “clean alternative fuel” means any fuel (including methanol, ethanol, or other alcohols (including any mixture thereof containing 85 percent or more by volume of such alcohol with gasoline or other fuels), reformulated gasoline, diesel, natural gas, liquefied petroleum gas, and hydrogen) or power source (including electricity) used in a clean-fuel vehicle that complies with the standards and requirements applicable to such vehicle under this subchapter when using such fuel or power source. In the case of any flexible fuel vehicle or dual fuel vehicle, the term “clean alternative fuel” means only a fuel with respect to which such vehicle was certified as a clean-fuel vehicle meeting the standards applicable to clean-fuel vehicles under " ["section 7583(d)(2) of this title" -> "/us/usc/t42/s7583/d/2"] " when operating on clean alternative fuel (or any CARB standards which replaces such standards pursuant to " ["section 7583(e) of this title" -> "/us/usc/t42/s7583/e"] ")."
+      hash "bdb51bb9455841855b0682180e4a009a8e10810681fabc4c006be7b5cb21ac30"
+    }
+    provision "/us/usc/t42/s7581/3" paragraph {
+      num "3" "(3)"
+      heading "NMOG"
+      content "The term nonmethane organic gas (“NMOG”) means the sum of nonoxygenated and oxygenated hydrocarbons contained in a gas sample, including, at a minimum, all oxygenated organic gases containing 5 or fewer carbon atoms (i.e., aldehydes, ketones, alcohols, ethers, etc.), and all known alkanes, alkenes, alkynes, and aromatics containing 12 or fewer carbon atoms. To demonstrate compliance with a NMOG standard, NMOG emissions shall be measured in accordance with the “California Non-Methane Organic Gas Test Procedures”. In the case of vehicles using fuels other than base gasoline, the level of NMOG emissions shall be adjusted based on the reactivity of the emissions relative to vehicles using base gasoline."
+      hash "221201d099bab4d828ac682433a5d4159e276b789d9fc8cca7d4fc80199bb7fb"
+    }
+    provision "/us/usc/t42/s7581/4" paragraph {
+      num "4" "(4)"
+      heading "Base gasoline"
+      content {
+        p "The term “base gasoline” means gasoline which meets the following specifications:"
+        table {
+          head {
+            td ""
+          }
+          body {
+            td "Specifications of Base Gasoline Used as Basis for Reactivity Readjustment:"
+            td ""
+          }
+          body {
+            td "API gravity"
+            td "57.8"
+          }
+          body {
+            td "Sulfur, ppm"
+            td "317"
+          }
+          body {
+            td "Color"
+            td "Purple"
+          }
+          body {
+            td "Benzene, vol. %"
+            td "1.35"
+          }
+          body {
+            td "Reid vapor pressure"
+            td "8.7"
+          }
+          body {
+            td "Drivability"
+            td "1195"
+          }
+          body {
+            td "Antiknock index"
+            td "87.3"
+          }
+          body {
+            td "Distillation, D–86 °F"
+            td ""
+          }
+          body {
+            td "IBP"
+            td "92"
+          }
+          body {
+            td "10%"
+            td "126"
+          }
+          body {
+            td "50%"
+            td "219"
+          }
+          body {
+            td "90%"
+            td "327"
+          }
+          body {
+            td "EP"
+            td "414"
+          }
+          body {
+            td "Hydrocarbon Type, Vol. % FIA:"
+            td ""
+          }
+          body {
+            td "Aromatics"
+            td "30.9"
+          }
+          body {
+            td "Olefins"
+            td "8.2"
+          }
+          body {
+            td "Saturates"
+            td "60.9"
+          }
+        }
+        p "The Administrator shall modify the definitions of NMOG, base gasoline, and the methods for making reactivity adjustments, to conform to the definitions and method used in California under the Low-Emission Vehicle and Clean Fuel Regulations of the California Air Resources Board, so long as the California definitions are, in the aggregate, at least as protective of public health and welfare as the definitions in this section."
+      }
+      hash "b753e645ad2e0750220bd25fe693bf980e29aa025353f81f3bb11be6c9c99f92"
+    }
+    provision "/us/usc/t42/s7581/5" paragraph {
+      num "5" "(5)"
+      heading "Covered fleet"
+      content "The term “covered fleet” means 10 or more motor vehicles which are owned or operated by a single person. In determining the number of vehicles owned or operated by a single person for purposes of this paragraph, all motor vehicles owned or operated, leased or otherwise controlled by such person, by any person who controls such person, by any person controlled by such person, and by any person under common control with such person shall be treated as owned by such person. The term “covered fleet” shall not include motor vehicles held for lease or rental to the general public, motor vehicles held for sale by motor vehicle dealers (including demonstration vehicles), motor vehicles used for motor vehicle manufacturer product evaluations or tests, law enforcement and other emergency vehicles, or nonroad vehicles (including farm and construction vehicles)."
+      hash "aedb4af4f20ddda93ca2cbe4ddfa8c0f8b6a54a37b9acd96df0c46fc9bfa702b"
+    }
+    provision "/us/usc/t42/s7581/6" paragraph {
+      num "6" "(6)"
+      heading "Covered fleet vehicle"
+      chapeau "The term “covered fleet vehicle” means only a motor vehicle which is—"
+      provision "/us/usc/t42/s7581/6/i" clause {
+        num "i" "(i)"
+        content "in a vehicle class for which standards are applicable under this part; and"
+        hash "4f2750bcc875e7064a4561ed16fb22f7ae92960ad4f59cb9e4c62394d306989e"
+      }
+      provision "/us/usc/t42/s7581/6/ii" clause {
+        num "ii" "(ii)"
+        content "in a covered fleet which is centrally fueled (or capable of being centrally fueled)."
+        hash "2078651bb37ed6af9b8b31b0555495b2ae3fd54d3677ab40502d657011f8b85d"
+      }
+      continuation "No vehicle which under normal operations is garaged at a personal residence at night shall be considered to be a vehicle which is capable of being centrally fueled within the meaning of this paragraph."
+      hash "8cb92f232ef061ef91758c768ee250723fc3b9d28b2451f19c167b5f0149865b"
+    }
+    provision "/us/usc/t42/s7581/7" paragraph {
+      num "7" "(7)"
+      heading "Clean-fuel vehicle"
+      content "The term “clean-fuel vehicle” means a vehicle in a class or category of vehicles which has been certified to meet for any model year the clean-fuel vehicle standards applicable under this part for that model year to clean-fuel vehicles in that class or category."
+      hash "f891224d53be75667954bb2b7552a6c8561ef827aed29b5246f56d446993529f"
+    }
+    hash "e51dc4c98f25ba4a8834db31358a508079ff471d1d758babbb25bb185ae43903"
+  }
+  credit "(" ["July 14, 1955, ch. 360" -> "/us/act/1955-07-14/ch360"] ", title II, § 241, as added " ["Pub. L. 101–549, title II, § 229(a)" -> "/us/pl/101/549/tII/s229/a"] ", Nov. 15, 1990, " ["104 Stat. 2511" -> "/us/stat/104/2511"] ".)"
+  definition "/us/usc/t42/s7581/4" {
+    term "base gasoline"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch85/schII/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s7581/6" {
+    term "covered fleet vehicle"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch85/schII/ptC"
+    basis restated
+  }
+  definition "/us/usc/t42/s7581/7" {
+    term "clean-fuel vehicle"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t42/ch85/schII/ptC"
+    basis restated
+  }
+  layers {
+    operative "e51dc4c98f25ba4a8834db31358a508079ff471d1d758babbb25bb185ae43903"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7d43fea2f1902cdd5b98866d387513e45c81def4ee98e8d85a6c318d1d69baca"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s13001" {
+  within "/us/usc/t42/ch132/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s13001" section {
+    num "13001" "§ 13001."
+    heading "Transferred"
+    status transferred
+    hash "9d5e3ba81a15f44ed8ea094223049dfbe28745c7215d364ab63d124ecf91ca35"
+  }
+  note "/us/usc/t42/s13001/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 13001 was editorially reclassified as " ["section 20301 of Title 34" -> "/us/usc/t34/s20301"] ", Crime Control and Law Enforcement."
+    hash "4514a98042d9665732b9e47895f2b122e00915d56c192c91ad4b6790179acdf7"
+  }
+  layers {
+    operative "9d5e3ba81a15f44ed8ea094223049dfbe28745c7215d364ab63d124ecf91ca35"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b5b023ea4da035b15e33e6a833248dedd79302f7968e669f5c6bdca965e7e3f8"
+  }
+}

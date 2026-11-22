@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t16/s7004" {
+  within "/us/usc/t16/ch89"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7004" section {
+    num "7004" "§ 7004."
+    heading "United States representation on joint technical committee"
+    provision "/us/usc/t16/s7004/a" subsection {
+      num "a" "(a)"
+      heading "Scientific experts"
+      provision "/us/usc/t16/s7004/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The Secretary, in consultation with the Secretary of State, shall appoint no more than 2 individuals to serve as scientific experts on the joint technical committee, at least 1 of whom shall be an official of the National Oceanic and Atmospheric Administration."
+        hash "d40fed4fd3cd2ef4512e52b7a27db60688ec9261bbe864ff731823ac07f721a2"
+      }
+      provision "/us/usc/t16/s7004/a/2" paragraph {
+        num "2" "(2)"
+        heading "Term of office"
+        content "An individual appointed under paragraph (1) shall be appointed for a term of not to exceed 4 years, but shall be eligible for reappointment. An individual appointed to fill a vacancy occurring prior to the expiration of the term of office of that individual’s predecessor shall be appointed for the remainder of that term."
+        hash "0a6cf5eb5b518a073ab7171e58022739ed28cf10d0c408a5f748ee2918c7ac72"
+      }
+      hash "f43a6b9c086a8ed672ca904336ef1d73b26f049350cd6c769b10bf6fdf6cb33f"
+    }
+    provision "/us/usc/t16/s7004/b" subsection {
+      num "b" "(b)"
+      heading "Independent member"
+      content "In addition to individuals appointed under subsection (a), the Secretary, jointly with the Government of Canada, shall appoint 1 independent member to the joint technical committee selected from a list of names provided by the advisory panel."
+      hash "5d8c57fb8d007145ac11a97f83939e85b355c56e3b5f474f9b0a124bb0fcf252"
+    }
+    hash "8a7bffb595c565574025fee4155b6c4c82f4bb3483e863fa828040b727649427"
+  }
+  credit "(" ["Pub. L. 109–479, title VI, § 605" -> "/us/pl/109/479/tVI/s605"] ", Jan. 12, 2007, " ["120 Stat. 3646" -> "/us/stat/120/3646"] "; " ["Pub. L. 111–348, title III, § 302(a)" -> "/us/pl/111/348/tIII/s302/a"] ", Jan. 4, 2011, " ["124 Stat. 3672" -> "/us/stat/124/3672"] ".)"
+  note "/us/usc/t16/s7004/note/editorialNotes/pl.111.348/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2011—Subsec. (a)(1). " ["Pub. L. 111–348" -> "/us/pl/111/348"] " substituted “no more than 2” for “at least 6 but not more than 12”."
+    hash "115d36386246b46b8ce80044ee5637a21e394f41c0b7ca3649e6d95700be455e"
+  }
+  layers {
+    operative "8a7bffb595c565574025fee4155b6c4c82f4bb3483e863fa828040b727649427"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3bb553c431b04a4133ca1cb93c83884e3619eb10b374bda8adf34ddb08681b79"
+  }
+}

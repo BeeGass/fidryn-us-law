@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/s1b" {
+  within "/us/usc/t2/ch1"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1b" section {
+    num "1b" "§ 1b."
+    heading "Countersignature of certificate of election"
+    content "The certificate mentioned in " ["section 1a of this title" -> "/us/usc/t2/s1a"] " shall be countersigned by the secretary of state of the State."
+    hash "e013d4c1c317c2841d03383f36044cd207a717066fcd2c5a8a509139a5720c34"
+  }
+  credit "(R.S. § 19.)"
+  note "/us/usc/t2/s1b/note/editorialNotes/act.1866-07-25.ch245/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 19 derived from " ["act July 25, 1866, ch. 245, § 3" -> "/us/act/1866-07-25/ch245/s3"] ", " ["14 Stat. 244" -> "/us/stat/14/244"] "."
+    hash "df40bc905635c7fc1945d50c68b30df86ec0366e3c769f31e38e514363cfce7a"
+  }
+  layers {
+    operative "e013d4c1c317c2841d03383f36044cd207a717066fcd2c5a8a509139a5720c34"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b7414155caca86b810a30c59b2cd82fa0f24cbe1ff27e1d0e6cc2714c48f6888"
+  }
+}

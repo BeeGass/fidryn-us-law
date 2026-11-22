@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t15/s5104" {
+  within "/us/usc/t15/ch77"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s5104" section {
+    num "5104" "§ 5104."
+    heading "Protection of proprietary rights"
+    provision "/us/usc/t15/s5104/a" subsection {
+      num "a" "(a)"
+      heading "Proprietary rights"
+      content "No trade secrets or commercial or financial information that is privileged or confidential, under the meaning of " ["section 552(b)(4) of title 5" -> "/us/usc/t5/s552/b/4"] " which is obtained from a domestic company shall be disclosed in the conduct of the management plan or research plan, or as a result of activities under this chapter."
+      hash "adc8ae6e032ffafdd980018bcf08f64157791e85c47a85d169625d938adb3ab3"
+    }
+    provision "/us/usc/t15/s5104/b" subsection {
+      num "b" "(b)"
+      heading "Patent rights vested in United States"
+      content "All patent rights from inventions developed under the management plan or the research plan implemented pursuant to this chapter shall be vested in accordance with " ["section 5908 of title 42" -> "/us/usc/t42/s5908"] "."
+      hash "0042d89aa166d97b6a6695b75f9d666f4d8bbb6f4e617013c94e1e9e4db050ea"
+    }
+    hash "68b3962d7a1b089f43cfbe8ceb94fc5c9c3b4b5051d03291db51c3c277d89213"
+  }
+  credit "(" ["Pub. L. 100–680, § 5" -> "/us/pl/100/680/s5"] ", Nov. 17, 1988, " ["102 Stat. 4075" -> "/us/stat/102/4075"] ".)"
+  layers {
+    operative "68b3962d7a1b089f43cfbe8ceb94fc5c9c3b4b5051d03291db51c3c277d89213"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d3c2cd20c52dbea0e371e5abb31c5d147dfebf228d5aff14dc9f68a58c68eef0"
+  }
+}

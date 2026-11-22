@@ -1,0 +1,87 @@
+edition 2
+module "/us/usc/t15/s4601" {
+  within "/us/usc/t15/ch72/schI"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s4601" section {
+    num "4601" "§ 4601."
+    heading "Findings, purposes, and definitions"
+    provision "/us/usc/t15/s4601/a" subsection {
+      num "a" "(a)"
+      heading "Findings"
+      content "The Congress finds that it is in the national economic and security interests of the United States for the Department of Defense to provide financial assistance to the industry consortium known as Sematech for research and development activities in the field of semiconductor manufacturing technology."
+      hash "e19cc89def86ef791d33d8367ebb2381d7e7091d8014f0c272ccc10719a218bd"
+    }
+    provision "/us/usc/t15/s4601/b" subsection {
+      num "b" "(b)"
+      heading "Purposes"
+      chapeau "The purposes of this subchapter are—"
+      provision "/us/usc/t15/s4601/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "to encourage the semiconductor industry in the United States—"
+        provision "/us/usc/t15/s4601/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "to conduct research on advanced semiconductor manufacturing techniques; and"
+          hash "78477debfacd010149c7732882ef03f2b27f6466eab17e90b5e58cb3c2e20640"
+        }
+        provision "/us/usc/t15/s4601/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "to develop techniques to use manufacturing expertise for the manufacture of a variety of semiconductor products; and"
+          hash "36a3ebaf8c51833b3265fee431b5e63ee05613153711b9bf0771b5b4a9097f27"
+        }
+        hash "810686c7029c1e0d494f502b2d1895f4defbfafca5b41000e064a5a2f5b6ae8c"
+      }
+      provision "/us/usc/t15/s4601/b/2" paragraph {
+        num "2" "(2)"
+        content "in order to achieve the purpose set out in paragraph (1), to provide a grant program for the financial support of semiconductor research activities conducted by Sematech."
+        hash "f882eec5c75d80232310f485b8b257b850355d7bf4f7b943f8c9b672e5d04361"
+      }
+      hash "10464aacc19f0da491fc3941571fcd5e141c09637611685baaa081ddc8eb5270"
+    }
+    provision "/us/usc/t15/s4601/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      chapeau "In this subchapter:"
+      provision "/us/usc/t15/s4601/c/1" paragraph {
+        num "1" "(1)"
+        content "The terms “Semiconductor Technology Council” and “Council” mean the advisory council established by " ["section 4603 of this title" -> "/us/usc/t15/s4603"] "."
+        hash "b764759fa2bd8c6ddaf5fe48c89e68226e279d0be0db9ee64bacb7b5d4be9147"
+      }
+      provision "/us/usc/t15/s4601/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “Sematech” means a consortium of firms in the United States semiconductor industry established for the purposes of (A) conducting research concerning advanced semiconductor manufacturing techniques, and (B) developing techniques to adapt manufacturing expertise to a variety of semiconductor products."
+        hash "30b1d900c764f67921e3937bbbc6922c66a2421130768ab50ecedc9661cac518"
+      }
+      hash "4630818a9d9b71fcceed782dce3ffe00c0e3d9f6c63af67d4f7e090f71572dd2"
+    }
+    hash "691f9862f9f0f69a612591989a65a7d7675fb506d104ee0da960cb0ce5a9a4c7"
+  }
+  credit "(" ["Pub. L. 100–180, div. A, title II, § 271" -> "/us/pl/100/180/dA/tII/s271"] ", Dec. 4, 1987, " ["101 Stat. 1068" -> "/us/stat/101/1068"] "; " ["Pub. L. 103–160, div. A, title II, § 263(c)(1)" -> "/us/pl/103/160/dA/tII/s263/c/1"] ", Nov. 30, 1993, " ["107 Stat. 1610" -> "/us/stat/107/1610"] ".)"
+  note "/us/usc/t15/s4601/note/editorialNotes/pl.103.160/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1993—Subsec. (c)(1). " ["Pub. L. 103–160" -> "/us/pl/103/160"] " substituted “Semiconductor Technology Council” for “Advisory Council on Federal Participation in Sematech”."
+    hash "fcaa6cc7913f88a7dd9d03d013033a3e1cc4f7df19bc1cdb3408d536a183c711"
+  }
+  definition "/us/usc/t15/s4601/c/1" {
+    term "Semiconductor Technology Council"
+    term "Council"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t15/ch72/schI"
+    basis restated
+  }
+  definition "/us/usc/t15/s4601/c/2" {
+    term "Sematech"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t15/ch72/schI"
+    basis restated
+  }
+  layers {
+    operative "691f9862f9f0f69a612591989a65a7d7675fb506d104ee0da960cb0ce5a9a4c7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "221b03a0fcb0d299ddc459f47921e246989a1aff64439247c5fc7e0423441c79"
+  }
+}

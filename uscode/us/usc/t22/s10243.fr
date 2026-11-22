@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t22/s10243" {
+  within "/us/usc/t22/ch109/schIII"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s10243" section {
+    num "10243" "§ 10243."
+    heading "Appropriate congressional committees defined"
+    chapeau "In this subchapter, the term “appropriate congressional committees” means—"
+    provision "/us/usc/t22/s10243/1" paragraph {
+      num "1" "(1)"
+      content "the Committee on Foreign Relations, the Committee on Armed Services, and the Committee on Appropriations of the Senate; and"
+      hash "0ca049796fc789ac5b230030b22a67f0fe38bff6afd055e29d935040e4a738e7"
+    }
+    provision "/us/usc/t22/s10243/2" paragraph {
+      num "2" "(2)"
+      content "the Committee on Foreign Affairs, the Committee on Armed Services, and the Committee on Appropriations of the House of Representatives."
+      hash "8b22f19b4477754d0e3387e15b293b8abba753bc59ac3e8aae12ccc861e53e19"
+    }
+    hash "1eb0572ae74b369123c5392ca9f7768292341e9368b5191d1b2883b1c3544a18"
+  }
+  credit "(" ["Pub. L. 117–263, div. E, title LV, § 5577" -> "/us/pl/117/263/dE/tLV/s5577"] ", Dec. 23, 2022, " ["136 Stat. 3370" -> "/us/stat/136/3370"] ".)"
+  definition "/us/usc/t22/s10243" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t22/ch109/schIII"
+    basis restated
+  }
+  layers {
+    operative "1eb0572ae74b369123c5392ca9f7768292341e9368b5191d1b2883b1c3544a18"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6397d70a5bf68bda5cb0d561c907d0f8c9d79be26bd553bd9c864394e6f6b5b7"
+  }
+}

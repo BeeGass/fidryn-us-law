@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s88b" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s88b" section {
+    num "88b" "§ 88b."
+    heading "Transferred"
+    status transferred
+    hash "e952ff29567ac727f889ab362ec3e55635756aea6b31761f94015a34bab70825"
+  }
+  note "/us/usc/t2/s88b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 88b was editorially reclassified as " ["section 4903 of this title" -> "/us/usc/t2/s4903"] "."
+    hash "ad9596830b499203022caa975168ff0ae4619ed8e2d42afe7127ee776eb40478"
+  }
+  layers {
+    operative "e952ff29567ac727f889ab362ec3e55635756aea6b31761f94015a34bab70825"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "99ab322edea43338cc98aeae271436329bfc6448c1fbbf6010415ca61734d867"
+  }
+}

@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t30/s826" {
+  within "/us/usc/t30/ch22/schI"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s826" section {
+    num "826" "§ 826."
+    heading "Limitation on certain liability for rescue operations"
+    provision "/us/usc/t30/s826/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "No person shall bring an action against any covered individual or his or her regular employer for property damage or an injury (or death) sustained as a result of carrying out activities relating to mine accident rescue or recovery operations. This subsection shall not apply where the action that is alleged to result in the property damages or injury (or death) was the result of gross negligence, reckless conduct, or illegal conduct or, where the regular employer (as such term is used in this chapter) is the operator of the mine at which the rescue activity takes place. Nothing in this section shall be construed to preempt State workers’ compensation laws."
+      hash "3135a0d2c61cfb197dff216f898adfd9a1abcc0858404a4c9452c9f7e2a8c7d0"
+    }
+    provision "/us/usc/t30/s826/b" subsection {
+      num "b" "(b)"
+      heading "Covered individual"
+      chapeau "For purposes of subsection (a), the term “covered individual” means an individual—"
+      provision "/us/usc/t30/s826/b/1" paragraph {
+        num "1" "(1)"
+        content "who is a member of a mine rescue team or who is otherwise a volunteer with respect to a mine accident; and"
+        hash "0011db68aec60b6e68d15fabd138127ae7249c3a7b4390c09f470c889f7e2614"
+      }
+      provision "/us/usc/t30/s826/b/2" paragraph {
+        num "2" "(2)"
+        content "who is carrying out activities relating to mine accident rescue or recovery operations."
+        hash "ec6722aefbf1c5b7300a5855ea6fc0cc87ce281bf3b145e29223b1bbfe10e5b4"
+      }
+      hash "7ef55e7f48b9cb0a88e17ba748058b1cf7fd246b51d5109f98f1979b6937cd91"
+    }
+    provision "/us/usc/t30/s826/c" subsection {
+      num "c" "(c)"
+      heading "Regular employer"
+      content "For purposes of subsection (a), the term “regular employer” means the entity that is the covered employee’s legal or statutory employer pursuant to applicable State law."
+      hash "00579bc038d24433abf32d1a970c5488726aaebb83a517de8ef81555b00134a2"
+    }
+    hash "f1c4eef90873b9f4a883c024a3850b8e1e15b9c5f85b656d54d9030c12d91ded"
+  }
+  credit "(" ["Pub. L. 91–173, title I, § 116" -> "/us/pl/91/173/tI/s116"] ", as added " ["Pub. L. 109–236, § 3" -> "/us/pl/109/236/s3"] ", June 15, 2006, " ["120 Stat. 496" -> "/us/stat/120/496"] ".)"
+  note "/us/usc/t30/s826/note/editorialNotes/pl.91.173/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a), was in the original “this Act”, meaning " ["Pub. L. 91–173" -> "/us/pl/91/173"] ", Dec. 30, 1969, " ["83 Stat. 742" -> "/us/stat/83/742"] ", known as the Federal Mine Safety and Health Act of 1977, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 801 of this title" -> "/us/usc/t30/s801"] " and Tables."
+    hash "f870a8aa88432b61e57a0e7c77945fc8903fd4524a891db48d0549c18d19120f"
+  }
+  definition "/us/usc/t30/s826/b" {
+    term "covered individual"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  definition "/us/usc/t30/s826/c" {
+    term "regular employer"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "f1c4eef90873b9f4a883c024a3850b8e1e15b9c5f85b656d54d9030c12d91ded"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e43caf74a612c4b0c028442d71311fe861262dbbf35f0926999364896adf6fa6"
+  }
+}

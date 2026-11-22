@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t16/s7141" {
+  within "/us/usc/t16/ch90/schIII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7141" section {
+    num "7141" "§ 7141."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t16/s7141/1" paragraph {
+      num "1" "(1)"
+      heading "County funds"
+      content "The term “county funds” means all funds an eligible county elects under " ["section 7112(d) of this title" -> "/us/usc/t16/s7112/d"] " to reserve for expenditure in accordance with this subchapter."
+      hash "61ffd5df0596201cd7956586cca95ddbb629f3b68a8dbe17de06907825dec66c"
+    }
+    provision "/us/usc/t16/s7141/2" paragraph {
+      num "2" "(2)"
+      heading "Participating county"
+      content "The term “participating county” means an eligible county that elects under " ["section 7112(d) of this title" -> "/us/usc/t16/s7112/d"] " to expend a portion of the Federal funds received under " ["section 7112 of this title" -> "/us/usc/t16/s7112"] " in accordance with this subchapter."
+      hash "2fb8df9ae69163fedd9b03bee4650ba61040a0b28386cb6c9b1b5ca3ace6f254"
+    }
+    hash "9d611d19a628019b27984e1c41f24d18aec7945fecd6dfb859047b1a764b2b9a"
+  }
+  credit "(" ["Pub. L. 106–393, title III, § 301" -> "/us/pl/106/393/tIII/s301"] ", as added " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3909" -> "/us/stat/122/3909"] ".)"
+  note "/us/usc/t16/s7141/note/editorialNotes/pl.106.393/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 301 of Pub. L. 106–393" -> "/us/pl/106/393/s301"] " was set out in a note under " ["section 500 of this title" -> "/us/usc/t16/s500"] " prior to repeal by " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3893" -> "/us/stat/122/3893"] "."
+    hash "8a1a8b37c4fd6db3847d74e19afb5a3123abbbf3c07df802b56249c9c2d1799d"
+  }
+  definition "/us/usc/t16/s7141/1" {
+    term "county funds"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch90/schIII"
+    basis restated
+  }
+  definition "/us/usc/t16/s7141/2" {
+    term "participating county"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch90/schIII"
+    basis restated
+  }
+  layers {
+    operative "9d611d19a628019b27984e1c41f24d18aec7945fecd6dfb859047b1a764b2b9a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "47a8fcea5cb9280df8b2d50599696cde3b2af83ff6c50352d30d8ac558f3d8fd"
+  }
+}

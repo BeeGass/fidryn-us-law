@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t15/s278p" {
+  within "/us/usc/t15/ch7"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s278p" section {
+    num "278p" "§ 278p."
+    heading "Notice to Congress"
+    provision "/us/usc/t15/s278p/a" subsection {
+      num "a" "(a)"
+      heading "Notice of reprogramming"
+      content "If any funds authorized for carrying out this chapter are subject to a reprogramming action that requires notice to be provided to the Appropriations Committees of the House of Representatives and the Senate, notice of such action shall concurrently be provided to the Committee on Science of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate."
+      hash "b89af4f4884189c73eaeaff2f6df3c161b2934c68b447c0ecc8ca9716a1d0299"
+    }
+    provision "/us/usc/t15/s278p/b" subsection {
+      num "b" "(b)"
+      heading "Notice of reorganization"
+      provision "/us/usc/t15/s278p/b/1" paragraph {
+        num "1" "(1)"
+        heading "Requirement"
+        content "The Secretary shall provide notice to the Committees on Science and Appropriations of the House of Representatives, and the Committees on Commerce, Science, and Transportation and Appropriations of the Senate, not later than 15 days before any major reorganization of any program, project, or activity of the Institute."
+        hash "d6c8162e90f327e283e4ea0c92e623d24da19cfe6faf9f0c036d821bc9f7ed91"
+      }
+      provision "/us/usc/t15/s278p/b/2" paragraph {
+        num "2" "(2)"
+        heading "“Major reorganization” defined"
+        content "For purposes of this subsection, the term “major reorganization” means any reorganization of the Institute that involves the reassignment of more than 25 percent of the employees of the Institute."
+        hash "d3d2bed220133de1caa1eb2c35c67c539196e9854746890fa487c12ba4e3a7bf"
+      }
+      hash "f58dbbaf573a2ac760a8bf8bf5c091af9d640fd37e62f8430c01f73f63c1aec5"
+    }
+    hash "18124ef75787b8ca90755d200218592d8389a0d18a9e573c12e3685ae881158c"
+  }
+  credit "(" ["Mar. 3, 1901, ch. 872, § 31" -> "/us/act/1901-03-03/ch872/s31"] ", as added " ["Pub. L. 105–309, § 4(b)" -> "/us/pl/105/309/s4/b"] ", Oct. 30, 1998, " ["112 Stat. 2935" -> "/us/stat/112/2935"] ".)"
+  note "/us/usc/t15/s278p/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011."
+    hash "f65b516cd36f3f6a1e0ff467e7507cf17d6c88f83dcc2aef7a146886053948ba"
+  }
+  definition "/us/usc/t15/s278p/b/2" {
+    term "major reorganization"
+    kind means
+    words "For purposes of this subsection"
+    region "/us/usc/t15/s278p/b"
+    basis restated
+  }
+  layers {
+    operative "18124ef75787b8ca90755d200218592d8389a0d18a9e573c12e3685ae881158c"
+    enacted "02a2b139df5fdc21282307f11c88ce2bb24b936373bcbaf0061f32f4f8e7eeef"
+    editorial "97f070e9afdd8bb88f8a8e4ab4e043717adb5903c61a2d77d2d9754a74b00966"
+  }
+}

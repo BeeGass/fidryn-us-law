@@ -1,0 +1,106 @@
+edition 2
+module "/us/usc/t31/s323" {
+  within "/us/usc/t31/stI/ch3/schII"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s323" section {
+    num "323" "§ 323."
+    heading "Investment of operating cash"
+    provision "/us/usc/t31/s323/a" subsection {
+      num "a" "(a)"
+      chapeau "To manage United States cash, the Secretary of the Treasury may invest any part of the operating cash of the Treasury for not more than 90 days. The Secretary may invest the operating cash of the Treasury in—"
+      provision "/us/usc/t31/s323/a/1" paragraph {
+        num "1" "(1)"
+        content "obligations of depositories maintaining Treasury tax and loan accounts secured by pledged collateral acceptable to the Secretary;"
+        hash "0dc44dc1dc2e31bd59be2749f56dab561e32a5f7e086dd8687267f8d071a6de7"
+      }
+      provision "/us/usc/t31/s323/a/2" paragraph {
+        num "2" "(2)"
+        content "obligations of the United States Government; and"
+        hash "963f15f8a57a970076ac9c8f9a18103ac32380a25feb6350a76b22a3bb7e8a8b"
+      }
+      provision "/us/usc/t31/s323/a/3" paragraph {
+        num "3" "(3)"
+        content "repurchase agreements with parties acceptable to the Secretary."
+        hash "60e720b030286c79b80a3a178f985f2202dc66306835694810bfe62575a835df"
+      }
+      hash "ea4e74df7c62fabc5ea0e56ce0ad3012823afcb6426fc10ee7cce0e6a7687209"
+    }
+    provision "/us/usc/t31/s323/b" subsection {
+      num "b" "(b)"
+      content "Subsection (a) of this section does not require the Secretary to invest a cash balance held in a particular account."
+      hash "7c6676539b4a1bc285efbdc0ff9ff99cc37313d0e1b6ecb84356944fbab02ed7"
+    }
+    provision "/us/usc/t31/s323/c" subsection {
+      num "c" "(c)"
+      content "The Secretary shall consider the prevailing market in prescribing rates of interest for investments under subsection (a)(1) of this section."
+      hash "61dbe7627d29d8127d0ada5ae252eef620f4efdc64fecd68b7be0cf51e2e9ce0"
+    }
+    provision "/us/usc/t31/s323/d" subsection {
+      num "d" "(d)"
+      provision "/us/usc/t31/s323/d/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of the Treasury shall submit each fiscal year to the appropriate committees a report detailing the investment of operating cash under subsection (a) for the preceding fiscal year. The report shall describe the Secretary’s consideration of risks associated with investments and the actions taken to manage such risks."
+        hash "b27d6d632ffffbaffe5a8f946c12eb0cb9ef500200a1d31d3fa2b83de08e6b51"
+      }
+      provision "/us/usc/t31/s323/d/2" paragraph {
+        num "2" "(2)"
+        content "For purposes of paragraph (1), the term “appropriate committees” means the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate."
+        hash "d1c4bcaf4828e0007f71a4e3670001d5bea70f65b1321fa28af0785abca77530"
+      }
+      hash "1dea87da34214fe18832d91f0613ecec9049e4ee1197a906a874dc7987fc03b9"
+    }
+    hash "42c35d00ce437df7d535194f47a92dd104a41cdfd05b5d958f986af11d615f10"
+  }
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 882" -> "/us/stat/96/882"] "; " ["Pub. L. 110–351, title V, § 502" -> "/us/pl/110/351/tV/s502"] ", Oct. 7, 2008, " ["122 Stat. 3980" -> "/us/stat/122/3980"] ".)"
+  note "/us/usc/t31/s323/note/ungrouped/nolaw/h.a4e3d30c8ac24c3e" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised Section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "323(a)"
+        td "31:1038(1st sentence less 1st, 2d provisos)."
+        td "Oct. 28, 1977, Pub. L. 95–147, § 1, 91 Stat. 1227."
+      }
+      body {
+        td "323(b)"
+        td "31:1038(1st, 2d provisos)."
+        td ""
+      }
+      body {
+        td "323(c)"
+        td "31:1038(last sentence)."
+        td ""
+      }
+    }
+    p "In subsection (a), before clause (1), the words “To manage United States cash” are substituted for “for cash management purposes” for clarity. In clause (1), the words “as security for tax and loan accounts” are omitted as unnecessary. In clause (2), the words “agencies of the United States” are omitted as being included in “the Government”."
+    p "In subsection (c), the words “Investments in obligations of depositaries maintaining such accounts” and “rates of interest” (the 2d time they appear) are omitted as unnecessary because of the restatement."
+    hash "a4e3d30c8ac24c3e7b07bd9b008fb473acfb09e0923cf76095d224a0e3e8f83a"
+  }
+  note "/us/usc/t31/s323/note/editorialNotes/pl.110.351/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2008—" ["Pub. L. 110–351" -> "/us/pl/110/351"] " amended section generally. Prior to amendment, section related to investment of operating cash."
+    hash "f64f1c4eec91fa52c9c31df133267c53c60a319f4de15e3da2c6d0d38f5a9c06"
+  }
+  definition "/us/usc/t31/s323/d/2" {
+    term "appropriate committees"
+    kind means
+    words "For purposes of paragraph (1)"
+    basis unresolved
+  }
+  layers {
+    operative "42c35d00ce437df7d535194f47a92dd104a41cdfd05b5d958f986af11d615f10"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f989eb6acb05f886e4fb710ad813323405cac384ec09e5f433d36f72a4b0e832"
+  }
+}

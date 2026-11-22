@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t12/s66" {
+  within "/us/usc/t12/ch2/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s66" section {
+    num "66" "§ 66."
+    heading "Personal liability of representatives of stockholders"
+    content "Persons holding stock as executors, administrators, guardians, or trustees, shall not be personally subject to any liabilities as stockholders; but the estates and funds in their hands shall be liable in like manner and to the same extent as the testator, intestate, ward, or person interested in such trust funds would be, if living and competent to act and hold the stock in his own name."
+    hash "ab2e73c8175425cc1739e42c6a30bed6c1a38ea75bc204f52cd0b17162ac85a3"
+  }
+  credit "(R.S. § 5152.)"
+  note "/us/usc/t12/s66/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 5152 derived from " ["act June 3, 1864, ch. 106, § 63" -> "/us/act/1864-06-03/ch106/s63"] ", " ["13 Stat. 118" -> "/us/stat/13/118"] ", which was the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "678bd716bfa3c37faf5aa4911fb6d2558c9e2d6f93978dddfb47c014b091282e"
+  }
+  layers {
+    operative "ab2e73c8175425cc1739e42c6a30bed6c1a38ea75bc204f52cd0b17162ac85a3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4de86c5acf7ada8d98f3881512b4dcc874609ef1d8e0cfb6826fe249d1aff3e8"
+  }
+}

@@ -1,0 +1,115 @@
+edition 2
+module "/us/usc/t29/s2001" {
+  within "/us/usc/t29/ch22"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s2001" section {
+    num "2001" "§ 2001."
+    heading "Definitions"
+    chapeau "As used in this chapter:"
+    provision "/us/usc/t29/s2001/1" paragraph {
+      num "1" "(1)"
+      heading "Commerce"
+      content "The term “commerce” has the meaning provided by " ["section 203(b) of this title" -> "/us/usc/t29/s203/b"] "."
+      hash "5e809d7220fdf2cab7bfe813e4dbe74f5d54ecb1a95393de397ea19bbe97a6cb"
+    }
+    provision "/us/usc/t29/s2001/2" paragraph {
+      num "2" "(2)"
+      heading "Employer"
+      content "The term “employer” includes any person acting directly or indirectly in the interest of an employer in relation to an employee or prospective employee."
+      hash "cc7b7bde77238d8565ccfd1bd152326ca6eca23a992c4c56f97dc96a5503fcc4"
+    }
+    provision "/us/usc/t29/s2001/3" paragraph {
+      num "3" "(3)"
+      heading "Lie detector"
+      content "The term “lie detector” includes a polygraph, deceptograph, voice stress analyzer, psychological stress evaluator, or any other similar device (whether mechanical or electrical) that is used, or the results of which are used, for the purpose of rendering a diagnostic opinion regarding the honesty or dishonesty of an individual."
+      hash "52872ae73d53a8b947d820cb7eede4561a7f4e22df33a0d6b89c5d3e98ea11a2"
+    }
+    provision "/us/usc/t29/s2001/4" paragraph {
+      num "4" "(4)"
+      heading "Polygraph"
+      chapeau "The term “polygraph” means an instrument that—"
+      provision "/us/usc/t29/s2001/4/A" subparagraph {
+        num "A" "(A)"
+        content "records continuously, visually, permanently, and simultaneously changes in cardiovascular, respiratory, and electrodermal patterns as minimum instrumentation standards; and"
+        hash "d0e2ee73abf3a7d3692adc01d48a560c6e2a9de8631e5a45284789fde2915b1b"
+      }
+      provision "/us/usc/t29/s2001/4/B" subparagraph {
+        num "B" "(B)"
+        content "is used, or the results of which are used, for the purpose of rendering a diagnostic opinion regarding the honesty or dishonesty of an individual."
+        hash "7ab35a4ce20284efc1b3b08ccd1d5e3f05461b5acd173bb3cc2997362b2abbf7"
+      }
+      hash "1b31caa16060e5a6a633d26052b38e9537b6739bea5c285b5759d1664702d2de"
+    }
+    provision "/us/usc/t29/s2001/5" paragraph {
+      num "5" "(5)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Labor."
+      hash "95046590bc89164122955aca9924de96d9782630880f10464d6db4af0f5d07e9"
+    }
+    hash "f701edeb0e5a2046f1395c646594fe0597e3cc69b970357f923679aab333ec2d"
+  }
+  credit "(" ["Pub. L. 100–347, § 2" -> "/us/pl/100/347/s2"] ", June 27, 1988, " ["102 Stat. 646" -> "/us/stat/102/646"] ".)"
+  note "/us/usc/t29/s2001/note/statutoryNotes/pl.100.347/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–347, § 11" -> "/us/pl/100/347/s11"] ", June 27, 1988, " ["102 Stat. 653" -> "/us/stat/102/653"] ", provided that:"
+    quoted "/us/pl/100/347/s11" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        content "Except as provided in subsection (b), this Act [enacting this chapter] shall become effective 6 months after the date of enactment of this Act [June 27, 1988]."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Regulations.—"
+        content "Not later than 90 days after the date of enactment of this Act, the Secretary shall issue such rules and regulations as may be necessary or appropriate to carry out this Act.”"
+      }
+    }
+    hash "93f28ad099e559a8d55bb1c8cefbea8f436dea083fb4cf282040583384529bf9"
+  }
+  note "/us/usc/t29/s2001/note/statutoryNotes/pl.100.347/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 100–347, § 1" -> "/us/pl/100/347/s1"] ", June 27, 1988, " ["102 Stat. 646" -> "/us/stat/102/646"] ", provided that:"
+    quoted "/us/pl/100/347/s1" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Employee Polygraph Protection Act of 1988’.”"
+    }
+    hash "3a1eed0e622fc3b8050ee04c4f80108885db683ab5e5da7a40701e203fdb9e53"
+  }
+  definition "/us/usc/t29/s2001/2" {
+    term "employer"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t29/ch22"
+    basis restated
+  }
+  definition "/us/usc/t29/s2001/3" {
+    term "lie detector"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t29/ch22"
+    basis restated
+  }
+  definition "/us/usc/t29/s2001/4" {
+    term "polygraph"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t29/ch22"
+    basis restated
+  }
+  definition "/us/usc/t29/s2001/5" {
+    term "Secretary"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t29/ch22"
+    basis restated
+  }
+  layers {
+    operative "f701edeb0e5a2046f1395c646594fe0597e3cc69b970357f923679aab333ec2d"
+    enacted "e68f4b840b820f525c67d80ff527ad8261ca3399405609491ae0c1d96f45f669"
+    editorial "f75038f66a80bac871b95772268983a8798e507884d598505ad89915a83e9a8d"
+  }
+}

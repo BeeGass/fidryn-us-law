@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s115" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s115" section {
+    num "115" "§ 115."
+    heading "Transferred"
+    status transferred
+    hash "5cc90916a86d53a3c135cd8ac060c6281f8e994ded3a96bcf303425c71a38914"
+  }
+  note "/us/usc/t2/s115/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 115 was editorially reclassified as " ["section 5563 of this title" -> "/us/usc/t2/s5563"] "."
+    hash "b2ab744561b3305d0a01e6b95d2b55777bb01e3188074e63f7c7ec70327f22b3"
+  }
+  layers {
+    operative "5cc90916a86d53a3c135cd8ac060c6281f8e994ded3a96bcf303425c71a38914"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "05a2c57d583737fa32b40e55486e8fde1ea4e0d4c6fcab391fc974944109c18b"
+  }
+}

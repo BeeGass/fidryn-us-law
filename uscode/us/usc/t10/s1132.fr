@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t10/s1132" {
+  within "/us/usc/t10/stA/ptII/ch57"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1132" section {
+    num "1132" "§ 1132."
+    heading "Presentation of decorations: prohibition on entering correctional facilities for presentation to prisoners convicted of serious violent felonies"
+    provision "/us/usc/t10/s1132/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition.—"
+      content "A member of the armed forces may not enter a Federal, State, local, or foreign correctional facility to present a decoration to a person who is incarcerated due to conviction of a serious violent felony."
+      hash "2240453b14ad93b46cb62def6bb248235463a44f5400631c29e626c79841201b"
+    }
+    provision "/us/usc/t10/s1132/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1132/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “decoration” means any decoration or award that may be presented or awarded to a member of the armed forces."
+        hash "b92e1f31098d8f9aebef3cccc2a03d7f606c270ec235849087f4cae814d11471"
+      }
+      provision "/us/usc/t10/s1132/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “serious violent felony” has the meaning given that term in " ["section 3559(c)(2)(F) of title 18" -> "/us/usc/t18/s3559/c/2/F"] "."
+        hash "945d2563a1843c9d3d1b1cb021fb7ef1d918ad4111967423a8757bbf7d4f669c"
+      }
+      hash "8a88026d1b752823108da9f593aeee7f54af301e5051d8e1e3e5051da1a6d6b6"
+    }
+    hash "dc0d9a27ee1db404417d6135e5b6d2811e07354c5c380254258543adb2693e5f"
+  }
+  credit "(Added " ["Pub. L. 105–261, div. A, title V, § 537(a)" -> "/us/pl/105/261/dA/tV/s537/a"] ", Oct. 17, 1998, " ["112 Stat. 2019" -> "/us/stat/112/2019"] ".)"
+  definition "/us/usc/t10/s1132/b/1" {
+    term "decoration"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1132"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1132/b/2" {
+    term "serious violent felony"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1132"
+    basis enacted
+    borrowed_from "/us/usc/t18/s3559/c/2/F"
+  }
+  layers {
+    operative "dc0d9a27ee1db404417d6135e5b6d2811e07354c5c380254258543adb2693e5f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4f6d8fb3555408c668ef02e49318f7d30a5276b2498af51220538357d83c3aa6"
+  }
+}

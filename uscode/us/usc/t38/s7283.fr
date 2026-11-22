@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t38/s7283" {
+  within "/us/usc/t38/ptV/ch72/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7283" section {
+    num "7283" "§ 7283."
+    heading "Disposition of fees"
+    content "Except for amounts received pursuant to " ["section 7285 of this title" -> "/us/usc/t38/s7285"] ", all fees received by the Court of Appeals for Veterans Claims shall be covered into the Treasury as miscellaneous receipts."
+    hash "7555c33e3f8aee41ec7a196a829047e3168d2e54ab2f5f5029d5e240fd52f381"
+  }
+  credit "(Added " ["Pub. L. 100–687, div. A, title III, § 301(a)" -> "/us/pl/100/687/dA/tIII/s301/a"] ", Nov. 18, 1988, " ["102 Stat. 4118" -> "/us/stat/102/4118"] ", § 4083; renumbered § 7283 and amended " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239; " ["Pub. L. 105–368, title V, § 512(a)(1)" -> "/us/pl/105/368/tV/s512/a/1"] ", Nov. 11, 1998, " ["112 Stat. 3341" -> "/us/stat/112/3341"] ".)"
+  note "/us/usc/t38/s7283/note/editorialNotes/pl.105.368/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—" ["Pub. L. 105–368" -> "/us/pl/105/368"] " substituted “Court of Appeals for Veterans Claims” for “Court of Veterans Appeals”."
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4083 of this title" -> "/us/usc/t38/s4083"] " as this section and substituted “7285” for “4085”."
+    hash "c3d7cb8bea1bcc6db5fd7934be3164c9f441337c47e06275360abf6b17259c02"
+  }
+  note "/us/usc/t38/s7283/note/statutoryNotes/pl.105.368/effective-date-of-1998-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1998 Amendment"
+    p "Amendment by " ["Pub. L. 105–368" -> "/us/pl/105/368"] " effective on first day of first month beginning more than 90 days after Nov. 11, 1998, see " ["section 513 of Pub. L. 105–368" -> "/us/pl/105/368/s513"] ", set out as a note under " ["section 7251 of this title" -> "/us/usc/t38/s7251"] "."
+    hash "7f4a6f0502c2fd44adffc3484554550d6efe06ff11cf9b4e5429fceb0c72599f"
+  }
+  layers {
+    operative "7555c33e3f8aee41ec7a196a829047e3168d2e54ab2f5f5029d5e240fd52f381"
+    enacted "fb1a37182e79e8733ed1428e858e572a780742792ee43066fa8119b9886d0b3a"
+    editorial "ec95b836bae54585a45fccb146602d273394f3fe4d591b218f2b6ee29b91f7cb"
+  }
+}

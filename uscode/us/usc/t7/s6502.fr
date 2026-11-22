@@ -1,0 +1,401 @@
+edition 2
+module "/us/usc/t7/s6502" {
+  within "/us/usc/t7/ch94"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s6502" section {
+    num "6502" "§ 6502."
+    heading "Definitions"
+    chapeau "As used in this chapter:"
+    provision "/us/usc/t7/s6502/1" paragraph {
+      num "1" "(1)"
+      heading "Agricultural product"
+      content "The term “agricultural product” means any agricultural commodity or product, whether raw or processed, including any commodity or product derived from livestock that is marketed in the United States for human or livestock consumption."
+      hash "b400de5dbbdf6771b7dc23ad20989c9941f3a2c975158e351af21c275300b0bf"
+    }
+    provision "/us/usc/t7/s6502/2" paragraph {
+      num "2" "(2)"
+      heading "Botanical pesticides"
+      content "The term “botanical pesticides” means natural pesticides derived from plants."
+      hash "760bd75960ffe5326acc0d72da3fea297ebae9176e94c9833b24e6723d20c6a8"
+    }
+    provision "/us/usc/t7/s6502/3" paragraph {
+      num "3" "(3)"
+      heading "Certifying agent"
+      provision "/us/usc/t7/s6502/3/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        content "The term “certifying agent” means the chief executive officer of a State or, in the case of a State that provides for the Statewide election of an official to be responsible solely for the administration of the agricultural operations of the State, such official, and any person (including private entities) who is accredited by the Secretary as a certifying agent for the purpose of certifying a farm or handling operation as a certified organic farm or handling operation in accordance with this chapter."
+        hash "cd48d54162ee2194a409aab675970d1ffb52921da9d0a04d063791d5a400c9c5"
+      }
+      provision "/us/usc/t7/s6502/3/B" subparagraph {
+        num "B" "(B)"
+        heading "Foreign operations"
+        chapeau "When used in the context of a certifying agent operating in a foreign country, the term “certifying agent” includes any person (including a private entity)—"
+        provision "/us/usc/t7/s6502/3/B/i" clause {
+          num "i" "(i)"
+          content "accredited in accordance with " ["section 6514(d) of this title" -> "/us/usc/t7/s6514/d"] "; or"
+          hash "8b7bdf180ea677587c109d43bf517daeb052aeaab43e20dfe31d151e041581d5"
+        }
+        provision "/us/usc/t7/s6502/3/B/ii" clause {
+          num "ii" "(ii)"
+          content "accredited by a foreign government that acted under an equivalency agreement negotiated between the United States and the foreign government from which the agricultural product is imported."
+          hash "df53bc7dd4ed57a2ddbc15c5a6a467690bd8e9e35e74e2f2bc8fb5d14c116bab"
+        }
+        hash "d92387ccc4d50c0ebc7cc9220f6580e156300fcd36a36cb9c6b1a47f5f3aa876"
+      }
+      hash "25152a0f13ffdb1b4397e3ddc4e4400f721e0d3529d9d76567e621a14176b0b5"
+    }
+    provision "/us/usc/t7/s6502/4" paragraph {
+      num "4" "(4)"
+      heading "Certified organic farm"
+      content "The term “certified organic farm” means a farm, or portion of a farm, or site where agricultural products or livestock are produced, that is certified by the certifying agent under this chapter as utilizing a system of organic farming as described by this chapter."
+      hash "0c4509f604c269232f6850088c2fbf8696465d2928e2c32eff7bb2990251ce92"
+    }
+    provision "/us/usc/t7/s6502/5" paragraph {
+      num "5" "(5)"
+      heading "Certified organic handling operation"
+      content "The term “certified organic handling operation” means any operation, or portion of any handling operation, that is certified by the certifying agent under this chapter as utilizing a system of organic handling as described under this chapter."
+      hash "a586be7090c89930574530fd7bc389bacad9f405b8869cffc5aa5f31994f1aec"
+    }
+    provision "/us/usc/t7/s6502/6" paragraph {
+      num "6" "(6)"
+      heading "Crop year"
+      content "The term “crop year” means the normal growing season for a crop as determined by the Secretary."
+      hash "9aee6732211d0e8978f86b1b66f46ed5a80e83989d18c4bbd555071cdea3e47d"
+    }
+    provision "/us/usc/t7/s6502/7" paragraph {
+      num "7" "(7)"
+      heading "Governing State official"
+      content "The term “governing State official” means the chief executive official of a State or, in the case of a State that provides for the Statewide election of an official to be responsible solely for the administration of the agricultural operations of the State, such official, who administers an organic certification program under this chapter."
+      hash "b18480a223527eab7f6f567f77b9005c024a4113540547378738a2779a614e29"
+    }
+    provision "/us/usc/t7/s6502/8" paragraph {
+      num "8" "(8)"
+      heading "Handle"
+      content "The term “handle” means to sell, process or package agricultural products."
+      hash "2aa2ddcf0ee724beeaf812c798370c80474d60e179aa49988ebe3fa528e93755"
+    }
+    provision "/us/usc/t7/s6502/9" paragraph {
+      num "9" "(9)"
+      heading "Handler"
+      content "The term “handler” means any person engaged in the business of handling agricultural products, except such term shall not include final retailers of agricultural products that do not process agricultural products."
+      hash "0ea589c995d4596abc636b26d1cf05ec91ec1843a7e31f6aff6796a9e9dc4214"
+    }
+    provision "/us/usc/t7/s6502/10" paragraph {
+      num "10" "(10)"
+      heading "Handling operation"
+      chapeau "The term “handling operation” means any operation or portion of an operation (except final retailers of agricultural products that do not process agricultural products) that—"
+      provision "/us/usc/t7/s6502/10/A" subparagraph {
+        num "A" "(A)"
+        content "receives or otherwise acquires agricultural products; and"
+        hash "1dcc2fc68b1f6fc660d77efed1a4c5846be356578f4897b16d15f71a7fb9a572"
+      }
+      provision "/us/usc/t7/s6502/10/B" subparagraph {
+        num "B" "(B)"
+        content "processes, packages, or stores such products."
+        hash "d4294341061f3e314948ad87a0dc9b2921efb1699989ebcebcd476dab98ccf35"
+      }
+      hash "976449e7428c9e98706463ebc2023e45baa79fd4c5d646e47dec69926a234b65"
+    }
+    provision "/us/usc/t7/s6502/11" paragraph {
+      num "11" "(11)"
+      heading "Livestock"
+      content "The term “livestock” means any cattle, sheep, goats, swine, poultry, equine animals used for food or in the production of food, fish used for food, wild or domesticated game, or other nonplant life."
+      hash "29509813441ad36a4304b4635801a314284c594e1ca1d41781380932122031cb"
+    }
+    provision "/us/usc/t7/s6502/12" paragraph {
+      num "12" "(12)"
+      heading "National List"
+      content "The term “National List” means a list of approved and prohibited substances as provided for in " ["section 6517 of this title" -> "/us/usc/t7/s6517"] "."
+      hash "5d6658e5004e2f29155d5f7dd5d4cb6bcaab2cc7433d3ded13068489c74c2e04"
+    }
+    provision "/us/usc/t7/s6502/13" paragraph {
+      num "13" "(13)"
+      heading "National organic program import certificate"
+      chapeau "The term “national organic program import certificate” means a form developed for purposes of the program under this chapter—"
+      provision "/us/usc/t7/s6502/13/A" subparagraph {
+        num "A" "(A)"
+        content "to provide documentation sufficient to verify that an agricultural product imported for sale in the United States satisfies the requirement under " ["section 6514(c) of this title" -> "/us/usc/t7/s6514/c"] ";"
+        hash "254ebb765f3eb5834002ba98822f1c746b613572da408c8952998be69243e29c"
+      }
+      provision "/us/usc/t7/s6502/13/B" subparagraph {
+        num "B" "(B)"
+        chapeau "which shall include, at a minimum, information sufficient to indicate, with respect to the agricultural product—"
+        provision "/us/usc/t7/s6502/13/B/i" clause {
+          num "i" "(i)"
+          content "the origin;"
+          hash "e52b52612e5c419cdd57ec72c97627eee83292aac9b901e85e12c204ea06efa2"
+        }
+        provision "/us/usc/t7/s6502/13/B/ii" clause {
+          num "ii" "(ii)"
+          content "the destination;"
+          hash "39f66c4a2d6147e96fd704da9cf88592a88b2db54f60bc4aa84ef91165cfdca7"
+        }
+        provision "/us/usc/t7/s6502/13/B/iii" clause {
+          num "iii" "(iii)"
+          content "the certifying agent issuing the national organic program import certificate;"
+          hash "f3f6f370640631ebbe2f8d67564573b9a6e8812685c2fcbc378c48991e23c062"
+        }
+        provision "/us/usc/t7/s6502/13/B/iv" clause {
+          num "iv" "(iv)"
+          content "the harmonized tariff code, if a harmonized tariff code exists for the agricultural product;"
+          hash "c41375f3c07be6d11ca14fe329d2d0e714c6a5d618c2494913e20ced4eed082b"
+        }
+        provision "/us/usc/t7/s6502/13/B/v" clause {
+          num "v" "(v)"
+          content "the total weight; and"
+          hash "7cc92b01bd0d45665a17d165fdad6eb4028c20942032c5c05b4101fc0841e93f"
+        }
+        provision "/us/usc/t7/s6502/13/B/vi" clause {
+          num "vi" "(vi)"
+          content "the organic standard to which the agricultural product is certified; and"
+          hash "a226f6cde012e18428b53ca8c19c48ad10be094bfc932c013c37a732e6dfe4e0"
+        }
+        hash "75c7c53e7e914895a95746b986d6fcfbd6f3ab12a4b0a51d25a1e6d05b6c3653"
+      }
+      provision "/us/usc/t7/s6502/13/C" subparagraph {
+        num "C" "(C)"
+        content "that is not more than otherwise required under an equivalency agreement negotiated between the United States and the foreign government."
+        hash "48c7d3c5b064923859e7c65e7c3ab98ccb729e28279aaf372aef2e66cf1ad3e8"
+      }
+      hash "111665bb1922dbf723cfb608dff079ac98a8f687e158ebc7be5d303793563c04"
+    }
+    provision "/us/usc/t7/s6502/14" paragraph {
+      num "14" "(14)"
+      heading "Organic plan"
+      content "The term “organic plan” means a plan of management of an organic farming or handling operation that has been agreed to by the producer or handler and the certifying agent and that includes written plans concerning all aspects of agricultural production or handling described in this chapter including crop rotation and other practices as required under this chapter."
+      hash "508e4334507dd29a6c1f65a82b7c630ce03cf8ebfa1961bdd1cc101a3b9daa85"
+    }
+    provision "/us/usc/t7/s6502/15" paragraph {
+      num "15" "(15)"
+      heading "Organically produced"
+      content "The term “organically produced” means an agricultural product that is produced and handled in accordance with this chapter."
+      hash "c78bb7991d19f3aa3c2bc8e56e7c58b608c2a57da6704dcfcd2470d6997fb37d"
+    }
+    provision "/us/usc/t7/s6502/16" paragraph {
+      num "16" "(16)"
+      heading "Person"
+      content "The term “person” means an individual, group of individuals, corporation, association, organization, cooperative, or other entity."
+      hash "ecf969030d3d28bdf149446127a076a11d44703f450071e2977a55000803f9f0"
+    }
+    provision "/us/usc/t7/s6502/17" paragraph {
+      num "17" "(17)"
+      heading "Pesticide"
+      content "The term “pesticide” means any substance which alone, in chemical combination, or in any formulation with one or more substances, is defined as a pesticide in the Federal Insecticide, Fungicide, and Rodenticide Act (" ["7 U.S.C. 136" -> "/us/usc/t7/s136"] " et seq.)."
+      hash "117b46f74ef3fadba5d029b79f6e5618a0f772dd5e67b3d3376bfacc6671acaf"
+    }
+    provision "/us/usc/t7/s6502/18" paragraph {
+      num "18" "(18)"
+      heading "Processing"
+      content "The term “processing” means cooking, baking, heating, drying, mixing, grinding, churning, separating, extracting, cutting, fermenting, eviscerating, preserving, dehydrating, freezing, or otherwise manufacturing, and includes the packaging, canning, jarring, or otherwise enclosing food in a container."
+      hash "3753c355ef9f3616a4bfc717025aff024841823a257c29f82a1f2af3844d1feb"
+    }
+    provision "/us/usc/t7/s6502/19" paragraph {
+      num "19" "(19)"
+      heading "Producer"
+      content "The term “producer” means a person who engages in the business of growing or producing food or feed."
+      hash "ed54f96df43ff1691351e3083800ee2cb5a1f283718fa1d663d9fb81e37cd9e6"
+    }
+    provision "/us/usc/t7/s6502/20" paragraph {
+      num "20" "(20)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Agriculture."
+      hash "8da75b258d26a7e17d05a21aa696f03d2fde96cd236aa52dd6442017d72bd5a7"
+    }
+    provision "/us/usc/t7/s6502/21" paragraph {
+      num "21" "(21)"
+      heading "State organic certification program"
+      content "The term “State organic certification program” means a program that meets the requirements of " ["section 6506 of this title" -> "/us/usc/t7/s6506"] ", is approved by the Secretary, and that is designed to ensure that a product that is sold or labeled as “organically produced” under this chapter is produced and handled using organic methods."
+      hash "ffd0b53db3b74dbd2f90f6ebb654459a374767baf8207db749e22a48622004c2"
+    }
+    provision "/us/usc/t7/s6502/22" paragraph {
+      num "22" "(22)"
+      heading "Synthetic"
+      content "The term “synthetic” means a substance that is formulated or manufactured by a chemical process or by a process that chemically changes a substance extracted from naturally occurring plant, animal, or mineral sources, except that such term shall not apply to substances created by naturally occurring biological processes."
+      hash "ee22a79acd0357d02e040ee2a0f0f9c40858927f26fcf7715d2417278af3441e"
+    }
+    hash "c99d178d77166d35806a93216717d2460d77703b49d8d7187d03d7c80acf5de1"
+  }
+  credit "(" ["Pub. L. 101–624, title XXI, § 2103" -> "/us/pl/101/624/tXXI/s2103"] ", Nov. 28, 1990, " ["104 Stat. 3935" -> "/us/stat/104/3935"] "; " ["Pub. L. 115–334, title X, § 10104(b)" -> "/us/pl/115/334/tX/s10104/b"] ", Dec. 20, 2018, " ["132 Stat. 4899" -> "/us/stat/132/4899"] ".)"
+  note "/us/usc/t7/s6502/note/editorialNotes/act.1947-06-25.ch125/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Federal Insecticide, Fungicide, and Rodenticide Act, referred to in par. (17), is " ["act June 25, 1947, ch. 125" -> "/us/act/1947-06-25/ch125"] ", as amended generally by " ["Pub. L. 92–516" -> "/us/pl/92/516"] ", Oct. 21, 1972, " ["86 Stat. 973" -> "/us/stat/86/973"] ", which is classified generally to subchapter II (§ 136 et seq.) of chapter 6 of this title. For complete classification of this Act to the Code, see Short Title note set out under " ["section 136 of this title" -> "/us/usc/t7/s136"] " and Tables."
+    hash "d8c91f018eefcf1bed0f43b81036167717e41aa03a31bae0e302c0af4a0d17e8"
+  }
+  note "/us/usc/t7/s6502/note/editorialNotes/pl.115.334/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Par. (3). " ["Pub. L. 115–334, § 10104(b)(1)" -> "/us/pl/115/334/s10104/b/1"] ", designated existing provisions as subpar. (A), inserted heading, and added subpar. (B)."
+    p "Pars. (13) to (22). " ["Pub. L. 115–334, § 10104(b)(2)" -> "/us/pl/115/334/s10104/b/2"] ", (3), added par. (13) and redesignated former pars. (13) to (21) as (14) to (22), respectively."
+    hash "a9a0edffe002af2c77977a736d85412a8f0ad1afaa99b25bf9b92bd985efe897"
+  }
+  definition "/us/usc/t7/s6502/1" {
+    term "agricultural product"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/2" {
+    term "botanical pesticides"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/3/A" {
+    term "certifying agent"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/3/B" {
+    term "certifying agent"
+    kind includes
+    words "When used in the context of a certifying agent operating in a foreign country"
+    basis unresolved
+  }
+  definition "/us/usc/t7/s6502/4" {
+    term "certified organic farm"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/5" {
+    term "certified organic handling operation"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/6" {
+    term "crop year"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/7" {
+    term "governing State official"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/8" {
+    term "handle"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/9" {
+    term "handler"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/10" {
+    term "handling operation"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/11" {
+    term "livestock"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/12" {
+    term "National List"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/13" {
+    term "national organic program import certificate"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/14" {
+    term "organic plan"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/15" {
+    term "organically produced"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/16" {
+    term "person"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/17" {
+    term "pesticide"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/18" {
+    term "processing"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/19" {
+    term "producer"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/20" {
+    term "Secretary"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/21" {
+    term "State organic certification program"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  definition "/us/usc/t7/s6502/22" {
+    term "synthetic"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch94"
+    basis restated
+  }
+  layers {
+    operative "c99d178d77166d35806a93216717d2460d77703b49d8d7187d03d7c80acf5de1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b6df95be5bd2b1d997ca921e7351205d458713df4d06d5ed20a975a231672e2e"
+  }
+}

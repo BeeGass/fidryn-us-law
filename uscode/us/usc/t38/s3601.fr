@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t38/s3601" {
+  within "/us/usc/t38/ptIII/ch36/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s3601" section {
+    num "3601" "§ 3601."
+    heading "Definition of emergency situation"
+    chapeau "In this chapter, the term “emergency situation” means a situation that—"
+    provision "/us/usc/t38/s3601/1" paragraph {
+      num "1" "(1)"
+      content "the President declares is an emergency; and"
+      hash "68ca18f3ff02b69ae81f8db698c56e498f3a0ad3939c867c13b601be7093997f"
+    }
+    provision "/us/usc/t38/s3601/2" paragraph {
+      num "2" "(2)"
+      content "the Secretary determines is an emergency for purposes of the laws administered by the Secretary."
+      hash "bbf5197a2522e316ae49449c475ed527e29a4c560e2a6317a96b02c2cbfc3e21"
+    }
+    hash "aaeff102969da9422dacdff60ce3e6a7a6eb72d90c438dd7bb7848bf8e9b7c5d"
+  }
+  credit "(Added " ["Pub. L. 117–333, § 2(a)(2)" -> "/us/pl/117/333/s2/a/2"] ", Jan. 5, 2023, " ["136 Stat. 6122" -> "/us/stat/136/6122"] ".)"
+  definition "/us/usc/t38/s3601" {
+    term "emergency situation"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t38/ptIII/ch36"
+    basis enacted
+  }
+  layers {
+    operative "aaeff102969da9422dacdff60ce3e6a7a6eb72d90c438dd7bb7848bf8e9b7c5d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "99cda8d065ef2ca7b6ef0475bbf34ec2330ad97ffd11296efae3337230b5dfc9"
+  }
+}

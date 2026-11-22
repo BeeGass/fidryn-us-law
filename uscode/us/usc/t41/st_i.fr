@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t41/stI" {
+  within "/us/usc/t41"
+  source "usc41.xml"
+  positive_law true
+  container "/us/usc/t41/stI" subtitle {
+    num "I" "Subtitle I—"
+    heading "Federal Procurement Policy"
+    member "/us/usc/t41/stI/dA"
+    member "/us/usc/t41/stI/dB"
+    member "/us/usc/t41/stI/dC"
+    hash "38a1b32fbf2abdd80b781015096b2dde11f2fdb8d6a48041e12a23bdbf59ad35"
+  }
+  note "/us/usc/t41/stI/note/ungrouped/pl.112.81/noheading" enacted {
+    group ungrouped
+    topic "miscellaneous"
+    p "2011—" ["Pub. L. 112–81, div. A, title VIII, § 864(b)(2)" -> "/us/pl/112/81/dA/tVIII/s864/b/2"] ", Dec. 31, 2011, " ["125 Stat. 1524" -> "/us/stat/125/1524"] ", added item for chapter 12."
+    hash "53a543b5f9ce50b84c5ea35fe43116b819bf891303216fd8fc5b8e134c25616b"
+  }
+  layers {
+    operative "38a1b32fbf2abdd80b781015096b2dde11f2fdb8d6a48041e12a23bdbf59ad35"
+    enacted "3ccacad7f92a7c895ace4ef1760a5afb0893721783ce865da96512f92afff80f"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

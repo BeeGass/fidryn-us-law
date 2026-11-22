@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t38/s118" {
+  within "/us/usc/t38/ptI/ch1"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s118" section {
+    num "118" "§ 118."
+    heading "Submission of reports to Congress in electronic form"
+    provision "/us/usc/t38/s118/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Whenever the Secretary or any other official of the Department is required by law to submit to Congress (or any committee of either chamber of Congress) a report, the Secretary or other official shall submit to Congress (or such committee) a copy of the report in an electronic format."
+      hash "94335ded7a4d8b9c3731633d24b7796976ab30e7cf5e51abf4384eb3e5550444"
+    }
+    provision "/us/usc/t38/s118/b" subsection {
+      num "b" "(b)"
+      heading "Treatment.—"
+      content "The submission of a copy of a report in accordance with this section shall be treated as meeting any requirement of law to submit such report to Congress (or any committee of either chamber of Congress)."
+      hash "07128694f19fc76ba4e6da33d5fa2ec8b12a8b164c1b2fe143da58f25ee702ef"
+    }
+    provision "/us/usc/t38/s118/c" subsection {
+      num "c" "(c)"
+      heading "Report Defined.—"
+      content "For purposes of this section, the term “report” includes any certification, notification, or other communication in writing."
+      hash "eceb2a535a262dac4151eb41a31f2bab49910239096c28714fa8d19b3f997974"
+    }
+    hash "ffd8d12a68e6346358ade3ba3a73a960bf4d3cf3288330d93870dc76665520f2"
+  }
+  credit "(Added " ["Pub. L. 111–163, title X, § 1003(a)" -> "/us/pl/111/163/tX/s1003/a"] ", May 5, 2010, " ["124 Stat. 1182" -> "/us/stat/124/1182"] ".)"
+  definition "/us/usc/t38/s118/c" {
+    term "report"
+    kind includes
+    words "For purposes of this section"
+    region "/us/usc/t38/s118"
+    basis enacted
+  }
+  layers {
+    operative "ffd8d12a68e6346358ade3ba3a73a960bf4d3cf3288330d93870dc76665520f2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ae921701a0247bb94550ba68c27e5c95268522ce9723eda1fb1187cb2683ed6e"
+  }
+}

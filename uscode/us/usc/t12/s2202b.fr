@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t12/s2202b" {
+  within "/us/usc/t12/ch23/schIV/ptC"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s2202b" section {
+    num "2202b" "§ 2202b."
+    heading "Effect of restructuring on borrower stock"
+    provision "/us/usc/t12/s2202b/a" subsection {
+      num "a" "(a)"
+      heading "Farm Credit Bank"
+      content "If a Farm Credit Bank forgives and writes off, under " ["section 2202a of this title" -> "/us/usc/t12/s2202a"] ", any of the principal outstanding on a loan made to any borrower, the Federal land bank association of which the borrower is a member and stockholder shall cancel the same dollar amount of borrower stock held by the borrower in respect of the loan, up to the total amount of such stock, and, to the extent provided for in the bylaws of the bank relating to its capitalization, the bank shall retire an equal amount of stock owned by the Federal land bank association."
+      hash "1d1b3e2e39ce7011e6a8200d2a1704102fb8f6bacdf51df20694f9a030e1d108"
+    }
+    provision "/us/usc/t12/s2202b/b" subsection {
+      num "b" "(b)"
+      heading "Production credit association"
+      content "If a production credit association forgives and writes off, under " ["section 2202a of this title" -> "/us/usc/t12/s2202a"] ", any of the principal outstanding on a loan made to any borrower, the association shall cancel the same dollar amount of borrower stock held by the borrower in respect of the loan, up to the total amount of such stock."
+      hash "c83a7546ef8a4b9da4be4327d44f5e44267fbf1bcbac14901322ebbc80b9bf1e"
+    }
+    provision "/us/usc/t12/s2202b/c" subsection {
+      num "c" "(c)"
+      heading "Retention of stock"
+      content "Notwithstanding subsections (a) and (b), the borrower shall be entitled to retain at least one share of stock to maintain the borrower’s membership and voting interest in the association."
+      hash "8b6cf2742f4b05ff90ace41fc06d11ad30d83b2957f0e3fa1d57f3351010f169"
+    }
+    hash "b41947940581f48660ac479927c8ae7d9816cd0d9f0d213a601105bcea442396"
+  }
+  credit "(" ["Pub. L. 92–181, title IV, § 4" -> "/us/pl/92/181/tIV/s4"] ".14B, as added " ["Pub. L. 100–233, title I, § 102(a)" -> "/us/pl/100/233/tI/s102/a"] ", Jan. 6, 1988, " ["101 Stat. 1577" -> "/us/stat/101/1577"] "; amended " ["Pub. L. 100–399, title I, § 102(g)" -> "/us/pl/100/399/tI/s102/g"] ", Aug. 17, 1988, " ["102 Stat. 990" -> "/us/stat/102/990"] ".)"
+  note "/us/usc/t12/s2202b/note/editorialNotes/pl.100.399/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—Subsec. (a). " ["Pub. L. 100–399" -> "/us/pl/100/399"] " substituted in subsec. heading “Farm Credit Bank” for “Federal land bank” and in text “a Farm Credit Bank” for “a Federal land bank” and “, to the extent provided for in the bylaws of the bank relating to capitalization, the bank shall” for “the Federal land bank shall”."
+    hash "c6ddec02ad6fe2238834de40922792b9074d0c2bc833dff3935a93ee116287b3"
+  }
+  note "/us/usc/t12/s2202b/note/statutoryNotes/pl.100.399/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p "Amendment by " ["Pub. L. 100–399" -> "/us/pl/100/399"] " effective immediately after amendment made by " ["section 401 of Pub. L. 100–233" -> "/us/pl/100/233/s401"] ", which was effective 6 months after Jan. 6, 1988, see " ["section 1001(b) of Pub. L. 100–399" -> "/us/pl/100/399/s1001/b"] ", set out as a note under " ["section 2002 of this title" -> "/us/usc/t12/s2002"] "."
+    hash "1e179d926a5143d761ecf813726d6a828c990ef042d8ebf34f6cb33ac63d9184"
+  }
+  layers {
+    operative "b41947940581f48660ac479927c8ae7d9816cd0d9f0d213a601105bcea442396"
+    enacted "8f6d091ed354d6351972d6278df01096a2588eb4dbc67771fc1c13d4eb131f1a"
+    editorial "884c4fc9312c6d9be783363593c57630a9f4de026d3f3ea24194046d4048cafc"
+  }
+}

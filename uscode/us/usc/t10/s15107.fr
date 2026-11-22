@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t10/s15107" {
+  within "/us/usc/t10/stE/ptIII/ch1413"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s15107" section {
+    num "15107" "§ 15107."
+    heading "Retirement: retirement for years of service; selective early retirement"
+    provision "/us/usc/t10/s15107/a" subsection {
+      num "a" "(a)"
+      heading "Retirement for Years of Service.—"
+      content "Sections 14507 through 14515 of this title shall apply to the retirement of officers in competitive categories of officers designated for purposes of this chapter."
+      hash "41cc608f15fcb5dd5bbc64a307848d5f165de567585c5bb14fa44dffffa09c67"
+    }
+    provision "/us/usc/t10/s15107/b" subsection {
+      num "b" "(b)"
+      heading "Selective Early Retirement.—"
+      content ["Section 14101(b) of this title" -> "/us/usc/t10/s14101/b"] " shall apply to the retirement of officers described in subsection (a)."
+      hash "8475bccbb51e280aee4e03af0934d41cd2e5919466a7602c795358be1f43c827"
+    }
+    hash "26f85ae64ce42046c49fa66818d9a5327df040235330ceae49d5ed7695696e4e"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title V, § 514(a)" -> "/us/pl/118/31/dA/tV/s514/a"] ", Dec. 22, 2023, " ["137 Stat. 248" -> "/us/stat/137/248"] ".)"
+  layers {
+    operative "26f85ae64ce42046c49fa66818d9a5327df040235330ceae49d5ed7695696e4e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fc38742bfe7368e6c1174a19ca5f8e8ec02574d0d1bef1e2e8e8316296899800"
+  }
+}

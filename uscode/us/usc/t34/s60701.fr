@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t34/s60701" {
+  within "/us/usc/t34/stVI/ch607"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s60701" section {
+    num "60701" "§ 60701."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter—"
+    provision "/us/usc/t34/s60701/1" paragraph {
+      num "1" "(1)"
+      content "the term “firearms offenses” means an offense under section 922 or 924 of title 18;"
+      hash "06b4d525947d2c267c8c035faebc919cdf47e2383bae9d206e76f060a8ca2065"
+    }
+    provision "/us/usc/t34/s60701/2" paragraph {
+      num "2" "(2)"
+      content "the term “Program” means the Project Safe Neighborhoods Block Grant Program established under " ["section 60702 of this title" -> "/us/usc/t34/s60702"] "; and"
+      hash "881c0f1b44ecf81275c0cf86abcfea13f9df87e393d297b488e3528810c167d7"
+    }
+    provision "/us/usc/t34/s60701/3" paragraph {
+      num "3" "(3)"
+      content "the term “transnational organized crime group” has the meaning given such term in " ["section 2708(k)(6) of title 22" -> "/us/usc/t22/s2708/k/6"] "."
+      hash "52a2c8ae86712dd38ebef3fd8821321fde7701a5ab93214c7a24f5a93f045388"
+    }
+    hash "a98e3491dcd06165f2f15e1721ef822beeeb139a5b20f84caf4c0a5e7e9cc816"
+  }
+  credit "(" ["Pub. L. 115–185, § 2" -> "/us/pl/115/185/s2"] ", June 18, 2018, " ["132 Stat. 1485" -> "/us/stat/132/1485"] ".)"
+  note "/us/usc/t34/s60701/note/statutoryNotes/pl.115.185/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p "For short title of " ["Pub. L. 115–185" -> "/us/pl/115/185"] ", which is classified to this chapter, as the “Project Safe Neighborhoods Grant Program Authorization Act of 2018”, see " ["section 1 of Pub. L. 115–185" -> "/us/pl/115/185/s1"] ", set out as a Short Title of 2018 Amendment note under " ["section 10101 of this title" -> "/us/usc/t34/s10101"] "."
+    hash "0e277074909ee43aa0801af988faf008365cc65d560bf358e6fa57c8b91f5d3c"
+  }
+  definition "/us/usc/t34/s60701/1" {
+    term "firearms offenses"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t34/stVI/ch607"
+    basis restated
+  }
+  definition "/us/usc/t34/s60701/2" {
+    term "Program"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t34/stVI/ch607"
+    basis restated
+  }
+  definition "/us/usc/t34/s60701/3" {
+    term "transnational organized crime group"
+    kind borrowed
+    words "For the purposes of this chapter"
+    region "/us/usc/t34/stVI/ch607"
+    basis restated
+    borrowed_from "/us/usc/t22/s2708/k/6"
+  }
+  layers {
+    operative "a98e3491dcd06165f2f15e1721ef822beeeb139a5b20f84caf4c0a5e7e9cc816"
+    enacted "8e8ba3ff483eb95c9d8cc2fdfd401c78bc04c56fe34b737096538f62d1e605c3"
+    editorial "87a06ad0f59f2187a64f525cb400a6e5c6fef0092759260d31ea88dd411e7cd0"
+  }
+}

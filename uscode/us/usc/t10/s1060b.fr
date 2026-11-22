@@ -1,0 +1,90 @@
+edition 2
+module "/us/usc/t10/s1060b" {
+  within "/us/usc/t10/stA/ptII/ch53"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1060b" section {
+    num "1060b" "§ 1060b."
+    heading "Military ID cards: dependents and survivors of retirees"
+    provision "/us/usc/t10/s1060b/a" subsection {
+      num "a" "(a)"
+      heading "Issuance of Permanent ID Card.—"
+      provision "/us/usc/t10/s1060b/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "In issuing military ID cards to retiree dependents, the Secretary concerned shall issue a permanent ID card (not subject to renewal) to any such retiree dependent as follows:"
+        provision "/us/usc/t10/s1060b/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "A retiree dependent who has attained 75 years of age."
+          hash "18d78ee902f7c2034e0a00a6cace2787e83b19c9c5b795b41d976ae6623ae4cd"
+        }
+        provision "/us/usc/t10/s1060b/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "A retiree dependent who is permanently disabled."
+          hash "5605919d50702bd3ba6f700646a38711b21c9e1ab338e66ba7bc13165d90fdd0"
+        }
+        hash "1c06de372e2c0f93a21e40219ecf6e2790a37c657e94fb3fe4f03719a89c2c37"
+      }
+      provision "/us/usc/t10/s1060b/a/2" paragraph {
+        num "2" "(2)"
+        content "A permanent ID card shall be issued to a retiree dependent under paragraph (1)(A) upon the expiration, after the retiree dependent attains 75 years of age, of any earlier, renewable military card or, if earlier, upon the request of the retiree dependent after attaining age 75."
+        hash "8bab920cf931d8f62e201b48d4c545eca2a24a66f50342d10b4be7b4ac2d8356"
+      }
+      hash "65bbfe7b349568e702111c06b4ea423eea1ddae5356f5c7f9ec5c009ad056490"
+    }
+    provision "/us/usc/t10/s1060b/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1060b/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “military ID card” means a card or other form of identification used for purposes of demonstrating eligibility for any benefit from the Department of Defense."
+        hash "9583812e39800de4e799a74aafbb6a8f02aa9d282637d8d4bf3d1904339672bc"
+      }
+      provision "/us/usc/t10/s1060b/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “retiree dependent” means a person who is a dependent of a retired member of the uniformed services, or a survivor of a deceased retired member of the uniformed services, who is eligible for any benefit from the Department of Defense."
+        hash "93c6225fb9efb23bb9bc52c736abe079320f456782ae7c0654d6ca76a810e02c"
+      }
+      hash "366a9da093c136393c1edd50b3831a6a46fc34f746cc89ff6d0c76f2c64b2015"
+    }
+    hash "ae1dd80fdee1ac7eedc4fc87267d2c64dbf6d14dd27b04740eb24111210eacd7"
+  }
+  credit "(Added " ["Pub. L. 108–375, div. A, title V, § 583(a)(1)" -> "/us/pl/108/375/dA/tV/s583/a/1"] ", Oct. 28, 2004, " ["118 Stat. 1929" -> "/us/stat/118/1929"] "; amended " ["Pub. L. 109–364, div. A, title V, § 598(a)" -> "/us/pl/109/364/dA/tV/s598/a"] ", (b)(1), Oct. 17, 2006, " ["120 Stat. 2237" -> "/us/stat/120/2237"] ".)"
+  note "/us/usc/t10/s1060b/note/editorialNotes/pl.109.364/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—" ["Pub. L. 109–364, § 598(b)(1)" -> "/us/pl/109/364/s598/b/1"] ", struck out “; issuance of permanent ID card after attaining 75 years of age” after “retirees” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 109–364, § 598(a)" -> "/us/pl/109/364/s598/a"] ", amended heading and text of subsec. (a) generally. Prior to amendment, text read as follows: “In issuing military ID cards to retiree dependents, the Secretary concerned shall issue a permanent ID card (not subject to renewal) to any such retiree dependent who has attained 75 years of age. Such a permanent ID card shall be issued upon the expiration, after the retiree dependent attains 75 years of age, of any earlier, renewable military ID card or, if earlier, upon the request of such a retiree dependent after attaining age 75.”"
+    hash "f3f10b7f2a4262acf6616c722c67f028387ab5cd5590175c89aa6623986e04c5"
+  }
+  note "/us/usc/t10/s1060b/note/statutoryNotes/pl.108.375/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 108–375, div. A, title V, § 583(b)" -> "/us/pl/108/375/dA/tV/s583/b"] ", Oct. 28, 2004, " ["118 Stat. 1929" -> "/us/stat/118/1929"] ", provided that:"
+    quoted "/us/pl/108/375/dA/tV/s583/b" {
+      p "“" ["Section 1060b of title 10" -> "/us/usc/t10/s1060b"] ", United States Code, as added by subsection (a), shall take effect on October 1, 2004.”"
+    }
+    hash "4b3ceab77e85bf771f6f5fc850fdd102a2ac26276a5933878a4d4c8ae27ea2f7"
+  }
+  definition "/us/usc/t10/s1060b/b/1" {
+    term "military ID card"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1060b"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1060b/b/2" {
+    term "retiree dependent"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1060b"
+    basis enacted
+  }
+  layers {
+    operative "ae1dd80fdee1ac7eedc4fc87267d2c64dbf6d14dd27b04740eb24111210eacd7"
+    enacted "6d1f0bee82937da30d12f4b30b8b02b56b8a88de6bb9b5314309b8281fa70267"
+    editorial "cbee065b7b0994365998d22b19bd532f073adb913ee7faca69eb8e59a1f0f488"
+  }
+}

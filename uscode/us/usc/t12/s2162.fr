@@ -1,0 +1,190 @@
+edition 2
+module "/us/usc/t12/s2162" {
+  within "/us/usc/t12/ch23/schIV/ptA"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s2162" section {
+    num "2162" "§ 2162."
+    heading "Protection of borrower stock"
+    provision "/us/usc/t12/s2162/a" subsection {
+      num "a" "(a)"
+      heading "Retirement of stock"
+      content "Notwithstanding any other section of this chapter, each institution of the Farm Credit System, when retiring eligible borrower stock in accordance with this chapter, shall retire such stock at par value."
+      hash "d84fa3f87c8d5bd6a3d630b9719455b192587b9ae65568a227054057b9eee9ee"
+    }
+    provision "/us/usc/t12/s2162/b" subsection {
+      num "b" "(b)"
+      heading "Certain powers not affected"
+      chapeau "This section does not affect the authority of any institution of the Farm Credit System—"
+      provision "/us/usc/t12/s2162/b/1" paragraph {
+        num "1" "(1)"
+        content "to retire or cancel borrower stock at par value for application against a loan in default;"
+        hash "d07fe873204102fb1ee79af8c3cf7bed5c2afa5253b4811361b66bb72a82ba48"
+      }
+      provision "/us/usc/t12/s2162/b/2" paragraph {
+        num "2" "(2)"
+        content "to cancel borrower stock at par value under " ["section 2202b of this title" -> "/us/usc/t12/s2202b"] "; or"
+        hash "24c03602c5128916b48348e27c20d6d4989df92f749f74a2342a7b0670efe3d8"
+      }
+      provision "/us/usc/t12/s2162/b/3" paragraph {
+        num "3" "(3)"
+        content "to apply, against any outstanding indebtedness to a System association arising out of or in connection with a liquidation referred to in subsection (d)(2), the par value of borrower stock frozen in such liquidation."
+        hash "1654197d2b6ce82202a03a046f068dfc139d5947342fbf71ea210a8f5d364a6b"
+      }
+      hash "9a1f92cbf46e4f54f3b45b69e7b4d5092aa1e6d4dfd635226cdd17950b4f1e62"
+    }
+    provision "/us/usc/t12/s2162/c" subsection {
+      num "c" "(c)"
+      heading "Inability to retire stock at par value"
+      provision "/us/usc/t12/s2162/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "If an institution is unable to retire eligible borrower stock at par value due to the liquidation of the institution, the Farm Credit System Insurance Corporation, acting as receiver, shall retire such stock at par value as would have been retired in the ordinary course of business of the institution."
+        hash "67ef8d9654a237cf5176c0c4cf21f2bc480f9ed5c7b16df4cf0931bb7ad6faf5"
+      }
+      provision "/us/usc/t12/s2162/c/2" paragraph {
+        num "2" "(2)"
+        heading "Funding"
+        content "The Farm Credit System Insurance Corporation shall use such funds from the Farm Credit Insurance Fund as are sufficient to carry out this section."
+        hash "a4d516d99a25f1ef48cddbcc90140f2aa16437fb2d03d143d3ddce53356a779a"
+      }
+      hash "3e579964c9f0e6f4d7ddb5ea90f63f878dbfea256e79c358df6ecb9c22e6fcbd"
+    }
+    provision "/us/usc/t12/s2162/d" subsection {
+      num "d" "(d)"
+      heading "Definitions"
+      chapeau "For purposes of this section:"
+      provision "/us/usc/t12/s2162/d/1" paragraph {
+        num "1" "(1)"
+        heading "Borrower stock"
+        content "The term “borrower stock” means voting and nonvoting stock, equivalent contributions to a guaranty fund, participation certificates, allocated equities, and other similar equities that are subject to retirement under a revolving cycle issued by any System institution and held by any person other than any System institution."
+        hash "6e5ad91f18ac8ce1846bfa6161d2602081bf0711b04e6135b94574213e3ee5bd"
+      }
+      provision "/us/usc/t12/s2162/d/2" paragraph {
+        num "2" "(2)"
+        heading "Eligible borrower stock"
+        chapeau "The term “eligible borrower stock” means borrower stock that—"
+        provision "/us/usc/t12/s2162/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "is outstanding on January 6, 1988;"
+          hash "9e9928b0bfa5850250832de91366b7e145e53f5ed263c6040a9ada232b77bc73"
+        }
+        provision "/us/usc/t12/s2162/d/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "is issued or allocated after January 6, 1988, but prior to the earlier of—"
+          provision "/us/usc/t12/s2162/d/2/B/i" clause {
+            num "i" "(i)"
+            content "in the case of each bank and association, the date of approval, by the stockholders of such bank or association, of the capitalization requirements of the institution in accordance with " ["section 2154a of this title" -> "/us/usc/t12/s2154a"] "; or"
+            hash "8ae86e395b0538787c00b4e69cf462d4259caee72d34fc14fa35fd04320546b9"
+          }
+          provision "/us/usc/t12/s2162/d/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "the date that is 9 months after January 6, 1988;"
+            hash "ee1513b4c8645b7f9eba9daa631c14f0b70c70f94cb80f01fcb1c7350880b759"
+          }
+          hash "b3f43018e365a97f35a42c6e08bca85456d73adcf409f015b2139478ca562dbb"
+        }
+        provision "/us/usc/t12/s2162/d/2/C" subparagraph {
+          num "C" "(C)"
+          content "was, after January 1, 1983, but before January 6, 1988, frozen by an institution that was placed in liquidation; or"
+          hash "d4e2df2a098da3080d183e39770367365a65026e7a6af442196b0542a9dc3ea6"
+        }
+        provision "/us/usc/t12/s2162/d/2/D" subparagraph {
+          num "D" "(D)"
+          content "was retired at less than par value by an institution that was placed in liquidation after January 1, 1983, but before January 6, 1988."
+          hash "08339c8ffd632276a88c6794ba5fa885cf82d533fd32ec5046bd1346fe54ece5"
+        }
+        hash "c934e8fc7ca95db34cca1fbcbf3151efdb7a2add959b9f1e3037b812bbcfd0d2"
+      }
+      provision "/us/usc/t12/s2162/d/3" paragraph {
+        num "3" "(3)"
+        heading "Institution"
+        content "The term “institution” means a bank or association chartered under this chapter."
+        hash "689b0533c5a08b63054ab2869c509f89827ca07e7cdfcbdfd640dd9c6de0e0f9"
+      }
+      provision "/us/usc/t12/s2162/d/4" paragraph {
+        num "4" "(4)"
+        heading "Par value"
+        chapeau "The term “par value” means—"
+        provision "/us/usc/t12/s2162/d/4/A" subparagraph {
+          num "A" "(A)"
+          content "in the case of stock, par value;"
+          hash "253b3b4aab849b7c7bf41dbe576b00e4354ae1182367c5169dcbbd636ab54e36"
+        }
+        provision "/us/usc/t12/s2162/d/4/B" subparagraph {
+          num "B" "(B)"
+          content "in the case of participation certificates and other equities and interests not described in subparagraph (C), face or equivalent value; or"
+          hash "789af34d2ed954e7e6ce6a61d62e8f513871b5d56edcf0bf756db8c475f33d2f"
+        }
+        provision "/us/usc/t12/s2162/d/4/C" subparagraph {
+          num "C" "(C)"
+          content "in the case of participation certificates and allocated equities subject to retirement under a revolving cycle but that a System institution elects to retire out of order for application against a loan in default or otherwise as provided in this chapter, par or face value discounted, at a rate determined by the institution, to reflect the present value of the equity or interest as of the date of such retirement."
+          hash "d1117dfe8775722c341fd61149e307e864ead18c24f152c4dc6decd4a9469b4a"
+        }
+        hash "db01316a47abc14e57f8f69cb386517c5aa8988e735a4bf49eb4049396334808"
+      }
+      hash "73d4a3d932d48a8ae48c161b793f5b948c77143b3ce5184de510abaccd8865fe"
+    }
+    hash "21d2da5373a2fb7968473226a857973ff0729034cd162bb7cbfe26dabef8f970"
+  }
+  credit "(" ["Pub. L. 92–181, title IV, § 4" -> "/us/pl/92/181/tIV/s4"] ".9A, as added " ["Pub. L. 100–233, title I, § 101" -> "/us/pl/100/233/tI/s101"] ", Jan. 6, 1988, " ["101 Stat. 1572" -> "/us/stat/101/1572"] "; amended " ["Pub. L. 100–399, title I, § 101(b)" -> "/us/pl/100/399/tI/s101/b"] "–(d), Aug. 17, 1988, " ["102 Stat. 989" -> "/us/stat/102/989"] "; " ["Pub. L. 115–334, title V, § 5411(20)" -> "/us/pl/115/334/tV/s5411/20"] ", Dec. 20, 2018, " ["132 Stat. 4681" -> "/us/stat/132/4681"] ".)"
+  note "/us/usc/t12/s2162/note/editorialNotes/pl.92.181/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 4.9A of " ["Pub. L. 92–181" -> "/us/pl/92/181"] ", which authorized a central reserve for Farm Credit System, was classified to " ["section 2161 of this title" -> "/us/usc/t12/s2161"] " and was repealed by " ["Pub. L. 100–399, § 101(a)" -> "/us/pl/100/399/s101/a"] "."
+    hash "93751ff758eecd576c2b22a87d907d18fb01a5ee26d26f2753b9d52ccbc45e30"
+  }
+  note "/us/usc/t12/s2162/note/editorialNotes/pl.115.334/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (c). " ["Pub. L. 115–334" -> "/us/pl/115/334"] " inserted par. (1) designation and heading before “If an institution”, substituted “the Farm Credit System Insurance Corporation, acting as receiver,” for “the receiver of the institution” and “business of the institution.” for “business of the institution, and—”, added par. (2), and struck out former pars. (1) and (2) which read as follows:"
+    p "“(1) during the 5-year period beginning on January 6, 1988, the Assistance Board shall direct the Financial Assistance Corporation to provide the receiver with sufficient funds to enable the receiver to carry out this subsection; and"
+    p "“(2) after such 5-year period, the Farm Credit System Insurance Corporation shall provide the receiver with sufficient funds from the Farm Credit Insurance Fund to enable the receiver to carry out this subsection.”"
+    p "1988—Subsec. (a). " ["Pub. L. 100–399, § 101(b)" -> "/us/pl/100/399/s101/b"] ", struck out provision that an institution whose capital stock is impaired coordinate retirement of stock under this section with the activities of the Assistance Board and the Financial Assistance Corporation."
+    p "Subsec. (c). " ["Pub. L. 100–399, § 101(c)" -> "/us/pl/100/399/s101/c"] ", inserted “stock” in subsec. heading and amended text generally. Prior to amendment, text read as follows: “If an institution is unable to retire eligible borrower stock at par value due to the freezing of such stock during a liquidation of the institution, the receiver of the institution shall retire such stock at par value as would have been retired in the ordinary course of business of the institution and the Financial Assistance Corporation, on request of the Assistance Board, shall provide the receiver with sufficient funds to enable the receiver to carry out this subsection.”"
+    p "Subsec. (d)(2)(B). " ["Pub. L. 100–399, § 101(d)" -> "/us/pl/100/399/s101/d"] ", in introductory provision substituted “issued or allocated” for “required to be purchased, and is purchased, as a condition of obtaining a loan made” and in cl. (i) substituted “" ["section 2154a of this title" -> "/us/usc/t12/s2154a"] "” for “section 4.9B”."
+    hash "5578637386b1afe317576ee836ec05a14df51dac2e805790326cc4656dc8d623"
+  }
+  note "/us/usc/t12/s2162/note/statutoryNotes/pl.100.399/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p "Amendment by " ["Pub. L. 100–399" -> "/us/pl/100/399"] " effective as if enacted immediately after enactment of " ["Pub. L. 100–233" -> "/us/pl/100/233"] ", which was approved Jan. 6, 1988, see " ["section 1001(a) of Pub. L. 100–399" -> "/us/pl/100/399/s1001/a"] ", set out as a note under " ["section 2002 of this title" -> "/us/usc/t12/s2002"] "."
+    hash "7153988bbeaf9f1b34d00244a6d540bd5eb42936f825f846917a4d0717750b60"
+  }
+  definition "/us/usc/t12/s2162/d/1" {
+    term "borrower stock"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t12/s2162"
+    basis restated
+  }
+  definition "/us/usc/t12/s2162/d/2" {
+    term "eligible borrower stock"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t12/s2162"
+    basis restated
+  }
+  definition "/us/usc/t12/s2162/d/3" {
+    term "institution"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t12/s2162"
+    basis restated
+  }
+  definition "/us/usc/t12/s2162/d/4" {
+    term "par value"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t12/s2162"
+    basis restated
+  }
+  layers {
+    operative "21d2da5373a2fb7968473226a857973ff0729034cd162bb7cbfe26dabef8f970"
+    enacted "77186aefc85dd9348279e37cc9dc8a1d4db44aa89d28932d849574bf36659a2f"
+    editorial "ec484a672f199dfe50a7cf6e0c5fe7cd181cd2f25bc37b366c29c8c31f40b7af"
+  }
+}

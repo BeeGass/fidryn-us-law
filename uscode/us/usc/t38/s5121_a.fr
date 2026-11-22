@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t38/s5121A" {
+  within "/us/usc/t38/ptIV/ch51/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s5121A" section {
+    num "5121A" "§ 5121A."
+    heading "Substitution in case of death of claimant"
+    provision "/us/usc/t38/s5121A/a" subsection {
+      num "a" "(a)"
+      heading "Substitution.—"
+      provision "/us/usc/t38/s5121A/a/1" paragraph {
+        num "1" "(1)"
+        content "If a claimant dies while a claim for any benefit under a law administered by the Secretary, or an appeal of a decision with respect to such a claim, is pending, a living person who would be eligible to receive accrued benefits due to the claimant under " ["section 5121(a) of this title" -> "/us/usc/t38/s5121/a"] " may, not later than one year after the date of the death of such claimant, file a request to be substituted as the claimant for the purposes of processing the claim to completion."
+        hash "3f02e775a84b5cb80d0898b4075ff5d0f14a1986cafd2c8be08dc65aa4f9a789"
+      }
+      provision "/us/usc/t38/s5121A/a/2" paragraph {
+        num "2" "(2)"
+        content "Any person seeking to be substituted for the claimant shall present evidence of the right to claim such status within such time as prescribed by the Secretary in regulations."
+        hash "2963db5ea2ce0cb24641601fa37f39a71b5bf1b53810d7f75805077bda2d9f27"
+      }
+      provision "/us/usc/t38/s5121A/a/3" paragraph {
+        num "3" "(3)"
+        content "Substitution under this subsection shall be in accordance with such regulations as the Secretary may prescribe."
+        hash "1aa32cd687dfed89bba68f07571f9edd208b68475061be12d25214f7e39b4fc0"
+      }
+      hash "58b365082ae7aaa208a428713ca4a1b16f21c4f26763ebf5b6c27ee885503fc5"
+    }
+    provision "/us/usc/t38/s5121A/b" subsection {
+      num "b" "(b)"
+      heading "Limitation.—"
+      content "Those who are eligible to make a claim under this section shall be determined in accordance with " ["section 5121 of this title" -> "/us/usc/t38/s5121"] "."
+      hash "920b0e1bb0f7e3990ba9259bbbc13880a75fc4df8484ff6fb6cd9dd06166c07d"
+    }
+    hash "5afabfa0b05c8319adc1b2e141dedd1dc0a1c9c8a30682d6daa8bc8bb38fbe54"
+  }
+  credit "(Added " ["Pub. L. 110–389, title II, § 212(a)" -> "/us/pl/110/389/tII/s212/a"] ", Oct. 10, 2008, " ["122 Stat. 4151" -> "/us/stat/122/4151"] ".)"
+  note "/us/usc/t38/s5121A/note/statutoryNotes/pl.110.389/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 110–389, title II, § 212(c)" -> "/us/pl/110/389/tII/s212/c"] ", Oct. 10, 2008, " ["122 Stat. 4151" -> "/us/stat/122/4151"] ", provided that:"
+    quoted "/us/pl/110/389/tII/s212/c" {
+      p "“" ["Section 5121A of title 38" -> "/us/usc/t38/s5121A"] ", United States Code, as added by subsection (a), shall apply with respect to the claim of any claimant who dies on or after the date of the enactment of this Act [Oct. 10, 2008].”"
+    }
+    hash "3147d9b594c772e847c13c031c28724d9dab2cc3a583b7c856f097abcebc9e9a"
+  }
+  layers {
+    operative "5afabfa0b05c8319adc1b2e141dedd1dc0a1c9c8a30682d6daa8bc8bb38fbe54"
+    enacted "50c84e41638e9255729726d14c20bdc0c576fb20adb3c97f8680a4a793e05954"
+    editorial "152e53326ca8663b1a0aec793a654db53cb6aacc8dccfc9057452d134bac63f3"
+  }
+}

@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t38/s7505" {
+  within "/us/usc/t38/ptV/ch75"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7505" section {
+    num "7505" "§ 7505."
+    heading "Repayment for failure to satisfy requirements of agreement"
+    provision "/us/usc/t38/s7505/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "An individual who receives educational assistance under the scholarship program under this chapter shall repay to the Secretary an amount equal to the unearned portion of such assistance if the individual fails to satisfy the requirements of the agreement entered into under " ["section 7504 of this title" -> "/us/usc/t38/s7504"] ", except in circumstances authorized by the Secretary."
+      hash "64b707da07dbf8b89bf406ca1e65fe2c0fcc635f95ff7bb1e74df4817f443fe6"
+    }
+    provision "/us/usc/t38/s7505/b" subsection {
+      num "b" "(b)"
+      heading "Amount of Repayment.—"
+      content "The Secretary shall establish, by regulations, procedures for determining the amount of the repayment required under this section and the circumstances under which an exception to the required repayment may be granted."
+      hash "73c7f549c4bd152d28099bdf12c6dd1370afbc419ca386ea0b05d964fb81dafb"
+    }
+    provision "/us/usc/t38/s7505/c" subsection {
+      num "c" "(c)"
+      heading "Waiver or Suspension of Compliance.—"
+      chapeau "The Secretary shall prescribe regulations providing for the waiver or suspension of any obligation of an individual for service or payment under this chapter (or an agreement under this chapter) whenever—"
+      provision "/us/usc/t38/s7505/c/1" paragraph {
+        num "1" "(1)"
+        content "noncompliance by the individual is due to circumstances beyond the control of the individual; or"
+        hash "bed4a240db71f25f6d81e6285263cbc307055ee8be485773308259d0027128a8"
+      }
+      provision "/us/usc/t38/s7505/c/2" paragraph {
+        num "2" "(2)"
+        content "the Secretary determines that the waiver or suspension of compliance is in the best interest of the United States."
+        hash "0d7b08b943dd36028a05c85326b95a1fed1dd891205e6d3362f6cf6582cdd5fd"
+      }
+      hash "5584e7dfae206c63436ec26588c4e91a925b4a07f23c17df9a7c79619e38cc10"
+    }
+    provision "/us/usc/t38/s7505/d" subsection {
+      num "d" "(d)"
+      heading "Obligation as Debt to United States.—"
+      content "An obligation to repay the Secretary under this section is, for all purposes, a debt owed the United States. A discharge in bankruptcy under title 11 does not discharge a person from such debt if the discharge order is entered less than five years after the date of the termination of the agreement or contract on which the debt is based."
+      hash "278f1c2bc9de929143ba46c88d09770efe1611fec93b9a69d6be4fdaf83e10b7"
+    }
+    hash "9de89bbc3346efe6ce83f4d0e8b489988b64e257660558000c89e25c891d205a"
+  }
+  credit "(Added " ["Pub. L. 111–163, title III, § 302(a)" -> "/us/pl/111/163/tIII/s302/a"] ", May 5, 2010, " ["124 Stat. 1148" -> "/us/stat/124/1148"] ".)"
+  layers {
+    operative "9de89bbc3346efe6ce83f4d0e8b489988b64e257660558000c89e25c891d205a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c0aae719cca280c0b586c3f79f8f4728760113e9a31c52b2904f2bd91df457b7"
+  }
+}

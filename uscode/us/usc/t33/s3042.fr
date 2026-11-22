@@ -1,0 +1,86 @@
+edition 2
+module "/us/usc/t33/s3042" {
+  within "/us/usc/t33/ch43/schIII"
+  source "usc33.xml"
+  positive_law false
+  provision "/us/usc/t33/s3042" section {
+    num "3042" "§ 3042."
+    heading "Separation pay"
+    provision "/us/usc/t33/s3042/a" subsection {
+      num "a" "(a)"
+      heading "Authorization of payment"
+      content "An officer who is separated under " ["section 3041(a)(2) of this title" -> "/us/usc/t33/s3041/a/2"] " and who has completed more than three years of continuous active service immediately before that separation is entitled to separation pay computed under subsection (b) unless the Secretary determines that the conditions under which the officer is separated do not warrant payment of that pay."
+      hash "eeb79061b3033bfc3d1649e708490511b2c11ad005654762488717c18de3dd74"
+    }
+    provision "/us/usc/t33/s3042/b" subsection {
+      num "b" "(b)"
+      heading "Amount of separation pay"
+      provision "/us/usc/t33/s3042/b/1" paragraph {
+        num "1" "(1)"
+        heading "Six or more years"
+        chapeau "In the case of an officer who has completed six or more years of continuous active service immediately before that separation, the amount of separation pay to be paid to the officer under this section is 10 percent of the product of—"
+        provision "/us/usc/t33/s3042/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "the years of active service creditable to the officer; and"
+          hash "32d8cc467623c99ca29377ccf90d04f45bb0f415780f43e54fae74e39cb084d3"
+        }
+        provision "/us/usc/t33/s3042/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "12 times the monthly basic pay to which the officer was entitled at the time of separation."
+          hash "07f8ce9707d74a3900957a4bf3c6061b02af3a325f6f46c0d55c9947e7703fb9"
+        }
+        hash "e490dff91644b0eb423ff5b28efeb7f858abf089b8f4ec5f16f7acd555627a99"
+      }
+      provision "/us/usc/t33/s3042/b/2" paragraph {
+        num "2" "(2)"
+        heading "Three to six years"
+        content "In the case of an officer who has completed three or more but fewer than six years of continuous active service immediately before that separation, the amount of separation pay to be paid to the officer under this section is one-half of the amount computed under paragraph (1)."
+        hash "6e2e7e1a1a12ffdd21a22bf8538d72e5bde88cf4b1ed75b04ecd178c8aab0ab7"
+      }
+      hash "ef1c2cdac001b5d6664cee934299e622fbc227706a06e2791d8c27325cd5cd1f"
+    }
+    provision "/us/usc/t33/s3042/c" subsection {
+      num "c" "(c)"
+      heading "Other conditions, requirements, and administrative provisions"
+      content "The provisions of subsections (f), (g), and (h) of " ["section 1174 of title 10" -> "/us/usc/t10/s1174"] " shall apply to separation pay under this section in the same manner as such provisions apply to separation pay under that section."
+      hash "8229b034ab191ba4e556186d8b71f046c890d48041cdd67600fc73ceb74fb212"
+    }
+    provision "/us/usc/t33/s3042/d" subsection {
+      num "d" "(d)"
+      heading "Exception"
+      chapeau "An officer discharged for twice failing selection for promotion to the next higher grade is not entitled to separation pay under this section if the officer—"
+      provision "/us/usc/t33/s3042/d/1" paragraph {
+        num "1" "(1)"
+        content "expresses a desire not to be selected for promotion; or"
+        hash "8f98a2d82d88a96a91ca81066feea832f582c72c2a9b128db7cd364c27f3a303"
+      }
+      provision "/us/usc/t33/s3042/d/2" paragraph {
+        num "2" "(2)"
+        content "requests removal from the list of selectees."
+        hash "c266816b2d701e6c3edbf2a0ad309393040125412487247989b8c417c6e79619"
+      }
+      hash "d9edaf6be751d17bef7aa52c53eec09196b9418a4a71857739f8a2a8f8d9155e"
+    }
+    hash "e05bea474d78ed15a7dcd410e4d53e19af0874f572066fa123b0027f1f216246"
+  }
+  credit "(" ["Pub. L. 107–372, title II, § 242" -> "/us/pl/107/372/tII/s242"] ", Dec. 19, 2002, " ["116 Stat. 3088" -> "/us/stat/116/3088"] "; " ["Pub. L. 116–259, title IV, § 402" -> "/us/pl/116/259/tIV/s402"] ", Dec. 23, 2020, " ["134 Stat. 1178" -> "/us/stat/134/1178"] ".)"
+  note "/us/usc/t33/s3042/note/editorialNotes/pl.107.372/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 853h of this title" -> "/us/usc/t33/s853h"] " prior to repeal by " ["Pub. L. 107–372" -> "/us/pl/107/372"] "."
+    hash "00783b50632a672072906cb84cb3eaf246b6a426d5e9d0a5ce1031ca5aeb4bb1"
+  }
+  note "/us/usc/t33/s3042/note/editorialNotes/pl.116.259/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2020—Subsec. (d). " ["Pub. L. 116–259" -> "/us/pl/116/259"] " added subsec. (d)."
+    hash "d347843c59377f49d6a933ffe71f7f605ac2507883e71125a45003f6af7158d9"
+  }
+  layers {
+    operative "e05bea474d78ed15a7dcd410e4d53e19af0874f572066fa123b0027f1f216246"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e1fa8fd6b72e06f67b6f5cd921d8e49398c8ebe554325e25227cb9ff7a18f1ff"
+  }
+}

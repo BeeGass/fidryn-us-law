@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t15/s637c" {
+  within "/us/usc/t15/ch14A"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s637c" section {
+    num "637c" "§ 637c."
+    heading "Definitions"
+    chapeau "For purposes of this Act—"
+    provision "/us/usc/t15/s637c/1" paragraph {
+      num "1" "(1)"
+      content "the term “Administrator” means the Administrator of the Small Business Administration;"
+      hash "b274a92b3b7b0ba8628bd01788f2e35e1592ffc854b045e3d5db19d11427ff31"
+    }
+    provision "/us/usc/t15/s637c/2" paragraph {
+      num "2" "(2)"
+      content "the term “Federal agency” has the meaning given the term “agency” by " ["section 551(1) of title 5" -> "/us/usc/t5/s551/1"] ", but does not include the United States Postal Service or the Government Accountability Office; and"
+      hash "7bc696e7138821c6b19c463919733beb785bd31be7d9886098090dc62dd10b52"
+    }
+    provision "/us/usc/t15/s637c/3" paragraph {
+      num "3" "(3)"
+      content "the term “Government procurement contract” means any contract for the procurement of any goods or services by any Federal agency."
+      hash "e45a0dc05ee05d68898ef56ea228384da6a39a18c2401a7591b3d24213c97824"
+    }
+    hash "442ae628fb90b3eca10847f68664461df4ba9fd51106d6386ea14d04482e6bde"
+  }
+  credit "(" ["Pub. L. 95–507, title II, § 224(a)" -> "/us/pl/95/507/tII/s224/a"] ", Oct. 24, 1978, " ["92 Stat. 1772" -> "/us/stat/92/1772"] "; " ["Pub. L. 108–271, § 8(b)" -> "/us/pl/108/271/s8/b"] ", July 7, 2004, " ["118 Stat. 814" -> "/us/stat/118/814"] ".)"
+  note "/us/usc/t15/s637c/note/editorialNotes/pl.95.507/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This Act, referred to in text, means " ["Pub. L. 95–507" -> "/us/pl/95/507"] ", Oct. 24, 1978, " ["92 Stat. 1757" -> "/us/stat/92/1757"] ". For complete classification of this Act to the Code, see Tables."
+    hash "d80505e75a924b6360d5533cdfacd9e5fb3317051004465620b378e7889e90b4"
+  }
+  note "/us/usc/t15/s637c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was not enacted as part of the Small Business Act which comprises this chapter."
+    hash "e0121234a94ef58eb4d6a3347c3b22fce28a0cc67cd3031c7bbea81965b39e0b"
+  }
+  note "/us/usc/t15/s637c/note/editorialNotes/pl.108.271/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—Par. (2). " ["Pub. L. 108–271" -> "/us/pl/108/271"] " substituted “Government Accountability Office” for “General Accounting Office”."
+    hash "4a98a387aa5ea635d096eebbac95e33af3432b7b3e27363ea19900d4e2d5f9b7"
+  }
+  definition "/us/usc/t15/s637c/1" {
+    term "Administrator"
+    kind means
+    words "For purposes of this Act"
+    basis unresolved
+  }
+  definition "/us/usc/t15/s637c/2" {
+    term "Federal agency"
+    kind borrowed
+    words "For purposes of this Act"
+    basis unresolved
+    borrowed_from "/us/usc/t5/s551/1"
+  }
+  definition "/us/usc/t15/s637c/3" {
+    term "Government procurement contract"
+    kind means
+    words "For purposes of this Act"
+    basis unresolved
+  }
+  layers {
+    operative "442ae628fb90b3eca10847f68664461df4ba9fd51106d6386ea14d04482e6bde"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a835b88ee5a3e2f447e117d1b489abec1c0eab5d2f6226cc6e4d4190de6658b6"
+  }
+}

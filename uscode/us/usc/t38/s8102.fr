@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t38/s8102" {
+  within "/us/usc/t38/ptVI/ch81/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s8102" section {
+    num "8102" "§ 8102."
+    heading "Acquisition of medical facilities"
+    provision "/us/usc/t38/s8102/a" subsection {
+      num "a" "(a)"
+      content "The Secretary shall provide medical facilities for veterans entitled to hospital, nursing home, or domiciliary care or medical services under this title."
+      hash "1fd83525e92096db2c6caa6e9d4b6f5e80e5cf6ad8bc6dfbcfe58ddada4a6e86"
+    }
+    provision "/us/usc/t38/s8102/b" subsection {
+      num "b" "(b)"
+      content "No medical facility may be constructed or otherwise acquired or altered except in accordance with the provisions of this subchapter."
+      hash "c3451dedf7263935fa5fee6d4bbbc87947f84f545c3cb895ad9a8646c9cb2aea"
+    }
+    provision "/us/usc/t38/s8102/c" subsection {
+      num "c" "(c)"
+      chapeau "In carrying out this subchapter, the Secretary—"
+      provision "/us/usc/t38/s8102/c/1" paragraph {
+        num "1" "(1)"
+        content "shall provide for the construction and acquisition of medical facilities in a manner that results in the equitable distribution of such facilities throughout the United States, taking into consideration the comparative urgency of the need for the services to be provided in the case of each particular facility; and"
+        hash "d2bf3321e9686be31a866e0647f2b193fdf9bfe8f457f36a783ac7f32be8b5a2"
+      }
+      provision "/us/usc/t38/s8102/c/2" paragraph {
+        num "2" "(2)"
+        content "shall give due consideration to excellence of architecture and design."
+        hash "dedda6c847fec7f9ef06a81e33ba1c61bbaa7dc00e3c73450a3b3cfecb896207"
+      }
+      hash "9a7cd88f5103c463dc08cb456dde5e9ca5f36fc9829c279d915b5212b04d2947"
+    }
+    provision "/us/usc/t38/s8102/d" subsection {
+      num "d" "(d)"
+      content "In considering the need for any project for the construction, alteration, or acquisition (other than by exchange) of a medical facility which is expected to involve a total expenditure of more than $2,000,000, the Secretary shall give consideration to the sharing of health-care resources with the Department of Defense under " ["section 8111 of this title" -> "/us/usc/t38/s8111"] " as an alternative to all or part of such project."
+      hash "34fbfcba303852047345671fc61fab3e94a924830ff6218197315ee8f32446e1"
+    }
+    hash "1561f28de74a3a20ed535a014ed4925c43bda393461b21f13d3729b2414cdcfb"
+  }
+  credit "(Added " ["Pub. L. 96–22, title III, § 301(a)" -> "/us/pl/96/22/tIII/s301/a"] ", June 13, 1979, " ["93 Stat. 55" -> "/us/stat/93/55"] ", § 5002; amended " ["Pub. L. 99–576, title II, § 221(a)" -> "/us/pl/99/576/tII/s221/a"] ", Oct. 28, 1986, " ["100 Stat. 3259" -> "/us/stat/100/3259"] "; renumbered § 8102 and amended " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239; " ["Pub. L. 102–54, § 14(f)(2)" -> "/us/pl/102/54/s14/f/2"] ", June 13, 1991, " ["105 Stat. 287" -> "/us/stat/105/287"] "; " ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] ", 405.)"
+  note "/us/usc/t38/s8102/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40, § 402(b)(1)" -> "/us/pl/102/40/s402/b/1"] ", renumbered " ["section 5002 of this title" -> "/us/usc/t38/s5002"] " as this section."
+    p "Subsecs. (a), (c). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Secretary” for “Administrator”."
+    p "Subsec. (d). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Secretary” for “Administrator”."
+    p ["Pub. L. 102–54" -> "/us/pl/102/54"] " amended subsec. (d) as in effect immediately before the enactment of " ["Pub. L. 102–40" -> "/us/pl/102/40"] " by substituting “section 5011” for “section 5001”."
+    p ["Pub. L. 102–40, § 402(d)(1)" -> "/us/pl/102/40/s402/d/1"] ", amended subsec. (d), as amended by " ["Pub. L. 102–54" -> "/us/pl/102/54"] ", by substituting “8111” for “5011”. See above."
+    p "1986—Subsec. (d). " ["Pub. L. 99–576" -> "/us/pl/99/576"] " added subsec. (d)."
+    hash "d5e885407117dff39a97ad300a77c7cf9018e0a944a4240df7348cb98a8b0780"
+  }
+  note "/us/usc/t38/s8102/note/statutoryNotes/pl.96.22/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1979, but not applicable with respect to the acquisition, construction, or alteration of any medical facilities if the acquisition, construction, or alteration (not including exchange) was approved by the President before Oct. 1, 1979, see " ["section 302 of Pub. L. 96–22" -> "/us/pl/96/22/s302"] ", set out as a note under " ["section 8101 of this title" -> "/us/usc/t38/s8101"] "."
+    hash "19fa9162416857218bfa4b2b8740c7e7db641868cc260d4dd1b3e6a137056d5c"
+  }
+  layers {
+    operative "1561f28de74a3a20ed535a014ed4925c43bda393461b21f13d3729b2414cdcfb"
+    enacted "4006a51ecd3de040187b1efc9f5f2a88c8171176c61a0e4d950e49ff450e805f"
+    editorial "dc47dc8ea478709e948d05aeb346041ded727b61fe21cf030dc5783a0c965058"
+  }
+}

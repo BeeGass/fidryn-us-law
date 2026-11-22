@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/s132" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s132" section {
+    num "132" "§ 132."
+    heading "Departments of Library"
+    content "The Library of Congress shall be arranged in two departments, a general library and a law library."
+    hash "940c1eac214e906ce89e930292d54d783bac890678bbf20a870cc49f02d60663"
+  }
+  credit "(R.S. § 81.)"
+  note "/us/usc/t2/s132/note/editorialNotes/act.1832-07-14.ch221/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 81 derived from " ["act July 14, 1832, ch. 221, § 1" -> "/us/act/1832-07-14/ch221/s1"] ", " ["4 Stat. 579" -> "/us/stat/4/579"] "."
+    hash "b5e2d32bcc7e35f7af742a78dd8fd89de84ddc9b94cad72763f045caf63dd19a"
+  }
+  layers {
+    operative "940c1eac214e906ce89e930292d54d783bac890678bbf20a870cc49f02d60663"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "31896b51c63fef6ae36712e6f1b71836ede02945ad281eed716b7c292e08a83e"
+  }
+}

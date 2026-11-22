@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t25/s2101" {
+  within "/us/usc/t25/ch23"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s2101" section {
+    num "2101" "§ 2101."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter, the term—"
+    provision "/us/usc/t25/s2101/1" paragraph {
+      num "1" "(1)"
+      content "“Indian” means any individual Indian or Alaska Native who owns land or interests in land the title to which is held in trust by the United States or is subject to a restriction against alienation imposed by the United States;"
+      hash "698d61f6a123b433b7895d66d96dfc6b9413460610ebcd139979f5fe6e436d50"
+    }
+    provision "/us/usc/t25/s2101/2" paragraph {
+      num "2" "(2)"
+      content "“Indian tribe” means any Indian tribe, band, nation, pueblo, community, rancheria, colony, or other group which owns land or interests in land title to which is held in trust by the United States or is subject to a restriction against alienation imposed by the United States; and"
+      hash "eb50240201fc0c3cbf87b3eb170fb717549b5ad479a8c0c7ff92aa51d810559c"
+    }
+    provision "/us/usc/t25/s2101/3" paragraph {
+      num "3" "(3)"
+      content "“Secretary” means the Secretary of the Interior."
+      hash "56bb9087d9311a42f9c62bc08b2525af6921ef78ddb17f424dd6750ebe961bc7"
+    }
+    hash "8ce9007cd37925458452f05efa865e761ffdfc11761244f307820d2aecd58104"
+  }
+  credit "(" ["Pub. L. 97–382, § 2" -> "/us/pl/97/382/s2"] ", Dec. 22, 1982, " ["96 Stat. 1938" -> "/us/stat/96/1938"] ".)"
+  note "/us/usc/t25/s2101/note/statutoryNotes/pl.97.382/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 97–382, § 1" -> "/us/pl/97/382/s1"] ", Dec. 22, 1982, " ["96 Stat. 1938" -> "/us/stat/96/1938"] ", provided:"
+    quoted "/us/pl/97/382/s1" {
+      p "“That this Act [enacting this chapter] may be cited as the ‘Indian Mineral Development Act of 1982’.”"
+    }
+    hash "32dac0cdeb8658f39cec5d60108113e41feb8c1fe8e016471cf3d3dcdf14ba9e"
+  }
+  definition "/us/usc/t25/s2101/1" {
+    term "Indian"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch23"
+    basis restated
+  }
+  definition "/us/usc/t25/s2101/2" {
+    term "Indian tribe"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch23"
+    basis restated
+  }
+  definition "/us/usc/t25/s2101/3" {
+    term "Secretary"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch23"
+    basis restated
+  }
+  layers {
+    operative "8ce9007cd37925458452f05efa865e761ffdfc11761244f307820d2aecd58104"
+    enacted "a8ef5b6baf5fad55b921f0d9b5a1583b528d2e35f1eb147d0b403e650c4365c4"
+    editorial "c54b12698af52b2d66675bb13f27d29800a8dc530aabacb26392a051e6841507"
+  }
+}

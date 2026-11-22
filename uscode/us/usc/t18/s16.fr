@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t18/s16" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s16" section {
+    num "16" "§ 16."
+    heading "Crime of violence defined"
+    chapeau "The term “crime of violence” means—"
+    provision "/us/usc/t18/s16/a" subsection {
+      num "a" "(a)"
+      content "an offense that has as an element the use, attempted use, or threatened use of physical force against the person or prop­erty of another, or"
+      hash "4bb2dff4e83724c67030e9f184a2492523641cd2895ea233c6db17b87fb3787f"
+    }
+    provision "/us/usc/t18/s16/b" subsection {
+      num "b" "(b)"
+      content "any other offense that is a felony and that, by its nature, involves a substantial risk that physical force against the person or property of another may be used in the course of committing the offense."
+      hash "365dda5178338a631dc54b6a62d82bb866fa7399824e6dec56acc0c6c319210c"
+    }
+    hash "ded0e157f9594da1f51b01e0ff3c162de7ee880f70e68fe7358e05fa16205089"
+  }
+  credit "(Added " ["Pub. L. 98–473, title II, § 1001(a)" -> "/us/pl/98/473/tII/s1001/a"] ", Oct. 12, 1984, " ["98 Stat. 2136" -> "/us/stat/98/2136"] ".)"
+  note "/us/usc/t18/s16/note/editorialNotes/pl.98.473/constitutionality" editorial {
+    group editorialNotes
+    topic "constitutionality"
+    heading "Constitutionality"
+    p "For information regarding the constitutionality of this section, as added by " ["section 1001(a) of Pub. L. 98–473" -> "/us/pl/98/473/s1001/a"] ", see the Table of Laws Held Unconstitutional in Whole or in Part by the Supreme Court on the Constitution Annotated website, constitution.congress.gov."
+    hash "e6794bbc933a2d871bebcb53a30a23af1fcc876944b7fb237191ded517d4021f"
+  }
+  definition "/us/usc/t18/s16" {
+    term "crime of violence"
+    kind means
+    words unstated
+    basis unresolved
+  }
+  layers {
+    operative "ded0e157f9594da1f51b01e0ff3c162de7ee880f70e68fe7358e05fa16205089"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ebd4446c3649f7203915d8674cc3f4f9358b786d58f5e8cfef690299fd18e273"
+  }
+}

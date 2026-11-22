@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t10/s2492a" {
+  within "/us/usc/t10/stA/ptIV/ch147/schIII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2492a" section {
+    num "2492a" "§ 2492a."
+    heading "Limitation on Department of Defense entities competing with private sector in offering personal information services"
+    provision "/us/usc/t10/s2492a/a" subsection {
+      num "a" "(a)"
+      heading "Limitation.—"
+      provision "/us/usc/t10/s2492a/a/1" paragraph {
+        num "1" "(1)"
+        content "Notwithstanding " ["section 2492 of this title" -> "/us/usc/t10/s2492"] ", the Secretary of Defense may not authorize a Department of Defense entity to offer or provide personal information services directly to users using Department resources, personnel, or equipment, or compete for contracts to provide such personal information services directly to users, if users will be charged a fee for the personal information services to recover the cost incurred to provide the services or to earn a profit."
+        hash "32cf12f23c049595f89745a4144144dc0cd6a28c93ed60fa26413b3f51a92af9"
+      }
+      provision "/us/usc/t10/s2492a/a/2" paragraph {
+        num "2" "(2)"
+        content "The limitation in paragraph (1) shall not be construed to prohibit or preclude the use of Department resources, personnel, or equipment to administer or facilitate personal information services contracts with private contractors."
+        hash "a33a78f3dd90d34556169e3d6d0e78d85cf821233d44f7a7b0a91a40283b1bda"
+      }
+      hash "6a104fa0add340e501a604a5af245937e683ae46285f2e52acb5f6120f77683c"
+    }
+    provision "/us/usc/t10/s2492a/b" subsection {
+      num "b" "(b)"
+      heading "Exceptions.—"
+      chapeau "The limitation in subsection (a) shall not apply if the Secretary of Defense determines that—"
+      provision "/us/usc/t10/s2492a/b/1" paragraph {
+        num "1" "(1)"
+        content "a private sector vendor is not available to provide the personal information services at specific locations;"
+        hash "37555415fcb79c41555c8a59e748bef7c185fe94c56a852f211929dad16a19e4"
+      }
+      provision "/us/usc/t10/s2492a/b/2" paragraph {
+        num "2" "(2)"
+        content "the interests of the user population would be best served by allowing the Government to provide such services; or"
+        hash "92dad04268c90f56b3b8d3af364b271c43ed1b65cce18a1bfead675a66bfa4d3"
+      }
+      provision "/us/usc/t10/s2492a/b/3" paragraph {
+        num "3" "(3)"
+        content "circumstances (as specified by the Secretary for purposes of this section) are such that the provision of such services by a Department entity is in the best interest of the Government or military users in general."
+        hash "53493fcb31c610478619045c094585754faeda3e1e200a8d004f648306c659e6"
+      }
+      hash "88ffde8b65f18f808ef1bc402afaef9fa1d6aaec53501833751337f2e0f9f229"
+    }
+    provision "/us/usc/t10/s2492a/c" subsection {
+      num "c" "(c)"
+      heading "Personal Information Services Defined.—"
+      content "In this section, the term “personal information services” means the provision of Internet, telephone, or television services to consumers."
+      hash "4372a9cd6be0d5221c740f9cad57bb020b23c528ef8e2d5ba954ccf31e938090"
+    }
+    hash "56e3b4f26ef05cd61c70940130797a99efd8b0bf548d89591bf24c699622cc4d"
+  }
+  credit "(Added " ["Pub. L. 111–84, div. A, title VI, § 651(a)" -> "/us/pl/111/84/dA/tVI/s651/a"] ", Oct. 28, 2009, " ["123 Stat. 2368" -> "/us/stat/123/2368"] ".)"
+  note "/us/usc/t10/s2492a/note/statutoryNotes/pl.111.84/savings-provision" enacted {
+    group statutoryNotes
+    topic "savings"
+    heading "Savings Provision"
+    p ["Pub. L. 111–84, div. A, title VI, § 651(c)" -> "/us/pl/111/84/dA/tVI/s651/c"] ", Oct. 28, 2009, " ["123 Stat. 2369" -> "/us/stat/123/2369"] ", provided that:"
+    quoted "/us/pl/111/84/dA/tVI/s651/c" {
+      p "“" ["Section 2492a of title 10" -> "/us/usc/t10/s2492a"] ", United States Code, as added by subsection (a), does not affect the validity or terms of any contract for the provision of personal information services entered into before the date of the enactment of this Act [Oct. 28, 2009].”"
+    }
+    hash "12e338d8dc8032d2bd7a240e19e56fb27b40a1eebed04a318e889dd9ebbef84e"
+  }
+  definition "/us/usc/t10/s2492a/c" {
+    term "personal information services"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2492a"
+    basis enacted
+  }
+  layers {
+    operative "56e3b4f26ef05cd61c70940130797a99efd8b0bf548d89591bf24c699622cc4d"
+    enacted "e74d072f24370bf74f6856bb4f08dfe6e0107278bd16993966a8f6f6c653e30e"
+    editorial "5766f23d2655b15b968d9085e28508ad72ee40474b4af5413b0552ac10a29919"
+  }
+}

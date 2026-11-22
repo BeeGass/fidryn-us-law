@@ -1,0 +1,391 @@
+edition 2
+module "/us/usc/t26/s22" {
+  within "/us/usc/t26/stA/ch1/schA/ptIV/sptA"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s22" section {
+    num "22" "§ 22."
+    heading "Credit for the elderly and the permanently and totally disabled"
+    provision "/us/usc/t26/s22/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "In the case of a qualified individual, there shall be allowed as a credit against the tax imposed by this chapter for the taxable year an amount equal to 15 percent of such individual’s section 22 amount for such taxable year."
+      hash "a8f73f0b31993742924c66e1cdfecaef0f6494d30628928515cb3db96b1826ff"
+    }
+    provision "/us/usc/t26/s22/b" subsection {
+      num "b" "(b)"
+      heading "Qualified individual"
+      chapeau "For purposes of this section, the term “qualified individual” means any individual—"
+      provision "/us/usc/t26/s22/b/1" paragraph {
+        num "1" "(1)"
+        content "who has attained age 65 before the close of the taxable year, or"
+        hash "291429106a1b707b49a7e3f8bda0f3881607b49082504f8cb08f4f205ab7e216"
+      }
+      provision "/us/usc/t26/s22/b/2" paragraph {
+        num "2" "(2)"
+        content "who retired on disability before the close of the taxable year and who, when he retired, was permanently and totally disabled."
+        hash "23d88b7daaa4ab14914a9298015f4cef7fcea7013989854d68af5a2a01db0dfe"
+      }
+      hash "6a26466dada8e9198f98b121fc16e0c257c846b06ff710ed2a466c7f8d48b35a"
+    }
+    provision "/us/usc/t26/s22/c" subsection {
+      num "c" "(c)"
+      heading "Section 22 amount"
+      chapeau "For purposes of subsection (a)—"
+      provision "/us/usc/t26/s22/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "An individual’s section 22 amount for the taxable year shall be the applicable initial amount determined under paragraph (2), reduced as provided in paragraph (3) and in subsection (d)."
+        hash "e8277a71557927633fd0b38b49f181cec51624e185c9e103be427691c2ef6e10"
+      }
+      provision "/us/usc/t26/s22/c/2" paragraph {
+        num "2" "(2)"
+        heading "Initial amount"
+        provision "/us/usc/t26/s22/c/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "Except as provided in subparagraph (B), the initial amount shall be—"
+          provision "/us/usc/t26/s22/c/2/A/i" clause {
+            num "i" "(i)"
+            content "$5,000 in the case of a single individual, or a joint return where only one spouse is a qualified individual,"
+            hash "84ff2a148f0110e9c5fcc2154f28d456686f5e9b858f4c2a34b3d98c98884c79"
+          }
+          provision "/us/usc/t26/s22/c/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "$7,500 in the case of a joint return where both spouses are qualified individuals, or"
+            hash "e32afe169cd609ec6edf2f4c774f5048d6565b1b334dcb39d33e2accde398c21"
+          }
+          provision "/us/usc/t26/s22/c/2/A/iii" clause {
+            num "iii" "(iii)"
+            content "$3,750 in the case of a married individual filing a separate return."
+            hash "30a2d3276b9d866bb72ff5b915973318f43e2bcba32523894b75aaf7a3a0e841"
+          }
+          hash "9a251dbaaf9b20353f463be0e1362753f8fed2e1c9b0edae2ede2795ed2c8e57"
+        }
+        provision "/us/usc/t26/s22/c/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitation in case of individuals who have not attained age 65"
+          provision "/us/usc/t26/s22/c/2/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "In the case of a qualified individual who has not attained age 65 before the close of the taxable year, except as provided in clause (ii), the initial amount shall not exceed the disability income for the taxable year."
+            hash "300080ffc9565fabfe99a84c93b678dc15efcbdb4c1b72cc5d0c21c8b805b108"
+          }
+          provision "/us/usc/t26/s22/c/2/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Special rules in case of joint return"
+            chapeau "In the case of a joint return where both spouses are qualified individuals and at least one spouse has not attained age 65 before the close of the taxable year—"
+            provision "/us/usc/t26/s22/c/2/B/ii/I" subclause {
+              num "I" "(I)"
+              content "if both spouses have not attained age 65 before the close of the taxable year, the initial amount shall not exceed the sum of such spouses’ disability income, or"
+              hash "7e1456ab7c1bccd3b8c4efc0f89bcef604d0ec5f029d7846e5f615fabaf18ef6"
+            }
+            provision "/us/usc/t26/s22/c/2/B/ii/II" subclause {
+              num "II" "(II)"
+              content "if one spouse has attained age 65 before the close of the taxable year, the initial amount shall not exceed the sum of $5,000 plus the disability income for the taxable year of the spouse who has not attained age 65 before the close of the taxable year."
+              hash "d5e14523d84e9712789b66bb5f44f178b72b9336d1fcffb279440e90a31349f3"
+            }
+            hash "8dee004e3d16a250a4637c4af2320dd3bb1392da3acdfd910387aafa6b005251"
+          }
+          provision "/us/usc/t26/s22/c/2/B/iii" clause {
+            num "iii" "(iii)"
+            heading "Disability income"
+            content "For purposes of this subparagraph, the term “disability income” means the aggregate amount includable in the gross income of the individual for the taxable year under section 72 or 105(a) to the extent such amount constitutes wages (or payments in lieu of wages) for the period during which the individual is absent from work on account of permanent and total disability."
+            hash "e7fdbc9fc2e785ccd7c4cc635f00c39e84fed67bde44afced99a894bd753334d"
+          }
+          hash "f0f22426345ab47a97416116e24f4622caa8e1e95a66d8d7dbbe6a38cde646a1"
+        }
+        hash "0a8ba74a2abcd44e29ba219ba5b4cc9da85f3fa611d81acdcc32f77fea31f700"
+      }
+      provision "/us/usc/t26/s22/c/3" paragraph {
+        num "3" "(3)"
+        heading "Reduction"
+        provision "/us/usc/t26/s22/c/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "The reduction under this paragraph is an amount equal to the sum of the amounts received by the individual (or, in the case of a joint return, by either spouse) as a pension or annuity or as a disability benefit—"
+          provision "/us/usc/t26/s22/c/3/A/i" clause {
+            num "i" "(i)"
+            chapeau "which is excluded from gross income and payable under—"
+            provision "/us/usc/t26/s22/c/3/A/i/I" subclause {
+              num "I" "(I)"
+              content "title II of the Social Security Act,"
+              hash "6f9b1721196152a4ec5307c4fe386580bc70a010e14d4980e8eba71a63c3d521"
+            }
+            provision "/us/usc/t26/s22/c/3/A/i/II" subclause {
+              num "II" "(II)"
+              content "the Railroad Retirement Act of 1974, or"
+              hash "202058475721ce093fd3d62c9b2cc9ae38ffd1ca13ff8822b20cef382c24b165"
+            }
+            provision "/us/usc/t26/s22/c/3/A/i/III" subclause {
+              num "III" "(III)"
+              content "a law administered by the Department of Veterans Affairs, or"
+              hash "02d576a8a3a40cd1fe9a5b12c1ed6f7e5a1f1d6750949be0d0066c9a58f7d968"
+            }
+            hash "18173938bef96c4ad5d4c98d6c49477f2338dcab57674931f62360345d90e952"
+          }
+          provision "/us/usc/t26/s22/c/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "which is excluded from gross income under any provision of law not contained in this title."
+            hash "14051b511dfe6afc274d51844ebbcc5a4c3c1f1d00ce96576f4a04a42ab36b66"
+          }
+          continuation "No reduction shall be made under clause (i)(III) for any amount described in section 104(a)(4)."
+          hash "28ade19882f3d694ad4c678e4f0bcbe88716dfd83904de00caeeeb364eea40c2"
+        }
+        provision "/us/usc/t26/s22/c/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Treatment of certain workmen’s compensation benefits"
+          content "For purposes of subparagraph (A), any amount treated as a social security benefit under section 86(d)(3) shall be treated as a disability benefit received under title II of the Social Security Act."
+          hash "014f05e1abe419b2f9ca7281d63946c241e0d9df1003023082d28571d6569d23"
+        }
+        hash "5ec483c2aabfa1bce27903149ce003fbbcf0df2f8bd2e69ff1058d937834381b"
+      }
+      hash "6102e1bd763a525fee9bce13201f6ad51efe667fd53774e72384d15089f5a408"
+    }
+    provision "/us/usc/t26/s22/d" subsection {
+      num "d" "(d)"
+      heading "Adjusted gross income limitation"
+      chapeau "If the adjusted gross income of the taxpayer exceeds—"
+      provision "/us/usc/t26/s22/d/1" paragraph {
+        num "1" "(1)"
+        content "$7,500 in the case of a single individual,"
+        hash "5ccc0c46c39a4ed8d566123df3b7ce18700cb37c9eff4a310f2f4777bc01f43c"
+      }
+      provision "/us/usc/t26/s22/d/2" paragraph {
+        num "2" "(2)"
+        content "$10,000 in the case of a joint return, or"
+        hash "d898216f6747fe64d9fb3eeeb2ffb6b220022a84d2e2af57d788ba112624fa73"
+      }
+      provision "/us/usc/t26/s22/d/3" paragraph {
+        num "3" "(3)"
+        content "$5,000 in the case of a married individual filing a separate return,"
+        hash "66c57a9645f6d4ae83428e6f6830ca89e90c626fa2ff71e2a89308d170098ad4"
+      }
+      continuation "the section 22 amount shall be reduced by one-half of the excess of the adjusted gross income over $7,500, $10,000, or $5,000, as the case may be."
+      hash "a01c5af1e9826a6dc16a9f9d295331c8777c242eb1dae8a4f3c4f2087d9e8d3f"
+    }
+    provision "/us/usc/t26/s22/e" subsection {
+      num "e" "(e)"
+      heading "Definitions and special rules"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s22/e/1" paragraph {
+        num "1" "(1)"
+        heading "Married couple must file joint return"
+        content "Except in the case of a husband and wife who live apart at all times during the taxable year, if the taxpayer is married at the close of the taxable year, the credit provided by this section shall be allowed only if the taxpayer and his spouse file a joint return for the taxable year."
+        hash "792380e9cc12183131dd8a26c9991d2775ead3a76b16fadbcd2cc63e06788e1a"
+      }
+      provision "/us/usc/t26/s22/e/2" paragraph {
+        num "2" "(2)"
+        heading "Marital status"
+        content "Marital status shall be determined under section 7703."
+        hash "e21c84f07040046b239ca248f7a80e3acc9685897cb41653bf974de4c96fa229"
+      }
+      provision "/us/usc/t26/s22/e/3" paragraph {
+        num "3" "(3)"
+        heading "Permanent and total disability defined"
+        content "An individual is permanently and totally disabled if he is unable to engage in any substantial gainful activity by reason of any medically determinable physical or mental impairment which can be expected to result in death or which has lasted or can be expected to last for a continuous period of not less than 12 months. An individual shall not be considered to be permanently and totally disabled unless he furnishes proof of the existence thereof in such form and manner, and at such times, as the Secretary may require."
+        hash "e273d8ab376cd808342597553d21ab5bf48b3e1699f5013c594e9ba7a3dbb72a"
+      }
+      hash "82e687f60bd662f21b82830599975842ce1cd109c3ed785586121b6100fc301e"
+    }
+    provision "/us/usc/t26/s22/f" subsection {
+      num "f" "(f)"
+      heading "Nonresident alien ineligible for credit"
+      content "No credit shall be allowed under this section to any nonresident alien."
+      hash "10eb5577b9394d4b9af3475d52f8a76d6472f8e1ecd8831d99dabe7f60487c37"
+    }
+    hash "cebac960d84e58931860d074cddc30acb38b31a8a937573125a432bcca68060a"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 15" -> "/us/stat/68A/15"] ", § 37; " ["Aug. 9, 1955, ch. 659, § 1" -> "/us/act/1955-08-09/ch659/s1"] ", " ["69 Stat. 591" -> "/us/stat/69/591"] "; " ["Jan. 28, 1956, ch. 17, § 1" -> "/us/act/1956-01-28/ch17/s1"] ", " ["70 Stat. 8" -> "/us/stat/70/8"] "; " ["Pub. L. 87–792, § 7(a)" -> "/us/pl/87/792/s7/a"] ", Oct. 10, 1962, " ["76 Stat. 828" -> "/us/stat/76/828"] "; " ["Pub. L. 87–876, § 1" -> "/us/pl/87/876/s1"] ", Oct. 24, 1962, " ["76 Stat. 1199" -> "/us/stat/76/1199"] "; " ["Pub. L. 88–272, title I, § 113(a)" -> "/us/pl/88/272/tI/s113/a"] ", title II, §§ 201(d)(3), 202(a), Feb. 26, 1964, " ["78 Stat. 24" -> "/us/stat/78/24"] ", 32, 33; " ["Pub. L. 93–406, title II, § 2002(g)(1)" -> "/us/pl/93/406/tII/s2002/g/1"] ", Sept. 2, 1974, " ["88 Stat. 968" -> "/us/stat/88/968"] "; " ["Pub. L. 94–455, title V, § 503(a)" -> "/us/pl/94/455/tV/s503/a"] ", title XIX, § 1901(c)(1), Oct. 4, 1976, " ["90 Stat. 1559" -> "/us/stat/90/1559"] ", 1803; " ["Pub. L. 95–600, title VII" -> "/us/pl/95/600/tVII"] ", §§ 701(a)(1)–(3), 703(j)(11), Nov. 6, 1978, " ["92 Stat. 2897" -> "/us/stat/92/2897"] ", 2942; " ["Pub. L. 96–222, title I, § 107(a)(1)(E)(i)" -> "/us/pl/96/222/tI/s107/a/1/E/i"] ", Apr. 1, 1980, " ["94 Stat. 222" -> "/us/stat/94/222"] "; " ["Pub. L. 97–34, title I, § 111(b)(4)" -> "/us/pl/97/34/tI/s111/b/4"] ", Aug. 13, 1981, " ["95 Stat. 194" -> "/us/stat/95/194"] "; " ["Pub. L. 98–21, title I, § 122(a)" -> "/us/pl/98/21/tI/s122/a"] ", Apr. 20, 1983, " ["97 Stat. 85" -> "/us/stat/97/85"] "; renumbered § 22 and amended " ["Pub. L. 98–369, div. A, title IV" -> "/us/pl/98/369/dA/tIV"] ", §§ 471(c), 474(d), July 18, 1984, " ["98 Stat. 826" -> "/us/stat/98/826"] ", 830; " ["Pub. L. 99–514, title XIII, § 1301(j)(8)" -> "/us/pl/99/514/tXIII/s1301/j/8"] ", Oct. 22, 1986, " ["100 Stat. 2658" -> "/us/stat/100/2658"] "; " ["Pub. L. 115–141, div. U, title IV, § 401(a)(2)(A)" -> "/us/pl/115/141/dU/tIV/s401/a/2/A"] ", Mar. 23, 2018, " ["132 Stat. 1184" -> "/us/stat/132/1184"] ".)"
+  note "/us/usc/t26/s22/note/editorialNotes/act.1935-08-14.ch531/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Social Security Act, referred to in subsec. (c)(3)(A)(i)(I), (B), is " ["act Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", " ["49 Stat. 620" -> "/us/stat/49/620"] ". Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] " and Tables."
+    p "The Railroad Retirement Act of 1974, referred to in subsec. (c)(3)(A)(i)(II), is " ["act Aug. 29, 1935, ch. 812" -> "/us/act/1935-08-29/ch812"] ", as amended generally by " ["Pub. L. 93–445, title I, § 101" -> "/us/pl/93/445/tI/s101"] ", Oct. 16, 1974, " ["88 Stat. 1305" -> "/us/stat/88/1305"] ", which is classified generally to subchapter IV (§ 231 et seq.) of chapter 9 of Title 45, Railroads. For further details and complete classification of this Act to the Code, see Codification note set out preceding " ["section 231 of Title 45" -> "/us/usc/t45/s231"] ", " ["section 231t of Title 45" -> "/us/usc/t45/s231t"] ", and Tables."
+    hash "8f8ae9a63ac51ac09f8a89cde53d4ab54041f3332f43278af7825c10d2fc5fc0"
+  }
+  note "/us/usc/t26/s22/note/editorialNotes/pl.115.141/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (c)(3)(A)(i)(III). " ["Pub. L. 115–141" -> "/us/pl/115/141"] " substituted “Department of Veterans Affairs” for “Veterans’ Administration”."
+    p "1986—Subsec. (e)(2). " ["Pub. L. 99–514" -> "/us/pl/99/514"] " substituted “section 7703” for “section 143”."
+    p "1984—" ["Pub. L. 98–369, § 471(c)" -> "/us/pl/98/369/s471/c"] ", renumbered " ["section 37 of this title" -> "/us/usc/t26/s37"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 98–369, § 474(d)(1)" -> "/us/pl/98/369/s474/d/1"] ", substituted “section 22 amount” for “section 37 amount”."
+    p "Subsec. (c). " ["Pub. L. 98–369, § 474(d)(2)" -> "/us/pl/98/369/s474/d/2"] ", substituted “Section 22 amount” for “Section 37 amount” in heading."
+    p "Subsec. (c)(1). " ["Pub. L. 98–369, § 474(d)(1)" -> "/us/pl/98/369/s474/d/1"] ", substituted “section 22 amount” for “section 37 amount”."
+    p "Subsec. (d). " ["Pub. L. 98–369, § 474(d)(3)" -> "/us/pl/98/369/s474/d/3"] ", amended subsec. (d) generally, striking out heading “Limitations” and designation “(1)” before “Adjusted gross income limitation” thereby making existing par. (1) the entire subsec. (d), redesignating existing subpars. (A), (B), and (C) as pars. (1), (2), and (3), respectively, and striking out provisions, formerly comprising par. (2), which had limited the amount of the credit allowed by this section for the taxable year to the amount of the tax imposed by this chapter for such taxable year."
+    p "1983—" ["Pub. L. 98–21" -> "/us/pl/98/21"] " inserted reference to permanently and totally disabled in section catchline."
+    p "Subsec. (a). " ["Pub. L. 98–21" -> "/us/pl/98/21"] " amended subsec. (a) generally, substituting reference to a qualified individual for reference to an individual who has attained the age of 65 before the close of the taxable year."
+    p "Subsec. (b). " ["Pub. L. 98–21" -> "/us/pl/98/21"] " in amending section generally added subsec. (b). Former subsec. (b) redesignated (c)."
+    p "Subsec. (c). " ["Pub. L. 98–21" -> "/us/pl/98/21"] " in amending section generally, redesignated former subsec. (b) as (c) and, in (c) as so redesignated, added par. (2) and struck out former (2), which had provided that the initial amount was $2,500 in the case of a single individual, $2,500 in the case of a joint return where only one spouse was eligible for the credit under subsection (a), $3,750 in the case of a joint return where both spouses were eligible for the credit under subsection (a), or $1,875 in the case of a married individual filing a separate return, redesignated existing provisions as par. (3)(A), inserted “benefit” after “disability” therein, struck out former subpars. (A) to (C), which had specified sources of amounts received under title II of the Social Security Act, under the Railroad Retirement Act of 1935 or 1937, or otherwise excluded from gross income, added cls. (i) and (ii), substituted provision that no reduction would be made under cl. (i)(III) for any amount described in section 104(a)(4) for provision that no reduction would be made under former par. (3) for any amount excluded from gross income under section 72 (relating to annuities), 101 (relating to life insurance proceeds), 104 (relating to compensation for injuries or sickness), 105 (relating to amounts received under accident and health plans), 120 (relating to amounts received under qualified group legal services plans), 402 (relating to taxability of beneficiary of employees’ trust), 403 (relating to taxation of employee annuities), or 405 (relating to qualified bond purchase plans), and added subpar. (B). Former subsec. (c) redesignated (d)."
+    p "Subsec. (d). " ["Pub. L. 98–21" -> "/us/pl/98/21"] " in amending section generally redesignated former subsec. (c) as (d). Former subsec. (d) redesignated (e)."
+    p "Subsec. (e). " ["Pub. L. 98–21" -> "/us/pl/98/21"] " in amending section generally, redesignated former subsec. (d) as (e) and struck out provision that “joint return” meant the joint return of a husband and wife made under section 6013 and inserted provisions defining permanent and total disability. Former subsec. (e), which provided for an election of prior law with respect to public retirement system income, was struck out."
+    p "Subsec. (f). " ["Pub. L. 98–21" -> "/us/pl/98/21"] " reenacted subsec. (f) without change."
+    p "1981—Subsec. (e)(9)(B). " ["Pub. L. 97–34" -> "/us/pl/97/34"] " substituted “section 911(d)(2)” for “section 911(b)”."
+    p "1978—Subsec. (e)(2). " ["Pub. L. 95–600, § 701(a)(1)" -> "/us/pl/95/600/s701/a/1"] ", inserted “(and whose gross income includes income described in paragraph (4)(B))” after “who has not attained age 65 before the close of the taxable year”."
+    p "Subsec. (e)(4)(B). " ["Pub. L. 95–600, § 701(a)(2)" -> "/us/pl/95/600/s701/a/2"] ", (3)(B), as amended by " ["Pub. L. 96–222, § 107(a)(1)(E)(i)" -> "/us/pl/96/222/s107/a/1/E/i"] ", inserted “and who performed the services giving rise to the pension or annuity (or is the spouse of the individual who performed the services)” after “before the close of the taxable year” and substituted reference to paragraph (9)(A) for reference to paragraph (8)(A)."
+    p "Subsec. (e)(5)(B). " ["Pub. L. 95–600, § 701(a)(3)(C)" -> "/us/pl/95/600/s701/a/3/C"] ", as amended by " ["Pub. L. 96–222, § 107(a)(1)(E)(i)" -> "/us/pl/96/222/s107/a/1/E/i"] ", substituted reference to paragraph (9)(A) for reference to paragraph (8)(A)."
+    p "Subsec. (e)(8), (9). " ["Pub. L. 95–600, § 701(a)(3)(A)" -> "/us/pl/95/600/s701/a/3/A"] ", as amended by " ["Pub. L. 96–222, § 107(a)(1)(E)(i)" -> "/us/pl/96/222/s107/a/1/E/i"] ", added par. (8) and redesignated former par. (8) as (9)."
+    p "1976—" ["Pub. L. 94–455, § 503(a)" -> "/us/pl/94/455/s503/a"] ", among other changes, substituted “Credits for the elderly” for “Retirement income” in section catchline and in text substituted provisions permitting taxpayers who have all types of income to be eligible for the tax credit for provisions permitting taxpayers who have only retirement income to be eligible for the tax credit, eliminated provisions requiring taxpayers to earn $600 for the previous ten years for tax credit eligibility and provisions relating variations in treatment of married couples, and inserted provisions broadening coverage of the tax credit relief to low and middle income taxpayers."
+    p ["Pub. L. 94–455, § 1901(c)(1)" -> "/us/pl/94/455/s1901/c/1"] ", purported to amend subsec. (f) of this section by striking out “a Territory”. The amendment could not be executed in view of the prior general amendment of this section by " ["section 503(a) of Pub. L. 94–455" -> "/us/pl/94/455/s503/a"] ". Section 1901(c)(1) was repealed by " ["section 703(j)(11) of Pub. L. 95–600" -> "/us/pl/95/600/s703/j/11"] "."
+    p "1974—Subsec. (c)(1)(E), (F). " ["Pub. L. 93–406" -> "/us/pl/93/406"] " inserted reference in subpar. (E) to retirement bonds described in section 409 and added subpar. (F)."
+    p "1964—Subsec. (a). " ["Pub. L. 88–272" -> "/us/pl/88/272"] ", §§ 113(a), 201(d)(3), substituted “an amount equal to 17 percent, in the case of a taxable year beginning in 1964, or 15 percent, in the case of a taxable year beginning after December 31, 1964, of the amount received by such individual as retirement income (as defined in subsection (c) and as limited by subsection (d));” for “an amount equal to the amount received by such individual as retirement income (as defined in subsection (c) and as limited by subsection (d)), multiplied by the rate provided in section 1 for the first $2,000 of taxable income;”, and struck out “section 34 (relating to credit for dividends received by individuals)”, before “and section 35”."
+    p "Subsecs. (i), (j). " ["Pub. L. 88–272, § 202(a)" -> "/us/pl/88/272/s202/a"] ", added subsec. (i) and redesignated former subsec. (i) as (j)."
+    p "1962—Subsec. (c)(1). " ["Pub. L. 87–792" -> "/us/pl/87/792"] " inserted provisions in subpar. (A) requiring inclusion, in the case of an individual who is, or has been, an employee within the meaning of section 401(c)(1), distributions by a trust described in section 401(a) which is exempt from tax under section 501(a), and added subpar. (E)."
+    p "Subsec. (d). " ["Pub. L. 87–876" -> "/us/pl/87/876"] " increased the limit on retirement income from $1,200 to $1,524, lowered the age requirement in par. (2)(A) from 65 to 62, and substituted provisions in par. (2)(B) which reduce the amount of retirement income for individuals who reach age 62, by one-half the amount of earned income in excess of $1,200 but not in excess of $1,700, and by the amount received over $1,700, for provisions which reduced such income by the amount earned over $1,200 by persons having reached age 65, and which defined income as in subsec. (g) of this section."
+    p "1956—Subsec. (d)(2). Act Jan. 28, 1956, reduced from 75 to 72 the age at which there will be no limitation on earned income and increased from $900 to $1,200 the amount that an individual over 65 can earn without reducing the $1,200 on which the retirement credit is computed."
+    p "1955—Subsec. (f). Act Aug. 9, 1955, extended the retirement income tax credit to members of the Armed Forces."
+    hash "41f3bf40fa3d2a1d274891dfca6c94a5f5cbeeb54025ab824ea89d607410b503"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.99.514/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["Pub. L. 99–514" -> "/us/pl/99/514"] " applicable to bonds issued after Aug. 15, 1986, except as otherwise provided, see sections 1311 to 1318 of " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", set out as an Effective Date; Transitional Rules note under " ["section 141 of this title" -> "/us/usc/t26/s141"] "."
+    hash "f7dfb99f2835d3b5c2f43efaa855459f9bcddb16a93ad69b85fbc59c0e0c5673"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.98.369/effective-date-of-1984-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p "Amendment by " ["section 474(d) of Pub. L. 98–369" -> "/us/pl/98/369/s474/d"] " applicable to taxable years beginning after Dec. 31, 1983, and to carrybacks from such years, see " ["section 475(a) of Pub. L. 98–369" -> "/us/pl/98/369/s475/a"] ", set out as a note under " ["section 21 of this title" -> "/us/usc/t26/s21"] "."
+    hash "df47213d4fe95bb439d1c178df51596434719fe5441e4e516a67e4f6398d7180"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.99.514/effective-date-of-1983-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1983 Amendment"
+    p ["Pub. L. 98–21, title I, § 122(d)" -> "/us/pl/98/21/tI/s122/d"] ", Apr. 20, 1983, " ["97 Stat. 87" -> "/us/stat/97/87"] ", as amended by " ["Pub. L. 99–514, § 2" -> "/us/pl/99/514/s2"] ", Oct. 22, 1986, " ["100 Stat. 2095" -> "/us/stat/100/2095"] ", provided that:"
+    quoted "/us/pl/99/514/s2" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "In general.—"
+        content "The amendments made by this section [amending sections 37 [now 22], 41 [now 24], 44A [now 21], 46, 53, 85, 105, 128, 403, 415, 904, and 7871 of this title] shall apply to taxable years beginning after December 31, 1983."
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Transitional rule.—"
+        content "If an individual’s annuity starting date was deferred under section 105(d)(6) of the Internal Revenue Code of 1986 [formerly I.R.C. 1954] (as in effect on the day before the date of the enactment of this section [Apr. 20, 1983]), such deferral shall end on the first day of such individual’s first taxable year beginning after December 31, 1983.”"
+      }
+    }
+    hash "92fd49ab00d917d23ba87d713f66524d7949bf99e38bc93962d52e257738001c"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.97.34/effective-date-of-1981-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1981 Amendment"
+    p "Amendment by " ["Pub. L. 97–34" -> "/us/pl/97/34"] " applicable with respect to taxable years beginning after Dec. 31, 1981, see " ["section 115 of Pub. L. 97–34" -> "/us/pl/97/34/s115"] ", set out as a note under " ["section 911 of this title" -> "/us/usc/t26/s911"] "."
+    hash "e743b6f2dd8fc4320e187746c5d04dd740b3f06a0d1b3e15f22035ef2a4b8ca3"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.95.600/effective-date-of-1978-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1978 Amendment"
+    p ["Pub. L. 95–600, title VII, § 701(a)(4)" -> "/us/pl/95/600/tVII/s701/a/4"] ", Nov. 6, 1978, " ["92 Stat. 2898" -> "/us/stat/92/2898"] ", provided that:"
+    quoted "/us/pl/95/600/tVII/s701/a/4" {
+      level subparagraph {
+        num "A" "“(A)"
+        content "The amendments made by paragraphs (1) and (2) [amending this section] shall apply to taxable years beginning after December 31, 1975."
+      }
+      level subparagraph {
+        num "B" "“(B)"
+        content "The amendments made by paragraph (3) [amending this section] shall apply to taxable years beginning after December 31, 1977.”"
+      }
+    }
+    hash "9abe0eaa29448d13e9ba1c60e3e2834ed49e6a232c4ca0548807d5e883bb4e4c"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.94.455/effective-date-of-1976-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1976 Amendment"
+    p "Amendment by " ["Pub. L. 94–455" -> "/us/pl/94/455"] " applicable with respect to taxable years beginning after Dec. 31, 1975, see " ["section 508 of Pub. L. 94–455" -> "/us/pl/94/455/s508"] ", set out as a note under " ["section 3 of this title" -> "/us/usc/t26/s3"] "."
+    hash "6d3407057e6dcb56d3868971e32c2a0ef5313bf0bf819c81696053252c9aeaa3"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.93.406/effective-date-of-1974-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1974 Amendment"
+    p "Amendment by " ["Pub. L. 93–406" -> "/us/pl/93/406"] " effective Jan. 1, 1974, see " ["section 2002(i)(2) of Pub. L. 93–406" -> "/us/pl/93/406/s2002/i/2"] ", set out as an Effective Date note under " ["section 4973 of this title" -> "/us/usc/t26/s4973"] "."
+    hash "2ec4e0cb7b688e498714aca1b9dd39076237a7d92f34fc392eb88c661314c966"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.88.272/effective-date-of-1964-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1964 Amendment"
+    p "Amendment by " ["section 113(a) of Pub. L. 88–272" -> "/us/pl/88/272/s113/a"] ", except for purposes of section 21 [now 15] of this title, effective with respect to taxable years beginning after Dec. 31, 1963, see " ["section 131 of Pub. L. 88–272" -> "/us/pl/88/272/s131"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    p ["Pub. L. 88–272, title II, § 201(e)" -> "/us/pl/88/272/tII/s201/e"] ", Feb. 26, 1964, " ["78 Stat. 32" -> "/us/stat/78/32"] ", provided that:"
+    quoted "/us/pl/88/272/tII/s201/e" {
+      p "“The amendments made by subsection (a) [amending " ["section 34 of this title" -> "/us/usc/t26/s34"] "] shall apply with respect to taxable years ending after December 31, 1963. The amendment made by subsection (b) [repealing " ["section 34 of this title" -> "/us/usc/t26/s34"] "] shall apply with respect to taxable years ending after December 31, 1964. The amendment made by subsection (c) [amending " ["section 116 of this title" -> "/us/usc/t26/s116"] "] shall apply with respect to taxable years beginning after December 31, 1963. The amendments made by subsection (d) [amending sections 35, 37 [now 22], 46, 116, 584, 642, 702, 854, 857, 871, 1375, and 6014 of this title] shall apply with respect to dividends received after December 31, 1964, in taxable years ending after such date”."
+    }
+    p ["Pub. L. 88–272, title II, § 202(b)" -> "/us/pl/88/272/tII/s202/b"] ", Feb. 26, 1964, " ["78 Stat. 33" -> "/us/stat/78/33"] ", provided that:"
+    quoted "/us/pl/88/272/tII/s202/b" {
+      p "“The amendments made by subsection (a) [amending this section] shall apply to taxable years beginning after December 31, 1963.”"
+    }
+    hash "c5fa5c6624c22c57172c5072536e26909bb817cecdcb9a7f047c91d74f1e24f0"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.87.876/effective-date-of-1962-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1962 Amendment"
+    p ["Pub. L. 87–876, § 2" -> "/us/pl/87/876/s2"] ", Oct. 24, 1962, " ["76 Stat. 1199" -> "/us/stat/76/1199"] ", provided that:"
+    quoted "/us/pl/87/876/s2" {
+      p "“The amendment made by the first section of this Act [amending this section] shall apply only to taxable years ending after the date of the enactment of this Act [Oct. 24, 1962].”"
+    }
+    p ["Pub. L. 87–792, § 8" -> "/us/pl/87/792/s8"] ", Oct. 10, 1962, " ["76 Stat. 831" -> "/us/stat/76/831"] ", provided that:"
+    quoted "/us/pl/87/792/s8" {
+      p "“The amendments made by this Act [enacting sections 405 and 6047 of this title and amending sections 37 [now 22], 62, 72, 101, 104, 105, 172, 401 to 404, 503, 805, 1361, 2039, 2517, 3306, 3401 and 7207 of this title] shall apply to taxable years beginning after December 31, 1962.”"
+    }
+    hash "dc8c5c6081d28936044260eeb1127a41ed8e5a07275bf315e4d1fa2f4a54d178"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/act.1956-01-28.ch18/effective-date-of-1956-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1956 Amendment"
+    p ["Act Jan. 28, 1956, ch. 18, § 2" -> "/us/act/1956-01-28/ch18/s2"] ", " ["70 Stat. 9" -> "/us/stat/70/9"] ", provided that:"
+    quoted "/us/act/1956-01-28/ch18/s2" {
+      p "“The amendment made by the first section of this Act [amending this section] shall apply only with respect to taxable years beginning after December 31, 1955.”"
+    }
+    hash "7553774a1f09ea53f61445bbe7ae688077462cf46c96a8515527a53e57551f1e"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/act.1955-08-09.ch659/effective-date-of-1955-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1955 Amendment"
+    p ["Act Aug. 9, 1955, ch. 659, § 2" -> "/us/act/1955-08-09/ch659/s2"] ", " ["69 Stat. 591" -> "/us/stat/69/591"] ", provided that:"
+    quoted "/us/act/1955-08-09/ch659/s2" {
+      p "“The amendment made by this Act [amending this section] shall be applicable to taxable years beginning after December 31, 1954.”"
+    }
+    hash "f1409f85db43c08aa2a1ce1fa882b083f5ce81521ea1807d0d9bb095fe6708db"
+  }
+  note "/us/usc/t26/s22/note/statutoryNotes/pl.99.514/determination-of-retirement-income-credit-under-provisions-a" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Determination of Retirement Income Credit Under Provisions as They Existed Prior to Amendment by " ["Pub. L. 94–455" -> "/us/pl/94/455"] " Election"
+    p ["Pub. L. 95–30, title IV, § 403" -> "/us/pl/95/30/tIV/s403"] ", May 23, 1977, " ["91 Stat. 155" -> "/us/stat/91/155"] ", as amended by " ["Pub. L. 99–514, § 2" -> "/us/pl/99/514/s2"] ", Oct. 22, 1986, " ["100 Stat. 2095" -> "/us/stat/100/2095"] ", provided that:"
+    quoted "/us/pl/99/514/s2" {
+      p "“A taxpayer may elect (at such time and in such manner as the Secretary of the Treasury or his delegate shall prescribe) to determine the amount of his credit under section 37 [now 22] of the Internal Revenue Code of 1986 [formerly I.R.C. 1954] for his first taxable year beginning in 1976 under the provisions of such section as they existed before the amendment made by section 503 of the Tax Reform Act of 1976 [" ["Pub. L. 94–455" -> "/us/pl/94/455"] "].”"
+    }
+    hash "655dac0018dd5dd82484a8e65f8dc7ebde76fa4c2cc27bed94e763d486cfd8ad"
+  }
+  definition "/us/usc/t26/s22/b" {
+    term "qualified individual"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s22"
+    basis restated
+  }
+  definition "/us/usc/t26/s22/c/2/B/iii" {
+    term "disability income"
+    kind means
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s22/c/2/B"
+    basis restated
+  }
+  layers {
+    operative "cebac960d84e58931860d074cddc30acb38b31a8a937573125a432bcca68060a"
+    enacted "9c43048f679c57598a93ccc7e30a9ba6c1b82f94d8b936c17e56a01b79be6a2f"
+    editorial "c11848155e2083b98278489da2b340357f87d83fb7de49cbd3f27e92c8fa1b93"
+  }
+}

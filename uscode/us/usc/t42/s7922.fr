@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t42/s7922" {
+  within "/us/usc/t42/ch88/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7922" section {
+    num "7922" "§ 7922."
+    heading "Termination of authority of Secretary"
+    provision "/us/usc/t42/s7922/a" subsection {
+      num "a" "(a)"
+      heading "Exceptions; “byproduct material” defined"
+      provision "/us/usc/t42/s7922/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "The authority of the Secretary to perform remedial action under this subchapter shall terminate on September 30, 1998, except that—"
+        provision "/us/usc/t42/s7922/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "the authority of the Secretary to perform groundwater restoration activities under this subchapter is without limitation, and"
+          hash "40b5ce064de43282d3678f4018d8e2d6f7a05f521f746b6203c429c4eb7f181c"
+        }
+        provision "/us/usc/t42/s7922/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "the Secretary may continue operation of the disposal site in Mesa County, Colorado (known as the Cheney disposal cell) for receiving and disposing of residual radioactive material from processing sites and of byproduct material from property in the vicinity of the uranium milling site located in Monticello, Utah, until the Cheney disposal cell has been filled to the capacity for which it was designed, or September 30, 2031, whichever comes first."
+          hash "3edc704fc64d226f1007add8e8c0431e8c38733b9ae25e1d8dea055c856b904b"
+        }
+        hash "b93316be96ef8e1ee4be36c551d7d46ae8170b225643837532f0f9fdbacd8339"
+      }
+      provision "/us/usc/t42/s7922/a/2" paragraph {
+        num "2" "(2)"
+        content "For purposes of this subsection, the term “byproduct material” has the meaning given that term in " ["section 2014(e)(2) of this title" -> "/us/usc/t42/s2014/e/2"] "."
+        hash "b904a2d860bf3582992cdd9b7376081702d3066a35fd969e33a6b8406fe44e2b"
+      }
+      hash "f746e737a3df0fcb18527a16349ccf7dd2d5486ea523b0b7bd16c3c0cc905d03"
+    }
+    provision "/us/usc/t42/s7922/b" subsection {
+      num "b" "(b)"
+      heading "Authorization of appropriations"
+      content "The amounts authorized to be appropriated to carry out the purposes of this subchapter by the Secretary, the Administrator, the Commission, and the Secretary of the Interior shall not exceed such amounts as are established in annual authorization Acts for fiscal year 1979 and each fiscal year thereafter applicable to the Department of Energy. Any sums appropriated for the purposes of this subchapter shall be available until expended."
+      hash "5e4b54b28c9809cfe0aea73d8609f328831e4ac29dd699287b243c88c1013f9d"
+    }
+    hash "8aa13e51b33436dec5b850ec6807d57a3215b35a3c38556c07208e1c0149ff97"
+  }
+  credit "(" ["Pub. L. 95–604, title I, § 112" -> "/us/pl/95/604/tI/s112"] ", Nov. 8, 1978, " ["92 Stat. 3031" -> "/us/stat/92/3031"] "; " ["Pub. L. 100–616, § 3" -> "/us/pl/100/616/s3"] ", Nov. 5, 1988, " ["102 Stat. 3193" -> "/us/stat/102/3193"] "; " ["Pub. L. 102–486, title X, § 1031" -> "/us/pl/102/486/tX/s1031"] ", Oct. 24, 1992, " ["106 Stat. 2951" -> "/us/stat/106/2951"] "; " ["Pub. L. 104–259, § 2" -> "/us/pl/104/259/s2"] ", Oct. 9, 1996, " ["110 Stat. 3173" -> "/us/stat/110/3173"] "; " ["Pub. L. 116–260, div. Z, title XI, § 11002" -> "/us/pl/116/260/dZ/tXI/s11002"] ", Dec. 27, 2020, " ["134 Stat. 2612" -> "/us/stat/134/2612"] ".)"
+  note "/us/usc/t42/s7922/note/editorialNotes/pl.116.260/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2020—Subsec. (a)(1)(B). " ["Pub. L. 116–260" -> "/us/pl/116/260"] " substituted “September 30, 2031” for “September 30, 2023”."
+    p "1996—Subsec. (a). " ["Pub. L. 104–259" -> "/us/pl/104/259"] " amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The authority of the Secretary to perform remedial action under this subchapter shall terminate on September 30, 1996, except that the authority of the Secretary to perform groundwater restoration activities under this subchapter is without limitation.”"
+    p "1992—Subsec. (a). " ["Pub. L. 102–486" -> "/us/pl/102/486"] " substituted “1996” for “1994”."
+    p "1988—Subsec. (a). " ["Pub. L. 100–616" -> "/us/pl/100/616"] " amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The authority of the Secretary to perform remedial action under this subchapter shall terminate on the date seven years after the date of promulgation by the Administrator of general standards applicable to such remedial action unless such termination date is specifically extended by an Act of Congress enacted after November 8, 1978.”"
+    hash "5eab99d419bc25ba3595012137f7791f8afc4564cb3c04d45ea9afe384dc9016"
+  }
+  definition "/us/usc/t42/s7922/a/2" {
+    term "byproduct material"
+    kind borrowed
+    words "For purposes of this subsection"
+    region "/us/usc/t42/s7922/a"
+    basis restated
+    borrowed_from "/us/usc/t42/s2014/e/2"
+  }
+  layers {
+    operative "8aa13e51b33436dec5b850ec6807d57a3215b35a3c38556c07208e1c0149ff97"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d105b313143bd5dbe567b42cec2a3ca6f04439a35b72aca81e68ac419ca7d570"
+  }
+}

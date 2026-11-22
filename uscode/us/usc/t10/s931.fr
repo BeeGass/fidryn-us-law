@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t10/s931" {
+  within "/us/usc/t10/stA/ptII/ch47/schX"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s931" section {
+    num "931" "§ 931."
+    heading "Art. 131. Perjury"
+    chapeau "Any person subject to this chapter who in a judicial proceeding or in a course of justice willfully and corruptly—"
+    provision "/us/usc/t10/s931/1" paragraph {
+      num "1" "(1)"
+      content "upon a lawful oath or in any form allowed by law to be substituted for an oath, gives any false testimony material to the issue or matter of inquiry; or"
+      hash "626c6ea94436da24ab0cc2823606180a1088b87a322994e286671064c98448c3"
+    }
+    provision "/us/usc/t10/s931/2" paragraph {
+      num "2" "(2)"
+      content "in any declaration, certificate, verification, or statement under penalty of perjury as permitted under " ["section 1746 of title 28" -> "/us/usc/t28/s1746"] ", subscribes any false statement material to the issue or matter of inquiry;"
+      hash "2b7bd713d99668b2a97070c93dc43c5e3157bc1e5271ef70c13d7fb16231aced"
+    }
+    continuation "is guilty of perjury and shall be punished as a court-martial may direct."
+    hash "a643a13e2a79b34ea3f1d3538f2a1d9e3bc72b38a0cb5eb2ad6e33b5367b6bc1"
+  }
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 75" -> "/us/stat/70A/75"] "; " ["Pub. L. 94–550, § 3" -> "/us/pl/94/550/s3"] ", Oct. 18, 1976, " ["90 Stat. 2535" -> "/us/stat/90/2535"] "; " ["Pub. L. 97–295, § 1(13)" -> "/us/pl/97/295/s1/13"] ", Oct. 12, 1982, " ["96 Stat. 1289" -> "/us/stat/96/1289"] ".)"
+  note "/us/usc/t10/s931/note/ungrouped/nolaw/h.b54b08ece40664e9" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "931"
+        td "50:725."
+        td "May 5, 1950, ch. 169, § 1 (Art. 131), 64 Stat. 142."
+      }
+    }
+    p "The words “in a” are inserted before the words “course of justice”."
+    hash "b54b08ece40664e9583a11793529d079278f2dd4c1330ec0bf4fea4d585b1174"
+  }
+  note "/us/usc/t10/s931/note/editorialNotes/pl.97.295/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1982—Par. (2). " ["Pub. L. 97–295" -> "/us/pl/97/295"] " struck out “United States Code,” after “title 28,”."
+    p "1976—" ["Pub. L. 94–550" -> "/us/pl/94/550"] " divided existing provisions into an introductory phrase, par. (1), and a closing phrase, and added par. (2)."
+    hash "c2c4a88f289384a343ecfdbdc3c4f198d9433ff6321d59c95bc16adf3752cf62"
+  }
+  layers {
+    operative "a643a13e2a79b34ea3f1d3538f2a1d9e3bc72b38a0cb5eb2ad6e33b5367b6bc1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e77943626dc46b78bc196b43353d672e9be536c64f10bf5e255d9ca94c134dcd"
+  }
+}

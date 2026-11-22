@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t38/s7409" {
+  within "/us/usc/t38/ptV/ch74/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7409" section {
+    num "7409" "§ 7409."
+    heading "Contracts for scarce medical specialist services"
+    provision "/us/usc/t38/s7409/a" subsection {
+      num "a" "(a)"
+      content "The Secretary may enter into contracts with institutions and persons described in subsection (b) to provide scarce medical specialist services at Department facilities. Such services may include the services of physicians, dentists, podiatrists, optometrists, chiropractors, nurses, physician assistants, expanded-function dental auxiliaries, technicians, and other medical support personnel."
+      hash "ff0b1ab47fe24d8df231879265b8ae3fd78a25dd29b49994b622ad856f0211fc"
+    }
+    provision "/us/usc/t38/s7409/b" subsection {
+      num "b" "(b)"
+      chapeau "Institutions and persons with whom the Secretary may enter into contracts under subsection (a) are the following:"
+      provision "/us/usc/t38/s7409/b/1" paragraph {
+        num "1" "(1)"
+        content "Schools and colleges of medicine, osteopathy, dentistry, podiatry, optometry, and nursing."
+        hash "dc0a45130dfb0310803972ef578152fcd0a7143fdbc2a89a98ebe7c3dd178309"
+      }
+      provision "/us/usc/t38/s7409/b/2" paragraph {
+        num "2" "(2)"
+        content "Clinics."
+        hash "c555eca3298a58ff683c9082d97a04587c52ff3dac71f4dfffe0a0c8c4271bbe"
+      }
+      provision "/us/usc/t38/s7409/b/3" paragraph {
+        num "3" "(3)"
+        content "Any other group or individual capable of furnishing such scarce medical specialist services."
+        hash "cf720eb4c11476c0196b8abb01aaf4ccdf901cbcdf44b3869e31f13ec6488025"
+      }
+      hash "b0ae3592d3e6789c40cdb97ff8978c9d1ff8ec0253e6001156e3dba2f92dfff6"
+    }
+    hash "cec8f0d314aa4359f8de6db3396997b95028e38893dc98d1ce948a31db2e1088"
+  }
+  credit "(Added " ["Pub. L. 102–40, title IV, § 401(b)(2)" -> "/us/pl/102/40/tIV/s401/b/2"] ", May 7, 1991, " ["105 Stat. 229" -> "/us/stat/105/229"] "; amended " ["Pub. L. 108–170, title III, § 302(f)" -> "/us/pl/108/170/tIII/s302/f"] ", Dec. 6, 2003, " ["117 Stat. 2058" -> "/us/stat/117/2058"] ".)"
+  note "/us/usc/t38/s7409/note/editorialNotes/pl.102.40/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 4117 of this title" -> "/us/usc/t38/s4117"] " prior to the repeal of that section as part of the complete revision of chapter 73 of this title by " ["Pub. L. 102–40" -> "/us/pl/102/40"] "."
+    hash "b3d4e43f69ffe1301f82351e8f2862f2332caf7f0d6b7bef70f393e6d41c0c1e"
+  }
+  note "/us/usc/t38/s7409/note/editorialNotes/pl.108.170/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2003—Subsec. (a). " ["Pub. L. 108–170" -> "/us/pl/108/170"] " inserted “chiropractors,” after “optometrists,” in second sentence."
+    hash "ab36c8b7ba22fd2024c6c8b522e72f869d59376acdc9594224ee74c34ba659c8"
+  }
+  note "/us/usc/t38/s7409/note/statutoryNotes/pl.108.170/effective-date-of-2003-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2003 Amendment"
+    p "Amendment by " ["Pub. L. 108–170" -> "/us/pl/108/170"] " effective at end of 180-day period beginning on Dec. 6, 2003, see " ["section 302(h) of Pub. L. 108–170" -> "/us/pl/108/170/s302/h"] ", set out as a note under " ["section 7316 of this title" -> "/us/usc/t38/s7316"] "."
+    hash "a9cb4f5a4c8ef4ce6c91a24204ce86035836b7339f5be1562f5f851720e5f3ed"
+  }
+  layers {
+    operative "cec8f0d314aa4359f8de6db3396997b95028e38893dc98d1ce948a31db2e1088"
+    enacted "e6d15d63ccc0b7c0f0cccc7f7f8bcde1a20b02840f54cd7e963b42e743100547"
+    editorial "88517b9e8c8c46dc30bffd9188b83f0a5ad173d87043361c076d93e334849134"
+  }
+}

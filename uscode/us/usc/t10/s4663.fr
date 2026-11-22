@@ -1,0 +1,87 @@
+edition 2
+module "/us/usc/t10/s4663" {
+  within "/us/usc/t10/stA/ptV/sptH/ch363"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s4663" section {
+    num "4663" "§ 4663."
+    heading "Prohibition on contracting with covered entities that contract with lobbyists for Chinese military companies"
+    provision "/us/usc/t10/s4663/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition on Entering Into Contracts With Covered Entities.—"
+      content "Except as provided in subsection (c), the Secretary of Defense may not enter into a contract with an entity, a parent company of such entity, or a subsidiary of such entity is" mark "1" 1 " a party to a contract with a covered lobbyist."
+      hash "b87d2b388a9a022e18fdab71080ac5d99eb9ce23a609e62db45eae5dd05a12dc"
+    }
+    provision "/us/usc/t10/s4663/b" subsection {
+      num "b" "(b)"
+      heading "Exception.—"
+      content "The prohibition in subsection (a) shall not apply with respect to an entity that made reasonable inquires regarding the lobbying activities of another entity and determined such entity was not a covered lobbyist."
+      hash "28b25b512d834d8906531aafdd981fdee9e4b06781e13f9bcd49ba2cb117642b"
+    }
+    provision "/us/usc/t10/s4663/c" subsection {
+      num "c" "(c)"
+      heading "Waiver.—"
+      content "Upon notification to Congress, the Secretary of Defense may waive the requirements of this section."
+      hash "eb49083abe7b5c952d330dab2c0575392c581707c6d29ad03353bee57fe79ff8"
+    }
+    provision "/us/usc/t10/s4663/d" subsection {
+      num "d" "(d)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s4663/d/1" paragraph {
+        num "1" "(1)"
+        content "The term “covered lobbyist” means an entity that engages in lobbying activities for any entity determined to be a Chinese military company listed in accordance with section 1260H of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (" ["10 U.S.C. 113" -> "/us/usc/t10/s113"] " note)."
+        hash "63d443bec47b56ecbbcaf55db34939ef42a3ca600c767272fe6cdcbefc422b00"
+      }
+      provision "/us/usc/t10/s4663/d/2" paragraph {
+        num "2" "(2)"
+        content "The term “lobbying activities” has the meaning given in section 1045(c) of the National Defense Authorization Act for Fiscal Year 2018 (" ["10 U.S.C. 971" -> "/us/usc/t10/s971"] " note prec.)."
+        hash "7de23e74f8746946fe0c27284106d0801abc37f49a9d24df9567e748d243459c"
+      }
+      hash "75aeeb32660cbb636cdcc4d9ab043eb013c87ef46d63645452b322085762a3a1"
+    }
+    hash "e4987d2e6aae73cc46b94093970631c9bcc2ac6957ac2da56107fb160050448a"
+  }
+  credit "(Added " ["Pub. L. 118–159, div. A, title VIII, § 851(a)" -> "/us/pl/118/159/dA/tVIII/s851/a"] ", Dec. 23, 2024, " ["138 Stat. 1995" -> "/us/stat/138/1995"] ".)"
+  note "/us/usc/t10/s4663/note/editorialNotes/pl.116.283/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 1260H of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, referred to in subsec. (d)(1), is " ["section 1260H of Pub. L. 116–283" -> "/us/pl/116/283/s1260H"] ", which is set out as a note under " ["section 113 of this title" -> "/us/usc/t10/s113"] "."
+    p "Section 1045(c) of the National Defense Authorization Act for Fiscal Year 2018, referred to in subsec. (d)(2), is " ["section 1045(c) of Pub. L. 115–91" -> "/us/pl/115/91/s1045/c"] ", which is set out in a note preceding " ["section 971 of this title" -> "/us/usc/t10/s971"] "."
+    hash "a40a3728b0430bf0895c8d42123e61a3a7be03daf14616ae52f25551873788ff"
+  }
+  note "/us/usc/t10/s4663/note/statutoryNotes/pl.118.159/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 118–159, div. A, title VIII, § 851(b)" -> "/us/pl/118/159/dA/tVIII/s851/b"] ", Dec. 23, 2024, " ["138 Stat. 1995" -> "/us/stat/138/1995"] ", provided that:"
+    quoted "/us/pl/118/159/dA/tVIII/s851/b" {
+      p "“This section [enacting this section] and the amendments made by this section shall take effect on June 30, 2026.”"
+    }
+    hash "e234f949429a56501331c01dac34eda6162433394765e9e4e9a474b0d3cdea21"
+  }
+  footnote 1 "1" {
+    p "So in original."
+  }
+  definition "/us/usc/t10/s4663/d/1" {
+    term "covered lobbyist"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s4663"
+    basis enacted
+  }
+  definition "/us/usc/t10/s4663/d/2" {
+    term "lobbying activities"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s4663"
+    basis enacted
+    borrowed_from "/us/usc/t10/s971"
+  }
+  layers {
+    operative "e4987d2e6aae73cc46b94093970631c9bcc2ac6957ac2da56107fb160050448a"
+    enacted "b27977359700ad33d125e04284c080796011d4d202d8266818d6d2a3b22b9a0c"
+    editorial "0bdc206a07a53e5b7e68f59bff9605819e919a2439b60aca3ef381200d22b919"
+  }
+}

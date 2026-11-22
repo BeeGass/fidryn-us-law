@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s80" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s80" section {
+    num "80" "§ 80."
+    heading "Transferred"
+    status transferred
+    hash "18577d560f3d4b16039cc67385d3b83effbc29e683efe9da615192beaebd1d0d"
+  }
+  note "/us/usc/t2/s80/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 80 was editorially reclassified as " ["section 5309 of this title" -> "/us/usc/t2/s5309"] "."
+    hash "dfba64871fb0af80306bc10915d7cf4b9ac346bcd1eeb3dcbbc756bd19bc0626"
+  }
+  layers {
+    operative "18577d560f3d4b16039cc67385d3b83effbc29e683efe9da615192beaebd1d0d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fb723fc39847de838d7914434f41bfa6a724287263e02829e7bb10d154703be4"
+  }
+}

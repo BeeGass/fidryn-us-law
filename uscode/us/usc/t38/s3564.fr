@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t38/s3564" {
+  within "/us/usc/t38/ptIII/ch35/schVI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s3564" section {
+    num "3564" "§ 3564."
+    heading "Annual adjustment of amounts of educational assistance"
+    provision "/us/usc/t38/s3564/a" subsection {
+      num "a" "(a)"
+      chapeau "With respect to any fiscal year, the Secretary shall provide a percentage increase in the rates payable under sections 3532, 3534(b), and 3542(a) of this title equal to the percentage by which—"
+      provision "/us/usc/t38/s3564/a/1" paragraph {
+        num "1" "(1)"
+        content "the Consumer Price Index (all items, United States city average) for the 12-month period ending on the June 30 preceding the beginning of the fiscal year for which the increase is made, exceeds"
+        hash "85dde7f661f79e3a45811bc70134e66a6cf644235912d09c1a5d81f9228c69ce"
+      }
+      provision "/us/usc/t38/s3564/a/2" paragraph {
+        num "2" "(2)"
+        content "such Consumer Price Index for the 12-month period preceding the 12-month period described in paragraph (1)."
+        hash "7d525b628c170f69e9ee2fafe23716ecdd059cbc9afb4f0c9011defb6018e0ce"
+      }
+      hash "f83a9b8bb65d81df66593595e045031b1adc830b11736915ed503fec5da51ba9"
+    }
+    provision "/us/usc/t38/s3564/b" subsection {
+      num "b" "(b)"
+      content "Any increase under subsection (a) in a rate with respect to a fiscal year after fiscal year 2004 and before fiscal year 2014 shall be rounded down to the next lower whole dollar amount. Any such increase with respect to a fiscal year after fiscal year 2013 shall be rounded to the nearest whole dollar amount."
+      hash "fc9185928ca52d1f4e1fba97b6761c008ccbd89623183a4caf5897d3a4845fe9"
+    }
+    hash "dc05b0986c2dc48663e0c5a5ec51c9ccde93263b060c36b1cd1f562dc0d2f064"
+  }
+  credit "(Added " ["Pub. L. 106–419, title I, § 111(f)(1)(A)" -> "/us/pl/106/419/tI/s111/f/1/A"] ", Nov. 1, 2000, " ["114 Stat. 1831" -> "/us/stat/114/1831"] "; amended " ["Pub. L. 108–183, title III, § 304(b)" -> "/us/pl/108/183/tIII/s304/b"] ", Dec. 16, 2003, " ["117 Stat. 2660" -> "/us/stat/117/2660"] ".)"
+  note "/us/usc/t38/s3564/note/editorialNotes/pl.108.183/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2003—" ["Pub. L. 108–183" -> "/us/pl/108/183"] " designated existing provisions as subsec. (a), struck out “(rounded to the nearest dollar)” after “percentage increase”, and added subsec. (b)."
+    hash "d48b13c66f15ab7f38a9a4fdd3ffa4152a6d3202bca9faf5adafa0c35d7e3a13"
+  }
+  note "/us/usc/t38/s3564/note/statutoryNotes/pl.107.14/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 106–419, title I, § 111(f)(3)" -> "/us/pl/106/419/tI/s111/f/3"] ", Nov. 1, 2000, " ["114 Stat. 1831" -> "/us/stat/114/1831"] ", as amended by " ["Pub. L. 107–14, § 8(b)(1)" -> "/us/pl/107/14/s8/b/1"] ", June 5, 2001, " ["115 Stat. 36" -> "/us/stat/115/36"] ", provided that:"
+    quoted "/us/pl/107/14/s8/b/1" {
+      p "“Sections 3564 and 3687(d) of title 38, United States Code, as added by this subsection, shall take effect on October 1, 2001.”"
+    }
+    hash "806ebd6f737937e3aac76e247a34dc08d24f4a4d2d53b9c91257b0c4f52dd2a5"
+  }
+  layers {
+    operative "dc05b0986c2dc48663e0c5a5ec51c9ccde93263b060c36b1cd1f562dc0d2f064"
+    enacted "5b873a4d3b74944bc777a89773ca5b782f11a87e7883ebd2635795fddaaf3018"
+    editorial "b97d9c060e75acbfc15b9d2921bccae375e42233d9c2b743fa26e79bd4257a02"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s437d" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s437d" section {
+    num "437d" "§ 437d."
+    heading "Transferred"
+    status transferred
+    hash "557d3781af1bcecd6e3c22b444de90a0e2ff92c774a83cec57f218355af25c30"
+  }
+  note "/us/usc/t2/s437d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 437d was editorially reclassified as " ["section 30107 of Title 52" -> "/us/usc/t52/s30107"] ", Voting and Elections."
+    hash "743b4e3fbc085f943331a18b215d93faa9f00c1a197db4b2743770d984a954fe"
+  }
+  layers {
+    operative "557d3781af1bcecd6e3c22b444de90a0e2ff92c774a83cec57f218355af25c30"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a00579190468c11526a08350cf87f3bb1ab1b1fecac994cc58d4794c92a8ea75"
+  }
+}

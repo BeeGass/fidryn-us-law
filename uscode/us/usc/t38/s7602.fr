@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t38/s7602" {
+  within "/us/usc/t38/ptV/ch76/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7602" section {
+    num "7602" "§ 7602."
+    heading "Eligibility"
+    provision "/us/usc/t38/s7602/a" subsection {
+      num "a" "(a)"
+      provision "/us/usc/t38/s7602/a/1" paragraph {
+        num "1" "(1)"
+        content "To be eligible to participate in the Educational Assistance Program under subchapter II, III, VI, or IX of this chapter, an individual must be accepted for enrollment or be currently enrolled as a student at a qualifying educational institution in a course of education or training that is approved by the Secretary and that leads toward completion of a degree in a field of education or training for which a scholarship may be awarded under subchapter II of this chapter, for which tuition reimbursement may be provided under subchapter III of this chapter, or for which a scholarship may be awarded under subchapter VI or IX of this chapter, as the case may be."
+        hash "9f5950723589ca58922d90bedeefd501493d5dc60ceaa0286dd9789794ab8b2f"
+      }
+      provision "/us/usc/t38/s7602/a/2" paragraph {
+        num "2" "(2)"
+        content "A qualifying educational institution for purposes of this section is an educational institution that is in a State and that (as determined by the Secretary) is an accredited institution."
+        hash "343338807b8c1ff7756bcb8a14dafadd6db59371cbed5840dfa4f188d59b95aa"
+      }
+      hash "8e2cdf97e58f3d8b37cdacf9ddef7ee74b66a4561591ec5ccd6ab4ccbc477df4"
+    }
+    provision "/us/usc/t38/s7602/b" subsection {
+      num "b" "(b)"
+      content "An individual is not eligible to apply to participate in the Educational Assistance Program under subchapter II, III, VI, or IX of this chapter if the individual is obligated under any other Federal program to perform service after completion of the course of education or training of such individual referred to in subsection (a) of this section."
+      hash "2d4b80f1efffd24221721bf8648cc52cf020b7a2cf29b2af9d55a69ac6aed377"
+    }
+    hash "97473625e6dcc70a9fba46927bdb5acc21fb503502726548c330bd9f0ca21fb9"
+  }
+  credit "(Added " ["Pub. L. 100–322, title II, § 216(b)" -> "/us/pl/100/322/tII/s216/b"] ", May 20, 1988, " ["102 Stat. 518" -> "/us/stat/102/518"] ", § 4302; amended " ["Pub. L. 101–366, title II, § 205(c)(2)" -> "/us/pl/101/366/tII/s205/c/2"] ", Aug. 15, 1990, " ["104 Stat. 441" -> "/us/stat/104/441"] "; renumbered § 7602, " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; " ["Pub. L. 102–83, § 4(b)(1)" -> "/us/pl/102/83/s4/b/1"] ", (2)(E), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] ", 405; " ["Pub. L. 105–368, title VIII, § 805(2)" -> "/us/pl/105/368/tVIII/s805/2"] ", Nov. 11, 1998, " ["112 Stat. 3358" -> "/us/stat/112/3358"] "; " ["Pub. L. 116–171, title V, § 502(b)(1)(B)" -> "/us/pl/116/171/tV/s502/b/1/B"] ", Oct. 17, 2020, " ["134 Stat. 818" -> "/us/stat/134/818"] ".)"
+  note "/us/usc/t38/s7602/note/editorialNotes/pl.116.171/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2020—Subsec. (a)(1). " ["Pub. L. 116–171, § 502(b)(1)(B)(i)" -> "/us/pl/116/171/s502/b/1/B/i"] ", substituted “VI, or IX” for “or VI” and “subchapter VI or IX” for “subchapter VI”."
+    p "Subsec. (b). " ["Pub. L. 116–171, § 502(b)(1)(B)(ii)" -> "/us/pl/116/171/s502/b/1/B/ii"] ", substituted “VI, or IX” for “or VI”."
+    p "1998—Subsec. (a)(1). " ["Pub. L. 105–368, § 805(2)(A)" -> "/us/pl/105/368/s805/2/A"] ", substituted “subchapter II, III, or VI” for “subchapter I or II”, substituted “, for which” for “or for which”, and inserted before period at end “, or for which a scholarship may be awarded under subchapter VI of this chapter, as the case may be”."
+    p "Subsec. (b). " ["Pub. L. 105–368, § 805(2)(B)" -> "/us/pl/105/368/s805/2/B"] ", substituted “subchapter II, III, or VI” for “subchapter I or II”."
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4302 of this title" -> "/us/usc/t38/s4302"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Secretary” for “Administrator” in pars. (1) and (2)."
+    p "1990—Subsecs. (a)(1), (b). " ["Pub. L. 101–366" -> "/us/pl/101/366"] " inserted “under subchapter I or II of this chapter” after “Educational Assistance Program”."
+    hash "e202a604042a4aaeb278e28ada9a0a332043228cd8d763e4ccc3e74f8c288697"
+  }
+  layers {
+    operative "97473625e6dcc70a9fba46927bdb5acc21fb503502726548c330bd9f0ca21fb9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cf0e416df4df4d530b8101bbe759c5d247ecc22e13185b9612808762b454463a"
+  }
+}

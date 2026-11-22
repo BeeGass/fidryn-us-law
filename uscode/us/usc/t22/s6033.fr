@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t22/s6033" {
+  within "/us/usc/t22/ch69A/schI"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s6033" section {
+    num "6033" "§ 6033."
+    heading "Prohibition against indirect financing of Cuba"
+    provision "/us/usc/t22/s6033/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition"
+      content "Notwithstanding any other provision of law, no loan, credit, or other financing may be extended knowingly by a United States national, a permanent resident alien, or a United States agency to any person for the purpose of financing transactions involving any confiscated property the claim to which is owned by a United States national as of March 12, 1996, except for financing by the United States national owning such claim for a transaction permitted under United States law."
+      hash "c42b4f843f1fedcf2f279d7ff8d92d0786d7cffe0a80f512f60d8792df62ea4b"
+    }
+    provision "/us/usc/t22/s6033/b" subsection {
+      num "b" "(b)"
+      heading "Suspension and termination of prohibition"
+      provision "/us/usc/t22/s6033/b/1" paragraph {
+        num "1" "(1)"
+        heading "Suspension"
+        content "The President is authorized to suspend the prohibition contained in subsection (a) upon a determination made under " ["section 6063(c)(1) of this title" -> "/us/usc/t22/s6063/c/1"] " that a transition government in Cuba is in power."
+        hash "d3c8a169ca29b42673a3015b20c7284cacae41b558b8ff128237e977459b18cf"
+      }
+      provision "/us/usc/t22/s6033/b/2" paragraph {
+        num "2" "(2)"
+        heading "Termination"
+        content "The prohibition contained in subsection (a) shall cease to apply on the date on which the economic embargo of Cuba terminates as provided in " ["section 6064 of this title" -> "/us/usc/t22/s6064"] "."
+        hash "293de2e594f9f1c8f70a0bfb7bfe2e4fa7e8b2a0b31f98b893f452abbb6d4634"
+      }
+      hash "cf52035265877fb289a3b97d82ccd3fa5cd55dbc06ff8cc0be4bed5391caf834"
+    }
+    provision "/us/usc/t22/s6033/c" subsection {
+      num "c" "(c)"
+      heading "Penalties"
+      content "Violations of subsection (a) shall be punishable by such civil penalties as are applicable to violations of the Cuban Assets Control Regulations set forth in part 515 of title 31, Code of Federal Regulations."
+      hash "9279fa3f82d4a9345c0e15bd317031670fad21466a7ebd165a1d08dd41fa5daf"
+    }
+    provision "/us/usc/t22/s6033/d" subsection {
+      num "d" "(d)"
+      heading "Definitions"
+      chapeau "As used in this section—"
+      provision "/us/usc/t22/s6033/d/1" paragraph {
+        num "1" "(1)"
+        content "the term “permanent resident alien” means an alien lawfully admitted for permanent residence into the United States; and"
+        hash "72bd669d54b18de870d8834a139428852332cd086be0148920f8903773d9fc18"
+      }
+      provision "/us/usc/t22/s6033/d/2" paragraph {
+        num "2" "(2)"
+        content "the term “United States agency” has the meaning given the term “agency” in " ["section 551(1) of title 5" -> "/us/usc/t5/s551/1"] "."
+        hash "6a74f4a49d0f60729c94b55dc42c79568b43d060734509989d3c9a98b8310b84"
+      }
+      hash "efcd67aa37d622d57cb7f7c9874ec6e2c7de09af90f678f4ccc36b5d00d3cc8f"
+    }
+    hash "0b059cacfc8663ae4a7a85a5168301a3227f54f85848b616ae4261b0b904f5bd"
+  }
+  credit "(" ["Pub. L. 104–114, title I, § 103" -> "/us/pl/104/114/tI/s103"] ", Mar. 12, 1996, " ["110 Stat. 794" -> "/us/stat/110/794"] ".)"
+  definition "/us/usc/t22/s6033/d/1" {
+    term "permanent resident alien"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t22/s6033"
+    basis restated
+  }
+  definition "/us/usc/t22/s6033/d/2" {
+    term "United States agency"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t22/s6033"
+    basis restated
+    borrowed_from "/us/usc/t5/s551/1"
+  }
+  layers {
+    operative "0b059cacfc8663ae4a7a85a5168301a3227f54f85848b616ae4261b0b904f5bd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f8917aa1bdc532022a8f7c65771a90c1a6cb25559f742549106f6dcee1a22aab"
+  }
+}

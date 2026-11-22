@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s111b" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s111b" section {
+    num "111b" "§ 111b."
+    heading "Transferred"
+    status transferred
+    hash "352e09a9f5ec0e69a40535c0fdf69c73bad92248bbb942ca272d57f3056b585c"
+  }
+  note "/us/usc/t2/s111b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 111b was editorially reclassified as " ["section 4103 of this title" -> "/us/usc/t2/s4103"] "."
+    hash "d6ba9089f5dccdae078c136846ddf037f30fed824e029fb345da20b1537d33ce"
+  }
+  layers {
+    operative "352e09a9f5ec0e69a40535c0fdf69c73bad92248bbb942ca272d57f3056b585c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4f938ec9f7530b062542eaa6d496060d3185e5cb09eeea746ede15c2fccfd227"
+  }
+}

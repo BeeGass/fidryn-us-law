@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t38/s7652" {
+  within "/us/usc/t38/ptV/ch76/schV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7652" section {
+    num "7652" "§ 7652."
+    heading "Eligibility: individuals entitled to benefits under the GI Bill program for members of the Selected Reserve"
+    chapeau "The Secretary of Veterans Affairs may not approve an application under " ["section 7603 of this title" -> "/us/usc/t38/s7603"] " of an individual applying to receive assistance under this subchapter unless—"
+    provision "/us/usc/t38/s7652/1" paragraph {
+      num "1" "(1)"
+      content "the individual is entitled to benefits under chapter 106 of title 10; and"
+      hash "9bbdd2e1e642a29626af9534e9a5afe66e514a9687e8e14d7890fb84c7ac1457"
+    }
+    provision "/us/usc/t38/s7652/2" paragraph {
+      num "2" "(2)"
+      content "the score of the individual on the Armed Forces Qualification Test was above the 50th percentile."
+      hash "96591e9561ada991b3c9140543f675273a2a470b757f36d6b4395bbd115ce099"
+    }
+    hash "d53db3aed75370ea68328c33effe4927c2b2f18a7fbc0ef60c8d3c21fd0b2808"
+  }
+  credit "(Added " ["Pub. L. 101–366, title II, § 205(a)(1)" -> "/us/pl/101/366/tII/s205/a/1"] ", Aug. 15, 1990, " ["104 Stat. 440" -> "/us/stat/104/440"] ", § 4352; renumbered § 7652 and amended " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239.)"
+  note "/us/usc/t38/s7652/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4352 of this title" -> "/us/usc/t38/s4352"] " as this section and substituted “7603” for “4303” in introductory provisions."
+    hash "99ff51a939560bf49edadf6af7686cb69a77028688d3c59052b27753b41613d3"
+  }
+  layers {
+    operative "d53db3aed75370ea68328c33effe4927c2b2f18a7fbc0ef60c8d3c21fd0b2808"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d80d5757008526d240cdf557cea47d3ec5280a9e1a2dd81cddbdb1348e4e0775"
+  }
+}

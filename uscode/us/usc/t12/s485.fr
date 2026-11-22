@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t12/s485" {
+  within "/us/usc/t12/ch3/schXV"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s485" section {
+    num "485" "§ 485."
+    heading "Examination of Federal reserve banks"
+    content "The Board of Governors of the Federal Reserve System shall, at least once each year, order an examination of each Federal reserve bank, and upon joint application of ten member banks the Board of Governors of the Federal Reserve System shall order a special examination and report of the condition of any Federal reserve bank."
+    hash "44ad0b79d8b2f7dde30499cabbd50969c698f2606849bf80025ab73f50ea99b9"
+  }
+  credit "(R.S. § 5240 (par.); " ["Feb. 19, 1875, ch. 89" -> "/us/act/1875-02-19/ch89"] ", " ["18 Stat. 329" -> "/us/stat/18/329"] "; " ["Dec. 23, 1913, ch. 6, § 21" -> "/us/act/1913-12-23/ch6/s21"] ", " ["38 Stat. 272" -> "/us/stat/38/272"] "; " ["Aug. 23, 1935, ch. 614" -> "/us/act/1935-08-23/ch614"] ", title II, § 203(a), " ["49 Stat. 704" -> "/us/stat/49/704"] ".)"
+  note "/us/usc/t12/s485/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 5240 derived from " ["act June 3, 1864, ch. 106, § 54" -> "/us/act/1864-06-03/ch106/s54"] ", " ["13 Stat. 116" -> "/us/stat/13/116"] ", which was part of the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    p "Section is comprised of seventh par. of R.S. § 5240, as amended. See Codification note set out under " ["section 481 of this title" -> "/us/usc/t12/s481"] "."
+    hash "2f9a6d9214b95226557ea85f49cb59deda91946e46ba712831c3c4b24ba3f5dc"
+  }
+  note "/us/usc/t12/s485/note/statutoryNotes/nolaw/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System."
+    hash "0eeba8c016d07929da394241902b7f2f7307bb5da841a7dcaae40c6502e76f36"
+  }
+  layers {
+    operative "44ad0b79d8b2f7dde30499cabbd50969c698f2606849bf80025ab73f50ea99b9"
+    enacted "777074976a4d837bafa16993ce766f0ac5132a923e459497bf80452acd1960e9"
+    editorial "fab8c77b8cda06aded01bf735c9c37972650b606773641904c9645d4fb2cf8d0"
+  }
+}

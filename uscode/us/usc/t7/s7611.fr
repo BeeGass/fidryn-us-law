@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t7/s7611" {
+  within "/us/usc/t7/ch103/schI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7611" section {
+    num "7611" "§ 7611."
+    heading "Standards for Federal funding of agricultural research, extension, and education"
+    provision "/us/usc/t7/s7611/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "The Secretary shall ensure that agricultural research, extension, or education activities described in subsection (b) address a concern that—"
+      provision "/us/usc/t7/s7611/a/1" paragraph {
+        num "1" "(1)"
+        content "is a priority, as determined under " ["section 7612(a) of this title" -> "/us/usc/t7/s7612/a"] "; and"
+        hash "642937432d30f69cc65c056ede09388a65a3f362f1cb9bc975408c8017517aab"
+      }
+      provision "/us/usc/t7/s7611/a/2" paragraph {
+        num "2" "(2)"
+        content "has national, multistate, or regional significance."
+        hash "2e9a3b158603a2f9480aaa5bd9e1c92cab10a3226248f9c06470e5a891db546a"
+      }
+      hash "1173466ef68ac1908d6803b1c72e88063cdce4f09b072c35fb34a3b30fc10b01"
+    }
+    provision "/us/usc/t7/s7611/b" subsection {
+      num "b" "(b)"
+      heading "Application"
+      chapeau "Subsection (a) applies to—"
+      provision "/us/usc/t7/s7611/b/1" paragraph {
+        num "1" "(1)"
+        content "research activities conducted by the Agricultural Research Service; and"
+        hash "851b2c5a77d2ebc8255952a5474bef50405b81b7c0fc7890f01de6c7ffcd44b3"
+      }
+      provision "/us/usc/t7/s7611/b/2" paragraph {
+        num "2" "(2)"
+        content "research, extension, or education activities administered, on a competitive basis, by the National Institute of Food and Agriculture."
+        hash "ad76a1f7b4630025741d4bf2c13e9ecba94c0926be741833fc06e4f538231f07"
+      }
+      hash "d0620ad01794ad5bddd018b71f8b7b29de5239371c39dc69bff7c3dd342b6116"
+    }
+    hash "92710de20d5b30f6148a616f790d8f6d73dd0fa695bae71c7c717728843376bf"
+  }
+  credit "(" ["Pub. L. 105–185, title I, § 101" -> "/us/pl/105/185/tI/s101"] ", June 23, 1998, " ["112 Stat. 526" -> "/us/stat/112/526"] "; " ["Pub. L. 110–234, title VII, § 7511(c)(29)" -> "/us/pl/110/234/tVII/s7511/c/29"] ", May 22, 2008, " ["122 Stat. 1270" -> "/us/stat/122/1270"] "; " ["Pub. L. 110–246, § 4(a)" -> "/us/pl/110/246/s4/a"] ", title VII, § 7511(c)(29), June 18, 2008, " ["122 Stat. 1664" -> "/us/stat/122/1664"] ", 2031.)"
+  note "/us/usc/t7/s7611/note/editorialNotes/pl.110.234/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p ["Pub. L. 110–234" -> "/us/pl/110/234"] " and " ["Pub. L. 110–246" -> "/us/pl/110/246"] " made identical amendments to this section. The amendments by " ["Pub. L. 110–234" -> "/us/pl/110/234"] " were repealed by " ["section 4(a) of Pub. L. 110–246" -> "/us/pl/110/246/s4/a"] "."
+    hash "f41cc99595b3f594d0ee2650c9f5bd2e4c2d5e02188c5268bb71c71d2cef5155"
+  }
+  note "/us/usc/t7/s7611/note/editorialNotes/pl.110.246/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2008—Subsec. (b)(2). " ["Pub. L. 110–246, § 7511(c)(29)" -> "/us/pl/110/246/s7511/c/29"] ", substituted “National Institute of Food and Agriculture” for “Cooperative State Research, Education, and Extension Service”."
+    hash "9430b0f98f5e822aecc673c51370811770d8d891f7c7e3f589d7c8d3ec6e38c4"
+  }
+  note "/us/usc/t7/s7611/note/statutoryNotes/pl.110.234/effective-date-of-2008-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2008 Amendment"
+    p "Amendment of this section and repeal of " ["Pub. L. 110–234" -> "/us/pl/110/234"] " by " ["Pub. L. 110–246" -> "/us/pl/110/246"] " effective May 22, 2008, the date of enactment of " ["Pub. L. 110–234" -> "/us/pl/110/234"] ", except as otherwise provided, see " ["section 4 of Pub. L. 110–246" -> "/us/pl/110/246/s4"] ", set out as an Effective Date note under " ["section 8701 of this title" -> "/us/usc/t7/s8701"] "."
+    p "Amendment by " ["section 7511(c)(29) of Pub. L. 110–246" -> "/us/pl/110/246/s7511/c/29"] " effective Oct. 1, 2009, see " ["section 7511(c) of Pub. L. 110–246" -> "/us/pl/110/246/s7511/c"] ", set out as a note under " ["section 1522 of this title" -> "/us/usc/t7/s1522"] "."
+    hash "fde7589a8d85d64914fabb5ac3ddffa31f6f594f8b72671fa811b4f5b8ce198d"
+  }
+  layers {
+    operative "92710de20d5b30f6148a616f790d8f6d73dd0fa695bae71c7c717728843376bf"
+    enacted "4640a53b58e5d6c091df5724b2077b71a98bedbec7e44ad18f5239ebdca640db"
+    editorial "425cc851aa738955bcf271cf4e6e08368ba30b4c9f95bbeddee353416d025df3"
+  }
+}

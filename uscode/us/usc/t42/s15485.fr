@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s15485" {
+  within "/us/usc/t42/ch146/schIII/ptA"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s15485" section {
+    num "15485" "§ 15485."
+    heading "Transferred"
+    status transferred
+    hash "7d47758ba71ee0ef41bfc661a5700bf9e5aa821c3e317b32dccc56d67abf4c0e"
+  }
+  note "/us/usc/t42/s15485/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 15485 was editorially reclassified as " ["section 21085 of Title 52" -> "/us/usc/t52/s21085"] ", Voting and Elections."
+    hash "72d4f0d17cfedbc9674da40add11b3ea3817921165f68476642c168596486d6a"
+  }
+  layers {
+    operative "7d47758ba71ee0ef41bfc661a5700bf9e5aa821c3e317b32dccc56d67abf4c0e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a861a2ae10383261849dddd8b58d25b2718a7bc85af9fe1a21a24ba1bad6dc34"
+  }
+}

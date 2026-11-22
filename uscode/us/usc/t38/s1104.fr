@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t38/s1104" {
+  within "/us/usc/t38/ptII/ch11/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1104" section {
+    num "1104" "§ 1104."
+    heading "Cost-of-living adjustments"
+    provision "/us/usc/t38/s1104/a" subsection {
+      num "a" "(a)"
+      content "In the computation of cost-of-living adjustments for fiscal years 1998 through 2013 in the rates of, and dollar limitations applicable to, compensation payable under this chapter, such adjustments shall be made by a uniform percentage that is no more than the percentage equal to the social security increase for that fiscal year, with all increased monthly rates and limitations (other than increased rates or limitations equal to a whole dollar amount) rounded down to the next lower whole dollar amount."
+      hash "1847ce0e8bc3becceae2bd96e93e019c783d94d84ead1eab86052cf3f38e36ca"
+    }
+    provision "/us/usc/t38/s1104/b" subsection {
+      num "b" "(b)"
+      content "For purposes of this section, the term “social security increase” means the percentage by which benefit amounts payable under title II of the Social Security Act (" ["42 U.S.C. 401" -> "/us/usc/t42/s401"] " et seq.) are increased for any fiscal year as a result of a determination under section 215(i) of such Act (" ["42 U.S.C. 415(i)" -> "/us/usc/t42/s415/i"] ")."
+      hash "e3052d1bf744112f166583dc22f9b82d8dfc7dcb5a65f420d1691ad01901bfdb"
+    }
+    hash "5c8541ae702cb111c05883b869503b21312035ff71084a4cbf3c79e7fc160ae1"
+  }
+  credit "(Added " ["Pub. L. 105–33, title VIII, § 8031(a)(1)" -> "/us/pl/105/33/tVIII/s8031/a/1"] ", Aug. 5, 1997, " ["111 Stat. 668" -> "/us/stat/111/668"] ", § 1103; renumbered § 1104, " ["Pub. L. 105–368, title X, § 1005(a)" -> "/us/pl/105/368/tX/s1005/a"] ", Nov. 11, 1998, " ["112 Stat. 3364" -> "/us/stat/112/3364"] "; amended " ["Pub. L. 107–103, title II, § 205" -> "/us/pl/107/103/tII/s205"] ", Dec. 27, 2001, " ["115 Stat. 990" -> "/us/stat/115/990"] "; " ["Pub. L. 108–183, title VII, § 706" -> "/us/pl/108/183/tVII/s706"] ", Dec. 16, 2003, " ["117 Stat. 2672" -> "/us/stat/117/2672"] ".)"
+  note "/us/usc/t38/s1104/note/editorialNotes/act.1935-08-14.ch531/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Social Security Act, referred to in subsec. (b), is " ["act Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", " ["49 Stat. 620" -> "/us/stat/49/620"] ". Title II of the Act is classified generally to subchapter II (§ 401 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] " and Tables."
+    hash "e3679139063bc101d3b3ca53711459b72cf95105bffc5275bef75aba41df0878"
+  }
+  note "/us/usc/t38/s1104/note/editorialNotes/pl.108.183/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2003—Subsec. (a). " ["Pub. L. 108–183" -> "/us/pl/108/183"] " substituted “2013” for “2011”."
+    p "2001—Subsec. (a). " ["Pub. L. 107–103" -> "/us/pl/107/103"] " substituted “2011” for “2002”."
+    p "1998—" ["Pub. L. 105–368" -> "/us/pl/105/368"] " renumbered " ["section 1103 of this title" -> "/us/usc/t38/s1103"] " as this section."
+    hash "0fe69870695ce2c93185dab70004a0d16c9133aeb777daf9b7dbc08189ab1257"
+  }
+  definition "/us/usc/t38/s1104/b" {
+    term "social security increase"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t38/s1104"
+    basis enacted
+  }
+  layers {
+    operative "5c8541ae702cb111c05883b869503b21312035ff71084a4cbf3c79e7fc160ae1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bc4edc3734449a9ac69d48d133c20fddbee4d1f2d59c170d88b7868df841cc94"
+  }
+}

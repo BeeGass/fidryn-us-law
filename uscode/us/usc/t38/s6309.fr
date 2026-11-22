@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t38/s6309" {
+  within "/us/usc/t38/ptIV/ch63/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s6309" section {
+    num "6309" "§ 6309."
+    heading "Biennial report to Congress"
+    provision "/us/usc/t38/s6309/a" subsection {
+      num "a" "(a)"
+      heading "Report Required.—"
+      content "The Secretary shall, not later than December 1 of every even-numbered year (beginning in 2008), submit to Congress a report on the outreach activities carried out by the Department."
+      hash "85fcebf334efa028002d27ae0e0288312a4681ddb2e3436b9526c8141ffda7ed"
+    }
+    provision "/us/usc/t38/s6309/b" subsection {
+      num "b" "(b)"
+      heading "Content.—"
+      chapeau "Each report under this section shall include the following:"
+      provision "/us/usc/t38/s6309/b/1" paragraph {
+        num "1" "(1)"
+        content "A description of the implementation during the preceding fiscal year of the current biennial plan under " ["section 6302 of this title" -> "/us/usc/t38/s6302"] "."
+        hash "ce1f65f23546868f6ac92259ad6134fb1e017c379fc80e13992fefb9dd43c309"
+      }
+      provision "/us/usc/t38/s6309/b/2" paragraph {
+        num "2" "(2)"
+        content "Recommendations for the improvement or more effective administration of the outreach activities of the Department."
+        hash "f3bbdc18aeecd99129e3b73dca9bf5c286fab15ca8097a640064ee3661752786"
+      }
+      hash "a75aae9ac231cbb2e75fb1a6696c9377667ae1c06f7a71b510aa277dfb48b804"
+    }
+    hash "30b4d61456c1dfcaed217893807d68223f4e6671e7009c59dc4e8cbd17b3761f"
+  }
+  credit "(Added " ["Pub. L. 109–233, title IV, § 402(a)" -> "/us/pl/109/233/tIV/s402/a"] ", June 15, 2006, " ["120 Stat. 410" -> "/us/stat/120/410"] ", § 6308; renumbered § 6309, " ["Pub. L. 118–210, title III, § 302(a)(1)" -> "/us/pl/118/210/tIII/s302/a/1"] ", Jan. 2, 2025, " ["138 Stat. 2789" -> "/us/stat/138/2789"] ".)"
+  note "/us/usc/t38/s6309/note/editorialNotes/pl.109.233/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 7726 of this title" -> "/us/usc/t38/s7726"] " prior to repeal by " ["Pub. L. 109–233" -> "/us/pl/109/233"] "."
+    hash "ea3a5c69bc62836f740c732bf79f6723eb7e0da5f3f5eb6ad722e89c8e9929ed"
+  }
+  note "/us/usc/t38/s6309/note/editorialNotes/pl.118.210/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 118–210" -> "/us/pl/118/210"] " renumbered " ["section 6308 of this title" -> "/us/usc/t38/s6308"] " as this section."
+    hash "5a257be93a0abd41c18f71406659ce35218a2ea8170deb3d71106682ecc52be3"
+  }
+  layers {
+    operative "30b4d61456c1dfcaed217893807d68223f4e6671e7009c59dc4e8cbd17b3761f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "41906bf2e240ad6b618d41f2b2f055733969ae35f58ab361e71d4ce9177eea51"
+  }
+}

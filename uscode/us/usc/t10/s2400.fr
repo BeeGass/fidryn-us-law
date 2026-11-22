@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t10/s2400" {
+  within "/us/usc/t10/stA/ptIV/ch141"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2400" section {
+    num "2400" "[§ 2400."
+    heading "Renumbered § 4231]"
+    status renumbered
+    hash "3635c2b60a7c3dccc6894916feb49abcc3173b857ca5c5130547bf7d3d5592e5"
+  }
+  note "/us/usc/t10/s2400/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 2400 was renumbered " ["section 4864 of this title" -> "/us/usc/t10/s4864"] "."
+    hash "0c005d09aa41bf198c82aeed91dc38c2cc8159de3ee1e074138f48845f292531"
+  }
+  layers {
+    operative "3635c2b60a7c3dccc6894916feb49abcc3173b857ca5c5130547bf7d3d5592e5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "38571cf5c090ba32e749714e44b2eb298eba9cb542a21a459c28fa0337d09668"
+  }
+}

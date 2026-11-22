@@ -1,0 +1,449 @@
+edition 2
+module "/us/usc/t2/s901a" {
+  within "/us/usc/t2/ch20/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s901a" section {
+    num "901a" "§ 901a."
+    heading "Enforcement of budget goal"
+    chapeau "Discretionary appropriations and direct spending accounts shall be reduced in accordance with this section as follows:"
+    provision "/us/usc/t2/s901a/1" paragraph {
+      num "1" "(1)"
+      heading "Calculation of total deficit reduction"
+      chapeau "OMB shall calculate the amount of the deficit reduction required by this section for each of fiscal years 2013 through 2021 by—"
+      provision "/us/usc/t2/s901a/1/A" subparagraph {
+        num "A" "(A)"
+        content "starting with $1,200,000,000,000;"
+        hash "35b38478a00f2325b2bf513246046d01b45894bd64cfa5acd2428fd32d2c68be"
+      }
+      provision "/us/usc/t2/s901a/1/B" subparagraph {
+        num "B" "(B)"
+        content "subtracting the amount of deficit reduction achieved by the enactment of a joint committee bill, as provided in section 401(b)(3)(B)(i)(II) of the Budget Control Act of 2011;"
+        hash "ed7c3d0893d7a4a9ce23e3020d78775032e997fdbd7054b3bd458debfc68a119"
+      }
+      provision "/us/usc/t2/s901a/1/C" subparagraph {
+        num "C" "(C)"
+        content "reducing the difference by 18 percent to account for debt service;"
+        hash "32fc3fbb339442cf6915ef2c0df65873b933dc14889e83b95638db08b3067740"
+      }
+      provision "/us/usc/t2/s901a/1/D" subparagraph {
+        num "D" "(D)"
+        content "dividing the result by 9; and"
+        hash "21fe85eb620f291c8003361b16f4136c9492150189a53781038e0c76ea6fe066"
+      }
+      provision "/us/usc/t2/s901a/1/E" subparagraph {
+        num "E" "(E)"
+        content "for fiscal year 2013, reducing the amount calculated under subparagraphs (A) through (D) by $24,000,000,000."
+        hash "11076854c6d9e13ca496966c1fea5afead4e86d8b838163f35aa026042d5bf78"
+      }
+      hash "2e5311b8b29fa74c121cbf06b258f398b4c1c295071a4d8f240a245a4da632d9"
+    }
+    provision "/us/usc/t2/s901a/2" paragraph {
+      num "2" "(2)"
+      heading "Allocation to functions"
+      content "On March 1, 2013, for fiscal year 2013, and in its sequestration preview report for fiscal years 2014 through 2021 pursuant to " ["section 904(c) of this title" -> "/us/usc/t2/s904/c"] ", OMB shall allocate half of the total reduction calculated pursuant to paragraph (1) for that year to discretionary appropriations and direct spending accounts within function 050 (defense function) and half to accounts in all other functions (nondefense functions)."
+      hash "51847abc6800254b3797876b74ef9935cef837c3e75cf476d503d4b9624688ee"
+    }
+    provision "/us/usc/t2/s901a/3" paragraph {
+      num "3" "(3)"
+      heading "Defense function reduction"
+      chapeau "OMB shall calculate the reductions to discretionary appropriations and direct spending for each of fiscal years 2013 through 2021 for defense function spending as follows:"
+      provision "/us/usc/t2/s901a/3/A" subparagraph {
+        num "A" "(A)"
+        heading "Discretionary"
+        chapeau "OMB shall calculate the reduction to discretionary appropriations by—"
+        provision "/us/usc/t2/s901a/3/A/i" clause {
+          num "i" "(i)"
+          content "taking the total reduction for the defense function allocated for that year under paragraph (2);"
+          hash "2efa983fb84a2360290c92028477a26f9466eb3a3124f057139ffe2026e1d6ff"
+        }
+        provision "/us/usc/t2/s901a/3/A/ii" clause {
+          num "ii" "(ii)"
+          content "multiplying by the discretionary spending limit for the revised security category for that year; and"
+          hash "ef872f2aa8664feb9c7c2d7a0b3dd24e5a2f75856ebfc56cb65196a1a5583355"
+        }
+        provision "/us/usc/t2/s901a/3/A/iii" clause {
+          num "iii" "(iii)"
+          content "dividing by the sum of the discretionary spending limit for the security category and OMB’s baseline estimate of nonexempt outlays for direct spending programs within the defense function for that year."
+          hash "989569434d56a521498436db27db0cfa89bf01b2884c5665b8ea58aab40b2310"
+        }
+        hash "37852e3aa24a52ce22bdd44ab206051257aed0c11ac2fa26a7c21ee55f5e950d"
+      }
+      provision "/us/usc/t2/s901a/3/B" subparagraph {
+        num "B" "(B)"
+        heading "Direct spending"
+        content "OMB shall calculate the reduction to direct spending by taking the total reduction for the defense function required for that year under paragraph (2) and subtracting the discretionary reduction calculated pursuant to subparagraph (A)."
+        hash "2d9e45e7ef7cb4e3f83cbe9397eabcc8dcf64ed96f7e1c3a9dc0fffe7c4fbda8"
+      }
+      hash "4cde8d03d970e6ad7e1a9a82f8fc37b7c51ad4d8cd5a4423a8a1c83d6d473e01"
+    }
+    provision "/us/usc/t2/s901a/4" paragraph {
+      num "4" "(4)"
+      heading "Nondefense function reduction"
+      chapeau "OMB shall calculate the reduction to discretionary appropriations and to direct spending for each of fiscal years 2013 through 2021 for programs in nondefense functions as follows:"
+      provision "/us/usc/t2/s901a/4/A" subparagraph {
+        num "A" "(A)"
+        heading "Discretionary"
+        chapeau "OMB shall calculate the reduction to discretionary appropriations by—"
+        provision "/us/usc/t2/s901a/4/A/i" clause {
+          num "i" "(i)"
+          content "taking the total reduction for nondefense functions allocated for that year under paragraph (2);"
+          hash "f1ad9fba955abb80379ceea281b6420f0e0e02f67cdbba7f4e7dec65583e770f"
+        }
+        provision "/us/usc/t2/s901a/4/A/ii" clause {
+          num "ii" "(ii)"
+          content "multiplying by the discretionary spending limit for the revised nonsecurity category for that year; and"
+          hash "06b2bc0115c3d61fad26b939495ece5f368df98fca896cbbfe69205e170fc1da"
+        }
+        provision "/us/usc/t2/s901a/4/A/iii" clause {
+          num "iii" "(iii)"
+          content "dividing by the sum of the discretionary spending limit for the revised nonsecurity category and OMB’s baseline estimate of nonexempt outlays for direct spending programs in nondefense functions for that year."
+          hash "5b4cee50af15a0ceba0fb3430fc4b6788052ad2a0c8df5764bbe7030eafdc0ce"
+        }
+        hash "f22121997f2b0ae3fc311e9441ac37ccbb1d54cdb7e5fe82e351bf911989ed0f"
+      }
+      provision "/us/usc/t2/s901a/4/B" subparagraph {
+        num "B" "(B)"
+        heading "Direct spending"
+        content "OMB shall calculate the reduction to direct spending programs by taking the total reduction for nondefense functions required for that year under paragraph (2) and subtracting the discretionary reduction calculated pursuant to subparagraph (A)."
+        hash "be54d17176a147f9c7adfe147f19877c324bdc272ad409ff9d471e5895c2ecde"
+      }
+      hash "50256472b759c2508543b1a1553b80c20b96edd1334515ce8e8d8b98de67b749"
+    }
+    provision "/us/usc/t2/s901a/5" paragraph {
+      num "5" "(5)"
+      heading "Implementing discretionary reductions"
+      provision "/us/usc/t2/s901a/5/A" subparagraph {
+        num "A" "(A)"
+        heading "Fiscal year 2013"
+        chapeau "On March 1, 2013, for fiscal year 2013, OMB shall calculate and the President shall order a sequestration, effective upon issuance and under the procedures set forth in " ["section 903(f) of this title" -> "/us/usc/t2/s903/f"] ", to reduce each account within the security category or nonsecurity category by a dollar amount calculated by multiplying the baseline level of budgetary resources in that account at that time by a uniform percentage necessary to achieve—"
+        provision "/us/usc/t2/s901a/5/A/i" clause {
+          num "i" "(i)"
+          content "for the revised security category, an amount equal to the defense function discretionary reduction calculated pursuant to paragraph (3); and"
+          hash "fb90734b169ce3a545783e0f9673aa0bd59f1e1f6b729992f9ef3c6278aa5e7d"
+        }
+        provision "/us/usc/t2/s901a/5/A/ii" clause {
+          num "ii" "(ii)"
+          content "for the revised nonsecurity category, an amount equal to the nondefense function discretionary reduction calculated pursuant to paragraph (4)."
+          hash "eb00f50c32d287ff159b42383664603323e64dac5e2034a9c118545c681bbb8c"
+        }
+        hash "33e90b93c31e26728dd7c53e1804dc9de3c83b9a364ece00a545a3fae282f8cd"
+      }
+      provision "/us/usc/t2/s901a/5/B" subparagraph {
+        num "B" "(B)"
+        heading "Fiscal years 2014–2021"
+        chapeau "Except as provided by paragraphs (10), (11), (12), and (13), on the date of the submission of its sequestration preview report for fiscal years 2014 through 2021 pursuant to " ["section 904(c) of this title" -> "/us/usc/t2/s904/c"] " for each of fiscal years 2014 through 2021, OMB shall reduce the discretionary spending limit—"
+        provision "/us/usc/t2/s901a/5/B/i" clause {
+          num "i" "(i)"
+          content "for the revised security category by the amount of the defense function discretionary reduction calculated pursuant to paragraph (3); and"
+          hash "68ab089748b6c3991facdd267001697695d712ca2e9ca985abdd25600630d702"
+        }
+        provision "/us/usc/t2/s901a/5/B/ii" clause {
+          num "ii" "(ii)"
+          content "for the revised nonsecurity category by the amount of the nondefense function discretionary reduction calculated pursuant to paragraph (4)."
+          hash "3b3dcb9618f3deaec6c4b46f82adf6c5d501ff98ccd561a4721d2fbc7d791c39"
+        }
+        hash "51848bfed7d766f2f4b81be951ce95224f8a2ce2c8ce6458923cf2bc40519124"
+      }
+      hash "b5ee594ce8767ca81b830164fbba42f0b12713888fc8945db7b19a6921f98565"
+    }
+    provision "/us/usc/t2/s901a/6" paragraph {
+      num "6" "(6)"
+      heading "Implementing direct spending reductions"
+      provision "/us/usc/t2/s901a/6/A" subparagraph {
+        num "A" "(A)"
+        content "On the date specified in paragraph (2) during each applicable year, OMB shall prepare and the President shall order a sequestration, effective upon issuance, of nonexempt direct spending to achieve the direct spending reduction calculated pursuant to paragraphs (3) and (4). When implementing the sequestration of direct spending pursuant to this paragraph, OMB shall follow the procedures specified in " ["section 935 of this title" -> "/us/usc/t2/s935"] ", the exemptions specified in " ["section 905 of this title" -> "/us/usc/t2/s905"] ", and the special rules specified in " ["section 906 of this title" -> "/us/usc/t2/s906"] ", except that the percentage reduction for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] " shall not be more than 2 percent for a fiscal year."
+        hash "e1631033da386ff4c088e7b8f307f4acd3c01d0547cf4ef07a2717efe2192429"
+      }
+      provision "/us/usc/t2/s901a/6/B" subparagraph {
+        num "B" "(B)"
+        chapeau "On the date on which the President submits the budget under " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] " for each of fiscal years 2022 through 2031, the President shall order a sequestration, effective upon issuance such that—"
+        provision "/us/usc/t2/s901a/6/B/i" clause {
+          num "i" "(i)"
+          content "the percentage reduction for nonexempt direct spending for the defense function is the same percent as the percentage reduction for nonexempt direct spending for the defense function for fiscal year 2021 calculated under paragraph (3)(B); and"
+          hash "5858896bf911e4b424f7b7999d968f342451e46f31785d0b16ab0f70b5d2ae89"
+        }
+        provision "/us/usc/t2/s901a/6/B/ii" clause {
+          num "ii" "(ii)"
+          content "the percentage reduction for nonexempt direct spending for nondefense functions is the same percent as the percentage reduction for nonexempt direct spending for nondefense functions for fiscal year 2021 calculated under paragraph (4)(B)."
+          hash "2ba4244ccdbba6ebcc07a6466458be90cbd7d9a30aaf4c41f8925b2e13a40ce4"
+        }
+        hash "0ebfc6095a0462994157d386822665e5dc78d504d77ac0fd52645555141dbc2d"
+      }
+      provision "/us/usc/t2/s901a/6/C" subparagraph {
+        num "C" "(C)"
+        content "Notwithstanding the 2 percent limit specified in subparagraph (A) for payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", the sequestration order of the President under such subparagraph for fiscal year 2022 shall be applied to such payments so that with respect to the period beginning on April 1, 2022, and ending on June 30, 2022, the payment reduction shall be 1.0 percent."
+        hash "1d01133f6d8e5766657c438ee65348d1441f6e48ddc3db713f4b580c58410e97"
+      }
+      provision "/us/usc/t2/s901a/6/D" subparagraph {
+        num "D" "(D)"
+        chapeau "On the date on which the President submits the budget under " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] " for fiscal year 2032, the President shall order a sequestration of payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", effective upon issuance, such that, notwithstanding the 2 percent limit specified in subparagraph (A) for such payments—"
+        provision "/us/usc/t2/s901a/6/D/i" clause {
+          num "i" "(i)"
+          content "with respect to the first 11 months in which such order is effective for such fiscal year, the payment reduction shall be 2.0 percent; and"
+          hash "6f36553f4e2b9906c122bbb85e27d8f310c0be2bc7727585a912ce40b131ff7f"
+        }
+        provision "/us/usc/t2/s901a/6/D/ii" clause {
+          num "ii" "(ii)"
+          content "with respect to the last 1 month in which such order is effective for such fiscal year, the payment reduction shall be 0 percent."
+          hash "83331267d9a35141b198e1359caddf5912a8ae7e976da7798447b52e124bc788"
+        }
+        hash "958a1c016d09f9e8c92e5f07b19c88274b57bf1d8661d90f618c7fb8ea081a30"
+      }
+      provision "/us/usc/t2/s901a/6/E" subparagraph {
+        num "E" "(E)"
+        chapeau "The sequestration order issued by the President under subparagraph (D) shall also include, effective upon issuance, that—"
+        provision "/us/usc/t2/s901a/6/E/i" clause {
+          num "i" "(i)"
+          content "the percentage reduction for nonexempt direct spending for the defense function is 4.0 percent; and"
+          hash "05dfb78d8f7a1cb4d5bc0e55aaa327a7ed38e78e0b5deb4a89065c160d88f975"
+        }
+        provision "/us/usc/t2/s901a/6/E/ii" clause {
+          num "ii" "(ii)"
+          content "except as provided in subparagraph (D), the percentage reduction for nonexempt direct spending for nondefense functions is 2.8 percent."
+          hash "d36ebf4003b63ccf5486d6da2a46a0b97ea19482b9879e1663e148f4652a08b7"
+        }
+        hash "6c840f7aa864be071dd48406e4acead06fe49e374e8505684f5470ecbe2f3ab0"
+      }
+      hash "eee34eb208cc8e887c0a2215837ae8d6f757b5b706e52896b983aa9b5eb5ca68"
+    }
+    provision "/us/usc/t2/s901a/7" paragraph {
+      num "7" "(7)"
+      heading "Adjustment for Medicare"
+      content "If the percentage reduction for the Medicare programs would exceed 2 percent for a fiscal year in the absence of paragraph (6), OMB shall increase the reduction for all other discretionary appropriations and direct spending under paragraph (4) by a uniform percentage to a level sufficient to achieve the reduction required by paragraph (4) in the non-defense function."
+      hash "373f2238d7a1a0d7e291669d2274d52d11c173ae3e90b3d1b4d7a07b030ff552"
+    }
+    provision "/us/usc/t2/s901a/8" paragraph {
+      num "8" "(8)"
+      heading "Implementation of reductions"
+      content "Any reductions imposed under this section shall be implemented in accordance with " ["section 906(k) of this title" -> "/us/usc/t2/s906/k"] "."
+      hash "f6d7f0fa3db6c663079d7518e03ecebdfc95378c17ddc0f641c51121fa821944"
+    }
+    provision "/us/usc/t2/s901a/9" paragraph {
+      num "9" "(9)"
+      heading "Report"
+      content "On the dates specified in paragraph (2), OMB shall submit a report to Congress containing information about the calculations required under this section, the adjusted discretionary spending limits, a listing of the reductions required for each nonexempt direct spending account, and any other data and explanations that enhance public understanding of this title" mark "1" 1 " and actions taken under it."
+      hash "f56755a2153edad72cd438eba461e105b6513b3046c6842945f17ffde27152fc"
+    }
+    provision "/us/usc/t2/s901a/10" paragraph {
+      num "10" "(10)"
+      heading "Implementing direct spending reductions for fiscal years 2014 and 2015"
+      provision "/us/usc/t2/s901a/10/A" subparagraph {
+        num "A" "(A)"
+        content "OMB shall make the calculations necessary to implement the direct spending reductions calculated pursuant to paragraphs (3) and (4) without regard to the amendment made to " ["section 901(c) of this title" -> "/us/usc/t2/s901/c"] " revising the discretionary spending limits for fiscal years 2014 and 2015 by the Bipartisan Budget Act of 2013."
+        hash "6f87e32b6ba475d77dc52b48ba4dbca752d0bf70eefe245b129fa89152368c38"
+      }
+      provision "/us/usc/t2/s901a/10/B" subparagraph {
+        num "B" "(B)"
+        content "Paragraph (5)(B) shall not be implemented for fiscal years 2014 and 2015."
+        hash "8c65e1e7aeb2660c2129b9b53e31ea5e32d8060683ad833e88458f9112172d2f"
+      }
+      hash "250a2c77b2f250a4355f0ca432b191330c187af85938345c7c88ac721facce3b"
+    }
+    provision "/us/usc/t2/s901a/11" paragraph {
+      num "11" "(11)"
+      heading "Implementing direct spending reductions for fiscal years 2016 and 2017"
+      provision "/us/usc/t2/s901a/11/A" subparagraph {
+        num "A" "(A)"
+        content "OMB shall make the calculations necessary to implement the direct spending reductions calculated pursuant to paragraphs (3) and (4) without regard to the amendment made to " ["section 901(c) of this title" -> "/us/usc/t2/s901/c"] " revising the discretionary spending limits for fiscal years 2016 and 2017 by the Bipartisan Budget Act of 2015."
+        hash "dddb7b8160cccbfbce3414aa7197668ccc502946c52b2195deb53886e43c67eb"
+      }
+      provision "/us/usc/t2/s901a/11/B" subparagraph {
+        num "B" "(B)"
+        content "Paragraph (5)(B) shall not be implemented for fiscal years 2016 and 2017."
+        hash "8dbe143806568523508652fa59ac57e7c31126a8005e0a2f2531e8a596030b56"
+      }
+      hash "81c069a6fd218fdf0a998ea19b8c19e78192b8b4ac45ed9988652da59888e23e"
+    }
+    provision "/us/usc/t2/s901a/12" paragraph {
+      num "12" "(12)"
+      heading "Implementing direct spending reductions for fiscal years 2018 and 2019"
+      provision "/us/usc/t2/s901a/12/A" subparagraph {
+        num "A" "(A)"
+        content "OMB shall make the calculations necessary to implement the direct spending reductions calculated pursuant to paragraphs (3) and (4) without regard to the amendment made to " ["section 901(c) of this title" -> "/us/usc/t2/s901/c"] " revising the discretionary spending limits for fiscal years 2018 and 2019 by the Bipartisan Budget Act of 2018."
+        hash "6a910d8acb9a8d9c78580cbe7532f78dd477b15c31946b96438fb81d37613a99"
+      }
+      provision "/us/usc/t2/s901a/12/B" subparagraph {
+        num "B" "(B)"
+        content "Paragraph (5)(B) shall not be implemented for fiscal years 2018 and 2019."
+        hash "f52efcb57bdecd809bd1a68c7720e267f1c776507b5bef16ac0582411532e9da"
+      }
+      hash "f4c4d1a036b1998a9cb02e8ef995abcc77583699ef189e1c806ff90ee9f3d1db"
+    }
+    provision "/us/usc/t2/s901a/13" paragraph {
+      num "13" "(13)"
+      heading "Implementing direct spending reductions for fiscal years 2020 and 2021"
+      provision "/us/usc/t2/s901a/13/A" subparagraph {
+        num "A" "(A)"
+        content "OMB shall make the calculations necessary to implement the direct spending reductions calculated pursuant to paragraphs (3) and (4) without regard to the amendment made to " ["section 901(c) of this title" -> "/us/usc/t2/s901/c"] " revising the discretionary spending limits for fiscal years 2020 and 2021 by the Bipartisan Budget Act of 2019."
+        hash "9982cfe8bce3d220a4855ecedfcf07e1d9b2c58be12c760152721ae0b4d10cf5"
+      }
+      provision "/us/usc/t2/s901a/13/B" subparagraph {
+        num "B" "(B)"
+        content "Paragraph (5)(B) shall not be implemented for fiscal years 2020 and 2021."
+        hash "a868d35db87b704cf0e435036e2c92734a63f4bd4b2a9b001f30cac0702a5e46"
+      }
+      hash "ca6f34ab0c45dcaa6a880ee7cfed24cbd34582ff357c17ffd40f7f30ff07e342"
+    }
+    hash "1646055eb46207211334217e05335d1405865bbbfb6006949c635b1aad1d7e1b"
+  }
+  credit "(" ["Pub. L. 99–177, title II, § 251A" -> "/us/pl/99/177/tII/s251A"] ", as added " ["Pub. L. 112–25, title III, § 302(a)" -> "/us/pl/112/25/tIII/s302/a"] ", Aug. 2, 2011, " ["125 Stat. 256" -> "/us/stat/125/256"] "; amended " ["Pub. L. 112–240, title IX, § 901(a)" -> "/us/pl/112/240/tIX/s901/a"] ", (c), Jan. 2, 2013, " ["126 Stat. 2370" -> "/us/stat/126/2370"] "; " ["Pub. L. 113–67, div. A, title I, § 101(b)" -> "/us/pl/113/67/dA/tI/s101/b"] ", (c), (d)(2), div. B, title II, § 1205, Dec. 26, 2013, " ["127 Stat. 1167" -> "/us/stat/127/1167"] ", 1168, 1200; " ["Pub. L. 113–82, § 1" -> "/us/pl/113/82/s1"] ", Feb. 15, 2014, " ["128 Stat. 1009" -> "/us/stat/128/1009"] "; " ["Pub. L. 113–93, title II, § 222" -> "/us/pl/113/93/tII/s222"] ", Apr. 1, 2014, " ["128 Stat. 1077" -> "/us/stat/128/1077"] "; " ["Pub. L. 114–74, title I, § 101(b)" -> "/us/pl/114/74/tI/s101/b"] ", (c), Nov. 2, 2015, " ["129 Stat. 586" -> "/us/stat/129/586"] "; " ["Pub. L. 115–123, div. C, title I, § 30101(b)" -> "/us/pl/115/123/dC/tI/s30101/b"] ", (c), Feb. 9, 2018, " ["132 Stat. 123" -> "/us/stat/132/123"] "; " ["Pub. L. 116–37, title I, § 101(d)" -> "/us/pl/116/37/tI/s101/d"] ", title IV, § 402, Aug. 2, 2019, " ["133 Stat. 1050" -> "/us/stat/133/1050"] ", 1058; " ["Pub. L. 116–136, div. A, title III, § 3709(b)" -> "/us/pl/116/136/dA/tIII/s3709/b"] ", Mar. 27, 2020, " ["134 Stat. 422" -> "/us/stat/134/422"] "; " ["Pub. L. 117–7, § 1(b)" -> "/us/pl/117/7/s1/b"] ", Apr. 14, 2021, " ["135 Stat. 251" -> "/us/stat/135/251"] "; " ["Pub. L. 117–58, div. I, § 90001" -> "/us/pl/117/58/dI/s90001"] ", Nov. 15, 2021, " ["135 Stat. 1341" -> "/us/stat/135/1341"] "; " ["Pub. L. 117–71, § 2(b)" -> "/us/pl/117/71/s2/b"] ", Dec. 10, 2021, " ["135 Stat. 1506" -> "/us/stat/135/1506"] "; " ["Pub. L. 117–328, div. FF, title IV, § 4163" -> "/us/pl/117/328/dFF/tIV/s4163"] ", Dec. 29, 2022, " ["136 Stat. 5931" -> "/us/stat/136/5931"] "; " ["Pub. L. 118–31, div. A, title XVIII, § 1852" -> "/us/pl/118/31/dA/tXVIII/s1852"] ", Dec. 22, 2023, " ["137 Stat. 709" -> "/us/stat/137/709"] "; " ["Pub. L. 118–42, div. G, title III, § 303" -> "/us/pl/118/42/dG/tIII/s303"] ", Mar. 9, 2024, " ["138 Stat. 452" -> "/us/stat/138/452"] "; " ["Pub. L. 118–47, div. G, title I, § 109" -> "/us/pl/118/47/dG/tI/s109"] ", Mar. 23, 2024, " ["138 Stat. 857" -> "/us/stat/138/857"] "; " ["Pub. L. 119–4, div. B, title II, § 2211" -> "/us/pl/119/4/dB/tII/s2211"] ", Mar. 15, 2025, " ["139 Stat. 44" -> "/us/stat/139/44"] "; " ["Pub. L. 119–37, div. F, title II, § 6213" -> "/us/pl/119/37/dF/tII/s6213"] ", Nov. 12, 2025, " ["139 Stat. 634" -> "/us/stat/139/634"] ".)"
+  note "/us/usc/t2/s901a/note/editorialNotes/pl.112.25/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 401(b)(3)(B)(i)(II) of the Budget Control Act of 2011, referred to in par. (1)(B), is " ["section 401(b)(3)(B)(i)(II) of title IV of Pub. L. 112–25" -> "/us/pl/112/25/tIV/s401/b/3/B/i/II"] ", which is set out in a note under " ["section 900 of this title" -> "/us/usc/t2/s900"] "."
+    p "This title, referred to in par. (9), means title II (§ 200 et seq.) of " ["Pub. L. 99–177" -> "/us/pl/99/177"] ", Dec. 12, 1985, " ["99 Stat. 1038" -> "/us/stat/99/1038"] ", known as the Balanced Budget and Emergency Deficit Control Act of 1985. For complete classification of this Act to the Code, see Short Title note set out under " ["section 900 of this title" -> "/us/usc/t2/s900"] " and Tables."
+    p "The Bipartisan Budget Act of 2013, referred to in par. (10)(A), is div. A of " ["Pub. L. 113–67" -> "/us/pl/113/67"] ", Dec. 26, 2013, " ["127 Stat. 1165" -> "/us/stat/127/1165"] ". For complete classification of this Act to the Code, see Short Title of 2013 Amendment note set out under " ["section 900 of this title" -> "/us/usc/t2/s900"] " and Tables."
+    p "The Bipartisan Budget Act of 2015, referred to in par. (11)(A), is " ["Pub. L. 114–74" -> "/us/pl/114/74"] ", Nov. 2, 2015, " ["129 Stat. 584" -> "/us/stat/129/584"] ". For complete classification of this Act to the Code, see Short Title of 2015 Amendment note set out under " ["section 1 of Title 26" -> "/us/usc/t26/s1"] ", Internal Revenue Code, and Tables."
+    p "The Bipartisan Budget Act of 2018, referred to in par. (12)(A), is " ["Pub. L. 115–123" -> "/us/pl/115/123"] ", Feb. 9, 2018, " ["132 Stat. 64" -> "/us/stat/132/64"] ". For complete classification of this Act to the Code, see Short Title of 2018 Amendment note set out under " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] ", The Public Health and Welfare, and Tables."
+    p "The Bipartisan Budget Act of 2019, referred to in par. (13)(A), is " ["Pub. L. 116–37" -> "/us/pl/116/37"] ", Aug. 2, 2019, " ["133 Stat. 1049" -> "/us/stat/133/1049"] ". For complete classification of this Act to the Code, see Short Title of 2019 Amendment note set out under " ["section 900 of this title" -> "/us/usc/t2/s900"] " and Tables."
+    hash "61cba99291df5705341dd7f95774a842d43d1d268e8fa7de4f765bad0e213140"
+  }
+  note "/us/usc/t2/s901a/note/editorialNotes/pl.99.177/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 901a, " ["Pub. L. 99–177, title II, § 251A" -> "/us/pl/99/177/tII/s251A"] ", as added " ["Pub. L. 103–322, title XXXI, § 310001(g)(1)" -> "/us/pl/103/322/tXXXI/s310001/g/1"] ", Sept. 13, 1994, " ["108 Stat. 2104" -> "/us/stat/108/2104"] ", related to sequestration with respect to Violent Crime Reduction Trust Fund, prior to repeal by " ["Pub. L. 105–33, title X, § 10204(a)(1)" -> "/us/pl/105/33/tX/s10204/a/1"] ", Aug. 5, 1997, " ["111 Stat. 702" -> "/us/stat/111/702"] "."
+    hash "08665419d0f9c708ba36615709d0b74b5dea72dfcc510c05eed22a38d508fc8b"
+  }
+  note "/us/usc/t2/s901a/note/editorialNotes/pl.119.37/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Par. (6)(D)(i). " ["Pub. L. 119–37, § 6213(1)" -> "/us/pl/119/37/s6213/1"] ", substituted “11 months” for “10 months”."
+    p ["Pub. L. 119–4, § 2211(1)" -> "/us/pl/119/4/s2211/1"] ", substituted “10 months” for “8 months”."
+    p "Par. (6)(D)(ii). " ["Pub. L. 119–37, § 6213(2)" -> "/us/pl/119/37/s6213/2"] ", substituted “1 month” for “2 months”."
+    p ["Pub. L. 119–4, § 2211(2)" -> "/us/pl/119/4/s2211/2"] ", substituted “2 months” for “4 months”."
+    p "2024—Par. (6)(D)(i). " ["Pub. L. 118–42, § 303(1)" -> "/us/pl/118/42/s303/1"] ", substituted “8 months” for “7 months”."
+    p "Par. (6)(D)(ii). " ["Pub. L. 118–42, § 303(2)" -> "/us/pl/118/42/s303/2"] ", substituted “4 months” for “5 months”."
+    p "Par. (6)(E). " ["Pub. L. 118–47" -> "/us/pl/118/47"] " added subpar. (E)."
+    p "2023—Par. (6)(D)(i). " ["Pub. L. 118–31, § 1852(1)" -> "/us/pl/118/31/s1852/1"] ", substituted “7 months” for “6 months”."
+    p "Par. (6)(D)(ii). " ["Pub. L. 118–31, § 1852(2)" -> "/us/pl/118/31/s1852/2"] ", substituted “last 5 months” for “second 6 months”."
+    p "2022—Par. (6)(B). " ["Pub. L. 117–328, § 4163(1)" -> "/us/pl/117/328/s4163/1"] ", in introductory provisions, substituted “On the date on which the President submits the budget under " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] "” for “On the dates OMB issues its sequestration preview reports” and struck out “pursuant to " ["section 904(c) of this title" -> "/us/usc/t2/s904/c"] ",” before “the President shall order a sequestration”."
+    p "Par. (6)(C). " ["Pub. L. 117–328, § 4163(2)" -> "/us/pl/117/328/s4163/2"] ", realigned margins."
+    p "Par. (6)(D). " ["Pub. L. 117–328, § 4163(3)" -> "/us/pl/117/328/s4163/3"] ", (4), added subpar. (D) and struck out former subpar. (D) which read as follows: “Notwithstanding the 2 percent limit specified in subparagraph (A) for payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", the sequestration order of the President under such subparagraph for fiscal year 2030 shall be applied to such payments so that—"
+    p "“(i) with respect to the first 6 months in which such order is effective for such fiscal year, the payment reduction shall be 2.25 percent; and"
+    p "“(ii) with respect to the second 6 months in which such order is so effective for such fiscal year, the payment reduction shall be 3 percent.”"
+    p "Par. (6)(E). " ["Pub. L. 117–328, § 4163(3)" -> "/us/pl/117/328/s4163/3"] ", struck out subpar. (E) which read as follows: “Notwithstanding the 2 percent limit specified in subparagraph (A) for payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", the sequestration order of the President under such subparagraph for fiscal year 2031 shall be applied to such payments so that—"
+    p "“(i) with respect to the first 6 months in which such order is effective for such fiscal year, the payment reduction shall be 4.0 percent; and"
+    p "“(ii) with respect to the second 6 months in which such order is so effective for such fiscal year, the payment reduction shall be 0 percent.”"
+    p "2021—Par. (6)(B). " ["Pub. L. 117–58, § 90001(1)" -> "/us/pl/117/58/s90001/1"] ", substituted “2031” for “2030” in introductory provisions."
+    p "Par. (6)(C). " ["Pub. L. 117–71, § 2(b)(2)" -> "/us/pl/117/71/s2/b/2"] ", added subpar. (C). Former subpar. (C) redesignated (E)."
+    p ["Pub. L. 117–58, § 90001(2)(A)" -> "/us/pl/117/58/s90001/2/A"] ", substituted “2031” for “2030” in introductory provisions."
+    p "Par. (6)(C)(i). " ["Pub. L. 117–58, § 90001(2)(B)" -> "/us/pl/117/58/s90001/2/B"] ", substituted “6” for “5 ½”, “4.0” for “2.0”, and “; and” for semicolon at end."
+    p ["Pub. L. 117–7, § 1(b)(1)" -> "/us/pl/117/7/s1/b/1"] ", substituted “first 5 ½ months” for “first 6 months” and “2.0 percent” for “4.0 percent” and struck out “and” at end."
+    p "Par. (6)(C)(ii). " ["Pub. L. 117–58, § 90001(2)(C)" -> "/us/pl/117/58/s90001/2/C"] ", substituted “second 6 months” for “6-month period beginning on the day after the last day of the period described in clause (i)”, “0” for “4.0”, and a period for “; and” at end."
+    p ["Pub. L. 117–7, § 1(b)(2)" -> "/us/pl/117/7/s1/b/2"] ", substituted “6-month period beginning on the day after the last day of the period described in clause (i)” for “second 6 months” and “4.0 percent; and” for “0.0 percent.”"
+    p "Par. (6)(C)(iii). " ["Pub. L. 117–58, § 90001(2)(D)" -> "/us/pl/117/58/s90001/2/D"] ", struck out cl. (iii) which read as follows: “with respect to the remaining ½ month in which such order is so effective for such fiscal year, the payment reduction shall be 0.0 percent.”"
+    p ["Pub. L. 117–7, § 1(b)(3)" -> "/us/pl/117/7/s1/b/3"] ", added cl. (iii)."
+    p "Par. (6)(D). " ["Pub. L. 117–71, § 2(b)(2)" -> "/us/pl/117/71/s2/b/2"] ", added subpar. (D)."
+    p "Par. (6)(E). " ["Pub. L. 117–71, § 2(b)(1)" -> "/us/pl/117/71/s2/b/1"] ", redesignated subpar. (C) as (E)."
+    p "2020—Par. (6)(B). " ["Pub. L. 116–136, § 3709(b)(1)" -> "/us/pl/116/136/s3709/b/1"] ", substituted “through 2030” for “through 2029” in introductory provisions."
+    p "Par. (6)(C). " ["Pub. L. 116–136, § 3709(b)(2)" -> "/us/pl/116/136/s3709/b/2"] ", substituted “fiscal year 2030” for “fiscal year 2029” in introductory provisions."
+    p "2019—Par. (5)(B). " ["Pub. L. 116–37, § 101(d)(1)" -> "/us/pl/116/37/s101/d/1"] ", substituted “(12), and (13)” for “and (12)” in introductory provisions."
+    p "Par. (6)(B). " ["Pub. L. 116–37, § 402(1)" -> "/us/pl/116/37/s402/1"] ", substituted “fiscal years 2022 through 2029” for “fiscal years 2022 through 2027” in introductory provisions."
+    p "Par. (6)(C). " ["Pub. L. 116–37, § 402(2)" -> "/us/pl/116/37/s402/2"] ", substituted “fiscal year 2029” for “fiscal year 2027” in introductory provisions."
+    p "Par. (13). " ["Pub. L. 116–37, § 101(d)(2)" -> "/us/pl/116/37/s101/d/2"] ", added par. (13)."
+    p "2018—Par. (5)(B). " ["Pub. L. 115–123, § 30101(b)(1)" -> "/us/pl/115/123/s30101/b/1"] ", substituted “, (11), and (12)” for “and (11)” in introductory provisions."
+    p "Par. (6)(B). " ["Pub. L. 115–123, § 30101(c)(1)" -> "/us/pl/115/123/s30101/c/1"] ", substituted “for each of fiscal years 2022 through 2027” for “for fiscal year 2022, for fiscal year 2023, for fiscal year 2024, and for fiscal year 2025” in introductory provisions."
+    p "Par. (6)(C). " ["Pub. L. 115–123, § 30101(c)(2)" -> "/us/pl/115/123/s30101/c/2"] ", substituted “fiscal year 2027” for “fiscal year 2025” in introductory provisions."
+    p "Par. (12). " ["Pub. L. 115–123, § 30101(b)(2)" -> "/us/pl/115/123/s30101/b/2"] ", added par. (12)."
+    p "2015—Par. (5)(B). " ["Pub. L. 114–74, § 101(b)(1)" -> "/us/pl/114/74/s101/b/1"] ", substituted “paragraphs (10) and (11)” for “paragraph (10)”."
+    p "Par. (6)(B). " ["Pub. L. 114–74, § 101(c)(1)" -> "/us/pl/114/74/s101/c/1"] ", in introductory provisions, substituted “for fiscal year 2024, and for fiscal year 2025” for “and for fiscal year 2024”."
+    p "Par. (6)(C), (D). " ["Pub. L. 114–74, § 101(c)(2)" -> "/us/pl/114/74/s101/c/2"] ", (3), redesignated subpar. (D) as (C), substituted “fiscal year 2025” for “fiscal year 2024” in introductory provisions, and struck out former subpar. (C) which read as follows: “Notwithstanding the 2 percent limit specified in subparagraph (A) for payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", the sequestration order of the President under such subparagraph for fiscal year 2023 shall be applied to such payments so that—"
+    p "“(i) with respect to the first 6 months in which such order is effective for such fiscal year, the payment reduction shall be 2.90 percent; and"
+    p "“(ii) with respect to the second 6 months in which such order is so effective for such fiscal year, the payment reduction shall be 1.11 percent.”"
+    p "Par. (11). " ["Pub. L. 114–74, § 101(b)(2)" -> "/us/pl/114/74/s101/b/2"] ", added par. (11)."
+    p "2014—Par. (6)(B). " ["Pub. L. 113–82" -> "/us/pl/113/82"] " substituted “, for fiscal year 2023, and for fiscal year 2024” for “and for fiscal year 2023”."
+    p "Par. (6)(D). " ["Pub. L. 113–93" -> "/us/pl/113/93"] " added subpar. (D)."
+    p "2013—" ["Pub. L. 113–67, § 101(d)(2)(A)" -> "/us/pl/113/67/s101/d/2/A"] ", in introductory provisions substituted “Discretionary appropriations and direct spending accounts shall be reduced in accordance with this section as follows:” for “Unless a joint committee bill achieving an amount greater than $1,200,000,000,000 in deficit reduction as provided in section 401(b)(3)(B)(i)(II) of the Budget Control Act of 2011 is enacted by January 15, 2012, the discretionary spending limits listed in " ["section 901(c) of this title" -> "/us/usc/t2/s901/c"] " shall be revised, and discretionary appropriations and direct spending shall be reduced, as follows:”."
+    p "Par. (1). " ["Pub. L. 113–67, § 101(d)(2)(B)" -> "/us/pl/113/67/s101/d/2/B"] ", (C), redesignated par.(3) as (1) and struck out former par. (1) which defined “revised security category” as discretionary appropriations in budget function 050 and “revised nonsecurity category” as discretionary appropriations other than in budget function 050."
+    p "Par. (2). " ["Pub. L. 113–67, § 101(d)(2)(B)" -> "/us/pl/113/67/s101/d/2/B"] "–(D), redesignated par. (4) as (2), substituted “paragraph (1)” for “paragraph (3)”, and struck out former par. (2) which revised discretionary spending limits under " ["section 901(c) of this title" -> "/us/usc/t2/s901/c"] " for fiscal years 2013 through 2021."
+    p "Par. (3). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (E), redesignated par. (5) as (3) and substituted “paragraph (2)” for “paragraph (4)” in two places. Former par. (3) redesignated (1)."
+    p "Par. (3)(E). " ["Pub. L. 112–240, § 901(a)" -> "/us/pl/112/240/s901/a"] ", added subpar. (E)."
+    p "Par. (4). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (F), redesignated par. (6) as (4) and substituted “paragraph (2)” for “paragraph (4)” in two places. Former par. (4) redesignated (2)."
+    p ["Pub. L. 112–240, § 901(c)(1)" -> "/us/pl/112/240/s901/c/1"] ", substituted “March 1, 2013” for “January 2, 2013”."
+    p "Par. (5). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (G), redesignated par. (7) as (5) and substituted “paragraph (3)” for “paragraph (5)” in two places and “paragraph (4)” for “paragraph (6)” in two places. Former par. (5) redesignated (3)."
+    p "Par. (5)(B). " ["Pub. L. 113–67, § 101(b)(2)" -> "/us/pl/113/67/s101/b/2"] ", substituted “Except as provided by paragraph (10), on” for “On” in introductory provisions."
+    p "Par. (6). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (H), redesignated par. (8) as (6) and, in subpar. (A), substituted “paragraph (2)” for “paragraph (4)” and “paragraphs (3) and (4)” for “paragraphs (5) and (6)”. Former par. (6) redesignated (4)."
+    p ["Pub. L. 113–67, § 101(c)" -> "/us/pl/113/67/s101/c"] ", designated existing provisions as subpar. (A) and added subpar. (B)."
+    p "Par. (6)(C). " ["Pub. L. 113–67, § 1205" -> "/us/pl/113/67/s1205"] ", added subpar. (C)."
+    p "Par. (7). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (I), redesignated par. (9) as (7), substituted “paragraph (6)” for “paragraph (8)”, and substituted “paragraph (4)” for “paragraph (6)” in two places. Former par. (7) redesignated (5)."
+    p "Par. (7)(A). " ["Pub. L. 112–240, § 901(c)(2)" -> "/us/pl/112/240/s901/c/2"] ", substituted “March 1, 2013” for “January 2, 2013” in introductory provisions."
+    p "Par. (8). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", redesignated par. (10) as (8). Former par. (8) redesignated (6)."
+    p "Par. (9). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (J), redesignated par. (11) as (9) and substituted “paragraph (2)” for “paragraph (4)”. Former par. (9) redesignated (7)."
+    p "Par. (10). " ["Pub. L. 113–67, § 101(b)(1)" -> "/us/pl/113/67/s101/b/1"] ", added par. (10). Former par. (10) redesignated (8)."
+    p "Par. (11). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", redesignated par. (11) as (9)."
+    hash "c8911235ed99b03631ce81f2520d5b84900c5d5ef110378d6f37738f2bb98c93"
+  }
+  note "/us/usc/t2/s901a/note/statutoryNotes/pl.117.71/temporary-suspension-and-adjustment-of-medicare-sequestratio" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Temporary Suspension and Adjustment of Medicare Sequestration"
+    p ["Pub. L. 116–136, div. A, title III, § 3709(a)" -> "/us/pl/116/136/dA/tIII/s3709/a"] ", Mar. 27, 2020, " ["134 Stat. 421" -> "/us/stat/134/421"] ", as amended by " ["Pub. L. 116–260, div. N, title I, § 102(a)" -> "/us/pl/116/260/dN/tI/s102/a"] ", Dec. 27, 2020, " ["134 Stat. 1950" -> "/us/stat/134/1950"] "; " ["Pub. L. 117–7, § 1(a)(1)" -> "/us/pl/117/7/s1/a/1"] ", Apr. 14, 2021, " ["135 Stat. 251" -> "/us/stat/135/251"] "; " ["Pub. L. 117–71, § 2(a)(1)" -> "/us/pl/117/71/s2/a/1"] ", Dec. 10, 2021, " ["135 Stat. 1506" -> "/us/stat/135/1506"] ", provided that:"
+    quoted "/us/pl/117/71/s2/a/1" {
+      p "“During the period beginning on May 1, 2020 and ending on March 31, 2022, the Medicare programs under title XVIII of the Social Security Act (" ["42 U.S.C. 1395" -> "/us/usc/t42/s1395"] " et seq.) shall be exempt from reduction under any sequestration order issued before, on, or after the date of enactment of this Act [Mar. 27, 2020].”"
+    }
+    p "[" ["Pub. L. 117–71, § 2(a)(2)" -> "/us/pl/117/71/s2/a/2"] ", Dec. 10, 2021, " ["135 Stat. 1506" -> "/us/stat/135/1506"] ", provided that:"
+    quoted "/us/pl/117/71/s2/a/2" {
+      p "“The amendments made by paragraph (1) [amending " ["section 3709(a) of Pub. L. 116–136" -> "/us/pl/116/136/s3709/a"] ", set out above] shall take effect as if enacted as part of the CARES Act (" ["Public Law 116–136" -> "/us/pl/116/136"] ").”"
+    }
+    p "]"
+    p "[" ["Pub. L. 117–7, § 1(a)(2)" -> "/us/pl/117/7/s1/a/2"] ", Apr. 14, 2021, " ["135 Stat. 251" -> "/us/stat/135/251"] ", provided that:"
+    quoted "/us/pl/117/7/s1/a/2" {
+      p "“The amendment made by paragraph (1) [amending " ["section 3709(a) of Pub. L. 116–136" -> "/us/pl/116/136/s3709/a"] ", set out above] shall take effect as if enacted as part of the CARES Act (" ["Public Law 116–136" -> "/us/pl/116/136"] ").”"
+    }
+    p "]"
+    p "[" ["Pub. L. 116–260, div. N, title I, § 102(b)" -> "/us/pl/116/260/dN/tI/s102/b"] ", Dec. 27, 2020, " ["134 Stat. 1950" -> "/us/stat/134/1950"] ", provided that:"
+    quoted "/us/pl/116/260/dN/tI/s102/b" {
+      p "“The amendment made by subsection (a) [amending " ["section 3709(a) of Pub. L. 116–136" -> "/us/pl/116/136/s3709/a"] ", set out above] shall take effect as if enacted as part of the CARES Act (" ["Public Law 116–136" -> "/us/pl/116/136"] ").”"
+    }
+    p "]"
+    hash "09bbbdec43d10f6159f96e1a5b055f9da7f757e131ebcf1eee8d92fee047594a"
+  }
+  note "/us/usc/t2/s901a/note/statutoryNotes/pl.112.240/2013-sequester" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "2013 Sequester"
+    p ["Pub. L. 112–240, title IX, § 901(e)" -> "/us/pl/112/240/tIX/s901/e"] ", Jan. 2, 2013, " ["126 Stat. 2370" -> "/us/stat/126/2370"] ", provided that:"
+    quoted "/us/pl/112/240/tIX/s901/e" {
+      p "“On March 1, 2013, the President shall order a sequestration for fiscal year 2013 pursuant to section 251A of the Balanced Budget and Emergency Deficit Control Act of 1985 [" ["2 U.S.C. 901a" -> "/us/usc/t2/s901a"] "], as amended by this section, pursuant to which, only for the purposes of the calculation in sections 251A(5)(A), 251A(6)(A), and 251A(7)(A), section 251(c)(2) [former " ["2 U.S.C. 901(c)(2)" -> "/us/usc/t2/s901/c/2"] "] shall be applied as if it read as follows:"
+      p "“ ‘(2) For fiscal year 2013—"
+      p "“ ‘(A) for the security category, $544,000,000,000 in budget authority; and"
+      p "“ ‘(B) for the nonsecurity category, $499,000,000,000 in budget authority;’.”"
+    }
+    hash "d6407c5fe3cf44bbbb71acf4678ec9b67381f8ae651ecba0bbb1cdf313f579ce"
+  }
+  note "/us/usc/t2/s901a/note/execDoc/nolaw/sequestration-order-for-fiscal-year-2025-pursuant-to-section" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Sequestration Order for Fiscal Year 2025 Pursuant to Section 251A of the Balanced Budget and Emergency Deficit Control Act, as Amended"
+    p "Order of President of the United States, dated Mar. 11, 2024, 89 F.R. 18531, provided:"
+    p "By the authority vested in me as President by the laws of the United States of America, and in accordance with section 251A of the Balanced Budget and Emergency Deficit Control Act (the “Act”), as amended, " ["2 U.S.C. 901a" -> "/us/usc/t2/s901a"] ", I hereby order that, on October 1, 2024, direct spending budgetary resources for fiscal year 2025 in each non-exempt budget account be reduced by the amount calculated by the Office of Management and Budget in its report to the Congress of March 11, 2024."
+    p "All sequestrations shall be made in strict accordance with the requirements of section 251A of the Act and the specifications of the Office of Management and Budget’s report of March 11, 2024, prepared pursuant to section 251A(9) of the Act."
+    p "J.R. Biden, Jr."
+    p "Sequestration orders pursuant to this section for prior fiscal years were contained in the following:"
+    p "2024—Order of President of the United States, dated Mar. 13, 2023, 88 F.R. 16171."
+    p "2023—Order of President of the United States, dated Mar. 28, 2022, 87 F.R. 18603."
+    p "2022—Order of President of the United States, dated May 28, 2021, 86 F.R. 29927."
+    p "2021—Order of President of the United States, dated Feb. 10, 2020, 85 F.R. 8129."
+    p "2020—Order of President of the United States, dated Mar. 18, 2019, 84 F.R. 10401."
+    p "2019—Order of President of the United States, dated Feb. 12, 2018, 83 F.R. 6789."
+    p "2018—Order of President of the United States, dated May 23, 2017, 82 F.R. 24209."
+    p "2017—Order of President of the United States, dated Feb. 9, 2016, 81 F.R. 7693."
+    p "2016—Order of President of the United States, dated Feb. 2, 2015, 80 F.R. 6645."
+    p "2015—Order of President of the United States, dated Mar. 10, 2014, 79 F.R. 14365."
+    p "2014—Order of President of the United States, dated Apr. 10, 2013, 78 F.R. 22409."
+    p "2013—Order of President of the United States, dated Mar. 1, 2013, 78 F.R. 14633."
+    hash "78d84f17a18aa5b34bcf4371f6a3209e0a693d6d410b3011cac5c0102fd750bb"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  layers {
+    operative "1646055eb46207211334217e05335d1405865bbbfb6006949c635b1aad1d7e1b"
+    enacted "e86c85572d483715673a46364e7f7560c43e52799f8c8f32397345b6ba537c04"
+    editorial "a2d00f887a0ff3279cca9d4dc98f9ef0ab16c96ced065e48710458848310eb19"
+  }
+}

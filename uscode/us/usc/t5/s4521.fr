@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t5/s4521" {
+  within "/us/usc/t5/ptIII/sptC/ch45/schIII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s4521" section {
+    num "4521" "§ 4521."
+    heading "Definition"
+    chapeau "For the purpose of this subchapter, the term “law enforcement officer” means—"
+    provision "/us/usc/t5/s4521/1" paragraph {
+      num "1" "(1)"
+      content "a law enforcement officer within the meaning of section 5541(3) and to whom the provisions of chapter 51 apply;"
+      hash "6a6aa2f224cd3c861af462838f2abf7871e23743cb734b058c94c99170780cf9"
+    }
+    provision "/us/usc/t5/s4521/2" paragraph {
+      num "2" "(2)"
+      content "a member of the United States Secret Service Uniformed Division;"
+      hash "8d89ae6afb21a581cf5329c8115ef802f1c1b072cfdfacdf1417ac66bd455b81"
+    }
+    provision "/us/usc/t5/s4521/3" paragraph {
+      num "3" "(3)"
+      content "a member of the United States Park Police;"
+      hash "ebe16ea774e5e442729228b60ebd58c4506f496db0c7fa2b9d9f95c64225c1e2"
+    }
+    provision "/us/usc/t5/s4521/4" paragraph {
+      num "4" "(4)"
+      content "a special agent in the Diplomatic Security Service;"
+      hash "d167985b1c60c2feea476aef912d7a222fbe213ede6353f1c2af983661be5d04"
+    }
+    provision "/us/usc/t5/s4521/5" paragraph {
+      num "5" "(5)"
+      content "a probation officer (referred to in " ["section 3672 of title 18" -> "/us/usc/t18/s3672"] "); and"
+      hash "c02ff21fd07ad5b230a4bb7e04f7de529ceffd7df4d9aef09a4ea66b6732967a"
+    }
+    provision "/us/usc/t5/s4521/6" paragraph {
+      num "6" "(6)"
+      content "a pretrial services officer (referred to in " ["section 3153 of title 18" -> "/us/usc/t18/s3153"] ")."
+      hash "d14ce9da1be5bb9cdcdc3a1211af27913886a891ba11e4e264f93210fd2b3067"
+    }
+    hash "04e5f4411f245caebef9a69888e03df4b77255a0363c778d1cf04fd03efdd0ac"
+  }
+  credit "(Added " ["Pub. L. 101–509, title V, § 529 [title IV, § 408(a)]" -> "/us/pl/101/509/tV/s529/tIV/s408/a"] ", Nov. 5, 1990, " ["104 Stat. 1427" -> "/us/stat/104/1427"] ", 1467; amended " ["Pub. L. 102–141, title VI, § 627" -> "/us/pl/102/141/tVI/s627"] ", Oct. 28, 1991, " ["105 Stat. 874" -> "/us/stat/105/874"] "; " ["Pub. L. 102–378, § 2(21)" -> "/us/pl/102/378/s2/21"] ", Oct. 2, 1992, " ["106 Stat. 1348" -> "/us/stat/106/1348"] ".)"
+  note "/us/usc/t5/s4521/note/editorialNotes/pl.102.378/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1992—" ["Pub. L. 102–378" -> "/us/pl/102/378"] " amended section generally, substituting in par. (1) “section 5541(3)” for “section 8331(20) or section 8401(17)”."
+    p "1991—" ["Pub. L. 102–141" -> "/us/pl/102/141"] " amended section generally. Prior to amendment, section read as follows: “For the purpose of this subchapter, the term ‘law enforcement officer’ has the same meaning as under section 5949(a).”"
+    hash "8c333f41cbe4ea6ec453ac2aa3743e20b0050404fa34829e59304c71fbca5e2e"
+  }
+  note "/us/usc/t5/s4521/note/statutoryNotes/pl.101.509/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 101–509, title V, § 529 [title IV, § 408(d)]" -> "/us/pl/101/509/tV/s529/tIV/s408/d"] ", Nov. 5, 1990, " ["104 Stat. 1427" -> "/us/stat/104/1427"] ", 1468, provided that:"
+    quoted "/us/pl/101/509/tV/s529/tIV/s408/d" {
+      p "“The amendments made by this section [enacting this subchapter and amending provisions set out as a note under " ["section 5541 of this title" -> "/us/usc/t5/s5541"] "] shall be effective on January 1, 1992.”"
+    }
+    hash "770ffa56c5aca343dae49adec06a4b04259a4022eac59bbed4e8ae9c3b8dfa4d"
+  }
+  note "/us/usc/t5/s4521/note/statutoryNotes/nolaw/transfer-of-functions" enacted {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "For transfer of the functions, personnel, assets, and obligations of the United States Secret Service, including the functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 381, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under " ["section 542 of Title 6" -> "/us/usc/t6/s542"] "."
+    hash "b21c17a574e189cff2b712d6ec644ff8537702d98946dad3a986e59015650b69"
+  }
+  definition "/us/usc/t5/s4521" {
+    term "law enforcement officer"
+    kind means
+    words "For the purpose of this subchapter"
+    region "/us/usc/t5/ptIII/sptC/ch45/schIII"
+    basis enacted
+  }
+  layers {
+    operative "04e5f4411f245caebef9a69888e03df4b77255a0363c778d1cf04fd03efdd0ac"
+    enacted "0b1e94818657a282fc9c213a91b19406764a02872a3f04eccf36e403cc0a7c77"
+    editorial "1cba6598b3b967e7f2eb7beef83b282195a4c9ac5cba22cfe958230a3af76b69"
+  }
+}

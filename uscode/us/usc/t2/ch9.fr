@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/ch9" {
+  within "/us/usc/t2"
+  source "usc02.xml"
+  positive_law false
+  container "/us/usc/t2/ch9" chapter {
+    num "9" "CHAPTER 9—"
+    heading "OFFICE OF LEGISLATIVE COUNSEL"
+    member "/us/usc/t2/ch9/schI"
+    member "/us/usc/t2/ch9/schII"
+    hash "b6b8ef28eb06b8077c33086d50f3e1f2712fa4d8da5a5a91f137f8bc12e1d21b"
+  }
+  note "/us/usc/t2/ch9/note/ungrouped/act.1924-06-02.ch234/change-of-name" enacted {
+    group ungrouped
+    topic "changeOfName"
+    heading "Change of Name"
+    p ["Act June 2, 1924, ch. 234, § 1101" -> "/us/act/1924-06-02/ch234/s1101"] ", " ["43 Stat. 353" -> "/us/stat/43/353"] ", classified to sections 271 to 277 of this title, changed legislative drafting service to office of the legislative counsel, and draftsman to legislative counsel."
+    hash "074a3332c8aa8bc0cfeff25dd283873b0486c8f126ac562ad32063ac1ea4efb9"
+  }
+  layers {
+    operative "b6b8ef28eb06b8077c33086d50f3e1f2712fa4d8da5a5a91f137f8bc12e1d21b"
+    enacted "46bf2574543b6972b797ee2539535417f76329a867072f137112a33475789c0f"
+    editorial "d3b942a1f8a2fb5d0f38102b8cd871a13ff27d277cfdc412888cde9d26cf80a3"
+  }
+}

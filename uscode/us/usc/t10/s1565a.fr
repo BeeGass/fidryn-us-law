@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t10/s1565a" {
+  within "/us/usc/t10/stA/ptII/ch80"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1565a" section {
+    num "1565a" "§ 1565a."
+    heading "DNA samples maintained for identification of human remains: use for law enforcement purposes"
+    provision "/us/usc/t10/s1565a/a" subsection {
+      num "a" "(a)"
+      heading "Compliance with Court Order.—"
+      provision "/us/usc/t10/s1565a/a/1" paragraph {
+        num "1" "(1)"
+        content "Subject to paragraph (2), if a valid order of a Federal court (or military judge) so requires, an element of the Department of Defense that maintains a repository of DNA samples for the purpose of identification of human remains shall make available, for the purpose specified in subsection (b), such DNA samples on such terms and conditions as such court (or military judge) directs."
+        hash "ac4c7461dcc9d4f20f04aa5661ffbd29b46e44175d20ca7010cca2bd05db4a35"
+      }
+      provision "/us/usc/t10/s1565a/a/2" paragraph {
+        num "2" "(2)"
+        content "A DNA sample with respect to an individual shall be provided under paragraph (1) in a manner that does not compromise the ability of the Department of Defense to maintain a sample with respect to that individual for the purpose of identification of human remains."
+        hash "6a609da5d99171c216daa3aa005b101090d8cf23b98c1a151501d9cc7f2147d5"
+      }
+      hash "f5cd672b0c3c6bb1ff2f578248135c8fe7705079e7eaf8ab7e34136ab6c38194"
+    }
+    provision "/us/usc/t10/s1565a/b" subsection {
+      num "b" "(b)"
+      heading "Covered Purpose.—"
+      content "The purpose referred to in subsection (a) is the purpose of an investigation or prosecution of a felony, or any sexual offense, for which no other source of DNA information is reasonably available."
+      hash "e366f802642dec7c4efd5ae6f5df5d94065485d2a65d21cfada7e08bc4f19745"
+    }
+    provision "/us/usc/t10/s1565a/c" subsection {
+      num "c" "(c)"
+      heading "Definition.—"
+      content "In this section, the term “DNA sample” has the meaning given such term in " ["section 1565(c) of this title" -> "/us/usc/t10/s1565/c"] "."
+      hash "1b7d3e1543fabb69df65781e083eb42ba65fcdb237f3e21831c7c8af3880f228"
+    }
+    hash "f8b1e324a20db1cebfae73213a09eb880ccc4d1c83abc753398b2d2e39873174"
+  }
+  credit "(Added " ["Pub. L. 107–314, div. A, title X, § 1063(a)" -> "/us/pl/107/314/dA/tX/s1063/a"] ", Dec. 2, 2002, " ["116 Stat. 2653" -> "/us/stat/116/2653"] ".)"
+  definition "/us/usc/t10/s1565a/c" {
+    term "DNA sample"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1565a"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1565/c"
+  }
+  layers {
+    operative "f8b1e324a20db1cebfae73213a09eb880ccc4d1c83abc753398b2d2e39873174"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c0aaf3115dc0e61aeae2f7025e258d5364ed2ee96a1b6a92bc3d4b3a158617c8"
+  }
+}

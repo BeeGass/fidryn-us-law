@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t6/s235" {
+  within "/us/usc/t6/ch1/schIV/ptC"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s235" section {
+    num "235" "§ 235."
+    heading "Coordination of information and information technology"
+    provision "/us/usc/t6/s235/a" subsection {
+      num "a" "(a)"
+      heading "Definition of affected agency"
+      chapeau "In this section, the term “affected agency” means—"
+      provision "/us/usc/t6/s235/a/1" paragraph {
+        num "1" "(1)"
+        content "the Department;"
+        hash "d29a65c26037768a696c7fe9bdf11accce5a7eee00039b4eb30cc5e48300762d"
+      }
+      provision "/us/usc/t6/s235/a/2" paragraph {
+        num "2" "(2)"
+        content "the Department of Agriculture;"
+        hash "84b66a0853ada4a8d4c5d552e7e99a8fd9f68a75d30a6c951e63e350ad1973d7"
+      }
+      provision "/us/usc/t6/s235/a/3" paragraph {
+        num "3" "(3)"
+        content "the Department of Health and Human Services; and"
+        hash "53e17f180ec4eac9502f05ca6ea482e3fd36849092244661d4e8ecb88465cee2"
+      }
+      provision "/us/usc/t6/s235/a/4" paragraph {
+        num "4" "(4)"
+        content "any other department or agency determined to be appropriate by the Secretary."
+        hash "ee750f12685afa42ba463b27a750a5dd510e4ca2ba27c6d5cfcfcc024bd667a1"
+      }
+      hash "6dfbb350288b85cfd95a8dd24cf97c42c5dfc8e8e7d6a432d9cc94531e9ad5e0"
+    }
+    provision "/us/usc/t6/s235/b" subsection {
+      num "b" "(b)"
+      heading "Coordination"
+      content "The Secretary, in coordination with the Secretary of Agriculture, the Secretary of Health and Human Services, and the head of each other department or agency determined to be appropriate by the Secretary, shall ensure that appropriate information (as determined by the Secretary) concerning inspections of articles that are imported or entered into the United States, and are inspected or regulated by 1 or more affected agencies, is timely and efficiently exchanged between the affected agencies."
+      hash "c461cffa7cff091fdd6246b81cc7262b2d00991a912330514456c37459c1cdab"
+    }
+    provision "/us/usc/t6/s235/c" subsection {
+      num "c" "(c)"
+      heading "Report and plan"
+      chapeau "Not later than 18 months after November 25, 2002, the Secretary, in consultation with the Secretary of Agriculture, the Secretary of Health and Human Services, and the head of each other department or agency determined to be appropriate by the Secretary, shall submit to Congress—"
+      provision "/us/usc/t6/s235/c/1" paragraph {
+        num "1" "(1)"
+        content "a report on the progress made in implementing this section; and"
+        hash "60a01ac0e77923f0caeea5562e3446c03cf405dbe0da974032b9e1bfb6e11d89"
+      }
+      provision "/us/usc/t6/s235/c/2" paragraph {
+        num "2" "(2)"
+        content "a plan to complete implementation of this section."
+        hash "e103934f4b1f4997986be7f829319ca7e95a378b4e36ba83e2f8dccacdcf8fc6"
+      }
+      hash "8a0f5168432840cd92af0dbd1e700e816d2264d5d89f8f0b1e4c88692c43c1d1"
+    }
+    hash "cc3eabe9941358ae2fef1f4f9d7eb7af9550721d8cb74ad3cfe6d503c65cb01b"
+  }
+  credit "(" ["Pub. L. 107–296, title IV, § 427" -> "/us/pl/107/296/tIV/s427"] ", Nov. 25, 2002, " ["116 Stat. 2187" -> "/us/stat/116/2187"] ".)"
+  definition "/us/usc/t6/s235/a" {
+    term "affected agency"
+    kind means
+    words "In this section"
+    region "/us/usc/t6/s235"
+    basis restated
+  }
+  layers {
+    operative "cc3eabe9941358ae2fef1f4f9d7eb7af9550721d8cb74ad3cfe6d503c65cb01b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3060ffe3079079c5df8a6b7e766c72deac829e7f34be69099974fede225ef8bc"
+  }
+}

@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t42/s7381g" {
+  within "/us/usc/t42/ch84/schXIII/ptB"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7381g" section {
+    num "7381g" "§ 7381g."
+    heading "Definitions"
+    chapeau "In this part:"
+    provision "/us/usc/t42/s7381g/1" paragraph {
+      num "1" "(1)"
+      heading "Director"
+      content "The term “Director” means the Director of Science, Engineering, and Mathematics Education."
+      hash "cbda0a34c72377764b3658f5acaccab4ee8ebd2fdf27a22bfb8309751d8b1e15"
+    }
+    provision "/us/usc/t42/s7381g/2" paragraph {
+      num "2" "(2)"
+      heading "National Laboratory"
+      content "The term “National Laboratory” has the meaning given the term in " ["section 15801 of this title" -> "/us/usc/t42/s15801"] "."
+      hash "530dedbab105e352ceb2d4a651713e770a29e9dab1d5122d6c0619ece23cf221"
+    }
+    hash "77fdaf1c94fb7a022f5e9be25b69223819b59de71db46e9bf1655dadd2ae6e39"
+  }
+  credit "(" ["Pub. L. 101–510, div. C, title XXXI, § 3170" -> "/us/pl/101/510/dC/tXXXI/s3170"] ", as added " ["Pub. L. 110–69, title V, § 5003(d)(3)" -> "/us/pl/110/69/tV/s5003/d/3"] ", Aug. 9, 2007, " ["121 Stat. 603" -> "/us/stat/121/603"] ".)"
+  note "/us/usc/t42/s7381g/note/statutoryNotes/pl.110.69/consultation" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Consultation"
+    p ["Pub. L. 110–69, title V, § 5003(b)" -> "/us/pl/110/69/tV/s5003/b"] ", Aug. 9, 2007, " ["121 Stat. 602" -> "/us/stat/121/602"] ", provided that:"
+    quoted "/us/pl/110/69/tV/s5003/b" {
+      p "“The Secretary [of Energy] shall—"
+      level paragraph {
+        num "1" "“(1)"
+        content "consult with the Secretary of Education and the Director of the National Science Foundation regarding activities authorized under subpart B of the Department of Energy Science Education Enhancement Act [this part] (as added by subsection (d)(3)) to improve science and mathematics education; and"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "otherwise make available to the Secretary of Education reports associated with programs authorized under that section.”"
+      }
+    }
+    hash "89d6a4c4da11dba922ae058b53327e45206d331bcdfffd2d6c638a8bcb888a9b"
+  }
+  definition "/us/usc/t42/s7381g/1" {
+    term "Director"
+    kind means
+    words "In this part"
+    region "/us/usc/t42/ch84/schXIII/ptB"
+    basis restated
+  }
+  definition "/us/usc/t42/s7381g/2" {
+    term "National Laboratory"
+    kind borrowed
+    words "In this part"
+    region "/us/usc/t42/ch84/schXIII/ptB"
+    basis restated
+    borrowed_from "/us/usc/t42/s15801"
+  }
+  layers {
+    operative "77fdaf1c94fb7a022f5e9be25b69223819b59de71db46e9bf1655dadd2ae6e39"
+    enacted "410329173517c288816eea74857513d6fc11c57121e3728aac560c8295825702"
+    editorial "1c411056f94db4042472278dba1cd6ed9cdf2c187750c8505e77763d332ddcd1"
+  }
+}

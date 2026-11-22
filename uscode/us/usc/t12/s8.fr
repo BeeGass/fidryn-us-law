@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t12/s8" {
+  within "/us/usc/t12/ch1"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s8" section {
+    num "8" "§ 8."
+    heading "Clerks"
+    content "The Comptroller of the Currency shall employ, from time to time, the necessary clerks, to be appointed and classified by the Secretary of the Treasury, to discharge such duties as the comptroller shall direct."
+    hash "14d6f92c988cc05cf9c287ef06123c0a63477cc445f9574b0f9ebb79dfcee3ef"
+  }
+  credit "(R.S. § 328.)"
+  note "/us/usc/t12/s8/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 328 derived from " ["act June 3, 1864, ch. 106, § 1" -> "/us/act/1864-06-03/ch106/s1"] ", " ["13 Stat. 100" -> "/us/stat/13/100"] ", which was the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "17af579041015029194cf9d730c385b3b1b2fc1b7d11d32ad118697e81419338"
+  }
+  note "/us/usc/t12/s8/note/execDoc/nolaw/exception-as-to-transfer-of-functions" enacted {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  layers {
+    operative "14d6f92c988cc05cf9c287ef06123c0a63477cc445f9574b0f9ebb79dfcee3ef"
+    enacted "ac18bdd40f23e0df912ed601667709077dea086ee93dc1e6d36158e5749a7808"
+    editorial "22bc17dfb433528243fc4a9a7dd3d97bc053d84a29aaf9d54d41b73a2018d1c9"
+  }
+}

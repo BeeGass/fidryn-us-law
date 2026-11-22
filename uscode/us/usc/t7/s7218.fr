@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t7/s7218" {
+  within "/us/usc/t7/ch100/schII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7218" section {
+    num "7218" "§ 7218."
+    heading "Planting flexibility"
+    provision "/us/usc/t7/s7218/a" subsection {
+      num "a" "(a)"
+      heading "Permitted crops"
+      content "Subject to subsection (b), any commodity or crop may be planted on contract acreage on a farm."
+      hash "2693411df36505348e0f727cf806cc9db646f0bdf433d83ea1af87bd54d06498"
+    }
+    provision "/us/usc/t7/s7218/b" subsection {
+      num "b" "(b)"
+      heading "Limitations and exceptions regarding fruits and vegetables"
+      provision "/us/usc/t7/s7218/b/1" paragraph {
+        num "1" "(1)"
+        heading "Limitations"
+        content "The planting of fruits and vegetables (other than lentils, mung beans, and dry peas) shall be prohibited on contract acreage."
+        hash "3a5b581c8db105076d6b47b85a225d6fca4017ed1c26b97374f4e89a7dc56550"
+      }
+      provision "/us/usc/t7/s7218/b/2" paragraph {
+        num "2" "(2)"
+        heading "Exceptions"
+        chapeau "Paragraph (1) shall not limit the planting of a fruit or vegetable—"
+        provision "/us/usc/t7/s7218/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "in any region in which there is a history of double-cropping of contract commodities with fruits or vegetables, as determined by the Secretary, in which case the double-cropping shall be permitted;"
+          hash "4261fee4dc0f22e0d514627df9d9e5720786a5864b0bfdf07d9856cc1bdc6f52"
+        }
+        provision "/us/usc/t7/s7218/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "on a farm that the Secretary determines has a history of planting fruits or vegetables on contract acreage, except that a contract payment shall be reduced by an acre for each acre planted to the fruit or vegetable; or"
+          hash "69141d5f3d0cf75261f33f61c7888f276c3f983fb473e6cd40a0328fe1de33d7"
+        }
+        provision "/us/usc/t7/s7218/b/2/C" subparagraph {
+          num "C" "(C)"
+          chapeau "by a producer who the Secretary determines has an established planting history of a specific fruit or vegetable, except that—"
+          provision "/us/usc/t7/s7218/b/2/C/i" clause {
+            num "i" "(i)"
+            content "the quantity planted may not exceed the producer’s average annual planting history of the fruit or vegetable in the 1991 through 1995 crop years (excluding any crop year in which no plantings were made), as determined by the Secretary; and"
+            hash "fd6b4b28acb0cac97b9c8f1161303679ece40ed3de02b4c22f35d17ba47168c3"
+          }
+          provision "/us/usc/t7/s7218/b/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "a contract payment shall be reduced by an acre for each acre planted to the fruit or vegetable."
+            hash "73df032e35bf6889e3629762bcc86862f38a99e72d0d4b2caa1bee9b3d9e4a4a"
+          }
+          hash "f03ea63e2535f68e928555880ad292411e20a9d942c5fc7368823d3cf5b4c561"
+        }
+        hash "3eb6778e58101efc6bd859502135a1728cfe747003b93ecaa3dda8528b4b5168"
+      }
+      hash "27f37c53486e411a15b106d75b5aaa5254451d76922fe168e57ef28f33e55a28"
+    }
+    hash "f5cce8ea6e48c4720b7e915a07ab64c60d308627466eb13ef145fd7cb5ae6ee7"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 118" -> "/us/pl/104/127/tI/s118"] ", Apr. 4, 1996, " ["110 Stat. 904" -> "/us/stat/110/904"] ".)"
+  note "/us/usc/t7/s7218/note/statutoryNotes/pl.106.78/contract-payments-for-wild-rice-acreage" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Contract Payments for Wild Rice Acreage"
+    p ["Pub. L. 106–78, title VII, § 727" -> "/us/pl/106/78/tVII/s727"] ", Oct. 22, 1999, " ["113 Stat. 1164" -> "/us/stat/113/1164"] ", provided that:"
+    quoted "/us/pl/106/78/tVII/s727" {
+      p "“None of the funds appropriated or otherwise available to the Department of Agriculture in fiscal year 2000 or thereafter may be used to administer the provision of contract payments to a producer under the Agricultural Market Transition Act (" ["7 U.S.C. 7201" -> "/us/usc/t7/s7201"] " et seq.) for contract acreage on which wild rice is planted unless the contract payment is reduced by an acre for each contract acre planted to wild rice.”"
+    }
+    p "Similar provisions were contained in the following prior appropriations acts:"
+    p ["Pub. L. 105–277, div. A, § 101(a) [title VII, § 727]" -> "/us/pl/105/277/dA/s101/a/tVII/s727"] ", Oct. 21, 1998, " ["112 Stat. 2681" -> "/us/stat/112/2681"] ", 2681–28."
+    p ["Pub. L. 105–86, title VII, § 734" -> "/us/pl/105/86/tVII/s734"] ", Nov. 18, 1997, " ["111 Stat. 2110" -> "/us/stat/111/2110"] "."
+    hash "37cf209bfa6cb32a1c040e457a3fda444244de8a99b03b145609c2de3e6aea2e"
+  }
+  layers {
+    operative "f5cce8ea6e48c4720b7e915a07ab64c60d308627466eb13ef145fd7cb5ae6ee7"
+    enacted "ea81c36c011a5f2036c5fa0d0f94816b546cde6a8d5b02f456d30467e5f709e3"
+    editorial "421c3ed6b674b0f9b6f2a791edca21b245a1216fa91e11353b68c58caf927d63"
+  }
+}

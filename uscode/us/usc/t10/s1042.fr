@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t10/s1042" {
+  within "/us/usc/t10/stA/ptII/ch53"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1042" section {
+    num "1042" "§ 1042."
+    heading "Copy of certificate of service"
+    chapeau "A fee for a copy of a certificate showing service in the armed forces may not be charged to—"
+    provision "/us/usc/t10/s1042/1" paragraph {
+      num "1" "(1)"
+      content "a person discharged or released from the armed forces honorably or under honorable conditions;"
+      hash "a7cca7a8bbbbc60d0eea9450d9c6fee99d9e0efd9ef7f4a92afda704725d0c45"
+    }
+    provision "/us/usc/t10/s1042/2" paragraph {
+      num "2" "(2)"
+      content "the next of kin of the person; or"
+      hash "65e805e19f35cb9aabc3d20c17c72b1ca7542c425ee97c972fe7e851498a669b"
+    }
+    provision "/us/usc/t10/s1042/3" paragraph {
+      num "3" "(3)"
+      content "a legal representative of the person."
+      hash "63739977ed984b10218ed69297c8487f21892602f60b91ad014d2ea75f817a6f"
+    }
+    hash "8bc3b6f4d76cf28aae3996e35a3999fe502c5aacfd1f6359df2400d9e7870e28"
+  }
+  credit "(Added " ["Pub. L. 97–258, § 2(b)(2)(B)" -> "/us/pl/97/258/s2/b/2/B"] ", Sept. 13, 1982, " ["96 Stat. 1052" -> "/us/stat/96/1052"] ".)"
+  note "/us/usc/t10/s1042/note/ungrouped/nolaw/h.08d74f64c8870a2a" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "1042"
+        td "31:483b."
+        td "June 19, 1956, ch. 409, 70 Stat. 297."
+      }
+    }
+    p "The words “armed forces” are substituted for “Army, Navy, Air Force, Marine Corps, or Coast Guard” because of 10:101(4). The words “honorably or” are added for consistency with 10:1040."
+    hash "08d74f64c8870a2a5461300f0c1c62bedc5e5a8483343702b4d51d194554cdd5"
+  }
+  layers {
+    operative "8bc3b6f4d76cf28aae3996e35a3999fe502c5aacfd1f6359df2400d9e7870e28"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bc9476336ce012d2d095d24e1451830dff365424ae77887720f0ac95acaeaf21"
+  }
+}

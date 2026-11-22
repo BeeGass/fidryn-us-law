@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t38/s5725" {
+  within "/us/usc/t38/ptIV/ch57/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s5725" section {
+    num "5725" "§ 5725."
+    heading "Contracts for data processing or maintenance"
+    provision "/us/usc/t38/s5725/a" subsection {
+      num "a" "(a)"
+      heading "Contract Requirements.—"
+      chapeau "If the Secretary enters into a contract for the performance of any Department function that requires access to sensitive personal information, the Secretary shall require as a condition of the contract that—"
+      provision "/us/usc/t38/s5725/a/1" paragraph {
+        num "1" "(1)"
+        content "the contractor shall not, directly or through an affiliate of the contractor, disclose such information to any other person unless the disclosure is lawful and is expressly permitted under the contract;"
+        hash "c2d3a6070a3dfc06c5a70cf91278366a7c31f7327c87c43394ac1fc0f6509d10"
+      }
+      provision "/us/usc/t38/s5725/a/2" paragraph {
+        num "2" "(2)"
+        content "the contractor, or any subcontractor for a subcontract of the contract, shall promptly notify the Secretary of any data breach that occurs with respect to such information."
+        hash "e8c2c5cd3c9acfb07f0a3eeacdcfecee0c048727014dc9a036acefd5fc3f1e8e"
+      }
+      hash "b4039cba246ef955e836e4adeb417e2eaec4184cfe9e734af0d7cd9d02c5aac4"
+    }
+    provision "/us/usc/t38/s5725/b" subsection {
+      num "b" "(b)"
+      heading "Liquidated Damages.—"
+      content "Each contract subject to the requirements of subsection (a) shall provide for liquidated damages to be paid by the contractor to the Secretary in the event of a data breach with respect to any sensitive personal information processed or maintained by the contractor or any subcontractor under that contract."
+      hash "3d9b30c831179737baf4cefe76fc7d131e6147efe9f251bac9025a6598769534"
+    }
+    provision "/us/usc/t38/s5725/c" subsection {
+      num "c" "(c)"
+      heading "Provision of Credit Protection Services.—"
+      content "Any amount collected by the Secretary under subsection (b) shall be deposited in or credited to the Department account from which the contractor was paid and shall remain available for obligation without fiscal year limitation exclusively for the purpose of providing credit protection services pursuant to " ["section 5724(b) of this title" -> "/us/usc/t38/s5724/b"] "."
+      hash "463628cf1179c79ec8c6b3199cdc1f5c1b16d186b2b3fa43b1b5c56522d12e88"
+    }
+    hash "40a746db150c459def62d57038a9ed3c3f242473d0b5635608d4e5732342a029"
+  }
+  credit "(Added " ["Pub. L. 109–461, title IX, § 902(a)" -> "/us/pl/109/461/tIX/s902/a"] ", Dec. 22, 2006, " ["120 Stat. 3456" -> "/us/stat/120/3456"] ".)"
+  layers {
+    operative "40a746db150c459def62d57038a9ed3c3f242473d0b5635608d4e5732342a029"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5772e359b6cc8e437c6a8401ed7a6649807cf279c5c4ca7cc04d81f300374f54"
+  }
+}

@@ -1,0 +1,26 @@
+edition 2
+module "/us/usc/t6/ch1/schII" {
+  within "/us/usc/t6/ch1"
+  source "usc06.xml"
+  positive_law false
+  container "/us/usc/t6/ch1/schII" subchapter {
+    num "II" "SUBCHAPTER II—"
+    heading "INFORMATION ANALYSIS"
+    member "/us/usc/t6/ch1/schII/ptA"
+    member "/us/usc/t6/ch1/schII/ptB"
+    member "/us/usc/t6/ch1/schII/ptC"
+    hash "0d737d4eb05a802c7de4d417fb6c2e26114d06d95a8f04e441d8038d34f72029"
+  }
+  note "/us/usc/t6/ch1/schII/note/editorialNotes/pl.115.278/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p ["Pub. L. 115–278, § 2(g)(2)(A)" -> "/us/pl/115/278/s2/g/2/A"] ", Nov. 16, 2018, " ["132 Stat. 4176" -> "/us/stat/132/4176"] ", struck out “AND INFRASTRUCTURE PROTECTION” after “INFORMATION ANALYSIS” in subchapter heading."
+    hash "5d23ad61981c934f44dda79b40e87cd4d5ae082aec0abc6fea97705e1da0c389"
+  }
+  layers {
+    operative "0d737d4eb05a802c7de4d417fb6c2e26114d06d95a8f04e441d8038d34f72029"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cfeb457fcd441b90f12f3a4eadd887126d222411e3c06cdf9ab3d89eb3006ece"
+  }
+}

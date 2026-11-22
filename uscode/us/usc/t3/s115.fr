@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t3/s115" {
+  within "/us/usc/t3/ch2"
+  source "usc03.xml"
+  positive_law true
+  provision "/us/usc/t3/s115" section {
+    num "115" "§ 115."
+    heading "Veterans’ preference"
+    provision "/us/usc/t3/s115/a" subsection {
+      num "a" "(a)"
+      content "Subject to subsection (b), appointments under sections 105, 106, and 107 shall be made in accordance with section 2108, and sections 3309 through 3312, of title 5."
+      hash "f3f89ad005255950d34a75427e54229ee6f842ef8ffbc9e3219b435888eaf181"
+    }
+    provision "/us/usc/t3/s115/b" subsection {
+      num "b" "(b)"
+      chapeau "Subsection (a) shall not apply to any appointment to a position the rate of basic pay for which is at least equal to the minimum rate established for positions in the Senior Executive Service under " ["section 5382 of title 5" -> "/us/usc/t5/s5382"] " and the duties of which are comparable to those described in section 3132(a)(2) of such title or to any other position if, with respect to such position, the President makes certification—"
+      provision "/us/usc/t3/s115/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "that such position is—"
+        provision "/us/usc/t3/s115/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "a confidential or policy-making position; or"
+          hash "7de6c7aadc9efb6980df82b968f049307ffe46915ac6c9154348052e750b9e80"
+        }
+        provision "/us/usc/t3/s115/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "a position for which political affiliation or political philosophy is otherwise an important qualification; and"
+          hash "22601f811e52a461ea359b0f09519979cebe2aa8848b457e8f22867d478be34f"
+        }
+        hash "7ebd2bd8ea20c7606ba1f88d75bc7dccc77e57e37b4d04e70a3bba2a68598890"
+      }
+      provision "/us/usc/t3/s115/b/2" paragraph {
+        num "2" "(2)"
+        content "that any individual selected for such position is expected to vacate the position at or before the end of the President’s term (or terms) of office."
+        hash "96878476897b6d3912390514771b01a3d1d5461a60a8adfa528ea0ee9c5ba88b"
+      }
+      continuation "Each individual appointed to a position described in the preceding sentence as to which the expectation described in paragraph (2) applies shall be notified as to such expectation, in writing, at the time of appointment to such position."
+      hash "0e3e881def7e34d9656997e8940ac6a93fe53bb001d2711a6849aaa5bd330b38"
+    }
+    hash "a64e869aa16af81b2943edd3b7496a1bef004488f13e5b093c7617f7aab8531b"
+  }
+  credit "(Added " ["Pub. L. 105–339, § 4(b)(1)" -> "/us/pl/105/339/s4/b/1"] ", Oct. 31, 1998, " ["112 Stat. 3185" -> "/us/stat/112/3185"] ".)"
+  layers {
+    operative "a64e869aa16af81b2943edd3b7496a1bef004488f13e5b093c7617f7aab8531b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bf363c4544f6aa503298c6301b577d55d43fc8d29808d7a2ec2a9db2dc66f270"
+  }
+}

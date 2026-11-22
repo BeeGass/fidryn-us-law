@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s7813" {
+  within "/us/usc/t7/ch105"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7813" section {
+    num "7813" "§ 7813."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t7/s7813/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "There are authorized to be appropriated for each fiscal year such sums as are necessary to carry out this chapter."
+      hash "82df093dc1c6e33f098270bd4cf17a9acb721a7d38244d7f3288f9f339714e8a"
+    }
+    provision "/us/usc/t7/s7813/b" subsection {
+      num "b" "(b)"
+      heading "Administrative expenses"
+      content "Funds appropriated under subsection (a) may not be used for the payment of the expenses or expenditures of the Board in administering a provision of an order."
+      hash "19c102f0f997b6d0572707187760f0305effbae679f08a0075ec68d8e8cffb5f"
+    }
+    hash "02a32cb83dde9cd3bcb5f2fdd5d7976f5eba1df1c0b63bbf7dd4006d044c061a"
+  }
+  credit "(" ["Pub. L. 106–387, § 1(a) [title XII, § 1214]" -> "/us/pl/106/387/s1/a/tXII/s1214"] ", Oct. 28, 2000, " ["114 Stat. 1549" -> "/us/stat/114/1549"] ", 1549A–97.)"
+  layers {
+    operative "02a32cb83dde9cd3bcb5f2fdd5d7976f5eba1df1c0b63bbf7dd4006d044c061a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9fd522f53167f3bdb5a7bf473295f4948a39e340997750b421e0165c3f3e9ef3"
+  }
+}

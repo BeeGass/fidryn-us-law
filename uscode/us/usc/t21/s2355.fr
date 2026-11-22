@@ -1,0 +1,86 @@
+edition 2
+module "/us/usc/t21/s2355" {
+  within "/us/usc/t21/ch28A/schI"
+  source "usc21.xml"
+  positive_law false
+  provision "/us/usc/t21/s2355" section {
+    num "2355" "§ 2355."
+    heading "Treatment of forfeited property of transnational criminal organizations"
+    provision "/us/usc/t21/s2355/a" subsection {
+      num "a" "(a)"
+      heading "Transfer of forfeited property to forfeiture funds"
+      provision "/us/usc/t21/s2355/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Any covered forfeited property shall be deposited into the Department of the Treasury Forfeiture Fund established under " ["section 9705 of title 31" -> "/us/usc/t31/s9705"] " or the Department of Justice Assets Forfeiture Fund established under " ["section 524(c) of title 28" -> "/us/usc/t28/s524/c"] "."
+        hash "94a05a8c75151f5423bf896dacb383af18e74734eee9411c0d00d384de336d53"
+      }
+      provision "/us/usc/t21/s2355/a/2" paragraph {
+        num "2" "(2)"
+        heading "Report required"
+        content "Not later than 180 days after April 24, 2024, and every 180 days thereafter, the President shall submit to the appropriate congressional committees a report on any deposits made under paragraph (1) during the 180-day period preceding submission of the report."
+        hash "416b9a5ea2b626a50514d34f636853284eee2c8ce8b3db960958151326a37936"
+      }
+      provision "/us/usc/t21/s2355/a/3" paragraph {
+        num "3" "(3)"
+        heading "Covered forfeited property defined"
+        chapeau "In this subsection, the term “covered forfeited property” means property—"
+        provision "/us/usc/t21/s2355/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "forfeited to the United States under chapter 46 or " ["section 1963 of title 18" -> "/us/usc/t18/s1963"] "; and"
+          hash "69be8ddef8e7a89677afaa79dcc965f4b5774e508f6a08091cd040001df3ac61"
+        }
+        provision "/us/usc/t21/s2355/a/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "that belonged to or was possessed by an individual affiliated with or connected to a transnational criminal organization subject to sanctions under—"
+          provision "/us/usc/t21/s2355/a/3/B/i" clause {
+            num "i" "(i)"
+            content "this subchapter;"
+            hash "77c09f4d929e6754777f9498c1dff6654930a838a43bff5929cfefe5170cadab"
+          }
+          provision "/us/usc/t21/s2355/a/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "the Fentanyl Sanctions Act (" ["21 U.S.C. 2301" -> "/us/usc/t21/s2301"] " et seq.); or"
+            hash "e698df3af51d6f71bc54e59581c6d6dfc0a9288c1cd07fb6322a4bfa9cf0d1fa"
+          }
+          provision "/us/usc/t21/s2355/a/3/B/iii" clause {
+            num "iii" "(iii)"
+            content "Executive Order 14059 (" ["50 U.S.C. 1701" -> "/us/usc/t50/s1701"] " note; relating to imposing sanctions on foreign persons involved in the global illicit drug trade)."
+            hash "e773fab99b37f8fbf5fa41eb88d6ae43e47ad6e1740a152a16448d692e3989d5"
+          }
+          hash "6382aa3023f271079fe65a5f214fdc1020de7012d46ce57378daeb4ff030591e"
+        }
+        hash "652b3b2a3bd5231bc39f2728ce7687684bb6d61a763300e081fe0f48bb71eb6c"
+      }
+      hash "d60bcbf0b92f141e512b1be66f6c27a0ad51308c252ea3de330215b265979d48"
+    }
+    provision "/us/usc/t21/s2355/b" subsection {
+      num "b" "(b)"
+      heading "Blocked Assets Under Terrorism Risk Insurance Act of 2002"
+      content "Nothing in this subchapter may be construed to affect the treatment of blocked assets of a terrorist party described in section 201(a) of the Terrorism Risk Insurance Act of 2002 (" ["28 U.S.C. 1610" -> "/us/usc/t28/s1610"] " note)."
+      hash "48a86ba6ba5a9b96a7cffe2872f0057fbf5af0de2748176a50d0e5284724b2e5"
+    }
+    hash "bc8e5a7e967b6d96591733e7e4bb69afa05c7e5383ca5f834f924e64d8af40b7"
+  }
+  credit "(" ["Pub. L. 118–50, div. E, title I, § 3105" -> "/us/pl/118/50/dE/tI/s3105"] ", Apr. 24, 2024, " ["138 Stat. 938" -> "/us/stat/138/938"] ".)"
+  note "/us/usc/t21/s2355/note/editorialNotes/pl.116.92/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Fentanyl Sanctions Act, referred to in subsec. (a)(3)(B)(ii), is title LXXII of div. F of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", which is classified principally to chapter 28 (§ 2301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under " ["section 2301 of this title" -> "/us/usc/t21/s2301"] " and Tables."
+    p "Section 201(a) of the Terrorism Risk Insurance Act of 2002, referred to in subsec. (b), is " ["section 201(a) of Pub. L. 107–297" -> "/us/pl/107/297/s201/a"] ", which is set out as a note under " ["section 1610 of Title 28" -> "/us/usc/t28/s1610"] ", Judiciary and Judicial Procedure."
+    hash "8ef9b2f559150981a192785421891f9bf877ec93c2bbc318b78fc318a028cb14"
+  }
+  definition "/us/usc/t21/s2355/a/3" {
+    term "covered forfeited property"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t21/s2355/a"
+    basis restated
+  }
+  layers {
+    operative "bc8e5a7e967b6d96591733e7e4bb69afa05c7e5383ca5f834f924e64d8af40b7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "35a97a6a59449e9fdc5ecaed539b08549d35c29f264923c113622f58122d80ec"
+  }
+}

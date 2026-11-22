@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t4/ch1" {
+  within "/us/usc/t4"
+  source "usc04.xml"
+  positive_law true
+  container "/us/usc/t4/ch1" chapter {
+    num "1" "CHAPTER 1—"
+    heading "THE FLAG"
+    member "/us/usc/t4/s1"
+    member "/us/usc/t4/s2"
+    member "/us/usc/t4/s3"
+    member "/us/usc/t4/s4"
+    member "/us/usc/t4/s5"
+    member "/us/usc/t4/s6"
+    member "/us/usc/t4/s7"
+    member "/us/usc/t4/s8"
+    member "/us/usc/t4/s9"
+    member "/us/usc/t4/s10"
+    hash "e03836b27aa36b54b14fc0bc51aec13e0c1c25a2e9553f3f0578613ab1a1c79a"
+  }
+  note "/us/usc/t4/ch1/note/editorialNotes/pl.105.225/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1998—" ["Pub. L. 105–225, § 2(b)" -> "/us/pl/105/225/s2/b"] ", Aug. 12, 1998, " ["112 Stat. 1498" -> "/us/stat/112/1498"] ", added items 4 to 10."
+    hash "d3c48679ec88a762205a1acc1c874c72ae1fa84eb5a5d76e58f9495267b388ce"
+  }
+  layers {
+    operative "e03836b27aa36b54b14fc0bc51aec13e0c1c25a2e9553f3f0578613ab1a1c79a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b77d3edb6c331633bfa7e06d8876b37d96d7171608df13c8889fa39a37d72a03"
+  }
+}

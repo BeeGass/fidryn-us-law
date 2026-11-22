@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s95a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s95a" section {
+    num "95a" "§ 95a."
+    heading "Transferred"
+    status transferred
+    hash "b0d1f0361b1126d393618d470b050be7df829495316bafc576b13374bf00a7cf"
+  }
+  note "/us/usc/t2/s95a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 95a was editorially reclassified as " ["section 5506 of this title" -> "/us/usc/t2/s5506"] "."
+    hash "4da4c29b799deda1d3da88116ccd3f182b898346b1e064b26c8877e6243e522b"
+  }
+  layers {
+    operative "b0d1f0361b1126d393618d470b050be7df829495316bafc576b13374bf00a7cf"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d78485c7daed84c5cd81e74567a9620fbecb4313947e2a7cb07d12cb0fe5b1d9"
+  }
+}

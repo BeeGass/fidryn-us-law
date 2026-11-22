@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s478" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s478" section {
+    num "478" "§ 478."
+    heading "Transferred"
+    status transferred
+    hash "7a39f4b88b88e8ad5dcb8674e06b73cf7829d5e54283910c485f91db23f9f045"
+  }
+  note "/us/usc/t25/s478/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 478 was editorially reclassified as " ["section 5125 of this title" -> "/us/usc/t25/s5125"] "."
+    hash "c7f158b86191fad58a5eba73739b7b4133d9614167187ada3db7cc4d95567a93"
+  }
+  layers {
+    operative "7a39f4b88b88e8ad5dcb8674e06b73cf7829d5e54283910c485f91db23f9f045"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1d095597ba81f99c4e45a6557d1031c0f975744e142273ea1121f93eb2b5aa60"
+  }
+}

@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t13/s184" {
+  within "/us/usc/t13/ch5/schIV"
+  source "usc13.xml"
+  positive_law true
+  provision "/us/usc/t13/s184" section {
+    num "184" "§ 184."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t13/s184/1" paragraph {
+      num "1" "(1)"
+      content "the term “local unit of general purpose government” means the government of a county, municipality, township, Indian tribe, Alaskan native village, or other unit of government (other than a State) which is a unit of general government, and"
+      hash "0b8775c8ef5178095d595c1bdeb138a05ad2d66c4caaf5d5b834bd6e840e6e38"
+    }
+    provision "/us/usc/t13/s184/2" paragraph {
+      num "2" "(2)"
+      content "the term “State” includes the District of Columbia."
+      hash "d69a1cf3c771666b4ee35572fce20c7d97f7b77e656b11d6ababe8b9417efb88"
+    }
+    hash "8f19aad238fd535765b026f7b7a97577fa86710fce2cb7bd6672aa035e74c1ed"
+  }
+  credit "(Added " ["Pub. L. 94–521, § 8(a)" -> "/us/pl/94/521/s8/a"] ", Oct. 17, 1976, " ["90 Stat. 2463" -> "/us/stat/90/2463"] ".)"
+  note "/us/usc/t13/s184/note/statutoryNotes/pl.94.521/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 17, 1976, see " ["section 17 of Pub. L. 94–521" -> "/us/pl/94/521/s17"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t13/s1"] "."
+    hash "3e85d8049402dcc5de6ba2296e4a1b957d0d7755612f4b145958c0103f14566c"
+  }
+  definition "/us/usc/t13/s184/1" {
+    term "local unit of general purpose government"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t13/ch5/schIV"
+    basis enacted
+  }
+  definition "/us/usc/t13/s184/2" {
+    term "State"
+    kind includes
+    words "For purposes of this subchapter"
+    region "/us/usc/t13/ch5/schIV"
+    basis enacted
+  }
+  layers {
+    operative "8f19aad238fd535765b026f7b7a97577fa86710fce2cb7bd6672aa035e74c1ed"
+    enacted "980b21e95474c537003665b1e3cf7e7bc0eb7e9af0eb1851087968f9bb8bd382"
+    editorial "85ec7e563c7ae0e4a9bcb14fc5b5706e08b1c4a2a8cdea59337d1dc887299b9f"
+  }
+}

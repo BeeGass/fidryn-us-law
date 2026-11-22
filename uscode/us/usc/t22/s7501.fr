@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t22/s7501" {
+  within "/us/usc/t22/ch82"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s7501" section {
+    num "7501" "§ 7501."
+    heading "Definition"
+    chapeau "In this chapter, the term “Government of Afghanistan” includes—"
+    provision "/us/usc/t22/s7501/1" paragraph {
+      num "1" "(1)"
+      content "the government of any political subdivision of Afghanistan; and"
+      hash "d2b1a7b56eb6a0006742a3f9daf33cefb1c0774ddf711998d522b6e184ce801f"
+    }
+    provision "/us/usc/t22/s7501/2" paragraph {
+      num "2" "(2)"
+      content "any agency or instrumentality of the Government of Afghanistan."
+      hash "3080b361a3da55803121d7c6dbc6248fc5dc1946859fc7540ea19d26911755d2"
+    }
+    hash "1b437b48954d465efcfe35f615c288f3e6db00f1c872be5b2e959a15dfba8220"
+  }
+  credit "(" ["Pub. L. 107–327, § 1(c)" -> "/us/pl/107/327/s1/c"] ", Dec. 4, 2002, " ["116 Stat. 2797" -> "/us/stat/116/2797"] ".)"
+  note "/us/usc/t22/s7501/note/statutoryNotes/pl.108.458/short-title-of-2004-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 2004 Amendment"
+    p ["Pub. L. 108–458, title VII, § 7104(a)" -> "/us/pl/108/458/tVII/s7104/a"] ", Dec. 17, 2004, " ["118 Stat. 3780" -> "/us/stat/118/3780"] ", provided that:"
+    quoted "/us/pl/108/458/tVII/s7104/a" {
+      p "“This section [enacting sections 7536a and 7555 of this title, amending sections 7513, 7514, 7518, 7536, 7537, 7538, and 7554 of this title, repealing " ["section 2374 of this title" -> "/us/usc/t22/s2374"] ", and enacting provisions set out as notes under sections 7511, 7513, 7514, and 7536 of this title] may be cited as the ‘Afghanistan Freedom Support Act Amendments of 2004’.”"
+    }
+    hash "79a4305c65c1f8e7fd4562246a0d9c8cb3c09fdf2d160d64650819387893359a"
+  }
+  note "/us/usc/t22/s7501/note/statutoryNotes/pl.107.327/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 107–327, § 1(a)" -> "/us/pl/107/327/s1/a"] ", Dec. 4, 2002, " ["116 Stat. 2797" -> "/us/stat/116/2797"] ", provided that:"
+    quoted "/us/pl/107/327/s1/a" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Afghanistan Freedom Support Act of 2002’.”"
+    }
+    hash "6eea1ea3249d5ffa58536715516b5ac031325f1868f1fed2cd2edf19bdfcdee4"
+  }
+  definition "/us/usc/t22/s7501" {
+    term "Government of Afghanistan"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t22/ch82"
+    basis restated
+  }
+  layers {
+    operative "1b437b48954d465efcfe35f615c288f3e6db00f1c872be5b2e959a15dfba8220"
+    enacted "44a1c39897e141547374197230fb2f4b74d66d3dfba3490f15b9857d0827070e"
+    editorial "5572d36f4baafaa71cdca08022c907f4ad6bc3e735032842998f432802545211"
+  }
+}

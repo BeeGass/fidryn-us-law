@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t10/stA/ptII/ch67" {
+  within "/us/usc/t10/stA/ptII"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptII/ch67" chapter {
+    num "67" "CHAPTER 67—"
+    heading "RETIRED PAY FOR NON-REGULAR SERVICE"
+    member "/us/usc/t10/s1331"
+    hash "3731506ef62746f614fabea0f6d40707bc5b4e110d6f9184d0fd3b14cf61e658"
+  }
+  note "/us/usc/t10/stA/ptII/ch67/note/ungrouped/nolaw/prior-provisions" enacted {
+    group ungrouped
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior chapter 67 was transferred to part II of subtitle E of this title and renumbered chapter 1223."
+    hash "9a434a246319df3d0e9517a15e64b1ea3b4198508ef495ec7349199ec291a86f"
+  }
+  note "/us/usc/t10/stA/ptII/ch67/note/editorialNotes/pl.104.106/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—" ["Pub. L. 104–106, div. A, title XV, § 1503(a)(13)" -> "/us/pl/104/106/dA/tXV/s1503/a/13"] ", Feb. 10, 1996, " ["110 Stat. 511" -> "/us/stat/110/511"] ", substituted “NON-REGULAR” for “­NONREGULAR” in chapter heading."
+    hash "2a1133cbd2ab5d20fdf2dcc4b5a1c76de9a183928db1ac64b334f584f576320b"
+  }
+  layers {
+    operative "3731506ef62746f614fabea0f6d40707bc5b4e110d6f9184d0fd3b14cf61e658"
+    enacted "c5d1fa22c8ca6320b2db83b4ecb803197048d93d71cf74feba23f6fad60a92a1"
+    editorial "5a1d6ed0eaf395727bb51722de1e28e5414c29528357791dd5fc483dfd8b2465"
+  }
+}

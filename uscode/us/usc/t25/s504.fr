@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s504" {
+  within "/us/usc/t25/ch14/schVIII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s504" section {
+    num "504" "§ 504."
+    heading "Transferred"
+    status transferred
+    hash "ddd5603fee0604e1c59be0ec0d7fcc9f2da2ab4dd3e77e29767ee757dacb7b3d"
+  }
+  note "/us/usc/t25/s504/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 504 was editorially reclassified as " ["section 5204 of this title" -> "/us/usc/t25/s5204"] "."
+    hash "91fb7fae1e3c76ffffa062781771080da16ec083420606c5d37cebb29cc59675"
+  }
+  layers {
+    operative "ddd5603fee0604e1c59be0ec0d7fcc9f2da2ab4dd3e77e29767ee757dacb7b3d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7f561318cadc860b296cd884323d32b9c66d36db6cc20919527a9525b99d5027"
+  }
+}

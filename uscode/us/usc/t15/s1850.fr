@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t15/s1850" {
+  within "/us/usc/t15/ch45"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s1850" section {
+    num "1850" "§ 1850."
+    heading "Protection of Government’s interest"
+    provision "/us/usc/t15/s1850/a" subsection {
+      num "a" "(a)"
+      heading "Attorney General, enforcement authority; payments into emergency loan guarantee fund"
+      content "The Attorney General shall take such action as may be appropriate to enforce any right accruing to the United States or any officer or agency thereof as a result of the issuance of guarantees under this chapter. Any sums recovered pursuant to this section shall be paid into the emergency loan guarantee fund."
+      hash "32346c946ce3e1a69f704a7562fc87f6c22a2a57ae2f6fe6643de4f9dbe758db"
+    }
+    provision "/us/usc/t15/s1850/b" subsection {
+      num "b" "(b)"
+      heading "Recovery rights; subrogation"
+      content "The Board shall be entitled to recover from the borrower, or any other person liable therefor, the amount of any payments made pursuant to any guarantee agreement entered into under this chapter, and upon making any such payment, the Board shall be subrogated to all the rights of the recipient thereof."
+      hash "8966dd786d898a01de561886151a8997ba6034b14b00a482949df3b410130d6b"
+    }
+    hash "c934b10f96ee6e6a49672221e4b64cb9e63f928d9abeb5b35808581bfcb84c9c"
+  }
+  credit "(" ["Pub. L. 92–70, § 11" -> "/us/pl/92/70/s11"] ", Aug. 9, 1971, " ["85 Stat. 181" -> "/us/stat/85/181"] ".)"
+  layers {
+    operative "c934b10f96ee6e6a49672221e4b64cb9e63f928d9abeb5b35808581bfcb84c9c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4d819c5db534cb86bf1526c2f42807e59bf40bd616e56dbfbeafd026518c1be3"
+  }
+}

@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t7/s8203" {
+  within "/us/usc/t7/ch108"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s8203" section {
+    num "8203" "§ 8203."
+    heading "Assistance"
+    chapeau "Subject to " ["section 8204 of this title" -> "/us/usc/t7/s8204"] ", the assistance provided by the Secretary to eligible orchardists for losses described in " ["section 8202 of this title" -> "/us/usc/t7/s8202"] " shall consist of—"
+    provision "/us/usc/t7/s8203/1" paragraph {
+      num "1" "(1)"
+      content "reimbursement of 75 percent of the cost of replanting trees lost due to a natural disaster, as determined by the Secretary, in excess of 15 percent mortality (adjusted for normal mortality); or"
+      hash "8c996911d6a93f19b9e86341108c79c6c906fef043f5d7489c67ba8c918c37c3"
+    }
+    provision "/us/usc/t7/s8203/2" paragraph {
+      num "2" "(2)"
+      content "at the option of the Secretary, sufficient seedlings to reestablish a stand."
+      hash "f22b50a2cd699313ff3a37ed84642ccad890cef2e017b662dc1b81ba51b8b020"
+    }
+    hash "4d9ba158e3b713419c71f49f8f9d8945ec82968f0e0e37dd3d6e09e81b351b5e"
+  }
+  credit "(" ["Pub. L. 107–171, title X, § 10203" -> "/us/pl/107/171/tX/s10203"] ", May 13, 2002, " ["116 Stat. 491" -> "/us/stat/116/491"] ".)"
+  layers {
+    operative "4d9ba158e3b713419c71f49f8f9d8945ec82968f0e0e37dd3d6e09e81b351b5e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "952ddd70a05ce7751a38ceae645cea05d87062514141d55c1fd7491127d70f02"
+  }
+}

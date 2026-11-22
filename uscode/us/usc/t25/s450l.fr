@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s450l" {
+  within "/us/usc/t25/ch14/schII/ptA"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s450l" section {
+    num "450l" "§ 450l."
+    heading "Transferred"
+    status transferred
+    hash "8f8ff1deba51cf9c684fc738d0d2739ba314b91122c33b20aeb747c7518a5877"
+  }
+  note "/us/usc/t25/s450l/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 450l was editorially reclassified as " ["section 5329 of this title" -> "/us/usc/t25/s5329"] "."
+    hash "a1f0bc78efee5ffab77caee9998fb90900940ec99843355e34140759fb7ae40a"
+  }
+  layers {
+    operative "8f8ff1deba51cf9c684fc738d0d2739ba314b91122c33b20aeb747c7518a5877"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4b71070613ca7b48dc0c75f5757c57a4bf3b486e27e84d9d77379993a66298d3"
+  }
+}

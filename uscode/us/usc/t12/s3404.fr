@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t12/s3404" {
+  within "/us/usc/t12/ch35"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3404" section {
+    num "3404" "§ 3404."
+    heading "Customer authorizations"
+    provision "/us/usc/t12/s3404/a" subsection {
+      num "a" "(a)"
+      heading "Statement furnished by customer to financial institution and Government authority; contents"
+      chapeau "A customer may authorize disclosure under " ["section 3402(1) of this title" -> "/us/usc/t12/s3402/1"] " if he furnishes to the financial institution and to the Government authority seeking to obtain such disclosure a signed and dated statement which—"
+      provision "/us/usc/t12/s3404/a/1" paragraph {
+        num "1" "(1)"
+        content "authorizes such disclosure for a period not in excess of three months;"
+        hash "7ea9e526c459b3f071a50438437ed7077ed8a1ab7b4cde629e87b67a769a5cdd"
+      }
+      provision "/us/usc/t12/s3404/a/2" paragraph {
+        num "2" "(2)"
+        content "states that the customer may revoke such authorization at any time before the financial records are disclosed;"
+        hash "55ed65d8f464877dd84a4df54f971999816c5102324e06b51e2ebcc5d5d16e60"
+      }
+      provision "/us/usc/t12/s3404/a/3" paragraph {
+        num "3" "(3)"
+        content "identifies the financial records which are authorized to be disclosed;"
+        hash "f096b8def1bc4156165f4bef83fcb812b9e65790bda299b8ef3b90e656fbe178"
+      }
+      provision "/us/usc/t12/s3404/a/4" paragraph {
+        num "4" "(4)"
+        content "specifies the purposes for which, and the Government authority to which, such records may be disclosed; and"
+        hash "2b6686010fe7ffc97919659dfbb0c20005a70fa8658b8a6e9ef5406354e90321"
+      }
+      provision "/us/usc/t12/s3404/a/5" paragraph {
+        num "5" "(5)"
+        content "states the customer’s rights under this chapter."
+        hash "64b0e80372f160a1f14ee8a8a696a86d030e4e1a218a1b7981dd56f77a9ea756"
+      }
+      hash "a6deb43df639ac41bec9501700b7d9118a5180d0afaf9cf0b4462b50b264c925"
+    }
+    provision "/us/usc/t12/s3404/b" subsection {
+      num "b" "(b)"
+      heading "Authorization as condition of doing business prohibited"
+      content "No such authorization shall be required as a condition of doing business with any financial institution."
+      hash "3d4cebe525f7d0b7ca5c42970f0d5a5409e1fb3cb289cfee40f4493e4e21275e"
+    }
+    provision "/us/usc/t12/s3404/c" subsection {
+      num "c" "(c)"
+      heading "Right of customer to access to financial institution’s record of disclosures"
+      content "The customer has the right, unless the Government authority obtains a court order as provided in " ["section 3409 of this title" -> "/us/usc/t12/s3409"] ", to obtain a copy of the record which the financial institution shall keep of all instances in which the customer’s record is disclosed to a Government authority pursuant to this section, including the identity of the Government authority to which such disclosure is made."
+      hash "15da3b5d8e6f1bd62668cd7db2b2d13be76bc828fec37800b73dbdc7c76c3d51"
+    }
+    hash "8ba1ad050788d83e26a2e8ec022598b79768189d36bf918ca1e95269b39af65c"
+  }
+  credit "(" ["Pub. L. 95–630, title XI, § 1104" -> "/us/pl/95/630/tXI/s1104"] ", Nov. 10, 1978, " ["92 Stat. 3698" -> "/us/stat/92/3698"] "; " ["Pub. L. 96–3" -> "/us/pl/96/3"] ", Mar. 7, 1979, " ["93 Stat. 5" -> "/us/stat/93/5"] ".)"
+  note "/us/usc/t12/s3404/note/editorialNotes/pl.96.3/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1979—Subsec. (d). " ["Pub. L. 96–3" -> "/us/pl/96/3"] " struck out subsec. (d) which had directed that all financial institutions promptly notify all of their customers of their rights under this chapter, that the Board of Governors of the Federal Reserve System prepare a statement of customers’ rights under this chapter, and that the supplying of such a statement to their customers by the financial institutions be deemed compliance with the notification requirement."
+    hash "99235b646df71e58c3e021b6a3c5148602eae8de36617a14d6f6efb222fc970b"
+  }
+  note "/us/usc/t12/s3404/note/statutoryNotes/pl.95.630/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective upon the expiration of 120 days after Nov. 10, 1978, see " ["section 2101 of Pub. L. 95–630" -> "/us/pl/95/630/s2101"] ", set out as a note under " ["section 375b of this title" -> "/us/usc/t12/s375b"] "."
+    hash "895df4b9841ac0d84c9bde6adfa645e186bf879be73e518200091b2e2d5ee266"
+  }
+  layers {
+    operative "8ba1ad050788d83e26a2e8ec022598b79768189d36bf918ca1e95269b39af65c"
+    enacted "e5782ba50276e10a3fd6a77dce6ac724277e19255fa1af2875f3dab93e2be424"
+    editorial "5e28527f8797671e3b3dce77901a20ea6590b657964ec1837076b4b57e13a1f4"
+  }
+}

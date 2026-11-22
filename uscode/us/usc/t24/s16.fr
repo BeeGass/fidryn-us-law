@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t24/s16" {
+  within "/us/usc/t24/ch1"
+  source "usc24.xml"
+  positive_law false
+  provision "/us/usc/t24/s16" section {
+    num "16" "§ 16."
+    heading "Allowance of rations to Navy hospitals"
+    content "For every Navy officer, seaman, or marine admitted into a Navy hospital, the institution shall be allowed one ration per day during his continuance therein, to be deducted from the account of the United States with such officer, seaman, or marine."
+    hash "230f6467f8cdfb2f9aaadb22f9507ceff7333888db8ae2618c8f2b07e5513ee0"
+  }
+  credit "(R.S. § 4812.)"
+  note "/us/usc/t24/s16/note/editorialNotes/act.1811-02-26.ch26/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 4812 derived from " ["act Feb. 26, 1811, ch. 26, § 5" -> "/us/act/1811-02-26/ch26/s5"] ", " ["2 Stat. 650" -> "/us/stat/2/650"] "."
+    hash "3b44e317551fe8ed26c4c88df9954d21b4baa4687422b6d66e1fb2805fea856d"
+  }
+  layers {
+    operative "230f6467f8cdfb2f9aaadb22f9507ceff7333888db8ae2618c8f2b07e5513ee0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8394c9d1ea6eb43a032674ead8c38777be5bf86ee52c770e93ff3f3cc9e2e7cb"
+  }
+}

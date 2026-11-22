@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s442" {
+  within "/us/usc/t2/ch14/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s442" section {
+    num "442" "§ 442."
+    heading "Transferred"
+    status transferred
+    hash "612879b77183f5cc71172ccccf9629701f8c42ae1bd1d76a556a62bcc5146299"
+  }
+  note "/us/usc/t2/s442/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 442 was editorially reclassified as " ["section 6566 of this title" -> "/us/usc/t2/s6566"] "."
+    hash "5a7638d673e0a48082a2f058cb2e0222cd2b1f32ad1e88d15e17fe40854d0ca9"
+  }
+  layers {
+    operative "612879b77183f5cc71172ccccf9629701f8c42ae1bd1d76a556a62bcc5146299"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1b3932ae4245c8f87b50426704d7bbb39fc23a1514431f7811656b5c086ceebd"
+  }
+}

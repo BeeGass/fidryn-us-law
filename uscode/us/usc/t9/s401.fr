@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t9/s401" {
+  within "/us/usc/t9/ch4"
+  source "usc09.xml"
+  positive_law true
+  provision "/us/usc/t9/s401" section {
+    num "401" "§ 401."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t9/s401/1" paragraph {
+      num "1" "(1)"
+      heading "Predispute arbitration agreement.—"
+      content "The term “predispute arbitration agreement” means any agreement to arbitrate a dispute that had not yet arisen at the time of the making of the agreement."
+      hash "a4c756742e90885eb7dd5cfe8d238fa24037ebf4af9a172f09e8503c274b1207"
+    }
+    provision "/us/usc/t9/s401/2" paragraph {
+      num "2" "(2)"
+      heading "Predispute joint-action waiver.—"
+      content "The term “predispute joint-action waiver” means an agreement, whether or not part of a predispute arbitration agreement, that would prohibit, or waive the right of, one of the parties to the agreement to participate in a joint, class, or collective action in a judicial, arbitral, administrative, or other forum, concerning a dispute that has not yet arisen at the time of the making of the agreement."
+      hash "31cf78460415862219325e659f3655579e9f9e38a2ae5a15830271803d263888"
+    }
+    provision "/us/usc/t9/s401/3" paragraph {
+      num "3" "(3)"
+      heading "Sexual assault dispute.—"
+      content "The term “sexual assault dispute” means a dispute involving a nonconsensual sexual act or sexual contact, as such terms are defined in " ["section 2246 of title 18" -> "/us/usc/t18/s2246"] " or similar applicable Tribal or State law, including when the victim lacks capacity to consent."
+      hash "166278816cc79bc45057a92e1ad6380c25947b08e69cf590bb50f376d8ef6098"
+    }
+    provision "/us/usc/t9/s401/4" paragraph {
+      num "4" "(4)"
+      heading "Sexual harassment dispute.—"
+      content "The term “sexual harassment dispute” means a dispute relating to conduct that is alleged to constitute sexual harassment under applicable Federal, Tribal, or State law."
+      hash "e84bd2772a6e12d07db962bd3e1b24381f0849358cfa30d8474ed67c23dcac11"
+    }
+    hash "7e47701c04657bfaa16482f3721d21c4ce6b854521f15585149863860f5ee22c"
+  }
+  credit "(Added " ["Pub. L. 117–90, § 2(a)" -> "/us/pl/117/90/s2/a"] ", Mar. 3, 2022, " ["136 Stat. 26" -> "/us/stat/136/26"] ".)"
+  note "/us/usc/t9/s401/note/statutoryNotes/pl.117.90/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 117–90, § 3" -> "/us/pl/117/90/s3"] ", Mar. 3, 2022, " ["136 Stat. 28" -> "/us/stat/136/28"] ", provided that:"
+    quoted "/us/pl/117/90/s3" {
+      p "“This Act [see Short Title of 2022 Amendment note set out under " ["section 1 of this title" -> "/us/usc/t9/s1"] "], and the amendments made by this Act, shall apply with respect to any dispute or claim that arises or accrues on or after the date of enactment of this Act [Mar. 3, 2022].”"
+    }
+    hash "64fa0ea890ce8ca04e8b7f64d8275d086176674a3a8d8a839194a2d912a4cb7c"
+  }
+  definition "/us/usc/t9/s401/1" {
+    term "predispute arbitration agreement"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t9/ch4"
+    basis enacted
+  }
+  definition "/us/usc/t9/s401/2" {
+    term "predispute joint-action waiver"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t9/ch4"
+    basis enacted
+  }
+  definition "/us/usc/t9/s401/3" {
+    term "sexual assault dispute"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t9/ch4"
+    basis enacted
+  }
+  definition "/us/usc/t9/s401/4" {
+    term "sexual harassment dispute"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t9/ch4"
+    basis enacted
+  }
+  layers {
+    operative "7e47701c04657bfaa16482f3721d21c4ce6b854521f15585149863860f5ee22c"
+    enacted "f79909c2b2fb9e0273f5b777fbeeddec04b858fa54ad695333257113fa5cc57c"
+    editorial "6926f527f31fbfcfce144d87d08813b279e5aac6ea2a86f97ea3f4448fb63b1f"
+  }
+}

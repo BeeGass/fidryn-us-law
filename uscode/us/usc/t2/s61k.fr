@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s61k" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s61k" section {
+    num "61k" "§ 61k."
+    heading "Transferred"
+    status transferred
+    hash "a070d9e3d5234e842d3f25f39798e7a2acabd022b236d27a6c2e54fa7f533f6d"
+  }
+  note "/us/usc/t2/s61k/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 61k was editorially reclassified as " ["section 6113 of this title" -> "/us/usc/t2/s6113"] "."
+    hash "00670f93f05320ee93890638bf28566ef8f03ef6d525de9dd2c917a20d38217f"
+  }
+  note "/us/usc/t2/s61k/note/editorialNotes/pl.95.26/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 61k, " ["Pub. L. 95–26, title I" -> "/us/pl/95/26/tI"] ", May 4, 1977, " ["91 Stat. 79" -> "/us/stat/91/79"] ", authorized President pro tempore of Senate to appoint and fix compensation of an Administrative Assistant, a Legislative Assistant, and an Executive Secretary. These positions were abolished effective Oct. 1, 1979, by " ["section 101 of Pub. L. 96–38" -> "/us/pl/96/38/s101"] "."
+    hash "6bd9731e931fbff48e65f62a9569ba3de2cec8f95b17b99792098a54fae4e527"
+  }
+  layers {
+    operative "a070d9e3d5234e842d3f25f39798e7a2acabd022b236d27a6c2e54fa7f533f6d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6e878dd68b20b214764c9988fcb28d42e61691f50faa971ce408f8539a5afe73"
+  }
+}

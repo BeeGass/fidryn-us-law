@@ -1,0 +1,37 @@
+edition 2
+module "/us/usc/t12/s3025" {
+  within "/us/usc/t12/ch31/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3025" section {
+    num "3025" "§ 3025."
+    heading "Examination and audit"
+    content "The Farm Credit Administration and the Government Accountability Office are hereby authorized and directed to examine and audit the Bank. Reports regarding such examinations and audits shall be promptly forwarded to both Houses of the Congress. The Bank shall reimburse the Farm Credit Administration for the costs of any examination or audit conducted by the Farm Credit Administration."
+    hash "5b8cc8baeebac29e7195fbf375ffc2b8a8171bb7723e78963ee0c8a4c1ed1aa5"
+  }
+  credit "(" ["Pub. L. 95–351, title I, § 115" -> "/us/pl/95/351/tI/s115"] ", Aug. 20, 1978, " ["92 Stat. 511" -> "/us/stat/92/511"] "; " ["Pub. L. 97–35, title III, § 394(a)(1)" -> "/us/pl/97/35/tIII/s394/a/1"] ", Aug. 13, 1981, " ["95 Stat. 436" -> "/us/stat/95/436"] "; " ["Pub. L. 108–271, § 8(b)" -> "/us/pl/108/271/s8/b"] ", July 7, 2004, " ["118 Stat. 814" -> "/us/stat/118/814"] ".)"
+  note "/us/usc/t12/s3025/note/editorialNotes/pl.108.271/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2004—" ["Pub. L. 108–271" -> "/us/pl/108/271"] " substituted “Government Accountability Office” for “General Accounting Office”."
+    p "1981—" ["Pub. L. 97–35" -> "/us/pl/97/35"] " substituted provisions relating to examination and audit by the Farm Credit Administration and the General Accounting Office, for provisions relating to annual examinations and audits by an agency or instrumentality of the Federal Government designated by the President."
+    hash "03ac4502668c53641e7f638174badc8f3d2924f6d0cf12c789c85ce7826ddd38"
+  }
+  note "/us/usc/t12/s3025/note/statutoryNotes/pl.97.35/effective-date-of-1981-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1981 Amendment"
+    p ["Pub. L. 97–35, title III, § 394(a)(2)" -> "/us/pl/97/35/tIII/s394/a/2"] ", Aug. 13, 1981, " ["95 Stat. 436" -> "/us/stat/95/436"] ", provided that:"
+    quoted "/us/pl/97/35/tIII/s394/a/2" {
+      p "“The amendment made by paragraph (1) [amending this section] shall take effect on the day after the Final Government Equity Redemption Date [Dec. 31, 1981].”"
+    }
+    p "For definition of “Final Government Equity Redemption Date”, see " ["section 396(a) of Pub. L. 97–35" -> "/us/pl/97/35/s396/a"] ", set out as a note under " ["section 3012 of this title" -> "/us/usc/t12/s3012"] "."
+    hash "c75fff46c6e683a35e836eecc9679aba4a86e7ac2d5edfe0fa4547a41f1a79bc"
+  }
+  layers {
+    operative "5b8cc8baeebac29e7195fbf375ffc2b8a8171bb7723e78963ee0c8a4c1ed1aa5"
+    enacted "ed3701b55177dbbcef5beb1a69e229db5a6a008340ad4c93096f09f1d42bd3e1"
+    editorial "c0404b965e2958a65a493fe01e9bd20080f5f2d90b22a500105cc7410bd14002"
+  }
+}

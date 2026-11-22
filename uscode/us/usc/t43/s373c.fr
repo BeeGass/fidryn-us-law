@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t43/s373c" {
+  within "/us/usc/t43/ch12/schI"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s373c" section {
+    num "373c" "§ 373c."
+    heading "Definitions"
+    chapeau "In this section and " ["section 373b of this title" -> "/us/usc/t43/s373b"] ":"
+    provision "/us/usc/t43/s373c/1" paragraph {
+      num "1" "(1)"
+      heading "Law enforcement personnel"
+      content "The term “law enforcement personnel” means an employee of a Federal, State, or local government agency, including an Indian tribal agency, who has successfully completed law enforcement training approved by the Secretary and is authorized to carry firearms, make arrests, and execute service of process to enforce criminal laws of his or her employing jurisdiction."
+      hash "f250eabc876952e15f4790f231065890be39236df653b35eed6d2c4be1fbf719"
+    }
+    provision "/us/usc/t43/s373c/2" paragraph {
+      num "2" "(2)"
+      heading "Reclamation project; reclamation lands"
+      content "The terms “Reclamation project” and “Reclamation lands” have the meaning given such terms in section 460l–32 of title 16."
+      hash "e2afd26f6bb70363755f8de86f6c4f178e91b2cb48aa4626e7c70a1579633146"
+    }
+    hash "e36fe87b31cb4cd7f2f0ac5ba77e49743df84e6cf570b627d6b69a0576d52f5d"
+  }
+  credit "(" ["Pub. L. 107–69, § 2" -> "/us/pl/107/69/s2"] ", Nov. 12, 2001, " ["115 Stat. 595" -> "/us/stat/115/595"] ".)"
+  definition "/us/usc/t43/s373c/1" {
+    term "law enforcement personnel"
+    kind means
+    words "In this section and section 373b of this title"
+    basis unresolved
+  }
+  layers {
+    operative "e36fe87b31cb4cd7f2f0ac5ba77e49743df84e6cf570b627d6b69a0576d52f5d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b10f3f8cf243294cc6de4067372e373ffb5b509729998741f82501f4f005b58c"
+  }
+}

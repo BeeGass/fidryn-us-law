@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t10/s2200b" {
+  within "/us/usc/t10/stA/ptIII/ch112"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2200b" section {
+    num "2200b" "§ 2200b."
+    heading "Grant program"
+    provision "/us/usc/t10/s2200b/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "The Secretary of Defense may provide grants of financial assistance to institutions of higher education to support the establishment, improvement, or administration of programs of education in cyber disciplines referred to in " ["section 2200(a) of this title" -> "/us/usc/t10/s2200/a"] "."
+      hash "d0421c13b019e4a81298c8f0a1e39ed072a352c53708f84ae7abdce9f1dfc89d"
+    }
+    provision "/us/usc/t10/s2200b/b" subsection {
+      num "b" "(b)"
+      heading "Purposes.—"
+      chapeau "The proceeds of grants under this section may be used by an institution of higher education for the following purposes:"
+      provision "/us/usc/t10/s2200b/b/1" paragraph {
+        num "1" "(1)"
+        content "Faculty development."
+        hash "e9c52067a9d4af1483f61c7d3305dcf46173fd8c4c350c35b30e5a601518fe31"
+      }
+      provision "/us/usc/t10/s2200b/b/2" paragraph {
+        num "2" "(2)"
+        content "Curriculum development."
+        hash "700bf82904d027d73930f70d192f5919277d6e3f158aa7a5b6ed21817a2ce2ec"
+      }
+      provision "/us/usc/t10/s2200b/b/3" paragraph {
+        num "3" "(3)"
+        content "Laboratory improvements."
+        hash "6421a781fc3ff33124d5cf600040a7557a5ad0706e257848aec14ab6f9b06b3c"
+      }
+      provision "/us/usc/t10/s2200b/b/4" paragraph {
+        num "4" "(4)"
+        content "Faculty research in information security."
+        hash "feb4bf7c98aaed30208a3a043521137d8e97c5c53371a5126b2a309ebffb74d5"
+      }
+      hash "105282ba7bac49ce0bccffd072cc0343b61f2b744354d5a3d71ad95488f3973e"
+    }
+    hash "a205e9a2d68459a85f8bae8569de80a0587e18241090aef4950d07df6ac33a91"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title IX, § 922(a)(1)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–235; amended " ["Pub. L. 115–91, div. A, title XVI, § 1649(d)(1)(D)" -> "/us/pl/115/91/dA/tXVI/s1649/d/1/D"] ", Dec. 12, 2017, " ["131 Stat. 1753" -> "/us/stat/131/1753"] ".)"
+  note "/us/usc/t10/s2200b/note/editorialNotes/pl.115.91/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "Subsec. (a). " ["Pub. L. 115–91" -> "/us/pl/115/91"] " substituted “cyber disciplines” for “information assurance disciplines”."
+    hash "ba18fe19a12e53ab628c23ff2d247ad1fe160df814ec1a40f40c45841d24fe2a"
+  }
+  layers {
+    operative "a205e9a2d68459a85f8bae8569de80a0587e18241090aef4950d07df6ac33a91"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8923b7406a8c7ba8977596d25e5119e757d988420e82cd76af8f1f80d9bf7b25"
+  }
+}

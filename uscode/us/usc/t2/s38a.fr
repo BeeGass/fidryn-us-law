@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s38a" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s38a" section {
+    num "38a" "§ 38a."
+    heading "Transferred"
+    status transferred
+    hash "e3764c29861c7425914c9b29ec6731842eb74d340212394855b6837d120e0540"
+  }
+  note "/us/usc/t2/s38a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 38a was editorially reclassified as " ["section 5305 of this title" -> "/us/usc/t2/s5305"] "."
+    hash "87e5c3477b922444cce5220b8999853b5648795d48e9fd4cda571c4a0be92d01"
+  }
+  layers {
+    operative "e3764c29861c7425914c9b29ec6731842eb74d340212394855b6837d120e0540"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "01557fba6a07e44743b692a75c559bd3369ccc8c98c5655c2ae47c8fa9254c2d"
+  }
+}

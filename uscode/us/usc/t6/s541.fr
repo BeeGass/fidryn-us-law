@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t6/s541" {
+  within "/us/usc/t6/ch1/schXII/ptA"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s541" section {
+    num "541" "§ 541."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter:"
+    provision "/us/usc/t6/s541/1" paragraph {
+      num "1" "(1)"
+      content "The term “agency” includes any entity, organizational unit, program, or function."
+      hash "089405e8007e71cd2dd4678fc0090eb93671022b99643153faebed9e661e1de9"
+    }
+    provision "/us/usc/t6/s541/2" paragraph {
+      num "2" "(2)"
+      content "The term “transition period” means the 12-month period beginning on the effective date of this chapter."
+      hash "9a082a1f0d640731ce878a84aa93dd8a4907c84a1ff9f021c7c97f0973ad27e6"
+    }
+    hash "7b9d1e992a45dcc6417964c9735e50cf5f740ec52e93ed1c7da10a1641006ab8"
+  }
+  credit "(" ["Pub. L. 107–296, title XV, § 1501" -> "/us/pl/107/296/tXV/s1501"] ", Nov. 25, 2002, " ["116 Stat. 2307" -> "/us/stat/116/2307"] ".)"
+  note "/us/usc/t6/s541/note/editorialNotes/pl.107.296/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The effective date of this chapter, referred to in par. (2), is 60 days after Nov. 25, 2002, see " ["section 4 of Pub. L. 107–296" -> "/us/pl/107/296/s4"] ", set out as an Effective Date note under " ["section 101 of this title" -> "/us/usc/t6/s101"] "."
+    hash "d4782e680bc89e683341d962aff2ed4ab1fb827f83b22c999b8648dc257607ae"
+  }
+  definition "/us/usc/t6/s541/1" {
+    term "agency"
+    kind includes
+    words "For purposes of this subchapter"
+    region "/us/usc/t6/ch1/schXII"
+    basis restated
+  }
+  definition "/us/usc/t6/s541/2" {
+    term "transition period"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t6/ch1/schXII"
+    basis restated
+  }
+  layers {
+    operative "7b9d1e992a45dcc6417964c9735e50cf5f740ec52e93ed1c7da10a1641006ab8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5848817eead2e815391b9fb76a5e54629aa98d0a589b195431d825b79a38e2e8"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s35a" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s35a" section {
+    num "35a" "§ 35a."
+    heading "Transferred"
+    status transferred
+    hash "6072a91d94838cd8ac67d44bf84971edb0cf5c05a2daeca74b09da9afae3887f"
+  }
+  note "/us/usc/t2/s35a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 35a was editorially reclassified as " ["section 5303 of this title" -> "/us/usc/t2/s5303"] "."
+    hash "8cf864600ec60ef9ea4b4ca2a333973004da0d5c99c3b1fb7b2507fb07bacdfa"
+  }
+  layers {
+    operative "6072a91d94838cd8ac67d44bf84971edb0cf5c05a2daeca74b09da9afae3887f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f1914d157bede4e7594f89559ebaf014dd2937334eb5816ba27e18e13b63f9cb"
+  }
+}

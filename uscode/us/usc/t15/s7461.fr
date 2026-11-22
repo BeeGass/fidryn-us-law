@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t15/s7461" {
+  within "/us/usc/t15/ch100A/schIV"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7461" section {
+    num "7461" "§ 7461."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t15/s7461/1" paragraph {
+      num "1" "(1)"
+      heading "Director"
+      content "The term “Director” means the Director of the National Institute of Standards and Technology."
+      hash "64f74de0db64ffac4973455754b15e7de35ea1376f012e217b55abe147d4c00b"
+    }
+    provision "/us/usc/t15/s7461/2" paragraph {
+      num "2" "(2)"
+      heading "Institute"
+      content "The term “Institute” means the National Institute of Standards and Technology."
+      hash "f97ac6e71f3883efb4d1132d3ca2d86f06b9fe1e37e2386d44383429db21188d"
+    }
+    hash "33f28727adaf56bcbaa51d193bc6dc4daef18ba9a00f4e17146dedc7677ebed0"
+  }
+  credit "(" ["Pub. L. 113–274, title V, § 501" -> "/us/pl/113/274/tV/s501"] ", Dec. 18, 2014, " ["128 Stat. 2986" -> "/us/stat/128/2986"] ".)"
+  definition "/us/usc/t15/s7461/1" {
+    term "Director"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t15/ch100A/schIV"
+    basis restated
+  }
+  definition "/us/usc/t15/s7461/2" {
+    term "Institute"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t15/ch100A/schIV"
+    basis restated
+  }
+  layers {
+    operative "33f28727adaf56bcbaa51d193bc6dc4daef18ba9a00f4e17146dedc7677ebed0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "56cfbe0bdd4a290dee66e98c706ff04aa702451a3e0d8cfdfd39a6aaf2ae7475"
+  }
+}

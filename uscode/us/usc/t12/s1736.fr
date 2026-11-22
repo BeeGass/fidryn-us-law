@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t12/s1736" {
+  within "/us/usc/t12/ch13/schVI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s1736" section {
+    num "1736" "§ 1736."
+    heading "Definitions"
+    chapeau "As used in this subchapter—"
+    provision "/us/usc/t12/s1736/a" subsection {
+      num "a" "(a)"
+      content "The term “mortgage” means a first mortgage on real estate, in fee simple, or on a leasehold (1) under a lease for not less than ninety-nine years which is renewable; or (2) under a lease having a period of not less than fifty years to run from the date the mortgage was executed; and the term “first mortgage” means such classes of first liens as are commonly given to secure advances on, or the unpaid purchase price of, real estate, under the laws of the State in which the real estate is located, together with the credit instruments, if any, secured thereby."
+      hash "7af6dda728a17debc9562925056e9dcd616b8991fe68dcd439ccff3e8af834b3"
+    }
+    provision "/us/usc/t12/s1736/b" subsection {
+      num "b" "(b)"
+      content "The term “mortgagee” includes the original lender under a mortgage, and his successors and assigns approved by the Secretary; and the term “mortgagor” includes the original borrower under a mortgage and his successors and assigns."
+      hash "3de7667421cde19ca9cf31316dea413c42dba13c69a4a13c7531eaa1e77cc41e"
+    }
+    provision "/us/usc/t12/s1736/c" subsection {
+      num "c" "(c)"
+      content "The term “maturity date” means the date on which the mortgage indebtedness would be extinguished if paid in accordance with periodic payments provided for in the mortgage."
+      hash "0ec7155d9951ca6a6a3bd399cbcf6bf282a16961781097c912357eab14d0f9ec"
+    }
+    provision "/us/usc/t12/s1736/d" subsection {
+      num "d" "(d)"
+      content "The term “State” includes the several States, and Puerto Rico, the District of Columbia, Guam, and the Virgin Islands."
+      hash "b6686e99ab60808bc6a2284b608566a6c3e7f329d51658f6116d0b84138dff3d"
+    }
+    hash "be410b542f480480519597ea26a7e26fc8765bc409cca1e9b635d7bc73c71a80"
+  }
+  credit "(" ["June 27, 1934, ch. 847" -> "/us/act/1934-06-27/ch847"] ", title VI, § 601, as added " ["Mar. 28, 1941, ch. 31, § 1" -> "/us/act/1941-03-28/ch31/s1"] ", " ["55 Stat. 55" -> "/us/stat/55/55"] "; amended " ["Apr. 20, 1950, ch. 94" -> "/us/act/1950-04-20/ch94"] ", title I, § 122, " ["64 Stat. 59" -> "/us/stat/64/59"] "; " ["July 14, 1952, ch. 723, § 10(a)(2)" -> "/us/act/1952-07-14/ch723/s10/a/2"] ", " ["66 Stat. 603" -> "/us/stat/66/603"] "; " ["Pub. L. 86–70, § 10(a)" -> "/us/pl/86/70/s10/a"] ", June 25, 1959, " ["73 Stat. 142" -> "/us/stat/73/142"] "; " ["Pub. L. 86–624, § 6" -> "/us/pl/86/624/s6"] ", July 12, 1960, " ["74 Stat. 411" -> "/us/stat/74/411"] "; " ["Pub. L. 90–19, § 1(a)(3)" -> "/us/pl/90/19/s1/a/3"] ", May 25, 1967, " ["81 Stat. 17" -> "/us/stat/81/17"] ".)"
+  note "/us/usc/t12/s1736/note/editorialNotes/pl.90.19/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1967—Subsec. (b). " ["Pub. L. 90–19" -> "/us/pl/90/19"] " substituted “Secretary” for “Commissioner”."
+    p "1960—Subsec. (d). " ["Pub. L. 88–624" -> "/us/pl/88/624"] " struck out “Hawaii,” before “Puerto Rico”."
+    p "1959—Subsec. (d). " ["Pub. L. 86–70" -> "/us/pl/86/70"] " struck out “Alaska,” before “Hawaii”."
+    p "1952—Subsec. (d). Act July 14, 1952, inserted “Guam,” after “District of Columbia,”."
+    p "1950—Act Apr. 20, 1950, substituted “Commissioner” for “Administrator” wherever appearing."
+    hash "ecd4f4abc124e9280e4286de437f01ee17d78d2ac9b7b9efd8d55c31020bcace"
+  }
+  note "/us/usc/t12/s1736/note/statutoryNotes/act.1941-03-28.ch31/separability" enacted {
+    group statutoryNotes
+    topic "separability"
+    heading "Separability"
+    p ["Act Mar. 28, 1941, ch. 31, § 9" -> "/us/act/1941-03-28/ch31/s9"] ", " ["55 Stat. 62" -> "/us/stat/55/62"] ", provided that:"
+    quoted "/us/act/1941-03-28/ch31/s9" {
+      p "“If any provision of this Act [enacting sections 1736 to 1742 of this title, and " ["section 609k of Title 15" -> "/us/usc/t15/s609k"] ", Commerce and Trade, and amending sections 371, 1430, 1702, 1706, 1707, 1713, and 1715, 1716, 1717 of this title] or the application thereof to any person or circumstances, is held invalid, the remainder of the Act, and the application of such provision to other persons or circumstances, shall not be affected thereby.”"
+    }
+    hash "87148865a8afa315bead15ebc68e82eacbc70a4e56db414ad7b1c6f0551f7e82"
+  }
+  definition "/us/usc/t12/s1736/c" {
+    term "maturity date"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t12/ch13/schVI"
+    basis restated
+  }
+  definition "/us/usc/t12/s1736/d" {
+    term "State"
+    kind includes
+    words "As used in this subchapter"
+    region "/us/usc/t12/ch13/schVI"
+    basis restated
+  }
+  layers {
+    operative "be410b542f480480519597ea26a7e26fc8765bc409cca1e9b635d7bc73c71a80"
+    enacted "efd17a17a19221fa20144a7be75696fdfe23de05f1f6c1b661c4b0ce573803b4"
+    editorial "3d87c42ea3c8fb4c3f7cc9c36ce39378edde4ccb89d90b47788bdb2c3769c74b"
+  }
+}

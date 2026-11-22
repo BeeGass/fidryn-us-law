@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t26/s581" {
+  within "/us/usc/t26/stA/ch1/schH/ptI"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s581" section {
+    num "581" "§ 581."
+    heading "Definition of bank"
+    content "For purposes of sections 582 and 584, the term “bank” means a bank or trust company incorporated and doing business under the laws of the United States (including laws relating to the District of Columbia) or of any State, a substantial part of the business of which consists of receiving deposits and making loans and discounts, or of exercising fiduciary powers similar to those permitted to national banks under authority of the Comptroller of the Currency, and which is subject by law to supervision and examination by State or Federal authority having supervision over banking institutions. Such term also means a domestic building and loan association."
+    hash "c7841b01b8cb4e81639746a03d60069392e22c300a7bfe73186e8ba56867e61f"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 202" -> "/us/stat/68A/202"] "; " ["Pub. L. 87–722, § 5" -> "/us/pl/87/722/s5"] ", Sept. 28, 1962, " ["76 Stat. 670" -> "/us/stat/76/670"] "; " ["Pub. L. 94–455, title XIX, § 1901(c)(5)" -> "/us/pl/94/455/tXIX/s1901/c/5"] ", Oct. 4, 1976, " ["90 Stat. 1803" -> "/us/stat/90/1803"] ".)"
+  note "/us/usc/t26/s581/note/editorialNotes/pl.94.455/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—" ["Pub. L. 94–455" -> "/us/pl/94/455"] " substituted “or of any State” for “of any State, or of any Territory” after “District of Columbia)” and struck out “, Territorial,” after “examination by State”."
+    p "1962—" ["Pub. L. 87–722" -> "/us/pl/87/722"] " substituted “authority of the Comptroller of the Currency” for “section 11(k) of the Federal Reserve Act (" ["38 Stat. 262" -> "/us/stat/38/262"] "; " ["12 U.S.C. 248(k)" -> "/us/usc/t12/s248/k"] ")”."
+    hash "63171359460549158602d856d3c3e90e2cc1206e7c06591c7d4e823665e69f1a"
+  }
+  definition "/us/usc/t26/s581" {
+    term "bank"
+    kind means
+    words "For purposes of sections 582 and 584"
+    basis unresolved
+  }
+  layers {
+    operative "c7841b01b8cb4e81639746a03d60069392e22c300a7bfe73186e8ba56867e61f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f736c93f66d27a8e1f45e63f40da6e4809e0a32a5f5778316f21a79af919bde5"
+  }
+}

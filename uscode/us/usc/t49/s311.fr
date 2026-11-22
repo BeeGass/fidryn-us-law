@@ -1,0 +1,94 @@
+edition 2
+module "/us/usc/t49/s311" {
+  within "/us/usc/t49/stI/ch3/schI"
+  source "usc49.xml"
+  positive_law true
+  provision "/us/usc/t49/s311" section {
+    num "311" "§ 311."
+    heading "Congressional notification requirements"
+    provision "/us/usc/t49/s311/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Except as provided in subsection (b) or as expressly provided in another provision of law, the Secretary of Transportation shall provide to the appropriate committees of Congress notice of an announcement concerning a covered project at least 3 full business days before the announcement is made by the Department."
+      hash "e32e3444c2e87e8c0d10d73731b29cacedf45eeb80e3bd411d2cdea6b5ce380c"
+    }
+    provision "/us/usc/t49/s311/b" subsection {
+      num "b" "(b)"
+      heading "Emergency Program.—"
+      chapeau "With respect to an allocation of funds under " ["section 125 of title 23" -> "/us/usc/t23/s125"] ", the Secretary shall provide to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Environment and Public Works of the Senate notice of the allocation—"
+      provision "/us/usc/t49/s311/b/1" paragraph {
+        num "1" "(1)"
+        content "at least 3 full business days before the issuance of the allocation; or"
+        hash "35575d18a6e4073bb7fca3c702da13f150df6829cb3bb4abf2cbfa870d880b12"
+      }
+      provision "/us/usc/t49/s311/b/2" paragraph {
+        num "2" "(2)"
+        content "concurrently with the issuance of the allocation, if the allocation is made using the quick release process of the Department (or any successor process)."
+        hash "238fd57cea4b8448940ecc5982deec151176cb37f8fec5640143c352ae898d1f"
+      }
+      hash "9720c04b2585b2149f34ae6e82629e6fcf37fc134438144bbd53dd7439ef2e9a"
+    }
+    provision "/us/usc/t49/s311/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section, the following definitions apply:"
+      provision "/us/usc/t49/s311/c/1" paragraph {
+        num "1" "(1)"
+        heading "Appropriate committees of congress.—"
+        chapeau "The term “appropriate committees of Congress” means—"
+        provision "/us/usc/t49/s311/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "the Committee on Transportation and Infrastructure of the House of Representatives; and"
+          hash "b6f5ca6712a8826f944bce99684fa5814ac3f9cdeff29dc551e0cf47ba99713a"
+        }
+        provision "/us/usc/t49/s311/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "the Committee on Environment and Public Works, the Committee on Commerce, Science, and Transportation, and the Committee on Banking, Housing, and Urban Affairs of the Senate."
+          hash "ac74e0f5e779e02bad13bdfae77d0ca4855ec4c8e79e5ecf8ccec378b25babd3"
+        }
+        hash "bc6f9356010b3b9ae3065f6de19bf123c83c661a5ed00d68941abfa2ac48af3a"
+      }
+      provision "/us/usc/t49/s311/c/2" paragraph {
+        num "2" "(2)"
+        heading "Covered project.—"
+        content "The term “covered project” means a project competitively selected by the Department to receive a discretionary grant award, letter of intent, loan commitment, loan guarantee commitment, or line of credit commitment in an amount equal to or greater than $750,000."
+        hash "29d55f7e2bca8b649752873a5b3078ca3e8fa223f2506c851785d3d4a5870e68"
+      }
+      provision "/us/usc/t49/s311/c/3" paragraph {
+        num "3" "(3)"
+        heading "Department.—"
+        content "The term “Department” means the Department of Transportation, including the modal administrations of the Department."
+        hash "047541f8d3fa174e84036a7faaa645a1ebd37279820862880d5acbf96bdbc2c2"
+      }
+      hash "665044e225f637669e91cd34952ace3d174b550ce39e764dae22ab31b1a1f783"
+    }
+    hash "477d19bce192e3aa47b7c5996f907603ed89a76e5f876a16ad157287911b959c"
+  }
+  credit "(Added " ["Pub. L. 114–322, title IV, § 5001(a)" -> "/us/pl/114/322/tIV/s5001/a"] ", Dec. 16, 2016, " ["130 Stat. 1884" -> "/us/stat/130/1884"] ".)"
+  definition "/us/usc/t49/s311/c/1" {
+    term "appropriate committees of Congress"
+    kind means
+    words "In this section"
+    region "/us/usc/t49/s311"
+    basis enacted
+  }
+  definition "/us/usc/t49/s311/c/2" {
+    term "covered project"
+    kind means
+    words "In this section"
+    region "/us/usc/t49/s311"
+    basis enacted
+  }
+  definition "/us/usc/t49/s311/c/3" {
+    term "Department"
+    kind means
+    words "In this section"
+    region "/us/usc/t49/s311"
+    basis enacted
+  }
+  layers {
+    operative "477d19bce192e3aa47b7c5996f907603ed89a76e5f876a16ad157287911b959c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1b0ed6f812c87a897e1c3d416509ccd73f407177b016a1e4d39c78a85d69d16b"
+  }
+}

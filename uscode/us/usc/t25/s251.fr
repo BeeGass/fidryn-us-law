@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t25/s251" {
+  within "/us/usc/t25/ch6/schII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s251" section {
+    num "251" "§ 251."
+    heading "Repealed. " ["Pub. L. 115–304, § 1" -> "/us/pl/115/304/s1"] ", Dec. 11, 2018, " ["132 Stat. 4401" -> "/us/stat/132/4401"]
+    status repealed
+    hash "02c360dca9b09a6aab5e71240165d8861e6d6ad2bd1fe29cbcffd273a16c2f4b"
+  }
+  note "/us/usc/t25/s251/note/ungrouped/nolaw/h.d5a985b1b70ff235" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section, R.S. § 2141, established a penalty of $1,000 for setting up or continuing a distillery for manufacturing ardent spirits and mandated the destruction of the distillery."
+    hash "d5a985b1b70ff23511475892bab850266a2bb57d568680bd002d2f96d6089de5"
+  }
+  note "/us/usc/t25/s251/note/statutoryNotes/pl.115.304/no-effect-on-taxation-or-state-authority-to-regulate-alcohol" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "No Effect on Taxation or State Authority To Regulate Alcohol Within State Borders"
+    p ["Pub. L. 115–304, § 2" -> "/us/pl/115/304/s2"] ", Dec. 11, 2018, " ["132 Stat. 4401" -> "/us/stat/132/4401"] ", provided that:"
+    quoted "/us/pl/115/304/s2" {
+      level subsection {
+        num "a" "“(a)"
+        heading "No Effect on Taxation.—"
+        content "Nothing in section 1 [repealing this section] or the repeal made by section 1 shall affect State or Federal taxation."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "State Authority Unaffected.—"
+        content "Nothing in section 1 or the repeal made by section 1 shall diminish, enlarge, or otherwise affect a State’s authority to regulate the importation and sale of alcoholic beverages within its own borders, including State authority over the manufacture, distribution, transportation, or sale of intoxicating liquors.”"
+      }
+    }
+    hash "13b304c3e988e69531d8845aa4f2145aa750ce5872152a63f36bfebc5edef442"
+  }
+  layers {
+    operative "02c360dca9b09a6aab5e71240165d8861e6d6ad2bd1fe29cbcffd273a16c2f4b"
+    enacted "9a5e4c36aa1b1967356baad18212b9cf6cc606e3429ba75fac668ac62d422b70"
+    editorial "dc1401469c5e4b625f4732d76e60339a508e6019d1c5a09a62341571f1f7b3af"
+  }
+}

@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t34/s50331" {
+  within "/us/usc/t34/stV/ch503/schIII"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s50331" section {
+    num "50331" "§ 50331."
+    heading "Congressional Badge of Bravery Office"
+    provision "/us/usc/t34/s50331/a" subsection {
+      num "a" "(a)"
+      heading "Establishment"
+      content "There is established within the Department of Justice a Congressional Badge of Bravery Office."
+      hash "929d47a361328e008a0e12dc3f9bcaae68ab47fcca6c2a978b80d4f516e80714"
+    }
+    provision "/us/usc/t34/s50331/b" subsection {
+      num "b" "(b)"
+      heading "Duties"
+      chapeau "The Office shall—"
+      provision "/us/usc/t34/s50331/b/1" paragraph {
+        num "1" "(1)"
+        content "receive nominations from Federal agency heads on behalf of the Federal Board and deliver such nominations to the Federal Board at Federal Board meetings described in " ["section 50313(d)(2) of this title" -> "/us/usc/t34/s50313/d/2"] ";"
+        hash "10c9c016fef56d35022ec18b86ab4066c4d0f6550352ad5ddb491b38946c2265"
+      }
+      provision "/us/usc/t34/s50331/b/2" paragraph {
+        num "2" "(2)"
+        content "receive nominations from State or local agency heads on behalf of the State and Local Board and deliver such nominations to the State and Local Board at State and Local Board meetings described in " ["section 50323(d)(2) of this title" -> "/us/usc/t34/s50323/d/2"] "; and"
+        hash "b1ebe8ad726be59a22983d4fb2e3e8bfc8e108c9d924c3a5972e98a3e51ab06a"
+      }
+      provision "/us/usc/t34/s50331/b/3" paragraph {
+        num "3" "(3)"
+        content "provide staff support to the Federal Board and the State and Local Board to carry out the duties described in section 50313(b) and " ["section 50323(b) of this title" -> "/us/usc/t34/s50323/b"] ", respectively."
+        hash "40eb85638e82755eb164a1d5ac42c9174040bae1cd6cd4d50ce4538b8937e724"
+      }
+      hash "199a61850eed1971e16a0a8e47787a0f442319f6dd40df529c81009d9c78a857"
+    }
+    hash "0bc357936248d003ce8f893eef7aab55191cf9c104d7b503597ecf7402d5592e"
+  }
+  credit "(" ["Pub. L. 110–298, title III, § 301" -> "/us/pl/110/298/tIII/s301"] ", July 31, 2008, " ["122 Stat. 2994" -> "/us/stat/122/2994"] ".)"
+  note "/us/usc/t34/s50331/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 15261 of Title 42" -> "/us/usc/t42/s15261"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "fbdd5eb5b1faaf6d26ef80adccfd169a1e29a516005066af88d59e106b59b222"
+  }
+  layers {
+    operative "0bc357936248d003ce8f893eef7aab55191cf9c104d7b503597ecf7402d5592e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aed22c572fdf5e9402b14f488ae2237048c210bd1735f795883cc8577977406b"
+  }
+}

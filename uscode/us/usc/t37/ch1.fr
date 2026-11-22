@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t37/ch1" {
+  within "/us/usc/t37"
+  source "usc37.xml"
+  positive_law true
+  container "/us/usc/t37/ch1" chapter {
+    num "1" "CHAPTER 1—"
+    heading "DEFINITIONS"
+    member "/us/usc/t37/s101"
+    hash "5dfa9a7534ce9164a5fe1cb4e0d2aa0e2ac76c86d44901ad7490200ae35f283e"
+  }
+  note "/us/usc/t37/ch1/note/editorialNotes/pl.101.510/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1990—" ["Pub. L. 101–510, div. A, title XIV, § 1484(f)(1)" -> "/us/pl/101/510/dA/tXIV/s1484/f/1"] ", Nov. 5, 1990, " ["104 Stat. 1717" -> "/us/stat/104/1717"] ", revised chapter heading so as to appear in all capital letters."
+    hash "1e83a888cc73b7a8c638954a2cb0601ee2ba1f9ee76a53b65c5d15d47f8f522d"
+  }
+  layers {
+    operative "5dfa9a7534ce9164a5fe1cb4e0d2aa0e2ac76c86d44901ad7490200ae35f283e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "85714ee29645765abb84d17b7fd34b4c1e046dc57c9644bc91c9b2a8015b9465"
+  }
+}

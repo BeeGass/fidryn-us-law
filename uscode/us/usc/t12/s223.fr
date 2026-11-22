@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t12/s223" {
+  within "/us/usc/t12/ch3/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s223" section {
+    num "223" "§ 223."
+    heading "Number of Federal reserve cities in district"
+    content "A Federal reserve district shall contain only one Federal reserve city."
+    hash "353678ef027d11953d65e4b95376352042aacfa46491534acc5f3f9fb354e4c5"
+  }
+  credit "(" ["Dec. 23, 1913, ch. 6, § 2" -> "/us/act/1913-12-23/ch6/s2"] " (part), " ["38 Stat. 251" -> "/us/stat/38/251"] ".)"
+  note "/us/usc/t12/s223/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is based on part of the first par. of section 2 of act Dec. 23, 1913. Some of the other provisions of the first par. are classified to " ["section 222 of this title" -> "/us/usc/t12/s222"] ", and some were not included in the Code. For classification of other pars. of section 2 of this Act, see Codification note under " ["section 222 of this title" -> "/us/usc/t12/s222"] "."
+    hash "caeaa73a3ff4cb9aa81555f627b592c27a603a3e3ecbb4a28107d2d280e38600"
+  }
+  layers {
+    operative "353678ef027d11953d65e4b95376352042aacfa46491534acc5f3f9fb354e4c5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3b485ae2251f713665b6c2bb0a3f59eefd594d70875d85e4ca6ccd8333a8094b"
+  }
+}

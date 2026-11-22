@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t13/ch5/schII" {
+  within "/us/usc/t13/ch5"
+  source "usc13.xml"
+  positive_law true
+  container "/us/usc/t13/ch5/schII" subchapter {
+    num "II" "SUBCHAPTER II—"
+    heading "POPULATION, HOUSING, AND UNEMPLOYMENT"
+    member "/us/usc/t13/s141"
+    member "/us/usc/t13/s142"
+    member "/us/usc/t13/s143...146"
+    hash "b9e954af44c09a0de1d2b695f2e35cd1d518a42e532b6d110ebe595b572882b8"
+  }
+  note "/us/usc/t13/ch5/schII/note/editorialNotes/pl.105.113/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1997—" ["Pub. L. 105–113, § 3(b)(1)" -> "/us/pl/105/113/s3/b/1"] ", Nov. 21, 1997, " ["111 Stat. 2275" -> "/us/stat/111/2275"] ", substituted “POPULATION, HOUSING, AND UNEMPLOYMENT” for “POPULATION, HOUSING, AGRICULTURE, IRRIGATION,, AND UNEMPLOYMENT”."
+    p "1986—" ["Pub. L. 99–544, § 1(b)" -> "/us/pl/99/544/s1/b"] ", Oct. 27, 1986, " ["100 Stat. 3046" -> "/us/stat/100/3046"] ", struck out “DRAINAGE” after “IRRIGATION,”."
+    hash "21294a450e0254a9ff0ab1eafeaeef0e1607ab6a7288634003b46d9854be7d3a"
+  }
+  layers {
+    operative "b9e954af44c09a0de1d2b695f2e35cd1d518a42e532b6d110ebe595b572882b8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5aa81f6a0d168009dca1653d4e7d602ef6f925ee287c5bccb7f4f468020e4948"
+  }
+}

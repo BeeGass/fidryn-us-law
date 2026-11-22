@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t15/s1711" {
+  within "/us/usc/t15/ch42"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s1711" section {
+    num "1711" "§ 1711."
+    heading "Limitation of actions"
+    provision "/us/usc/t15/s1711/a" subsection {
+      num "a" "(a)"
+      heading "Section 1703(a) violations"
+      chapeau "No action shall be maintained under " ["section 1709 of this title" -> "/us/usc/t15/s1709"] " with respect to—"
+      provision "/us/usc/t15/s1711/a/1" paragraph {
+        num "1" "(1)"
+        content "a violation of subsection (a)(1) or (a)(2)(D) of " ["section 1703 of this title" -> "/us/usc/t15/s1703"] " more than three years after the date of signing of the contract of sale or lease; or"
+        hash "71678570c5b297eabe4642d6f9c53ca7a754cc26f91c0034f4b03b9dee3b1d41"
+      }
+      provision "/us/usc/t15/s1711/a/2" paragraph {
+        num "2" "(2)"
+        content "a violation of subsection (a)(2)(A), (a)(2)(B), or (a)(2)(C) of " ["section 1703 of this title" -> "/us/usc/t15/s1703"] " more than three years after discovery of the violation or after discovery should have been made by the exercise of reasonable diligence."
+        hash "b45703c758d36e8b12f11904918a39f4b949826ec8f7db4eb413d16648920ecb"
+      }
+      hash "712aa10c5fbb806af9038797fa6e98c6ec4f6e02a5b99efb308fb71df534063e"
+    }
+    provision "/us/usc/t15/s1711/b" subsection {
+      num "b" "(b)"
+      heading "Section 1703(b) to (e) violations"
+      content "No action shall be maintained under " ["section 1709 of this title" -> "/us/usc/t15/s1709"] " to enforce a right created under subsection (b), (c), (d), or (e) of " ["section 1703 of this title" -> "/us/usc/t15/s1703"] " unless brought within three years after the signing of the contract or lease, notwithstanding delivery of a deed to a purchaser."
+      hash "d44b46d006b564ed66b75b3d2724a46176be2a1a0e7be46b3fb107168d835910"
+    }
+    hash "722e84669f28140295ebed5003654a3e9bfda9ca24124fad3885ddcabe8ccda8"
+  }
+  credit "(" ["Pub. L. 90–448, title XIV, § 1412" -> "/us/pl/90/448/tXIV/s1412"] ", Aug. 1, 1968, " ["82 Stat. 596" -> "/us/stat/82/596"] "; " ["Pub. L. 96–153, title IV, § 406" -> "/us/pl/96/153/tIV/s406"] ", Dec. 21, 1979, " ["93 Stat. 1131" -> "/us/stat/93/1131"] ".)"
+  note "/us/usc/t15/s1711/note/editorialNotes/pl.96.153/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1979—" ["Pub. L. 96–153" -> "/us/pl/96/153"] " designated existing provisions as subsec. (a), substituted provisions setting forth limitations relating to any action maintained under " ["section 1709 of this title" -> "/us/usc/t15/s1709"] ", for provisions setting forth limitations relating to any action maintained to enforce any liability created under section 1709(a) or (b)(2) of this title, and added subsec. (b)."
+    hash "e740fd79a02cbda226709dbadaf6ddf403b16a367d8bb801568d0f0e8614713b"
+  }
+  note "/us/usc/t15/s1711/note/statutoryNotes/pl.96.153/effective-date-of-1979-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1979 Amendment"
+    p "Amendment by " ["Pub. L. 96–153" -> "/us/pl/96/153"] " effective on effective date of regulations implementing such amendment, but in no case later than six months following Dec. 21, 1979, see " ["section 410 of Pub. L. 96–153" -> "/us/pl/96/153/s410"] ", set out as a note under " ["section 1701 of this title" -> "/us/usc/t15/s1701"] "."
+    hash "20e3d102bcab8c1501d7520e338721f7f3669ea1f1c8c77d8b93d775df1f476d"
+  }
+  note "/us/usc/t15/s1711/note/statutoryNotes/pl.90.448/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective upon the expiration of two hundred and seventy days after Aug. 1, 1968, see " ["section 1423 of Pub. L. 90–448" -> "/us/pl/90/448/s1423"] ", set out as a note under " ["section 1701 of this title" -> "/us/usc/t15/s1701"] "."
+    hash "d61b107d94a736717fab719b53ff30ab0a6af1ce7b3106ece82aa1ceb3716f5c"
+  }
+  layers {
+    operative "722e84669f28140295ebed5003654a3e9bfda9ca24124fad3885ddcabe8ccda8"
+    enacted "e0d484c3f1aa7fa6a04e2baf4849c26530dc6d351d842a1209787711be6b84a3"
+    editorial "d6198446fe1de0aa64c204e6af1596d0a6fb2b47739e1ca812e2225cd8e64e47"
+  }
+}

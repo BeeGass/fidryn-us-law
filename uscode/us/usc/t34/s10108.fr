@@ -1,0 +1,89 @@
+edition 2
+module "/us/usc/t34/s10108" {
+  within "/us/usc/t34/stI/ch101/schI"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s10108" section {
+    num "10108" "§ 10108."
+    heading "Availability of funds"
+    provision "/us/usc/t34/s10108/a" subsection {
+      num "a" "(a)"
+      heading "Period for awarding grant funds"
+      provision "/us/usc/t34/s10108/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Unless otherwise specifically provided in an authorization, DOJ grant funds for a fiscal year shall remain available to be awarded and distributed to a grantee only in that fiscal year and the three succeeding fiscal years, subject to paragraphs (2) and (3). DOJ grant funds not so awarded and distributed shall revert to the Treasury."
+        hash "a90f0c542430ba21100aebbb6ced59a3d88acab979051a22fcfe55fdf6bcacf5"
+      }
+      provision "/us/usc/t34/s10108/a/2" paragraph {
+        num "2" "(2)"
+        heading "Treatment of reprogrammed funds"
+        content "DOJ grant funds for a fiscal year that are reprogrammed in a later fiscal year shall be treated for purposes of paragraph (1) as DOJ grant funds for such later fiscal year."
+        hash "cdc8b9c54f73192a62a543a7da14082b9f8b8bd7fef744b75e16ab3499e0edc4"
+      }
+      provision "/us/usc/t34/s10108/a/3" paragraph {
+        num "3" "(3)"
+        heading "Treatment of deobligated funds"
+        content "If DOJ grant funds were obligated and then deobligated, the period of availability that applies to those grant funds under paragraph (1) shall be extended by a number of days equal to the number of days from the date on which those grant funds were obligated to the date on which those grant funds were deobligated."
+        hash "0c4bd6adde00a1c63009b943387d0165a4b38f16db431f41fff50e65ae5d732e"
+      }
+      hash "ebbf7b3076a8b330a6237421e3371fcf41271879d9ea4de5bacef9a7f7f45607"
+    }
+    provision "/us/usc/t34/s10108/b" subsection {
+      num "b" "(b)"
+      heading "Period for expending grant funds"
+      content "DOJ grant funds for a fiscal year that have been awarded and distributed to a grantee may be expended by that grantee only in the period permitted under the terms of the grant. DOJ grant funds not so expended shall be deobligated."
+      hash "37212064168f450b6dc85fa930dcb022cb37f4198f6af9e336d0d97dcad3b36a"
+    }
+    provision "/us/usc/t34/s10108/c" subsection {
+      num "c" "(c)"
+      heading "Definition"
+      content "In this section, the term “DOJ grant funds” means, for a fiscal year, amounts appropriated for activities of the Department of Justice in carrying out grant programs for that fiscal year."
+      hash "d70bccda961758422cd5c6777664a9548ffd52e1264445e27c125132c920de51"
+    }
+    provision "/us/usc/t34/s10108/d" subsection {
+      num "d" "(d)"
+      heading "Applicability"
+      content "This section applies to DOJ grant funds for fiscal years beginning with fiscal year 2006."
+      hash "e90084af26fbba87368d2e35d59675045e00fa780bedf0136d769c3b67e54a25"
+    }
+    hash "4ef6dc0e976e7b23dea19b86b2a27a50a1e1d5ad4648973d4b56e07822db0348"
+  }
+  credit "(" ["Pub. L. 90–351, title I, § 108" -> "/us/pl/90/351/tI/s108"] ", as added " ["Pub. L. 109–162, title XI, § 1161(a)" -> "/us/pl/109/162/tXI/s1161/a"] ", Jan. 5, 2006, " ["119 Stat. 3118" -> "/us/stat/119/3118"] "; amended " ["Pub. L. 109–271, § 8(g)" -> "/us/pl/109/271/s8/g"] ", Aug. 12, 2006, " ["120 Stat. 767" -> "/us/stat/120/767"] ".)"
+  note "/us/usc/t34/s10108/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 3712g of Title 42" -> "/us/usc/t42/s3712g"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "f853d7d65493f9454d39aae9c45d1a0c8359f131367de36e3c08b4e65f191192"
+  }
+  note "/us/usc/t34/s10108/note/editorialNotes/pl.109.271/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Subsec. (b). " ["Pub. L. 109–271" -> "/us/pl/109/271"] " substituted “be deobligated” for “revert to the Treasury”."
+    hash "dbffbf7d27a9e9f912e59ef3222957a3850eba014d37195551299d924e3c37f5"
+  }
+  note "/us/usc/t34/s10108/note/statutoryNotes/pl.109.271/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 109–162, title XI, § 1161(b)" -> "/us/pl/109/162/tXI/s1161/b"] ", Jan. 5, 2006, " ["119 Stat. 3118" -> "/us/stat/119/3118"] ", as amended by " ["Pub. L. 109–271, § 8(n)(4)(B)" -> "/us/pl/109/271/s8/n/4/B"] ", Aug. 12, 2006, " ["120 Stat. 768" -> "/us/stat/120/768"] ", provided that:"
+    quoted "/us/pl/109/271/s8/n/4/B" {
+      p "“This section [enacting this section] and the amendment made by this section take effect on October 1, 2006.”"
+    }
+    hash "b02f13b044c50777e92c0de8659cdb610a5cf30e1c3a1340cd07184b563f28b9"
+  }
+  definition "/us/usc/t34/s10108/c" {
+    term "DOJ grant funds"
+    kind means
+    words "In this section"
+    region "/us/usc/t34/s10108"
+    basis restated
+  }
+  layers {
+    operative "4ef6dc0e976e7b23dea19b86b2a27a50a1e1d5ad4648973d4b56e07822db0348"
+    enacted "3e7e4c1a39ca9f6d1c7a979758a0d6110a94adc216b21e474072858a5275a2a5"
+    editorial "0ba41092487ee454da7f3b392e9a93ade67c2acf905f8c6c75003832713c5260"
+  }
+}

@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t26/s1059A" {
+  within "/us/usc/t26/stA/ch1/schO/ptIV"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s1059A" section {
+    num "1059A" "§ 1059A."
+    heading "Limitation on taxpayer’s basis or inventory cost in property imported from related persons"
+    provision "/us/usc/t26/s1059A/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "If any property is imported into the United States in a transaction (directly or indirectly) between related persons (within the meaning of section 482), the amount of any costs—"
+      provision "/us/usc/t26/s1059A/a/1" paragraph {
+        num "1" "(1)"
+        content "which are taken into account in computing the basis or inventory cost of such property by the purchaser, and"
+        hash "4393201f1edf72ba01886ffb9cdd4a640356413a596aac6a8b4b2563580c0e1b"
+      }
+      provision "/us/usc/t26/s1059A/a/2" paragraph {
+        num "2" "(2)"
+        content "which are also taken into account in computing the customs value of such property,"
+        hash "cb0ff13362847cfee4b0337fc2bf7d419f4c67bfab12fe0250c2b603031795b5"
+      }
+      continuation "shall not, for purposes of computing such basis or inventory cost for purposes of this chapter, be greater than the amount of such costs taken into account in computing such customs value."
+      hash "e57f8992f7f75cbb97cac6523bd3f57c136278b2f1a85ad2a199eebe003e331d"
+    }
+    provision "/us/usc/t26/s1059A/b" subsection {
+      num "b" "(b)"
+      heading "Customs value; import"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s1059A/b/1" paragraph {
+        num "1" "(1)"
+        heading "Customs value"
+        content "The term “customs value” means the value taken into account for purposes of determining the amount of any customs duties or any other duties which may be imposed on the importation of any property."
+        hash "59208db4810dedd8bb67adba5d20f0cdf9b68dd41354f668b77d39f2e7bdf732"
+      }
+      provision "/us/usc/t26/s1059A/b/2" paragraph {
+        num "2" "(2)"
+        heading "Import"
+        content "Except as provided in regulations, the term “import” means the entering, or withdrawal from warehouse, for consumption."
+        hash "cee41f8899b09b6436ae7f2d2e19fb420c24d80fe54461301b1dcd8a2b6f5b0a"
+      }
+      hash "2f5e846db8084841f0e45083b8e989d40d89d52a23a59b7f2e7a910cd739fea8"
+    }
+    hash "45071e5ce9323562a595036f3c23d0e680390f575a847b23c1045288314bf2b3"
+  }
+  credit "(Added " ["Pub. L. 99–514, title XII, § 1248(a)" -> "/us/pl/99/514/tXII/s1248/a"] ", Oct. 22, 1986, " ["100 Stat. 2584" -> "/us/stat/100/2584"] ".)"
+  note "/us/usc/t26/s1059A/note/statutoryNotes/pl.99.514/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 99–514, title XII, § 1248(c)" -> "/us/pl/99/514/tXII/s1248/c"] ", Oct. 22, 1986, " ["100 Stat. 2584" -> "/us/stat/100/2584"] ", provided that:"
+    quoted "/us/pl/99/514/tXII/s1248/c" {
+      p "“The amendments made by this section [enacting this section] shall apply to transactions entered into after March 18, 1986.”"
+    }
+    hash "68286c28ba59a05c817959c08763416321961a7cfae695c568962f5193fbac3a"
+  }
+  definition "/us/usc/t26/s1059A/b/1" {
+    term "customs value"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s1059A"
+    basis restated
+  }
+  layers {
+    operative "45071e5ce9323562a595036f3c23d0e680390f575a847b23c1045288314bf2b3"
+    enacted "d9c4f786a6d27d1064490922d4bcc1f209cd1bc5fc77416143df20abf24a6c0e"
+    editorial "c05395a3d3b2464997f0c68520544c4d7277c390108d8ce86780c3265b536a21"
+  }
+}

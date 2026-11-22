@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t12/s3711" {
+  within "/us/usc/t12/ch38"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3711" section {
+    num "3711" "§ 3711."
+    heading "Foreclosure costs"
+    chapeau "The following foreclosure costs shall be paid from the sale proceeds prior to satisfaction of any other claim to such sale proceeds:"
+    provision "/us/usc/t12/s3711/1" paragraph {
+      num "1" "(1)"
+      content "necessary advertising costs and postage incurred in giving notice pursuant to sections 3708 and 3710 of this title;"
+      hash "f621b56fbbebc95c598bec67b9ee1a88e4b98774d573306e428137a64e35ce6d"
+    }
+    provision "/us/usc/t12/s3711/2" paragraph {
+      num "2" "(2)"
+      content "mileage for posting notices and for the foreclosure commissioner’s attendance at the sale at the rate provided in " ["section 1921 of title 28" -> "/us/usc/t28/s1921"] " for mileage by the most reasonable road distance;"
+      hash "a3d618f0897ab8e8638afdde8600fdcc2c8f7182b5fd9ac9aaef71fdca6c0b5c"
+    }
+    provision "/us/usc/t12/s3711/3" paragraph {
+      num "3" "(3)"
+      content "reasonable and necessary costs actually incurred in connection with any necessary search of title and lien records;"
+      hash "edc088a8a8097448f631d7222b71d04b83bee028388e3476f7c0939f3366a1fe"
+    }
+    provision "/us/usc/t12/s3711/4" paragraph {
+      num "4" "(4)"
+      content "necessary out-of-pocket costs incurred by the foreclosure commissioner to record documents; and"
+      hash "ce84f123b6e99e14686bb30fac61cdb0e709bb715e4ed92903af4cb961d24a94"
+    }
+    provision "/us/usc/t12/s3711/5" paragraph {
+      num "5" "(5)"
+      content "a commission for the foreclosure commissioner for the conduct of the foreclosure to the extent authorized by regulations issued by the Secretary."
+      hash "d08b723b257a9af31f25b72627e792c242a4edf632bb0d38456ffb8146c46a0c"
+    }
+    hash "ca0c43b654c6b394b7b7876e49272c45e013ffd011e44fcd767e0b8558adee0e"
+  }
+  credit "(" ["Pub. L. 97–35, title III, § 369C" -> "/us/pl/97/35/tIII/s369C"] ", Aug. 13, 1981, " ["95 Stat. 429" -> "/us/stat/95/429"] ".)"
+  layers {
+    operative "ca0c43b654c6b394b7b7876e49272c45e013ffd011e44fcd767e0b8558adee0e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4ca3d8b7fdc70ea48a5c23b12669c6d3b1acdb9a49f96b52fbb3fe31704e9be1"
+  }
+}

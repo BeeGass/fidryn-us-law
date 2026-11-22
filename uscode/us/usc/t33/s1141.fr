@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t33/s1141" {
+  within "/us/usc/t33/ch22/schIII"
+  source "usc33.xml"
+  positive_law false
+  provision "/us/usc/t33/s1141" section {
+    num "1141" "§ 1141."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t33/s1141/1" paragraph {
+      num "1" "(1)"
+      heading "Sea Grant Institution"
+      content "The term “Sea Grant Institution” means a sea grant college or sea grant institute, as those terms are defined in " ["section 1122 of this title" -> "/us/usc/t33/s1122"] "."
+      hash "e041e0ac23fa7b88fca5766712e33d05aa723f46b69896baec1ef2a7f623be03"
+    }
+    provision "/us/usc/t33/s1141/2" paragraph {
+      num "2" "(2)"
+      heading "Tribal organization"
+      content "The term “Tribal organization” has the meaning given the term “tribal organization” in " ["section 5304 of title 25" -> "/us/usc/t25/s5304"] "."
+      hash "1c54cd65f803a3fe8644f7b934f0559b3589e0f188f40dded5e6246dc7bf9005"
+    }
+    provision "/us/usc/t33/s1141/3" paragraph {
+      num "3" "(3)"
+      heading "Young fisherman"
+      chapeau "The term “young fisherman” means an individual who—"
+      provision "/us/usc/t33/s1141/3/A" subparagraph {
+        num "A" "(A)"
+        content "desires to participate in the commercial fisheries of the United States, including the Great Lakes fisheries;"
+        hash "2755faa396652f4b867f7246f34dcc8f0e6145a679b5b4ac631fa2371004efb6"
+      }
+      provision "/us/usc/t33/s1141/3/B" subparagraph {
+        num "B" "(B)"
+        content "has worked as a captain, crew member, or deckhand on a commercial fishing vessel for not more than 10 years of cumulative service; or"
+        hash "351a380cb9af1f0a727642afe02a249e8639b8cdd42c82a37a5cfed811f174f5"
+      }
+      provision "/us/usc/t33/s1141/3/C" subparagraph {
+        num "C" "(C)"
+        content "is a beginning commercial fisherman."
+        hash "6acb817c3fdd5a3c85c7d27e95281fbd160a7d46bc68331200153877f621b1d2"
+      }
+      hash "d36b4f2e2e998a891cfb8bf30f4b3e6d726de1985818f3f58d2c5a8933e14f2a"
+    }
+    hash "c62283d5a3b4bf34c741fbb28da3e3860645cb12d93dbe8e7c1d1e19ac677442"
+  }
+  credit "(" ["Pub. L. 116–289, § 2" -> "/us/pl/116/289/s2"] ", Jan. 5, 2021, " ["134 Stat. 4886" -> "/us/stat/134/4886"] ".)"
+  note "/us/usc/t33/s1141/note/editorialNotes/pl.89.454/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Young Fishermen’s Development Act, and not as part of titles I and II of " ["Pub. L. 89–454" -> "/us/pl/89/454"] " which comprise this chapter."
+    hash "ae6b71d0cf497c0ead83f439f71e6de71378ebc4a0f389b27f0ad5c487302885"
+  }
+  definition "/us/usc/t33/s1141/1" {
+    term "Sea Grant Institution"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch22/schIII"
+    basis restated
+  }
+  definition "/us/usc/t33/s1141/2" {
+    term "Tribal organization"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t33/ch22/schIII"
+    basis restated
+    borrowed_from "/us/usc/t25/s5304"
+  }
+  definition "/us/usc/t33/s1141/3" {
+    term "young fisherman"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch22/schIII"
+    basis restated
+  }
+  layers {
+    operative "c62283d5a3b4bf34c741fbb28da3e3860645cb12d93dbe8e7c1d1e19ac677442"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f7990eaa03a37cb26388e3739fa8523b5d9cf1dd9c09e5594651c369a245ea57"
+  }
+}

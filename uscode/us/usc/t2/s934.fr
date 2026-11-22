@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t2/s934" {
+  within "/us/usc/t2/ch20A"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s934" section {
+    num "934" "§ 934."
+    heading "Annual report and sequestration order"
+    provision "/us/usc/t2/s934/a" subsection {
+      num "a" "(a)"
+      heading "Annual report"
+      content "Not later than 14 days (excluding weekends and holidays) after Congress adjourns to end a session, OMB shall make publicly available and cause to be printed in the Federal Register an annual PAYGO report. The report shall include an up-to-date document containing the PAYGO scorecards, a description of any current policy adjustments made under " ["section 933(c) of this title" -> "/us/usc/t2/s933/c"] ", information about emergency legislation (if any) designated under " ["section 933(g) of this title" -> "/us/usc/t2/s933/g"] ", information about any sequestration if required by subsection (b), and other data and explanations that enhance public understanding of this chapter and actions taken under it."
+      hash "4667bd6eb6cec92556ffbb2597b4c8df1a34deca932696c5da3274b0c617642d"
+    }
+    provision "/us/usc/t2/s934/b" subsection {
+      num "b" "(b)"
+      heading "Sequestration order"
+      content "If the annual report issued at the end of a session of Congress under subsection (a) shows a debit on either PAYGO scorecard for the budget year, OMB shall prepare and the President shall issue and include in that report a sequestration order that, upon issuance, shall reduce budgetary resources of direct spending programs by enough to offset that debit as prescribed in " ["section 935 of this title" -> "/us/usc/t2/s935"] ". If there is a debit on both scorecards, the order shall fully offset the larger of the two debits. OMB shall transmit the order and the report to the House of Representatives and the Senate. If the President issues a sequestration order, the annual report shall contain, for each budget account to be sequestered, estimates of the baseline level of budgetary resources subject to sequestration, the amount of budgetary resources to be sequestered, and the outlay reductions that will occur in the budget year and the subsequent fiscal year because of that sequestration."
+      hash "05bbfc417a60da946a2eb882aa9da151935e143f6d922675f38768e896763696"
+    }
+    hash "75e0ae7948cc19c18fccea6d9f706ab4f8ae3a4ccb45b962823f52515454f679"
+  }
+  credit "(" ["Pub. L. 111–139, title I, § 5" -> "/us/pl/111/139/tI/s5"] ", Feb. 12, 2010, " ["124 Stat. 15" -> "/us/stat/124/15"] ".)"
+  note "/us/usc/t2/s934/note/editorialNotes/pl.111.139/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (a), was in the original “this title”, meaning title I of " ["Pub. L. 111–139" -> "/us/pl/111/139"] ", Feb. 12, 2010, " ["124 Stat. 8" -> "/us/stat/124/8"] ", which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out under " ["section 931 of this title" -> "/us/usc/t2/s931"] " and Tables."
+    hash "3ccb45ba45c4333f635d7d104e150ec4d6ba326c119d494c02424fb568aed59c"
+  }
+  layers {
+    operative "75e0ae7948cc19c18fccea6d9f706ab4f8ae3a4ccb45b962823f52515454f679"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "953dc96a18ad83698370b90e77470603965fb1ad28f5c703884cc8ad93061433"
+  }
+}

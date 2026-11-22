@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s58" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s58" section {
+    num "58" "§ 58."
+    heading "Transferred"
+    status transferred
+    hash "963bc967fa6efcaa50c46edbe0c0e162bb64641349ff0c47ac68e5ff55d732fd"
+  }
+  note "/us/usc/t2/s58/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 58 was editorially reclassified as " ["section 6314 of this title" -> "/us/usc/t2/s6314"] "."
+    hash "ae75256162728511bd76c6960bc7dfcb99e84b60ba87703b0f716cb03c40458c"
+  }
+  layers {
+    operative "963bc967fa6efcaa50c46edbe0c0e162bb64641349ff0c47ac68e5ff55d732fd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9be81fbde7bbbfd5691505386c8cf14fdc7668782cac90891b12d119e72cf636"
+  }
+}

@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t46/s7103" {
+  within "/us/usc/t46/stII/ptE/ch71"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s7103" section {
+    num "7103" "§ 7103."
+    heading "Licenses for radio officers"
+    provision "/us/usc/t46/s7103/a" subsection {
+      num "a" "(a)"
+      content "A license as radio officer may be issued only to an applicant who has a first-class or second-class radiotelegraph operator license issued by the Federal Communications Commission."
+      hash "c73c21fdc830c7b3e209abd888aac6600a27c2ccbfa87e44e6570ee44df2de52"
+    }
+    provision "/us/usc/t46/s7103/b" subsection {
+      num "b" "(b)"
+      content "Except as provided in " ["section 7318 of this title" -> "/us/usc/t46/s7318"] ", this part does not affect the status of radiotelegraph operators serving on board vessels operating only on the Great Lakes."
+      hash "0f2397d3bc3f7009ebcabebde7e29a85012a9ab4557feb5f3b16d5832f2e7846"
+    }
+    hash "64f8d30edd36828bf77aa6a4dfd62619387cdd37eb9e0ba8f03caa2ea2376ede"
+  }
+  credit "(" ["Pub. L. 98–89" -> "/us/pl/98/89"] ", Aug. 26, 1983, " ["97 Stat. 540" -> "/us/stat/97/540"] ".)"
+  note "/us/usc/t46/s7103/note/ungrouped/nolaw/h.a235f81317d0ce2c" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 2 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source section (U.S. Code)"
+      }
+      body {
+        td "7103"
+        td {
+          p "46:229a"
+          p "46:229b"
+          p "46:229g"
+        }
+      }
+    }
+    p "Section 7103 requires an applicant for a license as a radio officer to have, as a prerequisite, a first-class or second-class radiotelegraph operator license issued by the Federal Communications Commission (FCC). It also excepts radiotelegraph operators that are engaged on Great Lakes vessels from the requirement of having to obtain a radio officer’s license."
+    hash "a235f81317d0ce2c0580eeab5dff7e49f7cfe5a55bbb57e37530c65725b6c851"
+  }
+  layers {
+    operative "64f8d30edd36828bf77aa6a4dfd62619387cdd37eb9e0ba8f03caa2ea2376ede"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a1dc26f3eeb463c4c6abe1f11d254ebd67534a8bb7a80451fd70c6158967bc94"
+  }
+}

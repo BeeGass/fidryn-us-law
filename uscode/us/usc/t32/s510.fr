@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t32/s510" {
+  within "/us/usc/t32/ch5"
+  source "usc32.xml"
+  positive_law true
+  provision "/us/usc/t32/s510" section {
+    num "510" "§ 510."
+    heading "Authorization for FireGuard Program"
+    provision "/us/usc/t32/s510/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary of Defense may use members of the National Guard to carry out a program to aggregate, analyze, and assess multi-source remote sensing information for interagency partnerships in the detection and monitoring of wildfires, and to support any emergency response to such wildfires. Such a program shall be known as the “FireGuard Program”."
+      hash "18cff93432e041fbadb2804f7e95723c23b525d724e8f6cc4035324858a2f335"
+    }
+    provision "/us/usc/t32/s510/b" subsection {
+      num "b" "(b)"
+      heading "Contracts and Agreements.—"
+      provision "/us/usc/t32/s510/b/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of Defense may enter into a contract or cooperative agreement with a qualified individual or entity for the performance of duties to supplement members of the National Guard in carrying out the FireGuard Program under subsection (a)."
+        hash "9e4cc7b5d97645d09d53b7357723c6253eee27cb38bc38bbff8dae8a23dc2b98"
+      }
+      provision "/us/usc/t32/s510/b/2" paragraph {
+        num "2" "(2)"
+        content "In association with a contract or cooperative agreement entered into under paragraph (1) with a qualified individual or entity, the Chief of the National Guard Bureau, in coordination with relevant State, local, and commercial entities, shall execute a memorandum of understanding with the qualified individual or entity, which shall clearly delineate the roles, responsibilities, functions, timelines, and end dates for the transition of the duties to be performed under the contract or cooperative agreement."
+        hash "b59052fa20246412362f369fdf594015de983526450788436a5376d35ead5c3d"
+      }
+      provision "/us/usc/t32/s510/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "In this subsection, the term “qualified individual or entity” means—"
+        provision "/us/usc/t32/s510/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "any individual who possesses a requisite security clearance for handling classified remote sensing data for the purpose of wildfire detection and monitoring; or"
+          hash "03d67c24abecc3095d0eddb63cfa31845b54c61da272e4ef4d0a1d309a9217c9"
+        }
+        provision "/us/usc/t32/s510/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "any corporation, firm, partnership, company, nonprofit, Federal agency or sub-agency, or State or local government, with contractors or employees who possess a requisite security clearance for handling such data."
+          hash "e70a3fb775ad64885027982d14e36a8e00aee001b44073e1b04752442b0c72eb"
+        }
+        hash "77c9e69ce8aa046259438982435a6c9f7af807a20d87f3013cda04b45bba8fd0"
+      }
+      hash "3fa122198ad351a9370b71dd771e9912ae85c40cf9bb939e783f5cb7049d6310"
+    }
+    hash "cf5aa08ca90f83b2da3475db98df6ec39fe632fb298b38edcc0ec482c2f61a5d"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title V, § 515(a)" -> "/us/pl/118/31/dA/tV/s515/a"] ", Dec. 22, 2023, " ["137 Stat. 248" -> "/us/stat/137/248"] "; amended " ["Pub. L. 118–159, div. A, title III, § 352(a)" -> "/us/pl/118/159/dA/tIII/s352/a"] ", Dec. 23, 2024, " ["138 Stat. 1857" -> "/us/stat/138/1857"] ".)"
+  note "/us/usc/t32/s510/note/editorialNotes/pl.118.159/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—" ["Pub. L. 118–159" -> "/us/pl/118/159"] " designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
+    hash "87d1c20e77c50f0e63462f3940e647a02712c96209232fb2a49649e6dc1f66d3"
+  }
+  definition "/us/usc/t32/s510/b/3" {
+    term "qualified individual or entity"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t32/s510/b"
+    basis enacted
+  }
+  layers {
+    operative "cf5aa08ca90f83b2da3475db98df6ec39fe632fb298b38edcc0ec482c2f61a5d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0ece4976fc90408c9bb124acc855bc02724e5f91a27c42d23e11782711283e37"
+  }
+}

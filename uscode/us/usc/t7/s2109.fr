@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t7/s2109" {
+  within "/us/usc/t7/ch53"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s2109" section {
+    num "2109" "§ 2109."
+    heading "Provisions applicable to amendments"
+    provision "/us/usc/t7/s2109/a" subsection {
+      num "a" "(a)"
+      heading "Provisions applicable to amendments to orders"
+      content "Except as provided in subsection (b), the provisions of this chapter applicable to orders shall be applicable to amendments to orders."
+      hash "dfdc6b171c7d8b73d374139f543f7d8d68f4a2ee1d19da5c26d8842f56b261c8"
+    }
+    provision "/us/usc/t7/s2109/b" subsection {
+      num "b" "(b)"
+      heading "Approval of amendments by cotton producers and importers"
+      chapeau "No amendment to an order issued under this chapter shall be effective unless the Secretary determines that—"
+      provision "/us/usc/t7/s2109/b/1" paragraph {
+        num "1" "(1)"
+        content "with respect to an amendment referred to in subsection (b) or (c) of " ["section 2107 of this title" -> "/us/usc/t7/s2107"] ", the amendment is approved by producers and importers of cotton as provided in such section; or"
+        hash "49205b146c368cb849e389885ef6b616ab0090dc15e8e42d40c7487632070e63"
+      }
+      provision "/us/usc/t7/s2109/b/2" paragraph {
+        num "2" "(2)"
+        content "with respect to any other amendment, that the amendment is approved by a majority of cotton producers and importers subject to the order voting in the referendum."
+        hash "e3e6576275c79a4be32659299cb0853ef5e3d73a475b887ab566f273f7c516a2"
+      }
+      hash "ae19e4cab1a73ccf215c0c86517ce7a13057db9fdc46a4b230fa13022ddc4be9"
+    }
+    provision "/us/usc/t7/s2109/c" subsection {
+      num "c" "(c)"
+      heading "Disapproval of any amendment to order not deemed to invalidate such order"
+      content "The disapproval of any amendment to an order issued under this chapter shall not be deemed to invalidate such order."
+      hash "12418335ad7dd38fd22a1951bd9162b841e643a0948acd07a86f4dbb8a944f5f"
+    }
+    hash "7475df4d336907cb84d022a29b4efa3cf0a824bef053e26bb88e8d4b4679c144"
+  }
+  credit "(" ["Pub. L. 89–502, § 10" -> "/us/pl/89/502/s10"] ", July 13, 1966, " ["80 Stat. 283" -> "/us/stat/80/283"] "; " ["Pub. L. 101–624, title XIX, § 1995" -> "/us/pl/101/624/tXIX/s1995"] ", Nov. 28, 1990, " ["104 Stat. 3912" -> "/us/stat/104/3912"] "; " ["Pub. L. 102–237, title VIII, § 808(a)(3)" -> "/us/pl/102/237/tVIII/s808/a/3"] ", Dec. 13, 1991, " ["105 Stat. 1883" -> "/us/stat/105/1883"] ".)"
+  note "/us/usc/t7/s2109/note/editorialNotes/pl.102.237/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—Subsec. (b)(1). " ["Pub. L. 102–237" -> "/us/pl/102/237"] " substituted “subsection (b) or (c) of section 2107” for “section 2107(b) or 2107(c)”."
+    p "1990—" ["Pub. L. 101–624" -> "/us/pl/101/624"] " amended section generally. Prior to amendment, section read as follows: “The provisions of this chapter applicable to orders shall be applicable to amendments to orders.”"
+    hash "dfb17774bd57db47ce0d0ff6ca4042f071c6df877b9a7abce6fad87a5796f799"
+  }
+  layers {
+    operative "7475df4d336907cb84d022a29b4efa3cf0a824bef053e26bb88e8d4b4679c144"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "228a366f18d7337f25c1d85d9a90e0178898d40e015ae40e0bc74ed4e6c639f4"
+  }
+}

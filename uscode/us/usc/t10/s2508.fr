@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t10/s2508" {
+  within "/us/usc/t10/stA/ptIV/ch148/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2508" section {
+    num "2508" "[§ 2508."
+    heading "Renumbered § 4817]"
+    status renumbered
+    hash "be2367252eef47b2ab7657ad169d8942f716d9eb5283e08cddb61b7f736fc2a6"
+  }
+  note "/us/usc/t10/s2508/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 2508 was renumbered " ["section 2522 of this title" -> "/us/usc/t10/s2522"] " and subsequently repealed."
+    hash "7423f7537123e5f32661b65d73ea8d44c6f12b9e69e74a12ff89452fa32d3592"
+  }
+  layers {
+    operative "be2367252eef47b2ab7657ad169d8942f716d9eb5283e08cddb61b7f736fc2a6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f0b2faed13dcca0c5fdcd48492333e0bd2a7bbd7568b7c5ba7c5b01da198121a"
+  }
+}

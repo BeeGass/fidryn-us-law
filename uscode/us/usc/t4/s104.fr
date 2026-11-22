@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t4/s104" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s104" section {
+    num "104" "§ 104."
+    heading "Tax on motor fuel sold on military or other reservation" mark "1" 1 " reports to State taxing authority"
+    provision "/us/usc/t4/s104/a" subsection {
+      num "a" "(a)"
+      content "All taxes levied by any State, Territory, or the District of Columbia upon, with respect to, or measured by, sales, purchases, storage, or use of gasoline or other motor vehicle fuels may be levied, in the same manner and to the same extent, with respect to such fuels when sold by or through post exchanges, ship stores, ship service stores, commissaries, filling stations, licensed traders, and other similar agencies, located on United States military or other reservations, when such fuels are not for the exclusive use of the United States. Such taxes, so levied, shall be paid to the proper taxing authorities of the State, Territory, or the District of Columbia, within whose borders the reservation affected may be located."
+      hash "0aa6c63b1290e4b8bfbba9c3393c89acd0aa430d13004b3f21412a46f6e9be57"
+    }
+    provision "/us/usc/t4/s104/b" subsection {
+      num "b" "(b)"
+      content "The officer in charge of such reservation shall, on or before the fifteenth day of each month, submit a written statement to the proper taxing authorities of the State, Territory, or the District of Columbia within whose borders the reservation is located, showing the amount of such motor fuel with respect to which taxes are payable under subsection (a) for the preceding month."
+      hash "74cb0134f52741d1279390c7cd3c7f6f740ae1a182995b958f887835faa1fc56"
+    }
+    provision "/us/usc/t4/s104/c" subsection {
+      num "c" "(c)"
+      content "As used in this section, the term “Territory” shall include Guam."
+      hash "41a954007cf4b503406d1642b1a89ca5680838d9c1d30a6d4d68ec3a352fca3a"
+    }
+    hash "057d72f7cda0e257a18e626a8168be00171e3dc1c2533350f5952f11a5f127fc"
+  }
+  credit "(" ["July 30, 1947, ch. 389" -> "/us/act/1947-07-30/ch389"] ", " ["61 Stat. 644" -> "/us/stat/61/644"] "; " ["Aug. 1, 1956, ch. 827" -> "/us/act/1956-08-01/ch827"] ", " ["70 Stat. 799" -> "/us/stat/70/799"] ".)"
+  note "/us/usc/t4/s104/note/editorialNotes/nolaw/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1956—Subsec. (c) added by act Aug. 1, 1956."
+    hash "2d89fdab7ed9584efb264f5d0d9a1ed6f4f4ee28a2c5a3dd36d45e4fd3c66b81"
+  }
+  note "/us/usc/t4/s104/note/statutoryNotes/pl.91.258/civil-airports-owned-by-united-states-subject-to-sections-10" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Civil Airports Owned by United States Subject to Sections 104 to 110; Sales or Use Taxes: Fuels for Aircraft or Other Servicing of Aircraft; Landing or Taking Off Charges; Leases"
+    p ["Pub. L. 91–258, title II, § 210" -> "/us/pl/91/258/tII/s210"] ", May 21, 1970, " ["84 Stat. 253" -> "/us/stat/84/253"] ", provided that:"
+    quoted "/us/pl/91/258/tII/s210" {
+      level subsection {
+        num "a" "“(a)"
+        content "Nothing in this title or in any other law of the United States shall prevent the application of sections 104 through 110 of title 4 of the United States Code to civil airports owned by the United States."
+      }
+      level subsection {
+        num "b" "“(b)"
+        chapeau "Subsection (a) shall not apply to—"
+        level paragraph {
+          num "1" "“(1)"
+          content "sales or use taxes in respect of fuels for aircraft or in respect of other servicing of aircraft, or"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "taxes, fees, head charges, or other charges in respect of the landing or taking off of aircraft or aircraft passengers or freight."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        content "In the case of any lease in effect on September 28, 1969, subsection (a) shall not authorize the levy or collection of any tax in respect of any transaction occurring, or any service performed, pursuant to such lease before the expiration of such lease (determined without regard to any renewal or extension of such lease made after September 28, 1969). For purposes of the preceding sentence, the term ‘lease’ includes a contract.”"
+      }
+    }
+    hash "881c387fc7985daab4f4aeb2063134d2d159f3844cc024a3a488b24a989f16e3"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be followed by a semicolon."
+  }
+  definition "/us/usc/t4/s104/c" {
+    term "Territory"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t4/s104"
+    basis enacted
+  }
+  layers {
+    operative "057d72f7cda0e257a18e626a8168be00171e3dc1c2533350f5952f11a5f127fc"
+    enacted "3cb3ff1702809811ee8eb19e1c5a281be8d88fb3562ad50fee15a91d3cff5d20"
+    editorial "880e6237177e3aaf414167af009752077f22ebb4d1342e38af5e384b8d01bb91"
+  }
+}

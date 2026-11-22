@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t16/s8211" {
+  within "/us/usc/t16/ch101"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s8211" section {
+    num "8211" "§ 8211."
+    heading "Nonapplicability of Federal Advisory Committee Act"
+    chapeau "Chapter 10 of title 5 (commonly known as the “Federal Advisory Committee Act”), shall not apply to—"
+    provision "/us/usc/t16/s8211/1" paragraph {
+      num "1" "(1)"
+      content "the Board; or"
+      hash "babd82c754661b8e172c71a431aa5c8e6693a5a59e480d7746be1120e44e4d73"
+    }
+    provision "/us/usc/t16/s8211/2" paragraph {
+      num "2" "(2)"
+      content "any Partnership."
+      hash "e0d9728d35cfe111d4296a95affdec0a17748966f945d3b82acce0c50443db32"
+    }
+    hash "44d4d497d06f1223f28148337609ffc6c604b0c5dfdf4c9fc3c81a1a8101a6ea"
+  }
+  credit "(" ["Pub. L. 116–188, title II, § 211" -> "/us/pl/116/188/tII/s211"] ", Oct. 30, 2020, " ["134 Stat. 937" -> "/us/stat/134/937"] "; " ["Pub. L. 118–198, title II, § 207" -> "/us/pl/118/198/tII/s207"] ", Dec. 23, 2024, " ["138 Stat. 2683" -> "/us/stat/138/2683"] ".)"
+  note "/us/usc/t16/s8211/note/editorialNotes/pl.118.198/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—" ["Pub. L. 118–198" -> "/us/pl/118/198"] " substituted “Chapter 10 of title 5 (commonly known as the ‘Federal Advisory Committee Act’),” for “The Federal Advisory Committee Act (5 U.S.C. App.)” in introductory provisions."
+    hash "4220f4023b52aad93cc24db96b39843326a96976c0484c10b78379250364491f"
+  }
+  layers {
+    operative "44d4d497d06f1223f28148337609ffc6c604b0c5dfdf4c9fc3c81a1a8101a6ea"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9083689a5a799bcd3c6dfd125cdb7acd2d52128162c04d115bbe87a18de9d2c2"
+  }
+}

@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s33" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s33" section {
+    num "33" "§ 33."
+    heading "Transferred"
+    status transferred
+    hash "6a83b197e657bd3aed74bbcce5e07db7888162d3259a62096ca531bb1bf1b063"
+  }
+  note "/us/usc/t2/s33/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 33 was editorially reclassified as " ["section 6301 of this title" -> "/us/usc/t2/s6301"] "."
+    hash "959f222d3111cca2be5af83f0226a228d8be4813bfa5de81dc7c80d38e52ebeb"
+  }
+  note "/us/usc/t2/s33/note/editorialNotes/act.1883-03-03.ch143/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 33, " ["act Mar. 3, 1883, ch. 143" -> "/us/act/1883-03-03/ch143"] ", " ["22 Stat. 632" -> "/us/stat/22/632"] ", entitled Senators to receive their compensation monthly, from the beginning of their term, prior to repeal by " ["section 112(b)(1) of Pub. L. 97–51" -> "/us/pl/97/51/s112/b/1"] "."
+    hash "7a7bbad06922b65dbd30c8e6162997e7e7c852d4c7d3ecb73b59a304b3955033"
+  }
+  layers {
+    operative "6a83b197e657bd3aed74bbcce5e07db7888162d3259a62096ca531bb1bf1b063"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "34efe01f1a72596d122177bf7f12643c947cff250cdb407880f0597c4b7823c8"
+  }
+}

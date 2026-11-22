@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s7810" {
+  within "/us/usc/t7/ch105"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7810" section {
+    num "7810" "§ 7810."
+    heading "Authority for Secretary to suspend or terminate order"
+    provision "/us/usc/t7/s7810/a" subsection {
+      num "a" "(a)"
+      heading "Grounds for suspension or termination"
+      content "If the Secretary finds that an order, or any provision of the order, obstructs or does not tend to effectuate the policy of this chapter specified in " ["section 7801(b) of this title" -> "/us/usc/t7/s7801/b"] ", the Secretary shall terminate or suspend the operation of the order or provision under such terms as the Secretary determines are appropriate."
+      hash "730fb952d0db61cedf7b9f95994e90b07cedf706b6f6762a1a864c2de432947a"
+    }
+    provision "/us/usc/t7/s7810/b" subsection {
+      num "b" "(b)"
+      heading "Effect of lack of approval of order"
+      content "If, as a result of a referendum, the Secretary determines that the order is not approved, the Secretary shall, within 180 days after making the determination, suspend, or terminate, as appropriate, collection of assessments under the order, and suspend or terminate, as appropriate, activities under the order in an orderly manner as soon as possible."
+      hash "82fc45a65127821ecde58612eacf9821a8ce72cf212ba5e7bf2f694ed62059b5"
+    }
+    hash "d6b62f9531dbdf8124bc72faebb1ece9b16ea8f20ee7616b0e84e51770e94f2e"
+  }
+  credit "(" ["Pub. L. 106–387, § 1(a) [title XII, § 1211]" -> "/us/pl/106/387/s1/a/tXII/s1211"] ", Oct. 28, 2000, " ["114 Stat. 1549" -> "/us/stat/114/1549"] ", 1549A–96.)"
+  layers {
+    operative "d6b62f9531dbdf8124bc72faebb1ece9b16ea8f20ee7616b0e84e51770e94f2e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5febc7440a26404c1991d114e9123b72cd75894d4385956b4463e2d3fc85d938"
+  }
+}

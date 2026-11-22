@@ -1,0 +1,692 @@
+edition 2
+module "/us/usc/t10/s1451" {
+  within "/us/usc/t10/stA/ptII/ch73/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1451" section {
+    num "1451" "§ 1451."
+    heading "Amount of annuity"
+    provision "/us/usc/t10/s1451/a" subsection {
+      num "a" "(a)"
+      heading "Computation of Annuity for a Spouse, Former Spouse, or Child.—"
+      provision "/us/usc/t10/s1451/a/1" paragraph {
+        num "1" "(1)"
+        heading "Standard annuity.—"
+        chapeau "In the case of a standard annuity provided to a beneficiary under " ["section 1450(a) of this title" -> "/us/usc/t10/s1450/a"] " (other than under section 1450(a)(5)), the monthly annuity payable to the beneficiary shall be determined as follows:"
+        provision "/us/usc/t10/s1451/a/1/A" subparagraph {
+          num "A" "(A)"
+          heading "Beneficiary under 62 years of age.—"
+          content "If the beneficiary is under 62 years of age or is a dependent child when becoming entitled to the annuity, the monthly annuity shall be the amount equal to 55 percent of the base amount."
+          hash "b67a819e254575d5836c0ce19fc14064c32614dcd9d0e0849256337994aacb9e"
+        }
+        provision "/us/usc/t10/s1451/a/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Beneficiary 62 years of age or older.—"
+          provision "/us/usc/t10/s1451/a/1/B/i" clause {
+            num "i" "(i)"
+            heading "General rule.—"
+            chapeau "If the beneficiary (other than a dependent child) is 62 years of age or older when becoming entitled to the annuity, the monthly annuity shall be the amount equal to the product of the base amount and the percent applicable to the month, as follows:"
+            provision "/us/usc/t10/s1451/a/1/B/i/I" subclause {
+              num "I" "(I)"
+              content "For a month before October 2005, the applicable percent is 35 percent."
+              hash "696340c25f951071019bdf5e7a4820d01f03c7dc9bd1b60ca2f34fbd75165589"
+            }
+            provision "/us/usc/t10/s1451/a/1/B/i/II" subclause {
+              num "II" "(II)"
+              content "For months after September 2005 and before April 2006, the applicable percent is 40 percent."
+              hash "9a315e4b7bbccb9787abe9a74f6291a3ef3eebde1e401dbbc1521b8922b6de2a"
+            }
+            provision "/us/usc/t10/s1451/a/1/B/i/III" subclause {
+              num "III" "(III)"
+              content "For months after March 2006 and before April 2007, the applicable percent is 45 percent."
+              hash "5445a320340ce49e3e4a313e8d05d9a206ca2654466ba830af6681e56bcafaa1"
+            }
+            provision "/us/usc/t10/s1451/a/1/B/i/IV" subclause {
+              num "IV" "(IV)"
+              content "For months after March 2007 and before April 2008, the applicable percent is 50 percent."
+              hash "c47199887798087d1ff482fbfcf610360210d85fc3b10e3546c45b745f8bbb8e"
+            }
+            provision "/us/usc/t10/s1451/a/1/B/i/V" subclause {
+              num "V" "(V)"
+              content "For months after March 2008, the applicable percent is 55 percent."
+              hash "d85a299e351e6fecb3ba19bd5e2ec81c3d534fd2da807d63deaf782c9f75da3c"
+            }
+            hash "ce9b32288bdb0f86d831627dc8013e2cc9023cc6317877325a0790c021ce2cdb"
+          }
+          provision "/us/usc/t10/s1451/a/1/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Rule if beneficiary eligible for social security offset computation.—"
+            content "If the beneficiary is eligible to have the annuity computed under subsection (e) and if computation of the annuity under that subsection is more favorable to the beneficiary than computation under clause (i), the annuity shall be computed under that subsection rather than under clause (i)."
+            hash "338d3b5ba9b8fdf0ffe13349c895de66de88bf4e33c4f1ecf5d103f89055d750"
+          }
+          hash "17fc9dc5294b7e82c82630972cd1b3ed81abba9ef08fcb9d8680df1ee5a4c918"
+        }
+        hash "1b1886c16e63c4ea7b08bc8b1db3aed03f049af01386919883ab56a6e787b6ee"
+      }
+      provision "/us/usc/t10/s1451/a/2" paragraph {
+        num "2" "(2)"
+        heading "Reserve-component annuity.—"
+        chapeau "In the case of a reserve-component annuity provided to a beneficiary under " ["section 1450(a) of this title" -> "/us/usc/t10/s1450/a"] " (other than under section 1450(a)(5)), the monthly annuity payable to the beneficiary shall be determined as follows:"
+        provision "/us/usc/t10/s1451/a/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Beneficiary under 62 years of age.—"
+          chapeau "If the beneficiary is under 62 years of age or is a dependent child when becoming entitled to the annuity, the monthly annuity shall be the amount equal to a percentage of the base amount that—"
+          provision "/us/usc/t10/s1451/a/2/A/i" clause {
+            num "i" "(i)"
+            content "is less than 55 percent; and"
+            hash "e558f5f425c68643aa4fe0b0b36b1b0298a84eac6e2e7dd5130f517261b7b057"
+          }
+          provision "/us/usc/t10/s1451/a/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "is determined under subsection (f)."
+            hash "e4809aa7a18d2f8a87e4bdc483ef9b8ca6f0d3766516c4176193ee287f9ac56a"
+          }
+          hash "b118ad660b144cc70c71d805de24eb552871cc7b7b949a342c7e7bc5cee1a346"
+        }
+        provision "/us/usc/t10/s1451/a/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Beneficiary 62 years of age or older.—"
+          provision "/us/usc/t10/s1451/a/2/B/i" clause {
+            num "i" "(i)"
+            heading "General rule.—"
+            chapeau "If the beneficiary (other than a dependent child) is 62 years of age or older when becoming entitled to the annuity, the monthly annuity shall be the amount equal to a percentage of the base amount that—"
+            provision "/us/usc/t10/s1451/a/2/B/i/I" subclause {
+              num "I" "(I)"
+              content "is less than the percent specified under subsection (a)(1)(B)(i) as being applicable for the month; and"
+              hash "c191fd6e5aeba2f87874e6cebfdf8e5d2ec0b8e0554ffdf57aaf5a4454542888"
+            }
+            provision "/us/usc/t10/s1451/a/2/B/i/II" subclause {
+              num "II" "(II)"
+              content "is determined under subsection (f)."
+              hash "12aa3cef483bce898ac6cb9d711693b6caeaba55d72594a7f25bc09c3a8ee326"
+            }
+            hash "bf7d0f9025db1c81d9daf14841bd8ebc6525376cc98497930ea879b52b1e9040"
+          }
+          provision "/us/usc/t10/s1451/a/2/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Rule if beneficiary eligible for social security offset computation.—"
+            content "If the beneficiary is eligible to have the annuity computed under subsection (e) and if, at the time the beneficiary becomes entitled to the annuity, computation of the annuity under that subsection is more favorable to the beneficiary than computation under clause (i), the annuity shall be computed under that subsection rather than under clause (i)."
+            hash "815feef788037841084c9ef52d1ba9110ac3d4567f90020fcf89791360eb308c"
+          }
+          hash "bea74bba2686248354d4c8b6abf1803a4b899279f15ebcb344ed048b8ccc992f"
+        }
+        hash "5af4b590bf1ce3453e849d7d7298777a99522eb2b7d48394f01de1dadf306476"
+      }
+      hash "5baad060984652050706f82c57b39ec1218c4c4be38a2b07337935355c47cb75"
+    }
+    provision "/us/usc/t10/s1451/b" subsection {
+      num "b" "(b)"
+      heading "Insurable Interest Beneficiary.—"
+      provision "/us/usc/t10/s1451/b/1" paragraph {
+        num "1" "(1)"
+        heading "Standard annuity.—"
+        content "In the case of a standard annuity provided to a beneficiary under " ["section 1450(a)(5) of this title" -> "/us/usc/t10/s1450/a/5"] ", the monthly annuity payable to the beneficiary shall be the amount equal to 55 percent of the retired pay of the person who elected to provide the annuity after the reduction in that pay in accordance with " ["section 1452(c) of this title" -> "/us/usc/t10/s1452/c"] "."
+        hash "9d78009e3747edd2fbbf8c73a834e0907a9db8f6c796f546658000fe38762f6f"
+      }
+      provision "/us/usc/t10/s1451/b/2" paragraph {
+        num "2" "(2)"
+        heading "Reserve-component annuity.—"
+        chapeau "In the case of a reserve-component annuity provided to a beneficiary under " ["section 1450(a)(5) of this title" -> "/us/usc/t10/s1450/a/5"] ", the monthly annuity payable to the beneficiary shall be the amount equal to a percentage of the retired pay of the person who elected to provide the annuity after the reduction in such pay in accordance with " ["section 1452(c) of this title" -> "/us/usc/t10/s1452/c"] " that—"
+        provision "/us/usc/t10/s1451/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "is less than 55 percent; and"
+          hash "d41a9b2b48cc82e1191b9080cf4a53cf5a627d6a7214191eb250a350b2e12811"
+        }
+        provision "/us/usc/t10/s1451/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "is determined under subsection (f)."
+          hash "ed579075536bcd959cb088c9b482a877d1bd0ec95b436195e5457b37755cc87b"
+        }
+        hash "c1c8aafa73f09f8dd5c31d7fcce5a8ec5b7fe40b65b2527fd39fa2843d9f6deb"
+      }
+      provision "/us/usc/t10/s1451/b/3" paragraph {
+        num "3" "(3)"
+        heading "Computation of reserve-component annuity when participant dies before age 60.—"
+        chapeau "For the purposes of paragraph (2), a person—"
+        provision "/us/usc/t10/s1451/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "who provides an annuity that is determined in accordance with that paragraph;"
+          hash "ddd699c25147e44b610251b943be76ceb7a2157e630234a205c780b22b38dbf8"
+        }
+        provision "/us/usc/t10/s1451/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "who dies before becoming 60 years of age; and"
+          hash "6fa4b244a6340dcd4f78098a1e3becf08fac5164fc6e720337486de3b9015df1"
+        }
+        provision "/us/usc/t10/s1451/b/3/C" subparagraph {
+          num "C" "(C)"
+          content "who at the time of death is otherwise entitled to retired pay,"
+          hash "c8962b54194bc609a59360181bb8a87268da56b75cec11c4fd8277a12f836483"
+        }
+        continuation "shall be considered to have been entitled to retired pay at the time of death. The retired pay of such person for the purposes of such paragraph shall be computed on the basis of the rates of basic pay in effect on the date on which the annuity provided by such person is to become effective in accordance with the designation of such person under " ["section 1448(e) of this title" -> "/us/usc/t10/s1448/e"] "."
+        hash "a4bbb49550095c51f7ec21c232d0a18a1e09ddb9413c90d5297a440a45dca143"
+      }
+      hash "9fb5a629ca13150c5e4510341bfc8d8884238b78608e118a9a4b412be21e15cd"
+    }
+    provision "/us/usc/t10/s1451/c" subsection {
+      num "c" "(c)"
+      heading "Annuities for Survivors of Certain Persons Dying During a Period of Special Eligibility for SBP.—"
+      provision "/us/usc/t10/s1451/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        chapeau "In the case of an annuity provided under section 1448(d) or 1448(f) of this title, the amount of the annuity shall be determined as follows:"
+        provision "/us/usc/t10/s1451/c/1/A" subparagraph {
+          num "A" "(A)"
+          heading "Beneficiary under 62 years of age.—"
+          chapeau "If the person receiving the annuity is under 62 years of age or is a dependent child when the member or former member dies, the monthly annuity shall be the amount equal to 55 percent of the retired pay to which the member or former member would have been entitled if the member or former member had been entitled to that pay when he died determined as follows:"
+          provision "/us/usc/t10/s1451/c/1/A/i" clause {
+            num "i" "(i)"
+            content "In the case of an annuity provided under section 1448(d) or 1448(f) of this title (other than in a case covered by clause (ii) or (iii)), such retired pay shall be computed as if the member had been retired under " ["section 1201 of this title" -> "/us/usc/t10/s1201"] " on the date of the member’s death with a disability rated as total."
+            hash "6c7e0ccccc51b17cc7d69ef1bff55aa05da9cd4163463c9e76f792b0ff1a5de7"
+          }
+          provision "/us/usc/t10/s1451/c/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "In the case of an annuity provided under " ["section 1448(d)(1)(A) of this title" -> "/us/usc/t10/s1448/d/1/A"] " by reason of the death of a member not in line of duty, such retired pay shall be computed based upon the member’s years of active service when he died."
+            hash "7c588d7d1116e5c268e382158ac480d5c2ec2ac14503e5a794a4b33ccf801916"
+          }
+          provision "/us/usc/t10/s1451/c/1/A/iii" clause {
+            num "iii" "(iii)"
+            content "In the case of an annuity provided under " ["section 1448(f)(1)(A) of this title" -> "/us/usc/t10/s1448/f/1/A"] " by reason of the death of a member or former member not in line of duty, such retired pay shall be computed based upon the member or former member’s years of service when he died computed under " ["section 12733 of this title" -> "/us/usc/t10/s12733"] "."
+            hash "3af91ebe482fd3ee5b3e80da5202d492536a6ba38c2d3ea06196608203fccfe2"
+          }
+          hash "fd37f001f4d4f78cb79d7269dcf31253c2a30dddf33f0f5e65b68ee70660c8ea"
+        }
+        provision "/us/usc/t10/s1451/c/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Beneficiary 62 years of age or older.—"
+          provision "/us/usc/t10/s1451/c/1/B/i" clause {
+            num "i" "(i)"
+            heading "General rule.—"
+            content "If the person receiving the annuity (other than a dependent child) is 62 years of age or older when the member or former member dies, the monthly annuity shall be the amount equal to the applicable percent of the retired pay to which the member or former member would have been entitled as determined under subparagraph (A). The percent applicable for a month under the preceding sentence is the percent specified under subsection (a)(1)(B)(i) as being applicable for that month."
+            hash "8f4b277216927ae2d7f2721823b360a128fe573e926cf78b7c83cdeb25b6de1d"
+          }
+          provision "/us/usc/t10/s1451/c/1/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Rule if beneficiary eligible for social security offset computation.—"
+            content "If the beneficiary is eligible to have the annuity computed under subsection (e) and if computation of the annuity under that subsection is more favorable to the beneficiary than computation under clause (i), the annuity shall be computed under that subsection rather than under clause (i)."
+            hash "338d3b5ba9b8fdf0ffe13349c895de66de88bf4e33c4f1ecf5d103f89055d750"
+          }
+          hash "da482e49477c90eb8af31711643346859c1d8248e25bbf5e70a2c41d6ca5ffc1"
+        }
+        hash "96f91c497d853bf81f63bc5922b5ae16a0e14d238319030d5f209a9382e37927"
+      }
+      provision "/us/usc/t10/s1451/c/2" paragraph {
+        num "2" "(2)"
+        heading "DIC offset.—"
+        content "An annuity computed under paragraph (1) that is paid to a surviving spouse shall be reduced by a portion (calculated under " ["section 1450(c) of this title" -> "/us/usc/t10/s1450/c"] ") of the amount of dependency and indemnity compensation to which the surviving spouse is entitled under " ["section 1311(a) of title 38" -> "/us/usc/t38/s1311/a"] ". Any such reduction shall be effective on the date of the commencement of the period of payment of such compensation under title 38."
+        hash "250ea4b914625a83e582bd5f68214ef9c2b7fd460c92b6816067dbdef3b709fd"
+      }
+      provision "/us/usc/t10/s1451/c/3" paragraph {
+        num "3" "(3)"
+        heading "Servicemembers not yet granted retired pay.—"
+        content "In the case of an annuity provided by reason of the service of a member described in clause (ii) or (iii) of " ["section 1448(d)(1)(A) of this title" -> "/us/usc/t10/s1448/d/1/A"] " who first became a member of a uniformed service before September 8, 1980, the retired pay to which the member would have been entitled when he died shall be determined for purposes of paragraph (1) based upon the rate of basic pay in effect at the time of death for the grade in which the member was serving at the time of death, unless (as determined by the Secretary concerned) the member would have been entitled to be retired in a higher grade."
+        hash "a3e958a127c17392f67319157982837a0f1ace1ffc8ab8a47326bce33f1ced0f"
+      }
+      provision "/us/usc/t10/s1451/c/4" paragraph {
+        num "4" "(4)"
+        heading "Rate of pay to be used in computing annuity.—"
+        content "In the case of an annuity paid under " ["section 1448(f) of this title" -> "/us/usc/t10/s1448/f"] " by reason of the service of a person who first became a member of a uniformed service before September 8, 1980, the retired pay of the person providing the annuity shall for the purposes of paragraph (1) be computed on the basis of the rates of basic pay in effect on the effective date of the annuity."
+        hash "262c7acb2947beeac87bcfe365c8a19c14ba6219f06c78f809c7d38de1a1fc4b"
+      }
+      hash "2eca583fdf444e9e15c467a8f5ee906a220b1d0ca9e22e055cef9fe0542347ac"
+    }
+    provision "/us/usc/t10/s1451/d" subsection {
+      num "d" "(d)"
+      heading "Reduction of Annuities at Age 62.—"
+      provision "/us/usc/t10/s1451/d/1" paragraph {
+        num "1" "(1)"
+        heading "Reduction required.—"
+        content "The annuity of a person whose annuity is computed under subparagraph (A) of subsection (a)(1), (a)(2), or (c)(1) shall be reduced on the first day of the month after the month in which the person becomes 62 years of age."
+        hash "fd91b57617c9fb217d57f91e3e4c54afc9c09d28f81eceeb8c254c738ff12bd8"
+      }
+      provision "/us/usc/t10/s1451/d/2" paragraph {
+        num "2" "(2)"
+        heading "Amount of annuity as reduced.—"
+        provision "/us/usc/t10/s1451/d/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Computation of annuity.—"
+          content "Except as provided in subparagraph (B), the reduced amount of the annuity shall be the amount of the annuity that the person would be receiving on that date if the annuity had initially been computed under subparagraph (B) of that subsection."
+          hash "660374b80bf32ccebd2e6796a730bd359bf0c29af2a28b89472cde6d4d1c6d69"
+        }
+        provision "/us/usc/t10/s1451/d/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Savings provision for beneficiaries eligible for social security offset computation.—"
+          content "In the case of a person eligible to have an annuity computed under subsection (e) and for whom, at the time the person becomes 62 years of age, the annuity computed with a reduction under subsection (e)(3) is more favorable than the annuity with a reduction described in subparagraph (A), the reduction in the annuity shall be computed in the same manner as a reduction under subsection (e)(3)."
+          hash "06a2de032483bd1b6262af6132c26bdf0b3ec806d563ff0963eaada23213e259"
+        }
+        hash "690607166258557dffe1c40919e3b3989b01397068d8cfe045d02db2a2c2c9e2"
+      }
+      hash "00fe929d241fff09063ecc1372891e5bde42ca607c8332b3cfab5d9a808e78ae"
+    }
+    provision "/us/usc/t10/s1451/e" subsection {
+      num "e" "(e)"
+      heading "Savings Provision for Certain Beneficiaries.—"
+      provision "/us/usc/t10/s1451/e/1" paragraph {
+        num "1" "(1)"
+        heading "Persons covered.—"
+        chapeau "The following beneficiaries under the Plan are eligible to have an annuity under the Plan computed under this subsection:"
+        provision "/us/usc/t10/s1451/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "A beneficiary receiving an annuity under the Plan on October 1, 1985, as the surviving spouse or former spouse of the person providing the annuity."
+          hash "345527ddad4844565383d968cf3ccec618a0c23c18bf9ec34cae4b2741909eac"
+        }
+        provision "/us/usc/t10/s1451/e/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "A spouse or former spouse beneficiary of a person who on October 1, 1985—"
+          provision "/us/usc/t10/s1451/e/1/B/i" clause {
+            num "i" "(i)"
+            content "was a participant in the Plan;"
+            hash "6c123fe862957fbe818c5cfd79ba4e9db26462e4eeb8dbc27d99c74b3b4de153"
+          }
+          provision "/us/usc/t10/s1451/e/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "was entitled to retired pay or was qualified for that pay except that he had not applied for and been granted that pay; or"
+            hash "d3ed595872aa51674702077fdd45eaeca1d7c806069d00435bc20b2c3cca94eb"
+          }
+          provision "/us/usc/t10/s1451/e/1/B/iii" clause {
+            num "iii" "(iii)"
+            content "would have been eligible for reserve-component retired pay but for the fact that he was under 60 years of age."
+            hash "094820ed65441d4bb8e569fe438a390212834c42171a59da6374a9caa7bd482c"
+          }
+          hash "c74ac3e1afeb770859c1cc0cbc3bbcaee9f496a277d9debc2b6aa7827c14bc9b"
+        }
+        hash "64d09ba46d15112e8a91468692dfbbd17be54fe6dd1ef8a902713cc062439a0f"
+      }
+      provision "/us/usc/t10/s1451/e/2" paragraph {
+        num "2" "(2)"
+        heading "Amount of annuity.—"
+        chapeau "Subject to paragraph (3), an annuity computed under this subsection is determined as follows:"
+        provision "/us/usc/t10/s1451/e/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Standard annuity.—"
+          content "In the case of the beneficiary of a standard annuity, the annuity shall be the amount equal to 55 percent of the base amount."
+          hash "7d382eb306f62a28ed5782c7654e8ed258d133a92c083c8efb92a5f500209ee1"
+        }
+        provision "/us/usc/t10/s1451/e/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Reserve-component annuity.—"
+          chapeau "In the case of the beneficiary of a reserve-component annuity, the annuity shall be the percentage of the base amount that—"
+          provision "/us/usc/t10/s1451/e/2/B/i" clause {
+            num "i" "(i)"
+            content "is less than 55 percent; and"
+            hash "e558f5f425c68643aa4fe0b0b36b1b0298a84eac6e2e7dd5130f517261b7b057"
+          }
+          provision "/us/usc/t10/s1451/e/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "is determined under subsection (f)."
+            hash "e4809aa7a18d2f8a87e4bdc483ef9b8ca6f0d3766516c4176193ee287f9ac56a"
+          }
+          hash "16ce4bb79cc538f8515b156ed456a8cfe99af9e007f8550a1e7fab2437782fa9"
+        }
+        provision "/us/usc/t10/s1451/e/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Beneficiaries of persons dying during a period of special eligibility for sbp.—"
+          content "In the case of the beneficiary of an annuity under section 1448(d) or 1448(f) of this title, the annuity shall be the amount equal to 55 percent of the retired pay of the person providing the annuity (as that pay is determined under subsection (c))."
+          hash "1c04ee5857899434e0d701a438be8c069e2f3aafa8ab915e6321117f76ce54ca"
+        }
+        hash "ccc27961da71dec47f75e44c6a696875644e8acc772819b40eda1e1d88020247"
+      }
+      provision "/us/usc/t10/s1451/e/3" paragraph {
+        num "3" "(3)"
+        heading "Social security offset.—"
+        chapeau "An annuity computed under this subsection shall be reduced by the lesser of the following:"
+        provision "/us/usc/t10/s1451/e/3/A" subparagraph {
+          num "A" "(A)"
+          heading "Social security computation.—"
+          content "The amount of the survivor benefit, if any, to which the surviving spouse (or the former spouse, in the case of a former spouse beneficiary who became a former spouse under a divorce that became final after November 29, 1989) would be entitled under title II of the Social Security Act (" ["42 U.S.C. 401" -> "/us/usc/t42/s401"] " et seq.) based solely upon service by the person concerned as described in section 210(l)(1) of such Act (" ["42 U.S.C. 410" -> "/us/usc/t42/s410"] "(l)(1)) and calculated assuming that the person concerned lives to age 65."
+          hash "190762a8b78bcb4e60efd7798d62088ef98a54e3629639dc9facb566fb85bfb3"
+        }
+        provision "/us/usc/t10/s1451/e/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Maximum amount of reduction.—"
+          content "40 percent of the amount of the monthly annuity as determined under paragraph (2)."
+          hash "0635ca961907c80ebd5f9942da5ed40da560b03c78deec3f347a96c791b82ab0"
+        }
+        hash "e7f2ec6af763caad45b2432781d9aa6f8634df41c0a9d0e13a3a251777dc27ed"
+      }
+      provision "/us/usc/t10/s1451/e/4" paragraph {
+        num "4" "(4)"
+        heading "Special rules for social security offset computation.—"
+        provision "/us/usc/t10/s1451/e/4/A" subparagraph {
+          num "A" "(A)"
+          heading "Treatment of deductions made on account of work.—"
+          content "For the purpose of paragraph (3), a surviving spouse (or a former spouse, in the case of a person who becomes a former spouse under a divorce that becomes final after November 29, 1989) shall not be considered as entitled to a benefit under title II of the Social Security Act (" ["42 U.S.C. 401" -> "/us/usc/t42/s401"] " et seq.) to the extent that such benefit has been offset by deductions under section 203 of such Act (" ["42 U.S.C. 403" -> "/us/usc/t42/s403"] ") on account of work."
+          hash "7dac3ecc157dc384803c82134f9ec48e451c25cb6dcd6f983bb3424036da23c7"
+        }
+        provision "/us/usc/t10/s1451/e/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Treatment of certain periods for which social security refunds are made.—"
+          chapeau "In the computation of any reduction made under paragraph (3), there shall be excluded any period of service described in section 210(l)(1) of the Social Security Act (" ["42 U.S.C. 410" -> "/us/usc/t42/s410"] "(l)(1))—"
+          provision "/us/usc/t10/s1451/e/4/B/i" clause {
+            num "i" "(i)"
+            content "which was performed after December 1, 1980; and"
+            hash "86d2a8b9da4dad51c617885d753deb722dcb801b373f8d00c1df676408de070b"
+          }
+          provision "/us/usc/t10/s1451/e/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "which involved periods of service of less than 30 continuous days for which the person concerned is entitled to receive a refund under section 6413(c) of the Internal Revenue Code of 1986 of the social security tax which the person had paid."
+            hash "ab88abe602f5f9b59a1731849478e36e5438e380978a6b585d2af9fa30c251e0"
+          }
+          hash "c358139a6b9359ca76e4d392ed04fa10ca28f1517883bd81c1750b53e06efc9e"
+        }
+        hash "cfeabdefeb63205fd5cba591b1c196528e691205980dfaa89fb5a42054cfb3c4"
+      }
+      hash "67e017d83d0dd609afc5c84c16640cbf6e23fdbbe9b329ec7d085615861b6af6"
+    }
+    provision "/us/usc/t10/s1451/f" subsection {
+      num "f" "(f)"
+      heading "Determination of Percentages Applicable to Computation of Reserve-Component Annuities.—"
+      chapeau "The percentage to be applied in determining the amount of an annuity computed under subsection (a)(2), (b)(2), or (e)(2)(B) shall be determined under regulations prescribed by the Secretary of Defense. Such regulations shall be prescribed taking into consideration the following:"
+      provision "/us/usc/t10/s1451/f/1" paragraph {
+        num "1" "(1)"
+        content "The age of the person electing to provide the annuity at the time of such election."
+        hash "92b29c4a8c3beef61d93f48a4f0e220fe3f8205505274dd2566ec1686ae674f0"
+      }
+      provision "/us/usc/t10/s1451/f/2" paragraph {
+        num "2" "(2)"
+        content "The difference in age between such person and the beneficiary of the annuity."
+        hash "6e9c521b1a00c2da85e7425c9ae4df336b1f6eb0289e7be55f05d6a725c31ecd"
+      }
+      provision "/us/usc/t10/s1451/f/3" paragraph {
+        num "3" "(3)"
+        content "Whether such person provided for the annuity to become effective (in the event he died before becoming 60 years of age) on the day after his death or on the 60th anniversary of his birth."
+        hash "7dd3e2f4c162831822e1af0e1c548c08b06b793fa62cec1b249c623fba19dc09"
+      }
+      provision "/us/usc/t10/s1451/f/4" paragraph {
+        num "4" "(4)"
+        content "Appropriate group annuity tables."
+        hash "8861c3ee1dcd607ab55229b73eb35368b9dfe5f7a4b07979f44f7856b3ddd8a5"
+      }
+      provision "/us/usc/t10/s1451/f/5" paragraph {
+        num "5" "(5)"
+        content "Such other factors as the Secretary considers relevant."
+        hash "defa3bfb2cedfacc33d77bb22aa349cbc0263531c5623b82945c36fdb7bb666b"
+      }
+      hash "d1c55cd4ea87190229f68a6ea2f3a6358a253785bdcdfa08887f93c667a9b1bf"
+    }
+    provision "/us/usc/t10/s1451/g" subsection {
+      num "g" "(g)"
+      heading "Adjustments to Annuities.—"
+      provision "/us/usc/t10/s1451/g/1" paragraph {
+        num "1" "(1)"
+        heading "Periodic adjustments for cost-of-living.—"
+        provision "/us/usc/t10/s1451/g/1/A" subparagraph {
+          num "A" "(A)"
+          heading "Increases in annuities when retired pay increased.—"
+          content "Whenever retired pay is increased under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] " (or any other provision of law), each annuity that is payable under the Plan shall be increased at the same time."
+          hash "3b00ae40090facc0746901ad18679ad160cdeb0f5c64289a5dfca9eb4ee45983"
+        }
+        provision "/us/usc/t10/s1451/g/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Percentage of increase.—"
+          content "The increase shall, in the case of any annuity, be by the same percent as the percent by which the retired pay of the person providing the annuity would have been increased at such time if the person were alive (and otherwise entitled to such pay)."
+          hash "386ad2c13e3d5c4486f2df4ede5fb178b5bd5e7ec2b76e278e8fe3349e6559ae"
+        }
+        provision "/us/usc/t10/s1451/g/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Certain reductions to be disregarded.—"
+          content "The amount of the increase shall be based on the monthly annuity payable before any reduction under " ["section 1450(c) of this title" -> "/us/usc/t10/s1450/c"] " or under subsection (c)(2)."
+          hash "64c82040673556c19b2a211ab52c1dddb27367d30a018c5aaffb1859bd55e596"
+        }
+        hash "dc915518fc01183d1a27baf4b701d11b6f332b1ef92e4584d70e8c52c04be790"
+      }
+      provision "/us/usc/t10/s1451/g/2" paragraph {
+        num "2" "(2)"
+        heading "Rounding down.—"
+        content "The monthly amount of an annuity payable under this subchapter, if not a multiple of $1, shall be rounded to the next lower multiple of $1."
+        hash "86f17a624b7eb842a8c6b5e98c8e071c217eac924f7d11b93e9205710618399f"
+      }
+      hash "f6aa69f565648178b5bec00c95b4565edf16f003df51f1c3d5aff1e9bb117fb3"
+    }
+    provision "/us/usc/t10/s1451/h" subsection {
+      num "h" "(h)"
+      heading "Adjustments to Base Amount.—"
+      provision "/us/usc/t10/s1451/h/1" paragraph {
+        num "1" "(1)"
+        heading "Periodic adjustments for cost-of-living.—"
+        provision "/us/usc/t10/s1451/h/1/A" subparagraph {
+          num "A" "(A)"
+          heading "Increases in base amount when retired pay increased.—"
+          content "Whenever retired pay is increased under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] " (or any other provision of law), the base amount applicable to each participant in the Plan shall be increased at the same time."
+          hash "3396d0c54a962fc740ab2cd5a1f379c154a01f99806a17b2a87f968d034c5995"
+        }
+        provision "/us/usc/t10/s1451/h/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Percentage of increase.—"
+          content "The increase shall be by the same percent as the percent by which the retired pay of the participant is so increased."
+          hash "0ea66edb5adc6b73f63dd9b9e5e74f0067b25a7a48473fc8a717051e22dd9c55"
+        }
+        hash "9c78b2561f8c403fa9240db2f3e44fb4430c2fb6f0029dc02f60ad6ae2daba9d"
+      }
+      provision "/us/usc/t10/s1451/h/2" paragraph {
+        num "2" "(2)"
+        heading "Recomputation at age 62.—"
+        content "When the retired pay of a person who first became a member of a uniformed service on or after August 1, 1986, and who is a participant in the Plan is recomputed under " ["section 1410 of this title" -> "/us/usc/t10/s1410"] " upon the person’s becoming 62 years of age, the base amount applicable to that person shall be recomputed (effective on the effective date of the recomputation of such retired pay under " ["section 1410 of this title" -> "/us/usc/t10/s1410"] ") so as to be the amount equal to the amount of the base amount that would be in effect on that date if increases in such base amount under paragraph (1) had been computed as provided in paragraph (2) of " ["section 1401a(b) of this title" -> "/us/usc/t10/s1401a/b"] " (rather than under paragraph (3) of that section)."
+        hash "e0e4e1ecf56cf3d4d1a746563788b1d387424c549a8ebc5127112d0b481406f6"
+      }
+      provision "/us/usc/t10/s1451/h/3" paragraph {
+        num "3" "(3)"
+        heading "Disregarding of retired pay reductions for retirement of certain members before 30 years of service.—"
+        content "Computation of a member’s retired pay for purposes of this section shall be made without regard to any reduction under " ["section 1409(b)(2) of this title" -> "/us/usc/t10/s1409/b/2"] "."
+        hash "25ac11512d047445f73d15045d645efb8e2a26a3724b25de4bbc2c0ad82b2b58"
+      }
+      hash "640f444283d58e342b1a6cb561c73de477f0391d766e3c73e2d5290383b1487e"
+    }
+    provision "/us/usc/t10/s1451/i" subsection {
+      num "i" "(i)"
+      heading "Recomputation of Annuity for Certain Beneficiaries.—"
+      content "In the case of an annuity under the Plan which is computed on the basis of the retired pay of a person who would have been entitled to have that retired pay recomputed under " ["section 1410 of this title" -> "/us/usc/t10/s1410"] " upon attaining 62 years of age, but who dies before attaining that age, the annuity shall be recomputed, effective on the first day of the first month beginning after the date on which the member or former member would have attained 62 years of age, so as to be the amount equal to the amount of the annuity that would be in effect on that date if increases under subsection (h)(1) in the base amount applicable to that annuity to the time of the death of the member or former member, and increases in such annuity under subsection (g)(1), had been computed as provided in paragraph (2) of " ["section 1401a(b) of this title" -> "/us/usc/t10/s1401a/b"] " (rather than under paragraph (3) of that section)."
+      hash "ee1651d6e86b6322e9b7112e8841657f6ecd27e39be02d06b78395acb9ee4ff0"
+    }
+    hash "70e0a06141ba38ee02ef29e3498facf03a2e113a6a11b012714791406cf0547f"
+  }
+  credit "(Added " ["Pub. L. 92–425, § 1(3)" -> "/us/pl/92/425/s1/3"] ", Sept. 21, 1972, " ["86 Stat. 709" -> "/us/stat/86/709"] "; amended " ["Pub. L. 94–496, § 1(4)" -> "/us/pl/94/496/s1/4"] ", Oct. 14, 1976, " ["90 Stat. 2375" -> "/us/stat/90/2375"] "; " ["Pub. L. 95–397, title II, § 204" -> "/us/pl/95/397/tII/s204"] ", Sept. 30, 1978, " ["92 Stat. 846" -> "/us/stat/92/846"] "; " ["Pub. L. 96–402, § 3" -> "/us/pl/96/402/s3"] ", Oct. 9, 1980, " ["94 Stat. 1705" -> "/us/stat/94/1705"] "; " ["Pub. L. 97–22, § 11(a)(4)" -> "/us/pl/97/22/s11/a/4"] ", July 10, 1981, " ["95 Stat. 137" -> "/us/stat/95/137"] "; " ["Pub. L. 98–94, title IX, § 922(a)(14)(B)" -> "/us/pl/98/94/tIX/s922/a/14/B"] ", Sept. 24, 1983, " ["97 Stat. 642" -> "/us/stat/97/642"] "; " ["Pub. L. 98–525, title VI, § 641(a)" -> "/us/pl/98/525/tVI/s641/a"] ", Oct. 19, 1984, " ["98 Stat. 2545" -> "/us/stat/98/2545"] "; " ["Pub. L. 99–145, title VII, § 711(a)" -> "/us/pl/99/145/tVII/s711/a"] ", (b), Nov. 8, 1985, " ["99 Stat. 666" -> "/us/stat/99/666"] ", 670; " ["Pub. L. 99–348, title III, § 301(a)(2)" -> "/us/pl/99/348/tIII/s301/a/2"] ", (b), (c), July 1, 1986, " ["100 Stat. 702" -> "/us/stat/100/702"] "; " ["Pub. L. 99–661, div. A, title VI, § 642(b)" -> "/us/pl/99/661/dA/tVI/s642/b"] ", title XIII, § 1343(a)(8)(D), Nov. 14, 1986, " ["100 Stat. 3886" -> "/us/stat/100/3886"] ", 3992; " ["Pub. L. 100–26, § 7(h)(1)" -> "/us/pl/100/26/s7/h/1"] ", Apr. 21, 1987, " ["101 Stat. 282" -> "/us/stat/101/282"] "; " ["Pub. L. 100–224, § 3(a)" -> "/us/pl/100/224/s3/a"] ", (c), Dec. 30, 1987, " ["101 Stat. 1537" -> "/us/stat/101/1537"] "; " ["Pub. L. 100–456, div. A, title VI, § 652(a)" -> "/us/pl/100/456/dA/tVI/s652/a"] ", Sept. 29, 1988, " ["102 Stat. 1991" -> "/us/stat/102/1991"] "; " ["Pub. L. 101–189, div. A, title XIV" -> "/us/pl/101/189/dA/tXIV"] ", §§ 1403(a), 1407(a)(5)–(8), (b)(1), Nov. 29, 1989, " ["103 Stat. 1579" -> "/us/stat/103/1579"] ", 1588, 1589; " ["Pub. L. 103–337, div. A, title X, § 1070(e)(4)" -> "/us/pl/103/337/dA/tX/s1070/e/4"] ", Oct. 5, 1994, " ["108 Stat. 2859" -> "/us/stat/108/2859"] "; " ["Pub. L. 104–201, div. A, title VI, § 634" -> "/us/pl/104/201/dA/tVI/s634"] ", Sept. 23, 1996, " ["110 Stat. 2566" -> "/us/stat/110/2566"] "; " ["Pub. L. 105–85, div. A, title X, § 1073(a)(28)" -> "/us/pl/105/85/dA/tX/s1073/a/28"] ", Nov. 18, 1997, " ["111 Stat. 1901" -> "/us/stat/111/1901"] "; " ["Pub. L. 106–65, div. A, title VI, § 643(a)(1)" -> "/us/pl/106/65/dA/tVI/s643/a/1"] ", Oct. 5, 1999, " ["113 Stat. 663" -> "/us/stat/113/663"] "; " ["Pub. L. 107–107, div. A, title VI, § 642(b)" -> "/us/pl/107/107/dA/tVI/s642/b"] ", (c)(2), Dec. 28, 2001, " ["115 Stat. 1152" -> "/us/stat/115/1152"] "; " ["Pub. L. 107–314, div. A, title X, § 1062(a)(6)" -> "/us/pl/107/314/dA/tX/s1062/a/6"] ", Dec. 2, 2002, " ["116 Stat. 2650" -> "/us/stat/116/2650"] "; " ["Pub. L. 108–375, div. A, title VI, § 644(a)" -> "/us/pl/108/375/dA/tVI/s644/a"] ", Oct. 28, 2004, " ["118 Stat. 1960" -> "/us/stat/118/1960"] "; " ["Pub. L. 114–328, div. A, title VI, § 642(a)" -> "/us/pl/114/328/dA/tVI/s642/a"] ", Dec. 23, 2016, " ["130 Stat. 2164" -> "/us/stat/130/2164"] "; " ["Pub. L. 115–91, div. A, title X, § 1081(a)(25)" -> "/us/pl/115/91/dA/tX/s1081/a/25"] ", Dec. 12, 2017, " ["131 Stat. 1595" -> "/us/stat/131/1595"] "; " ["Pub. L. 116–92, div. A, title VI, § 622(a)(2)" -> "/us/pl/116/92/dA/tVI/s622/a/2"] ", Dec. 20, 2019, " ["133 Stat. 1427" -> "/us/stat/133/1427"] ".)"
+  note "/us/usc/t10/s1451/note/editorialNotes/act.1935-08-14.ch531/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Social Security Act, referred to in subsec. (e)(3)(A), (4)(A), is " ["act Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", " ["49 Stat. 620" -> "/us/stat/49/620"] ", as amended. Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see " ["section 1305 of Title 42" -> "/us/usc/t42/s1305"] " and Tables."
+    p "Section 6413(c) of the Internal Revenue Code of 1986, referred to in subsec. (e)(4)(B)(ii), is classified to " ["section 6413(c) of Title 26" -> "/us/usc/t26/s6413/c"] ", Internal Revenue Code."
+    hash "8f635292f21c24c38d3677eb8d0b565313e6833172b6ef315a9b881516301f2e"
+  }
+  note "/us/usc/t10/s1451/note/editorialNotes/pl.116.92/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2019—Subsec. (c)(2). " ["Pub. L. 116–92" -> "/us/pl/116/92"] " inserted “a portion (calculated under " ["section 1450(c) of this title" -> "/us/usc/t10/s1450/c"] ") of” before “the amount”."
+    p "2017—Subsecs. (a), (b). " ["Pub. L. 115–91" -> "/us/pl/115/91"] " substituted “section 1450(a)(5)” for “section 1450(a)(4)” in two places."
+    p "2016—Subsec. (c)(1)(A)(i). " ["Pub. L. 114–328, § 642(a)(1)" -> "/us/pl/114/328/s642/a/1"] ", inserted “or 1448(f)” after “section 1448(d)” and “or (iii)” after “clause (ii)”."
+    p "Subsec. (c)(1)(A)(iii). " ["Pub. L. 114–328, § 642(a)(2)" -> "/us/pl/114/328/s642/a/2"] ", substituted “" ["section 1448(f)(1)(A) of this title" -> "/us/usc/t10/s1448/f/1/A"] " by reason of the death of a member or former member not in line of duty” for “" ["section 1448(f) of this title" -> "/us/usc/t10/s1448/f"] "” and “service” for “active service”."
+    p "2004—Subsec. (a)(1)(B)(i). " ["Pub. L. 108–375, § 644(a)(1)(A)" -> "/us/pl/108/375/s644/a/1/A"] ", substituted “the product of the base amount and the percent applicable to the month, as follows:” and subcls. (I) to (V) for “35 percent of the base amount.”"
+    p "Subsec. (a)(1)(B)(ii). " ["Pub. L. 108–375, § 644(a)(1)(B)" -> "/us/pl/108/375/s644/a/1/B"] ", struck out “, at the time the beneficiary becomes entitled to the annuity,” after “subsection (e) and if”."
+    p "Subsec. (a)(2)(B)(i)(I). " ["Pub. L. 108–375, § 644(a)(2)" -> "/us/pl/108/375/s644/a/2"] ", substituted “the percent specified under subsection (a)(1)(B)(i) as being applicable for the month” for “35 percent”."
+    p "Subsec. (c)(1)(B)(i). " ["Pub. L. 108–375, § 644(a)(3)(A)" -> "/us/pl/108/375/s644/a/3/A"] ", substituted “the applicable percent” for “35 percent” and inserted at end “The percent applicable for a month under the preceding sentence is the percent specified under subsection (a)(1)(B)(i) as being applicable for that month.”"
+    p "Subsec. (c)(1)(B)(ii). " ["Pub. L. 108–375, § 644(a)(3)(B)" -> "/us/pl/108/375/s644/a/3/B"] ", struck out “, at the time the beneficiary becomes entitled to the annuity,” after “subsection (e) and if”."
+    p "Subsec. (d)(2)(A). " ["Pub. L. 108–375, § 644(a)(4)" -> "/us/pl/108/375/s644/a/4"] ", substituted “Computation of annuity” for “35 percent annuity” in heading."
+    p "2002—Subsec. (c)(3). " ["Pub. L. 107–314" -> "/us/pl/107/314"] " struck out “section” before “clause (ii)”."
+    p "2001—Subsec. (c)(1)(A). " ["Pub. L. 107–107, § 642(b)(1)" -> "/us/pl/107/107/s642/b/1"] ", substituted “when he died determined as follows:” and cls. (i) to (iii) for “based upon his years of active service when he died.”"
+    p "Subsec. (c)(1)(B)(i). " ["Pub. L. 107–107, § 642(b)(2)" -> "/us/pl/107/107/s642/b/2"] ", substituted “as determined under subparagraph (A)” for “if the member or former member had been entitled to that pay based upon his years of active service when he died”."
+    p "Subsec. (c)(3). " ["Pub. L. 107–107, § 642(c)(2)" -> "/us/pl/107/107/s642/c/2"] ", substituted “clause (ii) or (iii) of section 1448(d)(1)(A)” for “1448(d)(1)(B) or 1448(d)(1)(C)”."
+    p "1999—Subsec. (h)(3). " ["Pub. L. 106–65" -> "/us/pl/106/65"] " inserted “of certain members” after “retirement” in heading."
+    p "1997—Subsec. (a)(2). " ["Pub. L. 105–85" -> "/us/pl/105/85"] " substituted “annuity.—” for “annuity—” in heading."
+    p "1996—" ["Pub. L. 104–201" -> "/us/pl/104/201"] " amended section generally, revising and restating provisions relating to amounts of annuities and inserting subsec., par., and subpar. headings."
+    p "1994—Subsec. (c)(2). " ["Pub. L. 103–337" -> "/us/pl/103/337"] " substituted “" ["section 1311(a) of title 38" -> "/us/usc/t38/s1311/a"] "” for “" ["section 411(a) of title 38" -> "/us/usc/t38/s411/a"] "”."
+    p "1989—Subsec. (c)(3). " ["Pub. L. 101–189, § 1403(a)" -> "/us/pl/101/189/s1403/a"] ", amended par. (3) generally. Prior to amendment, par. (3) read as follows: “In the case of an annuity provided by a member described in " ["section 1448(d)(1)(C) of this title" -> "/us/usc/t10/s1448/d/1/C"] ", the retired pay to which the member would have been entitled when he died shall be determined based upon the rate of basic pay in effect at the time of death for the highest grade other than a commissioned officer grade in which the member served on active duty satisfactorily, as determined by the Secretary concerned.”"
+    p "Subsec. (c)(4). " ["Pub. L. 101–189, § 1407(a)(5)" -> "/us/pl/101/189/s1407/a/5"] ", inserted “by reason of the service of a person who first became a member of a uniformed service before September 8, 1980”."
+    p "Subsec. (e)(1). " ["Pub. L. 101–189, § 1407(a)(6)" -> "/us/pl/101/189/s1407/a/6"] ", substituted “beneficiaries under the Plan” for “beneficiaries under the plan” in introductory provisions."
+    p "Subsec. (e)(1)(B). " ["Pub. L. 101–189, § 1407(a)(7)" -> "/us/pl/101/189/s1407/a/7"] ", in cl. (i), substituted “was” for “is”, in cl. (ii), substituted “was” for “is” in two places and “had” for “has”, and in cl. (iii), substituted “would have been” for “would be” and “was” for “is”."
+    p "Subsec. (e)(2)(A), (B). " ["Pub. L. 101–189, § 1407(a)(8)" -> "/us/pl/101/189/s1407/a/8"] ", struck out “(as the base amount is adjusted from time to time under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] ")” after “base amount”."
+    p "Subsec. (e)(3)(A), (4)(A). " ["Pub. L. 101–189, § 1407(b)(1)" -> "/us/pl/101/189/s1407/b/1"] ", inserted “or former spouse” after “widow or widower”."
+    p "1988—Subsec. (e)(1). " ["Pub. L. 100–456" -> "/us/pl/100/456"] " substituted “widow, widower, or former spouse” for “widow or widower” in subpar. (A), and inserted “or former spouse” after “A spouse” in subpar. (B)."
+    p "1987—Subsec. (a)(1)(A), (B), (2)(A), (B). " ["Pub. L. 100–224, § 3(a)(2)" -> "/us/pl/100/224/s3/a/2"] ", struck out “(as the base amount is adjusted from time to time under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] ")” after “base amount”."
+    p "Subsec. (e)(4)(B)(ii). " ["Pub. L. 100–26" -> "/us/pl/100/26"] " substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”."
+    p "Subsec. (h). " ["Pub. L. 100–224, § 3(a)(1)" -> "/us/pl/100/224/s3/a/1"] ", designated existing provisions of subsec. (h) as par. (3) and added pars. (1) and (2)."
+    p "Subsec. (i). " ["Pub. L. 100–224, § 3(c)" -> "/us/pl/100/224/s3/c"] ", substituted “so as to be the amount equal to the amount of the annuity that would be in effect on that date if increases under subsection (h)(1) in the base amount applicable to that annuity to the time of the death of the member or former member, and increases in such annuity under subsection (g)(1), had been computed as provided in paragraph (2) of " ["section 1401a(b) of this title" -> "/us/usc/t10/s1401a/b"] " (rather than under paragraph (3) of that section)” for “on the basis of the amount of retired pay to which the member or former member would have been entitled upon recomputation of such pay effective on such date under " ["section 1410 of this title" -> "/us/usc/t10/s1410"] ", had the member or former member attained such age”."
+    p "1986—Subsec. (a)(1)(A). " ["Pub. L. 99–661, § 1343(a)(8)(D)" -> "/us/pl/99/661/s1343/a/8/D"] ", substituted “section” for “subsection” before “1401a of this title”."
+    p ["Pub. L. 99–661, § 642(b)(1)(A)" -> "/us/pl/99/661/s642/b/1/A"] ", inserted “or is a dependent child”."
+    p "Subsec. (a)(1)(B). " ["Pub. L. 99–661, § 642(b)(1)(B)" -> "/us/pl/99/661/s642/b/1/B"] ", inserted “(other than a dependent child)”."
+    p "Subsec. (a)(2)(A). " ["Pub. L. 99–661, § 642(b)(1)(A)" -> "/us/pl/99/661/s642/b/1/A"] ", inserted “or is a dependent child”."
+    p "Subsec. (a)(2)(B). " ["Pub. L. 99–661, § 642(b)(1)(B)" -> "/us/pl/99/661/s642/b/1/B"] ", inserted “(other than a dependent child)”."
+    p "Subsec. (c)(1)(A). " ["Pub. L. 99–661, § 642(b)(2)(A)" -> "/us/pl/99/661/s642/b/2/A"] ", inserted “or is a dependent child”."
+    p "Subsec. (c)(1)(B). " ["Pub. L. 99–661, § 642(b)(2)(B)" -> "/us/pl/99/661/s642/b/2/B"] ", inserted “(other than a dependent child)”."
+    p "Subsec. (g)(1). " ["Pub. L. 99–348, § 301(b)" -> "/us/pl/99/348/s301/b"] ", struck out “by the same total percent” after “same time” in first sentence, and inserted provision that the increase, in the case of any annuity, be by the same percent as the percent by which the retired pay of the person providing the annuity would have been increased at such time if the person were alive, and otherwise entitled to such pay."
+    p "Subsecs. (h), (i). " ["Pub. L. 99–348, § 301(a)(2)" -> "/us/pl/99/348/s301/a/2"] ", (c), added subsecs. (h) and (i)."
+    p "1985—" ["Pub. L. 99–145, § 711(a)" -> "/us/pl/99/145/s711/a"] ", amended section generally, eliminating the social security offset to the Plan and establishing a two-tier system under which the beneficiary would receive 55 percent of retired pay before age 62 and 35 percent thereafter in recognition of the entitlement to social security based on military service, and providing benefits to certain beneficiaries under either the old social security offset system or the new two-tier system, whichever is higher."
+    p "Subsec. (a)(3). " ["Pub. L. 99–145, § 711(b)" -> "/us/pl/99/145/s711/b"] ", repealed " ["Pub. L. 98–525, § 641(a)" -> "/us/pl/98/525/s641/a"] ", effective Sept. 1, 1985. See 1984 Amendment note below."
+    p "1984—Subsec. (a)(3). " ["Pub. L. 98–525, § 641(a)" -> "/us/pl/98/525/s641/a"] ", which substituted “is entitled” for “would be entitled” after “widow or widower” in first sentence and inserted “or to the extent that the benefit to which the beneficiary is entitled is based on the beneficiary’s own earnings or self-employment” at end of second sentence, was repealed effective Sept. 1, 1985, by " ["Pub. L. 99–145, § 711(b)" -> "/us/pl/99/145/s711/b"] ". See Effective Date of 1984 Amendment note below."
+    p "1983—Subsec. (e). " ["Pub. L. 98–94" -> "/us/pl/98/94"] " added subsec. (e)."
+    p "1981—Subsec. (a)(4). " ["Pub. L. 97–22" -> "/us/pl/97/22"] " substituted “December 1, 1980” for “the effective date of the Uniformed Services Survivor Benefits Amendments of 1980”."
+    p "1980—Subsec. (a). " ["Pub. L. 96–402, § 3(a)" -> "/us/pl/96/402/s3/a"] ", in revising subsec. (a), designated as par. (1)(A) and (B) existing first sentence containing cls. (1) and (2) and provided in subpar. (A) for adjustment of the annuity from time to time under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] " and in subpar. (B) for a similar adjustment after the date the person becomes entitled to retired pay under chapter 67 of this title; designated as par. (2) existing second sentence but provided for reduction of the annuity by the lesser of amounts indicated in subpar. (A) or (B), previously limited to reduction by amount prescribed in predecessor of subpar. (A) provision; designated existing third and fourth sentences as par. (3) and inserted annuity reduction provision described for par. (2); and added par. (4)."
+    p "Subsec. (c). " ["Pub. L. 96–402, § 3(b)" -> "/us/pl/96/402/s3/b"] ", substituted in first sentence “this section or under " ["section 1448(d) of this title" -> "/us/usc/t10/s1448/d"] "” for “this section, or " ["section 1448(d) of this title" -> "/us/usc/t10/s1448/d"] ", on the day before the effective day of that increase” and in second sentence “title or under” for “title, or” before “subsection (a)”."
+    p "Subsec. (d). " ["Pub. L. 96–402, § 3(c)" -> "/us/pl/96/402/s3/c"] ", substituted reference to “subsection (a)(1)(B)” for “subsection (a)(2)”."
+    p "1978—Subsec. (a). " ["Pub. L. 95–397, § 204(a)" -> "/us/pl/95/397/s204/a"] ", (b), substituted “The monthly annuity payable to a widow, widower, or dependent child who is entitled under " ["section 1450(a) of this title" -> "/us/usc/t10/s1450/a"] " to an annuity shall be—” for “If the widow or widower is under age 62 or there is a dependent child, the monthly annuity payable to the widow, widower, or dependent child, under " ["section 1450 of this title" -> "/us/usc/t10/s1450"] " shall be equal to 55 percent of the base amount.”, and added pars. (1) and (2), and substituted “For the purpose of the preceding sentence, a widow or widower shall not be considered as entitled to a benefit under subchapter II of chapter 7 of title 42 to the extent that such benefit has been offset by deductions under " ["section 403 of title 42" -> "/us/usc/t42/s403"] " on account of work” for “For the purpose of the preceding sentence, a widow or widower shall be considered as entitled to a benefit under subchapter II of chapter 7 of title 42 even though that benefit has been offset by deductions under " ["section 403 of title 42" -> "/us/usc/t42/s403"] " on account of work”."
+    p "Subsec. (b). " ["Pub. L. 95–397, § 204(c)" -> "/us/pl/95/397/s204/c"] ", substituted “The monthly annuity payable under " ["section 1450(a)(4) of this title" -> "/us/usc/t10/s1450/a/4"] " shall be—” for “The monthly annuity payable under " ["section 1450(a)(4) of this title" -> "/us/usc/t10/s1450/a/4"] " shall be 55 percent of the retired or retainer pay of the person who elected to provide that annuity after the reduction in that retired or retainer pay in accordance with " ["section 1452(c) of this title" -> "/us/usc/t10/s1452/c"] ".”, added pars. (1) and (2) and provision following par. (2) relating to the entitlement to retirement pay, and computation thereof, by a person who provided an annuity and who dies before becoming 60 years of age."
+    p "Subsec. (d). " ["Pub. L. 95–397, § 204(d)" -> "/us/pl/95/397/s204/d"] ", added subsec. (d)."
+    p "1976—Subsec. (b). " ["Pub. L. 94–496" -> "/us/pl/94/496"] " substituted “(a)(4)” for “(a)(3)”."
+    hash "32098ebef3a70f39aa568690a5835cc8404e550c9b0d5e114323d88ea1172379"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.116.92/effective-date-of-2019-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2019 Amendment"
+    p "Amendment by " ["Pub. L. 116–92" -> "/us/pl/116/92"] " effective on the first day of the first month that begins after Dec. 20, 2019, see " ["section 622(f) of Pub. L. 116–92" -> "/us/pl/116/92/s622/f"] ", set out as a note under " ["section 1448 of this title" -> "/us/usc/t10/s1448"] "."
+    hash "bad86074ea79a2de80d99e36175fce5477ed758102645b442998e0a9bbd810b8"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.114.328/effective-date-of-2016-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2016 Amendment"
+    p "Amendment by " ["Pub. L. 114–328" -> "/us/pl/114/328"] " inapplicable to accural of annuity benefits under subchapter II of chapter 73 of this title for any period prior to Dec. 23, 2016, with provisions for election of benefits payable to dependent children, see " ["section 642(e) of Pub. L. 114–328" -> "/us/pl/114/328/s642/e"] ", set out as a note under " ["section 1448 of this title" -> "/us/usc/t10/s1448"] "."
+    hash "9a7afb4c4bccc797927a3518c795c9dac5311ff72e8a4d4720882a41f2874b84"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.107.107/effective-date-of-2001-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2001 Amendment"
+    p "Amendment by " ["Pub. L. 107–107" -> "/us/pl/107/107"] " effective Sept. 10, 2001, and applicable with respect to deaths of members of the Armed Forces occurring on or after that date, see " ["section 642(d) of Pub. L. 107–107" -> "/us/pl/107/107/s642/d"] ", set out as a note under " ["section 1448 of this title" -> "/us/usc/t10/s1448"] "."
+    hash "8f035011c6db42e7b651cd2d36ddcf5930bed547e6870d2455bdba3a07ab8c8e"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.106.65/effective-date-of-1999-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1999 Amendment"
+    p "Amendment by " ["Pub. L. 106–65" -> "/us/pl/106/65"] " effective Oct. 1, 1999, see " ["section 644 of Pub. L. 106–65" -> "/us/pl/106/65/s644"] ", set out as a note under " ["section 1401a of this title" -> "/us/usc/t10/s1401a"] "."
+    hash "c9c73d5db2acececaa46a2c4ba348d2942ec841a455e51661148c435314b9ba7"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.101.189/effective-date-of-1989-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1989 Amendment"
+    p ["Pub. L. 101–189, div. A, title XIV, § 1407(b)(2)" -> "/us/pl/101/189/dA/tXIV/s1407/b/2"] ", Nov. 29, 1989, " ["103 Stat. 1589" -> "/us/stat/103/1589"] ", provided that:"
+    quoted "/us/pl/101/189/dA/tXIV/s1407/b/2" {
+      p "“The amendments made by paragraph (1) [amending this section] shall apply only with respect to the computation of an annuity for a person who becomes a former spouse under a divorce that becomes final after the date of the enactment of this Act [Nov. 29, 1989].”"
+    }
+    hash "48dc7d55fc31b6cca464ccf668b63c828b047d817c8611f928f13438d30bed91"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.100.456/effective-date-of-1988-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p ["Pub. L. 100–456, div. A, title VI, § 652(b)" -> "/us/pl/100/456/dA/tVI/s652/b"] ", Sept. 29, 1988, " ["102 Stat. 1991" -> "/us/stat/102/1991"] ", provided that:"
+    quoted "/us/pl/100/456/dA/tVI/s652/b" {
+      p "“The amendments made by subsection (a) [amending this section] shall apply to payments under the Survivor Benefit Plan established under subchapter II of chapter 73 of title 10, United States Code, for periods after February 28, 1986.”"
+    }
+    hash "1d4f9042bd421ea87de5813d5a81d352ce9907466c9157799dfbf7357a4ec493"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.99.661/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["section 642(b) of Pub. L. 99–661" -> "/us/pl/99/661/s642/b"] " applicable to payments for periods after Feb. 28, 1986, see " ["section 642(c) of Pub. L. 99–661" -> "/us/pl/99/661/s642/c"] ", set out as a note under " ["section 1448 of this title" -> "/us/usc/t10/s1448"] "."
+    hash "709068d864c00f47bd9e31320470bd8a190e6f113ece3d2d7d4fb1be5dd0dd50"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.99.145/effective-date-of-1985-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1985 Amendment"
+    p "Amendment by " ["section 711(a) of Pub. L. 99–145" -> "/us/pl/99/145/s711/a"] " effective Mar. 1, 1986, with prohibition against accrual of benefits to any person by reason of the enactment of such title VII for any period before Mar. 1, 1986, see " ["section 731 of Pub. L. 99–145" -> "/us/pl/99/145/s731"] ", set out as a note under " ["section 1447 of this title" -> "/us/usc/t10/s1447"] "."
+    p ["Pub. L. 99–145, title VII, § 711(b)" -> "/us/pl/99/145/tVII/s711/b"] ", Nov. 8, 1985, " ["99 Stat. 670" -> "/us/stat/99/670"] ", provided that the repeal of " ["section 641 of Pub. L. 98–525" -> "/us/pl/98/525/s641"] " [amending this section and enacting provision set out below] is effective Sept. 1, 1985."
+    hash "96ccc953c6038b7ef37009b150e04caa11f25e50c94e0af8c14ce4b385063481"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.98.525/effective-date-of-1984-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p ["Section 641(b) of Pub. L. 98–525" -> "/us/pl/98/525/s641/b"] ", which provided that the amendments made by subsection (a), amending this section, was applicable only in the case of payments of annuities payable for periods that began on or after Sept. 30, 1985, was repealed effective Sept. 1, 1985, by " ["section 711(b) of Pub. L. 99–145" -> "/us/pl/99/145/s711/b"] "."
+    hash "fa5789a56cffafd7d6517b8018bcf903df78828ce6b5f3b889b73f5db6b0fc80"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.98.94/effective-date-of-1983-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1983 Amendment"
+    p "Amendment by " ["Pub. L. 98–94" -> "/us/pl/98/94"] " effective Oct. 1, 1983, see " ["section 922(e) of Pub. L. 98–94" -> "/us/pl/98/94/s922/e"] ", set out as a note under " ["section 1401 of this title" -> "/us/usc/t10/s1401"] "."
+    hash "7351e3dc6f6ed9262396db5c9a99f1d06da3839c65d6bf3df2be53917ca349f1"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.96.402/effective-date-of-1980-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1980 Amendment"
+    p "Amendment by " ["Pub. L. 96–402" -> "/us/pl/96/402"] " effective Dec. 1, 1980, applicable to annuities payable for months beginning on or after such date, and prohibiting accrual of benefits for any period before Oct. 9, 1980, see " ["section 7 of Pub. L. 96–402" -> "/us/pl/96/402/s7"] ", set out as a note under " ["section 1447 of this title" -> "/us/usc/t10/s1447"] "."
+    hash "6d947dbabcbe20eecbde1dfb4262f55f8dbdcc328d04b37e9de105e99d08f757"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.95.397/effective-date-of-1978-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1978 Amendment"
+    p "Amendment by " ["Pub. L. 95–397" -> "/us/pl/95/397"] " effective Oct. 1, 1978, and applicable to annuities payable by virtue of amendment for months beginning on or after such date, see " ["section 210 of Pub. L. 95–397" -> "/us/pl/95/397/s210"] ", set out as a note under " ["section 1447 of this title" -> "/us/usc/t10/s1447"] "."
+    hash "c196cb7b0e3dc700fdf8032a2139578174877d4bfe8aa251144e0bac2855de09"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.94.496/effective-date-of-1976-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1976 Amendment"
+    p "Amendment by " ["Pub. L. 94–496" -> "/us/pl/94/496"] " effective Sept. 11, 1972, see " ["section 3 of Pub. L. 94–496" -> "/us/pl/94/496/s3"] ", set out as a note under " ["section 1447 of this title" -> "/us/usc/t10/s1447"] "."
+    hash "7e9a8cc39fd65433502c40ccebb97bd14e430b1d6e2d16ca7412ef6dded339a3"
+  }
+  note "/us/usc/t10/s1451/note/statutoryNotes/pl.101.189/adjustment-of-annuities-for-survivors-of-certain-members-who" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Adjustment of Annuities for Survivors of Certain Members Who Died While on Active Duty Between September 21, 1972 and November 29, 1990"
+    p ["Pub. L. 101–189, div. A, title XIV, § 1403(b)" -> "/us/pl/101/189/dA/tXIV/s1403/b"] "–(d), Nov. 29, 1989, " ["103 Stat. 1579" -> "/us/stat/103/1579"] ", provided that:"
+    quoted "/us/pl/101/189/dA/tXIV/s1403/b" {
+      level subsection {
+        num "b" "“(b)"
+        heading "Adjustment of Annuities Already in Effect.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Recomputation.—"
+          content "The Secretary concerned shall recompute the annuity of any person who on the effective date specified in subsection (d) is entitled to an annuity under the Survivor Benefit Plan by reason of eligibility described in section 1448(d)(1)(B) or 1448(d)(1)(C) of title 10, United States Code, and who is further described in subsection (c)."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Amount of recomputed annuities.—"
+          content "The amount of the annuity as so recomputed shall be the amount that would be in effect for that annuity on the effective date specified in subsection (d) if the annuity had originally been computed subject to the provisions of paragraph (3) of " ["section 1451(c) of title 10" -> "/us/usc/t10/s1451/c"] ", United States Code, as amended by subsection (a)."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Persons Eligible for Recomputation.—"
+        chapeau "A person is eligible to have an annuity under the Survivor Benefit Plan recomputed under subsection (b) if—"
+        level paragraph {
+          num "1" "“(1)"
+          content "the annuity is based upon the service of a member of the uniformed services who died on active duty during the period beginning on September 21, 1972, and ending on the effective date specified in subsection (d); and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the retired pay of that member for the purposes of determining the amount of the annuity under the Survivor Benefit Plan was computed using a rate of basic pay lower than the rate of basic pay in effect at the time of death for the grade in which the member was serving at the time of death."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Effective Date.—"
+        content "An annuity recomputed under subsection (b) shall take effect as so recomputed on March 1, 1990.”"
+      }
+    }
+    hash "9793a88373436548b06d370fbc09637265cda08db4952773139fc18cd2cf347f"
+  }
+  layers {
+    operative "70e0a06141ba38ee02ef29e3498facf03a2e113a6a11b012714791406cf0547f"
+    enacted "ca9f28c194252b3965f504be0a66fc6d37b5d0e94e0c3e65822bf9f1c7f24d59"
+    editorial "7105ec11ed0e6eb42b501dd225da64b94c54c6a47da006498333ab01e45b5c08"
+  }
+}

@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t10/stA/ptI/ch12" {
+  within "/us/usc/t10/stA/ptI"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptI/ch12" chapter {
+    num "12" "CHAPTER 12—"
+    heading "THE MILITIA"
+    member "/us/usc/t10/s246"
+    member "/us/usc/t10/s247"
+    hash "0cc3951307bb4a1d0c15de6728bc139bad5127bdc669bcf5903c8fae04790ebb"
+  }
+  note "/us/usc/t10/stA/ptI/ch12/note/editorialNotes/pl.114.328/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2016—" ["Pub. L. 114–328, div. A, title XII, § 1241(a)(1)" -> "/us/pl/114/328/dA/tXII/s1241/a/1"] ", (o)(2), Dec. 23, 2016, " ["130 Stat. 2497" -> "/us/stat/130/2497"] ", 2512, renumbered chapter 13 of this title “THE MILITIA” as chapter 12, redesignated item 311 “Militia: composition and classes” as item 246, and redesignated item 312 “Militia duty: exemptions” as item 247."
+    hash "c30fb1228c36949ab729cd099086943ce0125e6fa7c5dbc24c28ff555b85c8bb"
+  }
+  layers {
+    operative "0cc3951307bb4a1d0c15de6728bc139bad5127bdc669bcf5903c8fae04790ebb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cd2e1da47b7bc0e169687c51cb84bcebff36392f306b3b592c453278c2194741"
+  }
+}

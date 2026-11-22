@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t5/s10205" {
+  within "/us/usc/t5/ptIII/sptI/ch102"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s10205" section {
+    num "10205" "§ 10205."
+    heading "Service step adjustments"
+    provision "/us/usc/t5/s10205/a" subsection {
+      num "a" "(a)"
+      heading "Definition.—"
+      content "In this section, the term “calendar week of active service” includes all periods of leave with pay or other paid time off, and periods of non-pay status which do not cumulatively equal one 40-hour workweek."
+      hash "354dbf722b48e507e92e13a1156a87c3b5b68c6da24414cd1f9fdb71ad8eb853"
+    }
+    provision "/us/usc/t5/s10205/b" subsection {
+      num "b" "(b)"
+      heading "Adjustments.—"
+      chapeau "Each member whose current performance is at an acceptable level of competence shall have a service step adjustment as follows:"
+      provision "/us/usc/t5/s10205/b/1" paragraph {
+        num "1" "(1)"
+        content "Each member in service step 1, 2, or 3 shall be advanced successively to the next higher service step at the beginning of the first pay period immediately following the completion of 52 calendar weeks of active service in the member’s service step."
+        hash "c3cc96d9cfb4e9f0432b8b844dcf89afb678ec31111afb9419652c6c777736df"
+      }
+      provision "/us/usc/t5/s10205/b/2" paragraph {
+        num "2" "(2)"
+        content "Each member in service step 4, 5, 6, 7, 8, 9, 10, or 11 shall be advanced successively to the next higher service step at the beginning of the first pay period immediately following the completion of 104 calendar weeks of active service in the member’s service step."
+        hash "23f6958212ea388e94ac052b79c12145ae53d0b640b838959cb13dd1da7d587c"
+      }
+      provision "/us/usc/t5/s10205/b/3" paragraph {
+        num "3" "(3)"
+        content "Each member in service step 12 shall be advanced successively to the next higher service step at the beginning of the first pay period immediately following the completion of 156 calendar weeks of active service in the member’s service step."
+        hash "9476e17e9e34553546942e025ad5acea76a39fabc41e7fd7e45eb2afde911df1"
+      }
+      hash "bf6a394e66db033be794f8b395ac706fdfd65dcfc7340efd1d2776c228509ab9"
+    }
+    hash "16876aa8a9f13ef2639951aa3c5846580baeff328d4be54ed5357841fb7be9e3"
+  }
+  credit "(Added " ["Pub. L. 111–282, § 2(a)" -> "/us/pl/111/282/s2/a"] ", Oct. 15, 2010, " ["124 Stat. 3036" -> "/us/stat/124/3036"] ".)"
+  note "/us/usc/t5/s10205/note/statutoryNotes/pl.111.282/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on first day of first pay period which begins after Oct. 15, 2010, see " ["section 5 of Pub. L. 111–282" -> "/us/pl/111/282/s5"] ", set out as an Effective Date of 2010 Amendment note under " ["section 5102 of this title" -> "/us/usc/t5/s5102"] "."
+    hash "89cd5ea625b50f77a927add45571f33017dd516056537f394d45e36bcd246a7c"
+  }
+  definition "/us/usc/t5/s10205/a" {
+    term "calendar week of active service"
+    kind includes
+    words "In this section"
+    region "/us/usc/t5/s10205"
+    basis enacted
+  }
+  layers {
+    operative "16876aa8a9f13ef2639951aa3c5846580baeff328d4be54ed5357841fb7be9e3"
+    enacted "ad132b908947a2ceac0d3a2137c885f8f2c7064bae33859082ed0be6486dca58"
+    editorial "322311aa0c6b7a0afc61ddc997b3b8ecfa372a6e6f1105e1154c3bc7b5f9401f"
+  }
+}

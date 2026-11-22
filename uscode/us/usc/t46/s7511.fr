@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t46/s7511" {
+  within "/us/usc/t46/stII/ptE/ch75"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s7511" section {
+    num "7511" "§ 7511."
+    heading "Convicted sex offender as grounds for denial"
+    provision "/us/usc/t46/s7511/a" subsection {
+      num "a" "(a)"
+      heading "Sexual Abuse.—"
+      chapeau "A license, certificate of registry, or merchant mariner’s document authorized to be issued under this part shall be denied to an individual who has been convicted of a sexual offense prohibited under—"
+      provision "/us/usc/t46/s7511/a/1" paragraph {
+        num "1" "(1)"
+        content "chapter 109A of title 18, except for subsection (b) of " ["section 2244 of title 18" -> "/us/usc/t18/s2244"] "; or"
+        hash "912bd6e0694e16d6e6b1bc942a5f45d20b52d9db7b5bf979ab5c3747fb42b070"
+      }
+      provision "/us/usc/t46/s7511/a/2" paragraph {
+        num "2" "(2)"
+        content "a substantially similar offense under State, local, or Tribal law."
+        hash "819c61452785a6e21be5b5b2350a8f62db71cf4cc94c86a9552c6077a26839bd"
+      }
+      hash "44aecc43ebbc6484f2136eb94ed9875989e9dac2e53c2230437499a50824c5ac"
+    }
+    provision "/us/usc/t46/s7511/b" subsection {
+      num "b" "(b)"
+      heading "Abusive Sexual Contact.—"
+      content "A license, certificate of registry, or merchant mariner’s document authorized to be issued under this part may be denied to an individual who within 5 years before applying for the license, certificate, or document, has been convicted of a sexual offense prohibited under subsection (b) of " ["section 2244 of title 18" -> "/us/usc/t18/s2244"] ", or a substantially similar offense under State, local, or Tribal law."
+      hash "eba200d88901d766a454e7997f4315eb17c0460bfd3d8b60a45026717846179b"
+    }
+    hash "480fa4bda75c64117227fe14a5c199fd3574c09d71459429bcfb2821632b1454"
+  }
+  credit "(Added " ["Pub. L. 117–263, div. K, title CXVI, § 11602(a)" -> "/us/pl/117/263/dK/tCXVI/s11602/a"] ", Dec. 23, 2022, " ["136 Stat. 4147" -> "/us/stat/136/4147"] ".)"
+  layers {
+    operative "480fa4bda75c64117227fe14a5c199fd3574c09d71459429bcfb2821632b1454"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "22f3924c5ee1b671fc603def693e3707659c24630d5871eb2fe729048723d86c"
+  }
+}

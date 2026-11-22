@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s14001" {
+  within "/us/usc/t42/ch136/schIII/ptD/spt2"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s14001" section {
+    num "14001" "§ 14001."
+    heading "Transferred"
+    status transferred
+    hash "af49e7dc76543c23aa8d94b1ee312e26401d6b4ddebc80706518197364b1d0b0"
+  }
+  note "/us/usc/t42/s14001/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 14001 was editorially reclassified as " ["section 12381 of Title 34" -> "/us/usc/t34/s12381"] ", Crime Control and Law Enforcement."
+    hash "2b506f067e00b0b12283ccea2582f834825de9ccb0755f14e1c7d5e7f5431fb4"
+  }
+  layers {
+    operative "af49e7dc76543c23aa8d94b1ee312e26401d6b4ddebc80706518197364b1d0b0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b0c56bcea6d0e5cb317728c0b7055b519091fc2027eb6af432e13d479e9aeb7f"
+  }
+}

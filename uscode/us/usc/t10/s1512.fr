@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t10/s1512" {
+  within "/us/usc/t10/stA/ptII/ch76"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1512" section {
+    num "1512" "§ 1512."
+    heading "Effect on State law"
+    provision "/us/usc/t10/s1512/a" subsection {
+      num "a" "(a)"
+      heading "Nonpreemption of State Authority.—"
+      content "Nothing in this chapter shall be construed to invalidate or limit the power of any State court or administrative entity, or the power of any court or administrative entity of any political subdivision thereof, to find or declare a person dead for purposes of such State or political subdivision."
+      hash "897e7bda0f70937f1b7f804deb8b6611d5a87277813e5fce87b738dcb4bea705"
+    }
+    provision "/us/usc/t10/s1512/b" subsection {
+      num "b" "(b)"
+      heading "State Defined.—"
+      content "In this section, the term “State” includes the District of Columbia, the Commonwealth of Puerto Rico, and any territory or possession of the United States."
+      hash "50af894062b9a8cf2029c1744dfdff07e41da430092c55775aad0dae4bafcaec"
+    }
+    hash "a3a9f1ea542e0da6f2438867a3d1f7d24e68ae69087f9cebff8f83b16e4cfc55"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title V, § 569(b)(1)" -> "/us/pl/104/106/dA/tV/s569/b/1"] ", Feb. 10, 1996, " ["110 Stat. 349" -> "/us/stat/110/349"] ".)"
+  definition "/us/usc/t10/s1512/b" {
+    term "State"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1512"
+    basis enacted
+  }
+  layers {
+    operative "a3a9f1ea542e0da6f2438867a3d1f7d24e68ae69087f9cebff8f83b16e4cfc55"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8f6dd2d8c5064b6a90fb3c153c1cab65ed6d37c8e42d457b918a61fd79ac0bce"
+  }
+}

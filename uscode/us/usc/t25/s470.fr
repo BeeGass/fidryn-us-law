@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s470" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s470" section {
+    num "470" "§ 470."
+    heading "Transferred"
+    status transferred
+    hash "6f46577bb31d5c0e2b0890d1e6939c20273adda955f4f20b3fb0a463927df2a3"
+  }
+  note "/us/usc/t25/s470/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 470 was editorially reclassified as " ["section 5113 of this title" -> "/us/usc/t25/s5113"] "."
+    hash "b8714eaebc12be2f640dc4d31f00f4d1e56a282ab12c7bc0313cbb7c459a08be"
+  }
+  layers {
+    operative "6f46577bb31d5c0e2b0890d1e6939c20273adda955f4f20b3fb0a463927df2a3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "66b0764c14ed70634f33844fbe6b8b76bfac85080eb17a171a374e7bf65c8aeb"
+  }
+}

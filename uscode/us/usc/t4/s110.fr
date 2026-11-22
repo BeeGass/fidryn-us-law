@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t4/s110" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s110" section {
+    num "110" "§ 110."
+    heading "Same; definitions"
+    chapeau "As used in sections 105–109 of this title—"
+    provision "/us/usc/t4/s110/a" subsection {
+      num "a" "(a)"
+      content "The term “person” shall have the meaning assigned to it in " ["section 3797 of title 26" -> "/us/usc/t26/s3797"] "."
+      hash "2207fb31046c57d83068f7add8f74f53c28e8e969bc791852ef7932f72dd1d8d"
+    }
+    provision "/us/usc/t4/s110/b" subsection {
+      num "b" "(b)"
+      content "The term “sales or use tax” means any tax levied on, with respect to, or measured by, sales, receipts from sales, purchases, storage, or use of tangible personal property, except a tax with respect to which the provisions of " ["section 104 of this title" -> "/us/usc/t4/s104"] " are applicable."
+      hash "c5f87df4e34ce81787e22c05edcbb590f954383a50e734c350029bd61f4de8de"
+    }
+    provision "/us/usc/t4/s110/c" subsection {
+      num "c" "(c)"
+      content "The term “income tax” means any tax levied on, with respect to, or measured by, net income, gross income, or gross receipts."
+      hash "fb720ee2bec3c36338385a61509a853e121c79d58075b7bf839e5c5c6579ee43"
+    }
+    provision "/us/usc/t4/s110/d" subsection {
+      num "d" "(d)"
+      content "The term “State” includes any Territory or possession of the United States."
+      hash "e49bfd0df3e2a9f69d96d276f907454b6472e97dd31e2ad1760b29d373805202"
+    }
+    provision "/us/usc/t4/s110/e" subsection {
+      num "e" "(e)"
+      content "The term “Federal area” means any lands or premises held or acquired by or for the use of the United States or any department, establishment, or agency, of the United States; and any Federal area, or any part thereof, which is located within the exterior boundaries of any State, shall be deemed to be a Federal area located within such State."
+      hash "204f1deffbb7b1c86d090ebb6386c40b7f515dccdf0198a249def2572deeb231"
+    }
+    hash "dfac15c4d6d5a4a0ed425d067e7aa3560b99e5476758d8771b9ebac4b73dbb3a"
+  }
+  credit "(" ["July 30, 1947, ch. 389" -> "/us/act/1947-07-30/ch389"] ", " ["61 Stat. 645" -> "/us/stat/61/645"] ".)"
+  note "/us/usc/t4/s110/note/editorialNotes/pl.99.514/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 3797 of title 26" -> "/us/usc/t26/s3797"] ", referred to in subsec. (a), is a reference to section 3797 of the Internal Revenue Code of 1939, which was repealed by section 7851 of the Internal Revenue Code of 1954, Title 26, and is covered by " ["section 7701(a)(1) of Title 26" -> "/us/usc/t26/s7701/a/1"] ". The Internal Revenue Code of 1954 was redesignated the Internal Revenue Code of 1986 by " ["Pub. L. 99–514, § 2" -> "/us/pl/99/514/s2"] ", Oct. 22, 1986, " ["100 Stat. 2095" -> "/us/stat/100/2095"] ". For table of comparisons of the 1939 Code to the 1986 Code, see Table I preceding " ["section 1 of Title 26" -> "/us/usc/t26/s1"] ", Internal Revenue Code. See also " ["section 7852(b) of Title 26" -> "/us/usc/t26/s7852/b"] ", Internal Revenue Code, for provision that references in any other law to a provision of the 1939 Code, unless expressly incompatible with the intent thereof, shall be deemed a reference to the corresponding provision of the 1986 Code."
+    hash "0a31d4cd7dbe8d733dbf0c554ce5d3d9665b9ccc82664457edbfd2f2b38f2e77"
+  }
+  definition "/us/usc/t4/s110/b" {
+    term "sales or use tax"
+    kind means
+    words "As used in sections 105–109 of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t4/s110/c" {
+    term "income tax"
+    kind means
+    words "As used in sections 105–109 of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t4/s110/d" {
+    term "State"
+    kind includes
+    words "As used in sections 105–109 of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t4/s110/e" {
+    term "Federal area"
+    kind means
+    words "As used in sections 105–109 of this title"
+    basis unresolved
+  }
+  layers {
+    operative "dfac15c4d6d5a4a0ed425d067e7aa3560b99e5476758d8771b9ebac4b73dbb3a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7415dff22c5ee919eace6996430b3f32fe4255ebf6d264cc9245e6640823d0f5"
+  }
+}

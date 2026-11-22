@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t47/s1007" {
+  within "/us/usc/t47/ch9/schI"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s1007" section {
+    num "1007" "§ 1007."
+    heading "Enforcement orders"
+    provision "/us/usc/t47/s1007/a" subsection {
+      num "a" "(a)"
+      heading "Grounds for issuance"
+      chapeau "A court shall issue an order enforcing this subchapter under " ["section 2522 of title 18" -> "/us/usc/t18/s2522"] " only if the court finds that—"
+      provision "/us/usc/t47/s1007/a/1" paragraph {
+        num "1" "(1)"
+        content "alternative technologies or capabilities or the facilities of another carrier are not reasonably available to law enforcement for implementing the interception of communications or access to call-identifying information; and"
+        hash "94e9fe2abf1fb49ab103815e0ef10b84ab69049c1e46d55858488b0251e140c0"
+      }
+      provision "/us/usc/t47/s1007/a/2" paragraph {
+        num "2" "(2)"
+        content "compliance with the requirements of this subchapter is reasonably achievable through the application of available technology to the equipment, facility, or service at issue or would have been reasonably achievable if timely action had been taken."
+        hash "97fd6f5680520224f188c4d5a2fc357ea2f47fbfa61b5b85c3184857e777e5cb"
+      }
+      hash "6d1cba7c8ef64cd5bda507b93d80d366e988aabfdb5507c09021058c416c3628"
+    }
+    provision "/us/usc/t47/s1007/b" subsection {
+      num "b" "(b)"
+      heading "Time for compliance"
+      content "Upon issuing an order enforcing this subchapter, the court shall specify a reasonable time and conditions for complying with its order, considering the good faith efforts to comply in a timely manner, any effect on the carrier’s, manufacturer’s, or service provider’s ability to continue to do business, the degree of culpability or delay in undertaking efforts to comply, and such other matters as justice may require."
+      hash "7e86e11e9712e46855081b86ae4dd3c7acbd2cd29a4ad66e6ee11d4a1b1b0938"
+    }
+    provision "/us/usc/t47/s1007/c" subsection {
+      num "c" "(c)"
+      heading "Limitations"
+      chapeau "An order enforcing this subchapter may not—"
+      provision "/us/usc/t47/s1007/c/1" paragraph {
+        num "1" "(1)"
+        content "require a telecommunications carrier to meet the Government’s" mark "1" 1 " demand for interception of communications and acquisition of call-identifying information to any extent in excess of the capacity for which the Attorney General has agreed to reimburse such carrier;"
+        hash "5eb3401a36e12d5f624bd75133dce5e084ff1516848db41d5b0beb910b2e54b2"
+      }
+      provision "/us/usc/t47/s1007/c/2" paragraph {
+        num "2" "(2)"
+        content "require any telecommunications carrier to comply with assistance capability requirement" mark "2" 2 " of " ["section 1002 of this title" -> "/us/usc/t47/s1002"] " if the Commission has determined (pursuant to " ["section 1008(b)(1) of this title" -> "/us/usc/t47/s1008/b/1"] ") that compliance is not reasonably achievable, unless the Attorney General has agreed (pursuant to " ["section 1008(b)(2) of this title" -> "/us/usc/t47/s1008/b/2"] ") to pay the costs described in " ["section 1008(b)(2)(A) of this title" -> "/us/usc/t47/s1008/b/2/A"] "; or"
+        hash "066e0789adcef13656dc38709d044086ecba4504c50ac70a77b3cb99d9971d90"
+      }
+      provision "/us/usc/t47/s1007/c/3" paragraph {
+        num "3" "(3)"
+        chapeau "require a telecommunications carrier to modify, for the purpose of complying with the assistance capability requirements of " ["section 1002 of this title" -> "/us/usc/t47/s1002"] ", any equipment, facility, or service deployed on or before January 1, 1995, unless—"
+        provision "/us/usc/t47/s1007/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "the Attorney General has agreed to pay the telecommunications carrier for all reasonable costs directly associated with modifications necessary to bring the equipment, facility, or service into compliance with those requirements; or"
+          hash "24d97e0633db6dcd0a9f7719b4cc6a8fccd26cb9409fa92ef7e0dfbc7cdc1e60"
+        }
+        provision "/us/usc/t47/s1007/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "the equipment, facility, or service has been replaced or significantly upgraded or otherwise undergoes major modification."
+          hash "65e50031b10791c17a395a5f4a9bf0e939ea96c7d89c24b628d830d2ba16c687"
+        }
+        hash "45e7b90eb7290cf48caaaa55b1be689aa8e40fe86f5907b8d9fa4f31e3e48fad"
+      }
+      hash "05d97349a0c3be890ad2ef354bd75b9c77bb5ae04c666db0e8f826bb67e80b09"
+    }
+    hash "6cf11f222d4bbc12bb18e852af079f04eb6622115978fc46e1c7fb1425f82403"
+  }
+  credit "(" ["Pub. L. 103–414, title I, § 108" -> "/us/pl/103/414/tI/s108"] ", Oct. 25, 1994, " ["108 Stat. 4285" -> "/us/stat/108/4285"] ".)"
+  footnote 1 "1" {
+    p "So in original. Probably should not be capitalized."
+  }
+  footnote 2 "2" {
+    p "So in original. Probably should be “requirements”."
+  }
+  layers {
+    operative "6cf11f222d4bbc12bb18e852af079f04eb6622115978fc46e1c7fb1425f82403"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fa56df8cb32b6a8a4c0afb7bcd30ca19cf8d0c8dcc6e984e6fa39e4cbe33a115"
+  }
+}

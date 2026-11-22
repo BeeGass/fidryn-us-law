@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s69" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s69" section {
+    num "69" "§ 69."
+    heading "Transferred"
+    status transferred
+    hash "d0bb8eab5a4819390df7ae3cecf1e9b19de3998efc1411f0698c7b97feb94b1b"
+  }
+  note "/us/usc/t2/s69/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 69 was editorially reclassified as " ["section 4333 of this title" -> "/us/usc/t2/s4333"] "."
+    hash "56b6eb504958508893ba55b7a0d708a4aaf1fb9807aef1c05d6108e3321357ee"
+  }
+  layers {
+    operative "d0bb8eab5a4819390df7ae3cecf1e9b19de3998efc1411f0698c7b97feb94b1b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ac5f72902049b9d8ebff58fd206cb3639dae86695c4c76ab4349093fa35cfd33"
+  }
+}

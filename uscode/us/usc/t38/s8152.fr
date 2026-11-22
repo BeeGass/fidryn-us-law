@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t38/s8152" {
+  within "/us/usc/t38/ptVI/ch81/schIV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s8152" section {
+    num "8152" "§ 8152."
+    heading "Definitions"
+    chapeau "For the purposes of this subchapter—"
+    provision "/us/usc/t38/s8152/1" paragraph {
+      num "1" "(1)"
+      content "The term “health-care resource” includes hospital care and medical services (as those terms are defined in " ["section 1701 of this title" -> "/us/usc/t38/s1701"] "), services under sections 1782 and 1783 of this title, any other health-care service, and any health-care support or administrative resource."
+      hash "556d56e6f2b0e2e5401f94f95bc73b7492da75a5eb84bd7bddfa024014b2ea50"
+    }
+    provision "/us/usc/t38/s8152/2" paragraph {
+      num "2" "(2)"
+      content "The term “health-care providers” includes health-care plans and insurers and any organizations, institutions, or other entities or individuals who furnish health-care resources."
+      hash "a966e21689b46c48d6014d6acc1916980902a4c8d5ce5ab2637783258be37051"
+    }
+    provision "/us/usc/t38/s8152/3" paragraph {
+      num "3" "(3)"
+      content "The term “hospital”, unless otherwise specified, includes any Federal, State, local, or other public or private hospital."
+      hash "d93bfd7eea12574d8b81471a480c96490af32175bb6c26fb155362fddc75f0a7"
+    }
+    hash "16300d22bc55d19262c4aecf2ff0dbc9b9920c369321463e5bd394b36d261190"
+  }
+  credit "(Added " ["Pub. L. 89–785, title II, § 203" -> "/us/pl/89/785/tII/s203"] ", Nov. 7, 1966, " ["80 Stat. 1373" -> "/us/stat/80/1373"] ", § 5052; renumbered § 8152, " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; amended " ["Pub. L. 102–54, § 14(f)(8)" -> "/us/pl/102/54/s14/f/8"] ", June 13, 1991, " ["105 Stat. 288" -> "/us/stat/105/288"] "; " ["Pub. L. 103–210, § 3(b)" -> "/us/pl/103/210/s3/b"] ", Dec. 20, 1993, " ["107 Stat. 2497" -> "/us/stat/107/2497"] "; " ["Pub. L. 104–262, title III, § 301(b)" -> "/us/pl/104/262/tIII/s301/b"] ", Oct. 9, 1996, " ["110 Stat. 3191" -> "/us/stat/110/3191"] "; " ["Pub. L. 107–135, title II, § 208(e)(8)" -> "/us/pl/107/135/tII/s208/e/8"] ", Jan. 23, 2002, " ["115 Stat. 2464" -> "/us/stat/115/2464"] ".)"
+  note "/us/usc/t38/s8152/note/editorialNotes/pl.107.135/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—Par. (1). " ["Pub. L. 107–135" -> "/us/pl/107/135"] " inserted “services under sections 1782 and 1783 of this title,” after “of this title),”."
+    p "1996—" ["Pub. L. 104–262" -> "/us/pl/104/262"] " added pars. (1) and (2), redesignated par. (4) as (3), and struck out former pars. (1) to (3) which read as follows:"
+    p "“(1) The term ‘research center’ means an institution (or part of an institution), the primary function of which is research, training of specialists, and demonstrations and which, in connection therewith, provides specialized, high quality diagnostic and treatment services for inpatients and outpatients."
+    p "“(2) The term ‘specialized medical resources’ means medical resources (whether equipment, space, or personnel) which, because of cost, limited availability, or unusual nature, are either unique in the medical community or are subject to maximum utilization only through mutual use."
+    p "“(3) The term ‘health-care resource’ includes hospital care, medical services, and rehabilitative services, as those terms are defined in paragraphs (5), (6), and (8), respectively, of " ["section 1701 of this title" -> "/us/usc/t38/s1701"] ", any other health-care service, and any health-care support or administrative resource.”"
+    p "1993—Pars. (3), (4). " ["Pub. L. 103–210" -> "/us/pl/103/210"] " added par. (3) and redesignated former par. (3) as (4)."
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 5052 of this title" -> "/us/usc/t38/s5052"] " as this section."
+    p ["Pub. L. 102–54" -> "/us/pl/102/54"] " amended section as in effect immediately before the enactment of " ["Pub. L. 102–40" -> "/us/pl/102/40"] " by redesignating pars. (a), (b), and (c) as pars. (1), (2), and (3), respectively, and by realigning the margins."
+    hash "ce075fae7504d9b0a57db264c56bd9ecdf9b4d1f6317e4b218b8821ecfde0d8d"
+  }
+  definition "/us/usc/t38/s8152/1" {
+    term "health-care resource"
+    kind includes
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptVI/ch81/schIV"
+    basis enacted
+  }
+  definition "/us/usc/t38/s8152/2" {
+    term "health-care providers"
+    kind includes
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptVI/ch81/schIV"
+    basis enacted
+  }
+  definition "/us/usc/t38/s8152/3" {
+    term "hospital"
+    kind includes
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptVI/ch81/schIV"
+    basis enacted
+  }
+  layers {
+    operative "16300d22bc55d19262c4aecf2ff0dbc9b9920c369321463e5bd394b36d261190"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cd3b166671aa59dc962667ad97e11fc90e2c101c6a2e929ba6b558764e30bb4d"
+  }
+}

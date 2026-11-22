@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t42/s10604" {
+  within "/us/usc/t42/ch112"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s10604" section {
+    num "10604" "§ 10604."
+    heading "Transferred"
+    status transferred
+    hash "4dddcaaf20a56115dbdee46a0151878dedae68ff115fa60cba7a0848ad2a33ca"
+  }
+  note "/us/usc/t42/s10604/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 10604 was editorially reclassified as " ["section 20110 of Title 34" -> "/us/usc/t34/s20110"] ", Crime Control and Law Enforcement."
+    hash "e1d608fe3492e96d27528ff0a378778906d374d9c3b61dcac2f98882ec288fa9"
+  }
+  note "/us/usc/t42/s10604/note/statutoryNotes/pl.104.294/reports-on-amounts-received-and-distributed-from-fines-for-v" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Reports on Amounts Received and Distributed From Fines for Violations of Trade Secrets Provisions"
+    p ["Pub. L. 104–294, title I, § 101(c)" -> "/us/pl/104/294/tI/s101/c"] ", Oct. 11, 1996, " ["110 Stat. 3491" -> "/us/stat/110/3491"] ", required the Attorney General to report to Congress no later than 2 years and 4 years after Oct. 11, 1996, on fines for offenses under chapter 90 of title 18 deposited in the Crime Victims Fund."
+    hash "e70563848c044243ab8e3c863bd36c6c498992ca59d84c0661181764fbbe1e5a"
+  }
+  layers {
+    operative "4dddcaaf20a56115dbdee46a0151878dedae68ff115fa60cba7a0848ad2a33ca"
+    enacted "5a02448233c3c18ebbc670f020db34a58f212865a192d898d59a35a4a7be0c6c"
+    editorial "4676fab30d33549a88cf765361a8f86cc5636f483dfc3182eba21d523641feb4"
+  }
+}

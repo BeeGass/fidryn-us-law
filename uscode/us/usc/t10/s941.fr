@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t10/s941" {
+  within "/us/usc/t10/stA/ptII/ch47/schXII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s941" section {
+    num "941" "§ 941."
+    heading "Art. 141. Status"
+    content "There is a court of record known as the United States Court of Appeals for the Armed Forces. The court is established under article I of the Constitution. The court is located for administrative purposes only in the Department of Defense."
+    hash "2a3c2c5646249838071de6b1186474ef770226f3771236bb4c2ff75ad029c55c"
+  }
+  credit "(Added " ["Pub. L. 101–189, div. A, title XIII, § 1301(c)" -> "/us/pl/101/189/dA/tXIII/s1301/c"] ", Nov. 29, 1989, " ["103 Stat. 1570" -> "/us/stat/103/1570"] "; amended " ["Pub. L. 103–337, div. A, title IX, § 924(a)(2)" -> "/us/pl/103/337/dA/tIX/s924/a/2"] ", Oct. 5, 1994, " ["108 Stat. 2831" -> "/us/stat/108/2831"] ".)"
+  note "/us/usc/t10/s941/note/editorialNotes/pl.103.337/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—" ["Pub. L. 103–337" -> "/us/pl/103/337"] " substituted “Court of Appeals for the Armed Forces” for “Court of Military Appeals”."
+    hash "69ac61a365bea58d42831150abfd2e1f0c764e4de3d36e016a052fafac106da1"
+  }
+  note "/us/usc/t10/s941/note/statutoryNotes/pl.103.337/change-of-name" enacted {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p ["Pub. L. 103–337, div. A, title IX, § 924(a)(1)" -> "/us/pl/103/337/dA/tIX/s924/a/1"] ", Oct. 5, 1994, " ["108 Stat. 2831" -> "/us/stat/108/2831"] ", provided that:"
+    quoted "/us/pl/103/337/dA/tIX/s924/a/1" {
+      p "“The United States Court of Military Appeals shall hereafter be known and designated as the United States Court of Appeals for the Armed Forces.”"
+    }
+    hash "b8796b900e73bd7176e342484c2574b231a6c0d0d36ebc3686d082ab568ca4cc"
+  }
+  layers {
+    operative "2a3c2c5646249838071de6b1186474ef770226f3771236bb4c2ff75ad029c55c"
+    enacted "624256730bc8dc07691570783d3e8d6f90aabbcec79f7ed5d318b4d547964565"
+    editorial "af7fa51ed8edfa94c28acecec57f70f0482a2b00f705613dcebc8a6ab83bf2cb"
+  }
+}

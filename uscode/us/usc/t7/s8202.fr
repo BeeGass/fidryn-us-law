@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s8202" {
+  within "/us/usc/t7/ch108"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s8202" section {
+    num "8202" "§ 8202."
+    heading "Eligibility"
+    provision "/us/usc/t7/s8202/a" subsection {
+      num "a" "(a)"
+      heading "Loss"
+      content "Subject to subsection (b), the Secretary shall provide assistance under " ["section 8203 of this title" -> "/us/usc/t7/s8203"] " to eligible orchardists that planted trees for commercial purposes but lost the trees as a result of a natural disaster, as determined by the Secretary."
+      hash "bb0f3cca074bd3a85d3c5bf5043e365b89506fae1c5a1cccaa3afd4e68b15464"
+    }
+    provision "/us/usc/t7/s8202/b" subsection {
+      num "b" "(b)"
+      heading "Limitation"
+      content "An eligible orchardist shall qualify for assistance under subsection (a) only if the tree mortality of the eligible orchardist, as a result of damaging weather or related condition, exceeds 15 percent (adjusted for normal mortality)."
+      hash "daad74fe807edb2af982423848737bf56e1467c59702271f292d2ee3efc9e478"
+    }
+    hash "82b9185e67a10277d67989e321ea6fa82252a623292e6e8aea4e078ed47629c0"
+  }
+  credit "(" ["Pub. L. 107–171, title X, § 10202" -> "/us/pl/107/171/tX/s10202"] ", May 13, 2002, " ["116 Stat. 490" -> "/us/stat/116/490"] ".)"
+  layers {
+    operative "82b9185e67a10277d67989e321ea6fa82252a623292e6e8aea4e078ed47629c0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "48ab07b70f9d81a7f6ac8022503fc93d6619f85320f03a39062e5999350fb226"
+  }
+}

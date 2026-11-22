@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t12/s4401" {
+  within "/us/usc/t12/ch45/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4401" section {
+    num "4401" "§ 4401."
+    heading "Findings and purpose"
+    chapeau "The Congress finds that—"
+    provision "/us/usc/t12/s4401/1" paragraph {
+      num "1" "(1)"
+      content "many financial institutions engage daily in thousands of transactions with other financial institutions directly and through clearing organizations;"
+      hash "528f27700bc2ddaa88aba6e9528df78e3de383fcc6e419587c3279b165a619f3"
+    }
+    provision "/us/usc/t12/s4401/2" paragraph {
+      num "2" "(2)"
+      content "the efficient processing of such transactions is essential to a smoothly functioning economy;"
+      hash "701356bdf1d1ae698c646afdfb2b745c602ba259ee8cb24d3ae11952aca7100a"
+    }
+    provision "/us/usc/t12/s4401/3" paragraph {
+      num "3" "(3)"
+      content "such transactions can be processed most efficiently if, consistent with applicable contractual terms, obligations among financial institutions are netted;"
+      hash "f1ce62635699f848788efbf4ad2a45ba5d6f3279ed966e24e91d359f59e47699"
+    }
+    provision "/us/usc/t12/s4401/4" paragraph {
+      num "4" "(4)"
+      content "such netting procedures would reduce the systemic risk within the banking system and financial markets; and"
+      hash "75ff47861d115f9460665f70f3d94778c6e68f4e0bb7c93987bc1021162cb7ae"
+    }
+    provision "/us/usc/t12/s4401/5" paragraph {
+      num "5" "(5)"
+      content "the effectiveness of such netting procedures can be assured only if they are recognized as valid and legally binding in the event of the closing of a financial institution participating in the netting procedures."
+      hash "0cff248e7a72a05c972dcce2e3e8c756978c180b7e4eafca8448ce88016bea5c"
+    }
+    hash "0eb1cc372e50f0c8cb124a24aa4c73187a286fe0e6619f3f19997cfeacf577e5"
+  }
+  credit "(" ["Pub. L. 102–242, title IV, § 401" -> "/us/pl/102/242/tIV/s401"] ", Dec. 19, 1991, " ["105 Stat. 2371" -> "/us/stat/105/2371"] ".)"
+  note "/us/usc/t12/s4401/note/statutoryNotes/pl.102.242/separability" enacted {
+    group statutoryNotes
+    topic "separability"
+    heading "Separability"
+    p "If any provision of " ["Pub. L. 102–242" -> "/us/pl/102/242"] " or any application of any provision thereof to any person or circumstance is held invalid, the remainder of " ["Pub. L. 102–242" -> "/us/pl/102/242"] " and the application of any remaining provision of such Act to any other person or circumstance not to be affected by such holding, see " ["section 481 of Pub. L. 102–242" -> "/us/pl/102/242/s481"] ", set out as a note under " ["section 1811 of this title" -> "/us/usc/t12/s1811"] "."
+    hash "b4a5abbea0526700efbdb77ac42e89665d787b954e9ef08e998194857bff14a6"
+  }
+  layers {
+    operative "0eb1cc372e50f0c8cb124a24aa4c73187a286fe0e6619f3f19997cfeacf577e5"
+    enacted "18f42955312441d504aa88dd6dead90759329770032be376c5f43de3310462cb"
+    editorial "c8e37543a3fcb76923f068fe2bef4f6ab09e3bbc6fee3497e663973a06b48a26"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s331" {
+  within "/us/usc/t2/ch10A"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s331" section {
+    num "331" "§ 331."
+    heading "Transferred"
+    status transferred
+    hash "85e7542ee6c2afce315ea1066202fa43cf90038f5b690d1564077c477d2c788b"
+  }
+  note "/us/usc/t2/s331/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 331 was editorially reclassified as " ["section 4533 of this title" -> "/us/usc/t2/s4533"] "."
+    hash "a0f8673596d6d2c72f14bff3d1ad20a08ee61d25681cafcb6fe72d391b51266f"
+  }
+  layers {
+    operative "85e7542ee6c2afce315ea1066202fa43cf90038f5b690d1564077c477d2c788b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e497a60b02139713f088a3ed40c4e992c5f8121978442387516d09b83c24bcba"
+  }
+}
