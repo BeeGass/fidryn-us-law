@@ -44,10 +44,20 @@ module "/us/usc/t42/s294t" {
       provision "/us/usc/t42/s294t/a/3" paragraph {
         num "3" "(3)"
         heading "Priority"
-        content "In awarding grants and contracts under this subsection, the Secretary shall give priority to eligible entities in health professional shortage areas or rural areas."
-        hash "97552bafc4ce3c9e239d8b9a2dcbfe01616da262ea7e634331388ab162ce8f1f"
+        chapeau "In awarding grants and contracts under this subsection, the Secretary shall give priority to eligible entities that—"
+        provision "/us/usc/t42/s294t/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "are in health professional shortage areas or rural areas; or"
+          hash "b0d8c83558bdcdcc484175414c30fcab9b0b480936e4f0008b27e6cd70821bc1"
+        }
+        provision "/us/usc/t42/s294t/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "have a focus on the reduction of administrative burden on health care workers."
+          hash "c893320117e46a6a8bd30437c6468806b201724daae08fe6b4554c270c22da01"
+        }
+        hash "071aecd85d11466e4098f261077a858b2502a76f55a691cd4a06aa96203ba6dc"
       }
-      hash "11dd996827ddff04fe1f3985892bedf6241d27896b69648a51dfb4c463e10dfd"
+      hash "58d559924cb57f9d6d446c019641f575a867d6a69071bf44c56ea62a554787c5"
     }
     provision "/us/usc/t42/s294t/b" subsection {
       num "b" "(b)"
@@ -58,8 +68,8 @@ module "/us/usc/t42/s294t" {
     provision "/us/usc/t42/s294t/c" subsection {
       num "c" "(c)"
       heading "Grant terms"
-      content "A grant or contract awarded under subsection (a) or (b) shall be for a period of 3 years."
-      hash "a8fb09a159d0f1a6f51d957b34ba48590066da02d3a02ed9ac6fc375bc449403"
+      content "A grant or contract awarded under subsection (a) or (b) shall be for a period of not less than 3 years."
+      hash "d1e5a35f663fec4232c2ebaf71594f8baa9e043d72267327f35a2e8193139f07"
     }
     provision "/us/usc/t42/s294t/d" subsection {
       num "d" "(d)"
@@ -76,25 +86,18 @@ module "/us/usc/t42/s294t" {
     provision "/us/usc/t42/s294t/f" subsection {
       num "f" "(f)"
       heading "Authorization of appropriations"
-      content "To carry out this section and section 5 of the Dr. Lorna Breen Health Care Provider Protection Act, there are authorized to be appropriated $35,000,000 for each of fiscal years 2022 through 2024."
-      hash "fdcdebddbf15ab1621333c6cccec53d06579147dbfbc614129a054465a4b9782"
+      content "To carry out this section and section 5 of the Dr. Lorna Breen Health Care Provider Protection Act, there are authorized to be appropriated $35,000,000 for each of fiscal years 2026 through 2030."
+      hash "04b2af9b5c20cfeecbf30fe2443d7d0de7e95f299e54c610426cc7053cbcef0f"
     }
-    hash "f48720199247ebfa6e186f27737545b033a5e63a58e94d699811c7ba04b4ad68"
+    hash "019a6fbeafb4a03309db01a431d54804cdee12b268b892c310d0dd1011741187"
   }
-  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title VII, § 764, as added " ["Pub. L. 117–105, § 4" -> "/us/pl/117/105/s4"] ", Mar. 18, 2022, " ["136 Stat. 1119" -> "/us/stat/136/1119"] ".)"
+  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title VII, § 764A, formerly § 764, as added " ["Pub. L. 117–105, § 4" -> "/us/pl/117/105/s4"] ", Mar. 18, 2022, " ["136 Stat. 1119" -> "/us/stat/136/1119"] "; renumbered § 764A and amended " ["Pub. L. 119–75, div. J, title V, § 6508(b)" -> "/us/pl/119/75/dJ/tV/s6508/b"] ", (c), Feb. 3, 2026, " ["140 Stat. 695" -> "/us/stat/140/695"] ".)"
   note "/us/usc/t42/s294t/note/editorialNotes/pl.117.105/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "Section 5 of the Dr. Lorna Breen Health Care Provider Protection Act, referred to in subsec. (f), is " ["section 5 of Pub. L. 117–105" -> "/us/pl/117/105/s5"] ", Mar. 18, 2022, " ["136 Stat. 1120" -> "/us/stat/136/1120"] ", which is not classified to the Code."
     hash "cdb5a89cc2e6e3cbcd8bd6707394e3ec3ff1da7c94af754134b61c24164a82bf"
-  }
-  note "/us/usc/t42/s294t/note/editorialNotes/nolaw/codification" editorial {
-    group editorialNotes
-    topic "codification"
-    heading "Codification"
-    p "Another section 764 of act July 1, 1944, is classified to " ["section 294s of this title" -> "/us/usc/t42/s294s"] "."
-    hash "5b70c5dc9148c5e18832b9641e5ded7cfafc75917f65bed0259adfec844acee6"
   }
   note "/us/usc/t42/s294t/note/editorialNotes/act.1944-07-01.ch373/prior-provisions" editorial {
     group editorialNotes
@@ -114,51 +117,35 @@ module "/us/usc/t42/s294t" {
     p "Section 294cc, " ["act July 1, 1944, ch. 373, title VII, § 761" -> "/us/act/1944-07-01/ch373/tVII/s761"] ", as added Nov. 6, 1990, " ["Pub. L. 101–527, § 6" -> "/us/pl/101/527/s6"] ", " ["104 Stat. 2325" -> "/us/stat/104/2325"] ", related to a loan repayment program regarding service on faculties of certain health professions schools. See " ["section 293b of this title" -> "/us/usc/t42/s293b"] "."
     hash "a7473f46dff1e27a5e95e1007d67cf5e762ec49608befe0db1c732f6fa39070b"
   }
-  note "/us/usc/t42/s294t/note/statutoryNotes/pl.117.105/dissemination-of-best-practices" enacted {
+  note "/us/usc/t42/s294t/note/editorialNotes/pl.119.75/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2026—Subsec. (a)(3). " ["Pub. L. 119–75, § 6508(c)(2)" -> "/us/pl/119/75/s6508/c/2"] ", substituted “to eligible entities that—” for “to eligible entities in”, inserted “(A) are in” before “health professional shortage”, and added subpar. (B)."
+    p "Subsec. (c). " ["Pub. L. 119–75, § 6508(c)(3)" -> "/us/pl/119/75/s6508/c/3"] ", inserted “not less than” after “period of”."
+    p "Subsec. (f). " ["Pub. L. 119–75, § 6508(c)(4)" -> "/us/pl/119/75/s6508/c/4"] ", substituted “2026 through 2030” for “2022 through 2024”."
+    hash "ae10d2a310cac392f596e82365e79845539773c6237ca0a0634d3c22dcfa6f00"
+  }
+  note "/us/usc/t42/s294t/note/statutoryNotes/pl.119.75/dissemination-of-best-practices" enacted {
     group statutoryNotes
     topic "miscellaneous"
     heading "Dissemination of Best Practices"
-    p ["Pub. L. 117–105, § 2" -> "/us/pl/117/105/s2"] ", Mar. 18, 2022, " ["136 Stat. 1118" -> "/us/stat/136/1118"] ", provided that:"
-    quoted "/us/pl/117/105/s2" {
-      p "“Not later than 2 years after the date of the enactment of this Act [Mar. 18, 2022], the Secretary of Health and Human Services (referred to in this Act [see Short Title of 2022 Amendment note set out under " ["section 201 of this title" -> "/us/usc/t42/s201"] "] as the ‘Secretary’) shall identify and disseminate evidence-based or evidence-informed best practices for preventing suicide and improving mental health and resiliency among health care professionals, and for training health care professionals in appropriate strategies to promote their mental health. Such best practices shall include recommendations related to preventing suicide and improving mental health and resiliency among health care professionals.”"
+    p ["Pub. L. 117–105, § 2" -> "/us/pl/117/105/s2"] ", Mar. 18, 2022, " ["136 Stat. 1118" -> "/us/stat/136/1118"] ", as amended by " ["Pub. L. 119–75, div. J, title V, § 6508(a)" -> "/us/pl/119/75/dJ/tV/s6508/a"] ", Feb. 3, 2026, " ["140 Stat. 695" -> "/us/stat/140/695"] ", provided that:"
+    quoted "/us/pl/119/75/dJ/tV/s6508/a" {
+      p "“Not later than 5 years after the date of the enactment of this Act [Mar. 18, 2022], the Secretary of Health and Human Services (referred to in this Act [see Short Title of 2022 Amendment note set out under " ["section 201 of this title" -> "/us/usc/t42/s201"] "] as the ‘Secretary’) shall identify and disseminate evidence-based or evidence-informed best practices for preventing suicide and improving mental health and resiliency among health care professionals, and for training health care professionals in appropriate strategies to promote their mental health. Such best practices shall include recommendations related to preventing suicide and improving mental health and resiliency among health care professionals.”"
     }
-    hash "01004594c50a7f75efa48b46cef8ce59079e065977f22a522afc05aa836db7e2"
+    hash "8b1f10fdd6397b2c92fdf785b751c3da942b3cdbd25fa2492e618e7ecf5241fd"
   }
-  note "/us/usc/t42/s294t/note/statutoryNotes/pl.117.105/education-and-awareness-initiative-encouraging-use-of-mental" enacted {
+  note "/us/usc/t42/s294t/note/statutoryNotes/pl.117.105/education-and-awareness-initiative-encouraging-use-of-mental" editorial {
     group statutoryNotes
     topic "miscellaneous"
     heading "Education and Awareness Initiative Encouraging Use of Mental Health and Substance Use Disorder Services by Health Care Professionals"
-    p ["Pub. L. 117–105, § 3" -> "/us/pl/117/105/s3"] ", Mar. 18, 2022, " ["136 Stat. 1118" -> "/us/stat/136/1118"] ", provided that:"
-    quoted "/us/pl/117/105/s3" {
-      level subsection {
-        num "a" "“(a)"
-        heading "In General.—"
-        chapeau "The Secretary [of Health and Human Services], in consultation with relevant stakeholders, including medical professional associations, shall establish a national evidence-based or evidence-informed education and awareness initiative—"
-        level paragraph {
-          num "1" "“(1)"
-          content "to encourage health care professionals to seek support and care for their mental health or substance use concerns, to help such professionals identify risk factors associated with suicide and mental health conditions, and to help such professionals learn how best to respond to such risks, with the goal of preventing suicide, mental health conditions, and substance use disorders; and"
-        }
-        level paragraph {
-          num "2" "“(2)"
-          content "to address stigma associated with seeking mental health and substance use disorder services."
-        }
-      }
-      level subsection {
-        num "b" "“(b)"
-        heading "Reporting.—"
-        content "Not later than 2 years after the date of enactment of this Act [Mar. 18, 2022], the Secretary shall provide to the Committee on Health, Education, Labor, and Pensions of the Senate and the Committee on Energy and Commerce of the House of Representatives an update on the activities and outcomes of the initiative under subsection (a), including a description of quantitative and qualitative metrics used to evaluate such activities and outcomes."
-      }
-      level subsection {
-        num "c" "“(c)"
-        heading "Authorization of Appropriations.—"
-        content "To carry out this section, there are authorized to be appropriated $10,000,000 for each of fiscal years 2022 through 2024.”"
-      }
-    }
-    hash "bdde2e72e56379daeacfdbeb91d08de8e7852c3d139ba6eb1581e682a03646e5"
+    p ["Pub. L. 117–105, § 3" -> "/us/pl/117/105/s3"] ", Mar. 18, 2022, " ["136 Stat. 1118" -> "/us/stat/136/1118"] ", which required establishment of a national evidence-based or evidence-informed education and awareness initiative for health care professionals to seek support and care for their mental health or substance use concerns, was transferred to " ["section 294u of this title" -> "/us/usc/t42/s294u"] "."
+    hash "2521786ea4c22aae4f0915db77ad4a50c6493ac340943173f65f36a0a52ff569"
   }
   layers {
-    operative "f48720199247ebfa6e186f27737545b033a5e63a58e94d699811c7ba04b4ad68"
-    enacted "abb60329ddb73e9ef3aae5609faaf19305ca2ed85a767dad660a7c53ac3790b2"
-    editorial "4343dda2e802c4d0d57a963602e29ce08a959bd4459bfa702707f243c9d7a102"
+    operative "019a6fbeafb4a03309db01a431d54804cdee12b268b892c310d0dd1011741187"
+    enacted "9e09bfc8bc20c69cabe925d66ebd80b2300fc9b0a8e58484ec77fe4b7e160914"
+    editorial "8dd2117276dc7862330c6a894cd7970cb2b6341cfd063fc3f4612ad0935544ed"
   }
 }

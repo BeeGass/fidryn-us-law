@@ -17,85 +17,35 @@ module "/us/usc/t2/s6628" {
       }
       provision "/us/usc/t2/s6628/a/2" paragraph {
         num "2" "(2)"
-        content "the term “covered data” means any electronic mail or other electronic or data communication, other data (including metadata), or other information;"
-        hash "42a05d7be6da26096f863c0dd5345f5f8bc4cef948c2308a6c736f606ccaca45"
+        content "the term “electronic communication service” has the meaning given that term in " ["section 2510 of title 18" -> "/us/usc/t18/s2510"] ";"
+        hash "93c8843083ffc146201e0455ca676e8c2da4938f68c59bf816372ba6cde4c576"
       }
       provision "/us/usc/t2/s6628/a/3" paragraph {
         num "3" "(3)"
-        content "the term “electronic communication service” has the meaning given that term in " ["section 2510 of title 18" -> "/us/usc/t18/s2510"] ";"
-        hash "690d9cf59d51d3e2aa0753f34cf0df0af905c43248d68d4aa85b6776ab35e137"
+        content "the term “Office of the SAA” means the Office of the Sergeant at Arms and Doorkeeper of the Senate;"
+        hash "a42d570dfa9dee3f5d06c50b4275f08ddb5730e9ffc9035963ee70feb3695983"
       }
       provision "/us/usc/t2/s6628/a/4" paragraph {
         num "4" "(4)"
-        content "the term “legal process” does not include a subpoena issued in accordance with the Rules of Procedure of the Select Committee on Ethics of the Senate;"
-        hash "7410b135c0b0522bd6e6e1f00eafb1f671661c4db4791f0b7bbe2aa1274cfa43"
+        content "the term “provider for a Senate office” means a provider of electronic communication service or remote computing service directly commissioned or used by a Senate office to provide such services;"
+        hash "029513163ece9fde7d3c8c8fe934b45b9f8c7c1cde688fa0c0875833a307fa8d"
       }
       provision "/us/usc/t2/s6628/a/5" paragraph {
         num "5" "(5)"
-        content "the term “Office of the SAA” means the Office of the Sergeant at Arms and Doorkeeper of the Senate;"
-        hash "45bf8be2c23ac6e528f0f522f01bc653af9208b74b88bb5757d81696f90e44a9"
+        content "the term “remote computing service” has the meaning given that term in " ["section 2711 of title 18" -> "/us/usc/t18/s2711"] ";"
+        hash "fe4cf9542859b0bce885477697979ec630d219a06ddea527ca2c9d3491daf135"
       }
       provision "/us/usc/t2/s6628/a/6" paragraph {
         num "6" "(6)"
-        content "the term “provider for a Senate office” means a provider of electronic communication service or remote computing service directly commissioned or used by a Senate office to provide such services;"
-        hash "534478f77d23412c251fca44890e7cb72ac81edaee203601801f5a9d837281ab"
+        content "the term “Senate data”, with respect to a Senate office, means any electronic mail or other electronic or data communication, other data (including metadata), or other information of the Senate office; and"
+        hash "696817e39771887a5c6a3e78fb1514550984dfe606f65fd53c82c6957c281d74"
       }
       provision "/us/usc/t2/s6628/a/7" paragraph {
         num "7" "(7)"
-        content "the term “remote computing service” has the meaning given that term in " ["section 2711 of title 18" -> "/us/usc/t18/s2711"] ";"
-        hash "15c845b15a63c411cca52c028ebb974659d69572ca254ae124dd5fef908e3447"
+        content "the term “Senate office” means a committee or office of the Senate, including a Senator, an officer of the Senate, or an employee of, intern at, or other agent of a committee or office of the Senate."
+        hash "99dc8482fcc4ee8a2da995aa2752676ceed1de147094ea9f46b9816b083aaec1"
       }
-      provision "/us/usc/t2/s6628/a/8" paragraph {
-        num "8" "(8)"
-        chapeau "the term “Senate data”, with respect to a Senate office—"
-        provision "/us/usc/t2/s6628/a/8/A" subparagraph {
-          num "A" "(A)"
-          content "means covered data of the Senate office; and"
-          hash "54b2ad7a34308dfa9193ce8a499a170c71c3461ab93fe5b57a9eb2b1c127c13b"
-        }
-        provision "/us/usc/t2/s6628/a/8/B" subparagraph {
-          num "B" "(B)"
-          chapeau "with respect to an individual described in paragraph (9) acting in a personal capacity, only means covered data that is transmitted, processed, or stored through the use of an electronic system established, maintained, or operated, or the use of electronic services provided, by—"
-          provision "/us/usc/t2/s6628/a/8/B/i" clause {
-            num "i" "(i)"
-            content "a provider for the Senate office, if the Senate office or the Office of the SAA has notified the provider for a Senate office that the applicable device or account is a device or account of the Senate office; or"
-            hash "c93aa782c147cfae4816fcb37972d47bacee0a9591a6ddaa50a2fedfd8aae169"
-          }
-          provision "/us/usc/t2/s6628/a/8/B/ii" clause {
-            num "ii" "(ii)"
-            content "the Office of the SAA or an officer, employee, or agent of the Office of the SAA, if the Senate office has notified the Office of the SAA that the applicable device or account is a device or account of the Senate office;"
-            hash "cccf253e50acd3c6cd9ae812d613bde1fb211148dc50c9d7f188c91181ed7b93"
-          }
-          hash "068e5cd1abe3786de61589496e31fae5d4a0ee38fbc15c2bb7136907e95dc3a2"
-        }
-        hash "0db678aace5704808bf43651ecc3f1ef179ea96ed88a0ed1c90d28261d0c1a3b"
-      }
-      provision "/us/usc/t2/s6628/a/9" paragraph {
-        num "9" "(9)"
-        content "the term “Senate office” means a committee or office of the Senate, including a Senator (without regard to whether the Senator is acting in his or her official capacity, including acting in a personal capacity and acting through his or her campaign for elected office), an officer of the Senate (whether acting in his or her personal or official capacity), or an employee of, intern at, or other agent of a committee or office of the Senate (whether acting in his or her personal or official capacity); and"
-        hash "99d19d457be396fdabaff42a25e4af080b1858231adc3032a51767d82460b631"
-      }
-      provision "/us/usc/t2/s6628/a/10" paragraph {
-        num "10" "(10)"
-        chapeau "the term “target of a criminal investigation” means a person—"
-        provision "/us/usc/t2/s6628/a/10/A" subparagraph {
-          num "A" "(A)"
-          content "as to whom the prosecutor or the grand jury has substantial evidence linking that person to the commission of a crime;"
-          hash "5bb465391e0348c354e75e5dbef3d227ecd353b599b78d72b1794a08d6ff512c"
-        }
-        provision "/us/usc/t2/s6628/a/10/B" subparagraph {
-          num "B" "(B)"
-          content "who, in the judgment of the prosecutor, is a putative defendant; and"
-          hash "635ff279b8cadd79a47865f01a7f197e4f6d813546cac2bd6c1487839c080645"
-        }
-        provision "/us/usc/t2/s6628/a/10/C" subparagraph {
-          num "C" "(C)"
-          content "whom the prosecutor, before the date of the acquisition, subpoena, search, accessing, or disclosure of the Senate data at issue, has formally designated as a target in official records, which shall not include any such designation that was made after such date that purports to be retroactive."
-          hash "713bdb59a7d8326c30377904554a3e4a3eb7417ddde312932df3985e67b79be1"
-        }
-        hash "2bbf33bf04e26642e1abe1b43310d527dacb37660456658697f071086dc952c3"
-      }
-      hash "f2274640354e451e3691c628e05551968f405e05a51eb709e35a6de514fb1f30"
+      hash "81ee774c35023f49e814ef4702d38f71061073890245feaceda76dff8ce4b426"
     }
     provision "/us/usc/t2/s6628/b" subsection {
       num "b" "(b)"
@@ -128,291 +78,42 @@ module "/us/usc/t2/s6628" {
     provision "/us/usc/t2/s6628/c" subsection {
       num "c" "(c)"
       heading "Notification"
-      provision "/us/usc/t2/s6628/c/1" paragraph {
-        num "1" "(1)"
-        heading "By providers"
-        provision "/us/usc/t2/s6628/c/1/A" subparagraph {
-          num "A" "(A)"
-          heading "In general"
-          content "If any provider for a Senate office receives any legal process seeking disclosure of Senate data of the Senate office that is transmitted, processed, or stored (whether temporarily or otherwise) through the use of an electronic system established, maintained, or operated, or the use of electronic services provided, in whole or in part, by the provider for a Senate office, the provider for a Senate office shall notify the Senate office and, unless specified otherwise by the Senate office, the Office of the SAA in writing."
-          hash "88beb9234a0483a0cfef54e474d461dc9d77fcaeed6ad27f6c70500d9c5c73a0"
-        }
-        provision "/us/usc/t2/s6628/c/1/B" subparagraph {
-          num "B" "(B)"
-          heading "No limitations on notice"
-          content "A provider for a Senate office shall not be barred from providing notice to a Senate office and the Office of the SAA under subparagraph (A) by operation of any court order, any statutory provision, any other provision of law, any rule of civil or criminal procedure, or any other rule, regulation, or policy."
-          hash "e2ae5a7ace854f5075050d12b34a16a3f339a134d18ad817eaac26f990ec08e4"
-        }
-        provision "/us/usc/t2/s6628/c/1/C" subparagraph {
-          num "C" "(C)"
-          heading "Limitation on liability"
-          content "A provider for a Senate office shall not be liable under any criminal or civil law for providing notice to a Senate office or the Office of the SAA under this paragraph."
-          hash "ef07aee3c8f14b57a87b257e984d9ec7ddc2ce054a815cfa9c71754313b8ddf2"
-        }
-        hash "8eb34e5332863acb7f5c109bb5c6964bcde9e9084f87489be308772ea63997fa"
-      }
-      provision "/us/usc/t2/s6628/c/2" paragraph {
-        num "2" "(2)"
-        heading "By SAA"
-        provision "/us/usc/t2/s6628/c/2/A" subparagraph {
-          num "A" "(A)"
-          heading "In general"
-          content "If the Office of the SAA or any officer, employee, or agent of the Office of the SAA receives any legal process seeking disclosure of Senate data of a Senate office that is transmitted, processed, or stored (whether temporarily or otherwise) through the use of an electronic system established, maintained, or operated, or the use of electronic services provided, in whole or in part, by the Office of the SAA or the officer, employee, or agent of the Office of the SAA, the Office of the SAA or the officer, employee, or agent of the Office of the SAA shall notify a Senate office in writing."
-          hash "14a532dd7d061f772e7d946d403a4b3c595478e537ee43af00bd58f02018e0f5"
-        }
-        provision "/us/usc/t2/s6628/c/2/B" subparagraph {
-          num "B" "(B)"
-          heading "No limitations on notice"
-          content "The Office of the SAA and any officer, employee, or agent of the Office of the SAA shall not be barred from providing notice to a Senate office under subparagraph (A) by operation of any court order, any statutory provision, any other provision of law, any rule of civil or criminal procedure, or any other rule, regulation, or policy."
-          hash "fb960241716f6c493f55ed957fc767db73d06c4471bd016bc5b74cb42dd632ef"
-        }
-        provision "/us/usc/t2/s6628/c/2/C" subparagraph {
-          num "C" "(C)"
-          heading "Limitation on liability"
-          content "The Office of the SAA and any officer, employee, or agent of the Office of the SAA shall not be liable under any criminal or civil law for providing notice to a Senate office under this paragraph."
-          hash "ce39e0967466aa68e50827168066a899833c65ebc9ed744237cf009776858e70"
-        }
-        hash "fc7539d835f9ab61506e986f439c8b9a0989af31a0a76ffda326bc4e6df31905"
-      }
-      provision "/us/usc/t2/s6628/c/3" paragraph {
-        num "3" "(3)"
-        heading "Special rule for target and non-target investigations"
-        provision "/us/usc/t2/s6628/c/3/A" subparagraph {
-          num "A" "(A)"
-          heading "Target investigations"
-          provision "/us/usc/t2/s6628/c/3/A/i" clause {
-            num "i" "(i)"
-            heading "In general"
-            chapeau "If a Senator is a target of a criminal investigation, a court may, upon application by the United States, issue an order delaying the notice required under this subsection with respect to an acquisition, subpoena, search, accessing, or disclosure of Senate data in connection with such investigation for a period of not more than 60 days if the court determines that there is reason to believe that providing notice would—"
-            provision "/us/usc/t2/s6628/c/3/A/i/I" subclause {
-              num "I" "(I)"
-              content "endanger the life or physical safety of any person;"
-              hash "2e201f3af2e805dc9ad6b37704e3333bbe26131d4013378d1946551c2f3f81bb"
-            }
-            provision "/us/usc/t2/s6628/c/3/A/i/II" subclause {
-              num "II" "(II)"
-              content "result in flight from prosecution;"
-              hash "f120738b92d603d0807e5c8366dffd5033a9d6eb05c124181172344f1d47f16d"
-            }
-            provision "/us/usc/t2/s6628/c/3/A/i/III" subclause {
-              num "III" "(III)"
-              content "result in destruction of or tampering with evidence;"
-              hash "b9ed8ee7a91164ab166170612d9c0d5c56322c3f61c03a42e90ae218ca988798"
-            }
-            provision "/us/usc/t2/s6628/c/3/A/i/IV" subclause {
-              num "IV" "(IV)"
-              content "result in intimidation of potential witnesses; or"
-              hash "34d7f9aa0114e1c18afa83640f9117aa77f7fa9962521c5f218d7e2a78ac2c60"
-            }
-            provision "/us/usc/t2/s6628/c/3/A/i/V" subclause {
-              num "V" "(V)"
-              content "otherwise seriously jeopardize an investigation or unduly delay a trial."
-              hash "c8145a6b8b65703f3c2cf038bbbbe5a3b369db0f1e56bb66cb28e42be7eb16bb"
-            }
-            hash "2983d786b96c186484f86b32afd6999276702b9ec85eb3e867ee34ca007d1f01"
-          }
-          provision "/us/usc/t2/s6628/c/3/A/ii" clause {
-            num "ii" "(ii)"
-            heading "Renewal"
-            content "The court may renew such an order for additional periods of not more than 60 days each, if the court makes a renewed determination under clause (i)."
-            hash "01e5eff21e388ce1292e6d94a82f98bd65f623154cd7b770b69e638f1b5f2320"
-          }
-          hash "ceed8e11c7cd3813d2aaffc4f3df3883cefdfbfadbf660569d13ef39b4cd9636"
-        }
-        provision "/us/usc/t2/s6628/c/3/B" subparagraph {
-          num "B" "(B)"
-          heading "All other investigations"
-          content "For any investigation in which a Senator is not a target of a criminal investigation, the notice requirements under this subsection shall apply without delay."
-          hash "9cd08ef38784a72a219ca68cfe4188237c9ad93da1a3ef0f80584fd8eca48302"
-        }
-        hash "491af98754ce8c42c2c285095aad7396fd790b76360c4572ebb3671fa2af52ec"
-      }
-      hash "2881fe3fccce1ec0ba477d9cad8c71e8af4294f897f806e939df323be9e70620"
+      content "Notwithstanding any other provision of law or rule of civil or criminal procedure, the Office of the SAA, any officer, employee, or agent of the Office of the SAA, and any provider for a Senate office that is providing services to or used by a Senate office shall not be barred, through operation of any court order or any statutory provision, from notifying the Senate office of any legal process seeking disclosure of Senate data of the Senate office that is transmitted, processed, or stored (whether temporarily or otherwise) through the use of an electronic system established, maintained, or operated, or the use of electronic services provided, in whole or in part by the Office of the SAA, the officer, employee, or agent of the Office of the SAA, or the provider for a Senate office."
+      hash "04922c902f8381521e562d0ee04cc0406ca273112f4e4783d327e74f16e74799"
     }
     provision "/us/usc/t2/s6628/d" subsection {
       num "d" "(d)"
-      heading "Private cause of action"
-      provision "/us/usc/t2/s6628/d/1" paragraph {
-        num "1" "(1)"
-        heading "Definitions"
-        chapeau "In this subsection:"
-        provision "/us/usc/t2/s6628/d/1/A" subparagraph {
-          num "A" "(A)"
-          heading "Instance"
-          chapeau "The term “instance”, with respect to a violation of this section, means each discrete act constituting a violation of this section, including each individual—"
-          provision "/us/usc/t2/s6628/d/1/A/i" clause {
-            num "i" "(i)"
-            content "device, account, record, or communication channel subject to collection in a manner in violation of this section;"
-            hash "1b3f5004015603521218ca32035a935ad3ee62e7edb488b0dd91f622b0ca88fb"
-          }
-          provision "/us/usc/t2/s6628/d/1/A/ii" clause {
-            num "ii" "(ii)"
-            content "nondisclosure order or judicial sealing order sought, maintained, or obtained; or"
-            hash "f82ab49f0f57707f6eb34459e8f077e4d9b9b30547a973b54913c8c3d9a9f8b6"
-          }
-          provision "/us/usc/t2/s6628/d/1/A/iii" clause {
-            num "iii" "(iii)"
-            content "search conducted."
-            hash "cb3cf6d468e96a966920105cdd0784a8ff93944f8b09197e22d641d7f7fd6563"
-          }
-          hash "5c8f3007a271524e4353157c3969f98d7ab1911dde9ebe929082b06f09fadfc8"
-        }
-        provision "/us/usc/t2/s6628/d/1/B" subparagraph {
-          num "B" "(B)"
-          heading "Violation of this section"
-          chapeau "The term “violation of this section” means—"
-          provision "/us/usc/t2/s6628/d/1/B/i" clause {
-            num "i" "(i)"
-            content "the seeking, maintaining, or obtaining of a nondisclosure order or judicial sealing order to prevent notification of a Senator, a Senate office, or the Office of the SAA as required under subsection (c); or"
-            hash "1e10fc6dfbe55256910af58c49f99d31e9ed58d73f6910fc2dcb8796dcc4fdc4"
-          }
-          provision "/us/usc/t2/s6628/d/1/B/ii" clause {
-            num "ii" "(ii)"
-            content "Senate data was acquired, subpoenaed, searched, accessed, or disclosed pursuant to a search, seizure, or demand for information without notice being provided as required under subsection (c)."
-            hash "e2fc47d2df59143ed6528a0cce3931f72df7271c542a78c26eb0c47c6be2c7c5"
-          }
-          hash "f642d9021b95c30584fedda9da7a01612922c940918fb22f2a759ea2ef7608c2"
-        }
-        hash "3c1e8e3a399e70b8876a6870e8d35160092ddc114411ea943bb9c7da637591c0"
-      }
-      provision "/us/usc/t2/s6628/d/2" paragraph {
-        num "2" "(2)"
-        heading "Cause of action"
-        content "Any Senator whose Senate data, or the Senate data of whose Senate office, has been acquired, subpoenaed, searched, accessed, or disclosed in violation of this section may bring a civil action against the United States if the violation was committed by an officer, employee, or agent of the United States or of any Federal department or agency."
-        hash "ffa2c866b2970373f91f06285c66e964c61b542e8a11665e605a3d7075e84323"
-      }
-      provision "/us/usc/t2/s6628/d/3" paragraph {
-        num "3" "(3)"
-        heading "Relief"
-        provision "/us/usc/t2/s6628/d/3/A" subparagraph {
-          num "A" "(A)"
-          heading "In general"
-          chapeau "If a Senator prevails on a claim under this subsection, the court shall award—"
-          provision "/us/usc/t2/s6628/d/3/A/i" clause {
-            num "i" "(i)"
-            content "for each instance of a violation of this section, the greater of statutory damages of $500,000 or the amount of actual damages;"
-            hash "8d3f4b5edb0b9e7b82306fdb787a0f47cb4c205539bf19fa41f3c45e8cf3b7e8"
-          }
-          provision "/us/usc/t2/s6628/d/3/A/ii" clause {
-            num "ii" "(ii)"
-            content "reasonable attorney’s fees and costs of litigation; and"
-            hash "50073dc039ebb76984ea955e10e3764fe45fd5f6c2d18ed116ff1b8c3a31e1f9"
-          }
-          provision "/us/usc/t2/s6628/d/3/A/iii" clause {
-            num "iii" "(iii)"
-            content "such injunctive or declaratory relief as may be appropriate."
-            hash "215b62a02200b3133743f076ed6c236d5a95489649cfbcf9a660ff3628eaddd3"
-          }
-          hash "b1279bb23a834ef66720e825d6897064c84d83aa2864c3c6e30f98c29928fec3"
-        }
-        provision "/us/usc/t2/s6628/d/3/B" subparagraph {
-          num "B" "(B)"
-          heading "Preliminary relief"
-          content "Upon motion by a Senator, a court may award such preliminary injunctive relief as the court determines appropriate with respect to a claim under this subsection."
-          hash "506cd00e7d66dc9c74d5bb783261910b3da96841fc499f5b4a06646f1b7f8860"
-        }
-        hash "16e8da000e50b3ded64108e914ec3f0b781c3769b4915e00c3ae9f2f71e58c7a"
-      }
-      provision "/us/usc/t2/s6628/d/4" paragraph {
-        num "4" "(4)"
-        heading "Limitations and immunity"
-        provision "/us/usc/t2/s6628/d/4/A" subparagraph {
-          num "A" "(A)"
-          heading "Period of limitations"
-          content "A civil action under this subsection may not be commenced later than 5 years after the applicable Senator first obtains actual notice of the violation of this section."
-          hash "9339d07cd9214c6d7f70e94fd33471f287c613e1d4ee2970cf3320fb86297657"
-        }
-        provision "/us/usc/t2/s6628/d/4/B" subparagraph {
-          num "B" "(B)"
-          heading "No immunity defense"
-          content "No officer, employee, or agent of the United States or of any Federal department or agency shall be entitled to assert any form of absolute or qualified immunity as a defense to liability under this subsection."
-          hash "4f9f850290cb2158be64246ad53074fa13ef037dc879020b558adf8c3be1866a"
-        }
-        hash "58bc11f38c0e3623daff52ca7b84a6c4e3d55b30b03dd499feb68522bbd30cdf"
-      }
-      provision "/us/usc/t2/s6628/d/5" paragraph {
-        num "5" "(5)"
-        heading "Waiver of sovereign immunity"
-        content "The United States expressly waives sovereign immunity with respect to actions brought under this subsection."
-        hash "c27c35e1138f529e0b0c1cb729c2303841b4b500404b77a720c4a9610e81f9c4"
-      }
-      provision "/us/usc/t2/s6628/d/6" paragraph {
-        num "6" "(6)"
-        heading "Affirmative defense for target investigations"
-        chapeau "It shall be an affirmative defense to an action under this subsection if the United States establishes that each of the following requirements are met:"
-        provision "/us/usc/t2/s6628/d/6/A" subparagraph {
-          num "A" "(A)"
-          content "At the time the Senate data was acquired, subpoenaed, searched, accessed, or disclosed, the Senator bringing the action was a target of a criminal investigation."
-          hash "1358ee6e849346642cdde075ebcca493b1445b8139b1091c071b2f26d1bbc8f2"
-        }
-        provision "/us/usc/t2/s6628/d/6/B" subparagraph {
-          num "B" "(B)"
-          content "A Federal judge issued an order authorizing a delay of notice to the Senator under subsection (c)(3)(A), based on written findings meeting the requirements of such subsection."
-          hash "d0174109a7f6831bde09f5cd0c831b0c8b532cfac76df91371bee9f16e1e1dec"
-        }
-        provision "/us/usc/t2/s6628/d/6/C" subparagraph {
-          num "C" "(C)"
-          content "The United States complied with the order described in subparagraph (B), including that the delay of notice did not exceed the period authorized by the court."
-          hash "c0a2a62c0c455c3a90c5cc525b8fe6f872c4705d9db55918df3905be6aea43e2"
-        }
-        provision "/us/usc/t2/s6628/d/6/D" subparagraph {
-          num "D" "(D)"
-          content "Any related subpoena of, warrant relating to, or access to Senate data was carried out strictly within the temporal and subject-matter scope authorized by the order, if any, authorizing the subpoena, warrant, or access."
-          hash "cd53bf4d01fff26bd601ad98ccd5b1c2db7bbc495afd778554f2aeb160b916e5"
-        }
-        hash "ed61008602fa1e5d395deed69944e6382fca59146ac818d64980bcde3070339e"
-      }
-      provision "/us/usc/t2/s6628/d/7" paragraph {
-        num "7" "(7)"
-        heading "Construction"
-        chapeau "Nothing in this subsection shall be construed to—"
-        provision "/us/usc/t2/s6628/d/7/A" subparagraph {
-          num "A" "(A)"
-          content "limit or impair the constitutional protections afforded to Members of Congress, including to protections under article I, section 6, clause 1 of the Constitution of the United States (commonly known as the “Speech or Debate Clause”); or"
-          hash "0e23f9631049b9df42a91d15572df2e12407f6ae7651c6bbc8005e481a7d4ec3"
-        }
-        provision "/us/usc/t2/s6628/d/7/B" subparagraph {
-          num "B" "(B)"
-          content "restrict the authority of the Senate or any Senate office to intervene in or defend against any legal process seeking disclosure of Senate data."
-          hash "39769ae03c56c4f48603f5fe24d63402d3563d64b10776979fa7e784c2da4c55"
-        }
-        hash "fbe13de33876fd5cd44e214da238906628858dfa60ac06b487cd20fe6ae961b7"
-      }
-      hash "47d842c5271d2cb3c44711cd0d064376b39ff524964e2f872e5a2a151803330f"
+      heading "Motions to quash or modify"
+      content "Upon a motion made promptly by a Senate office or provider for a Senate office, a court of competent jurisdiction shall quash or modify any legal process directed to the provider for a Senate office if compliance with the legal process would require the disclosure of Senate data of the Senate office."
+      hash "dfa073b8bdb0a2ab8beaf24e9ce5d10dfb34ac7144015e1ee7dbe3f8739f52f9"
     }
     provision "/us/usc/t2/s6628/e" subsection {
       num "e" "(e)"
-      heading "Motions to quash or modify"
-      content "Upon a motion made promptly by a Senate office or provider for a Senate office, a court of competent jurisdiction shall quash or modify any legal process directed to the provider for a Senate office if compliance with the legal process would require the disclosure of Senate data of the Senate office."
-      hash "99f202c8d76a830b49e0f67261951dc7ef43b26b4e5267b627295360bf94e07b"
+      heading "Information regarding implications of using providers"
+      content "The Office of the SAA, in consultation with the Senate Legal Counsel, shall provide information to each Senate office that commissions or uses a provider of electronic communication service or remote computing service to provide such services to the Senate office regarding the potential constitutional implications and the potential impact on privileges that may be asserted by the Senate office."
+      hash "cc8a59cbc8d38422411828c3568b71080b80052e2982bd66be1951de63123f40"
     }
     provision "/us/usc/t2/s6628/f" subsection {
       num "f" "(f)"
-      heading "Information regarding implications of using providers"
-      content "The Office of the SAA, in consultation with the Senate Legal Counsel, shall provide information to each Senate office that commissions or uses a provider of electronic communication service or remote computing service to provide such services to the Senate office regarding the potential constitutional implications and the potential impact on privileges that may be asserted by the Senate office."
-      hash "69e15681d8948b802607aae25b11de97db66af9f3c475d4fe4938c78888eb6a5"
+      heading "Applicable privileges"
+      content "Nothing in this section shall be construed to limit or supersede any applicable privilege, immunity, or other objection that may apply to the disclosure of Senate data."
+      hash "264b9d7f4d7d483efe5afcce4a70926ac0bd25c335339968fb9f4ed3b752403e"
     }
     provision "/us/usc/t2/s6628/g" subsection {
       num "g" "(g)"
-      heading "Applicable privileges"
-      content "Nothing in this section shall be construed to limit or supersede any applicable privilege, immunity, or other objection that may apply to the disclosure of Senate data."
-      hash "6fb67a334d5b5020b38d17844f57dc8dd3b1eacf310e32f65acd049921363846"
+      heading "Preemption"
+      content "Except as provided in this section, any provision of law or rule of civil or criminal procedure of any State, political subdivision, or agency thereof, which is inconsistent with this section shall be deemed to be preempted and superseded."
+      hash "a4270c3eefcc7a422bfb6c8b39ce7ef3c3bdf233a10aac912d355aa26b52fa3c"
     }
     provision "/us/usc/t2/s6628/h" subsection {
       num "h" "(h)"
-      heading "Preemption"
-      content "Except as provided in this section, any provision of law or rule of civil or criminal procedure of any State, political subdivision, or agency thereof, which is inconsistent with this section shall be deemed to be preempted and superseded."
-      hash "2e829c470c2b46e29716f82506b1e465cdd7f36d08a4460b9e837c4a63dd941d"
-    }
-    provision "/us/usc/t2/s6628/i" subsection {
-      num "i" "(i)"
       heading "Effective date"
       content "This section shall apply to fiscal year 2005 and each fiscal year thereafter."
-      hash "2f01e2dbe400261d5b26d8c071a3d56de1f0ec5b38114edc4777db7ff7bc0ac2"
+      hash "db220ec3427abf008143f09f452b04f02a7674b96b7c364d02585f2f308d6c81"
     }
-    hash "4a5117053a68d15b15d2377214b04a87073c3afb01f427486d6964e69a7d83e0"
+    hash "f881f625bee465418f5e68c0a2ba748bc11c354db7a2dbf3242191b18b54520c"
   }
-  credit "(" ["Pub. L. 108–447, div. G, title I, § 10" -> "/us/pl/108/447/dG/tI/s10"] ", Dec. 8, 2004, " ["118 Stat. 3170" -> "/us/stat/118/3170"] "; " ["Pub. L. 109–289, div. B, title II, § 20701(c)(1)" -> "/us/pl/109/289/dB/tII/s20701/c/1"] ", as added " ["Pub. L. 110–5, § 2" -> "/us/pl/110/5/s2"] ", Feb. 15, 2007, " ["121 Stat. 38" -> "/us/stat/121/38"] "; " ["Pub. L. 116–260, div. FF, title IV, § 401(a)" -> "/us/pl/116/260/dFF/tIV/s401/a"] ", Dec. 27, 2020, " ["134 Stat. 3134" -> "/us/stat/134/3134"] "; " ["Pub. L. 119–37, div. C, title II, § 213(a)" -> "/us/pl/119/37/dC/tII/s213/a"] ", Nov. 12, 2025, " ["139 Stat. 585" -> "/us/stat/139/585"] ".)"
+  credit "(" ["Pub. L. 108–447, div. G, title I, § 10" -> "/us/pl/108/447/dG/tI/s10"] ", Dec. 8, 2004, " ["118 Stat. 3170" -> "/us/stat/118/3170"] "; " ["Pub. L. 109–289, div. B, title II, § 20701(c)(1)" -> "/us/pl/109/289/dB/tII/s20701/c/1"] ", as added " ["Pub. L. 110–5, § 2" -> "/us/pl/110/5/s2"] ", Feb. 15, 2007, " ["121 Stat. 38" -> "/us/stat/121/38"] "; " ["Pub. L. 116–260, div. FF, title IV, § 401(a)" -> "/us/pl/116/260/dFF/tIV/s401/a"] ", Dec. 27, 2020, " ["134 Stat. 3134" -> "/us/stat/134/3134"] "; " ["Pub. L. 119–37, div. C, title II, § 213(a)" -> "/us/pl/119/37/dC/tII/s213/a"] ", Nov. 12, 2025, " ["139 Stat. 585" -> "/us/stat/139/585"] "; " ["Pub. L. 119–75, div. H, § 105" -> "/us/pl/119/75/dH/s105"] ", Feb. 3, 2026, " ["140 Stat. 629" -> "/us/stat/140/629"] ".)"
   note "/us/usc/t2/s6628/note/editorialNotes/nolaw/codification" editorial {
     group editorialNotes
     topic "codification"
@@ -421,21 +122,22 @@ module "/us/usc/t2/s6628" {
     p "Section is from the Legislative Branch Appropriations Act, 2005, which is div. G of the Consolidated Appropriations Act, 2005."
     hash "37db1f0eb003a0b1c2191316f33ef26422ba166836e2633c91cb3d4424f460d5"
   }
-  note "/us/usc/t2/s6628/note/editorialNotes/pl.119.37/amendments" editorial {
+  note "/us/usc/t2/s6628/note/editorialNotes/pl.119.75/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
-    p "2025—Subsec. (a)(2), (3). " ["Pub. L. 119–37, § 213(a)(1)(B)" -> "/us/pl/119/37/s213/a/1/B"] ", (C), added par. (2) and redesignated former par. (2) as (3). Former par. (3) redesignated (5)."
-    p "Subsec. (a)(4) to (7). " ["Pub. L. 119–37, § 213(a)(1)(A)" -> "/us/pl/119/37/s213/a/1/A"] ", (D), added par. (4) and redesignated former pars. (3) to (5) as (5) to (7), respectively. Former pars. (6) and (7) redesignated (8) and (9), respectively."
-    p "Subsec. (a)(8). " ["Pub. L. 119–37, § 213(a)(1)(A)" -> "/us/pl/119/37/s213/a/1/A"] ", (E), redesignated par. (6) as (8), struck it out, and added a new par. (8). Prior to amendment, such par. defined “Senate data”."
-    p "Subsec. (a)(9). " ["Pub. L. 119–37, § 213(a)(1)(A)" -> "/us/pl/119/37/s213/a/1/A"] ", (F), redesignated par. (7) as (9), inserted “(without regard to whether the Senator is acting in his or her official capacity, including acting in a personal capacity and acting through his or her campaign for elected office)” after “a Senator” and “(whether acting in his or her personal or official capacity)” after “an officer of the Senate”, and substituted “(whether acting in his or her personal or official capacity); and” for period at end."
-    p "Subsec. (a)(10). " ["Pub. L. 119–37, § 213(a)(1)(G)" -> "/us/pl/119/37/s213/a/1/G"] ", added par. (10)."
-    p "Subsec. (c). " ["Pub. L. 119–37, § 213(a)(3)" -> "/us/pl/119/37/s213/a/3"] ", added subsec. (c) and struck out former subsec. (c) which related to notification of legal processes seeking disclosure of Senate data."
-    p "Subsec. (d). " ["Pub. L. 119–37, § 213(a)(3)" -> "/us/pl/119/37/s213/a/3"] ", added subsec. (d). Former subsec. (d) redesignated (e)."
-    p "Subsecs. (e) to (i). " ["Pub. L. 119–37, § 213(a)(2)" -> "/us/pl/119/37/s213/a/2"] ", redesignated subsecs. (d) to (h) as (e) to (i), respectively."
+    p "2026—" ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] ", repealed " ["section 213 of title II of div. C of Pub. L. 119–37" -> "/us/pl/119/37/dC/tII/s213"] " and provided that the amendments made by that section shall have no force or effect. See 2025 Amendment notes below."
+    p "2025—Subsec. (a)(2), (3). " ["Pub. L. 119–37, § 213(a)(1)(B)" -> "/us/pl/119/37/s213/a/1/B"] ", (C), which added par. (2) defining “covered data” and redesignated former par. (2) as (3), was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsec. (a)(4) to (7). " ["Pub. L. 119–37, § 213(a)(1)(A)" -> "/us/pl/119/37/s213/a/1/A"] ", (D), which added par. (4) defining “legal process”and redesignated former pars. (3) to (5) as (5) to (7), respectively, was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsec. (a)(8). " ["Pub. L. 119–37, § 213(a)(1)(A)" -> "/us/pl/119/37/s213/a/1/A"] ", (E), which redesignated par. (6) as (8), struck it out, and added a new par. (8) defining “Senate data”, was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsec. (a)(9). " ["Pub. L. 119–37, § 213(a)(1)(A)" -> "/us/pl/119/37/s213/a/1/A"] ", (F), which redesignated par. (7) as (9), inserted “(without regard to whether the Senator is acting in his or her official capacity, including acting in a personal capacity and acting through his or her campaign for elected office)” after “a Senator” and “(whether acting in his or her personal or official capacity)” after “an officer of the Senate”, and substituted “(whether acting in his or her personal or official capacity); and” for period at end, was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsec. (a)(10). " ["Pub. L. 119–37, § 213(a)(1)(G)" -> "/us/pl/119/37/s213/a/1/G"] ", which added par. (10) defining “target of a criminal investigation”, was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsec. (c). " ["Pub. L. 119–37, § 213(a)(3)" -> "/us/pl/119/37/s213/a/3"] ", which added subsec. (c) relating to notification by providers and the Office of the SAA of legal processes seeking disclosure of Senate data, and struck out former subsec. (c), was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsec. (d). " ["Pub. L. 119–37, § 213(a)(3)" -> "/us/pl/119/37/s213/a/3"] ", which added subsec. (d) relating to allowing Senators to bring a civil action against the United States and obtain relief for certain disclosures of Senate data, was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
+    p "Subsecs. (e) to (i). " ["Pub. L. 119–37, § 213(a)(2)" -> "/us/pl/119/37/s213/a/2"] ", which redesignated subsecs. (d) to (h) as (e) to (i), respectively, was repealed by " ["Pub. L. 119–75, § 105" -> "/us/pl/119/75/s105"] "."
     p "2020—" ["Pub. L. 116–260" -> "/us/pl/116/260"] " added subsecs. (a) to (g), redesignated former subsec. (b) as (h), and struck out former subsec. (a). Prior to amendment, text of subsec. (a) read as follows: “The Office of the Sergeant at Arms and Doorkeeper of the United States Senate, and any officer, employee, or agent of the Office, shall not be treated as acquiring possession, custody, or control of any electronic mail or other electronic communication, data, or information by reason of its being transmitted, processed, or stored (whether temporarily or otherwise) through the use of an electronic system established, maintained, or operated, or the use of electronic services provided, in whole or in part by the Office.”"
     p "2007—" ["Pub. L. 109–289, § 20701(c)(1)" -> "/us/pl/109/289/s20701/c/1"] ", as added by " ["Pub. L. 110–5" -> "/us/pl/110/5"] ", designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
-    hash "9fd7afe9c979ac9e0dca2f4b7fb86f13f4102f18d20a9fcd5650d487cf4a3aec"
+    hash "855e6627e02e927de036ef5a0f9733342657e415602afcba24a1863cc0b85621"
   }
   note "/us/usc/t2/s6628/note/statutoryNotes/pl.116.260/effective-date-of-2020-amendment" enacted {
     group statutoryNotes
@@ -480,33 +182,12 @@ module "/us/usc/t2/s6628" {
     }
     hash "adbca9a5c98c01ba2cf31458361d9a55ca5d1be92e74a924c482bdf3e352bf8b"
   }
-  note "/us/usc/t2/s6628/note/statutoryNotes/pl.119.37/limited-retroactive-applicability" enacted {
+  note "/us/usc/t2/s6628/note/statutoryNotes/pl.119.37/limited-retroactive-applicability" editorial {
     group statutoryNotes
     topic "miscellaneous"
     heading "Limited Retroactive Applicability"
-    p ["Pub. L. 119–37, div. C, title II, § 213(b)" -> "/us/pl/119/37/dC/tII/s213/b"] ", Nov. 12, 2025, " ["139 Stat. 589" -> "/us/stat/139/589"] ", provided that:"
-    quoted "/us/pl/119/37/dC/tII/s213/b" {
-      level paragraph {
-        num "1" "“(1)"
-        heading "In general.—"
-        content "The amendments made by this section [amending this section] shall apply to any acquisition, subpoena, search, accessing, or disclosure of Senate data (as defined in section 10(a) of the Legislative Branch Appropriations Act, 2005 (" ["2 U.S.C. 6628(a)" -> "/us/usc/t2/s6628/a"] "), as amended by this section), and to any failure to disclose such an acquisition, subpoena, search, accessing, or disclosure, occurring on or after January 1, 2022."
-      }
-      level paragraph {
-        num "2" "“(2)"
-        heading "Period of limitations.—"
-        level subparagraph {
-          num "A" "“(A)"
-          heading "Definition.—"
-          content "In this paragraph, the term ‘violation of section 10’ has the meaning given the term ‘violation of this section’ in subsection (d) of section 10 of the Legislative Branch Appropriations Act, 2005 (" ["2 U.S.C. 6628" -> "/us/usc/t2/s6628"] "), as added by this section."
-        }
-        level subparagraph {
-          num "B" "“(B)"
-          heading "Period.—"
-          content "With respect to any violation of section 10 with respect to which the applicable Senator first obtained actual notice of the violation of section 10 before the date of enactment of this Act [Nov. 12, 2025], a civil action under subsection (d) of section 10 of the Legislative Branch Appropriations Act, 2005 (" ["2 U.S.C. 6628" -> "/us/usc/t2/s6628"] "), as added by this section, may not be commenced later than 5 years after the date of enactment of this Act.”"
-        }
-      }
-    }
-    hash "55a3eb5f52c763865e661bdb533e6b77fba694febf1bd1fbbd695a60f33e26cb"
+    p ["Pub. L. 119–37, div. C, title II, § 213(b)" -> "/us/pl/119/37/dC/tII/s213/b"] ", Nov. 12, 2025, " ["139 Stat. 589" -> "/us/stat/139/589"] ", which allowed for limited retroactive applicability of the amendments made by " ["section 213(a) of Pub. L. 119–37" -> "/us/pl/119/37/s213/a"] ", was repealed by " ["Pub. L. 119–75, div. H, § 105" -> "/us/pl/119/75/dH/s105"] ", Feb. 3, 2026, " ["140 Stat. 629" -> "/us/stat/140/629"] "."
+    hash "305646820e10d25454fdccdbe42bddde3c7b99633f8b1c9cf712a69c17cbacfa"
   }
   definition "/us/usc/t2/s6628/a/1" {
     term "agent of the Office of the SAA"
@@ -516,13 +197,6 @@ module "/us/usc/t2/s6628" {
     basis restated
   }
   definition "/us/usc/t2/s6628/a/2" {
-    term "covered data"
-    kind means
-    words "In this section"
-    region "/us/usc/t2/s6628"
-    basis restated
-  }
-  definition "/us/usc/t2/s6628/a/3" {
     term "electronic communication service"
     kind borrowed
     words "In this section"
@@ -530,28 +204,21 @@ module "/us/usc/t2/s6628" {
     basis restated
     borrowed_from "/us/usc/t18/s2510"
   }
-  definition "/us/usc/t2/s6628/a/4" {
-    term "legal process"
-    kind does_not_include
-    words "In this section"
-    region "/us/usc/t2/s6628"
-    basis restated
-  }
-  definition "/us/usc/t2/s6628/a/5" {
+  definition "/us/usc/t2/s6628/a/3" {
     term "Office of the SAA"
     kind means
     words "In this section"
     region "/us/usc/t2/s6628"
     basis restated
   }
-  definition "/us/usc/t2/s6628/a/6" {
+  definition "/us/usc/t2/s6628/a/4" {
     term "provider for a Senate office"
     kind means
     words "In this section"
     region "/us/usc/t2/s6628"
     basis restated
   }
-  definition "/us/usc/t2/s6628/a/7" {
+  definition "/us/usc/t2/s6628/a/5" {
     term "remote computing service"
     kind borrowed
     words "In this section"
@@ -559,38 +226,24 @@ module "/us/usc/t2/s6628" {
     basis restated
     borrowed_from "/us/usc/t18/s2711"
   }
-  definition "/us/usc/t2/s6628/a/9" {
+  definition "/us/usc/t2/s6628/a/6" {
+    term "Senate data"
+    kind means
+    words "In this section"
+    condition "with respect to a Senate office"
+    region "/us/usc/t2/s6628"
+    basis restated
+  }
+  definition "/us/usc/t2/s6628/a/7" {
     term "Senate office"
     kind means
     words "In this section"
     region "/us/usc/t2/s6628"
     basis restated
   }
-  definition "/us/usc/t2/s6628/a/10" {
-    term "target of a criminal investigation"
-    kind means
-    words "In this section"
-    region "/us/usc/t2/s6628"
-    basis restated
-  }
-  definition "/us/usc/t2/s6628/d/1/A" {
-    term "instance"
-    kind means
-    words "In this subsection"
-    condition "with respect to a violation of this section"
-    region "/us/usc/t2/s6628/d"
-    basis restated
-  }
-  definition "/us/usc/t2/s6628/d/1/B" {
-    term "violation of this section"
-    kind means
-    words "In this subsection"
-    region "/us/usc/t2/s6628/d"
-    basis restated
-  }
   layers {
-    operative "4a5117053a68d15b15d2377214b04a87073c3afb01f427486d6964e69a7d83e0"
-    enacted "364344d098f4c43adf6ac1ccc89e4919675d809d5f2877d646bb4404518c2fae"
-    editorial "bbea380cbf03033b6fcd1554a3b31c21e3dcd357a5a898a00f031712977ff1df"
+    operative "f881f625bee465418f5e68c0a2ba748bc11c354db7a2dbf3242191b18b54520c"
+    enacted "76f41a0e76f04226b90e722caa59fb6b03cd14dfadb68a93ac672392b8ede2b0"
+    editorial "965adc0876370db660add966e51028a85f7513f31bde70f9161950efb731c83f"
   }
 }

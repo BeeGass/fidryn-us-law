@@ -313,8 +313,8 @@ module "/us/usc/t42/s1395w–22" {
         provision "/us/usc/t42/s1395w–22/c/1/C" subparagraph {
           num "C" "(C)"
           heading "Access"
-          content "The number, mix, and distribution of plan providers, out-of-network coverage (if any) provided by the plan, and any point-of-service option (including the supplemental premium for such option)."
-          hash "b6d256910836b964fe2979943983cfd689e5c02cf2754377a3254dd996308d71"
+          content "The number, mix, and distribution of plan providers, out-of-network coverage (if any) provided by the plan, any point-of-service option (including the supplemental premium for such option), and, in the case of a specified MA plan (as defined in paragraph (3)(C)), for plan year 2028 and subsequent plan years, the information described in paragraph (3)(B)."
+          hash "6e3e9d152767492fb2c27369b2307310fad4ff0dd3803a9cae18893701a9a336"
         }
         provision "/us/usc/t42/s1395w–22/c/1/D" subparagraph {
           num "D" "(D)"
@@ -382,7 +382,7 @@ module "/us/usc/t42/s1395w–22" {
           content "A description of the organization’s quality improvement program under subsection (e)."
           hash "090d772612ae23d894b0c2c8a8e26081f2f2a9eaf49ca00e4bff09acd2c669fd"
         }
-        hash "85474ab2f4a0e94581597f9d7f65ae30a00a04e5ec981f6841ac93b14c96f6d0"
+        hash "91e87ff007e33794fe7f47420e4e5178e1aa8a5ea538e6bbd94bc786dd74c46c"
       }
       provision "/us/usc/t42/s1395w–22/c/2" paragraph {
         num "2" "(2)"
@@ -410,7 +410,60 @@ module "/us/usc/t42/s1395w–22" {
         }
         hash "1a4b199a161611df597d3e3dbf717130d3ddfd21a426bc2614e77ed21d70676c"
       }
-      hash "d034eb63bcffa26a29fe388a5534e4527e01a44c9eee15f9d6f809e6e7508fa2"
+      provision "/us/usc/t42/s1395w–22/c/3" paragraph {
+        num "3" "(3)"
+        heading "Provider directory accuracy"
+        provision "/us/usc/t42/s1395w–22/c/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "For plan year 2028 and subsequent plan years, each MA organization offering a specified MA plan (as defined in subparagraph (C)) shall, for each such plan offered by the organization—"
+          provision "/us/usc/t42/s1395w–22/c/3/A/i" clause {
+            num "i" "(i)"
+            content "maintain, on a publicly available internet website, an accurate provider directory that includes the information described in subparagraph (B);"
+            hash "1e4345bcb69a06d3a2aff242bc01113af52988c3719e0516aec5c32986fb3707"
+          }
+          provision "/us/usc/t42/s1395w–22/c/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "not less frequently than once every 90 days (or, in the case of a hospital or any other facility determined appropriate by the Secretary, at a lesser frequency specified by the Secretary but in no case less frequently than once every 12 months), verify the provider directory information of each provider listed in such directory and, if applicable, update such information;"
+            hash "5f288c66bcd394ee963ec51c97e2615f8132bcc2e615293e4974bdf8108209ab"
+          }
+          provision "/us/usc/t42/s1395w–22/c/3/A/iii" clause {
+            num "iii" "(iii)"
+            content "if the organization is unable to verify such information with respect to a provider, include in such directory an indication that the information of such provider may not be up to date; and"
+            hash "399bb271ff4e3657fd15f490acf58c648b10cff66a4221901da4c8038fb2d3d0"
+          }
+          provision "/us/usc/t42/s1395w–22/c/3/A/iv" clause {
+            num "iv" "(iv)"
+            content "remove a provider from such directory within 5 business days if the organization determines that the provider is no longer a provider participating in the network of such plan."
+            hash "2ea566cf0bfcdf9a3628198229ecce21e15afafbf07d69393078c3cd9c90835c"
+          }
+          hash "787506014199c1db278aaaef88d2e52b68712229273b2c19459a22321798912d"
+        }
+        provision "/us/usc/t42/s1395w–22/c/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Provider directory information"
+          content "The information described in this subparagraph is information enrollees may need to access covered benefits from a provider with which such organization offering such plan has an agreement for furnishing items and services covered under such plan, such as name, specialty, contact information, primary office or facility addresses where items or services are furnished, whether the provider is accepting new patients, accommodations for people with disabilities, cultural and linguistic capabilities, and telehealth capabilities."
+          hash "ae9e1c80d677e07b2ca0a496337763a7340e71282b84046da92bb601f369532f"
+        }
+        provision "/us/usc/t42/s1395w–22/c/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Specified MA plan"
+          chapeau "In this paragraph, the term “specified MA plan” means—"
+          provision "/us/usc/t42/s1395w–22/c/3/C/i" clause {
+            num "i" "(i)"
+            content "a network-based plan (as defined in subsection (d)(5)(C)); or"
+            hash "9cce895937537f1c6c2aaa8cf427fa911e08f012d60fb1dd0b76cf1291abcba2"
+          }
+          provision "/us/usc/t42/s1395w–22/c/3/C/ii" clause {
+            num "ii" "(ii)"
+            content "a Medicare Advantage private fee-for-service plan (as defined in " ["section 1395w–28(b)(2) of this title" -> "/us/usc/t42/s1395w–28/b/2"] ") that meets the access standards under subsection (d)(4), in whole or in part, through entering into contracts or agreements as provided for under subparagraph (B) of such subsection."
+            hash "e8079ab0c17d7688ddf5cdd17b614d67e2c704aa2aa44fcbe089a0ca2db2be17"
+          }
+          hash "3bc19b1d50adb074ab84d19308f31112c5f1305f959324c5a0e364d25ba11622"
+        }
+        hash "4dce302d8173d8aefef8ee6f1d6836b3b3486015839dcfe3b08da8b566bdba8c"
+      }
+      hash "960da83aad923a2e8f621c64bb44dd5087987019efb138d8a17698e8b0d58a0f"
     }
     provision "/us/usc/t42/s1395w–22/d" subsection {
       num "d" "(d)"
@@ -439,15 +492,20 @@ module "/us/usc/t42/s1395w–22" {
           }
           provision "/us/usc/t42/s1395w–22/d/1/C/ii" clause {
             num "ii" "(ii)"
-            content "the services were renal dialysis services and were provided other than through the organization because the individual was temporarily out of the plan’s service area, or"
-            hash "95cff6409c51def691e5e18f4b0870e1e243c38a731ac1bcf995e56acca9e4c1"
+            content "the services were renal dialysis services and were provided other than through the organization because the individual was temporarily out of the plan’s service area,"
+            hash "b52af006f241b44ebdf10e2e34ada3aa33a6ea4a756f83fc8bd911037de62327"
           }
           provision "/us/usc/t42/s1395w–22/d/1/C/iii" clause {
             num "iii" "(iii)"
-            content "the services are maintenance care or post-stabilization care covered under the guidelines established under paragraph (2);"
-            hash "9ddf68966959d51109c0b7cffaae6cdac076a7e89df9f0dff774a941118355c4"
+            content "the services are maintenance care or post-stabilization care covered under the guidelines established under paragraph (2), or"
+            hash "fe3fd43407904776fc55f3a83e7bdfaf9ec84c6a5357bad53d36f6d19cc7f0a9"
           }
-          hash "347eb55be15420fa0d83acea5683c629a73af38366ca543f2b55deae2e4e20dd"
+          provision "/us/usc/t42/s1395w–22/d/1/C/iv" clause {
+            num "iv" "(iv)"
+            content "for plan year 2028 and subsequent plan years, in the case of a specified MA plan (as defined in subsection (c)(3)(C)), the services were furnished by a provider that was not participating in the network of such plan but was listed in the provider directory of such plan on the date on which the appointment was made, as described in paragraph (7)(A);"
+            hash "2928e8e5c2f780f1a4244d8182614b3459c9b034ac8ceced02de30fdfc517dc8"
+          }
+          hash "d4f94cf292155354541df5328bc9dea24609233d5c9ec0c156e8f5987794056b"
         }
         provision "/us/usc/t42/s1395w–22/d/1/D" subparagraph {
           num "D" "(D)"
@@ -459,7 +517,7 @@ module "/us/usc/t42/s1395w–22" {
           content "coverage is provided for emergency services (as defined in paragraph (3)) without regard to prior authorization or the emergency care provider’s contractual relationship with the organization."
           hash "d3a9aa17b4d120b5edc28d5a3d266a120ebbd9d7a5792e9f73b3411e90912249"
         }
-        hash "05ccba702b2de71ca1aad131cbbdf4c46a5a8ebcbbfdfcf0b173354458558a78"
+        hash "b4c27f77c86898f2c0600eada7ea7a32e3f6ef5b02d4461f41f0cf250a938b75"
       }
       provision "/us/usc/t42/s1395w–22/d/2" paragraph {
         num "2" "(2)"
@@ -582,7 +640,49 @@ module "/us/usc/t42/s1395w–22" {
         content "For plan year 2011 and subsequent plan years, in the case of a Medicare Advantage private fee-for-service plan that is described in paragraph (1) or (2) of " ["section 1395w–27(i) of this title" -> "/us/usc/t42/s1395w–27/i"] ", the plan shall meet the access standards under paragraph (4) only through entering into written contracts as provided for under subparagraph (B) of such paragraph and not, in whole or in part, through the establishment of payment rates meeting the requirements under subparagraph (A) of such paragraph."
         hash "b59520211e94d88226a61e71535f58799abb228ab0d20a09d69f5eaae82d2e63"
       }
-      hash "8360484b0af7178704ac04c7d48d3e25f6c61cf71dcd24dddd27998e35084ba8"
+      provision "/us/usc/t42/s1395w–22/d/7" paragraph {
+        num "7" "(7)"
+        heading "Cost sharing for services furnished based on reliance on incorrect provider directory information"
+        provision "/us/usc/t42/s1395w–22/d/7/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "For plan year 2028 and subsequent plan years, if an enrollee in a specified MA plan (as defined in subsection (c)(3)(C)) is furnished an item or service by a provider that is not participating in the network of such plan but is listed in the provider directory of such plan (as required to be provided to an enrollee pursuant to subsection (c)(1)(C)) on the date on which the appointment is made, and if such item or service would otherwise be covered under such plan if furnished by a provider that is participating in the network of such plan, the MA organization offering such plan shall ensure that the enrollee is only responsible for the lesser of—"
+          provision "/us/usc/t42/s1395w–22/d/7/A/i" clause {
+            num "i" "(i)"
+            content "the amount of cost sharing that would apply if such provider had been participating in the network of such plan; or"
+            hash "c956ba6548e91313d6765cefb07ec899537e4c6680c9fefa69a07455d9aab241"
+          }
+          provision "/us/usc/t42/s1395w–22/d/7/A/ii" clause {
+            num "ii" "(ii)"
+            content "the amount of cost sharing that would otherwise apply (without regard to this subparagraph)."
+            hash "0915005fbe6b5f8c4a397194c72121e28c7de891c1d544aef86ffd47e3c4af7d"
+          }
+          hash "939e921122ddaf29076367fa5bc064319fccbb5012e9bdcb9db8b5883bd2cf31"
+        }
+        provision "/us/usc/t42/s1395w–22/d/7/B" subparagraph {
+          num "B" "(B)"
+          heading "Notification requirement"
+          chapeau "For plan year 2028 and subsequent plan years, each MA organization that offers a specified MA plan shall—"
+          provision "/us/usc/t42/s1395w–22/d/7/B/i" clause {
+            num "i" "(i)"
+            content "notify enrollees of their cost-sharing protections under this paragraph and make such notifications, to the extent practicable, by not later than the first day of an annual, coordinated election period under " ["section 1395w–21(e)(3) of this title" -> "/us/usc/t42/s1395w–21/e/3"] " with respect to a year;"
+            hash "5364788f7db23470392e33da7e038a29002c66589d9f77e431533fdd65c6046e"
+          }
+          provision "/us/usc/t42/s1395w–22/d/7/B/ii" clause {
+            num "ii" "(ii)"
+            content "include information regarding such cost-sharing protections in the provider directory of each specified MA plan offered by the MA organization.; and"
+            hash "3e39156b2e67d2bc3603146c70282f50616d5e801c40b00b768cda549d3adb9d"
+          }
+          provision "/us/usc/t42/s1395w–22/d/7/B/iii" clause {
+            num "iii" "(iii)"
+            content "notify enrollees of their cost-sharing protections under this paragraph in the first explanation of benefits issued in a plan year."
+            hash "05081491228865c436f2f4e3740569efd848f9eb2d1f6bac5a9045b87a88a659"
+          }
+          hash "d704be9d60058fb99784f3704abde4be14a9e5e71b3168f7e4228373f710eb5c"
+        }
+        hash "1cc2d5ca2cae0ec158901bb49b157aad1e8a50a5651bcfe9033f232097151c11"
+      }
+      hash "ddcef607c1c0b3c2ca0ce6f663c7d0fe5968f01cd5f19aed204d4e29e2408011"
     }
     provision "/us/usc/t42/s1395w–22/e" subsection {
       num "e" "(e)"
@@ -1351,9 +1451,9 @@ module "/us/usc/t42/s1395w–22" {
       }
       hash "d0ea619fd0d43366f4a874fb3bcb1706f087b009638106a8bf8372f37eea6af7"
     }
-    hash "c12f802ed885e49a398f0281899b9e128af99b695f2877a9f14e46f314ef3ba6"
+    hash "b3584e19c201ac77c89b1e776ed4cf2e824cd6cb0092af001272ce492bf410d1"
   }
-  credit "(" ["Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", title XVIII, § 1852, as added " ["Pub. L. 105–33, title IV, § 4001" -> "/us/pl/105/33/tIV/s4001"] ", Aug. 5, 1997, " ["111 Stat. 286" -> "/us/stat/111/286"] "; amended " ["Pub. L. 106–113, div. B, § 1000(a)(6) [title III, § 321(k)(6)(B), title V, §§ 518, 520(a)]" -> "/us/pl/106/113/dB/s1000/a/6/tIII/tV/s518"] ", Nov. 29, 1999, " ["113 Stat. 1536" -> "/us/stat/113/1536"] ", 1501A–367, 1501A–384, 1501A–385; " ["Pub. L. 106–554, § 1(a)(6) [title V, § 521(b), title VI, §§ 611(b), 615, 616, 621(a)]" -> "/us/pl/106/554/s1/a/6/tV/tVI/s611/b"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–543, 2763A–560, 2763A–561, 2763A–564; " ["Pub. L. 108–173, title I, § 102(b)" -> "/us/pl/108/173/tI/s102/b"] ", title II, §§ 211(j), 221(d)(3), 222(a)(2), (3), (h), (l)(1), 233(a)(1), (2), (c), title VII, § 722(a), (b), title IX, §§ 900(e)(1)(F), 940(b)(2)(A), 948(b)(2), Dec. 8, 2003, " ["117 Stat. 2153" -> "/us/stat/117/2153"] ", 2180, 2193, 2195, 2196, 2204, 2206, 2209, 2347, 2348, 2371, 2417, 2426; " ["Pub. L. 110–275, title I" -> "/us/pl/110/275/tI"] ", §§ 125(b)(6), 162(a)(1)–(3)(A), 163(a), (b), 164(f)(1), 165(a), July 15, 2008, " ["122 Stat. 2519" -> "/us/stat/122/2519"] ", 2569–2571, 2574, 2575; " ["Pub. L. 111–148, title III, § 3202(a)(1)" -> "/us/pl/111/148/tIII/s3202/a/1"] ", Mar. 23, 2010, " ["124 Stat. 454" -> "/us/stat/124/454"] "; " ["Pub. L. 114–255, div. C, title XVII, § 17006(a)(2)(A)" -> "/us/pl/114/255/dC/tXVII/s17006/a/2/A"] ", (c)(1), Dec. 13, 2016, " ["130 Stat. 1334" -> "/us/stat/130/1334"] ", 1335; " ["Pub. L. 115–123, div. E, title III" -> "/us/pl/115/123/dE/tIII"] ", §§ 50322(a), 50323(a), Feb. 9, 2018, " ["132 Stat. 201" -> "/us/stat/132/201"] ", 202; " ["Pub. L. 115–271, title VI, § 6103(a)" -> "/us/pl/115/271/tVI/s6103/a"] ", Oct. 24, 2018, " ["132 Stat. 4005" -> "/us/stat/132/4005"] "; " ["Pub. L. 116–127, div. F, § 6003(a)" -> "/us/pl/116/127/dF/s6003/a"] ", Mar. 18, 2020, " ["134 Stat. 203" -> "/us/stat/134/203"] "; " ["Pub. L. 116–136, div. A, title III, § 3713(c)" -> "/us/pl/116/136/dA/tIII/s3713/c"] ", Mar. 27, 2020, " ["134 Stat. 423" -> "/us/stat/134/423"] "; " ["Pub. L. 117–169, title I, § 11001(b)(1)(B)" -> "/us/pl/117/169/tI/s11001/b/1/B"] ", Aug. 16, 2022, " ["136 Stat. 1851" -> "/us/stat/136/1851"] ".)"
+  credit "(" ["Aug. 14, 1935, ch. 531" -> "/us/act/1935-08-14/ch531"] ", title XVIII, § 1852, as added " ["Pub. L. 105–33, title IV, § 4001" -> "/us/pl/105/33/tIV/s4001"] ", Aug. 5, 1997, " ["111 Stat. 286" -> "/us/stat/111/286"] "; amended " ["Pub. L. 106–113, div. B, § 1000(a)(6) [title III, § 321(k)(6)(B), title V, §§ 518, 520(a)]" -> "/us/pl/106/113/dB/s1000/a/6/tIII/tV/s518"] ", Nov. 29, 1999, " ["113 Stat. 1536" -> "/us/stat/113/1536"] ", 1501A–367, 1501A–384, 1501A–385; " ["Pub. L. 106–554, § 1(a)(6) [title V, § 521(b), title VI, §§ 611(b), 615, 616, 621(a)]" -> "/us/pl/106/554/s1/a/6/tV/tVI/s611/b"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–543, 2763A–560, 2763A–561, 2763A–564; " ["Pub. L. 108–173, title I, § 102(b)" -> "/us/pl/108/173/tI/s102/b"] ", title II, §§ 211(j), 221(d)(3), 222(a)(2), (3), (h), (l)(1), 233(a)(1), (2), (c), title VII, § 722(a), (b), title IX, §§ 900(e)(1)(F), 940(b)(2)(A), 948(b)(2), Dec. 8, 2003, " ["117 Stat. 2153" -> "/us/stat/117/2153"] ", 2180, 2193, 2195, 2196, 2204, 2206, 2209, 2347, 2348, 2371, 2417, 2426; " ["Pub. L. 110–275, title I" -> "/us/pl/110/275/tI"] ", §§ 125(b)(6), 162(a)(1)–(3)(A), 163(a), (b), 164(f)(1), 165(a), July 15, 2008, " ["122 Stat. 2519" -> "/us/stat/122/2519"] ", 2569–2571, 2574, 2575; " ["Pub. L. 111–148, title III, § 3202(a)(1)" -> "/us/pl/111/148/tIII/s3202/a/1"] ", Mar. 23, 2010, " ["124 Stat. 454" -> "/us/stat/124/454"] "; " ["Pub. L. 114–255, div. C, title XVII, § 17006(a)(2)(A)" -> "/us/pl/114/255/dC/tXVII/s17006/a/2/A"] ", (c)(1), Dec. 13, 2016, " ["130 Stat. 1334" -> "/us/stat/130/1334"] ", 1335; " ["Pub. L. 115–123, div. E, title III" -> "/us/pl/115/123/dE/tIII"] ", §§ 50322(a), 50323(a), Feb. 9, 2018, " ["132 Stat. 201" -> "/us/stat/132/201"] ", 202; " ["Pub. L. 115–271, title VI, § 6103(a)" -> "/us/pl/115/271/tVI/s6103/a"] ", Oct. 24, 2018, " ["132 Stat. 4005" -> "/us/stat/132/4005"] "; " ["Pub. L. 116–127, div. F, § 6003(a)" -> "/us/pl/116/127/dF/s6003/a"] ", Mar. 18, 2020, " ["134 Stat. 203" -> "/us/stat/134/203"] "; " ["Pub. L. 116–136, div. A, title III, § 3713(c)" -> "/us/pl/116/136/dA/tIII/s3713/c"] ", Mar. 27, 2020, " ["134 Stat. 423" -> "/us/stat/134/423"] "; " ["Pub. L. 117–169, title I, § 11001(b)(1)(B)" -> "/us/pl/117/169/tI/s11001/b/1/B"] ", Aug. 16, 2022, " ["136 Stat. 1851" -> "/us/stat/136/1851"] "; " ["Pub. L. 119–75, div. J, title II, § 6220(a)" -> "/us/pl/119/75/dJ/tII/s6220/a"] ", (b)(1), Feb. 3, 2026, " ["140 Stat. 656" -> "/us/stat/140/656"] ", 657.)"
   note "/us/usc/t42/s1395w–22/note/editorialNotes/pl.111.148/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -1363,10 +1463,14 @@ module "/us/usc/t42/s1395w–22" {
     p ["Section 1395w–104(c)(2)(E) of this title" -> "/us/usc/t42/s1395w–104/c/2/E"] ", referred to in subsec. (j)(7)(C), was redesignated " ["section 1395w–104(c)(2)(G) of this title" -> "/us/usc/t42/s1395w–104/c/2/G"] " by " ["Pub. L. 111–148, title X, § 10328(a)(1)" -> "/us/pl/111/148/tX/s10328/a/1"] ", Mar. 23, 2010, " ["124 Stat. 964" -> "/us/stat/124/964"] "."
     hash "f57113820c496b507ac928bc3e49d9ea6791ccf7add4507a3e0aea5161952429"
   }
-  note "/us/usc/t42/s1395w–22/note/editorialNotes/pl.117.169/amendments" editorial {
+  note "/us/usc/t42/s1395w–22/note/editorialNotes/pl.119.75/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (c)(1)(C). " ["Pub. L. 119–75, § 6220(a)(1)" -> "/us/pl/119/75/s6220/a/1"] ", substituted “plan, any” for “plan, and any” and inserted “, and, in the case of a specified MA plan (as defined in paragraph (3)(C)), for plan year 2028 and subsequent plan years, the information described in paragraph (3)(B)” before period at end."
+    p "Subsec. (c)(3). " ["Pub. L. 119–75, § 6220(a)(2)" -> "/us/pl/119/75/s6220/a/2"] ", added par. (3)."
+    p "Subsec. (d)(1)(C)(iv). " ["Pub. L. 119–75, § 6220(b)(1)(A)" -> "/us/pl/119/75/s6220/b/1/A"] ", added cl. (iv)."
+    p "Subsec. (d)(7). " ["Pub. L. 119–75, § 6220(b)(1)(B)" -> "/us/pl/119/75/s6220/b/1/B"] ", added par. (7)."
     p "2022—Subsec. (a)(1)(B)(iv)(VII), (VIII). " ["Pub. L. 117–169" -> "/us/pl/117/169"] " added subcl. (VII) and redesignated former subcl. (VII) as (VIII)."
     p "2020—Subsec. (a)(1)(B)(iv)(IV), (V). " ["Pub. L. 116–127, § 6003(a)(1)(B)" -> "/us/pl/116/127/s6003/a/1/B"] ", added subcls. (IV) and (V). Former subcl. (IV) redesignated (VI)."
     p "Subsec. (a)(1)(B)(iv)(VI). " ["Pub. L. 116–136, § 3713(c)(1)(B)" -> "/us/pl/116/136/s3713/c/1/B"] ", added subcl. (VI). Former subcl. (VI) redesignated (VII)."
@@ -1441,7 +1545,7 @@ module "/us/usc/t42/s1395w–22" {
     p "Subsec. (g)(3)(B)(ii). " ["Pub. L. 106–113, § 1000(a)(6) [title III, § 321(k)(6)(B)(ii)(II)]" -> "/us/pl/106/113/s1000/a/6/tIII/s321/k/6/B/ii/II"] ", inserted period at end."
     p "Subsec. (h)(2). " ["Pub. L. 106–113, § 1000(a)(6) [title III, § 321(k)(6)(B)(iii)]" -> "/us/pl/106/113/s1000/a/6/tIII/s321/k/6/B/iii"] ", substituted a semicolon for a comma before “and”."
     p "Subsec. (k)(2)(C)(ii). " ["Pub. L. 106–113, § 1000(a)(6) [title III, § 321(k)(6)(B)(iv)]" -> "/us/pl/106/113/s1000/a/6/tIII/s321/k/6/B/iv"] ", substituted “balance” for “balancing” before “billing under subparagraph (A) could” in introductory provisions."
-    hash "448d3086c97cc83164347ef68889afbcdad82c0c77a860eedc38d963d50aadff"
+    hash "0e2dd96dfeff1462a4058ceedf0bc40349f2ec59ad73cf7cdc042a14c8c5cf7d"
   }
   note "/us/usc/t42/s1395w–22/note/statutoryNotes/pl.108.173/change-of-name" editorial {
     group statutoryNotes
@@ -1540,6 +1644,50 @@ module "/us/usc/t42/s1395w–22" {
     }
     hash "ba1cb65bcfc95e7aace7ea03256318c9f2e439d5038e67c8c13356aafce33b57"
   }
+  note "/us/usc/t42/s1395w–22/note/statutoryNotes/pl.119.75/guidance-on-maintaining-accurate-provider-directories" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Guidance on Maintaining Accurate Provider Directories"
+    p ["Pub. L. 119–75, div. J, title II, § 6220(c)(1)" -> "/us/pl/119/75/dJ/tII/s6220/c/1"] ", (2), Feb. 3, 2026, " ["140 Stat. 660" -> "/us/stat/140/660"] ", provided that:"
+    quoted "/us/pl/119/75/dJ/tII/s6220/c/1" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "Stakeholder meeting.—"
+        level subparagraph {
+          num "A" "“(A)"
+          heading "In general.—"
+          content "Not later than 6 months after the date of enactment of this Act [Feb. 3, 2026], the Secretary of Health and Human Services (referred to in this subsection as the ‘Secretary’) shall hold a public meeting to receive input on approaches for maintaining accurate provider directories for Medicare Advantage plans under part C of title XVIII of the Social Security Act (" ["42 U.S.C. 1395w–21" -> "/us/usc/t42/s1395w–21"] " et seq.), including input on approaches for reducing administrative burden, such as data standardization, and best practices to maintain accurate provider directory information."
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          heading "Participants.—"
+          content "Participants of the meeting under subparagraph (A) shall include representatives from the Centers for Medicare & Medicaid Services and the Assistant Secretary for Technology Policy and Office of the National Coordinator for Health Information Technology. Such meeting shall be open to the public. To the extent practicable, the Secretary shall include health care providers, companies that specialize in relevant technologies, health insurers, and patient advocates."
+        }
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Guidance to medicare advantage organizations.—"
+        chapeau "Not later than 18 months after the date of enactment of this Act, the Secretary shall issue guidance to Medicare Advantage organizations offering Medicare Advantage plans under part C of title XVIII of the Social Security Act (" ["42 U.S.C. 1395w–21" -> "/us/usc/t42/s1395w–21"] " et seq.) on maintaining accurate provider directories for such plans, taking into consideration input received during the stakeholder meeting under paragraph (1). Such guidance may include the following, as determined appropriate by the Secretary:"
+        level subparagraph {
+          num "A" "“(A)"
+          content "Best practices for Medicare Advantage organizations on how to work with providers to maintain the accuracy of provider directories and reduce provider and Medicare Advantage organization burden with respect to maintaining the accuracy of provider directories."
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          content "Information on data sets and data sources with information that could be used by Medicare Advantage organizations to maintain accurate provider directories."
+        }
+        level subparagraph {
+          num "C" "“(C)"
+          content "Approaches for utilizing data sources maintained by Medicare Advantage organizations and publicly available data sets to maintain accurate provider directories."
+        }
+        level subparagraph {
+          num "D" "“(D)"
+          content "Information that may be useful to include in provider directories for Medicare beneficiaries to use in assessing plan networks when selecting a plan and accessing providers participating in plan networks during the plan year.”"
+        }
+      }
+    }
+    hash "30566485d986e334e98c20427d44cc9634a853de66e0cb877f8035ab52c05448"
+  }
   note "/us/usc/t42/s1395w–22/note/statutoryNotes/pl.116.127/implementation-of-2020-amendment" enacted {
     group statutoryNotes
     topic "miscellaneous"
@@ -1609,6 +1757,13 @@ module "/us/usc/t42/s1395w–22" {
     kind means
     words "In this subparagraph"
     region "/us/usc/t42/s1395w–22/a/3/D"
+    basis restated
+  }
+  definition "/us/usc/t42/s1395w–22/c/3/C" {
+    term "specified MA plan"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t42/s1395w–22/c/3"
     basis restated
   }
   definition "/us/usc/t42/s1395w–22/d/3/A" {
@@ -1691,8 +1846,8 @@ module "/us/usc/t42/s1395w–22" {
     basis unresolved
   }
   layers {
-    operative "c12f802ed885e49a398f0281899b9e128af99b695f2877a9f14e46f314ef3ba6"
-    enacted "c9ea5ac481d8909427a5d2c6bc4df324e5a69f85caed932ac8e372a04b446796"
-    editorial "3e9d92f92171e4b9a265ce67b12fb0d298aaabaae7ec0fc8151f1079b732e8cb"
+    operative "b3584e19c201ac77c89b1e776ed4cf2e824cd6cb0092af001272ce492bf410d1"
+    enacted "b78432007e8668a7c86b9dea7d05ee43553f9dd0c33f258bd66bc668876365f8"
+    editorial "b390c4396e7474f0e7be79133edbaa8fdd16e4c7b0c59a34057a4c69845ef92c"
   }
 }

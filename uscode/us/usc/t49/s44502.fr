@@ -112,7 +112,7 @@ module "/us/usc/t49/s44502" {
     }
     provision "/us/usc/t49/s44502/e" subsection {
       num "e" "(e)"
-      heading "Transfers of Air Traffic Systems.—"
+      heading mark "1" 1 "Transfers of Air Traffic Systems.—"
       provision "/us/usc/t49/s44502/e/1" paragraph {
         num "1" "(1)"
         heading "In general.—"
@@ -375,6 +375,20 @@ module "/us/usc/t49/s44502" {
     p "Amendment by " ["Pub. L. 103–429" -> "/us/pl/103/429"] " effective July 5, 1994, see " ["section 9 of Pub. L. 103–429" -> "/us/pl/103/429/s9"] ", set out as a note under " ["section 321 of this title" -> "/us/usc/t49/s321"] "."
     hash "9b44f70d75fbad6f267ccfac0ed4a870f2756608888541f72103878120ecb6fb"
   }
+  note "/us/usc/t49/s44502/note/statutoryNotes/pl.119.75/limitations-on-transfers-of-eligible-air-traffic-systems-or" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Limitations on Transfers of Eligible Air Traffic Systems or Equipment"
+    p ["Pub. L. 119–75, div. D, title I, § 119F" -> "/us/pl/119/75/dD/tI/s119F"] ", Feb. 3, 2026, " ["140 Stat. 341" -> "/us/stat/140/341"] ", provided that:"
+    quoted "/us/pl/119/75/dD/tI/s119F" {
+      p "“" ["Section 44502(e) of title 49" -> "/us/usc/t49/s44502/e"] ", United States Code, shall be applied by inserting the following after paragraph (4):"
+      p "“ ‘(5) Limitations.—"
+      p "“ ‘(A) Systems or equipment.—Eligible air traffic systems or equipment identified in subparagraphs (A) through (C) of paragraph (3) of this subsection to be transferred to the Administrator under this subsection must have been purchased by the transferor airport on or after October 5, 2018."
+      p "“ ‘(B) Other systems or equipment.—Eligible air traffic systems or equipment identified in subparagraph (D) of paragraph (3) of this subsection to be transferred to the Administrator under this subsection must have been purchased by the transferor airport on or after October 1, 2024."
+      p "“ ‘(6) Airports classified as a basic or local general aviation airport.—An airport that is categorized as a basic or local general aviation airport under the most recently published national plan of integrated airport systems under section 47103 may only transfer an eligible air traffic system or equipment under this subsection in accordance with the exception provided in paragraph (4) if such system or equipment was purchased by the transferor airport on or after October 1, 2024.’ ”"
+    }
+    hash "8c5b5335044fa7131fe32bf1c0356c9f299c275f85bfe31ecdf08cda91afdeb6"
+  }
   note "/us/usc/t49/s44502/note/statutoryNotes/pl.118.63/direct-hire-authority-utilization" enacted {
     group statutoryNotes
     topic "miscellaneous"
@@ -550,6 +564,7 @@ module "/us/usc/t49/s44502" {
       p "“That not later than March 31 of each fiscal year hereafter, the Administrator [of the Federal Aviation Administration] shall transmit to Congress a companion report that describes a comprehensive strategy for staffing, hiring, and training flight standards and aircraft certification staff in a format similar to the one utilized for the controller staffing plan, including stated attrition estimates and numerical hiring goals by fiscal year”."
     }
     p "Similar provisions were contained in the following appropriation acts:"
+    p ["Pub. L. 119–75, div. D, title I" -> "/us/pl/119/75/dD/tI"] ", Feb. 3, 2026, " ["140 Stat. 333" -> "/us/stat/140/333"] "."
     p ["Pub. L. 118–42, div. F, title I" -> "/us/pl/118/42/dF/tI"] ", Mar. 9, 2024, " ["138 Stat. 307" -> "/us/stat/138/307"] "."
     p ["Pub. L. 117–328, div. L, title I" -> "/us/pl/117/328/dL/tI"] ", Dec. 29, 2022, " ["136 Stat. 5102" -> "/us/stat/136/5102"] "."
     p ["Pub. L. 117–103, div. L, title I" -> "/us/pl/117/103/dL/tI"] ", Mar. 15, 2022, " ["136 Stat. 691" -> "/us/stat/136/691"] "."
@@ -562,7 +577,7 @@ module "/us/usc/t49/s44502" {
     p ["Pub. L. 113–76, div. L, title I" -> "/us/pl/113/76/dL/tI"] ", Jan. 17, 2014, " ["128 Stat. 578" -> "/us/stat/128/578"] "."
     p ["Pub. L. 112–55, div. C, title I" -> "/us/pl/112/55/dC/tI"] ", Nov. 18, 2011, " ["125 Stat. 646" -> "/us/stat/125/646"] "."
     p ["Pub. L. 111–117, div. A, title I" -> "/us/pl/111/117/dA/tI"] ", Dec. 16, 2009, " ["123 Stat. 3040" -> "/us/stat/123/3040"] "."
-    hash "374072e88b5dbccb779e824e622ad119c5e0ee795c9111d6859dfe1edaf34275"
+    hash "2b1083190c38726bb2e2f5d9b41052418bbbd4db84450fc00ca9b6dd541dfb2d"
   }
   note "/us/usc/t49/s44502/note/statutoryNotes/pl.113.188/pilot-program-for-innovative-financing-of-air-traffic-contro" enacted {
     group statutoryNotes
@@ -740,6 +755,9 @@ module "/us/usc/t49/s44502" {
     }
     hash "0df803845f16f8e208b48572b93c407cf7d01fa98846f874b0b3b10ec0cd56c5"
   }
+  footnote 1 "1" {
+    p "See Limitations on Transfers of Eligible Air Traffic Systems or Equipment note below."
+  }
   definition "/us/usc/t49/s44502/e/3" {
     term "eligible air traffic system or equipment"
     kind means
@@ -749,7 +767,7 @@ module "/us/usc/t49/s44502" {
   }
   layers {
     operative "6bfcf64448802f64c474c875fd81de957efa1aa6decfa59f32ba73e08f832a87"
-    enacted "9f8952b7c1987879a1242447c331c560243f56a8cbffa3e55cd8f6e140b8add9"
-    editorial "7c0d5333449aaf1bf57680b147fd0d0de55d78e586c268c7bb0e7ffbbbf57a55"
+    enacted "9cf5e04f4de5f9b982da7a91db36ab23d5c52de072b1ead709cada793b3824cb"
+    editorial "034d7c56c49651ca5e60728838373154993a1c3f29686fc404eb3d01e9a25aec"
   }
 }
