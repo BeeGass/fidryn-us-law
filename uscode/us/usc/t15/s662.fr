@@ -95,10 +95,10 @@ module "/us/usc/t15/s662" {
         }
         provision "/us/usc/t15/s662/9/A/ii" clause {
           num "ii" "(ii)"
-          content "unfunded binding commitments, from investors that meet criteria established by the Administrator, to contribute capital to the licensee: Provided, That such unfunded commitments may be counted as private capital for purposes of approval by the Administrator of any request for leverage, but leverage shall not be funded based on such commitments; and"
-          hash "7a68d4d987ef1a4c9f4ba8a2a7ca01b7a7c73cc1c3376694cdbf4094bcb69370"
+          content "unfunded binding commitments, from investors that meet criteria established by the Administrator, to contribute capital to the licensee: Provided, That such unfunded commitments may be counted as private capital for purposes of approval by the Administrator of any request for leverage, but leverage shall not be funded based on such commitments;"
+          hash "f87ee8859d8057dc8f6cddacc6b9e1bb81647f046de7681724857e1556a3e654"
         }
-        hash "490ae18f49caf5d1584a65b73d0e1c2bb9f7599faa0ad25773075b8940a07f4f"
+        hash "286273d072831ac2a772be4b35301e35ee50813e8d6a720d4cadb4284bc026eb"
       }
       provision "/us/usc/t15/s662/9/B" subparagraph {
         num "B" "(B)"
@@ -118,24 +118,29 @@ module "/us/usc/t15/s662" {
           chapeau "funds obtained directly or indirectly from any Federal, State, or local government, or any government agency or instrumentality, except for—"
           provision "/us/usc/t15/s662/9/B/iii/I" subclause {
             num "I" "(I)"
-            content "funds obtained from the business revenues (excluding any governmental appropriation) of any federally chartered or government-sponsored corporation established prior to October 1, 1987;"
-            hash "56b00423bceb86d7965b849db81dd419d209f4afa6f73e2b741ae1d424fa6fae"
+            content "funds obtained from the business revenues (excluding any governmental appropriation) of any federally chartered or government-sponsored corporation;"
+            hash "2bb248301edf673a95e3d5207f5343a9998fcb69b88bd08e2b33dea3f902fbb7"
           }
           provision "/us/usc/t15/s662/9/B/iii/II" subclause {
             num "II" "(II)"
-            content "funds invested by an employee welfare benefit plan or pension plan; and"
-            hash "57c2eb870bdf814240c9b851f3fffc0a691aea530b3b37fed2b7aa337ad81cfd"
+            content "funds invested by an employee welfare benefit plan, pension plan, foundation, endowment, or trust of any college or university; and"
+            hash "1f0250d16643cb10dc5e4606ec1e6110627cd9144195c27145ef5e3d3f6be3a6"
           }
           provision "/us/usc/t15/s662/9/B/iii/III" subclause {
             num "III" "(III)"
-            content "any qualified nonprivate funds (if the investors of the qualified nonprivate funds do not control, directly or indirectly, the management, board of directors, general partners, or members of the licensee);"
-            hash "9a924f274af34d077f2e7b1d9c57267ad2ff38a390ec2cadf07617dfc5a16da4"
+            content "any qualified nonprivate funds (if the investors of the qualified nonprivate funds do not control, directly or indirectly, the management, board of directors, general partners, or members of the licensee); and"
+            hash "5f3bef68ef7a2116c3780573c0ec5a61b77907347f535d52f3f81e407dde303b"
           }
-          hash "d27d4a544a856cd142d3fbd71c06fcee83d79098be02fc38a2d9f940b9af4f39"
+          hash "63865c3aa7ea632b216468f05f7bd7c2090895b776dd006b0c8c8ab4e3e38366"
         }
-        hash "952af555c9b68dbdeafb840640b3db99af637d78841444e1626fa0b616789fb9"
+        hash "de8143568154c5857511e0dd57e1ffe4f07c2916aa50111a73f9ac1b320caea9"
       }
-      hash "2484971c52aadad973af2488e83ee062a629097013cca1ae0447575f85635091"
+      provision "/us/usc/t15/s662/9/C" subparagraph {
+        num "C" "(C)"
+        content "does not include any funds obtained directly or indirectly from any Federal, State, or local government or any government agency or instrumentality, except for funds described in subclauses (I) through (III) of subparagraph (B)(iii), for the purpose of approval by the Administrator of any request for leverage." mark "1" 1
+        hash "afb46408f06ca294ae93522bfc0a9731b83d9dfa53f56dbb94c0944317e80b7f"
+      }
+      hash "21bad2837273202e63b29f70612a6f78bd91b71c6fe6c521cde92e6dd55a1d35"
     }
     provision "/us/usc/t15/s662/10" paragraph {
       num "10" "(10)"
@@ -272,7 +277,7 @@ module "/us/usc/t15/s662" {
       }
       provision "/us/usc/t15/s662/18/E" subparagraph {
         num "E" "(E)"
-        content "is issued at no cost (as defined in section 661a" mark "1" 1 " of title 2) with respect to purchasing and guaranteeing the debenture;"
+        content "is issued at no cost (as defined in section 661a" mark "2" 2 " of title 2) with respect to purchasing and guaranteeing the debenture;"
         hash "a60988d91b00f5d580678ffb32be8d2c6cff0f30f71e0190971b435f40dd7288"
       }
       hash "2c9e82e4035f58d147188656a7a523d07750331b3b7e14d91f876a188bb48f4c"
@@ -287,9 +292,9 @@ module "/us/usc/t15/s662" {
       content "the term “underlicensed State” means a State in which the number of licensees per capita is less than the median number of licensees per capita for all States, as calculated by the Administrator."
       hash "cf7f4cb1c2d7338f9d29fac75e58756a2f71c169cfcf72829f4532691063a32c"
     }
-    hash "0af9477f303373822d8dabb46d3acd855a5206fb0ad63341748a987c0081462b"
+    hash "294022517a80e40998b39328c98b2e61253613b9c83733647d803ae46c791389"
   }
-  credit "(" ["Pub. L. 85–699, title I, § 103" -> "/us/pl/85/699/tI/s103"] ", Aug. 21, 1958, " ["72 Stat. 690" -> "/us/stat/72/690"] "; " ["Pub. L. 86–502, § 3" -> "/us/pl/86/502/s3"] ", June 11, 1960, " ["74 Stat. 196" -> "/us/stat/74/196"] "; " ["Pub. L. 87–341, § 2" -> "/us/pl/87/341/s2"] ", Oct. 3, 1961, " ["75 Stat. 752" -> "/us/stat/75/752"] "; " ["Pub. L. 92–595, § 2(a)" -> "/us/pl/92/595/s2/a"] ", Oct. 27, 1972, " ["86 Stat. 1314" -> "/us/stat/86/1314"] "; " ["Pub. L. 94–305, title I, § 106(a)" -> "/us/pl/94/305/tI/s106/a"] ", June 4, 1976, " ["90 Stat. 666" -> "/us/stat/90/666"] "; " ["Pub. L. 102–366, title IV, § 410" -> "/us/pl/102/366/tIV/s410"] ", Sept. 4, 1992, " ["106 Stat. 1017" -> "/us/stat/106/1017"] "; " ["Pub. L. 104–208, div. D, title II, § 208(a)" -> "/us/pl/104/208/dD/tII/s208/a"] ", Sept. 30, 1996, " ["110 Stat. 3009–739" -> "/us/stat/110/3009-739"] "; " ["Pub. L. 105–135, title II, § 213" -> "/us/pl/105/135/tII/s213"] ", Dec. 2, 1997, " ["111 Stat. 2601" -> "/us/stat/111/2601"] "; " ["Pub. L. 106–9, § 2(c)" -> "/us/pl/106/9/s2/c"] ", Apr. 5, 1999, " ["113 Stat. 17" -> "/us/stat/113/17"] "; " ["Pub. L. 106–554, § 1(a)(9) [title IV, § 402]" -> "/us/pl/106/554/s1/a/9/tIV/s402"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–690; " ["Pub. L. 110–140, title XII, § 1205(b)" -> "/us/pl/110/140/tXII/s1205/b"] ", Dec. 19, 2007, " ["121 Stat. 1773" -> "/us/stat/121/1773"] "; " ["Pub. L. 115–333, § 2(1)" -> "/us/pl/115/333/s2/1"] ", Dec. 19, 2018, " ["132 Stat. 4488" -> "/us/stat/132/4488"] ".)"
+  credit "(" ["Pub. L. 85–699, title I, § 103" -> "/us/pl/85/699/tI/s103"] ", Aug. 21, 1958, " ["72 Stat. 690" -> "/us/stat/72/690"] "; " ["Pub. L. 86–502, § 3" -> "/us/pl/86/502/s3"] ", June 11, 1960, " ["74 Stat. 196" -> "/us/stat/74/196"] "; " ["Pub. L. 87–341, § 2" -> "/us/pl/87/341/s2"] ", Oct. 3, 1961, " ["75 Stat. 752" -> "/us/stat/75/752"] "; " ["Pub. L. 92–595, § 2(a)" -> "/us/pl/92/595/s2/a"] ", Oct. 27, 1972, " ["86 Stat. 1314" -> "/us/stat/86/1314"] "; " ["Pub. L. 94–305, title I, § 106(a)" -> "/us/pl/94/305/tI/s106/a"] ", June 4, 1976, " ["90 Stat. 666" -> "/us/stat/90/666"] "; " ["Pub. L. 102–366, title IV, § 410" -> "/us/pl/102/366/tIV/s410"] ", Sept. 4, 1992, " ["106 Stat. 1017" -> "/us/stat/106/1017"] "; " ["Pub. L. 104–208, div. D, title II, § 208(a)" -> "/us/pl/104/208/dD/tII/s208/a"] ", Sept. 30, 1996, " ["110 Stat. 3009–739" -> "/us/stat/110/3009-739"] "; " ["Pub. L. 105–135, title II, § 213" -> "/us/pl/105/135/tII/s213"] ", Dec. 2, 1997, " ["111 Stat. 2601" -> "/us/stat/111/2601"] "; " ["Pub. L. 106–9, § 2(c)" -> "/us/pl/106/9/s2/c"] ", Apr. 5, 1999, " ["113 Stat. 17" -> "/us/stat/113/17"] "; " ["Pub. L. 106–554, § 1(a)(9) [title IV, § 402]" -> "/us/pl/106/554/s1/a/9/tIV/s402"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–690; " ["Pub. L. 110–140, title XII, § 1205(b)" -> "/us/pl/110/140/tXII/s1205/b"] ", Dec. 19, 2007, " ["121 Stat. 1773" -> "/us/stat/121/1773"] "; " ["Pub. L. 115–333, § 2(1)" -> "/us/pl/115/333/s2/1"] ", Dec. 19, 2018, " ["132 Stat. 4488" -> "/us/stat/132/4488"] "; " ["Pub. L. 119–92, § 2(a)" -> "/us/pl/119/92/s2/a"] ", May 19, 2026, " ["140 Stat. 825" -> "/us/stat/140/825"] ".)"
   note "/us/usc/t15/s662/note/editorialNotes/pl.85.536/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -300,10 +305,13 @@ module "/us/usc/t15/s662" {
     p ["Section 661a of title 2" -> "/us/usc/t2/s661a"] ", referred to in par. (18)(E), was in the original “section 502 of the Credit Reform Act of 1990”, which was translated as reading “section 502 of the Federal Credit Reform Act of 1990”, to reflect the probable intent of Congress."
     hash "cbe48c02ab1868f9437ddd2f7811ae7b7e306494e8764aa5397957b96f5b9c30"
   }
-  note "/us/usc/t15/s662/note/editorialNotes/pl.115.333/amendments" editorial {
+  note "/us/usc/t15/s662/note/editorialNotes/pl.119.92/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Par. (9)(B)(iii)(I). " ["Pub. L. 119–92, § 2(a)(2)(A)" -> "/us/pl/119/92/s2/a/2/A"] ", struck out “established prior to October 1, 1987” before semicolon at end."
+    p "Par. (9)(B)(iii)(II). " ["Pub. L. 119–92, § 2(a)(2)(B)" -> "/us/pl/119/92/s2/a/2/B"] ", substituted “benefit plan, pension plan, foundation, endowment, or trust of any college or university” for “benefit plan or pension plan”."
+    p "Par. (9)(C). " ["Pub. L. 119–92, § 2(a)(1)" -> "/us/pl/119/92/s2/a/1"] ", (2)(C), (3), added subpar. (C)."
     p "2018—Par. (20). " ["Pub. L. 115–333" -> "/us/pl/115/333"] " added par. (20)."
     p "2007—Pars. (18), (19). " ["Pub. L. 110–140" -> "/us/pl/110/140"] " added pars. (18) and (19)."
     p "2000—Par. (5)(A)(i). " ["Pub. L. 106–554, § 1(a)(9) [title IV, § 402(a)]" -> "/us/pl/106/554/s1/a/9/tIV/s402/a"] ", inserted before semicolon at end “regardless of the allocation of control during the investment period under any investment agreement between the business concern and the entity making the investment”."
@@ -326,7 +334,7 @@ module "/us/usc/t15/s662" {
     p "1961—Par. (3). " ["Pub. L. 87–341, § 2(1)" -> "/us/pl/87/341/s2/1"] ", inserted “licensee” and substituted “company approved by the Administration to operate under the provisions of this chapter and issued a license as provided in " ["section 681(c) of this title" -> "/us/usc/t15/s681/c"] "” for “small business investment company organized as provided in subchapter III of this chapter, including (except for purposes of sections 681 and 687(f) of this title) a State-chartered investment company which has obtained the approval of the Administrator to operate under the provisions of this chapter as provided in " ["section 688 of this title" -> "/us/usc/t15/s688"] " and a company converted into a small business investment company under " ["section 691 of this title" -> "/us/usc/t15/s691"] "”."
     p "Par. (7). " ["Pub. L. 87–341, § 2(2)" -> "/us/pl/87/341/s2/2"] ", added par. (7)."
     p "1960—Par. (4). " ["Pub. L. 86–502" -> "/us/pl/86/502"] " substituted definition of “State” for definition of “United States”."
-    hash "952c5b8a91d5284d0442b8eb139ea1a0e4f2b86668329b136e0d912bbb297630"
+    hash "fbed330313d0743d9243abc1ffab94634198093d661ea634fd6152da67e6fe83"
   }
   note "/us/usc/t15/s662/note/statutoryNotes/pl.110.140/effective-date-of-2007-amendment" enacted {
     group statutoryNotes
@@ -350,6 +358,9 @@ module "/us/usc/t15/s662" {
     hash "110cfa6ef1a8f56bd3862ca145ca9a607971f6264e6924e5dcb7bfdebd2420b5"
   }
   footnote 1 "1" {
+    p "So in original. The period probably should be a semicolon."
+  }
+  footnote 2 "2" {
     p "See References in Text note below."
   }
   definition "/us/usc/t15/s662/1" {
@@ -467,8 +478,8 @@ module "/us/usc/t15/s662" {
     basis restated
   }
   layers {
-    operative "0af9477f303373822d8dabb46d3acd855a5206fb0ad63341748a987c0081462b"
+    operative "294022517a80e40998b39328c98b2e61253613b9c83733647d803ae46c791389"
     enacted "f9e6ed60e09bb25f69b289963ce97d17a628fb2b9996c23521efcc4fa3256439"
-    editorial "0a9d5d7b19a89e68d346d8ee904f9ac7f0a75db0cd63f0dfc0ff90569c26919b"
+    editorial "06cf0fcfce1ed7120ba036e685634dd6521919ae374f8274be596b9a3c8957f0"
   }
 }
