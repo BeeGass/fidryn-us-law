@@ -2,6 +2,7 @@ edition 2
 module "/us/usc/t22/s1621" {
   within "/us/usc/t22/ch21/schI"
   source "usc22.xml"
+  positive_law false
   provision "/us/usc/t22/s1621" section {
     num "1621" "§ 1621."
     heading "Definitions"
@@ -50,16 +51,6 @@ module "/us/usc/t22/s1621" {
     heading "References to This Subchapter Deemed To Include Section 119 of H.R. 2076"
     p "References to this subchapter deemed to include section 119 of H.R. 2076, see section 119(b) of H.R. 2076, as enacted into law by " ["Pub. L. 104–91" -> "/us/pl/104/91"] ", set out as an Authority of Foreign Claims Settlement Commission note under " ["section 1644 of this title" -> "/us/usc/t22/s1644"] "."
     hash "a68343698b6130fc42f7469390611babf3fcc26a51e443a43b8b81cac8246090"
-  }
-  note "/us/usc/t22/s1621/note/statutoryNotes/pl.119.82/short-title-of-2026-amendment" enacted {
-    group statutoryNotes
-    topic "shortTitleOfAmendment"
-    heading "Short Title of 2026 Amendment"
-    p ["Pub. L. 119–82, § 1" -> "/us/pl/119/82/s1"] ", Apr. 13, 2026, " ["140 Stat. 752" -> "/us/stat/140/752"] ", provided that:"
-    quoted "/us/pl/119/82/s1" {
-      p "“This Act [enacting and amending provisions set out as notes below] may be cited as the ‘Holocaust Expropriated Art Recovery Act of 2025’.”"
-    }
-    hash "b985b582c75055315e62e5ad596a814c410116b6b6293b2565a042f72b92a63b"
   }
   note "/us/usc/t22/s1621/note/statutoryNotes/pl.106.155/short-title-of-1999-amendment" enacted {
     group statutoryNotes
@@ -425,12 +416,12 @@ module "/us/usc/t22/s1621" {
     p "[" ["Pub. L. 116–132, § 1(2)" -> "/us/pl/116/132/s1/2"] ", which directed amendment of " ["section 1704(a) of Pub. L. 114–328" -> "/us/pl/114/328/s1704/a"] ", set out above, by substituting “from the Claims Fund” for “, subject to the availability of appropriations,”, was executed by making the substitution for “, subject to the availably of appropriations,” to reflect the probable intent of Congress.]"
     hash "bcfdd2158e931021bec6fc462eb00f978996e9436cb8d415c536391e3cc8f849"
   }
-  note "/us/usc/t22/s1621/note/statutoryNotes/pl.119.82/holocaust-expropriated-art-recovery" enacted {
+  note "/us/usc/t22/s1621/note/statutoryNotes/pl.114.308/holocaust-expropriated-art-recovery" enacted {
     group statutoryNotes
     topic "miscellaneous"
     heading "Holocaust Expropriated Art Recovery"
-    p ["Pub. L. 114–308" -> "/us/pl/114/308"] ", Dec. 16, 2016, " ["130 Stat. 1524" -> "/us/stat/130/1524"] ", as amended by " ["Pub. L. 119–82, § 2(a)" -> "/us/pl/119/82/s2/a"] ", Apr. 13, 2026, " ["140 Stat. 752" -> "/us/stat/140/752"] ", provided that:"
-    quoted "/us/pl/119/82/s2/a" {
+    p ["Pub. L. 114–308" -> "/us/pl/114/308"] ", Dec. 16, 2016, " ["130 Stat. 1524" -> "/us/stat/130/1524"] ", provided that:"
+    quoted "/us/pl/114/308" {
       level section {
         num "1" "“SECTION 1."
         heading "SHORT TITLE."
@@ -470,15 +461,7 @@ module "/us/usc/t22/s1621" {
         }
         level paragraph {
           num "8" "“(8)"
-          content "The intent of this Act is to permit claims to recover Nazi-looted art to be brought, notwithstanding the passage of time since World War II. Some courts have frustrated the intent of this Act by dismissing recovery lawsuits in reliance on defenses based on the passage of time, such as laches (for example, Zuckerman v[.] Metropolitan Museum of Art, 928 F.3d 186 (2d Cir. 2019)) or adverse possession, acquisitive prescription, or usucapion (for example, Cassirer v. Thyssen-Bornemisza [Collection] Foundation, 89 F.4th 1226 (9th Cir. 2024)) or on other non-merits discretionary defenses, such as the act of state doctrine (for example, Von Saher v[.] Norton Simon Museum of Art at Pasadena, 897 F.3d 1141 (9th Cir. 2018)), forum non conveniens, international comity, or prudential exhaustion. In order to effectuate the purpose of the Act to permit claims to recover Nazi-looted art to be resolved on the merits, these defenses must be precluded."
-        }
-        level paragraph {
-          num "9" "“(9)"
-          content "This Act also is intended to allow claims in accordance with the procedures under this Act for the recovery of artwork or other property lost during the covered period because, or as a result, of Nazi persecution, including by a covered government (as defined in " ["section 1605(h)(3)(B) of title 28" -> "/us/usc/t28/s1605/h/3/B"] ", United States Code) or an agent or associate of a covered government, regardless of the nationality or citizenship of the alleged victim, notwithstanding the ‘domestic takings’ rule under Federal Republic of Germany v. Philipp, 592 U.S. 169 (2021)."
-        }
-        level paragraph {
-          num "10" "“(10)"
-          content "While litigation may be used to resolve claims to recover Nazi-confiscated art, it is the sense of Congress that the private resolution of claims by parties involved, on the merits and through the use of alternative dispute resolution such as mediation panels established for this purpose with the aid of experts in provenance research and history, may, in some circumstances, yield just and fair resolutions as well."
+          content "While litigation may be used to resolve claims to recover Nazi-confiscated art, it is the sense of Congress that the private resolution of claims by parties involved, on the merits and through the use of alternative dispute resolution such as mediation panels established for this purpose with the aid of experts in provenance research and history, will yield just and fair resolutions in a more efficient and predictable manner."
         }
       }
       level section {
@@ -491,7 +474,7 @@ module "/us/usc/t22/s1621" {
         }
         level paragraph {
           num "2" "“(2)"
-          content "To ensure that claims to artwork and other property stolen or misappropriated by the Nazis are not unfairly barred by statutes of limitations and other non-merits defenses but are resolved in a just and fair manner."
+          content "To ensure that claims to artwork and other property stolen or misappropriated by the Nazis are not unfairly barred by statutes of limitations but are resolved in a just and fair manner."
         }
       }
       level section {
@@ -566,18 +549,13 @@ module "/us/usc/t22/s1621" {
         }
         level subsection {
           num "b" "“(b)"
-          heading "Relation to Foreign State Immunities.—"
-          content "Notwithstanding any other law or prior judicial decision, any civil claim or cause of action covered by subsection (a) shall be deemed to be an action in which rights in violation of international law are in issue for purposes of " ["section 1605(a)(3) of title 28" -> "/us/usc/t28/s1605/a/3"] ", United States Code, without regard to the nationality or citizenship of the alleged victim."
-        }
-        level subsection {
-          num "c" "“(c)"
           heading "Possible Misidentification.—"
           content "For purposes of subsection (a)(1), in a case in which the artwork or other property is one of a group of substantially similar multiple artworks or other property, actual discovery of the identity and location of the artwork or other property shall be deemed to occur on the date on which there are facts sufficient to form a substantial basis to believe that the artwork or other property is the artwork or other property that was lost."
         }
         level subsection {
-          num "d" "“(d)"
+          num "c" "“(c)"
           heading "Preexisting Claims.—"
-          chapeau "Except as provided in subsection (h), a civil claim or cause of action described in subsection (a) shall be deemed to have been actually discovered on the date of enactment of this Act [Dec. 16, 2016] if—"
+          chapeau "Except as provided in subsection (e), a civil claim or cause of action described in subsection (a) shall be deemed to have been actually discovered on the date of enactment of this Act [Dec. 16, 2016] if—"
           level paragraph {
             num "1" "“(1)"
             chapeau "before the date of enactment of this Act—"
@@ -603,38 +581,20 @@ module "/us/usc/t22/s1621" {
           }
         }
         level subsection {
-          num "e" "“(e)"
+          num "d" "“(d)"
           heading "Applicability.—"
-          chapeau "Subsections (a), (b), (f), and (g) shall apply to any civil claim or cause of action that is—"
+          chapeau "Subsection (a) shall apply to any civil claim or cause of action that is—"
           level paragraph {
             num "1" "“(1)"
             content "pending in any court on the date of enactment of this Act [Dec. 16, 2016], including any civil claim or cause of action that is pending on appeal or for which the time to file an appeal has not expired; or"
           }
           level paragraph {
             num "2" "“(2)"
-            content "filed on or after the date of enactment of this Act."
+            content "filed during the period beginning on the date of enactment of this Act and ending on December 31, 2026."
           }
         }
         level subsection {
-          num "f" "“(f)"
-          heading "Defenses Based on Passage of Time and Other Non-Merits Defenses.—"
-          chapeau "With respect to any claim that is otherwise timely under this Act—"
-          level paragraph {
-            num "1" "“(1)"
-            content "all defenses or substantive doctrines based on the passage of time, including laches, adverse possession, acquisitive prescription, and usucapion, may not be applied with respect to the claim; and"
-          }
-          level paragraph {
-            num "2" "“(2)"
-            content "all non-merits discretionary bases for dismissal, including the act of state doctrine, international comity, forum non conveniens, prudential exhaustion, and similar doctrines unrelated to the merits, may not be applied with respect to the claim."
-          }
-        }
-        level subsection {
-          num "g" "“(g)"
-          heading "Nationwide Service of Process.—"
-          content "For a civil action brought under subsection (a) in any State or Federal court, process may be served in the judicial district where the case is brought or any other judicial district of the United States where the defendant may be found, resides, has an agent, or transacts business."
-        }
-        level subsection {
-          num "h" "“(h)"
+          num "e" "“(e)"
           heading "Exception.—"
           chapeau "Subsection (a) shall not apply to any civil claim or cause of action barred on the day before the date of enactment of this Act [Dec. 16, 2016] by a Federal or State statute of limitations if—"
           level paragraph {
@@ -647,25 +607,18 @@ module "/us/usc/t22/s1621" {
           }
         }
         level subsection {
-          num "i" "“(i)"
+          num "f" "“(f)"
           heading "Rule of Construction.—"
           content "Nothing in this Act shall be construed to create a civil claim or cause of action under Federal or State law."
         }
-      }
-      level section {
-        num "6" "“SEC. 6."
-        heading "SEVERABILITY."
-        content "“If any provision of this Act, or the application of a provision of this Act to any person or circumstance, is held invalid, the remainder of this Act, and the application of such provision to other persons and circumstances, shall not be affected thereby.”"
+        level subsection {
+          num "g" "“(g)"
+          heading "Sunset.—"
+          content "This Act shall cease to have effect on January 1, 2027, except that this Act shall continue to apply to any civil claim or cause of action described in subsection (a) that is pending on January 1, 2027. Any civil claim or cause of action commenced on or after that date to recover artwork or other property described in this Act shall be subject to any applicable Federal or State statute of limitations or any other Federal or State defense at law relating to the passage of time.”"
+        }
       }
     }
-    p "[" ["Pub. L. 119–82, § 2(b)" -> "/us/pl/119/82/s2/b"] ", Apr. 13, 2026, " ["140 Stat. 754" -> "/us/stat/140/754"] ", provided that:"
-    quoted "/us/pl/119/82/s2/b" {
-      p "“The amendments made by subsection (a) [amending " ["Pub. L. 114–308" -> "/us/pl/114/308"] ", set out above] shall apply with respect to any civil claim or cause of action that is—"
-      p "[“(1) pending in any court on the date of enactment of this Act [Apr. 13, 2026], including any civil claim or cause of action that is pending on appeal or for which the time to file an appeal has not expired; or"
-      p "[“(2) filed on or after the date of enactment of this Act.”"
-    }
-    p "]"
-    hash "fa92ad335b11cb475ab3a2e9e235c6e59ef0a84a385fce450513c2c8f87cfadb"
+    hash "50707d203bafd6deb2340986192d9430a144e8f5646d7986ead464c6cad7102e"
   }
   note "/us/usc/t22/s1621/note/statutoryNotes/pl.117.286/united-states-holocaust-assets-commission" enacted {
     group statutoryNotes
@@ -1153,7 +1106,7 @@ module "/us/usc/t22/s1621" {
   }
   layers {
     operative "ccab640c98bacceade2b0f13cd5086681073320c19d183cd0f82e8816a1bd2d6"
-    enacted "10e9043744c3f2525e2debcff0bd7c54e30d5ae72e9f70d66b1c7e969f38926d"
+    enacted "07ab28ff4fb59b59d3b756fb3b7f347ef4640ad8084c6722dbdf02f413c2c50b"
     editorial "e0cdba1d6a8cabd84e4cd4e272556f699b36f227522bef008cf8bbd8c142fb9b"
   }
 }
