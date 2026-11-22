@@ -14,30 +14,60 @@ module "/us/usc/t16/s2201" {
     }
     provision "/us/usc/t16/s2201/b" subsection {
       num "b" "(b)"
-      heading "Repair or replacement of fencing"
+      heading "Repair or replacement of fencing and other emergency conservation measures"
       provision "/us/usc/t16/s2201/b/1" paragraph {
         num "1" "(1)"
         heading "In general"
-        content "With respect to a payment to an agricultural producer under subsection (a) for the repair or replacement of fencing, the Secretary shall give the agricultural producer the option of receiving not more than 25 percent of the payment, determined by the Secretary based on the applicable percentage of the fair market value of the cost of the repair or replacement, before the agricultural producer carries out the repair or replacement."
-        hash "c721c709734f15c55e39ec193de1fbfc3bae086db56d8750596ba8a6348e71d9"
+        chapeau "With respect to a payment to an agricultural producer under subsection (a) for the repair or replacement of fencing, or for other emergency measures to replace or restore farmland or conservation structures requiring an immediate response (as determined by the Secretary), the Secretary shall give the agricultural producer the option of receiving, before the agricultural producer carries out the repair, replacement, or restoration—"
+        provision "/us/usc/t16/s2201/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "with respect to a payment to the agricultural producer for a replacement, 75 percent of the cost of the replacement, as determined by the Secretary; and"
+          hash "6e7e6ad9326558e1b83104d825dbe15bbd1371f6881fe7f95f062892708f8d9e"
+        }
+        provision "/us/usc/t16/s2201/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "with respect to a payment to the agricultural producer for a repair or restoration, 50 percent of the cost of the repair or restoration, as determined by the Secretary."
+          hash "b69832c69e0950e36cb59a6304de27f86d6a5fae7f363a5ebe39d9026bff6c32"
+        }
+        hash "178a6a141ca97415bea84ca54795c400fc650cb908500d4441209dd9acab3b47"
       }
       provision "/us/usc/t16/s2201/b/2" paragraph {
         num "2" "(2)"
         heading "Return of funds"
-        content "If the funds provided under paragraph (1) are not expended by the end of the 60-day period beginning on the date on which the agricultural producer receives those funds, the funds shall be returned within a reasonable timeframe, as determined by the Secretary."
-        hash "92158b9b9fe011061f29daf3ea365bc843e86d66d0704b58c9a1d147fcb3a8bd"
+        content "If the funds provided under paragraph (1) are not expended by the end of the 180-day period beginning on the date on which the agricultural producer receives those funds, the funds shall be returned within a reasonable timeframe, as determined by the Secretary."
+        hash "4727c9a0bc00a899c507d444c676be9b90ea4d130bf02c2878ad54905e2afe9a"
       }
-      hash "1562011aebb57e7800cc5afe506a2284de33241777716702b38f3ce73d9c8f19"
+      hash "ded0f342c4e47281b878525e35854213ed9b509348a3d2f04a3355c3fe5266ec"
     }
-    hash "185e30b48df5fa277f5879e98688c8cfc2793f398226ea716568edab982c9731"
+    provision "/us/usc/t16/s2201/c" subsection {
+      num "c" "(c)"
+      heading "Wildfire determination"
+      chapeau "A wildfire that causes damage eligible for a payment under subsection (a) includes—"
+      provision "/us/usc/t16/s2201/c/1" paragraph {
+        num "1" "(1)"
+        content "a wildfire that is not caused naturally, if the damage is caused by the spread of the wildfire due to natural causes; and"
+        hash "92c836b8184281938c45f9a7ca0f3b204a015f5e6f6d862ccfd71d841955e8c0"
+      }
+      provision "/us/usc/t16/s2201/c/2" paragraph {
+        num "2" "(2)"
+        content "a wildfire that is caused by the Federal Government."
+        hash "37175054ab406ff3bdd30f994540792518056a83e253424f8b26686c2f8fea06"
+      }
+      hash "b5a4cbae9aa4b99c9974f7a297986ada1364690993e32cc208e257be37ee520e"
+    }
+    hash "827f81cdf1625730e5dee771ae9df167e68dc787700fe6b4fa21c61718cd597e"
   }
-  credit "(" ["Pub. L. 95–334, title IV, § 401" -> "/us/pl/95/334/tIV/s401"] ", Aug. 4, 1978, " ["92 Stat. 433" -> "/us/stat/92/433"] "; " ["Pub. L. 115–334, title II, § 2403(a)(1)" -> "/us/pl/115/334/tII/s2403/a/1"] ", Dec. 20, 2018, " ["132 Stat. 4571" -> "/us/stat/132/4571"] ".)"
-  note "/us/usc/t16/s2201/note/editorialNotes/pl.115.334/amendments" editorial {
+  credit "(" ["Pub. L. 95–334, title IV, § 401" -> "/us/pl/95/334/tIV/s401"] ", Aug. 4, 1978, " ["92 Stat. 433" -> "/us/stat/92/433"] "; " ["Pub. L. 115–334, title II, § 2403(a)(1)" -> "/us/pl/115/334/tII/s2403/a/1"] ", Dec. 20, 2018, " ["132 Stat. 4571" -> "/us/stat/132/4571"] "; " ["Pub. L. 119–102, § 2" -> "/us/pl/119/102/s2"] ", July 12, 2026, " ["140 Stat. 985" -> "/us/stat/140/985"] ".)"
+  note "/us/usc/t16/s2201/note/editorialNotes/pl.119.102/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (b). " ["Pub. L. 119–102, § 2(1)(A)" -> "/us/pl/119/102/s2/1/A"] ", inserted “and other emergency conservation measures” after “fencing” in heading."
+    p "Subsec. (b)(1). " ["Pub. L. 119–102, § 2(1)(B)" -> "/us/pl/119/102/s2/1/B"] ", inserted “or for other emergency measures to replace or restore farmland or conservation structures requiring an immediate response (as determined by the Secretary),” after “replacement of fencing,” and substituted “option of receiving, before the agricultural producer carries out the repair, replacement, or restoration—” and subpars. (A) and (B) for “option of receiving not more than 25 percent of the payment, determined by the Secretary based on the applicable percentage of the fair market value of the cost of the repair or replacement, before the agricultural producer carries out the repair or replacement.”"
+    p "Subsec. (b)(2). " ["Pub. L. 119–102, § 2(1)(C)" -> "/us/pl/119/102/s2/1/C"] ", substituted “180-day” for “60-day”."
+    p "Subsec. (c). " ["Pub. L. 119–102, § 2(2)" -> "/us/pl/119/102/s2/2"] ", added subsec. (c)."
     p "2018—" ["Pub. L. 115–334" -> "/us/pl/115/334"] " inserted section catchline, designated existing provisions as subsec. (a), inserted heading, substituted “The Secretary of Agriculture (referred to in this chapter as the ‘Secretary’)” for “The Secretary of Agriculture”, inserted “wildfires,” after “hurricanes,”, and added subsec. (b)."
-    hash "50161e2b0fdbc9f852820111106fa92c42d3134d3ddef17c8475f00e2bd61b15"
+    hash "b75954e2110720c6aa118e2cbeca3ac4cf1ae0e7631360d87930613f41e8bf8e"
   }
   note "/us/usc/t16/s2201/note/statutoryNotes/pl.95.334/effective-date" enacted {
     group statutoryNotes
@@ -49,9 +79,19 @@ module "/us/usc/t16/s2201" {
     }
     hash "d99cb3a154b2be1e2cebee6f139acf435f4cf48424d52b0bc5e8df0419531096"
   }
+  note "/us/usc/t16/s2201/note/statutoryNotes/pl.119.102/short-title-of-2026-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 2026 Amendment"
+    p ["Pub. L. 119–102, § 1" -> "/us/pl/119/102/s1"] ", July 12, 2026, " ["140 Stat. 985" -> "/us/stat/140/985"] ", provided that:"
+    quoted "/us/pl/119/102/s1" {
+      p "“This Act [amending this section and " ["section 2206 of this title" -> "/us/usc/t16/s2206"] "] may be cited as the ‘Emergency Conservation Program Improvement Act of 2025’.”"
+    }
+    hash "5e62833c249c8de7bd5da8f98edd2383984f1cf5b90d2afef1d3db0dc8da2994"
+  }
   layers {
-    operative "185e30b48df5fa277f5879e98688c8cfc2793f398226ea716568edab982c9731"
-    enacted "5f4747d3f62df3b9112f70c82f355011e5d9c098449ecf2d37267379f2df7fef"
-    editorial "e483634d3aef78d071b1f660a039bbe1e7fabe7939c7b38886980480e051fa28"
+    operative "827f81cdf1625730e5dee771ae9df167e68dc787700fe6b4fa21c61718cd597e"
+    enacted "bfa3200dc327d92d5109b26e3e76284bc7a380a12d9784454f9202bc8ebeb1d8"
+    editorial "b2cf8725ec4115c4c7eaa0d61f3b623c6a7a8d9f282ef49ecbf7063efa4b6c7e"
   }
 }
