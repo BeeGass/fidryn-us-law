@@ -9,7 +9,7 @@ module "/us/usc/t42/s5305" {
     provision "/us/usc/t42/s5305/a" subsection {
       num "a" "(a)"
       heading "Enumeration of eligible activities"
-      chapeau "Activities assisted under this chapter may include only—"
+      chapeau "Unless otherwise authorized under " ["section 5323 of this title" -> "/us/usc/t42/s5323"] ", activities assisted under this chapter may include only—"
       provision "/us/usc/t42/s5305/a/1" paragraph {
         num "1" "(1)"
         content "the acquisition of real property (including air rights, water rights, and other interests therein) which is (A) blighted, deteriorated, deteriorating, undeveloped, or inappropriately developed from the standpoint of sound community development and growth; (B) appropriate for rehabilitation or conservation activities; (C) appropriate for the preservation or restoration of historic sites, the beautification of urban land, the conservation of open spaces, natural resources, and scenic areas, the provision of recreational opportunities, or the guidance of urban development; (D) to be used for the provision of public works, facilities, and improvements eligible for assistance under this chapter; or (E) to be used for other public purposes;"
@@ -245,17 +245,27 @@ module "/us/usc/t42/s5305" {
         }
         provision "/us/usc/t42/s5305/a/25/D" subparagraph {
           num "D" "(D)"
-          content "amounts may not be used for a shelter as provided under this paragraph unless there is located, within the neighborhood in which the shelter is located (or, in the case of a shelter located in a manufactured housing park, within 1,500 feet of such park), a warning siren that is operated in accordance with such local, regional, or national disaster warning programs or systems as the Secretary, after consultation with the Administrator of the Federal Emergency Management Agency, considers appropriate to ensure adequate notice of occupants of manufactured housing located in such neighborhood or park of a tornado; and"
-          hash "3794ea4a2e75566b8defc94dd4cf327fa6ec524d557eb17f45d4ad8e661ac601"
+          content "amounts may not be used for a shelter as provided under this paragraph unless there is located, within the neighborhood in which the shelter is located (or, in the case of a shelter located in a manufactured housing park, within 1,500 feet of such park), a warning siren that is operated in accordance with such local, regional, or national disaster warning programs or systems as the Secretary, after consultation with the Administrator of the Federal Emergency Management Agency, considers appropriate to ensure adequate notice of occupants of manufactured housing located in such neighborhood or park of a tornado;"
+          hash "aaf2b98641bd22f501cb13875b9d9d5d514e26ea8bf2aaa810deceecb432eab7"
         }
-        hash "ea355063b55932308ee188b0e71416c033d911d795704405276ccb8773e9e752"
+        hash "98370a1185344dfe0bd2ac97152a413df2fa540c418199c523ea48f48d2c04fd"
       }
       provision "/us/usc/t42/s5305/a/26" paragraph {
         num "26" "(26)"
-        content "lead-based paint hazard evaluation and reduction, as defined in " ["section 4851b of this title" -> "/us/usc/t42/s4851b"] "."
-        hash "6b2bd09191ddcd04447a394e26f23615756484aed12b7ddf29bd4ed004eac486"
+        content "lead-based paint hazard evaluation and reduction, as defined in " ["section 4851b of this title" -> "/us/usc/t42/s4851b"] ";"
+        hash "e932b9efa2f75960fe4df5f4b8bdb5117bf359af107ce2c031c7745bbe82be0a"
       }
-      hash "7189c6938b712d8fe8413a918b0c73f51d678e5aa061012106a60ac2e412cea0"
+      provision "/us/usc/t42/s5305/a/27" paragraph {
+        num "27" "(27)"
+        content "the creation and maintenance of a database of land as required under " ["section 5304(b)(7) of this title" -> "/us/usc/t42/s5304/b/7"] "; and"
+        hash "b74f325f76e58f75d9a804b982fb068f0dcb8cd67a65f8a581f06d04e0689a52"
+      }
+      provision "/us/usc/t42/s5305/a/28" paragraph {
+        num "28" "(28)"
+        content "the new construction of affordable housing, within the meaning given such term under section 215 of the Cranston-Gonzalez National Affordable Housing Act (" ["42 U.S.C. 12745" -> "/us/usc/t42/s12745"] "), and which shall not exceed 20 percent of the amounts allocated to the recipient."
+        hash "ac4f12f4ab4f5d7009746c68d6df6d2537e6c6b06deef0c016c4a2e65ae8622f"
+      }
+      hash "c6e803f8d365a9a9ef4dde015e98b0db9709c505b121d56c9192eb74871c1f60"
     }
     provision "/us/usc/t42/s5305/b" subsection {
       num "b" "(b)"
@@ -318,8 +328,8 @@ module "/us/usc/t42/s5305" {
       }
       provision "/us/usc/t42/s5305/c/3" paragraph {
         num "3" "(3)"
-        content "Any assisted activity under this chapter that involves the acquisition or rehabilitation of property to provide housing shall be considered to benefit persons of low and moderate income only to the extent such housing will, upon completion, be occupied by such persons."
-        hash "f3eb822cfab96eb17116c067a8118d514701de3f9ce6ee3cbb78bd981169968b"
+        content "Any assisted activity under this chapter that involves the acquisition, rehabilitation, or new construction of property to provide housing shall be considered to benefit persons of low and moderate income only to the extent such housing will, upon completion, be occupied by such persons."
+        hash "bb79f985a4eb152b5ee122cf41a0608ee3d29e05858cb05f6c19eddc77c22c54"
       }
       provision "/us/usc/t42/s5305/c/4" paragraph {
         num "4" "(4)"
@@ -336,7 +346,7 @@ module "/us/usc/t42/s5305" {
         }
         hash "5975db6461c2ee5983f1fbdb121b8f5c53ebbb2fbf1dbb379470d48b112861c7"
       }
-      hash "c766d6ca78cf8438279f29b95ddd40afd414d46a969cbca96ab309548d02505f"
+      hash "0cd15d7f58618eb0e9aae4c6a8abd036ae42cefcc274bea3906bf6b453b558d0"
     }
     provision "/us/usc/t42/s5305/d" subsection {
       num "d" "(d)"
@@ -425,9 +435,9 @@ module "/us/usc/t42/s5305" {
       content "Notwithstanding any other provision of law, no amount from a grant under " ["section 5306 of this title" -> "/us/usc/t42/s5306"] " made in fiscal year 1999 or any succeeding fiscal year may be used to assist directly in the relocation of any industrial or commercial plant, facility, or operation, from 1 area to another area, if the relocation is likely to result in a significant loss of employment in the labor market area from which the relocation occurs."
       hash "6e52106eb6bfdab2cc019a7f0563ab9ffae76ef8ca2f8917fec22bb368afc195"
     }
-    hash "236d896d8c96bb7f5f992699ddd47172bcd61c62f7f99c4fcddb9226d7a7bdc6"
+    hash "3533dd153d87cff0d7b7a7375039a5b185b7b37c66b23f4c7ce03a33401bf6b9"
   }
-  credit "(" ["Pub. L. 93–383, title I, § 105" -> "/us/pl/93/383/tI/s105"] ", Aug. 22, 1974, " ["88 Stat. 641" -> "/us/stat/88/641"] "; " ["Pub. L. 94–375, § 15(b)" -> "/us/pl/94/375/s15/b"] ", Aug. 3, 1976, " ["90 Stat. 1076" -> "/us/stat/90/1076"] "; " ["Pub. L. 95–128, title I, § 105" -> "/us/pl/95/128/tI/s105"] ", Oct. 12, 1977, " ["91 Stat. 1116" -> "/us/stat/91/1116"] "; " ["Pub. L. 95–557, title I, § 103(e)" -> "/us/pl/95/557/tI/s103/e"] ", Oct. 31, 1978, " ["92 Stat. 2084" -> "/us/stat/92/2084"] "; " ["Pub. L. 96–399, title I, § 104(c)" -> "/us/pl/96/399/tI/s104/c"] "–(e), Oct. 8, 1980, " ["94 Stat. 1616–1618" -> "/us/stat/94/1616-1618"] "; " ["Pub. L. 97–35, title III" -> "/us/pl/97/35/tIII"] ", §§ 303(a), 309(e)–(g), Aug. 13, 1981, " ["95 Stat. 387" -> "/us/stat/95/387"] ", 396; " ["Pub. L. 98–181, title I" -> "/us/pl/98/181/tI"] " [title I, § 105(a), (b)(1), (c)–(e), title III, § 302(a)], Nov. 30, 1983, " ["97 Stat. 1163" -> "/us/stat/97/1163"] ", 1164, 1206; " ["Pub. L. 98–479, title I, § 101(a)(8)" -> "/us/pl/98/479/tI/s101/a/8"] ", (9)(A), Oct. 17, 1984, " ["98 Stat. 2219" -> "/us/stat/98/2219"] "; " ["Pub. L. 100–242, title V" -> "/us/pl/100/242/tV"] ", §§ 504, 510, 511, Feb. 5, 1988, " ["101 Stat. 1925" -> "/us/stat/101/1925"] ", 1929; " ["Pub. L. 100–404, title I" -> "/us/pl/100/404/tI"] ", Aug. 19, 1988, " ["102 Stat. 1019" -> "/us/stat/102/1019"] "; " ["Pub. L. 101–625, title IX" -> "/us/pl/101/625/tIX"] ", §§ 907, 908, Nov. 28, 1990, " ["104 Stat. 4387" -> "/us/stat/104/4387"] ", 4389; " ["Pub. L. 102–550, title VIII" -> "/us/pl/102/550/tVIII"] ", §§ 805, 806(a), (b), (c), 807(a), (b)(3), (c)(1), (d)–(f), 809, title X, § 1012(f), Oct. 28, 1992, " ["106 Stat. 3846" -> "/us/stat/106/3846"] ", 3847, 3849, 3850, 3905; " ["Pub. L. 103–195, § 2(a)" -> "/us/pl/103/195/s2/a"] ", Dec. 14, 1993, " ["107 Stat. 2297" -> "/us/stat/107/2297"] "; " ["Pub. L. 103–233, title II, § 207" -> "/us/pl/103/233/tII/s207"] ", Apr. 11, 1994, " ["108 Stat. 365" -> "/us/stat/108/365"] "; " ["Pub. L. 104–134, title I, § 101(e) [title II, § 225]" -> "/us/pl/104/134/tI/s101/e/tII/s225"] ", Apr. 26, 1996, " ["110 Stat. 1321–257" -> "/us/stat/110/1321-257"] ", 1321–291; renumbered title I, " ["Pub. L. 104–140, § 1(a)" -> "/us/pl/104/140/s1/a"] ", May 2, 1996, " ["110 Stat. 1327" -> "/us/stat/110/1327"] "; " ["Pub. L. 104–204, title II, § 220" -> "/us/pl/104/204/tII/s220"] ", Sept. 26, 1996, " ["110 Stat. 2906" -> "/us/stat/110/2906"] "; " ["Pub. L. 105–276, title II" -> "/us/pl/105/276/tII"] ", §§ 218, 232, title V, §§ 588, 596(a), Oct. 21, 1998, " ["112 Stat. 2487" -> "/us/stat/112/2487"] ", 2492, 2651, 2659; " ["Pub. L. 106–377, § 1(a)(1) [title II, § 224]" -> "/us/pl/106/377/s1/a/1/tII/s224"] ", Oct. 27, 2000, " ["114 Stat. 1441" -> "/us/stat/114/1441"] ", 1441A–30; " ["Pub. L. 107–116, title VI, § 631" -> "/us/pl/107/116/tVI/s631"] ", Jan. 10, 2002, " ["115 Stat. 2227" -> "/us/stat/115/2227"] "; " ["Pub. L. 108–146, § 2" -> "/us/pl/108/146/s2"] ", Dec. 3, 2003, " ["117 Stat. 1883" -> "/us/stat/117/1883"] "; " ["Pub. L. 109–295, title VI, § 612(c)" -> "/us/pl/109/295/tVI/s612/c"] ", Oct. 4, 2006, " ["120 Stat. 1410" -> "/us/stat/120/1410"] "; " ["Pub. L. 112–141, div. F, title II, § 100243(a)" -> "/us/pl/112/141/dF/tII/s100243/a"] ", (b), July 6, 2012, " ["126 Stat. 963" -> "/us/stat/126/963"] ", 966.)"
+  credit "(" ["Pub. L. 93–383, title I, § 105" -> "/us/pl/93/383/tI/s105"] ", Aug. 22, 1974, " ["88 Stat. 641" -> "/us/stat/88/641"] "; " ["Pub. L. 94–375, § 15(b)" -> "/us/pl/94/375/s15/b"] ", Aug. 3, 1976, " ["90 Stat. 1076" -> "/us/stat/90/1076"] "; " ["Pub. L. 95–128, title I, § 105" -> "/us/pl/95/128/tI/s105"] ", Oct. 12, 1977, " ["91 Stat. 1116" -> "/us/stat/91/1116"] "; " ["Pub. L. 95–557, title I, § 103(e)" -> "/us/pl/95/557/tI/s103/e"] ", Oct. 31, 1978, " ["92 Stat. 2084" -> "/us/stat/92/2084"] "; " ["Pub. L. 96–399, title I, § 104(c)" -> "/us/pl/96/399/tI/s104/c"] "–(e), Oct. 8, 1980, " ["94 Stat. 1616–1618" -> "/us/stat/94/1616-1618"] "; " ["Pub. L. 97–35, title III" -> "/us/pl/97/35/tIII"] ", §§ 303(a), 309(e)–(g), Aug. 13, 1981, " ["95 Stat. 387" -> "/us/stat/95/387"] ", 396; " ["Pub. L. 98–181, title I" -> "/us/pl/98/181/tI"] " [title I, § 105(a), (b)(1), (c)–(e), title III, § 302(a)], Nov. 30, 1983, " ["97 Stat. 1163" -> "/us/stat/97/1163"] ", 1164, 1206; " ["Pub. L. 98–479, title I, § 101(a)(8)" -> "/us/pl/98/479/tI/s101/a/8"] ", (9)(A), Oct. 17, 1984, " ["98 Stat. 2219" -> "/us/stat/98/2219"] "; " ["Pub. L. 100–242, title V" -> "/us/pl/100/242/tV"] ", §§ 504, 510, 511, Feb. 5, 1988, " ["101 Stat. 1925" -> "/us/stat/101/1925"] ", 1929; " ["Pub. L. 100–404, title I" -> "/us/pl/100/404/tI"] ", Aug. 19, 1988, " ["102 Stat. 1019" -> "/us/stat/102/1019"] "; " ["Pub. L. 101–625, title IX" -> "/us/pl/101/625/tIX"] ", §§ 907, 908, Nov. 28, 1990, " ["104 Stat. 4387" -> "/us/stat/104/4387"] ", 4389; " ["Pub. L. 102–550, title VIII" -> "/us/pl/102/550/tVIII"] ", §§ 805, 806(a), (b), (c), 807(a), (b)(3), (c)(1), (d)–(f), 809, title X, § 1012(f), Oct. 28, 1992, " ["106 Stat. 3846" -> "/us/stat/106/3846"] ", 3847, 3849, 3850, 3905; " ["Pub. L. 103–195, § 2(a)" -> "/us/pl/103/195/s2/a"] ", Dec. 14, 1993, " ["107 Stat. 2297" -> "/us/stat/107/2297"] "; " ["Pub. L. 103–233, title II, § 207" -> "/us/pl/103/233/tII/s207"] ", Apr. 11, 1994, " ["108 Stat. 365" -> "/us/stat/108/365"] "; " ["Pub. L. 104–134, title I, § 101(e) [title II, § 225]" -> "/us/pl/104/134/tI/s101/e/tII/s225"] ", Apr. 26, 1996, " ["110 Stat. 1321–257" -> "/us/stat/110/1321-257"] ", 1321–291; renumbered title I, " ["Pub. L. 104–140, § 1(a)" -> "/us/pl/104/140/s1/a"] ", May 2, 1996, " ["110 Stat. 1327" -> "/us/stat/110/1327"] "; " ["Pub. L. 104–204, title II, § 220" -> "/us/pl/104/204/tII/s220"] ", Sept. 26, 1996, " ["110 Stat. 2906" -> "/us/stat/110/2906"] "; " ["Pub. L. 105–276, title II" -> "/us/pl/105/276/tII"] ", §§ 218, 232, title V, §§ 588, 596(a), Oct. 21, 1998, " ["112 Stat. 2487" -> "/us/stat/112/2487"] ", 2492, 2651, 2659; " ["Pub. L. 106–377, § 1(a)(1) [title II, § 224]" -> "/us/pl/106/377/s1/a/1/tII/s224"] ", Oct. 27, 2000, " ["114 Stat. 1441" -> "/us/stat/114/1441"] ", 1441A–30; " ["Pub. L. 107–116, title VI, § 631" -> "/us/pl/107/116/tVI/s631"] ", Jan. 10, 2002, " ["115 Stat. 2227" -> "/us/stat/115/2227"] "; " ["Pub. L. 108–146, § 2" -> "/us/pl/108/146/s2"] ", Dec. 3, 2003, " ["117 Stat. 1883" -> "/us/stat/117/1883"] "; " ["Pub. L. 109–295, title VI, § 612(c)" -> "/us/pl/109/295/tVI/s612/c"] ", Oct. 4, 2006, " ["120 Stat. 1410" -> "/us/stat/120/1410"] "; " ["Pub. L. 112–141, div. F, title II, § 100243(a)" -> "/us/pl/112/141/dF/tII/s100243/a"] ", (b), July 6, 2012, " ["126 Stat. 963" -> "/us/stat/126/963"] ", 966; " ["Pub. L. 119–101, title I, § 104(b)" -> "/us/pl/119/101/tI/s104/b"] ", title II, § 204(a), (b), title III, § 304(a)(1), July 11, 2026, " ["140 Stat. 852" -> "/us/stat/140/852"] ", 869, 894.)"
   note "/us/usc/t42/s5305/note/editorialNotes/pl.93.383/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -448,10 +458,14 @@ module "/us/usc/t42/s5305" {
     p "In subsec. (a)(13), “August 12, 1981” substituted for “the date prior to the date of enactment of the Housing and Community Development Amendments of 1981”."
     hash "252d9cf06afb9318c0aa0df07e0a985f9e229fa1648379952b90300d11cf7db0"
   }
-  note "/us/usc/t42/s5305/note/editorialNotes/pl.112.141/amendments" editorial {
+  note "/us/usc/t42/s5305/note/editorialNotes/pl.119.101/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a). " ["Pub. L. 119–101, § 304(a)(1)" -> "/us/pl/119/101/s304/a/1"] ", substituted “Unless otherwise authorized under " ["section 5323 of this title" -> "/us/usc/t42/s5323"] ", activities” for “Activities” in introductory provisions."
+    p "Subsec. (a)(27). " ["Pub. L. 119–101, § 104(b)" -> "/us/pl/119/101/s104/b"] ", added par. (27)."
+    p "Subsec. (a)(28). " ["Pub. L. 119–101, § 204(a)" -> "/us/pl/119/101/s204/a"] ", added par. (28)."
+    p "Subsec. (c)(3). " ["Pub. L. 119–101, § 204(b)" -> "/us/pl/119/101/s204/b"] ", substituted “, rehabilitation, or new construction” for “or rehabilitation”."
     p "2012—Subsec. (a)(24). " ["Pub. L. 112–141, § 100243(a)(3)" -> "/us/pl/112/141/s100243/a/3"] ", struck out “and” at end of par. (24)."
     p "Subsec. (a)(25). " ["Pub. L. 112–141, § 100243(b)(1)" -> "/us/pl/112/141/s100243/b/1"] ", inserted “and” at end."
     p ["Pub. L. 112–141, § 100243(a)(4)" -> "/us/pl/112/141/s100243/a/4"] ", struck out “and” at end."
@@ -538,7 +552,7 @@ module "/us/usc/t42/s5305" {
     p "Subsec. (a)(8). " ["Pub. L. 95–128, § 105(c)" -> "/us/pl/95/128/s105/c"] ", struck out from cl. (A) “economic development,” before “crime prevention” and authorized the program to provide public services only if such services have not been provided by the unit of general local government during any part of the twelve-month period preceding the date of application submission for funds to be made available under this chapter, and to be utilized for such services, unless the Secretary finds that the discontinuation of such services was the result of events not within the control of the applicant."
     p "Subsec. (a)(14), (15). " ["Pub. L. 95–128, § 105(d)" -> "/us/pl/95/128/s105/d"] ", added pars. (14) and (15)."
     p "1976—Subsec. (a)(2). " ["Pub. L. 94–375" -> "/us/pl/94/375"] " inserted “centers for the handicapped,” after “neighborhood facilities,”."
-    hash "84d5b634c721820a07e265e5e9933750c133078a277d7e71a23734c87ab240c2"
+    hash "b4292705f986685b32031c866d5abf4d502faa154dccf1922296b5441ddc4f23"
   }
   note "/us/usc/t42/s5305/note/statutoryNotes/pl.109.295/change-of-name" enacted {
     group statutoryNotes
@@ -546,6 +560,17 @@ module "/us/usc/t42/s5305" {
     heading "Change of Name"
     p "“Administrator of the Federal Emergency Management Agency” substituted for “Director of the Federal Emergency Management Agency” in subsec. (a)(25)(A)(iii), (B), (D) on authority of " ["section 612(c) of Pub. L. 109–295" -> "/us/pl/109/295/s612/c"] ", set out as a note under " ["section 313 of Title 6" -> "/us/usc/t6/s313"] ", Domestic Security. Any reference to the Administrator of the Federal Emergency Management Agency in title VI of " ["Pub. L. 109–295" -> "/us/pl/109/295"] " or an amendment by title VI to be considered to refer and apply to the Director of the Federal Emergency Management Agency until Mar. 31, 2007, see " ["section 612(f)(2) of Pub. L. 109–295" -> "/us/pl/109/295/s612/f/2"] ", set out as a note under " ["section 313 of Title 6" -> "/us/usc/t6/s313"] "."
     hash "6695722e5d10b3418db685cfda455855968f2e23b4fd68c1041f9811f0e71302"
+  }
+  note "/us/usc/t42/s5305/note/statutoryNotes/pl.119.101/effective-date-of-2026-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2026 Amendment"
+    p "Amendment by " ["section 104(b) of Pub. L. 119–101" -> "/us/pl/119/101/s104/b"] " effective Oct. 1, 2026, see " ["section 104(c) of Pub. L. 119–101" -> "/us/pl/119/101/s104/c"] ", set out as a note under " ["section 5304 of this title" -> "/us/usc/t42/s5304"] "."
+    p ["Pub. L. 119–101, title II, § 204(c)" -> "/us/pl/119/101/tII/s204/c"] ", July 11, 2026, " ["140 Stat. 869" -> "/us/stat/140/869"] ", provided that:"
+    quoted "/us/pl/119/101/tII/s204/c" {
+      p "“The amendments made by this section [amending this section] shall apply with respect only to amounts appropriated after the date of enactment of this Act [July 11, 2026].”"
+    }
+    hash "9ff2c39d0e9ecaca76f1a4c3db6ebad97a29044ecee47a8083a206a81239f8b6"
   }
   note "/us/usc/t42/s5305/note/statutoryNotes/pl.112.141/effective-date-of-2012-amendment" enacted {
     group statutoryNotes
@@ -697,8 +722,8 @@ module "/us/usc/t42/s5305" {
     p "See References in Text note below."
   }
   layers {
-    operative "236d896d8c96bb7f5f992699ddd47172bcd61c62f7f99c4fcddb9226d7a7bdc6"
-    enacted "1f2fab0ceb13218be566740ecebcd2863032c74bc07aa854a2529e2afc6301f9"
-    editorial "eabb877bfd40d77a54d283bedd1f0ecc99831be44dffb7252176a753164bcacc"
+    operative "3533dd153d87cff0d7b7a7375039a5b185b7b37c66b23f4c7ce03a33401bf6b9"
+    enacted "1d880065718a0e2108aca1a924e64c7ffeb8128bce2dfab43a607ec596773332"
+    editorial "7afa4c5740dad22b78ab1fa2a10bf48db031b823847985a80d1348574939924e"
   }
 }

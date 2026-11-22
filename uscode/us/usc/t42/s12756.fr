@@ -15,8 +15,36 @@ module "/us/usc/t42/s12756" {
     provision "/us/usc/t42/s12756/b" subsection {
       num "b" "(b)"
       heading "Periodic monitoring"
-      content "Each participating jurisdiction, not less frequently than annually, shall review the activities of owners of affordable housing assisted under this subchapter for rental to assess compliance with the requirements of this subchapter. Such review shall include on-site inspection to determine compliance with housing codes and other applicable regulations. The results of each review shall be included in the jurisdiction’s performance report submitted to the Secretary under " ["section 12708(a) of this title" -> "/us/usc/t42/s12708/a"] " and made available to the public."
-      hash "5f1eefee146184e1f6b6f655673af0196ea2c0841eebdf38d8d367923ca4e81a"
+      provision "/us/usc/t42/s12756/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Each participating jurisdiction, not less frequently than annually, shall review the activities of owners of affordable housing assisted under this subchapter for rental to assess compliance with the requirements of this subchapter."
+        hash "38c7302c0b3d06312ef9d0624cf91bcd226d2e2654455d1bfe166856224570b0"
+      }
+      provision "/us/usc/t42/s12756/b/2" paragraph {
+        num "2" "(2)"
+        heading "Onsite inspections"
+        provision "/us/usc/t42/s12756/b/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Inspections by units of general local government"
+          content "A review conducted under paragraph (1) by a participating jurisdiction that is a unit of general local government shall include an onsite inspection to determine compliance with housing codes and other applicable regulations."
+          hash "50fdeafb11b5d9305fdeea8ae1f9352196a6495a5eace9cd8820ec7503e688e6"
+        }
+        provision "/us/usc/t42/s12756/b/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Inspections by States"
+          content "A review conducted under paragraph (1) by a participating jurisdiction that is a State shall include an onsite inspection to determine compliance with a national standard as determined by the Secretary."
+          hash "390cdeba3693a8df592280ca96ab8605e193cd3e9163fcb088364c2bf6a00177"
+        }
+        hash "841855051d4f801f0ec059b6a387f22704b96d9be3ada0f1be747582b946ee6f"
+      }
+      provision "/us/usc/t42/s12756/b/3" paragraph {
+        num "3" "(3)"
+        heading "Inclusion in performance report and publication"
+        content "A participating jurisdiction shall include in the performance report of the participating jurisdiction submitted to the Secretary under " ["section 12708(a) of this title" -> "/us/usc/t42/s12708/a"] ", and make available to the public, the results of each review conducted under paragraph (1)."
+        hash "8fbe80de2030570b0c40b89d8edf6d11ae3203248206a3e4415ee5a6b0b11d4d"
+      }
+      hash "1bf3cd70979920fe9510154bfa86bc4892eb74a82e0296fcb50a19347e7814ac"
     }
     provision "/us/usc/t42/s12756/c" subsection {
       num "c" "(c)"
@@ -24,12 +52,19 @@ module "/us/usc/t42/s12756" {
       content "In the case of small-scale or scattered site housing, the Secretary may provide for such streamlined procedures for achieving the purposes of this section as the Secretary determines to be appropriate."
       hash "bb3b71dbbf8d947f9986545029f39dd905d08af17527569357fd4463dc80ff85"
     }
-    hash "b0bd4d65d5011785873db7c4911ca351aad9ad0f61320d7c76f55b4f43ad58c8"
+    hash "be8dfbc1c2cc70e1de7ac438c226b47f5cd942ae45374374652aba489d6b1e9d"
   }
-  credit "(" ["Pub. L. 101–625, title II, § 226" -> "/us/pl/101/625/tII/s226"] ", Nov. 28, 1990, " ["104 Stat. 4114" -> "/us/stat/104/4114"] ".)"
+  credit "(" ["Pub. L. 101–625, title II, § 226" -> "/us/pl/101/625/tII/s226"] ", Nov. 28, 1990, " ["104 Stat. 4114" -> "/us/stat/104/4114"] "; " ["Pub. L. 119–101, title V, § 501(t)(3)" -> "/us/pl/119/101/tV/s501/t/3"] ", July 11, 2026, " ["140 Stat. 915" -> "/us/stat/140/915"] ".)"
+  note "/us/usc/t42/s12756/note/editorialNotes/pl.119.101/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2026—Subsec. (b). " ["Pub. L. 119–101" -> "/us/pl/119/101"] " inserted par. (1) designation and heading before “Each participating jurisdiction” and substituted pars. (2) and (3) for “Such review shall include on-site inspection to determine compliance with housing codes and other applicable regulations. The results of each review shall be included in the jurisdiction’s performance report submitted to the Secretary under " ["section 12708(a) of this title" -> "/us/usc/t42/s12708/a"] " and made available to the public.”"
+    hash "ad0ef6587aaa760a544cc258c3d9ae7dc2aa156bed1b3ef2cb9ca6adfb56c38a"
+  }
   layers {
-    operative "b0bd4d65d5011785873db7c4911ca351aad9ad0f61320d7c76f55b4f43ad58c8"
+    operative "be8dfbc1c2cc70e1de7ac438c226b47f5cd942ae45374374652aba489d6b1e9d"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "8e5e905e6e7dd7ad975c76d8100612125ae5689ad2ef97ee6b33f0812317e6bf"
+    editorial "bb955add3f7818fdf1409041bb19a10d5707d577af8ee304266ff8e49b13b5af"
   }
 }
