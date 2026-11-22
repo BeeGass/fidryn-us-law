@@ -177,18 +177,8 @@ module "/us/usc/t2/s901a" {
       }
       provision "/us/usc/t2/s901a/6/D" subparagraph {
         num "D" "(D)"
-        chapeau "On the date on which the President submits the budget under " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] " for fiscal year 2032, the President shall order a sequestration of payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", effective upon issuance, such that, notwithstanding the 2 percent limit specified in subparagraph (A) for such payments—"
-        provision "/us/usc/t2/s901a/6/D/i" clause {
-          num "i" "(i)"
-          content "with respect to the first 11 months in which such order is effective for such fiscal year, the payment reduction shall be 2.0 percent; and"
-          hash "6f36553f4e2b9906c122bbb85e27d8f310c0be2bc7727585a912ce40b131ff7f"
-        }
-        provision "/us/usc/t2/s901a/6/D/ii" clause {
-          num "ii" "(ii)"
-          content "with respect to the last 1 month in which such order is effective for such fiscal year, the payment reduction shall be 0 percent."
-          hash "83331267d9a35141b198e1359caddf5912a8ae7e976da7798447b52e124bc788"
-        }
-        hash "958a1c016d09f9e8c92e5f07b19c88274b57bf1d8661d90f618c7fb8ea081a30"
+        content "On the date on which the President submits the budget under " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] " for fiscal year 2032, the President shall order a sequestration of payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", effective upon issuance, such that the payment reduction shall be 2.0 percent for such fiscal year."
+        hash "e2f58ba2aa9b2e3223076ff7ddb7615358ee129db4f3138e09c55bd12000c262"
       }
       provision "/us/usc/t2/s901a/6/E" subparagraph {
         num "E" "(E)"
@@ -205,7 +195,22 @@ module "/us/usc/t2/s901a" {
         }
         hash "6c840f7aa864be071dd48406e4acead06fe49e374e8505684f5470ecbe2f3ab0"
       }
-      hash "eee34eb208cc8e887c0a2215837ae8d6f757b5b706e52896b983aa9b5eb5ca68"
+      provision "/us/usc/t2/s901a/6/F" subparagraph {
+        num "F" "(F)"
+        chapeau "On the date on which the President submits the budget under " ["section 1105 of title 31" -> "/us/usc/t31/s1105"] " for fiscal year 2033, the President shall order a sequestration of payments for the Medicare programs specified in " ["section 906(d) of this title" -> "/us/usc/t2/s906/d"] ", effective upon issuance, such that, notwithstanding the 2 percent limit specified in subparagraph (A) for such payments—"
+        provision "/us/usc/t2/s901a/6/F/i" clause {
+          num "i" "(i)"
+          content "with respect to the first 5 months in which such order is effective for such fiscal year, the payment reduction shall be 2.0 percent; and"
+          hash "3a83d75477f26a10f5449522b459323e50845d658986869b4f7e569e13ea7d24"
+        }
+        provision "/us/usc/t2/s901a/6/F/ii" clause {
+          num "ii" "(ii)"
+          content "with respect to the last 7 months in which such order is effective for such fiscal year, the payment reduction shall be 0 percent."
+          hash "c92c39054a9fe1ee8f777df9ab179c929f1d7237a220250c0fbd84ab765dea59"
+        }
+        hash "753622bd5ae0cc5b8f5f8c06e36a1bd77e1f47627f1960bdd6917fed195cbc45"
+      }
+      hash "c9d537101984660be5183436f993265cfcd029b554231dadff46b8f6d625d285"
     }
     provision "/us/usc/t2/s901a/7" paragraph {
       num "7" "(7)"
@@ -285,9 +290,9 @@ module "/us/usc/t2/s901a" {
       }
       hash "ca6f34ab0c45dcaa6a880ee7cfed24cbd34582ff357c17ffd40f7f30ff07e342"
     }
-    hash "1646055eb46207211334217e05335d1405865bbbfb6006949c635b1aad1d7e1b"
+    hash "38bfad3b99dc5ef5192d52a397f20bd0cd2a39b221b3531ef6f17b7374041856"
   }
-  credit "(" ["Pub. L. 99–177, title II, § 251A" -> "/us/pl/99/177/tII/s251A"] ", as added " ["Pub. L. 112–25, title III, § 302(a)" -> "/us/pl/112/25/tIII/s302/a"] ", Aug. 2, 2011, " ["125 Stat. 256" -> "/us/stat/125/256"] "; amended " ["Pub. L. 112–240, title IX, § 901(a)" -> "/us/pl/112/240/tIX/s901/a"] ", (c), Jan. 2, 2013, " ["126 Stat. 2370" -> "/us/stat/126/2370"] "; " ["Pub. L. 113–67, div. A, title I, § 101(b)" -> "/us/pl/113/67/dA/tI/s101/b"] ", (c), (d)(2), div. B, title II, § 1205, Dec. 26, 2013, " ["127 Stat. 1167" -> "/us/stat/127/1167"] ", 1168, 1200; " ["Pub. L. 113–82, § 1" -> "/us/pl/113/82/s1"] ", Feb. 15, 2014, " ["128 Stat. 1009" -> "/us/stat/128/1009"] "; " ["Pub. L. 113–93, title II, § 222" -> "/us/pl/113/93/tII/s222"] ", Apr. 1, 2014, " ["128 Stat. 1077" -> "/us/stat/128/1077"] "; " ["Pub. L. 114–74, title I, § 101(b)" -> "/us/pl/114/74/tI/s101/b"] ", (c), Nov. 2, 2015, " ["129 Stat. 586" -> "/us/stat/129/586"] "; " ["Pub. L. 115–123, div. C, title I, § 30101(b)" -> "/us/pl/115/123/dC/tI/s30101/b"] ", (c), Feb. 9, 2018, " ["132 Stat. 123" -> "/us/stat/132/123"] "; " ["Pub. L. 116–37, title I, § 101(d)" -> "/us/pl/116/37/tI/s101/d"] ", title IV, § 402, Aug. 2, 2019, " ["133 Stat. 1050" -> "/us/stat/133/1050"] ", 1058; " ["Pub. L. 116–136, div. A, title III, § 3709(b)" -> "/us/pl/116/136/dA/tIII/s3709/b"] ", Mar. 27, 2020, " ["134 Stat. 422" -> "/us/stat/134/422"] "; " ["Pub. L. 117–7, § 1(b)" -> "/us/pl/117/7/s1/b"] ", Apr. 14, 2021, " ["135 Stat. 251" -> "/us/stat/135/251"] "; " ["Pub. L. 117–58, div. I, § 90001" -> "/us/pl/117/58/dI/s90001"] ", Nov. 15, 2021, " ["135 Stat. 1341" -> "/us/stat/135/1341"] "; " ["Pub. L. 117–71, § 2(b)" -> "/us/pl/117/71/s2/b"] ", Dec. 10, 2021, " ["135 Stat. 1506" -> "/us/stat/135/1506"] "; " ["Pub. L. 117–328, div. FF, title IV, § 4163" -> "/us/pl/117/328/dFF/tIV/s4163"] ", Dec. 29, 2022, " ["136 Stat. 5931" -> "/us/stat/136/5931"] "; " ["Pub. L. 118–31, div. A, title XVIII, § 1852" -> "/us/pl/118/31/dA/tXVIII/s1852"] ", Dec. 22, 2023, " ["137 Stat. 709" -> "/us/stat/137/709"] "; " ["Pub. L. 118–42, div. G, title III, § 303" -> "/us/pl/118/42/dG/tIII/s303"] ", Mar. 9, 2024, " ["138 Stat. 452" -> "/us/stat/138/452"] "; " ["Pub. L. 118–47, div. G, title I, § 109" -> "/us/pl/118/47/dG/tI/s109"] ", Mar. 23, 2024, " ["138 Stat. 857" -> "/us/stat/138/857"] "; " ["Pub. L. 119–4, div. B, title II, § 2211" -> "/us/pl/119/4/dB/tII/s2211"] ", Mar. 15, 2025, " ["139 Stat. 44" -> "/us/stat/139/44"] "; " ["Pub. L. 119–37, div. F, title II, § 6213" -> "/us/pl/119/37/dF/tII/s6213"] ", Nov. 12, 2025, " ["139 Stat. 634" -> "/us/stat/139/634"] ".)"
+  credit "(" ["Pub. L. 99–177, title II, § 251A" -> "/us/pl/99/177/tII/s251A"] ", as added " ["Pub. L. 112–25, title III, § 302(a)" -> "/us/pl/112/25/tIII/s302/a"] ", Aug. 2, 2011, " ["125 Stat. 256" -> "/us/stat/125/256"] "; amended " ["Pub. L. 112–240, title IX, § 901(a)" -> "/us/pl/112/240/tIX/s901/a"] ", (c), Jan. 2, 2013, " ["126 Stat. 2370" -> "/us/stat/126/2370"] "; " ["Pub. L. 113–67, div. A, title I, § 101(b)" -> "/us/pl/113/67/dA/tI/s101/b"] ", (c), (d)(2), div. B, title II, § 1205, Dec. 26, 2013, " ["127 Stat. 1167" -> "/us/stat/127/1167"] ", 1168, 1200; " ["Pub. L. 113–82, § 1" -> "/us/pl/113/82/s1"] ", Feb. 15, 2014, " ["128 Stat. 1009" -> "/us/stat/128/1009"] "; " ["Pub. L. 113–93, title II, § 222" -> "/us/pl/113/93/tII/s222"] ", Apr. 1, 2014, " ["128 Stat. 1077" -> "/us/stat/128/1077"] "; " ["Pub. L. 114–74, title I, § 101(b)" -> "/us/pl/114/74/tI/s101/b"] ", (c), Nov. 2, 2015, " ["129 Stat. 586" -> "/us/stat/129/586"] "; " ["Pub. L. 115–123, div. C, title I, § 30101(b)" -> "/us/pl/115/123/dC/tI/s30101/b"] ", (c), Feb. 9, 2018, " ["132 Stat. 123" -> "/us/stat/132/123"] "; " ["Pub. L. 116–37, title I, § 101(d)" -> "/us/pl/116/37/tI/s101/d"] ", title IV, § 402, Aug. 2, 2019, " ["133 Stat. 1050" -> "/us/stat/133/1050"] ", 1058; " ["Pub. L. 116–136, div. A, title III, § 3709(b)" -> "/us/pl/116/136/dA/tIII/s3709/b"] ", Mar. 27, 2020, " ["134 Stat. 422" -> "/us/stat/134/422"] "; " ["Pub. L. 117–7, § 1(b)" -> "/us/pl/117/7/s1/b"] ", Apr. 14, 2021, " ["135 Stat. 251" -> "/us/stat/135/251"] "; " ["Pub. L. 117–58, div. I, § 90001" -> "/us/pl/117/58/dI/s90001"] ", Nov. 15, 2021, " ["135 Stat. 1341" -> "/us/stat/135/1341"] "; " ["Pub. L. 117–71, § 2(b)" -> "/us/pl/117/71/s2/b"] ", Dec. 10, 2021, " ["135 Stat. 1506" -> "/us/stat/135/1506"] "; " ["Pub. L. 117–328, div. FF, title IV, § 4163" -> "/us/pl/117/328/dFF/tIV/s4163"] ", Dec. 29, 2022, " ["136 Stat. 5931" -> "/us/stat/136/5931"] "; " ["Pub. L. 118–31, div. A, title XVIII, § 1852" -> "/us/pl/118/31/dA/tXVIII/s1852"] ", Dec. 22, 2023, " ["137 Stat. 709" -> "/us/stat/137/709"] "; " ["Pub. L. 118–42, div. G, title III, § 303" -> "/us/pl/118/42/dG/tIII/s303"] ", Mar. 9, 2024, " ["138 Stat. 452" -> "/us/stat/138/452"] "; " ["Pub. L. 118–47, div. G, title I, § 109" -> "/us/pl/118/47/dG/tI/s109"] ", Mar. 23, 2024, " ["138 Stat. 857" -> "/us/stat/138/857"] "; " ["Pub. L. 119–4, div. B, title II, § 2211" -> "/us/pl/119/4/dB/tII/s2211"] ", Mar. 15, 2025, " ["139 Stat. 44" -> "/us/stat/139/44"] "; " ["Pub. L. 119–37, div. F, title II, § 6213" -> "/us/pl/119/37/dF/tII/s6213"] ", Nov. 12, 2025, " ["139 Stat. 634" -> "/us/stat/139/634"] "; " ["Pub. L. 119–75, div. J, title II, § 6227" -> "/us/pl/119/75/dJ/tII/s6227"] ", Feb. 3, 2026, " ["140 Stat. 684" -> "/us/stat/140/684"] ".)"
   note "/us/usc/t2/s901a/note/editorialNotes/pl.112.25/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -307,10 +312,14 @@ module "/us/usc/t2/s901a" {
     p "A prior section 901a, " ["Pub. L. 99–177, title II, § 251A" -> "/us/pl/99/177/tII/s251A"] ", as added " ["Pub. L. 103–322, title XXXI, § 310001(g)(1)" -> "/us/pl/103/322/tXXXI/s310001/g/1"] ", Sept. 13, 1994, " ["108 Stat. 2104" -> "/us/stat/108/2104"] ", related to sequestration with respect to Violent Crime Reduction Trust Fund, prior to repeal by " ["Pub. L. 105–33, title X, § 10204(a)(1)" -> "/us/pl/105/33/tX/s10204/a/1"] ", Aug. 5, 1997, " ["111 Stat. 702" -> "/us/stat/111/702"] "."
     hash "08665419d0f9c708ba36615709d0b74b5dea72dfcc510c05eed22a38d508fc8b"
   }
-  note "/us/usc/t2/s901a/note/editorialNotes/pl.119.37/amendments" editorial {
+  note "/us/usc/t2/s901a/note/editorialNotes/pl.119.75/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Par. (6)(D). " ["Pub. L. 119–75, § 6227(1)" -> "/us/pl/119/75/s6227/1"] ", substituted “such that the payment reduction shall be 2.0 percent for such fiscal year.” for “such that, notwithstanding the 2 percent limit specified in subparagraph (A) for such payments—"
+    p "“(i) with respect to the first 11 months in which such order is effective for such fiscal year, the payment reduction shall be 2.0 percent; and"
+    p "“(ii) with respect to the last 1 month in which such order is effective for such fiscal year, the payment reduction shall be 0 percent.”"
+    p "Par. (6)(F). " ["Pub. L. 119–75, § 6227(2)" -> "/us/pl/119/75/s6227/2"] ", added subpar. (F)."
     p "2025—Par. (6)(D)(i). " ["Pub. L. 119–37, § 6213(1)" -> "/us/pl/119/37/s6213/1"] ", substituted “11 months” for “10 months”."
     p ["Pub. L. 119–4, § 2211(1)" -> "/us/pl/119/4/s2211/1"] ", substituted “10 months” for “8 months”."
     p "Par. (6)(D)(ii). " ["Pub. L. 119–37, § 6213(2)" -> "/us/pl/119/37/s6213/2"] ", substituted “1 month” for “2 months”."
@@ -375,7 +384,7 @@ module "/us/usc/t2/s901a" {
     p "Par. (9). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", (J), redesignated par. (11) as (9) and substituted “paragraph (2)” for “paragraph (4)”. Former par. (9) redesignated (7)."
     p "Par. (10). " ["Pub. L. 113–67, § 101(b)(1)" -> "/us/pl/113/67/s101/b/1"] ", added par. (10). Former par. (10) redesignated (8)."
     p "Par. (11). " ["Pub. L. 113–67, § 101(d)(2)(C)" -> "/us/pl/113/67/s101/d/2/C"] ", redesignated par. (11) as (9)."
-    hash "c8911235ed99b03631ce81f2520d5b84900c5d5ef110378d6f37738f2bb98c93"
+    hash "d86e3188b80e934951bc54bbcd740988c62d90783ecbc2e6b23d0db1980a449e"
   }
   note "/us/usc/t2/s901a/note/statutoryNotes/pl.117.71/temporary-suspension-and-adjustment-of-medicare-sequestratio" enacted {
     group statutoryNotes
@@ -442,8 +451,8 @@ module "/us/usc/t2/s901a" {
     p "See References in Text note below."
   }
   layers {
-    operative "1646055eb46207211334217e05335d1405865bbbfb6006949c635b1aad1d7e1b"
+    operative "38bfad3b99dc5ef5192d52a397f20bd0cd2a39b221b3531ef6f17b7374041856"
     enacted "e86c85572d483715673a46364e7f7560c43e52799f8c8f32397345b6ba537c04"
-    editorial "a2d00f887a0ff3279cca9d4dc98f9ef0ab16c96ced065e48710458848310eb19"
+    editorial "f8a52e156ed88b697bb793146128b24aba69ecc1584710b373bc9c39df8feaec"
   }
 }

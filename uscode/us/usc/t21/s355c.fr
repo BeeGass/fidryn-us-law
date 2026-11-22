@@ -45,7 +45,13 @@ module "/us/usc/t21/s355c" {
           }
           hash "d966cf49ea92b6fe37b625d14233a39d3fa8c9a262a4fa49d1e86c870167ea9c"
         }
-        hash "46e7066387760194dbde9bceef03edd1e13261da231d73c9e5a89ee28d53834d"
+        provision "/us/usc/t21/s355c/a/1/C" subparagraph {
+          num "C" "(C)"
+          heading mark "1" 1 "Rule of construction"
+          content "No application that is subject to the requirements of subparagraph (B) shall be subject to the requirements of subparagraph (A), and no application (or supplement to an application) that is subject to the requirements of subparagraph (A) shall be subject to the requirements of subparagraph (B)."
+          hash "8fee3bdec83825636b7b188cd686f69f0791d5bc8ee4368bb8a84c53465fbc18"
+        }
+        hash "4cafea2ddb7b9bd10b672df3269abe458e63faedca8c7caa31498b26953a3c87"
       }
       provision "/us/usc/t21/s355c/a/2" paragraph {
         num "2" "(2)"
@@ -93,26 +99,105 @@ module "/us/usc/t21/s355c" {
       }
       provision "/us/usc/t21/s355c/a/3" paragraph {
         num "3" "(3)"
-        heading "Molecularly targeted pediatric cancer investigation"
+        heading sup "1" " Molecularly targeted pediatric cancer investigation"
         provision "/us/usc/t21/s355c/a/3/A" subparagraph {
           num "A" "(A)"
           heading "In general"
-          content "With respect to a drug or biological product described in paragraph (1)(B), the investigation described in this paragraph is a molecularly targeted pediatric cancer investigation, which shall be designed to yield clinically meaningful pediatric study data, gathered using appropriate formulations for each age group for which the study is required, regarding dosing, safety, and preliminary efficacy to inform potential pediatric labeling."
-          hash "059226b50eab6fc67e4ce0e78abc1671c16c339f1ea310d9e5aef77abbdcf445"
+          chapeau "For purposes of paragraph (1)(B), the investigation described in this paragraph is a molecularly targeted pediatric cancer investigation of—"
+          provision "/us/usc/t21/s355c/a/3/A/i" clause {
+            num "i" "(i)"
+            content "the drug or biological product for which the application referred to in such paragraph is submitted; or"
+            hash "1a8b2bf8e4f1dcf323968673ab41a669d7ef3271e102f7ddf0c24fa78cd4ba7c"
+          }
+          provision "/us/usc/t21/s355c/a/3/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "such drug or biological product used in combination with—"
+            provision "/us/usc/t21/s355c/a/3/A/ii/I" subclause {
+              num "I" "(I)"
+              chapeau "an active ingredient of a drug or biological product—"
+              provision "/us/usc/t21/s355c/a/3/A/ii/I/aa" item {
+                num "aa" "(aa)"
+                content "for which an approved application under section 355(j) under" mark "2" 2 " this title or under " ["section 262(k) of title 42" -> "/us/usc/t42/s262/k"] " is in effect; and"
+                hash "12086c0c387bad52690a2d3d155a733f5fb8a2330e525a39635a95c0f6dfe4c0"
+              }
+              provision "/us/usc/t21/s355c/a/3/A/ii/I/bb" item {
+                num "bb" "(bb)"
+                content "that is determined by the Secretary, after consultation with the applicant, to be part of the standard of care for treating a pediatric cancer; or"
+                hash "3dfe23dc341321ef3b79b0d4d76358c2134633c5a1ab5ce12a6b17f9bfc04e2f"
+              }
+              hash "8a24adc0e5831f1bc2c7ad68b4ccfc8f2615fd404cbcb1f09bb74c1a13dfe0a9"
+            }
+            provision "/us/usc/t21/s355c/a/3/A/ii/II" subclause {
+              num "II" "(II)"
+              chapeau "an active ingredient of a drug or biological product—"
+              provision "/us/usc/t21/s355c/a/3/A/ii/II/aa" item {
+                num "aa" "(aa)"
+                content "for which an approved application under " ["section 355(b) of this title" -> "/us/usc/t21/s355/b"] " or " ["section 262(a) of title 42" -> "/us/usc/t42/s262/a"] " to treat an adult cancer is in effect and is held by the same person submitting the application under paragraph (1)(B); and"
+                hash "44abc93bef997746d2f23cc83f28777e227bba80c7b1bd3a28c0f89d5592e66a"
+              }
+              provision "/us/usc/t21/s355c/a/3/A/ii/II/bb" item {
+                num "bb" "(bb)"
+                content "that is directed at a molecular target that the Secretary determines to be substantially relevant to the growth or progression of a pediatric cancer."
+                hash "d579b17a16a380621ed0c2a7305c4705ed65c313e077985b61aae719fc4280b4"
+              }
+              hash "6c4a55a268cf9d956e9f519f4814c5136af4b66bb50db49a5c193a1debc98d6d"
+            }
+            hash "13a9284926cb0d830777b72122aeea7847b4333c261cf8025c909458df05ab5d"
+          }
+          hash "8ec3ede358c71ff962c74f874ba343c1bb64ea9be5c29c2ada7e4e24d5bbe7da"
         }
         provision "/us/usc/t21/s355c/a/3/B" subparagraph {
           num "B" "(B)"
-          heading "Extrapolation of data"
-          content "Paragraph (2)(B) shall apply to investigations described in this paragraph to the same extent and in the same manner as paragraph (2)(B) applies with respect to the assessments required under paragraph (1)(A)."
-          hash "2b74ff3ddd5e7e212e9f6a82416bf9fff8cea66cc55a5e05eabe12389a3d003c"
+          heading "Additional requirements"
+          provision "/us/usc/t21/s355c/a/3/B/i" clause {
+            num "i" "(i)"
+            heading "Design of investigation"
+            content "A molecularly targeted pediatric cancer investigation referred to in subparagraph (A) shall be designed to yield clinically meaningful pediatric study data that is gathered using appropriate formulations for each age group for which the study is required, regarding dosing, safety, and preliminary efficacy to inform potential pediatric labeling."
+            hash "3d47e96541589dcda1861b3b589a249403fbfc4e706ff4629af411b245196965"
+          }
+          provision "/us/usc/t21/s355c/a/3/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Limitation"
+            chapeau "An investigation described in subparagraph (A)(ii) may be required only if the drug or biological product for which the application referred to in paragraph (1)(B) contains either—"
+            provision "/us/usc/t21/s355c/a/3/B/ii/I" subclause {
+              num "I" "(I)"
+              content "a single new active ingredient; or"
+              hash "9d0584ad6a2dd9f813a552f59fc2ea78a67119278566f5573ac721f3c32c12b4"
+            }
+            provision "/us/usc/t21/s355c/a/3/B/ii/II" subclause {
+              num "II" "(II)"
+              content "more than one active ingredient, if an application for the combination of active ingredients has not previously been approved but each active ingredient is in a drug product that has been previously approved to treat an adult cancer."
+              hash "90d52008fe3b15a7a836ea0bdace227dab39e2ed5a9085d2830db0081b323e9a"
+            }
+            hash "a9f21e1a43fda25ff307bcc0387ea1e1f049e9ce29e0015d00d58e4a2d23a516"
+          }
+          provision "/us/usc/t21/s355c/a/3/B/iii" clause {
+            num "iii" "(iii)"
+            heading "Results of already-completed preclinical studies of application drug"
+            content "With respect to an investigation required pursuant to paragraph (1)(B), the Secretary may require the results of any completed preclinical studies relevant to the initial pediatric study plan be submitted to the Secretary at the same time that the initial pediatric study plan required under subsection (e)(1) is submitted."
+            hash "d0ba8420a895bb0f323073ad33ae25526c2e1c9f245f5f1ffa9595456b42ca88"
+          }
+          provision "/us/usc/t21/s355c/a/3/B/iv" clause {
+            num "iv" "(iv)"
+            heading "Rule of construction regarding inactive ingredients"
+            content "With respect to a combination of active ingredients referred to in subparagraph (A)(ii), such subparagraph shall not be construed as addressing the use of inactive ingredients with such combination."
+            hash "59ea1790001c4df70ecd4f12adc25fba6d5c364dec647d4e7f5cac378bb786d0"
+          }
+          hash "3c8d53cc31853dc0d17b3eea7d7b760ccbf299f3fc248cf2ff4a251113e25238"
         }
         provision "/us/usc/t21/s355c/a/3/C" subparagraph {
           num "C" "(C)"
-          heading "Deferrals and waivers"
-          content "Deferrals and waivers under paragraphs (4) and (5) shall apply to investigations described in this paragraph to the same extent and in the same manner as such deferrals and waivers apply with respect to the assessments under paragraph (2)(B)."
-          hash "dd3c6fb5ef5129bd385d7a2747952ecda3ddbe864d40bd4ed6360fad8ff45934"
+          heading "Extrapolation of data"
+          content "Paragraph (2)(B) shall apply to investigations referred to in subparagraph (A) to the same extent and in the same manner as paragraph (2)(B) applies with respect to the assessments required under paragraph (1)(A)."
+          hash "9af4f45411fdbe49ff6d677e55303833cb7d595519bf7a4ba9e624f84d4e71ea"
         }
-        hash "f0b16f8a2ed47b9663e9238218b8a40a9829b6c8066cc04492d41552527647f4"
+        provision "/us/usc/t21/s355c/a/3/D" subparagraph {
+          num "D" "(D)"
+          heading "Deferrals and waivers"
+          content "Deferrals and waivers under paragraphs (4) and (5) shall apply to investigations described in this paragraph to the same extent and in the same manner as such deferrals and waivers apply with respect to the assessments required under paragraph (1)(A)."
+          hash "525aff13e14af7afbfc8e4c6df13b6e5e2372c1c52e498e68efd6bad3c20a14b"
+        }
+        hash "33498b4ab523ab8d30c945063d6c4803bf5010b932b34438f83165850ac224c4"
       }
       provision "/us/usc/t21/s355c/a/4" paragraph {
         num "4" "(4)"
@@ -338,7 +423,7 @@ module "/us/usc/t21/s355c" {
         }
         hash "1bc040c465a6773ea67532c4e53f938f665a26a0e96929f24ddd1ae7893ed9a9"
       }
-      hash "b8b564741f8277fe708a7c81e3584575fb1d421e77635f1c033f1988e8003f29"
+      hash "b3c4487f72a9f14df7694c47b43d0c198af0ccb44d0898c2a21c29a82872567e"
     }
     provision "/us/usc/t21/s355c/b" subsection {
       num "b" "(b)"
@@ -481,12 +566,14 @@ module "/us/usc/t21/s355c" {
       chapeau "If a person fails to submit a required assessment described in subsection (a)(2) or the investigation described in subsection (a)(3), fails to meet the applicable requirements in subsection (a)(4), or fails to submit a request for approval of a pediatric formulation described in subsection (a) or (b), in accordance with applicable provisions of subsections (a) and (b), the following shall apply:"
       provision "/us/usc/t21/s355c/d/1" paragraph {
         num "1" "(1)"
+        heading "Noncompliance letter"
         content "Beginning 270 days after July 9, 2012, the Secretary shall issue a non-compliance letter to such person informing them of such failure to submit or meet the requirements of the applicable subsection. Such letter shall require the person to respond in writing within 45 calendar days of issuance of such letter. Such response may include the person’s request for a deferral extension if applicable. Such letter and the person’s written response to such letter shall be made publicly available on the Internet Web site of the Food and Drug Administration 60 calendar days after issuance, with redactions for any trade secrets and confidential commercial information. If the Secretary determines that the letter was issued in error, the requirements of this paragraph shall not apply. The Secretary shall inform the Pediatric Advisory Committee of letters issued under this paragraph and responses to such letters."
-        hash "8cb65d3f2302b770ea6b7599422f9d8eefc859a514c113bc5cef6cda79bdf6b0"
+        hash "14272bc0f27be9391b17de930ae828b61747f0566731ca77bdcd8cf9d7786f19"
       }
       provision "/us/usc/t21/s355c/d/2" paragraph {
         num "2" "(2)"
-        chapeau "The drug or biological product that is the subject of an assessment described in subsection (a)(2) or the investigation described in subsection (a)(3), applicable requirements in subsection (a)(4), or request for approval of a pediatric formulation, may be considered misbranded solely because of that failure and subject to relevant enforcement action (except that the drug or biological product shall not be subject to action under " ["section 333 of this title" -> "/us/usc/t21/s333"] "), but such failure shall not be the basis for a proceeding—"
+        heading "Effect of noncompliance"
+        chapeau "The drug or biological product that is the subject of an assessment described in subsection (a)(2) or the investigation described in subsection (a)(3), applicable requirements in subsection (a)(4), or request for approval of a pediatric formulation, may be considered misbranded solely because of that failure and subject to relevant enforcement action (except that the drug or biological product shall be subject to action under " ["section 333 of this title" -> "/us/usc/t21/s333"] " only if such person demonstrated a lack of due diligence in satisfying the applicable requirement), but such failure shall not be the basis for a proceeding—"
         provision "/us/usc/t21/s355c/d/2/A" subparagraph {
           num "A" "(A)"
           content "to withdraw approval for a drug under " ["section 355(e) of this title" -> "/us/usc/t21/s355/e"] "; or"
@@ -497,9 +584,36 @@ module "/us/usc/t21/s355c" {
           content "to revoke the license for a biological product under " ["section 262 of title 42" -> "/us/usc/t42/s262"] "."
           hash "f6caef2d18d04baeea8687bba58a4b2b6b07701ea741f1c495d329d2ea612f09"
         }
-        hash "7e2cb8de46c1f185bd206fa5cb282fef4faf07c8ae1c0e57e288ba19cc6001fe"
+        hash "460a4d4ccaaf551e655d9d07a2deda2a514e57170a0c23c9879dcd65566962cd"
       }
-      hash "163ec555e01a2725e57296f958b9e648b3a9143798125afbb3979b4f011c5cae"
+      provision "/us/usc/t21/s355c/d/3" paragraph {
+        num "3" "(3)"
+        heading "Limitation"
+        content "The Secretary shall not issue enforcement actions under " ["section 333 of this title" -> "/us/usc/t21/s333"] " for failures under this subsection in the case of a drug or biological product that is no longer marketed."
+        hash "ef101320c7c9cb24316f8eee81cf42aaf076ac7837db3772944f2c4ba0dba5f4"
+      }
+      provision "/us/usc/t21/s355c/d/4" paragraph {
+        num "4" "(4)"
+        heading "Due diligence"
+        chapeau "Before the Secretary may conclude that a person failed to submit or otherwise meet a requirement as described in the matter preceding paragraph (1), the Secretary shall—"
+        provision "/us/usc/t21/s355c/d/4/A" subparagraph {
+          num "A" "(A)"
+          content "issue a noncompliance letter pursuant to paragraph (1);"
+          hash "fcab135f3b740b3178506e7dfbba12ffd3cd6c1e26974b53d0dd123b7f59fe25"
+        }
+        provision "/us/usc/t21/s355c/d/4/B" subparagraph {
+          num "B" "(B)"
+          content "provide such person with a 45-day period beginning on the date of receipt of such noncompliance letter to respond in writing as set forth in such paragraph; and"
+          hash "2c53bf6c211165ce74f6d08a2d40a3e399e228a364de083a0e7862c067197b81"
+        }
+        provision "/us/usc/t21/s355c/d/4/C" subparagraph {
+          num "C" "(C)"
+          content "after reviewing such written response, determine whether the person demonstrated a lack of due diligence in satisfying such requirement."
+          hash "021e9cc9d2ae97fdcb9de9e46adf014c5efbdd4d38bfca350194925b681c953a"
+        }
+        hash "e6a0324699631c97f2b39d058fc1ee00eaacb654108acab743810cef4db1a292"
+      }
+      hash "93c9de1cd76e57da55d66f6d8a0508b6a0a8704b3c27f6ca5312ebcb3ce6b37b"
     }
     provision "/us/usc/t21/s355c/e" subsection {
       num "e" "(e)"
@@ -507,8 +621,8 @@ module "/us/usc/t21/s355c" {
       provision "/us/usc/t21/s355c/e/1" paragraph {
         num "1" "(1)"
         heading "In general"
-        content "An applicant subject to subsection (a) shall submit to the Secretary an initial pediatric study plan prior to the submission of the assessments described under subsection (a)(2) or the investigation described in subsection (a)(3)."
-        hash "f96f7a9352e9bb843ddfd8274ea681c05967d559f2003dc033ecdeace65862db"
+        content "An applicant subject to subsection (a) shall submit to the Secretary an initial pediatric study plan prior to the submission of the assessments described under subsection (a)(2) or the investigation described in subsection (a)(3). The Secretary shall determine whether subparagraph (A) or (B) of subsection (a)(1) applies with respect to an application before the date on which the applicant is required to submit the initial pediatric study plan under paragraph (2)(A)." sup "1"
+        hash "87f77a2207307b7b528877184d046b40fc3850345cac35f680bd29e8c48d0806"
       }
       provision "/us/usc/t21/s355c/e/2" paragraph {
         num "2" "(2)"
@@ -629,7 +743,7 @@ module "/us/usc/t21/s355c" {
         content "Not later than 1 year after July 9, 2012, the Secretary shall promulgate proposed regulations and issue guidance to implement the provisions of this subsection."
         hash "1fe93e8fb4ed63395643fa5c6cbda07e40683058b90863fe6959b7aaa34ebbc3"
       }
-      hash "e76f1d2c358a0a59e8f4047e5475d15d967c75163321e9e0d1c944dc19dd38e8"
+      hash "7c9be996c7c4c44f53123cd433d6e0c808d18fa010a85808c26ac6cd1afc9930"
     }
     provision "/us/usc/t21/s355c/f" subsection {
       num "f" "(f)"
@@ -878,7 +992,7 @@ module "/us/usc/t21/s355c" {
       provision "/us/usc/t21/s355c/k/2" paragraph {
         num "2" "(2)"
         heading "Applicability despite orphan designation of certain indications"
-        content "This section shall apply with respect to a drug or biological product for which an indication has been granted orphan designation under 360bb" mark "1" 1 " of this title if the investigation described in subsection (a)(3) applies to the drug or biological product as described in subsection (a)(1)(B)."
+        content "This section shall apply with respect to a drug or biological product for which an indication has been granted orphan designation under 360bb" mark "3" 3 " of this title if the investigation described in subsection (a)(3) applies to the drug or biological product as described in subsection (a)(1)(B)."
         hash "edca917808a5695d01e3949291a16808be1a11fcaf0b2dd49ca3b8e8215439b5"
       }
       hash "c36fdbfa034496fabdd900fc3b53d05d17e0bc2f782d5a5b2c1fd61788cf27bf"
@@ -943,13 +1057,29 @@ module "/us/usc/t21/s355c" {
       }
       hash "71affd0259bba7b710331bfcf1a44412c6c82a4fd0e116a22b1bbfe5ce39b4f5"
     }
-    hash "158ef8c1260d351acdd1d7c6ee77d7b6c79f39f51c6c441af380880af2eeaeda"
+    hash "fcab5b1419563df551d521e1a6a1084f2e7bff6c1ffc5885254e6a674857e8f8"
   }
-  credit "(" ["June 25, 1938, ch. 675, § 505B" -> "/us/act/1938-06-25/ch675/s505B"] ", as added " ["Pub. L. 108–155, § 2(a)" -> "/us/pl/108/155/s2/a"] ", Dec. 3, 2003, " ["117 Stat. 1936" -> "/us/stat/117/1936"] "; amended " ["Pub. L. 110–85, title IV, § 402(a)" -> "/us/pl/110/85/tIV/s402/a"] ", Sept. 27, 2007, " ["121 Stat. 866" -> "/us/stat/121/866"] "; " ["Pub. L. 111–148, title VII, § 7002(d)(2)" -> "/us/pl/111/148/tVII/s7002/d/2"] ", Mar. 23, 2010, " ["124 Stat. 816" -> "/us/stat/124/816"] "; " ["Pub. L. 112–144, title V" -> "/us/pl/112/144/tV"] ", §§ 501(b), 505–506(b), 509(b), July 9, 2012, " ["126 Stat. 1040–1044" -> "/us/stat/126/1040-1044"] ", 1048; " ["Pub. L. 114–255, div. A, title III" -> "/us/pl/114/255/dA/tIII"] ", §§ 3101(a)(2)(D), 3102(3), Dec. 13, 2016, " ["130 Stat. 1153" -> "/us/stat/130/1153"] ", 1156; " ["Pub. L. 115–52, title V" -> "/us/pl/115/52/tV"] ", §§ 503–504(b), 505(e), Aug. 18, 2017, " ["131 Stat. 1038–1041" -> "/us/stat/131/1038-1041"] ", 1047; " ["Pub. L. 117–328, div. FF, title II, § 2515(c)" -> "/us/pl/117/328/dFF/tII/s2515/c"] ", Dec. 29, 2022, " ["136 Stat. 5806" -> "/us/stat/136/5806"] ".)"
-  note "/us/usc/t21/s355c/note/editorialNotes/pl.117.328/amendments" editorial {
+  credit "(" ["June 25, 1938, ch. 675, § 505B" -> "/us/act/1938-06-25/ch675/s505B"] ", as added " ["Pub. L. 108–155, § 2(a)" -> "/us/pl/108/155/s2/a"] ", Dec. 3, 2003, " ["117 Stat. 1936" -> "/us/stat/117/1936"] "; amended " ["Pub. L. 110–85, title IV, § 402(a)" -> "/us/pl/110/85/tIV/s402/a"] ", Sept. 27, 2007, " ["121 Stat. 866" -> "/us/stat/121/866"] "; " ["Pub. L. 111–148, title VII, § 7002(d)(2)" -> "/us/pl/111/148/tVII/s7002/d/2"] ", Mar. 23, 2010, " ["124 Stat. 816" -> "/us/stat/124/816"] "; " ["Pub. L. 112–144, title V" -> "/us/pl/112/144/tV"] ", §§ 501(b), 505–506(b), 509(b), July 9, 2012, " ["126 Stat. 1040–1044" -> "/us/stat/126/1040-1044"] ", 1048; " ["Pub. L. 114–255, div. A, title III" -> "/us/pl/114/255/dA/tIII"] ", §§ 3101(a)(2)(D), 3102(3), Dec. 13, 2016, " ["130 Stat. 1153" -> "/us/stat/130/1153"] ", 1156; " ["Pub. L. 115–52, title V" -> "/us/pl/115/52/tV"] ", §§ 503–504(b), 505(e), Aug. 18, 2017, " ["131 Stat. 1038–1041" -> "/us/stat/131/1038-1041"] ", 1047; " ["Pub. L. 117–328, div. FF, title II, § 2515(c)" -> "/us/pl/117/328/dFF/tII/s2515/c"] ", Dec. 29, 2022, " ["136 Stat. 5806" -> "/us/stat/136/5806"] "; " ["Pub. L. 119–75, div. J, title VI" -> "/us/pl/119/75/dJ/tVI"] ", §§ 6601(a), 6602(a), (b), Feb. 3, 2026, " ["140 Stat. 695" -> "/us/stat/140/695"] ", 698.)"
+  note "/us/usc/t21/s355c/note/ungrouped/pl.119.75/applicability-of-amendment" enacted {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Applicability of Amendment"
+    p "Amendment of this section by " ["section 6601(a) of Pub. L. 119–75" -> "/us/pl/119/75/s6601/a"] " applicable with respect to any application under section 505(b) of the Federal Food, Drug, and Cosmetic Act (" ["21 U.S.C. 355(b)" -> "/us/usc/t21/s355/b"] ") and any application under section 351(a) of the Public Health Service Act (" ["42 U.S.C. 262(a)" -> "/us/usc/t42/s262/a"] "), that is submitted on or after the date that is 3 years after Feb. 3, 2026. See 2026 Amendment notes below."
+    hash "af5e9881fd13172db98cac3fbbfb8ab33378185ed6d0bd7bbccea1f0d478bc6f"
+  }
+  note "/us/usc/t21/s355c/note/editorialNotes/pl.119.75/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(1)(C). " ["Pub. L. 119–75, § 6601(a)(3)" -> "/us/pl/119/75/s6601/a/3"] ", added subpar. (C)."
+    p "Subsec. (a)(3)(A), (B). " ["Pub. L. 119–75, § 6601(a)(1)" -> "/us/pl/119/75/s6601/a/1"] ", added subpars. (A) and (B) and struck out former subpar. (A). Prior to amendment, text of subpar. (A) read as follows: “With respect to a drug or biological product described in paragraph (1)(B), the investigation described in this paragraph is a molecularly targeted pediatric cancer investigation, which shall be designed to yield clinically meaningful pediatric study data, gathered using appropriate formulations for each age group for which the study is required, regarding dosing, safety, and preliminary efficacy to inform potential pediatric labeling.” Former subpar. (B) redesignated (C)."
+    p "Subsec. (a)(3)(C). " ["Pub. L. 119–75, § 6601(a)(1)(A)" -> "/us/pl/119/75/s6601/a/1/A"] ", (4)(A), redesignated subpar. (B) as (C) and substituted “investigations referred to in subparagraph (A)” for “investigations described in this paragraph”. Former subpar. (C) redesignated (D)."
+    p "Subsec. (a)(3)(D). " ["Pub. L. 119–75, § 6601(a)(1)(A)" -> "/us/pl/119/75/s6601/a/1/A"] ", (4)(B), redesignated subpar. (C) as (D) and substituted “the assessments required under paragraph (1)(A)” for “the assessments under paragraph (2)(B)”."
+    p "Subsec. (d)(1). " ["Pub. L. 119–75, § 6602(a)(1)" -> "/us/pl/119/75/s6602/a/1"] ", inserted heading."
+    p "Subsec. (d)(2). " ["Pub. L. 119–75, § 6602(a)(2)" -> "/us/pl/119/75/s6602/a/2"] ", inserted heading and substituted “(except that the drug or biological product shall be subject to action under " ["section 333 of this title" -> "/us/usc/t21/s333"] " only if such person demonstrated a lack of due diligence in satisfying the applicable requirement)” for “(except that the drug or biological product shall not be subject to action under " ["section 333 of this title" -> "/us/usc/t21/s333"] ")”."
+    p "Subsec. (d)(3). " ["Pub. L. 119–75, § 6602(a)(3)" -> "/us/pl/119/75/s6602/a/3"] ", added par. (3)."
+    p "Subsec. (d)(4). " ["Pub. L. 119–75, § 6602(b)" -> "/us/pl/119/75/s6602/b"] ", added par. (4)."
+    p "Subsec. (e)(1). " ["Pub. L. 119–75, § 6601(a)(2)" -> "/us/pl/119/75/s6601/a/2"] ", inserted at end “The Secretary shall determine whether subparagraph (A) or (B) of subsection (a)(1) applies with respect to an application before the date on which the applicant is required to submit the initial pediatric study plan under paragraph (2)(A).”"
     p "2022—Subsec. (f)(6)(I). " ["Pub. L. 117–328" -> "/us/pl/117/328"] " substituted “subsection (a)(4)(C)” for “subsection (a)(3)(B)”."
     p "2017—Subsec. (a)(1). " ["Pub. L. 115–52, § 504(a)(1)(A)" -> "/us/pl/115/52/s504/a/1/A"] ", designated existing provisions as subpar. (A) and inserted heading, substituted “Except with respect to an application for which subparagraph (B) applies, a person” for “A person”, redesignated former subpars. (A) and (B) as cls. (i) and (ii), respectively, of subpar. (A) and realigned margins, substituted “; or” for “, or” at end of subpar. (A)(i), and added subpar. (B)."
     p "Subsec. (a)(2)(A). " ["Pub. L. 115–52, § 504(a)(1)(B)" -> "/us/pl/115/52/s504/a/1/B"] ", substituted “paragraph (1)(A)” for “paragraph (1)” in introductory provisions."
@@ -1008,7 +1138,17 @@ module "/us/usc/t21/s355c" {
     p "Subsecs. (m), (n). " ["Pub. L. 112–144, § 501(b)" -> "/us/pl/112/144/s501/b"] ", redesignated subsec. (n) as (m) and struck out former subsec. (m). Prior to amendment, text of subsec. (m) read as follows: “The authority under this section shall remain in effect so long as an application subject to this section may be accepted for filing by the Secretary on or before the date specified in " ["section 355a(q) of this title" -> "/us/usc/t21/s355a/q"] ".”"
     p "2010—Subsec. (n). " ["Pub. L. 111–148" -> "/us/pl/111/148"] " added subsec. (n)."
     p "2007—" ["Pub. L. 110–85" -> "/us/pl/110/85"] " amended section generally. Prior to amendment, section related to required submission of assessments with an application for a new drug or new biological product and by order of the Secretary for certain marketed drugs and biological products used for pediatric patients, a definition of meaningful therapeutic benefit, consequences of failure to submit required assessments, meetings of the Secretary and the sponsor of a new drug or biological product, a limitation of the scope of the Secretary’s authority, application to orphan drugs, and integration with other pediatric studies."
-    hash "cfb3dad5e90ce318dc5ccfb377cfe2b7e34d5418b3dd00a5aed17af1068af78b"
+    hash "6fe97f22e96fc650a99b6671c5f68ffc1a937993baac2ea7fc30417e0ac4126f"
+  }
+  note "/us/usc/t21/s355c/note/statutoryNotes/pl.119.75/effective-date-of-2026-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2026 Amendment"
+    p ["Pub. L. 119–75, div. J, title VI, § 6601(c)" -> "/us/pl/119/75/dJ/tVI/s6601/c"] ", Feb. 3, 2026, " ["140 Stat. 697" -> "/us/stat/140/697"] ", provided that:"
+    quoted "/us/pl/119/75/dJ/tVI/s6601/c" {
+      p "“The amendments made by this section [amending this section] apply with respect to any application under section 505(b) of the Federal Food, Drug, and Cosmetic Act (" ["21 U.S.C. 355(b)" -> "/us/usc/t21/s355/b"] ") and any application under section 351(a) of the Public Health Service Act (" ["42 U.S.C. 262(a)" -> "/us/usc/t42/s262/a"] "), that is submitted on or after the date that is 3 years after the date of enactment of this Act [Feb. 3, 2026].”"
+    }
+    hash "f1174246b0d1f1de07e3be5cdecaf9199aba7c330e46be8d297904b5448a5b0a"
   }
   note "/us/usc/t21/s355c/note/statutoryNotes/pl.112.144/effective-date-of-2012-amendment" enacted {
     group statutoryNotes
@@ -1109,6 +1249,24 @@ module "/us/usc/t21/s355c" {
       p "“Nothing in this section [amending this section and " ["section 355c–1 of this title" -> "/us/usc/t21/s355c–1"] " and enacting provisions set out as a note below], including the amendments made by this section, shall limit the authority of the Secretary of Health and Human Services to issue written requests under section 505A of the Federal Food, Drug, and Cosmetic Act (" ["21 U.S.C. 355a" -> "/us/usc/t21/s355a"] ") or section 351(m) of the Public Health Service Act (" ["42 U.S.C. 262(m)" -> "/us/usc/t42/s262/m"] "), or to negotiate or implement amendments to such requests proposed by the an [sic] applicant.”"
     }
     hash "69fdc102e33bf8b42675e8f4e6e134216b4af624c981a5b7111a62bd12a232a7"
+  }
+  note "/us/usc/t21/s355c/note/statutoryNotes/pl.119.75/guidance" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Guidance"
+    p ["Pub. L. 119–75, div. J, title VI, § 6601(b)" -> "/us/pl/119/75/dJ/tVI/s6601/b"] ", Feb. 3, 2026, " ["140 Stat. 697" -> "/us/stat/140/697"] ", provided that:"
+    quoted "/us/pl/119/75/dJ/tVI/s6601/b" {
+      p "“The Secretary of Health and Human Services, acting through the Commissioner of Food and Drugs, shall—"
+      level paragraph {
+        num "1" "“(1)"
+        content "not later than 12 months after the date of enactment of this Act [Feb. 3, 2026], issue draft guidance on the implementation of the amendments made by subsection (a); and"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "not later than 12 months after closing the comment period on such draft guidance, finalize such guidance.”"
+      }
+    }
+    hash "c2394c58dde997eb391550123354a6112c48aff457375dbcded90be7ca4030d4"
   }
   note "/us/usc/t21/s355c/note/statutoryNotes/pl.115.52/meeting-consultation-and-guidance" enacted {
     group statutoryNotes
@@ -1214,11 +1372,17 @@ module "/us/usc/t21/s355c" {
     hash "bd676fb4ad8cdc8b8964ed365e6c52134a9a5718a7bde27e0b0f6915e8d191b8"
   }
   footnote 1 "1" {
+    p "See Applicability of Amendment note below."
+  }
+  footnote 2 "2" {
+    p "So in original. Probably should be “of”."
+  }
+  footnote 3 "3" {
     p "So in original. Probably should be preceded by “section”."
   }
   layers {
-    operative "158ef8c1260d351acdd1d7c6ee77d7b6c79f39f51c6c441af380880af2eeaeda"
-    enacted "982da6e618d948f98a547c760d48d66b2ae69bf8b06bc591d002f6c4477583a3"
-    editorial "1172a052b3275e89837a9fa92eedc4048c0d9be1f7fb3786fc4bd03ca4a050f4"
+    operative "fcab5b1419563df551d521e1a6a1084f2e7bff6c1ffc5885254e6a674857e8f8"
+    enacted "7865a51f9025e0b2bcf1b6f6642d1f714f9758baf77c58b9c83657fff0db5257"
+    editorial "d6c21d23bf1cd00df8a69fc31961793414e1fc3cf4b6dc81b3d917418726d240"
   }
 }

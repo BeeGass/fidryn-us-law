@@ -48,8 +48,8 @@ module "/us/usc/t29/s1108" {
           num "B" "(B)"
           provision "/us/usc/t29/s1108/b/2/B/i" clause {
             num "i" "(i)"
-            content "No contract or arrangement for services between a covered plan and a covered service provider, and no extension or renewal of such a contract or arrangement, is reasonable within the meaning of this paragraph unless the requirements of this clause" mark "1" 1 " are met."
-            hash "287d88a8a74c39a475478c549de18b94448aa7248a9b1a05de7b6a5bad818339"
+            content "No contract or arrangement for services between a covered plan and a covered service provider, and no extension or renewal of such a contract or arrangement, is reasonable within the meaning of this paragraph unless the requirements of this subparagraph are met. For purposes of applying " ["section 1106(a)(1)(C) of this title" -> "/us/usc/t29/s1106/a/1/C"] " with respect to a transaction described under this subparagraph or subparagraph (C), a contract or arrangement for services between a covered plan and an entity providing services to the plan, including a health insurance issuer providing health insurance coverage in connection with the covered plan, in which such entity contracts, in connection with such plan, with a service provider for pharmacy benefit management services, shall be considered an indirect furnishing of goods, services, or facilities between the covered plan and the service provider for pharmacy benefit management services acting as the party in interest."
+            hash "4edf993103b64798c82cb772628fcc46ea226e5047a30acba049efde3c92e6bc"
           }
           provision "/us/usc/t29/s1108/b/2/B/ii" clause {
             num "ii" "(ii)"
@@ -58,23 +58,23 @@ module "/us/usc/t29/s1108" {
               chapeau "For purposes of this subparagraph:"
               provision "/us/usc/t29/s1108/b/2/B/ii/I/aa" item {
                 num "aa" "(aa)"
-                content "The term “covered plan” means a group health plan as defined section" mark "2" 2 " 1191b(a) of this title."
-                hash "da2a81b84a68cadeaa56efb3fd5e824fac2fca3b0d54c9ad82a7200f6636aa80"
+                content "The term “covered plan” means a group health plan as defined in " ["section 1191b(a) of this title" -> "/us/usc/t29/s1191b/a"] " and the terms “health insurance coverage” and “health insurance issuer” have the meanings given such terms in " ["section 1191b(b) of this title" -> "/us/usc/t29/s1191b/b"] "."
+                hash "220ca0fb54add041a5f5db768550e7cd930ec75f220f8ca0c2a7ad0026cd07b0"
               }
               provision "/us/usc/t29/s1108/b/2/B/ii/I/bb" item {
                 num "bb" "(bb)"
                 chapeau "The term “covered service provider” means a service provider that enters into a contract or arrangement with the covered plan and reasonably expects $1,000 (or such amount as the Secretary may establish in regulations to account for inflation since December 27, 2020, as appropriate) or more in compensation, direct or indirect, to be received in connection with providing one or more of the following services, pursuant to the contract or arrangement, regardless of whether such services will be performed, or such compensation received, by the covered service provider, an affiliate, or a subcontractor:"
                 provision "/us/usc/t29/s1108/b/2/B/ii/I/bb/AA" subitem {
                   num "AA" "(AA)"
-                  content "Brokerage services, for which the covered service provider, an affiliate, or a subcontractor reasonably expects to receive indirect compensation or direct compensation described in item (dd), provided to a covered plan with respect to selection of insurance products (including vision and dental), recordkeeping services, medical management vendor, benefits administration (including vision and dental), stop-loss insurance, pharmacy benefit management services, wellness services, transparency tools and vendors, group purchasing organization preferred vendor panels, disease management vendors and products, compliance services, employee assistance programs, or third party administration services."
-                  hash "116a20200cd2b7a3be988eec3adbc5ee6f30cf7b03db3d7438844e8dc8366940"
+                  content "Services (including brokerage services), for which the covered service provider, an affiliate, or a subcontractor reasonably expects to receive indirect compensation or direct compensation described in item (dd), provided to a covered plan with respect to selection of insurance products (including vision and dental), recordkeeping services, medical management vendor, benefits administration (including vision and dental), stop-loss insurance, pharmacy benefit management services, wellness services, transparency tools and vendors, group purchasing organization preferred vendor panels, disease management vendors and products, compliance services, employee assistance programs, or third party administration services."
+                  hash "98f6ff541741705ee298bbb5c99a0633ac811c5fa71374aeb5f4253957a09878"
                 }
                 provision "/us/usc/t29/s1108/b/2/B/ii/I/bb/BB" subitem {
                   num "BB" "(BB)"
-                  content "Consulting, for which the covered service provider, an affiliate, or a subcontractor reasonably expects to receive indirect compensation or direct compensation described in item (dd), related to the development or implementation of plan design, insurance or insurance product selection (including vision and dental), recordkeeping, medical management, benefits administration selection (including vision and dental), stop-loss insurance, pharmacy benefit management services, wellness design and management services, transparency tools, group purchasing organization agreements and services, participation in and services from preferred vendor panels, disease management, compliance services, employee assistance programs, or third party administration services."
-                  hash "ede4d7d6401d5f96121fde285e7cd995be47079c59e0fd8ad598d582d955ef85"
+                  content "Other services, for which the covered service provider, an affiliate, or a subcontractor reasonably expects to receive indirect compensation or direct compensation described in item (dd), including any of the following: plan design, insurance or insurance product selection (including vision and dental), recordkeeping, medical management, benefits administration selection (including vision and dental), stop-loss insurance, pharmacy benefit management services, wellness design and management services, transparency tools, group purchasing organization agreements and services, participation in and services from preferred vendor panels, disease management, compliance services, employee assistance programs, or third-party administration services, or consulting services related to any such services."
+                  hash "3bb4512bbd8daedb1ec5f202c4783165717218cbdfd39bd283b933fbd0aa200f"
                 }
-                hash "d70d7d867bd123614cd7ece70bce998ad7086276022b8c0ec7cc4070c80cafb4"
+                hash "a53a464b64dbf0bb8c68694e861795c8b05edfb2da0ac2375ec73b29c017c92b"
               }
               provision "/us/usc/t29/s1108/b/2/B/ii/I/cc" item {
                 num "cc" "(cc)"
@@ -110,7 +110,7 @@ module "/us/usc/t29/s1108" {
                 content "The term “subcontractor” means any person or entity (or an affiliate of such person or entity) that is not an affiliate of the covered service provider and that, pursuant to a contract or arrangement with the covered service provider or an affiliate, reasonably expects to receive $1,000 (or such amount as the Secretary may establish in regulations to account for inflation since December 27, 2020, as appropriate) or more in compensation for performing one or more services described in item (bb) under a contract or arrangement with the covered plan."
                 hash "fcbdb95c8ea84cb9fc47d58afcb4cdeb36d7979fe60cae8b8cd8b7ecad394572"
               }
-              hash "16d1135607654877bbe56a94e35ed3aaa90e44d49efa04a56320fc7e583f1f23"
+              hash "9778ee417d979a4afba805abf1e850a4be72692f5337f848b5351605de2510d2"
             }
             provision "/us/usc/t29/s1108/b/2/B/ii/II" subclause {
               num "II" "(II)"
@@ -122,11 +122,11 @@ module "/us/usc/t29/s1108" {
               content "No person or entity is a “covered service provider” within the meaning of subclause (I)(bb) solely on the basis of providing services as an affiliate or a subcontractor that is performing one or more of the services described in subitem (AA) or (BB) of such subclause under the contract or arrangement with the covered plan."
               hash "bb779d921ff20ea3a91fd497b4fd2fede9ba644a9bed08d1937bf9629868f43f"
             }
-            hash "4a74e191ea309a814fbf05c741621a8a424150864e02d127b7f71e820f83a80d"
+            hash "be5a4bf10755e7884c123ddf76c4669128897640a5cd9579623a71929400a842"
           }
           provision "/us/usc/t29/s1108/b/2/B/iii" clause {
             num "iii" "(iii)"
-            chapeau "A covered service provider shall disclose to a responsible plan fiduciary, in writing, the following:"
+            chapeau "A covered service provider shall disclose to a responsible plan fiduciary, in writing, the following (in accordance with regulations issued by the Secretary addressing time, manner, and content of such disclosures):"
             provision "/us/usc/t29/s1108/b/2/B/iii/I" subclause {
               num "I" "(I)"
               content "A description of the services to be provided to the covered plan pursuant to the contract or arrangement."
@@ -186,7 +186,7 @@ module "/us/usc/t29/s1108" {
               content "A description of any compensation that the covered service provider, an affiliate, or a subcontractor reasonably expects to receive in connection with termination of the contract or arrangement, and how any prepaid amounts will be calculated and refunded upon such termination."
               hash "babf98a7df8146a2a7388e1981ac15e515c372186de0cc6f02d0c938a85c0398"
             }
-            hash "3f7660e5a50034598578ad68751ca9c899e8d54803a99fab595ecef31df9c50d"
+            hash "1f1aefeec7d75f03ab5fbb6f08b0bf67cfd5e1293f7993a651cb72a235bb99d3"
           }
           provision "/us/usc/t29/s1108/b/2/B/iv" clause {
             num "iv" "(iv)"
@@ -243,91 +243,269 @@ module "/us/usc/t29/s1108" {
               }
               provision "/us/usc/t29/s1108/b/2/B/viii/I/cc" item {
                 num "cc" "(cc)"
-                content "If the covered service provider fails to comply with a written request described in subclause (II) within 90 days of the request, the responsible plan fiduciary notifies the Secretary of the covered service provider’s failure, in accordance with subclauses (II) and (III)."
-                hash "2ac5f1819cef34b62ccc310f18cf17a42aa116727e3226b8373f253ea05034dc"
+                content "If the covered service provider fails to comply with a written request described in subclause (III) within 90 days of the request, the responsible plan fiduciary notifies the Secretary of the covered service provider’s failure, in accordance with subclauses (III) and (IV)."
+                hash "072a093b9ecf90d6b2c3d92aee24a3043813d2a7376a32347902c92c09f8b5e5"
               }
-              hash "7b2975f8c82e3f06c628feb33c5e5f9a3d7285bfeeaa1e1c9d45ebecf68b56cd"
+              hash "2d524a51e4b76314c4a696520f031a053f58354e639caf4cb86e25a16744f7c5"
             }
             provision "/us/usc/t29/s1108/b/2/B/viii/II" subclause {
               num "II" "(II)"
-              chapeau "A notice described in subclause (I)(cc) shall contain—"
+              chapeau "Pursuant to subsection (a), subparagraphs (C) and (D) of " ["section 1106(a)(1) of this title" -> "/us/usc/t29/s1106/a/1"] " shall not apply to a responsible plan fiduciary, notwithstanding any failure to remit required amounts under subparagraph (C)(i), if the following conditions are met:"
               provision "/us/usc/t29/s1108/b/2/B/viii/II/aa" item {
+                num "aa" "(aa)"
+                content "The responsible plan fiduciary did not know that the covered service provider failed or would fail to make required remittances and reasonably believed that the covered service provider remitted such required amounts."
+                hash "94ce5b8fff1cbd64a1b947ce2cd0857adda35e363e4eb68edc4f63d3f717ff6b"
+              }
+              provision "/us/usc/t29/s1108/b/2/B/viii/II/bb" item {
+                num "bb" "(bb)"
+                content "The responsible plan fiduciary, upon discovering that the covered service provider failed to remit the required amounts, requests in writing that the covered service provider remit such amounts."
+                hash "0826b176515f445b1f64082855cea1b6300af434ce13acce6e1fa1c5da79161b"
+              }
+              provision "/us/usc/t29/s1108/b/2/B/viii/II/cc" item {
+                num "cc" "(cc)"
+                content "If the covered service provider fails to comply with a written request described in subclause (III) within 90 days of the request, the responsible plan fiduciary notifies the Secretary of the covered service provider’s failure, in accordance with subclauses (III) and (IV)."
+                hash "072a093b9ecf90d6b2c3d92aee24a3043813d2a7376a32347902c92c09f8b5e5"
+              }
+              hash "fdcbbf40033e9866c1854ab798eb0a8f5d39e7698c1205c4f3f585589b59f3ee"
+            }
+            provision "/us/usc/t29/s1108/b/2/B/viii/III" subclause {
+              num "III" "(III)"
+              chapeau "A notice described in subclause (I)(cc) shall contain—"
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/aa" item {
                 num "aa" "(aa)"
                 content "the name of the covered plan;"
                 hash "b6d0523bf955958be130506ed0b172840996ce7c99bf7f6c698d2fed9a6094ac"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/bb" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/bb" item {
                 num "bb" "(bb)"
                 content "the plan number used for the annual report on the covered plan;"
                 hash "9f5a0813fae36d29c9167a070ffc5563d9dd03a3c1b6da5cd980c5c3696c38ae"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/cc" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/cc" item {
                 num "cc" "(cc)"
                 content "the plan sponsor’s name, address, and employer identification number;"
                 hash "11b1de0d560a1532202c711eb55b6ce896788bfacb47f5b29862559735fdded1"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/dd" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/dd" item {
                 num "dd" "(dd)"
                 content "the name, address, and telephone number of the responsible plan fiduciary;"
                 hash "9ebdcab30aa7409964dd24d2e0ac343b7434a39784ce0a719c46a82bdefc3722"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/ee" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/ee" item {
                 num "ee" "(ee)"
                 content "the name, address, phone number, and, if known, employer identification number of the covered service provider;"
                 hash "2aa30201abe93627ac69a27960ae0a24a351f3f79dfabfaf0679ebc30ba8a3cc"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/ff" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/ff" item {
                 num "ff" "(ff)"
                 content "a description of the services provided to the covered plan;"
                 hash "76032c7a4a2fc35c0a20e318f02976b7e7263501d93bd2b2e57d4a214a6d9c38"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/gg" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/gg" item {
                 num "gg" "(gg)"
                 content "a description of the information that the covered service provider failed to disclose;"
                 hash "a77d57e49f27d48004e5f8d1985f827aa922237cd2ed02a9fa31b8725a6b53cd"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/hh" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/hh" item {
                 num "hh" "(hh)"
                 content "the date on which such information was requested in writing from the covered service provider; and"
                 hash "2081d42e6df4e64c3b9003ebad6abb000661647177938e1095137e9e2f41877c"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/II/ii" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/III/ii" item {
                 num "ii" "(ii)"
                 content "a statement as to whether the covered service provider continues to provide services to the plan."
                 hash "e80bbe5e4885013a61e476c3a139095f7fc357642fedba53d3c5d3ae759aa0e2"
               }
-              hash "9cce3a955e419a5f1f9560127afa8a875567b6163c370e3e3c9eac80a41525fc"
+              hash "3359f6d15a125c702a593f1f68af054894c0f74e210e9920c47d0d861c6bab77"
             }
-            provision "/us/usc/t29/s1108/b/2/B/viii/III" subclause {
-              num "III" "(III)"
+            provision "/us/usc/t29/s1108/b/2/B/viii/IV" subclause {
+              num "IV" "(IV)"
               chapeau "A notice described in subclause (I)(cc) shall be filed with the Department not later than 30 days following the earlier of—"
-              provision "/us/usc/t29/s1108/b/2/B/viii/III/aa" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/IV/aa" item {
                 num "aa" "(aa)"
                 content "The covered service provider’s refusal to furnish the information requested by the written request described in subclause (I)(bb); or"
                 hash "106684704232e7149a736b6e9ce6c2603e6a4f89f5a1c6bc05018c5e9615390b"
               }
-              provision "/us/usc/t29/s1108/b/2/B/viii/III/bb" item {
+              provision "/us/usc/t29/s1108/b/2/B/viii/IV/bb" item {
                 num "bb" "(bb)"
                 content "90 days after the written request referred to in subclause (I)(cc) is made."
                 hash "c0a2ddc97fc5354c318097b66fe5f1d39ad83b1fa68061193f70bc54681cc2bf"
               }
-              hash "54ac634c25ce391be5b6f652a7e26d03e3d44dc245775bc342979887c848870b"
+              hash "53310dd4eed2570c1874825bea62a2863378c8e2d5ce19a99ec6d6a667423a80"
             }
-            provision "/us/usc/t29/s1108/b/2/B/viii/IV" subclause {
-              num "IV" "(IV)"
+            provision "/us/usc/t29/s1108/b/2/B/viii/V" subclause {
+              num "V" "(V)"
               content "If the covered service provider fails to comply with the written request under subclause (I)(bb) within 90 days of such request, the responsible plan fiduciary shall determine whether to terminate or continue the contract or arrangement under " ["section 1104 of this title" -> "/us/usc/t29/s1104"] ". If the requested information relates to future services and is not disclosed promptly after the end of the 90-day period, the responsible plan fiduciary shall terminate the contract or arrangement as expeditiously as possible, consistent with such duty of prudence."
-              hash "05938396f3f85e4bdf04bf3da915c0dbb71403bf2904a3ade04593a275bd508b"
+              hash "7f5565fd308098bf7a6cd89f04054b61db985df7286642f55509aed54f646f60"
             }
-            hash "d76976e78125b9e9c6ed48e03af70e3617e6b49804d264defc75c4652a82ac36"
+            hash "6ef0253362800e326350fd32c009a4de8fd245c9a4591e43acb6492132ee0c1c"
           }
           provision "/us/usc/t29/s1108/b/2/B/ix" clause {
             num "ix" "(ix)"
             content "Nothing in this subparagraph shall be construed to supersede any provision of State law that governs disclosures by parties that provide the services described in this section, except to the extent that such law prevents the application of a requirement of this section."
             hash "70a5c27b83b321d7c3494bb3e2aeafc76b7f3139e986e23d0e3878115fa405f9"
           }
-          hash "394c838a50f8b962aae601d96468013634dcd1a1825cd3dff48c5e296f4cfb5c"
+          provision "/us/usc/t29/s1108/b/2/B/x" clause {
+            num "x" "(x)"
+            content "A service provider for pharmacy benefit management services that is considered to indirectly furnish goods, services, or facilities to a covered plan, as described in clause (i)(I), is entitled to relief with respect to a violation of this section provided the conditions for receiving such relief are satisfied."
+            hash "d409e574244f7ef6c8bd6c147d786fab0e480dbaad29638c7c40769cffa52cd8"
+          }
+          hash "f943505c913c8de30b0b63c4a4978258db282858d2fa05f01390a31209c7745d"
         }
-        hash "16468a6ce1460531fa2bd86e694ce527498f2a121f78f02f274a6811abfb2ada"
+        provision "/us/usc/t29/s1108/b/2/C" subparagraph {
+          num "C" "(C)"
+          provision "/us/usc/t29/s1108/b/2/C/i" clause {
+            num "i" "(i)"
+            provision "/us/usc/t29/s1108/b/2/C/i/I" subclause {
+              num "I" "(I)"
+              chapeau "For plan years beginning on or after the date that is 30 months after February 3, 2026, (referred to in this clause as the “effective date”), no contract or arrangement or renewal or extension of a contract or arrangement, entered into on or after the effective date, for services between a covered plan and a covered service provider (or between a sponsor of a covered plan and a covered service provider), through a health insurance issuer offering group health insurance coverage, a third-party administrator, an entity providing pharmacy benefit management services, or other entity, for pharmacy benefit management services, is reasonable within the meaning of this paragraph unless such entity providing pharmacy benefit management services—"
+              provision "/us/usc/t29/s1108/b/2/C/i/I/aa" item {
+                num "aa" "(aa)"
+                content "remits 100 percent of rebates, fees, alternative discounts, and other remuneration received from any applicable entity that are related to utilization of drugs or drug spending under such health plan or health insurance coverage, to the group health plan or, in the case of a health insurance issuer offering group health insurance coverage in connection with a group health plan, to the health insurance issuer offering group health insurance coverage on behalf of the plan; and"
+                hash "cee1a5ef90bd8f1703718d8078acacce5c1b9719420f796f728460ea63c8af14"
+              }
+              provision "/us/usc/t29/s1108/b/2/C/i/I/bb" item {
+                num "bb" "(bb)"
+                content "does not enter into any contract for pharmacy benefit management services on behalf of such a plan or coverage, with an applicable entity unless 100 percent of rebates, fees, alternative discounts, and other remuneration received under such contract that are related to the utilization of drugs or drug spending under such group health plan or health insurance coverage are remitted to the group health plan or, in the case of a health insurance issuer offering group health insurance coverage in connection with a group health plan, to the health insurance issuer on behalf of the plan by the entity providing pharmacy benefit management services."
+                hash "696329299e7594a735c7ff8328b00f3ac4744adfd88e4da72ed2421fcdf04177"
+              }
+              hash "a6c65e657d395ce524084d808939c03a84273de39dc7d7221be81846bcbff711"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/i/II" subclause {
+              num "II" "(II)"
+              content "Nothing in subclause (I) shall be construed to affect the term of a contract or arrangement, as in effect on the effective date (as described in such subclause), except that such subclause shall apply to any renewal or extension of such a contract or arrangement entered into on or after such effective date, as so described."
+              hash "fca9322309c1d3c65c59eb5dbad92f9b30de6ef41cabca252fdab7414d6f4c7b"
+            }
+            hash "3748f3118bd427943899b588921a82bcc008d74a2f449338124e15a5e13999ec"
+          }
+          provision "/us/usc/t29/s1108/b/2/C/ii" clause {
+            num "ii" "(ii)"
+            chapeau "With respect to such rebates, fees, alternative discounts, and other remuneration—"
+            provision "/us/usc/t29/s1108/b/2/C/ii/I" subclause {
+              num "I" "(I)"
+              chapeau "the rebates, fees, alternative discounts, and other remuneration under clause (i)(I) shall be—"
+              provision "/us/usc/t29/s1108/b/2/C/ii/I/aa" item {
+                num "aa" "(aa)"
+                chapeau "remitted—"
+                provision "/us/usc/t29/s1108/b/2/C/ii/I/aa/AA" subitem {
+                  num "AA" "(AA)"
+                  content "on a quarterly basis, to the group health plan or, in the case of a health insurance issuer offering group health insurance coverage in connection with a group health plan, to the group health insurance issuer on behalf of the plan, not later than 90 days after the end of each quarter; or"
+                  hash "e45c2d155699aacc737a90c5af85f0357bac142a4f72171c3426d37fb90a1836"
+                }
+                provision "/us/usc/t29/s1108/b/2/C/ii/I/aa/BB" subitem {
+                  num "BB" "(BB)"
+                  content "in the case of an underpayment in a remittance for a prior quarter, as soon as practicable, but not later than 90 days after notice of the underpayment is first given;"
+                  hash "ecc08af012564853dfb082bf3b194f16d312a932b35c12004c96f2d820a843ad"
+                }
+                hash "fc167a15f730a817c8c73c3f07558f58b91d0248582219e0981d0f64ccfdc790"
+              }
+              provision "/us/usc/t29/s1108/b/2/C/ii/I/bb" item {
+                num "bb" "(bb)"
+                content "fully disclosed and enumerated to the group health plan or health insurance issuer; and"
+                hash "7e99bfce98b4f41baa691505519c210cd439618b7da52023eae2f3d0786f0968"
+              }
+              provision "/us/usc/t29/s1108/b/2/C/ii/I/cc" item {
+                num "cc" "(cc)"
+                content "returned to the covered service provider for pharmacy benefit management services on behalf of the group health plan if any audit by a plan sponsor, issuer or a third party designated by a plan sponsor, indicates that the amounts received are in excess of correct amounts after such amounts have been paid to the group health plan, in the amount of such excess;"
+                hash "4a8ffa707a94a79d1b4446389cadcfad732d27832431653cd64f4dab76b02125"
+              }
+              hash "1b780021dbae930cf0f8100c8ec9c2b759ee1839c033630328347db59c77ec63"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/ii/II" subclause {
+              num "II" "(II)"
+              chapeau "the Secretary may issue regulations governing—"
+              provision "/us/usc/t29/s1108/b/2/C/ii/II/aa" item {
+                num "aa" "(aa)"
+                content "procedures for the remittance of rebates, fees, alternative discounts, and other remuneration under subclause (I)(aa);"
+                hash "089ef7ea033536155012ec2c3d63ad9f43c1262bf9e837a19775d742551a50b1"
+              }
+              provision "/us/usc/t29/s1108/b/2/C/ii/II/bb" item {
+                num "bb" "(bb)"
+                content "any audit pursuant to this subparagraph; and"
+                hash "1cc52cf6cac3bc4b9dd5a9772c01cba147ebf48aadecd590203ae481bf5e0e81"
+              }
+              provision "/us/usc/t29/s1108/b/2/C/ii/II/cc" item {
+                num "cc" "(cc)"
+                content "the timing, manner, and content of the disclosure of rebates, fees, alternative discounts, and other remuneration under subclause (I)(bb) as well as any other information the Secretary determines necessary for the responsible plan fiduciary to consider the reasonableness of the contract or arrangement (provided that such information does not include personally identifiable health information or protected health information subject to established individual privacy and nondiscrimination requirements under law); and"
+                hash "60b654953ea5c0b5f3a6344ff91b7a8a4332437d3a18e5515cf0ef97f9c8b35f"
+              }
+              hash "076e527fc35cac1411d361e1ed9631844faf8c42edfc32343c5233fbfbe7872d"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/ii/III" subclause {
+              num "III" "(III)"
+              content "the records of such rebates, fees, alternative discounts, other remuneration, and disclosures, shall be available for audit by the plan (or the plan sponsor, issuer, or a third party designated by a plan sponsor on behalf of the plan), not less than once per plan year."
+              hash "991d53610a332df17251b8668526b3871638bf148965a9d1a256802532b33dea"
+            }
+            hash "de724bb25227100d006c77bb6ca8f00d0041209534e127ea66d359c0c3a634f6"
+          }
+          provision "/us/usc/t29/s1108/b/2/C/iii" clause {
+            num "iii" "(iii)"
+            content "To ensure that an entity providing pharmacy benefit management services is able to meet the requirements of clause (ii)(I), a rebate aggregator (or other purchasing entity designed to aggregate rebates) and an applicable group purchasing organization shall remit such rebates to the entity providing pharmacy benefit management services not later than 45 days after the end of each quarter."
+            hash "bdbfc1527170217453d01ce67dccff5e3df4dc8b676152dc6f882509b42621ac"
+          }
+          provision "/us/usc/t29/s1108/b/2/C/iv" clause {
+            num "iv" "(iv)"
+            content "A third-party administrator of a group health plan, a health insurance issuer offering group health insurance coverage, or a covered service provider for pharmacy benefit management services under such health plan or health insurance coverage shall make rebate contracts with rebate aggregators or drug manufacturers available for audit by such plan, subject to reasonable restrictions (as determined by the Secretary) on confidentiality to prevent re-disclosure of such contracts or use of such information in audits for purposes unrelated to this section."
+            hash "01a55a93a087910da380924678241c0d3ed2efa2274ab0592c2c6694e46b666a"
+          }
+          provision "/us/usc/t29/s1108/b/2/C/v" clause {
+            num "v" "(v)"
+            content "Audits carried out under clauses (ii)(III) and (iv) shall be performed by an auditor selected by the responsible plan fiduciary. Payment for such auditors shall not be made, whether directly or indirectly, by the entity providing pharmacy benefit management services."
+            hash "721c476e70c019b3360626a3eaac3738fc689aca7c6a8ebbafeb28f2a5506b5b"
+          }
+          provision "/us/usc/t29/s1108/b/2/C/vi" clause {
+            num "vi" "(vi)"
+            chapeau "Nothing in this subparagraph shall be construed to—"
+            provision "/us/usc/t29/s1108/b/2/C/vi/I" subclause {
+              num "I" "(I)"
+              content "prohibit reasonable payments to entities offering pharmacy benefit management services for bona fide services using a fee structure not described in this subparagraph, provided that such fees are transparent and quantifiable to group health plans and health insurance issuers;"
+              hash "38c524e5dd896f2dcc8fb209630e5a24418e2e9bce5e82b404d464a1c9e397b7"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/vi/II" subclause {
+              num "II" "(II)"
+              content "require a third-party administrator of a group health plan or covered service provider for pharmacy benefit management services under such health plan or health insurance coverage to remit bona fide service fees to the group health plan;"
+              hash "75b9f537c5d92b85ee0f1742dcd006c5293dae32b7d2fc7f85a5bc8916d134cf"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/vi/III" subclause {
+              num "III" "(III)"
+              content "limit the ability of a group health plan or health insurance issuer to pass through rebates, fees, alternative discounts, and other remuneration to the participant or beneficiary;"
+              hash "859b7603086aeddb84635516aed147058c16313e63de4c380e6197917c6ba1af"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/vi/IV" subclause {
+              num "IV" "(IV)"
+              content "modify the requirements for the creation, receipt, maintenance, or transmission of protected health information under the privacy regulations promulgated under the Health Insurance Portability and Accountability Act of 1996 in part 160 and subparts A and E of part 164 of title 45, Code of Federal Regulations (or successor regulations); or"
+              hash "f6205148202daa0066179b794a7144aa33ec228318a1b321e1c002695eb14cf6"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/vi/V" subclause {
+              num "V" "(V)"
+              content "limit any requirement under subparagraph (A) or (B)."
+              hash "53a1d689eaa4253da55b21893d9a866f4228ecd6e7381228636545bd7d4fd6b1"
+            }
+            hash "bf55db6626af7dc873039f336d696cd40802d65f16e85c2b140258b3519023cc"
+          }
+          provision "/us/usc/t29/s1108/b/2/C/vii" clause {
+            num "vii" "(vii)"
+            chapeau "For purposes of this subparagraph—"
+            provision "/us/usc/t29/s1108/b/2/C/vii/I" subclause {
+              num "I" "(I)"
+              content "the terms “applicable entity” and “applicable group purchasing organization” have the meanings given such terms in section 1185o(e) of this title;"
+              hash "65e7ab53f88628c7db0275935ca4558860c0204ca718820357b24ca04890eb4e"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/vii/II" subclause {
+              num "II" "(II)"
+              content "the terms “covered plan”, “covered service provider”, and “responsible plan fiduciary” have the meanings given such terms in subparagraph (B); and"
+              hash "86687e3755f19bed103fe23543378f67781b7be5a2a0a50df69f3af09412464c"
+            }
+            provision "/us/usc/t29/s1108/b/2/C/vii/III" subclause {
+              num "III" "(III)"
+              content "the terms “group health insurance coverage”, “health insurance coverage”, and “health insurance issuer” have the meanings given such terms in " ["section 1191b of this title" -> "/us/usc/t29/s1191b"] "."
+              hash "fbc9606fdde76afd078224a49c39841fa7aa581bf069da5e7f5516111de1db28"
+            }
+            hash "8d7a9cb41103a2a7bafceaba5c18b9fbf48c45c7e9013338899ff40ec9d54557"
+          }
+          hash "8800dc86adb8ca07aed9c29b0cb60d0831aef783784248e4448b42a65046bc10"
+        }
+        hash "9a516cd5713e007e92ef99777c0f9a4dcb9f6ff6d86dd536150d7ab85abce6c7"
       }
       provision "/us/usc/t29/s1108/b/3" paragraph {
         num "3" "(3)"
@@ -503,7 +681,7 @@ module "/us/usc/t29/s1108" {
           }
           provision "/us/usc/t29/s1108/b/15/A/iii" clause {
             num "iii" "(iii)"
-            content "the terms of the transaction, including the price, are at least as favorable to the plan as an arm’s length" mark "3" 3 " transaction, and"
+            content "the terms of the transaction, including the price, are at least as favorable to the plan as an arm’s length" mark "3" 1 " transaction, and"
             hash "dbb4f542ea88798be5b6d9ccbe31501aecd13b7ddd6ce0a4cffbb4200d0636aa"
           }
           provision "/us/usc/t29/s1108/b/15/A/iv" clause {
@@ -741,7 +919,7 @@ module "/us/usc/t29/s1108" {
         content "The provision of a de minimis financial incentive described in section 401(k)(4)(A) or " ["section 403(b)(12)(A) of title 26" -> "/us/usc/t26/s403/b/12/A"] "."
         hash "c19bc51808b5492ea691d01b1b955a71d5a8c37a7370000f5c2afbd7aa1c434d"
       }
-      hash "8941ad2dab092b798e0bd1c233c12082706dd30f4c8ca8f5ea3dcbd87230a8f6"
+      hash "4f72b70bbc544cfaf935a091cfb0bde5dc999d8a3d640084e8ca790feb165cb8"
     }
     provision "/us/usc/t29/s1108/c" subsection {
       num "c" "(c)"
@@ -1045,7 +1223,7 @@ module "/us/usc/t29/s1108" {
           }
           provision "/us/usc/t29/s1108/g/6/A/v" clause {
             num "v" "(v)"
-            content mark "4" 4 "the manner, and under what circumstances, any participant or beneficiary information provided under the arrangement will be used or disclosed,"
+            content mark "4" 2 "the manner, and under what circumstances, any participant or beneficiary information provided under the arrangement will be used or disclosed,"
             hash "9ec911dc988dc8883ec80c1a4a330bff5cadea6b8b2af65b2804756318654c58"
           }
           provision "/us/usc/t29/s1108/g/6/A/vi" clause {
@@ -1317,22 +1495,32 @@ module "/us/usc/t29/s1108" {
       }
       hash "2ded5e3ff6fed035de58e455902055d443a2c401838b4acc2ddc4747f69f82fe"
     }
-    hash "939af48a0e70549a85d6df55890b24cd5060c383185e01a3ae83c56c0fd7a003"
+    hash "37cdf19888a9dcfaf3410f64cfcabc2280e2f14bb05fa60b5e3a51e0cb6a3119"
   }
-  credit "(" ["Pub. L. 93–406, title I, § 408" -> "/us/pl/93/406/tI/s408"] ", Sept. 2, 1974, " ["88 Stat. 883" -> "/us/stat/88/883"] "; " ["Pub. L. 96–364, title III, § 308" -> "/us/pl/96/364/tIII/s308"] ", Sept. 26, 1980, " ["94 Stat. 1295" -> "/us/stat/94/1295"] "; " ["Pub. L. 97–354, § 5(a)(43)" -> "/us/pl/97/354/s5/a/43"] ", Oct. 19, 1982, " ["96 Stat. 1697" -> "/us/stat/96/1697"] "; " ["Pub. L. 99–514, title XI, § 1114(b)(15)(B)" -> "/us/pl/99/514/tXI/s1114/b/15/B"] ", title XVIII, § 1898(i)(1), Oct. 22, 1986, " ["100 Stat. 2452" -> "/us/stat/100/2452"] ", 2957; " ["Pub. L. 101–239, title VII" -> "/us/pl/101/239/tVII"] ", §§ 7881(l)(5), 7891(a), 7894(e)(4)(A), Dec. 19, 1989, " ["103 Stat. 2443" -> "/us/stat/103/2443"] ", 2445, 2450; " ["Pub. L. 101–508, title XII, § 12012(b)" -> "/us/pl/101/508/tXII/s12012/b"] ", Nov. 5, 1990, " ["104 Stat. 1388–571" -> "/us/stat/104/1388-571"] "; " ["Pub. L. 103–465, title VII, § 731(c)(4)(C)" -> "/us/pl/103/465/tVII/s731/c/4/C"] ", Dec. 8, 1994, " ["108 Stat. 5004" -> "/us/stat/108/5004"] "; " ["Pub. L. 104–188, title I, § 1704(n)(2)" -> "/us/pl/104/188/tI/s1704/n/2"] ", Aug. 20, 1996, " ["110 Stat. 1886" -> "/us/stat/110/1886"] "; " ["Pub. L. 105–34, title XV, § 1506(b)(2)" -> "/us/pl/105/34/tXV/s1506/b/2"] ", Aug. 5, 1997, " ["111 Stat. 1066" -> "/us/stat/111/1066"] "; " ["Pub. L. 106–170, title V, § 535(a)(2)(C)" -> "/us/pl/106/170/tV/s535/a/2/C"] ", Dec. 17, 1999, " ["113 Stat. 1934" -> "/us/stat/113/1934"] "; " ["Pub. L. 107–16, title VI, § 612(b)" -> "/us/pl/107/16/tVI/s612/b"] ", June 7, 2001, " ["115 Stat. 100" -> "/us/stat/115/100"] "; " ["Pub. L. 108–218, title II, § 204(b)(3)" -> "/us/pl/108/218/tII/s204/b/3"] ", Apr. 10, 2004, " ["118 Stat. 609" -> "/us/stat/118/609"] "; " ["Pub. L. 108–357, title VII, § 709(a)(3)" -> "/us/pl/108/357/tVII/s709/a/3"] ", Oct. 22, 2004, " ["118 Stat. 1551" -> "/us/stat/118/1551"] "; " ["Pub. L. 109–280, title I, § 108(a)(11)" -> "/us/pl/109/280/tI/s108/a/11"] ", formerly § 107(a)(11), title VI, §§ 601(a)(1), (2), 611(a)(1), (c)(1), (d)(1), (e)(1), (g)(1), 612(a), Aug. 17, 2006, " ["120 Stat. 819" -> "/us/stat/120/819"] ", 952, 953, 967–969, 971, 972, 975, renumbered " ["Pub. L. 111–192, title II, § 202(a)" -> "/us/pl/111/192/tII/s202/a"] ", June 25, 2010, " ["124 Stat. 1297" -> "/us/stat/124/1297"] "; " ["Pub. L. 110–458, title I, § 106(a)(1)" -> "/us/pl/110/458/tI/s106/a/1"] ", (b)(1), Dec. 23, 2008, " ["122 Stat. 5106" -> "/us/stat/122/5106"] "; " ["Pub. L. 112–141, div. D, title II, § 40241(b)" -> "/us/pl/112/141/dD/tII/s40241/b"] ", July 6, 2012, " ["126 Stat. 859" -> "/us/stat/126/859"] "; " ["Pub. L. 114–41, title II, § 2007(b)" -> "/us/pl/114/41/tII/s2007/b"] ", July 31, 2015, " ["129 Stat. 459" -> "/us/stat/129/459"] "; " ["Pub. L. 116–94, div. P, title XIII, § 1302(a)" -> "/us/pl/116/94/dP/tXIII/s1302/a"] ", Dec. 20, 2019, " ["133 Stat. 3204" -> "/us/stat/133/3204"] "; " ["Pub. L. 116–260, div. BB, title II, § 202(a)" -> "/us/pl/116/260/dBB/tII/s202/a"] ", Dec. 27, 2020, " ["134 Stat. 2894" -> "/us/stat/134/2894"] "; " ["Pub. L. 117–328, div. T, title I, § 113(d)" -> "/us/pl/117/328/dT/tI/s113/d"] ", title VI, § 606(b)(3), Dec. 29, 2022, " ["136 Stat. 5296" -> "/us/stat/136/5296"] ", 5397.)"
+  credit "(" ["Pub. L. 93–406, title I, § 408" -> "/us/pl/93/406/tI/s408"] ", Sept. 2, 1974, " ["88 Stat. 883" -> "/us/stat/88/883"] "; " ["Pub. L. 96–364, title III, § 308" -> "/us/pl/96/364/tIII/s308"] ", Sept. 26, 1980, " ["94 Stat. 1295" -> "/us/stat/94/1295"] "; " ["Pub. L. 97–354, § 5(a)(43)" -> "/us/pl/97/354/s5/a/43"] ", Oct. 19, 1982, " ["96 Stat. 1697" -> "/us/stat/96/1697"] "; " ["Pub. L. 99–514, title XI, § 1114(b)(15)(B)" -> "/us/pl/99/514/tXI/s1114/b/15/B"] ", title XVIII, § 1898(i)(1), Oct. 22, 1986, " ["100 Stat. 2452" -> "/us/stat/100/2452"] ", 2957; " ["Pub. L. 101–239, title VII" -> "/us/pl/101/239/tVII"] ", §§ 7881(l)(5), 7891(a), 7894(e)(4)(A), Dec. 19, 1989, " ["103 Stat. 2443" -> "/us/stat/103/2443"] ", 2445, 2450; " ["Pub. L. 101–508, title XII, § 12012(b)" -> "/us/pl/101/508/tXII/s12012/b"] ", Nov. 5, 1990, " ["104 Stat. 1388–571" -> "/us/stat/104/1388-571"] "; " ["Pub. L. 103–465, title VII, § 731(c)(4)(C)" -> "/us/pl/103/465/tVII/s731/c/4/C"] ", Dec. 8, 1994, " ["108 Stat. 5004" -> "/us/stat/108/5004"] "; " ["Pub. L. 104–188, title I, § 1704(n)(2)" -> "/us/pl/104/188/tI/s1704/n/2"] ", Aug. 20, 1996, " ["110 Stat. 1886" -> "/us/stat/110/1886"] "; " ["Pub. L. 105–34, title XV, § 1506(b)(2)" -> "/us/pl/105/34/tXV/s1506/b/2"] ", Aug. 5, 1997, " ["111 Stat. 1066" -> "/us/stat/111/1066"] "; " ["Pub. L. 106–170, title V, § 535(a)(2)(C)" -> "/us/pl/106/170/tV/s535/a/2/C"] ", Dec. 17, 1999, " ["113 Stat. 1934" -> "/us/stat/113/1934"] "; " ["Pub. L. 107–16, title VI, § 612(b)" -> "/us/pl/107/16/tVI/s612/b"] ", June 7, 2001, " ["115 Stat. 100" -> "/us/stat/115/100"] "; " ["Pub. L. 108–218, title II, § 204(b)(3)" -> "/us/pl/108/218/tII/s204/b/3"] ", Apr. 10, 2004, " ["118 Stat. 609" -> "/us/stat/118/609"] "; " ["Pub. L. 108–357, title VII, § 709(a)(3)" -> "/us/pl/108/357/tVII/s709/a/3"] ", Oct. 22, 2004, " ["118 Stat. 1551" -> "/us/stat/118/1551"] "; " ["Pub. L. 109–280, title I, § 108(a)(11)" -> "/us/pl/109/280/tI/s108/a/11"] ", formerly § 107(a)(11), title VI, §§ 601(a)(1), (2), 611(a)(1), (c)(1), (d)(1), (e)(1), (g)(1), 612(a), Aug. 17, 2006, " ["120 Stat. 819" -> "/us/stat/120/819"] ", 952, 953, 967–969, 971, 972, 975, renumbered " ["Pub. L. 111–192, title II, § 202(a)" -> "/us/pl/111/192/tII/s202/a"] ", June 25, 2010, " ["124 Stat. 1297" -> "/us/stat/124/1297"] "; " ["Pub. L. 110–458, title I, § 106(a)(1)" -> "/us/pl/110/458/tI/s106/a/1"] ", (b)(1), Dec. 23, 2008, " ["122 Stat. 5106" -> "/us/stat/122/5106"] "; " ["Pub. L. 112–141, div. D, title II, § 40241(b)" -> "/us/pl/112/141/dD/tII/s40241/b"] ", July 6, 2012, " ["126 Stat. 859" -> "/us/stat/126/859"] "; " ["Pub. L. 114–41, title II, § 2007(b)" -> "/us/pl/114/41/tII/s2007/b"] ", July 31, 2015, " ["129 Stat. 459" -> "/us/stat/129/459"] "; " ["Pub. L. 116–94, div. P, title XIII, § 1302(a)" -> "/us/pl/116/94/dP/tXIII/s1302/a"] ", Dec. 20, 2019, " ["133 Stat. 3204" -> "/us/stat/133/3204"] "; " ["Pub. L. 116–260, div. BB, title II, § 202(a)" -> "/us/pl/116/260/dBB/tII/s202/a"] ", Dec. 27, 2020, " ["134 Stat. 2894" -> "/us/stat/134/2894"] "; " ["Pub. L. 117–328, div. T, title I, § 113(d)" -> "/us/pl/117/328/dT/tI/s113/d"] ", title VI, § 606(b)(3), Dec. 29, 2022, " ["136 Stat. 5296" -> "/us/stat/136/5296"] ", 5397; " ["Pub. L. 119–75, div. J, title VII, § 6702(a)" -> "/us/pl/119/75/dJ/tVII/s6702/a"] ", (c), Feb. 3, 2026, " ["140 Stat. 733" -> "/us/stat/140/733"] ", 736.)"
   note "/us/usc/t29/s1108/note/editorialNotes/pl.93.406/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "This chapter, referred to in subsecs. (a), (b)(2)(B)(vi)(I), and (h)(3), (4), was in the original “this Act”, meaning " ["Pub. L. 93–406" -> "/us/pl/93/406"] ", known as the Employee Retirement Income Security Act of 1974. Titles I, III, and IV of such Act are classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1001 of this title" -> "/us/usc/t29/s1001"] " and Tables."
+    p "The Health Insurance Portability and Accountability Act of 1996, referred to in subsec. (b)(2)(C)(vi)(IV), is " ["Pub. L. 104–191" -> "/us/pl/104/191"] ", Aug. 21, 1996, " ["110 Stat. 1936" -> "/us/stat/110/1936"] ". For complete classification of this Act to the Code, see Short Title of 1996 Amendments note set out under " ["section 201 of Title 42" -> "/us/usc/t42/s201"] ", The Public Health and Welfare, and Tables."
     p "The Investment Advisers Act of 1940, referred to in subsec. (g)(11)(A)(i), is title II of " ["act Aug. 22, 1940, ch. 686" -> "/us/act/1940-08-22/ch686"] ", " ["54 Stat. 847" -> "/us/stat/54/847"] ", which is classified generally to subchapter II (§ 80b–1 et seq.) of chapter 2D of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see " ["section 80b–20 of Title 15" -> "/us/usc/t15/s80b–20"] " and Tables."
     p "The Securities Exchange Act of 1934, referred to in subsec. (g)(11)(A)(iv), is " ["act June 6, 1934, ch. 404" -> "/us/act/1934-06-06/ch404"] ", " ["48 Stat. 881" -> "/us/stat/48/881"] ", which is classified principally to chapter 2B (§ 78a et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see " ["section 78a of Title 15" -> "/us/usc/t15/s78a"] " and Tables."
-    hash "2adb3e31da9e505add2a8948d88d8a235d890eb49bace6671426d5430f1f1b01"
+    hash "2f604af279b0a1e7362f4201813971660c7b702dd5e6f28e86a5262fae3c3fbe"
   }
-  note "/us/usc/t29/s1108/note/editorialNotes/pl.117.328/amendments" editorial {
+  note "/us/usc/t29/s1108/note/editorialNotes/pl.119.75/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026–Subsec. (b)(2)(B)(i). " ["Pub. L. 119–75, § 6702(c)(2)(A)" -> "/us/pl/119/75/s6702/c/2/A"] ", substituted “requirements of this subparagraph” for “requirements of this clause” and inserted at end “For purposes of applying " ["section 1106(a)(1)(C) of this title" -> "/us/usc/t29/s1106/a/1/C"] " with respect to a transaction described under this subparagraph or subparagraph (C), a contract or arrangement for services between a covered plan and an entity providing services to the plan, including a health insurance issuer providing health insurance coverage in connection with the covered plan, in which such entity contracts, in connection with such plan, with a service provider for pharmacy benefit management services, shall be considered an indirect furnishing of goods, services, or facilities between the covered plan and the service provider for pharmacy benefit management services acting as the party in interest.”"
+    p "Subsec. (b)(2)(B)(ii)(I)(aa). " ["Pub. L. 119–75, § 6702(c)(2)(C)" -> "/us/pl/119/75/s6702/c/2/C"] ", (D), inserted “in” after “defined” and “and the terms ‘health insurance coverage’ and ‘health insurance issuer’ have the meanings given such terms in " ["section 1191b(b) of this title" -> "/us/usc/t29/s1191b/b"] "” before period at end."
+    p "Subsec. (b)(2)(B)(ii)(I)(bb)(AA). " ["Pub. L. 119–75, § 6702(c)(1)(A)" -> "/us/pl/119/75/s6702/c/1/A"] ", substituted “Services (including brokerage services),” for “Brokerage services,”."
+    p "Subsec. (b)(2)(B)(ii)(I)(bb)(BB). " ["Pub. L. 119–75, § 6702(c)(1)(B)" -> "/us/pl/119/75/s6702/c/1/B"] ", substituted “Other services,” for “Consulting,” and “including any of the following: plan design, insurance or insurance product selection (including vision and dental), recordkeeping, medical management, benefits administration selection (including vision and dental), stop-loss insurance, pharmacy benefit management services, wellness design and management services, transparency tools, group purchasing organization agreements and services, participation in and services from preferred vendor panels, disease management, compliance services, employee assistance programs, or third-party administration services, or consulting services related to any such services.” for “related to the development or implementation of plan design, insurance or insurance product selection (including vision and dental), recordkeeping, medical management, benefits administration selection (including vision and dental), stop-loss insurance, pharmacy benefit management services, wellness design and management services, transparency tools, group purchasing organization agreements and services, participation in and services from preferred vendor panels, disease management, compliance services, employee assistance programs, or third party administration services.”"
+    p "Subsec. (b)(2)(B)(iii). " ["Pub. L. 119–75, § 6702(c)(2)(E)" -> "/us/pl/119/75/s6702/c/2/E"] ", inserted “(in accordance with regulations issued by the Secretary addressing time, manner, and content of such disclosures)” after “following” in introductory provisions."
+    p "Subsec. (b)(2)(B)(viii)(I)(cc). " ["Pub. L. 119–75, § 6702(a)(1)(B)" -> "/us/pl/119/75/s6702/a/1/B"] ", substituted “subclause (III)” for “subclause (II)” and “subclauses (III) and (IV)” for “subclauses (II) and (III)”."
+    p "Subsec. (b)(2)(B)(viii)(II) to (V). " ["Pub. L. 119–75, § 6702(a)(1)(A)" -> "/us/pl/119/75/s6702/a/1/A"] ", (C), added subcl. (II) and redesignated former subcls. (II) to (IV) as (III) to (V), respectively."
+    p "Subsec. (b)(2)(B)(x). " ["Pub. L. 119–75, § 6702(c)(2)(B)" -> "/us/pl/119/75/s6702/c/2/B"] ", added cl. (x)."
+    p "Subsec. (b)(2)(C). " ["Pub. L. 119–75, § 6702(a)(2)" -> "/us/pl/119/75/s6702/a/2"] ", added subpar. (C)."
     p "2022—Subsec. (b)(13). " ["Pub. L. 117–328, § 606(b)(3)" -> "/us/pl/117/328/s606/b/3"] ", substituted “January 1, 2033” for “January 1, 2026” and “(as in effect on December 29, 2022)” for “(as in effect on July 31, 2015)”."
     p "Subsec. (b)(21). " ["Pub. L. 117–328, § 113(d)" -> "/us/pl/117/328/s113/d"] ", added par. (21)."
     p "2020—Subsec. (b)(2). " ["Pub. L. 116–260" -> "/us/pl/116/260"] " designated existing provisions as subpar. (A) and added subpar. (B)."
@@ -1365,7 +1553,7 @@ module "/us/usc/t29/s1108" {
     p "1982—Subsec. (d). " ["Pub. L. 97–354" -> "/us/pl/97/354"] " substituted “" ["section 1379 of title 26" -> "/us/usc/t26/s1379"] " as in effect on the day before the date of the enactment of the Subchapter S Revision Act of 1982” for “" ["section 1379 of title 26" -> "/us/usc/t26/s1379"] "”."
     p "1980—Subsec. (b)(10), (11). " ["Pub. L. 96–364, § 308(a)" -> "/us/pl/96/364/s308/a"] ", added pars. (10) and (11)."
     p "Subsec. (f). " ["Pub. L. 96–364, § 308(b)" -> "/us/pl/96/364/s308/b"] ", added subsec. (f)."
-    hash "c60ce7e874705004842c80a1a77dc07eb4f5d1783e275085352e93ba128e342d"
+    hash "f6d7d5f5c66246735b55e86a567cd9cc3770a588c5cd7a7c356218f3363574d7"
   }
   note "/us/usc/t29/s1108/note/statutoryNotes/pl.117.328/effective-date-of-2022-amendment" enacted {
     group statutoryNotes
@@ -1489,6 +1677,16 @@ module "/us/usc/t29/s1108" {
     p "Secretary authorized, effective Sept. 2, 1974, to promulgate regulations wherever provisions of this part call for the promulgation of regulations, see sections 1031 and 1114 of this title."
     hash "cc760489c46bfac060a54d5739a4f0f36068436fcc4ee3f2cd24f7a3642236fa"
   }
+  note "/us/usc/t29/s1108/note/statutoryNotes/pl.119.75/rule-of-construction" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rule of Construction"
+    p ["Pub. L. 119–75, div. J, title VII, § 6702(b)" -> "/us/pl/119/75/dJ/tVII/s6702/b"] ", Feb. 3, 2026, " ["140 Stat. 736" -> "/us/stat/140/736"] ", provided that:"
+    quoted "/us/pl/119/75/dJ/tVII/s6702/b" {
+      p "“Subclause (II)(aa) of section 408(b)(2)(B)(viii) of the Employee Retirement Income Security Act of 1974 (" ["29 U.S.C. 1108(b)(2)(B)(viii)" -> "/us/usc/t29/s1108/b/2/B/viii"] "), as amended by subsection (a), shall not be construed to relieve or limit a responsible plan fiduciary from the duty to monitor the practices of any covered service provider that contracts with the applicable covered plan, including for the purposes of ensuring the reasonableness of compensation. For purposes of this subsection, the terms ‘covered plan’, ‘covered service provider’, and ‘responsible plan fiduciary’ have the meanings given such terms in section 408(b)(2)(B)(ii) of the Employee Retirement Income Security Act of 1974 (" ["29 U.S.C. 1108(b)(2)(B)(ii)" -> "/us/usc/t29/s1108/b/2/B/ii"] ").”"
+    }
+    hash "80362f62efe31d05310900fba411c12584dfe0c95ee74c3c30b1bdc2cea7f447"
+  }
   note "/us/usc/t29/s1108/note/statutoryNotes/pl.116.260/applicability-of-existing-regulations" enacted {
     group statutoryNotes
     topic "miscellaneous"
@@ -1537,24 +1735,11 @@ module "/us/usc/t29/s1108" {
     p "For provisions directing that if any amendments made by subtitle A or subtitle C of title XI [§§ 1101–1147 and 1171–1177] or title XVIII [§§ 1800–1899A] of " ["Pub. L. 99–514" -> "/us/pl/99/514"] " require an amendment to any plan, such plan amendment shall not be required to be made before the first plan year beginning on or after Jan. 1, 1989, see " ["section 1140 of Pub. L. 99–514" -> "/us/pl/99/514/s1140"] ", as amended, set out as a note under " ["section 401 of Title 26" -> "/us/usc/t26/s401"] ", Internal Revenue Code."
     hash "4c3d4d6ccd26c81ccd2b667285d2e9d6d1fd240914ba4086b9ff46248004d4bb"
   }
-  footnote 1 "1" {
-    p "So in original. Probably should be “this subparagraph”."
-  }
-  footnote 2 "2" {
-    p "So in original. Probably should be preceded by “in”."
-  }
-  footnote 3 "3" {
+  footnote 1 "3" {
     p "So in original. Probably should be “arm’s-length”."
   }
-  footnote 4 "4" {
+  footnote 2 "4" {
     p "So in original. The word “of” probably should appear."
-  }
-  definition "/us/usc/t29/s1108/b/2/B/ii/I/aa" {
-    term "covered plan"
-    kind means
-    words "For purposes of this subparagraph"
-    region "/us/usc/t29/s1108/b/2/B"
-    basis restated
   }
   definition "/us/usc/t29/s1108/b/2/B/ii/I/bb" {
     term "covered service provider"
@@ -1604,6 +1789,16 @@ module "/us/usc/t29/s1108" {
     words "For purposes of this subparagraph"
     region "/us/usc/t29/s1108/b/2/B"
     basis restated
+  }
+  definition "/us/usc/t29/s1108/b/2/C/vii/III" {
+    term "group health insurance coverage"
+    term "health insurance coverage"
+    term "health insurance issuer"
+    kind borrowed
+    words "For purposes of this subparagraph"
+    region "/us/usc/t29/s1108/b/2/C"
+    basis restated
+    borrowed_from "/us/usc/t29/s1191b"
   }
   definition "/us/usc/t29/s1108/b/15/B" {
     term "block trade"
@@ -1676,8 +1871,8 @@ module "/us/usc/t29/s1108" {
     borrowed_from "/us/usc/t29/s1191b/a"
   }
   layers {
-    operative "939af48a0e70549a85d6df55890b24cd5060c383185e01a3ae83c56c0fd7a003"
-    enacted "2c286fbb3ffb95ae479ca2d5d95a27d985b26d5f341c7c40e51f82ebf07d08c8"
-    editorial "75a47befb80bb5f079070ccbb5bbd4a697cfce7764bbcb75954631dd916a1897"
+    operative "37cdf19888a9dcfaf3410f64cfcabc2280e2f14bb05fa60b5e3a51e0cb6a3119"
+    enacted "0f6b7cfaba57408078129677c8ec74891d8f01c2946554da0858b955fac76952"
+    editorial "88b756d21c004db28a0c57f30867d9c630c167fc647ce20777f16023b9883535"
   }
 }

@@ -2,7 +2,6 @@ edition 2
 module "/us/usc/t22/s10601" {
   within "/us/usc/t22/ch113"
   source "usc22.xml"
-  positive_law false
   provision "/us/usc/t22/s10601" section {
     num "10601" "§ 10601."
     heading "Definitions"
@@ -54,23 +53,30 @@ module "/us/usc/t22/s10601" {
     }
     provision "/us/usc/t22/s10601/6" paragraph {
       num "6" "(6)"
-      content "The term “Foundation” means the United States Foundation for International Conservation established pursuant to " ["section 10602(a) of this title" -> "/us/usc/t22/s10602/a"] "."
-      hash "a21a1492cecf2b4630366071fd7a3941ed7979e2155785ef2b1ddb0025b67556"
+      content "The term “Foundation” means the United States Foundation for Natural Security and Counterterrorism established pursuant to " ["section 10602(a) of this title" -> "/us/usc/t22/s10602/a"] "."
+      hash "edb42ed4701f15367f861231cb40c5b5ee3f9a989e616e32afd7259bd73ad90d"
     }
     provision "/us/usc/t22/s10601/7" paragraph {
       num "7" "(7)"
       content "The term “Secretary” means the Secretary of State."
       hash "71afd1ad416349a43d5e669bef2949dbd5fc6f320cfc3cf5238847ca40413f4d"
     }
-    hash "bd794803dedde5d1fdf49d85455cfad49459740c7e5ae37fc128d73837ebaa76"
+    hash "13cd25bb24261f2d12ba664fac69b113abf553e371da5fa8415e698866258d27"
   }
-  credit "(" ["Pub. L. 118–159, div. E, title LI, § 5101" -> "/us/pl/118/159/dE/tLI/s5101"] ", Dec. 23, 2024, " ["138 Stat. 2410" -> "/us/stat/138/2410"] ".)"
+  credit "(" ["Pub. L. 118–159, div. E, title LI, § 5101" -> "/us/pl/118/159/dE/tLI/s5101"] ", Dec. 23, 2024, " ["138 Stat. 2410" -> "/us/stat/138/2410"] "; " ["Pub. L. 119–75, div. F" -> "/us/pl/119/75/dF"] ", tite VII, § 7034(k)(1), Feb. 3, 2026, " ["140 Stat. 571" -> "/us/stat/140/571"] ".)"
   note "/us/usc/t22/s10601/note/editorialNotes/pl.118.159/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "This chapter, referred to in introductory provisions, was in the original “this title” and was translated as reading “this subtitle”, meaning subtitle A (§§ 5101–5109) of title LI of div. E of " ["Pub. L. 118–159" -> "/us/pl/118/159"] ", Dec. 23, 2024, " ["138 Stat. 2410" -> "/us/stat/138/2410"] ", known as the United States Foundation for International Conservation Act of 2024, which is classified generally to this chapter."
     hash "3fd7f48806091cf0e5330a3c67a8818b9e0a08b7f21a0b1c3dbe44b76f576662"
+  }
+  note "/us/usc/t22/s10601/note/editorialNotes/pl.119.75/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2026—Par. (6). " ["Pub. L. 119–75" -> "/us/pl/119/75"] " substituted “Natural Security and Counterterrorism” for “International Conservation”."
+    hash "f3576a9e9ef60d2aec23a4b2a23a0dcf86a1ee01467f3162948f8b56dd4f00b7"
   }
   note "/us/usc/t22/s10601/note/statutoryNotes/pl.118.159/short-title" enacted {
     group statutoryNotes
@@ -136,8 +142,8 @@ module "/us/usc/t22/s10601" {
     see_note "/us/usc/t22/s10601/note/editorialNotes/pl.118.159/references-in-text"
   }
   layers {
-    operative "bd794803dedde5d1fdf49d85455cfad49459740c7e5ae37fc128d73837ebaa76"
+    operative "13cd25bb24261f2d12ba664fac69b113abf553e371da5fa8415e698866258d27"
     enacted "d62486d80b6e4aed267f4ac5ba1b3b264701d904a0fcca4e800f7783a154f770"
-    editorial "0c3e89db3afd7e4af3d80d0430c8181abdb1b7862863760d36054ca57930e839"
+    editorial "3366be2133dbd62573f2d5e491f720753c7fdb4e97118ef5db7ece20f266fc80"
   }
 }

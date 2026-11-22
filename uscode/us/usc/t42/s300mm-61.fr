@@ -69,22 +69,47 @@ module "/us/usc/t42/s300mm–61" {
           }
           provision "/us/usc/t42/s300mm–61/a/2/A/x" clause {
             num "x" "(x)"
-            content "for fiscal year 2025, $570,000,000; and"
-            hash "0deeedd96e5925313eed1a59874d750ea73798a1e6bdf3134057225b32c15fe0"
+            content "for fiscal year 2025, $570,000,000;"
+            hash "25de47e64eb7e3bad2746ee07f1b3d0523f39ebe6af1b3e4bc689b00ef6fd42d"
           }
           provision "/us/usc/t42/s300mm–61/a/2/A/xi" clause {
             num "xi" "(xi)"
-            content "for each subsequent fiscal year through fiscal year 2090, the amount specified under this subparagraph for the previous fiscal year increased by the percentage increase in the consumer price index for all urban consumers (all items; United States city average) as estimated by the Secretary for the 12-month period ending with March of the previous year; plus"
-            hash "d7bb4716d4f882748f1a40041dfac03031bda12977bd53b9db63ecfebf89276f"
+            chapeau "for each of fiscal years 2026 through 2040—"
+            provision "/us/usc/t42/s300mm–61/a/2/A/xi/I" subclause {
+              num "I" "(I)"
+              content "the amount determined under this subparagraph for the previous fiscal year multiplied by 1.07; multiplied by"
+              hash "5e48c54d0d5205997dc7c81f8e1e3b9b11ed434b462ad2378d3cccc39e1b861e"
+            }
+            provision "/us/usc/t42/s300mm–61/a/2/A/xi/II" subclause {
+              num "II" "(II)"
+              chapeau "the ratio of—"
+              provision "/us/usc/t42/s300mm–61/a/2/A/xi/II/aa" item {
+                num "aa" "(aa)"
+                content "the total number of individuals enrolled in the WTC Program on July 1 of such previous fiscal year; to"
+                hash "543519885aed0ea695e80c152eae84da99d4927f2b7fe71d5f02ba5baaa0c1d9"
+              }
+              provision "/us/usc/t42/s300mm–61/a/2/A/xi/II/bb" item {
+                num "bb" "(bb)"
+                content "the total number of individuals so enrolled on July 1 of the fiscal year prior to such previous fiscal year; and"
+                hash "c99e8a8db32b037199cc2553013876bf8bbf67cc166be826e9a9c4cfc8e41623"
+              }
+              hash "2e73c2054a888e9b342d53258adc679c2ab3ce8eacb266d97a8fdd2789a40ca9"
+            }
+            hash "2db0d8d49accc10f7b39a9a01593d5e28cad32e55d106913dcd16c00f904df70"
           }
-          hash "46dbaeaaaaf1e3b1964f9aba8a0b7760bd262e00fb3a201b1c133df3168db0c1"
+          provision "/us/usc/t42/s300mm–61/a/2/A/xii" clause {
+            num "xii" "(xii)"
+            content "for each subsequent fiscal year through fiscal year 2090, the amount specified under this subparagraph for the previous fiscal year increased by the percentage increase in the consumer price index for all urban consumers (all items; United States city average) as estimated by the Secretary for the 12-month period ending with March of the previous year; plus"
+            hash "22bbed230c696d0f26b6307799fcd96597144b09bce12107358220339de4a1a2"
+          }
+          hash "45125610f48a5625e9d3fe8bb26e48a030260ddfb8028627cff090dc7585527d"
         }
         provision "/us/usc/t42/s300mm–61/a/2/B" subparagraph {
           num "B" "(B)"
           content "the New York City share, consisting of the amount contributed under the contract under " ["section 300mm–41(d) of this title" -> "/us/usc/t42/s300mm–41/d"] "."
           hash "dda821717b3ac94bb60f7c802112827bdc4db5380463a36100d504485740a745"
         }
-        hash "9b2446dd36638298434889085ee3c5641df5a7e79dfb69f7391f6815c028be9d"
+        hash "9c6e06908168b94ecee48495cb08720821d446c32d7fade76d890e0484fe8591"
       }
       provision "/us/usc/t42/s300mm–61/a/3" paragraph {
         num "3" "(3)"
@@ -130,7 +155,7 @@ module "/us/usc/t42/s300mm–61" {
         content "Amounts deposited into the Fund under this subsection, including amounts deposited under paragraph (2) as in effect on the day before December 18, 2015, for a fiscal year shall remain available, for the purposes described in this subchapter, until expended for such fiscal year and any subsequent fiscal year through fiscal year 2090."
         hash "96ef92ba9232bca19727a0f5797fbc7fad369c959424dddce5e34b06c7d3245e"
       }
-      hash "2df4f0a6b17c6743d8d9b605b382adbfdc8a1706927746ee2ab86411d1d91d61"
+      hash "68683a862c5996dc0c92f26909d132b885f059990f091f072efe94d5b55947f4"
     }
     provision "/us/usc/t42/s300mm–61/b" subsection {
       num "b" "(b)"
@@ -258,9 +283,9 @@ module "/us/usc/t42/s300mm–61" {
       }
       hash "10dcaccc0aa505c4e93856c4ff9d183a4c56aaa4f169371497b9746411d0b062"
     }
-    hash "64e971f94eb5d49a6ff7bf7a591b59262e8744ccd17a6eca744972adaa390cb9"
+    hash "9d627230c2bcddc5971cf42a990a09f95fadfb90ae5e02024ed24c5f91f979c2"
   }
-  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title XXXIII, § 3351, as added " ["Pub. L. 111–347, title I, § 101" -> "/us/pl/111/347/tI/s101"] ", Jan. 2, 2011, " ["124 Stat. 3657" -> "/us/stat/124/3657"] "; amended " ["Pub. L. 114–113, div. O, title III, § 302(a)" -> "/us/pl/114/113/dO/tIII/s302/a"] ", Dec. 18, 2015, " ["129 Stat. 2996" -> "/us/stat/129/2996"] "; " ["Pub. L. 117–328, div. FF, title VII" -> "/us/pl/117/328/dFF/tVII"] ", §§ 7701(b)(4), 7702(b), Dec. 29, 2022, " ["136 Stat. 5966" -> "/us/stat/136/5966"] ", 5967; " ["Pub. L. 118–31, div. A, title XVIII, § 1851(c)(4)" -> "/us/pl/118/31/dA/tXVIII/s1851/c/4"] ", Dec. 22, 2023, " ["137 Stat. 708" -> "/us/stat/137/708"] ".)"
+  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title XXXIII, § 3351, as added " ["Pub. L. 111–347, title I, § 101" -> "/us/pl/111/347/tI/s101"] ", Jan. 2, 2011, " ["124 Stat. 3657" -> "/us/stat/124/3657"] "; amended " ["Pub. L. 114–113, div. O, title III, § 302(a)" -> "/us/pl/114/113/dO/tIII/s302/a"] ", Dec. 18, 2015, " ["129 Stat. 2996" -> "/us/stat/129/2996"] "; " ["Pub. L. 117–328, div. FF, title VII" -> "/us/pl/117/328/dFF/tVII"] ", §§ 7701(b)(4), 7702(b), Dec. 29, 2022, " ["136 Stat. 5966" -> "/us/stat/136/5966"] ", 5967; " ["Pub. L. 118–31, div. A, title XVIII, § 1851(c)(4)" -> "/us/pl/118/31/dA/tXVIII/s1851/c/4"] ", Dec. 22, 2023, " ["137 Stat. 708" -> "/us/stat/137/708"] "; " ["Pub. L. 119–75, div. J, title IV, § 6411(a)" -> "/us/pl/119/75/dJ/tIV/s6411/a"] ", Feb. 3, 2026, " ["140 Stat. 688" -> "/us/stat/140/688"] ".)"
   note "/us/usc/t42/s300mm–61/note/editorialNotes/pl.114.113/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -288,10 +313,11 @@ module "/us/usc/t42/s300mm–61" {
     p "A prior section 300aaa–13, " ["act July 1, 1944, ch. 373, title XXVII, § 2714" -> "/us/act/1944-07-01/ch373/tXXVII/s2714"] ", formerly title XXI, § 2116, as added Apr. 7, 1986, " ["Pub. L. 99–272, title XVII, § 17003" -> "/us/pl/99/272/tXVII/s17003"] ", " ["100 Stat. 359" -> "/us/stat/100/359"] ", and amended, which related to use of fiscal agents, was renumbered section 244 of title II of act July 1, 1944, by " ["Pub. L. 103–43, title XX, § 2010(a)(1)" -> "/us/pl/103/43/tXX/s2010/a/1"] "–(3), June 10, 1993, " ["107 Stat. 213" -> "/us/stat/107/213"] ", and transferred to " ["section 238m of this title" -> "/us/usc/t42/s238m"] "."
     hash "481c39126e157c565144085c805da541e64172a14528a0129b475fad6cdb2f19"
   }
-  note "/us/usc/t42/s300mm–61/note/editorialNotes/pl.118.31/amendments" editorial {
+  note "/us/usc/t42/s300mm–61/note/editorialNotes/pl.119.75/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(2)(A)(xi), (xii). " ["Pub. L. 119–75" -> "/us/pl/119/75"] " added cl. (xi) and redesignated former cl. (xi) as (xii)."
     p "2023—Subsec. (b)(2). " ["Pub. L. 118–31, § 1851(c)(4)(A)" -> "/us/pl/118/31/s1851/c/4/A"] ", inserted “, the World Trade Center Health Program Special Fund under " ["section 300mm–63 of this title" -> "/us/usc/t42/s300mm–63"] ", or the World Trade Center Health Program Fund for Certain WTC Responders at the Pentagon and Shanksville, Pennsylvania under " ["section 300mm–64 of this title" -> "/us/usc/t42/s300mm–64"] "” before period at end."
     p "Subsec. (b)(3). " ["Pub. L. 118–31, § 1851(c)(4)(B)" -> "/us/pl/118/31/s1851/c/4/B"] ", inserted “, the World Trade Center Health Program Special Fund under " ["section 300mm–63 of this title" -> "/us/usc/t42/s300mm–63"] ", or the World Trade Center Health Program Fund for Certain WTC Responders at the Pentagon and Shanksville, Pennsylvania under " ["section 300mm–64 of this title" -> "/us/usc/t42/s300mm–64"] "” before period at end."
     p "2022—Subsec. (b)(2). " ["Pub. L. 117–328, § 7701(b)(4)(A)" -> "/us/pl/117/328/s7701/b/4/A"] ", inserted “or as available from the World Trade Center Health Program Supplemental Fund under " ["section 300mm–62 of this title" -> "/us/usc/t42/s300mm–62"] "” before period at end."
@@ -319,7 +345,7 @@ module "/us/usc/t42/s300mm–61" {
     p "Subsec. (c)(5)(B), (C). " ["Pub. L. 114–113, § 302(a)(3)(E)(i)" -> "/us/pl/114/113/s302/a/3/E/i"] ", (ii), redesignated subpar. (C) as (B) and struck out former subpar. (B) which read as follows: “for fiscal year 2012, $15,000,000; and”."
     p "Subsec. (c)(6)(A). " ["Pub. L. 114–113, § 302(a)(3)(F)(iii)" -> "/us/pl/114/113/s302/a/3/F/iii"] ", amended subpar. (A) generally. Prior to amendment, subpar. (A) read as follows: “for the last calendar quarter of fiscal year 2011, $1,750,000;”."
     p "Subsec. (c)(6)(B), (C). " ["Pub. L. 114–113, § 302(a)(3)(F)(i)" -> "/us/pl/114/113/s302/a/3/F/i"] ", (ii), redesignated subpar. (C) as (B) and struck out former subpar. (B) which read as follows: “for fiscal year 2012, $7,000,000; and”."
-    hash "39cff823c950697e4e082f737f7cec6278945c94463e7a9197264c8a0bf11d3a"
+    hash "b64b239c2c4cfeddbec7787c265d92cfcee3cf6fae7eb7a8e89d36c99627bc48"
   }
   footnote 1 "1" {
     p "See References in Text note below."
@@ -328,8 +354,8 @@ module "/us/usc/t42/s300mm–61" {
     p "So in original. Probably should be followed by “and”."
   }
   layers {
-    operative "64e971f94eb5d49a6ff7bf7a591b59262e8744ccd17a6eca744972adaa390cb9"
+    operative "9d627230c2bcddc5971cf42a990a09f95fadfb90ae5e02024ed24c5f91f979c2"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "08dd7ddc5b24f9c26f084913292791349009675b8d56a7b88e850a0ec0a665b1"
+    editorial "0ac07dc670569c0e82512b33281337b2be0434c2f4074cc3bc3a8476dea9381d"
   }
 }
