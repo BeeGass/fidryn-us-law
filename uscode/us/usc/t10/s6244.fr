@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t10/s6244" {
+  within "/us/usc/t10/stA/ptVI/sptB/ch606/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s6244" section {
+    num "6244" "§ 6244."
+    heading "Authority to provide certificate of commendation to Department of Energy and contractor employees for exemplary service in stockpile stewardship and security"
+    provision "/us/usc/t10/s6244/a" subsection {
+      num "a" "(a)"
+      heading "Authority to Present Certificate of Commendation.—"
+      content "The Secretary of Energy may present a certificate of commendation to any current or former employee of the Department of Energy, and any current or former employee of a Department contractor, whose service to the Department in matters relating to stockpile stewardship and security assisted the Department in furthering the national security interests of the United States."
+      hash "700691bb52a76688c2e99b95dfbd75f058655f81ac53f17b9613f8c803ba86f0"
+    }
+    provision "/us/usc/t10/s6244/b" subsection {
+      num "b" "(b)"
+      heading "Certificate.—"
+      content "The certificate of commendation presented to a current or former employee under subsection (a) shall include an appropriate citation of the service of the current or former employee described in that subsection, including a citation for dedication, intellect, and sacrifice in furthering the national security interests of the United States by maintaining a strong, safe, and viable United States nuclear deterrent during the cold war or thereafter."
+      hash "c210c7ecca2b1831053daad49aa852c18e922650d654f14bc0a31da739aeab77"
+    }
+    provision "/us/usc/t10/s6244/c" subsection {
+      num "c" "(c)"
+      heading "Department of Energy Defined.—"
+      content "For purposes of this section, the term “Department of Energy” includes any predecessor agency of the Department of Energy."
+      hash "330e6cddd4922afe46d8370f4151dca7ac652df3bc0efd2cac769597c93ac813"
+    }
+    hash "0552a43792949f520a7199183a69c6e2442235ca0151b6ef607737b22398722a"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. C, title XXXI, § 3111(a)" -> "/us/pl/119/60/dC/tXXXI/s3111/a"] ", Dec. 18, 2025, " ["139 Stat. 1417" -> "/us/stat/139/1417"] ".)"
+  note "/us/usc/t10/s6244/note/editorialNotes/pl.119.60/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 6244 was renumbered " ["section 8294 of this title" -> "/us/usc/t10/s8294"] "."
+    p "Provisions similar to those in this section were contained in " ["section 2705 of Title 50" -> "/us/usc/t50/s2705"] ", War and National Defense, prior to repeal by " ["Pub. L. 119–60, § 3111(b)(1)" -> "/us/pl/119/60/s3111/b/1"] "."
+    p "Prior sections 6245 to 6250 were renumbered sections 8295 to 8300 of this title, respectively."
+    hash "8723c433759601f129ea36c02b6232b730bf8c87f402026d8d6541a235f8c2d9"
+  }
+  definition "/us/usc/t10/s6244/c" {
+    term "Department of Energy"
+    kind includes
+    words "For purposes of this section"
+    region "/us/usc/t10/s6244"
+    basis enacted
+  }
+  layers {
+    operative "0552a43792949f520a7199183a69c6e2442235ca0151b6ef607737b22398722a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1a97822f1bfb885deb7b52add08f69bef40308cf49a6ed9f0fcd799ed059b1aa"
+  }
+}

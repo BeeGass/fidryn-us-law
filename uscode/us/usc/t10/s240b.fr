@@ -39,24 +39,34 @@ module "/us/usc/t10/s240b" {
           }
           provision "/us/usc/t10/s240b/a/2/A/iv" clause {
             num "iv" "(iv)"
-            content "achieving an unqualified audit opinion for each major element of the statement of budgetary resources of the Department of Defense; and"
-            hash "ddd515a512e84b10bf2a36fdc970ac0b8d8c9a87f7e8fb5abed972dfecc4d3e0"
+            content "achieving an unqualified audit opinion for each major element of the statement of budgetary resources of the Department of Defense;"
+            hash "bb42afe7b85401aafd1d6c70109d26ceb4d3b39328c48b4fe6212c34ced1c276"
           }
           provision "/us/usc/t10/s240b/a/2/A/v" clause {
             num "v" "(v)"
-            content "addressing the existence and completeness of each major category of Department of Defense assets; and"
-            hash "7c64456ff516fa4b14b86dd7e422635a0516975133a4f0a9c2cc0b99688edcd2"
+            content "addressing the existence and completeness of each major category of Department of Defense assets;"
+            hash "8b9c7e090232de2677c3f8a5ca7274bc898008156f552e09e6701c5ba96ef7b7"
           }
-          hash "198c1bcbfbc10b4e738787d67d9fb79bea229f2a822d00cadb0e2730778395b6"
+          provision "/us/usc/t10/s240b/a/2/A/vi" clause {
+            num "vi" "(vi)"
+            content "meeting resource requirements, including personnel and information technology infrastructure; and"
+            hash "9dc70f30508739c5e04c8f0a0f6f533844a5a5d3ec7359f148e15793330d40ff"
+          }
+          provision "/us/usc/t10/s240b/a/2/A/vii" clause {
+            num "vii" "(vii)"
+            content "identifying long-range goals and measurable objectives, including audit cycle timelines, control testing frequency, and auditor-validated corrective action plans; and"
+            hash "9186caf843faa6fe7f2eae9ccc29ca317457aff9db984b586ad49dc39d668b6d"
+          }
+          hash "1d9b81d5ed3565ebf2a00d2de33e0cb94923dbeed72a9e5edf0b3ea9186d719f"
         }
         provision "/us/usc/t10/s240b/a/2/B" subparagraph {
           num "B" "(B)"
           content "systematically tie the actions described under subparagraph (A) to business process and control improvements and business systems modernization efforts described in " ["section 2222 of this title" -> "/us/usc/t10/s2222"] "."
           hash "a068eb25cc1ebc392983399062007a66d061b00ccfb454e08d5352bd0e74e4bf"
         }
-        hash "5872e07b22d38b3b7eccae7bd592baec3fd69799e54bc05dcfe9565c2ab7b952"
+        hash "90ea338bf54acf1b2fd2590a71256da8fe46816899d115b4a2c61ab7665304c3"
       }
-      hash "3dd0be82b758fe4945d408c86eac5ea5b688457519306818b212e3e25f503612"
+      hash "08da2fb972b2ef9efbb0a8a9b0086031dc6a0036005b8a06817f5a9a965182b4"
     }
     provision "/us/usc/t10/s240b/b" subsection {
       num "b" "(b)"
@@ -129,9 +139,19 @@ module "/us/usc/t10/s240b" {
             content "An identification of the manner in which the corrective action plan or plans of each department, agency, component, or element of the Department of Defense, and the corrective action plan of the Department as a whole, support the National Defense Strategy (NDS) of the United States."
             hash "0c98069e3080e36b99ff58bb5f1605711c933784c8d0793bf4998ec9fc47fed2"
           }
-          hash "1803fe89897e0bb359014599577817b8d06b5462504720d4cf624e6ec774b220"
+          provision "/us/usc/t10/s240b/b/1/B/ix" clause {
+            num "ix" "(ix)"
+            content "A detailed estimate of the funding required for the next fiscal year to procure, obtain, or otherwise implement each process, system, and technology identified to address the corrective action plan or plans of each department, agency, component, or element of the Department of Defense, and the corrective action plan of the Department as a whole, for purposes of this chapter during such fiscal year."
+            hash "7f0b38888ed49ac92e933f5d0cfa7f00c30260761b9c52245605ed0d7187dbcf"
+          }
+          provision "/us/usc/t10/s240b/b/1/B/x" clause {
+            num "x" "(x)"
+            content "The number and scope of automated processes implemented, including reconciliation, inventory validation, and internal controls."
+            hash "4acc596699cdadca3c30f15cf73891661d88deab4d0f439a5c787641a4aabde7"
+          }
+          hash "38efc7ea577e0bc0b3cbf47e5fb4e180a69722919b6142b940fc669d7670f56d"
         }
-        hash "d3bbcea774eef4263d52b19f8db1c6c5ba5fded4f909923892d00e1cfd832b34"
+        hash "9d2b816a6af20cca6b08fdce8f8449ee7da8b46b457e25fbfae8aa254ee00b01"
       }
       provision "/us/usc/t10/s240b/b/2" paragraph {
         num "2" "(2)"
@@ -143,18 +163,74 @@ module "/us/usc/t10/s240b" {
         }
         provision "/us/usc/t10/s240b/b/2/B" subparagraph {
           num "B" "(B)"
-          content "Not later than January 31 and July 31 each year, the Under Secretary of Defense (Comptroller) and the comptrollers of the military departments shall provide a briefing to the congressional defense committees on the status of the corrective action plan."
-          hash "1c50ce30dec4e5241fca86b50b57510184c2fb4cfdd3f9814e35f790f28ad3ba"
+          content "The January 31 briefing under subparagraph (A) shall include a ranking of all of the military departments and Defense Agencies in order of how advanced each is in achieving auditable financial statements, as required by law."
+          hash "8f00d8710af07998e1974cbe8e730823d3bb67167f8980a438505e938ef2af8b"
         }
-        hash "64b23dc6af64b98e2b248ddce280f652437c9b7a77c7ca59d16fe19e174ce055"
+        hash "3e95366e5305865e0729fb5de1870dac11f414f133ce523b8eed9f9eb6c7d48c"
       }
       provision "/us/usc/t10/s240b/b/3" paragraph {
         num "3" "(3)"
-        heading "Critical capabilities defined.—"
-        content "In this subsection, the term “critical capabilities” means the critical capabilities described in the Department of Defense report titled “Financial Improvement and Audit Readiness (FIAR) Plan Status Report” and dated May 2016."
-        hash "060b30719bbfee0fdf4231472db54c3ac9cc21d5ed9a6e0f8c07d23314a75858"
+        heading "Annual report by bottom quartile.—"
+        chapeau "Not later than June 30 of each year, the head of each military department and Defense Agency that was ranked in the bottom quartile of the report submitted under paragraph (2)(B) for that year shall submit to the congressional defense committees a report that includes the following information for that military department or Defense Agency:"
+        provision "/us/usc/t10/s240b/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "A description of the material weaknesses of the military department or Defense Agency."
+          hash "3c90359988ca0758bf0af8d3ca05dc2e8647a9dddf53d2ff4c1d3d354069d8a7"
+        }
+        provision "/us/usc/t10/s240b/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "The underlying causes of such weaknesses."
+          hash "f925413ab14ff8c5afe09d11e1f2b6bcd4fc79347e3190885c001cb06bfc5ba8"
+        }
+        provision "/us/usc/t10/s240b/b/3/C" subparagraph {
+          num "C" "(C)"
+          content "A plan for remediating such weaknesses."
+          hash "828e45ffdceb610d37b6d5649465f473e05da412f0275624cd72e560632a6dde"
+        }
+        provision "/us/usc/t10/s240b/b/3/D" subparagraph {
+          num "D" "(D)"
+          content "The total number of open audit notices of findings and recommendations (in this paragraph referred to as “NFRs”) for the most recently concluded fiscal year and the preceding two fiscal years, where applicable."
+          hash "53d53cda8da557519888dcfaecbfb0ca4772b061e0cb1a59f644defbdaf896ee"
+        }
+        provision "/us/usc/t10/s240b/b/3/E" subparagraph {
+          num "E" "(E)"
+          content "The number of repeat or reissued NFRs from the most recently concluded fiscal year."
+          hash "842e89443c4ea6a6cf9291962f099d062cbc154b4e0b8ccfa577e130f250ce2a"
+        }
+        provision "/us/usc/t10/s240b/b/3/F" subparagraph {
+          num "F" "(F)"
+          content "The number of NFRs that were previously forecasted to be closed during the most recently concluded fiscal year that remain open."
+          hash "885d86c0be03575b71b49b5a88bf01d068f116c4523076286fb2c4389a31d846"
+        }
+        provision "/us/usc/t10/s240b/b/3/G" subparagraph {
+          num "G" "(G)"
+          content "The number of closed NFRs during the current fiscal year and prior fiscal years."
+          hash "d9256bb80ebba7102b9bec1ab3d1909282bef4728197cd6eca0238e6373c2de4"
+        }
+        provision "/us/usc/t10/s240b/b/3/H" subparagraph {
+          num "H" "(H)"
+          content "The number of material weaknesses that were validated by external auditors as fully resolved or downgraded during the current fiscal year relative to prior fiscal years."
+          hash "9b70efb74520ecbb491657663d246877ca9b040f6f2a6918f14401105f215b7e"
+        }
+        provision "/us/usc/t10/s240b/b/3/I" subparagraph {
+          num "I" "(I)"
+          content "A breakdown, by fiscal year, of which open NFRs are forecasted to be closed."
+          hash "455a92c89731939e917819fbf57e9ae3a9c73d937dd1ac2b86ee6886c669c05e"
+        }
+        provision "/us/usc/t10/s240b/b/3/J" subparagraph {
+          num "J" "(J)"
+          content "Explanations for any unfavorable trends in the information included under paragraphs (1) through (9)."
+          hash "3fb1f2fc6335f50fb507f09f7e1e64ef3d295fcde51ab56b2b511ed6e6c6e1fc"
+        }
+        hash "ea06cb586a7494bda6fa50a0211bff30a89e79ebfa531058fef9c2b4711ba11f"
       }
-      hash "9800f22f8bf2a47011c42b965fdb7f5a1d5d098418a5dd183f67570995be010c"
+      provision "/us/usc/t10/s240b/b/4" paragraph {
+        num "4" "(4)"
+        heading "Critical capabilities defined.—"
+        content "In this subsection, the term “critical capabilities” means the financial statement audit priorities designated by the Secretary of Defense for the fiscal year in which the report is submitted."
+        hash "9b5a9deaa18c51222c6776a413ad2d2b3103d99128da42528a31075b084ec593"
+      }
+      hash "4d891174c92d87f311fcc37b6e0747e3fffbae92f98847d1457a0bac664fe5e1"
     }
     provision "/us/usc/t10/s240b/c" subsection {
       num "c" "(c)"
@@ -162,9 +238,9 @@ module "/us/usc/t10/s240b" {
       content "The selection of audit remediation service providers shall be based, among other appropriate criteria, on qualifications, relevant experience, and capacity to develop and implement corrective action plans to address internal control and compliance deficiencies identified during a financial statement or program audit."
       hash "278899efef9f4a35c1cc2793a35f54dc8287e06c6728c24d9613df0e05d40433"
     }
-    hash "e175c6fd5c4eb8f51fea4fa15fa16f70fe8b2ce70e626286bfb970cf78f99efb"
+    hash "038adc56c8f35155f99986bc778234700ae6280652b957d1d955d57733920a6d"
   }
-  credit "(Added and amended " ["Pub. L. 115–91, div. A, title X, § 1002(c)(1)" -> "/us/pl/115/91/dA/tX/s1002/c/1"] "–(3), Dec. 12, 2017, " ["131 Stat. 1538" -> "/us/stat/131/1538"] ", § 252; renumbered § 240b and amended " ["Pub. L. 115–232, div. A, title X, § 1002(a)(1)(A)" -> "/us/pl/115/232/dA/tX/s1002/a/1/A"] ", (2)–(c), Aug. 13, 2018, " ["132 Stat. 1945" -> "/us/stat/132/1945"] ", 1946; " ["Pub. L. 116–92, div. A, title X" -> "/us/pl/116/92/dA/tX"] ", §§ 1003, 1008–1009(b), Dec. 20, 2019, " ["133 Stat. 1571" -> "/us/stat/133/1571"] ", 1575, 1576; " ["Pub. L. 116–283, div. A, title X" -> "/us/pl/116/283/dA/tX"] ", §§ 1003, 1004(b), 1081(a)(14), Jan. 1, 2021, " ["134 Stat. 3836" -> "/us/stat/134/3836"] ", 3837, 3871; " ["Pub. L. 117–81, div. A, title X, § 1081(a)(7)" -> "/us/pl/117/81/dA/tX/s1081/a/7"] ", Dec. 27, 2021, " ["135 Stat. 1920" -> "/us/stat/135/1920"] "; " ["Pub. L. 118–31, div. A, title IX, § 901(c)" -> "/us/pl/118/31/dA/tIX/s901/c"] ", title X, § 1061(h), Dec. 22, 2023, " ["137 Stat. 354" -> "/us/stat/137/354"] ", 400; " ["Pub. L. 118–159, div. A, title X, § 1002" -> "/us/pl/118/159/dA/tX/s1002"] ", Dec. 23, 2024, " ["138 Stat. 2047" -> "/us/stat/138/2047"] ".)"
+  credit "(Added and amended " ["Pub. L. 115–91, div. A, title X, § 1002(c)(1)" -> "/us/pl/115/91/dA/tX/s1002/c/1"] "–(3), Dec. 12, 2017, " ["131 Stat. 1538" -> "/us/stat/131/1538"] ", § 252; renumbered § 240b and amended " ["Pub. L. 115–232, div. A, title X, § 1002(a)(1)(A)" -> "/us/pl/115/232/dA/tX/s1002/a/1/A"] ", (2)–(c), Aug. 13, 2018, " ["132 Stat. 1945" -> "/us/stat/132/1945"] ", 1946; " ["Pub. L. 116–92, div. A, title X" -> "/us/pl/116/92/dA/tX"] ", §§ 1003, 1008–1009(b), Dec. 20, 2019, " ["133 Stat. 1571" -> "/us/stat/133/1571"] ", 1575, 1576; " ["Pub. L. 116–283, div. A, title X" -> "/us/pl/116/283/dA/tX"] ", §§ 1003, 1004(b), 1081(a)(14), Jan. 1, 2021, " ["134 Stat. 3836" -> "/us/stat/134/3836"] ", 3837, 3871; " ["Pub. L. 117–81, div. A, title X, § 1081(a)(7)" -> "/us/pl/117/81/dA/tX/s1081/a/7"] ", Dec. 27, 2021, " ["135 Stat. 1920" -> "/us/stat/135/1920"] "; " ["Pub. L. 118–31, div. A, title IX, § 901(c)" -> "/us/pl/118/31/dA/tIX/s901/c"] ", title X, § 1061(h), Dec. 22, 2023, " ["137 Stat. 354" -> "/us/stat/137/354"] ", 400; " ["Pub. L. 118–159, div. A, title X, § 1002" -> "/us/pl/118/159/dA/tX/s1002"] ", Dec. 23, 2024, " ["138 Stat. 2047" -> "/us/stat/138/2047"] "; " ["Pub. L. 119–60, div. A, title X, § 1002(a)" -> "/us/pl/119/60/dA/tX/s1002/a"] ", Dec. 18, 2025, " ["139 Stat. 1026" -> "/us/stat/139/1026"] ".)"
   note "/us/usc/t10/s240b/note/editorialNotes/pl.115.91/codification" editorial {
     group editorialNotes
     topic "codification"
@@ -172,10 +248,15 @@ module "/us/usc/t10/s240b" {
     p "Subsec. (a) of this section, as added by " ["Pub. L. 115–91" -> "/us/pl/115/91"] ", is based on text of subsec. (a) of " ["section 1003 of Pub. L. 111–84" -> "/us/pl/111/84/s1003"] ", div. A, title X, Oct. 28, 2009, " ["123 Stat. 2439" -> "/us/stat/123/2439"] ", which was formerly set out as a note under " ["section 2222 of this title" -> "/us/usc/t10/s2222"] ", prior to repeal by " ["Pub. L. 115–91, div. A, title X, § 1002(c)(4)" -> "/us/pl/115/91/dA/tX/s1002/c/4"] ", Dec. 12, 2017, " ["131 Stat. 1540" -> "/us/stat/131/1540"] "."
     hash "394fd73b7abac2f87094233df8f3931343a7040c4d7fd8995e1f9faca4c5d387"
   }
-  note "/us/usc/t10/s240b/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s240b/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(2)(A)(vi), (vii). " ["Pub. L. 119–60, § 1002(a)(1)" -> "/us/pl/119/60/s1002/a/1"] ", added cls. (vi) and (vii)."
+    p "Subsec. (b)(1)(B)(ix), (x). " ["Pub. L. 119–60, § 1002(a)(2)(A)" -> "/us/pl/119/60/s1002/a/2/A"] ", added cls. (ix) and (x)."
+    p "Subsec. (b)(2)(B). " ["Pub. L. 119–60, § 1002(a)(2)(B)" -> "/us/pl/119/60/s1002/a/2/B"] ", added subpar. (B) and struck out former subpar. (B) which read as follows: “Not later than January 31 and July 31 each year, the Under Secretary of Defense (Comptroller) and the comptrollers of the military departments shall provide a briefing to the congressional defense committees on the status of the corrective action plan.”"
+    p "Subsec. (b)(3). " ["Pub. L. 119–60, § 1002(a)(2)(D)" -> "/us/pl/119/60/s1002/a/2/D"] ", added par. (3). Former par. (3) redesignated (4)."
+    p "Subsec. (b)(4). " ["Pub. L. 119–60, § 1002(a)(2)(C)" -> "/us/pl/119/60/s1002/a/2/C"] ", (E), redesignated par. (3) as (4) and substituted “the financial statement audit priorities designated by the Secretary of Defense for the fiscal year in which the report is submitted” for “the critical capabilities described in the Department of Defense report titled ‘Financial Improvement and Audit Readiness (FIAR) Plan Status Report’ and dated May 2016”."
     p "2024—Subsec. (b)(1)(B)(ix). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " struck out cl. (ix) which read as follows: “A description of the incentives available pursuant to the guidance required by section 1004(a) of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, including a detailed explanation of how such incentives were provided during the fiscal year covered by the report.”"
     p "2023—Subsec. (a)(1). " ["Pub. L. 118–31, § 901(c)(1)" -> "/us/pl/118/31/s901/c/1"] ", substituted “The Under Secretary of Defense (Comptroller) shall, in consultation with the Performance Improvement Officer of the Department of Defense,” for “The Chief Management Officer of the Department of Defense shall, in consultation with the Under Secretary of Defense (Comptroller),”."
     p "Subsec. (b)(1)(A). " ["Pub. L. 118–31, § 1061(h)(1)(A)" -> "/us/pl/118/31/s1061/h/1/A"] ", substituted “July 31 each year” for “June 30, 2019, and annually thereafter”."
@@ -221,7 +302,7 @@ module "/us/usc/t10/s240b" {
     p "“(i) the objective of ensuring that the financial statement of each of the Department of the Army, the Department of the Navy, the Department of the Air Force, and the Defense Logistics Agency is validated as ready for audit: and"
     p "“(ii) a schedule setting forth milestones for elements of the military departments and financial statements of the military departments to be made ready for audit as part of the progress required to meet the objectives established pursuant to clause (i) of this subparagraph and clause (ii) of subparagraph (A) of this paragraph.”"
     p "Subsec. (b). " ["Pub. L. 115–91, § 1002(c)(3)(C)" -> "/us/pl/115/91/s1002/c/3/C"] ", added subsec. (b)."
-    hash "e97e0a446fce98d60af1554d135a32a75bdba4c3aa78249beeaa0e689f25fc16"
+    hash "d5a8cc9d3bd5f536b4f4f67690a9496c7afa5dc65b5b8fc0ab9532ff8a2de735"
   }
   note "/us/usc/t10/s240b/note/statutoryNotes/pl.118.31/metrics-to-operationalize-audit-readiness" enacted {
     group statutoryNotes
@@ -304,18 +385,14 @@ module "/us/usc/t10/s240b" {
     }
     hash "5f12a8edadef0942f7c926311a12c1d25f8ce62fa44dd1187e6646051285e720"
   }
-  note "/us/usc/t10/s240b/note/statutoryNotes/pl.118.31/annual-reports-on-funding-for-corrective-action-plans" enacted {
+  note "/us/usc/t10/s240b/note/statutoryNotes/pl.116.92/annual-reports-on-funding-for-corrective-action-plans" editorial {
     group statutoryNotes
     topic "miscellaneous"
     heading "Annual Reports on Funding for Corrective Action Plans"
-    p ["Pub. L. 116–92, div. A, title X, § 1009(c)" -> "/us/pl/116/92/dA/tX/s1009/c"] ", Dec. 20, 2019, " ["133 Stat. 1576" -> "/us/stat/133/1576"] ", as amended by " ["Pub. L. 116–283, div. A, title X, § 1081(c)(5)" -> "/us/pl/116/283/dA/tX/s1081/c/5"] ", Jan. 1, 2021, " ["134 Stat. 3873" -> "/us/stat/134/3873"] "; " ["Pub. L. 118–31, div. A, title X, § 1061(i)" -> "/us/pl/118/31/dA/tX/s1061/i"] ", Dec. 22, 2023, " ["137 Stat. 400" -> "/us/stat/137/400"] ", provided that:"
-    quoted "/us/pl/118/31/dA/tX/s1061/i" {
-      p "“Not later than 10 days after the submittal to Congress under " ["section 1105(a) of title 31" -> "/us/usc/t31/s1105/a"] ", United States Code, of the budget of the President for any fiscal year after fiscal year 2020, the Secretary of Defense shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a report setting forth a detailed estimate of the funding required for such fiscal year to procure, obtain, or otherwise implement each process, system, and technology identified to address the current corrective action plans of the departments, agencies, components, and elements of the Department of Defense, and the corrective action plan of the Department as a whole, for purposes of chapter 9A of title 10, United States Code, during such fiscal year.”"
-    }
-    p "[" ["Pub. L. 116–283, div. A, title X, § 1081(c)" -> "/us/pl/116/283/dA/tX/s1081/c"] ", Jan. 1, 2021, " ["134 Stat. 3873" -> "/us/stat/134/3873"] ", provided that the amendment made by " ["section 1081(c)(5) of Pub. L. 116–283" -> "/us/pl/116/283/s1081/c/5"] " to " ["section 1009(c) of Pub. L. 116–92" -> "/us/pl/116/92/s1009/c"] ", set out above, is effective as of Dec. 20, 2020 (probably should be Dec. 20, 2019) and as if included in " ["Pub. L. 116–92" -> "/us/pl/116/92"] ".]"
-    hash "b095c8751c37633865f208a04453f16194da7faa17dd4872256b318120a955e3"
+    p ["Pub. L. 116–92, div. A, title X, § 1009(c)" -> "/us/pl/116/92/dA/tX/s1009/c"] ", Dec. 20, 2019, " ["133 Stat. 1576" -> "/us/stat/133/1576"] ", as amended by " ["Pub. L. 116–283, div. A, title X, § 1081(c)(5)" -> "/us/pl/116/283/dA/tX/s1081/c/5"] ", Jan. 1, 2021, " ["134 Stat. 3873" -> "/us/stat/134/3873"] "; " ["Pub. L. 118–31, div. A, title X, § 1061(i)" -> "/us/pl/118/31/dA/tX/s1061/i"] ", Dec. 22, 2023, " ["137 Stat. 400" -> "/us/stat/137/400"] ", which required the Secretary of Defense to submit annual reports setting forth detailed estimates of funding needed to address corrective action plans, was repealed by " ["Pub. L. 119–60, div. A, title X, § 1002(b)" -> "/us/pl/119/60/dA/tX/s1002/b"] ", Dec. 18, 2025, " ["139 Stat. 1028" -> "/us/stat/139/1028"] "."
+    hash "0fd11c4e06baec6e3afbe24c33c93e7641914ad0ea8ceaaf2da2aa84ec7b789c"
   }
-  definition "/us/usc/t10/s240b/b/3" {
+  definition "/us/usc/t10/s240b/b/4" {
     term "critical capabilities"
     kind means
     words "In this subsection"
@@ -323,8 +400,8 @@ module "/us/usc/t10/s240b" {
     basis enacted
   }
   layers {
-    operative "e175c6fd5c4eb8f51fea4fa15fa16f70fe8b2ce70e626286bfb970cf78f99efb"
-    enacted "5991535a5c3ff77f1e473058627b43f1a3fc64be32f1204886c0c2de405fa1e0"
-    editorial "ed22bfe542d97e17aa9a11022b396392fe5c16e749edf4dff63a09909eba9ff6"
+    operative "038adc56c8f35155f99986bc778234700ae6280652b957d1d955d57733920a6d"
+    enacted "8c97ceb88ba94aa1c2d68dc0f0130af9dc08ee8aa38eae1f1dd8cc5915c39782"
+    editorial "eda070e2708c15bbdea1daf58143d32aa762b273c56e1cb3a78eaeb6f63a03ac"
   }
 }

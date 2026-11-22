@@ -16,9 +16,24 @@ module "/us/usc/t38/s523" {
       content "The Secretary shall seek to achieve the effective coordination of the provision, under laws administered by the Department, of benefits and services (and information about such benefits and services) with appropriate programs (and information about such programs) conducted by State and local governmental agencies and by private entities at the State and local level. In carrying out this subsection, the Secretary shall place special emphasis on veterans who are 65 years of age or older."
       hash "90b3ef4ae15f43194b30f8bfe8c161ab38d9feb74243347a96b76c2040d5822b"
     }
-    hash "baed97d30a9a749a0f45b6c92f854213dcbc2f840c11fe8059329ecbcacf5313"
+    provision "/us/usc/t38/s523/c" subsection {
+      num "c" "(c)"
+      chapeau "The Secretary shall maintain a publicly available website of the Department through which a veteran or dependent of a veteran may search by ZIP code for programs for—"
+      provision "/us/usc/t38/s523/c/1" paragraph {
+        num "1" "(1)"
+        content "veterans who recently separated from active military, naval, air, or space service; or"
+        hash "adecafdf24b6218ebff681aaa29703ec68ee3022f1bb4e51ad655343679aaca3"
+      }
+      provision "/us/usc/t38/s523/c/2" paragraph {
+        num "2" "(2)"
+        content "dependents of veterans described in paragraph (1)."
+        hash "5b5522b8388bffe4bcd8b9b17cc254a926d3092919f32c172cacd2352bf52410"
+      }
+      hash "85cefa523434f497165dc4c246a09fee2e47c72019a3772b2b9dc4f790cc6c72"
+    }
+    hash "7f7b9f7961dcbe62824d03d8672fae8daa14eba3fae484ba8332f9c16ffce73b"
   }
-  credit "(Added " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] ", Aug. 6, 1991, " ["105 Stat. 390" -> "/us/stat/105/390"] ".)"
+  credit "(Added " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] ", Aug. 6, 1991, " ["105 Stat. 390" -> "/us/stat/105/390"] "; amended " ["Pub. L. 119–60, div. A, title V, § 571(e)" -> "/us/pl/119/60/dA/tV/s571/e"] ", Dec. 18, 2025, " ["139 Stat. 885" -> "/us/stat/139/885"] ".)"
   note "/us/usc/t38/s523/note/editorialNotes/pl.102.83/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -26,6 +41,13 @@ module "/us/usc/t38/s523" {
     p "Prior sections 523 and 524 were renumbered sections 1523 and 1524 of this title, respectively."
     p "Provisions similar to those in this section were contained in " ["section 220 of this title" -> "/us/usc/t38/s220"] " prior to repeal by " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] "."
     hash "41103b346acd29f651af767b0a5619380bc76e5076b9801d7b7d8d6785f1d767"
+  }
+  note "/us/usc/t38/s523/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (c). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subsec. (c)."
+    hash "9b23483c1b55882953fc866df2e9d0505a834ee40375a375b3140dddb32d070f"
   }
   note "/us/usc/t38/s523/note/statutoryNotes/pl.114.228/pilot-program-on-use-of-community-based-organizations-and-lo" enacted {
     group statutoryNotes
@@ -151,8 +173,8 @@ module "/us/usc/t38/s523" {
     hash "a968fcacdcf6183b4f089071d5592e487f77f1f6845b5248bd3fac0469245182"
   }
   layers {
-    operative "baed97d30a9a749a0f45b6c92f854213dcbc2f840c11fe8059329ecbcacf5313"
+    operative "7f7b9f7961dcbe62824d03d8672fae8daa14eba3fae484ba8332f9c16ffce73b"
     enacted "db43444a610aaf93b3d3f9018ae669220c54f2ab3a2139d5fc493e4fe14e2303"
-    editorial "ba2512a7affe299287593d06321dd22016975e2624d6eb92944e345068e60dd5"
+    editorial "2b938ac13d2730b8fba3cd8fbb22a78a29a6a2714e010c392947f13522f19428"
   }
 }

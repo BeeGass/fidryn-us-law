@@ -9,7 +9,7 @@ module "/us/usc/t10/s179" {
     provision "/us/usc/t10/s179/a" subsection {
       num "a" "(a)"
       heading "Establishment; Membership.—"
-      chapeau "There is a Nuclear Weapons Council (hereinafter in this section referred to as the “Council”) operated as a joint activity of the Department of Defense and the Department of Energy. The membership of the Council is comprised of the following officers of those departments:"
+      chapeau "There is a Nuclear Weapons Council (hereinafter in this section referred to as the “Council”) operated as a joint activity of the Department of Defense and the Department of Energy. The Council shall be the primary mechanism for integrating, streamlining, and ensuring unity of purpose and direction for nuclear deterrence related activities within the Department of Defense and the Department of Energy. The membership of the Council is comprised of the following officers of those departments:"
       provision "/us/usc/t10/s179/a/1" paragraph {
         num "1" "(1)"
         content "The Under Secretary of Defense for Acquisition and Sustainment."
@@ -40,7 +40,7 @@ module "/us/usc/t10/s179" {
         content "The Commander of the United States Strategic Command."
         hash "9d027470863fadf94ee761c82fe409ba41a0464ab74e0a3988a03b94fe36b117"
       }
-      hash "e20a6c22b15b9f54970e6dba5cc625624fc4b0cc43e97f0dc71e3e1c51fd577f"
+      hash "48fafae08261a0aa0482bd69a2626e31bfcfa896cc8b9e24a92bc4a9699c9f06"
     }
     provision "/us/usc/t10/s179/b" subsection {
       num "b" "(b)"
@@ -75,21 +75,7 @@ module "/us/usc/t10/s179" {
         content "The Assistant Secretary of Defense for Nuclear Deterrence, Chemical, and Biological Defense Policy and Programs shall be the Staff Director of the Council."
         hash "1a990a906e69c44cfcfbb0bd0dc6cf08b31fd0a79a49a8380b347e23b0eb15fe"
       }
-      provision "/us/usc/t10/s179/c/3" paragraph {
-        num "3" "(3)"
-        provision "/us/usc/t10/s179/c/3/A" subparagraph {
-          num "A" "(A)"
-          content "Whenever the position of Assistant Secretary of Defense for Nuclear Deterrence, Chemical, and Biological Defense Policy and Programs has been vacant a period of more than 6 months, the Secretary of Energy shall designate a qualified individual to serve as acting staff director of the Council until the position of Assistant Secretary is filled."
-          hash "5c4c8e0fe2d968db64cef51739266f2661773ac5676370ff14ed3c7fdfdf26e8"
-        }
-        provision "/us/usc/t10/s179/c/3/B" subparagraph {
-          num "B" "(B)"
-          content "An individual designated under subparagraph (A) shall possess substantial technical and policy experience relevant to the management and oversight of nuclear weapons programs."
-          hash "6cd536cdb032f0d43869ae29ae13db529ac42a6dacc63fa464caed7e240bd1d0"
-        }
-        hash "cdbee3740ce42db5f2a74c66ce4ddaab45208c1c938c52b8f5d564ac30526034"
-      }
-      hash "316d52896191deb6ba75d4ae7f733f1e7cdb06bb89800435c84676632c3d278a"
+      hash "5733b4648bb436aecdcd30dc3dc859e3f376047dd24299b800eb872fe73cab48"
     }
     provision "/us/usc/t10/s179/d" subsection {
       num "d" "(d)"
@@ -97,80 +83,95 @@ module "/us/usc/t10/s179" {
       chapeau "The Council shall be responsible for the following matters:"
       provision "/us/usc/t10/s179/d/1" paragraph {
         num "1" "(1)"
-        content "Preparing the annual Nuclear Weapons Stockpile Memorandum."
-        hash "ccb5a17990dc673a266a15152a3f9aa67ab9e6b96559b0f007dc97f65c89915d"
+        content "Overseeing nuclear deterrence activities of the Department of Defense and the National Nuclear Security Administration, including policy and resources, and developing options for adjusting the deterrence posture of the United States in response to evolving international security conditions."
+        hash "6b6f74e16469bd8a4fb52915638ea3c74c8660c2ace0cf9ec16cd5b99adbac89"
       }
       provision "/us/usc/t10/s179/d/2" paragraph {
         num "2" "(2)"
-        content "Developing nuclear weapons stockpiles options and the costs of such options and alternatives."
-        hash "c26038fdb64ef54e665041345e79110bd0c52283393b0484abcabd63f6299e08"
+        content "Preparing the annual Nuclear Weapons Stockpile Memorandum."
+        hash "8ba7b3615fce517e918fc8592be4786afc5423715917eab9ab33a57b5f09f8a3"
       }
       provision "/us/usc/t10/s179/d/3" paragraph {
         num "3" "(3)"
-        content "Coordinating and approving programming and budget matters pertaining to nuclear weapons programs between the Department of Defense and the Department of Energy."
-        hash "86e8bd26bdea51c66ce218a59451735c0da2d4adb709b3f76720df5cd40544ff"
+        content "Developing nuclear weapons stockpiles options and the costs of such options and alternatives."
+        hash "05bb30d7b5f2156028a55ee003f51fcf758e26a880ffc1cf621b34fc9c720cbc"
       }
       provision "/us/usc/t10/s179/d/4" paragraph {
         num "4" "(4)"
-        content "Identifying various options for cost-effective schedules for nuclear weapons production."
-        hash "1ed30b0a1feded943804dbac62476eda3e7539e1af90f2c6f6f787cf813ebe73"
+        content "Coordinating and approving programming and budget matters pertaining to nuclear weapons programs between the Department of Defense and the Department of Energy."
+        hash "b29250dd13dbb307ab83ac9e983d8224f1502d6c3212078e0db8f8551cb24c5d"
       }
       provision "/us/usc/t10/s179/d/5" paragraph {
         num "5" "(5)"
-        content "Considering safety, security, and control issues for existing weapons and for proposed new weapon program starts."
-        hash "5603673685098a9f9fcb3dab262fabc37b499b52c09c7fb8cd2db44eae7ef8a2"
+        content "Identifying various options for cost-effective schedules for nuclear weapons production."
+        hash "602248bc4872be39c4dce9a75f4880a8202bcda25fd3a62b57e55931901b93e7"
       }
       provision "/us/usc/t10/s179/d/6" paragraph {
         num "6" "(6)"
-        content "Ensuring that adequate consideration is given to design, performance, and cost tradeoffs for all proposed new nuclear weapons programs."
-        hash "a74ce41aa6a9fbb2bef91ccf82d886c3436a002a47b4930645da1b2b4853ded4"
+        content "Evaluating safety, security, and control issues for existing weapons and for proposed new weapon program starts and approving adjustments as required."
+        hash "1ab68b246711cb8a31a3960d3103d2a3f8ae0a6b074a729eb9e48aab09d411f5"
       }
       provision "/us/usc/t10/s179/d/7" paragraph {
         num "7" "(7)"
-        content "Providing specific guidance regarding priorities for research on nuclear weapons and priorities among activities, including production, surveillance, research, construction, and any other programs within the National Nuclear Security Administration."
-        hash "25feff792a198acabe21c7c046b43dd2c46f9247682679cf49b5073745a6ee0c"
+        content "Overseeing the approval of design, performance, and cost tradeoffs for all proposed new nuclear weapons programs."
+        hash "5b626cb3336871c796b0b7908488e0d0f655c5a6ebacd3bfa4a864a62b54a71c"
       }
       provision "/us/usc/t10/s179/d/8" paragraph {
         num "8" "(8)"
-        content "Coordinating and approving activities conducted by the Department of Energy for the study, development, production, and retirement of nuclear warheads, including concept definition studies, feasibility studies, engineering development, hardware component fabrication, warhead production, and warhead retirement."
-        hash "9207843a449d17b9cabe3e70d266c6d60ea210b2774c2256b62be599d227fe46"
+        chapeau "Providing specific guidance regarding priorities for research on—"
+        provision "/us/usc/t10/s179/d/8/A" subparagraph {
+          num "A" "(A)"
+          content "nuclear weapon delivery systems and platforms and priorities on military capability development within the armed forces and the broader Department of Defense; and"
+          hash "daa28cf7fa8db71e74184b05548b661a161d525431e82942d7e1ad2c97455d70"
+        }
+        provision "/us/usc/t10/s179/d/8/B" subparagraph {
+          num "B" "(B)"
+          content "nuclear weapons and priorities among activities, including production, surveillance, research, construction, and any other programs within the National Nuclear Security Administration."
+          hash "de6098a7c4508b2a464924c23932c10f24d0465fd1a6ef56b1ab57dcf5398b24"
+        }
+        hash "cea9f684cd385f38ff9fb4cc0919fde5aac1a4dcb31c64c37665cd4b70b69a85"
       }
       provision "/us/usc/t10/s179/d/9" paragraph {
         num "9" "(9)"
-        content "Reviewing proposed capabilities, and, in coordination with the Joint Requirements Oversight Council, establishing and validating performance requirements (as defined in " ["section 181(h) of this title" -> "/us/usc/t10/s181/h"] "), for nuclear warhead programs."
-        hash "fc12d3f2eb7d576a6d7edbc3e7500ea4a6d568a9b681a2ccfe775f756a55d044"
+        content "Coordinating and approving activities conducted by the Department of Defense and the Department of Energy for the study, development, production, and retirement of nuclear warheads and weapon systems, including concept definition studies, feasibility studies, engineering development, hardware component fabrication, warhead and weapon system production, and warhead retirement."
+        hash "3a016c52c550dd55e1c66d1b594ba1e064e6737ff802ab62b5f1195437406940"
       }
       provision "/us/usc/t10/s179/d/10" paragraph {
         num "10" "(10)"
+        content "Reviewing proposed capabilities, and, in coordination with the Joint Requirements Oversight Council, establishing and validating performance requirements (as defined in " ["section 181(h) of this title" -> "/us/usc/t10/s181/h"] "), for nuclear warhead and weapon system programs."
+        hash "2278688c916413aa68409578927e373639138dae9833709d1fc6953d6e2f0175"
+      }
+      provision "/us/usc/t10/s179/d/11" paragraph {
+        num "11" "(11)"
         chapeau "With respect to nuclear warheads—"
-        provision "/us/usc/t10/s179/d/10/A" subparagraph {
+        provision "/us/usc/t10/s179/d/11/A" subparagraph {
           num "A" "(A)"
           content "reviewing military requirements, performance requirements, and planned delivery schedules to evaluate whether such requirements and schedules create significant risks to cost, schedules, or other matters regarding production, surveillance, research, and other programs relating to nuclear weapons within the National Nuclear Security Administration; and"
           hash "302c741ed1804699d08df9c5422bd10f6786d9e8d5af3e50db1255201630264e"
         }
-        provision "/us/usc/t10/s179/d/10/B" subparagraph {
+        provision "/us/usc/t10/s179/d/11/B" subparagraph {
           num "B" "(B)"
           content "if any such risk exists, proposing and analyzing adjustments to such requirements and schedules."
           hash "f9ee4d8fbe7ac8ff6d04f4dff8bcdbb344b70f6884450d3fd2afdbd0b53a681b"
         }
-        hash "c169b0c01119f85b6cfc176f761fee341cd12659d5edf3c5b3b28b27bbd53b2a"
-      }
-      provision "/us/usc/t10/s179/d/11" paragraph {
-        num "11" "(11)"
-        content "Preparing comments on annual proposals for budget levels for research on nuclear weapons and transmitting those comments to the Secretary of Defense and the Secretary of Energy before the preparation of the annual budget requests by the Secretaries of those departments."
-        hash "259e160866d1f67ebae37e19faa0c98e84b02077d78f4d1856791831e55e70d2"
+        hash "91ff3f4a4423468e23e106d9124a2cacaf1f11c4b14d6dc2fc1aac14a99ec395"
       }
       provision "/us/usc/t10/s179/d/12" paragraph {
         num "12" "(12)"
-        content "Coordinating and approving the annual budget proposals of the National Nuclear Security Administration."
-        hash "75f8f26f8af1e3fa17a12317d3487e62993d0d041f6d2d5a98d6de9200d50398"
+        content "Preparing comments on annual proposals for budget levels for research on nuclear weapons and related weapon systems supporting nuclear deterrence missions and transmitting those comments to the Secretary of Defense and the Secretary of Energy before the preparation of the annual budget requests by the Secretaries of those departments."
+        hash "108d82511f110fe1c6be5e8e6f0f6d3e1b6c640808085f09eb591aaf18ab9324"
       }
       provision "/us/usc/t10/s179/d/13" paragraph {
         num "13" "(13)"
-        content "Coordinating risk management efforts between the Department of Defense and the National Nuclear Security Administration relating to the nuclear weapons stockpile, the nuclear security enterprise (as defined in section 4002 of the Atomic Energy Defense Act (" ["50 U.S.C. 2501" -> "/us/usc/t50/s2501"] ")), and the delivery platforms for nuclear weapons, including with respect to identifying and analyzing risks and proposing actions to mitigate risks."
-        hash "013d65275ae29cfd25f3f3dd72d80fdcdba813c4833068ab3741dc90697bc49a"
+        content "Coordinating and approving the annual budget proposals of the National Nuclear Security Administration."
+        hash "9c800b78b892699f0042c9bb7a59ed57690948983163cb9e2bd3f5f9389b3855"
       }
-      hash "2b006d304fbeb2729a3e5749dc57b2f446f43aef1ee2da861574255948327b9b"
+      provision "/us/usc/t10/s179/d/14" paragraph {
+        num "14" "(14)"
+        content "Overseeing risk management efforts between the Department of Defense and the National Nuclear Security Administration relating to the nuclear weapons stockpile, the nuclear security enterprise (as defined in section 6101), and the delivery systems and platforms for nuclear weapons, including with respect to identifying and analyzing risks and proposing actions to mitigate risks."
+        hash "b71c1937663baf693b30aab3881a4d92b2c39b0fadf1238dd07706ec75ea95f4"
+      }
+      hash "1ac8576b86780a7e9e10f4af26924aea7f86f703a60095bddfc48d8c254180c0"
     }
     provision "/us/usc/t10/s179/e" subsection {
       num "e" "(e)"
@@ -183,36 +184,36 @@ module "/us/usc/t10/s179" {
       heading "Budget and Funding Matters.—"
       provision "/us/usc/t10/s179/f/1" paragraph {
         num "1" "(1)"
-        content "The Council shall annually review the plans and budget of the National Nuclear Security Administration and assess whether such plans and budget meet the current and projected requirements relating to nuclear weapons."
-        hash "9ca9db05edcfcca4c677d3f39ea871b592e1bc5568360bae3a5fa739e651053f"
+        content "The Council shall annually review the plans and budget of the National Nuclear Security Administration and the military departments to assess whether such plans and budget meet the current and projected requirements relating to nuclear weapons and related weapon systems supporting nuclear deterrence missions."
+        hash "4640b89b1cf82da37183f7400c26bdef12a5279d95d56762f95ac986ffe4eb2b"
       }
       provision "/us/usc/t10/s179/f/2" paragraph {
         num "2" "(2)"
         provision "/us/usc/t10/s179/f/2/A" subparagraph {
           num "A" "(A)"
-          content "The Council shall review each budget request transmitted by the Secretary of Energy to the Council under section 4717 of the Atomic Energy Defense Act (" ["50 U.S.C. 2757" -> "/us/usc/t50/s2757"] ") and make a determination under subparagraph (B) regarding the adequacy of each such request. Not later than 30 days after making such a determination, the Council shall notify the congressional defense committees that such a determination has been made."
-          hash "022149fc6360c3ed3f0ede2e3307cfe3c443c7f840f551f0984569eaa38cb694"
+          content "The Council shall review each budget request transmitted by the Secretary of Energy to the Council under section 6289 and make a determination under subparagraph (B) regarding the adequacy of each such request. Not later than 30 days after making such a determination, the Council shall notify the congressional defense committees that such a determination has been made."
+          hash "24c2e05558def0853bf15ac8771e015d24bbf284e168dd92d195b1a0ac1b693d"
         }
         provision "/us/usc/t10/s179/f/2/B" subparagraph {
           num "B" "(B)"
           provision "/us/usc/t10/s179/f/2/B/i" clause {
             num "i" "(i)"
-            content "If the Council determines that a budget request for a fiscal year transmitted to the Council under section 4717 of the Atomic Energy Defense Act (" ["50 U.S.C. 2757" -> "/us/usc/t50/s2757"] ") is inadequate, in whole or in part, to implement the objectives of the Department of Defense with respect to nuclear weapons for that fiscal year, the Council shall submit to the Secretary of Energy a written description of funding levels and specific initiatives that would, in the determination of the Council, make the budget request adequate to implement those objectives."
-            hash "d6a13579c120ab72bbd25368b3f28aeab0fcd4e4e09f772ea18994788f4e45af"
+            content "If the Council determines that a budget request for a fiscal year transmitted to the Council under section 6289 is inadequate, in whole or in part, to implement the objectives of the Department of Defense with respect to nuclear weapons for that fiscal year, the Council shall submit to the Secretary of Energy a written description of funding levels and specific initiatives that would, in the determination of the Council, make the budget request adequate to implement those objectives."
+            hash "01423807b69f5e62550cee1f1da209f6fce7cc55014ea0e650f779a5415a0dd8"
           }
           provision "/us/usc/t10/s179/f/2/B/ii" clause {
             num "ii" "(ii)"
-            content "If the Council determines that a budget request for a fiscal year transmitted to the Council under section 4717 of the Atomic Energy Defense Act (" ["50 U.S.C. 2757" -> "/us/usc/t50/s2757"] ") is adequate to implement the objectives described in clause (i) for that fiscal year, the Council shall submit to the Secretary of Energy a written statement confirming the adequacy of the request."
-            hash "6c1b5f0e68746c968820930a5ecfea8ba517e974307fda9f28b07739d24694f7"
+            content "If the Council determines that a budget request for a fiscal year transmitted to the Council under section 6289 is adequate to implement the objectives described in clause (i) for that fiscal year, the Council shall submit to the Secretary of Energy a written statement confirming the adequacy of the request."
+            hash "ee9daac3ca47e3c0578434a2323fa5143a656558443199f325351ce0ad8f6b9b"
           }
           provision "/us/usc/t10/s179/f/2/B/iii" clause {
             num "iii" "(iii)"
             content "The Council shall maintain a record of each description submitted under clause (i) and each statement submitted under clause (ii)."
             hash "f5aaba367c9661951ad0a0849d2ee0040c0e609c1e45204ae3fc28ebf2d8ef6a"
           }
-          hash "b067379581dbf40e7e0c71668d30a2fe0afb19be62eb3726f0ba5f56af4c82cb"
+          hash "b50c0fd4e7cc8ba232127e3b1b8a91a53f3475688d443eb0e16942442af7e51d"
         }
-        hash "d2d975b0bf8397a8b52a79e33cd69dc3802c0651cc7dafb6d6997a80fd8d0cb1"
+        hash "2a58fc86930c4fab8b2c4afebe4b3091deec166ca439aa8ad204306e98bd2f02"
       }
       provision "/us/usc/t10/s179/f/3" paragraph {
         num "3" "(3)"
@@ -245,7 +246,7 @@ module "/us/usc/t10/s179" {
             chapeau "whether the plans and budget reviewed under paragraph (1) will enable the Administrator to meet—"
             provision "/us/usc/t10/s179/f/3/B/ii/I" subclause {
               num "I" "(I)"
-              content "the requirements to produce war reserve plutonium pits under section 4219(a) of such Act (" ["50 U.S.C. 2538a(a)" -> "/us/usc/t50/s2538a/a"] "); and"
+              content "the requirements to produce war reserve plutonium pits under section 4219(a)" mark "1" 1 " of such Act (" ["50 U.S.C. 2538a(a)" -> "/us/usc/t50/s2538a/a"] "); and"
               hash "48a6a9c3ddcdaa7a0570df40d752568130d111d5c1b42df23a5f9071adf51846"
             }
             provision "/us/usc/t10/s179/f/3/B/ii/II" subclause {
@@ -259,7 +260,7 @@ module "/us/usc/t10/s179" {
         }
         provision "/us/usc/t10/s179/f/3/C" subparagraph {
           num "C" "(C)"
-          chapeau "If the evaluation under subparagraph (B)(ii) determines that the plans and budget reviewed under paragraph (1) will not enable the Administrator to meet the requirements to produce war reserve plutonium pits under section 4219(a) of the Atomic Energy Defense Act (" ["50 U.S.C. 2538a(a)" -> "/us/usc/t50/s2538a/a"] ")—"
+          chapeau "If the evaluation under subparagraph (B)(ii) determines that the plans and budget reviewed under paragraph (1) will not enable the Administrator to meet the requirements to produce war reserve plutonium pits under section 6218" mark "2" 2 " —"
           provision "/us/usc/t10/s179/f/3/C/i" clause {
             num "i" "(i)"
             content "an explanation for why the plans and budget will not enable the Administrator to meet such requirements; and"
@@ -270,9 +271,9 @@ module "/us/usc/t10/s179" {
             content "proposed alternative plans, budget, or requirements by the Council to meet such requirements."
             hash "41f3de61e597cdf8e4eece8992f85779a010bf243ca151bd3035fa05810690c8"
           }
-          hash "ba062aaac88c7b6e6067171bd819a9374985b95e59dee01f67bcec2066ed10ea"
+          hash "9d94266fd9ff0f4b9f7a65ed81775080d6ec5c07cf6eae9ccfaeeff317777458"
         }
-        hash "d842ec28a92b287b47ec4a7cefdef61f91324d2348fdc74d45391c202c23204a"
+        hash "e0e7ae6516f45212e64593042ad0bac41e88e45e06b28d1e798eb2db1cef318a"
       }
       provision "/us/usc/t10/s179/f/4" paragraph {
         num "4" "(4)"
@@ -315,10 +316,10 @@ module "/us/usc/t10/s179" {
       }
       provision "/us/usc/t10/s179/f/6" paragraph {
         num "6" "(6)"
-        content "In this subsection, the term “budget” has the meaning given that term in section 231(f)" mark "1" 1 " of this title."
-        hash "ad043c21ccd651e682a8e0c33d6e967f6be98985dd44253b4bf87e46b549e491"
+        content "In this subsection, the term “budget” has the meaning given that term in section 231(f) " sup "1" " of this title."
+        hash "1bc8b9272ddfb66334db64133ae30bc4f2dfd295490489f7a13fa0a49e20aa53"
       }
-      hash "fb0b7d71c1b6fd3fe4da83e22c96269d22cd4bf5100c9295f391492fb8ffbc03"
+      hash "5c66a7adb7c82176303683cb96d6f5f69587bb50db2def45ff2dbb2a84341427"
     }
     provision "/us/usc/t10/s179/g" subsection {
       num "g" "(g)"
@@ -350,20 +351,44 @@ module "/us/usc/t10/s179" {
       }
       hash "be19120f5cdd683ffb435fc6fc3a1d63e46673041184aabc298a1947a901d756"
     }
-    hash "17207b390eafacd3ba7c0bb83975a9887a4a7e6d36949fa0c540ee42e36352fc"
+    hash "836cd067a62d02ec82ef60acaeb444a82daaad09ea66c314b540305e78c41620"
   }
-  credit "(Added " ["Pub. L. 99–661, div. C, title I, § 3137(a)(1)" -> "/us/pl/99/661/dC/tI/s3137/a/1"] ", Nov. 14, 1986, " ["100 Stat. 4065" -> "/us/stat/100/4065"] "; amended " ["Pub. L. 100–180, div. A, title XII, § 1231(2)" -> "/us/pl/100/180/dA/tXII/s1231/2"] ", Dec. 4, 1987, " ["101 Stat. 1160" -> "/us/stat/101/1160"] "; " ["Pub. L. 100–456, div. A, title XII, § 1233(h)" -> "/us/pl/100/456/dA/tXII/s1233/h"] ", Sept. 29, 1988, " ["102 Stat. 2058" -> "/us/stat/102/2058"] "; " ["Pub. L. 102–484, div. C, title XXXI, § 3133" -> "/us/pl/102/484/dC/tXXXI/s3133"] ", Oct. 23, 1992, " ["106 Stat. 2639" -> "/us/stat/106/2639"] "; " ["Pub. L. 103–160, div. A, title IX, § 904(d)(1)" -> "/us/pl/103/160/dA/tIX/s904/d/1"] ", Nov. 30, 1993, " ["107 Stat. 1728" -> "/us/stat/107/1728"] "; " ["Pub. L. 103–337, div. C, title XXXI, § 3152" -> "/us/pl/103/337/dC/tXXXI/s3152"] ", Oct. 5, 1994, " ["108 Stat. 3090" -> "/us/stat/108/3090"] "; " ["Pub. L. 104–106, div. A, title IX, § 904(b)(1)" -> "/us/pl/104/106/dA/tIX/s904/b/1"] ", title XV, § 1502(a)(7), Feb. 10, 1996, " ["110 Stat. 403" -> "/us/stat/110/403"] ", 502; " ["Pub. L. 106–65, div. A, title X, § 1067(1)" -> "/us/pl/106/65/dA/tX/s1067/1"] ", div. C, title XXXI, § 3163(a), (c), Oct. 5, 1999, " ["113 Stat. 774" -> "/us/stat/113/774"] ", 944; " ["Pub. L. 106–398, § 1 [div. C, title XXXI, § 3152(a)]" -> "/us/pl/106/398/s1/dC/tXXXI/s3152/a"] ", Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–464; " ["Pub. L. 107–107, div. A, title X, § 1048(b)(2)" -> "/us/pl/107/107/dA/tX/s1048/b/2"] ", Dec. 28, 2001, " ["115 Stat. 1225" -> "/us/stat/115/1225"] "; " ["Pub. L. 107–314, div. D, title XLII, § 4213(c)" -> "/us/pl/107/314/dD/tXLII/s4213/c"] ", formerly " ["Pub. L. 104–201, div. C, title XXXI, § 3159(c)" -> "/us/pl/104/201/dC/tXXXI/s3159/c"] ", Sept. 23, 1996, " ["110 Stat. 2842" -> "/us/stat/110/2842"] ", renumbered " ["§ 4213(c) of Pub. L. 107–314" -> "/us/pl/107/314/s4213/c"] " by " ["Pub. L. 108–136, div. C, title XXXI, § 3141(e)(14)" -> "/us/pl/108/136/dC/tXXXI/s3141/e/14"] ", Nov. 24, 2003, " ["117 Stat. 1760" -> "/us/stat/117/1760"] "; " ["Pub. L. 108–375, div. A, title IX, § 902(a)" -> "/us/pl/108/375/dA/tIX/s902/a"] "–(d), Oct. 28, 2004, " ["118 Stat. 2025" -> "/us/stat/118/2025"] "; " ["Pub. L. 109–364, div. A, title IX, § 903" -> "/us/pl/109/364/dA/tIX/s903"] ", Oct. 17, 2006, " ["120 Stat. 2351" -> "/us/stat/120/2351"] "; " ["Pub. L. 111–383, div. A, title IX, § 901(j)(1)" -> "/us/pl/111/383/dA/tIX/s901/j/1"] ", Jan. 7, 2011, " ["124 Stat. 4324" -> "/us/stat/124/4324"] "; " ["Pub. L. 112–239, div. A, title X, § 1039" -> "/us/pl/112/239/dA/tX/s1039"] ", Jan. 2, 2013, " ["126 Stat. 1927" -> "/us/stat/126/1927"] "; " ["Pub. L. 113–66, div. A, title X" -> "/us/pl/113/66/dA/tX"] ", §§ 1053, 1091(a)(3), Dec. 26, 2013, " ["127 Stat. 861" -> "/us/stat/127/861"] ", 875; " ["Pub. L. 113–291, div. A, title XVI, § 1641" -> "/us/pl/113/291/dA/tXVI/s1641"] ", Dec. 19, 2014, " ["128 Stat. 3648" -> "/us/stat/128/3648"] "; " ["Pub. L. 114–92, div. A, title X, § 1076(a)" -> "/us/pl/114/92/dA/tX/s1076/a"] ", Nov. 25, 2015, " ["129 Stat. 997" -> "/us/stat/129/997"] "; " ["Pub. L. 115–91, div. A, title X, § 1081(a)(14)" -> "/us/pl/115/91/dA/tX/s1081/a/14"] ", title XVI, § 1653, Dec. 12, 2017, " ["131 Stat. 1595" -> "/us/stat/131/1595"] ", 1758; " ["Pub. L. 115–232, div. A, title XVI, § 1661" -> "/us/pl/115/232/dA/tXVI/s1661"] ", Aug. 13, 2018, " ["132 Stat. 2152" -> "/us/stat/132/2152"] "; " ["Pub. L. 116–92, div. A, title XVI, § 1663" -> "/us/pl/116/92/dA/tXVI/s1663"] ", Dec. 20, 2019, " ["133 Stat. 1772" -> "/us/stat/133/1772"] "; " ["Pub. L. 116–283, div. A, title XVI" -> "/us/pl/116/283/dA/tXVI"] ", §§ 1631(a), 1632(a), Jan. 1, 2021, " ["134 Stat. 4056" -> "/us/stat/134/4056"] ", 4057; " ["Pub. L. 117–263, div. A, title XVI, § 1633(a)" -> "/us/pl/117/263/dA/tXVI/s1633/a"] ", (b), (d), Dec. 23, 2022, " ["136 Stat. 2935" -> "/us/stat/136/2935"] ", 2936, 2938; " ["Pub. L. 118–159, div. A, title XVI, § 1621(d)(1)" -> "/us/pl/118/159/dA/tXVI/s1621/d/1"] ", Dec. 23, 2024, " ["138 Stat. 2171" -> "/us/stat/138/2171"] ".)"
-  note "/us/usc/t10/s179/note/editorialNotes/pl.117.263/references-in-text" editorial {
+  credit "(Added " ["Pub. L. 99–661, div. C, title I, § 3137(a)(1)" -> "/us/pl/99/661/dC/tI/s3137/a/1"] ", Nov. 14, 1986, " ["100 Stat. 4065" -> "/us/stat/100/4065"] "; amended " ["Pub. L. 100–180, div. A, title XII, § 1231(2)" -> "/us/pl/100/180/dA/tXII/s1231/2"] ", Dec. 4, 1987, " ["101 Stat. 1160" -> "/us/stat/101/1160"] "; " ["Pub. L. 100–456, div. A, title XII, § 1233(h)" -> "/us/pl/100/456/dA/tXII/s1233/h"] ", Sept. 29, 1988, " ["102 Stat. 2058" -> "/us/stat/102/2058"] "; " ["Pub. L. 102–484, div. C, title XXXI, § 3133" -> "/us/pl/102/484/dC/tXXXI/s3133"] ", Oct. 23, 1992, " ["106 Stat. 2639" -> "/us/stat/106/2639"] "; " ["Pub. L. 103–160, div. A, title IX, § 904(d)(1)" -> "/us/pl/103/160/dA/tIX/s904/d/1"] ", Nov. 30, 1993, " ["107 Stat. 1728" -> "/us/stat/107/1728"] "; " ["Pub. L. 103–337, div. C, title XXXI, § 3152" -> "/us/pl/103/337/dC/tXXXI/s3152"] ", Oct. 5, 1994, " ["108 Stat. 3090" -> "/us/stat/108/3090"] "; " ["Pub. L. 104–106, div. A, title IX, § 904(b)(1)" -> "/us/pl/104/106/dA/tIX/s904/b/1"] ", title XV, § 1502(a)(7), Feb. 10, 1996, " ["110 Stat. 403" -> "/us/stat/110/403"] ", 502; " ["Pub. L. 106–65, div. A, title X, § 1067(1)" -> "/us/pl/106/65/dA/tX/s1067/1"] ", div. C, title XXXI, § 3163(a), (c), Oct. 5, 1999, " ["113 Stat. 774" -> "/us/stat/113/774"] ", 944; " ["Pub. L. 106–398, § 1 [div. C, title XXXI, § 3152(a)]" -> "/us/pl/106/398/s1/dC/tXXXI/s3152/a"] ", Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–464; " ["Pub. L. 107–107, div. A, title X, § 1048(b)(2)" -> "/us/pl/107/107/dA/tX/s1048/b/2"] ", Dec. 28, 2001, " ["115 Stat. 1225" -> "/us/stat/115/1225"] "; " ["Pub. L. 107–314, div. D, title XLII, § 4213(c)" -> "/us/pl/107/314/dD/tXLII/s4213/c"] ", formerly " ["Pub. L. 104–201, div. C, title XXXI, § 3159(c)" -> "/us/pl/104/201/dC/tXXXI/s3159/c"] ", Sept. 23, 1996, " ["110 Stat. 2842" -> "/us/stat/110/2842"] ", renumbered " ["§ 4213(c) of Pub. L. 107–314" -> "/us/pl/107/314/s4213/c"] " by " ["Pub. L. 108–136, div. C, title XXXI, § 3141(e)(14)" -> "/us/pl/108/136/dC/tXXXI/s3141/e/14"] ", Nov. 24, 2003, " ["117 Stat. 1760" -> "/us/stat/117/1760"] "; " ["Pub. L. 108–375, div. A, title IX, § 902(a)" -> "/us/pl/108/375/dA/tIX/s902/a"] "–(d), Oct. 28, 2004, " ["118 Stat. 2025" -> "/us/stat/118/2025"] "; " ["Pub. L. 109–364, div. A, title IX, § 903" -> "/us/pl/109/364/dA/tIX/s903"] ", Oct. 17, 2006, " ["120 Stat. 2351" -> "/us/stat/120/2351"] "; " ["Pub. L. 111–383, div. A, title IX, § 901(j)(1)" -> "/us/pl/111/383/dA/tIX/s901/j/1"] ", Jan. 7, 2011, " ["124 Stat. 4324" -> "/us/stat/124/4324"] "; " ["Pub. L. 112–239, div. A, title X, § 1039" -> "/us/pl/112/239/dA/tX/s1039"] ", Jan. 2, 2013, " ["126 Stat. 1927" -> "/us/stat/126/1927"] "; " ["Pub. L. 113–66, div. A, title X" -> "/us/pl/113/66/dA/tX"] ", §§ 1053, 1091(a)(3), Dec. 26, 2013, " ["127 Stat. 861" -> "/us/stat/127/861"] ", 875; " ["Pub. L. 113–291, div. A, title XVI, § 1641" -> "/us/pl/113/291/dA/tXVI/s1641"] ", Dec. 19, 2014, " ["128 Stat. 3648" -> "/us/stat/128/3648"] "; " ["Pub. L. 114–92, div. A, title X, § 1076(a)" -> "/us/pl/114/92/dA/tX/s1076/a"] ", Nov. 25, 2015, " ["129 Stat. 997" -> "/us/stat/129/997"] "; " ["Pub. L. 115–91, div. A, title X, § 1081(a)(14)" -> "/us/pl/115/91/dA/tX/s1081/a/14"] ", title XVI, § 1653, Dec. 12, 2017, " ["131 Stat. 1595" -> "/us/stat/131/1595"] ", 1758; " ["Pub. L. 115–232, div. A, title XVI, § 1661" -> "/us/pl/115/232/dA/tXVI/s1661"] ", Aug. 13, 2018, " ["132 Stat. 2152" -> "/us/stat/132/2152"] "; " ["Pub. L. 116–92, div. A, title XVI, § 1663" -> "/us/pl/116/92/dA/tXVI/s1663"] ", Dec. 20, 2019, " ["133 Stat. 1772" -> "/us/stat/133/1772"] "; " ["Pub. L. 116–283, div. A, title XVI" -> "/us/pl/116/283/dA/tXVI"] ", §§ 1631(a), 1632(a), Jan. 1, 2021, " ["134 Stat. 4056" -> "/us/stat/134/4056"] ", 4057; " ["Pub. L. 117–263, div. A, title XVI, § 1633(a)" -> "/us/pl/117/263/dA/tXVI/s1633/a"] ", (b), (d), Dec. 23, 2022, " ["136 Stat. 2935" -> "/us/stat/136/2935"] ", 2936, 2938; " ["Pub. L. 118–159, div. A, title XVI, § 1621(d)(1)" -> "/us/pl/118/159/dA/tXVI/s1621/d/1"] ", Dec. 23, 2024, " ["138 Stat. 2171" -> "/us/stat/138/2171"] "; " ["Pub. L. 119–60, div. A, title XVI, § 1631" -> "/us/pl/119/60/dA/tXVI/s1631"] ", div. C, title XXXI, § 3111(c)(1)(A), Dec. 18, 2025, " ["139 Stat. 1184" -> "/us/stat/139/1184"] ", 1459.)"
+  note "/us/usc/t10/s179/note/editorialNotes/pl.107.314/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
+    p "Section 4219(a) of such Act (" ["50 U.S.C. 2538a(a)" -> "/us/usc/t50/s2538a/a"] "), referred to in subsec. (f)(3)(B)(ii)(I), means section 4219(a) of the Atomic Energy Defense Act, div. D of " ["Pub. L. 107–314" -> "/us/pl/107/314"] ", which was classified to " ["section 2538a(a) of Title 50" -> "/us/usc/t50/s2538a/a"] ", War and National Defense, prior to repeal and restatement as " ["section 6128(a) of this title" -> "/us/usc/t10/s6128/a"] " by " ["Pub. L. 119–60, div. C, title XXXI, § 3111(a)" -> "/us/pl/119/60/dC/tXXXI/s3111/a"] ", (b)(1), Dec. 18, 2025, " ["139 Stat. 1363" -> "/us/stat/139/1363"] ", 1458."
     p ["Section 231(f) of this title" -> "/us/usc/t10/s231/f"] ", referred to in subsec. (f)(6), was redesignated as " ["section 231(g) of this title" -> "/us/usc/t10/s231/g"] " by " ["Pub. L. 117–263, div. A, title III, § 352(a)(2)" -> "/us/pl/117/263/dA/tIII/s352/a/2"] ", Dec. 23, 2022, " ["136 Stat. 2533" -> "/us/stat/136/2533"] ", and was subsequently redesignated as " ["section 231(h) of this title" -> "/us/usc/t10/s231/h"] " by " ["Pub. L. 118–159, div. A, title X, § 1021(1)" -> "/us/pl/118/159/dA/tX/s1021/1"] ", Dec. 23, 2024, " ["138 Stat. 2052" -> "/us/stat/138/2052"] "."
-    hash "c5bf6bea439de9ba6458f28601bd2da1d55706feec5a727d54314c52e38f0d48"
+    hash "203d9cc406526e7709e013b3156b0b2aa9108a3bf4abfc390b70a0572054da9d"
   }
-  note "/us/usc/t10/s179/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s179/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 1631(1)" -> "/us/pl/119/60/s1631/1"] ", in introductory provisions, inserted “The Council shall be the primary mechanism for integrating, streamlining, and ensuring unity of purpose and direction for nuclear deterrence related activities within the Department of Defense and the Department of Energy.” after “joint activity of the Department of Defense and the Department of Energy.”"
+    p "Subsec. (c)(3). " ["Pub. L. 119–60, § 1631(2)" -> "/us/pl/119/60/s1631/2"] ", struck out par. (3) which related to staff and administrative services; staff director."
+    p "Subsec. (d)(1) to (5). " ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", (B), added par. (1) and redesignated former pars. (1) to (4) as (2) to (5), respectively. Former par. (5) redesignated (6)."
+    p "Subsec. (d)(6). " ["Pub. L. 119–60, § 1631(3)(C)" -> "/us/pl/119/60/s1631/3/C"] ", amended par. (6) generally. Prior to amendment, par. (6) read as follows: “Considering safety, security, and control issues for existing weapons and for proposed new weapon program starts.”"
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (5) as (6). Former par. (6) redesignated (7)."
+    p "Subsec. (d)(7). " ["Pub. L. 119–60, § 1631(3)(D)" -> "/us/pl/119/60/s1631/3/D"] ", substituted “Overseeing the approval of” for “Ensuring that adequate consideration is given to”."
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (6) as (7). Former par. (7) redesignated (8)."
+    p "Subsec. (d)(8). " ["Pub. L. 119–60, § 1631(3)(E)" -> "/us/pl/119/60/s1631/3/E"] ", amended par. (8) generally. Prior to amendment, par. (8) read as follows: “Providing specific guidance regarding priorities for research on nuclear weapons and priorities among activities, including production, surveillance, research, construction, and any other programs within the National Nuclear Security Administration.”"
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (7) as (8). Former par. (8) redesignated (9)."
+    p "Subsec. (d)(9). " ["Pub. L. 119–60, § 1631(3)(F)" -> "/us/pl/119/60/s1631/3/F"] ", amended par. (9) generally. Prior to amendment, par. (9) read as follows: “Coordinating and approving activities conducted by the Department of Energy for the study, development, production, and retirement of nuclear warheads, including concept definition studies, feasibility studies, engineering development, hardware component fabrication, warhead production, and warhead retirement.”"
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (8) as (9). Former par. (9) redesignated (10)."
+    p "Subsec. (d)(10). " ["Pub. L. 119–60, § 1631(3)(G)" -> "/us/pl/119/60/s1631/3/G"] ", inserted “and weapon system” after “warhead”."
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (9) as (10). Former par. (10) redesignated (11)."
+    p "Subsec. (d)(11). " ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (10) as (11). Former par. (11) redesignated (12)."
+    p "Subsec. (d)(12). " ["Pub. L. 119–60, § 1631(3)(H)" -> "/us/pl/119/60/s1631/3/H"] ", inserted “and related weapon systems supporting nuclear deterrence missions” after “weapons”."
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (11) as (12). Former par. (12) redesignated (13)."
+    p "Subsec. (d)(13). " ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (12) as (13). Former par. (13) redesignated (14)."
+    p "Subsec. (d)(14). " ["Pub. L. 119–60, § 3111(c)(1)(A)(i)" -> "/us/pl/119/60/s3111/c/1/A/i"] ", which directed amendment of par. (13) of subsec. (d) by substituting “section 6101” for “section 4002 of the Atomic Energy Defense Act (" ["50 U.S.C. 2501" -> "/us/usc/t50/s2501"] ")”, was executed by making the substitution in par. (14), to reflect the probable intent of Congress, in view of the redesignation of par. (13) as (14) by " ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ". See note below."
+    p ["Pub. L. 119–60, § 1631(3)(I)" -> "/us/pl/119/60/s1631/3/I"] ", substituted “Overseeing” for “Coordinating” and inserted “systems and” after “delivery”."
+    p ["Pub. L. 119–60, § 1631(3)(A)" -> "/us/pl/119/60/s1631/3/A"] ", designated par. (13) as (14)."
+    p "Subsec. (f)(1). " ["Pub. L. 119–60, § 1631(4)" -> "/us/pl/119/60/s1631/4"] ", amended par. (1) generally. Prior to amendment, par. (1) read as follows: “The Council shall annually review the plans and budget of the National Nuclear Security Administration and assess whether such plans and budget meet the current and projected requirements relating to nuclear weapons.”"
+    p "Subsec. (f)(2)(A), (B)(i), (ii). " ["Pub. L. 119–60, § 3111(c)(1)(A)(ii)(I)" -> "/us/pl/119/60/s3111/c/1/A/ii/I"] ", substituted “section 6289” for “section 4717 of the Atomic Energy Defense Act (" ["50 U.S.C. 2757" -> "/us/usc/t50/s2757"] ")”."
+    p "Subsec. (f)(3)(C). " ["Pub. L. 119–60, § 3111(c)(1)(A)(ii)(II)" -> "/us/pl/119/60/s3111/c/1/A/ii/II"] ", substituted “section 6218” for “section 4219(a) of the Atomic Energy Defense Act (" ["50 U.S.C. 2538a(a)" -> "/us/usc/t50/s2538a/a"] ")”."
     p "2024—Subsec. (c)(2), (3)(A). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " substituted “Nuclear Deterrence, Chemical, and Biological Defense Policy and Programs” for “Nuclear, Chemical, and Biological Defense Programs”."
     p "2022—Subsec. (d)(9). " ["Pub. L. 117–263, § 1633(a)(1)" -> "/us/pl/117/263/s1633/a/1"] ", inserted “, in coordination with the Joint Requirements Oversight Council,” after “capabilities, and”."
     p "Subsec. (d)(10) to (12). " ["Pub. L. 117–263, § 1633(a)(2)" -> "/us/pl/117/263/s1633/a/2"] ", (3), added par. (10) and redesignated former pars. (10) and (11) as (11) and (12), respectively."
@@ -423,7 +448,7 @@ module "/us/usc/t10/s179" {
     p "1992—Subsec. (a)(1). " ["Pub. L. 102–484" -> "/us/pl/102/484"] " amended par. (1) generally. Prior to amendment, par. (1) read as follows: “The Director of Defense Research and Engineering.”"
     p "1988—Subsec. (e). " ["Pub. L. 100–456" -> "/us/pl/100/456"] " struck out subsec. (e) which read as follows: “The Council shall submit to the Committees on Armed Services and on Appropriations of the Senate and House of Representatives a report on the actions that have been taken by the Department of Defense and the Department of Energy to implement the recommendations of the President’s Blue Ribbon Task Group on Nuclear Weapons Program Management. The Council shall include in such report its recommendation on the role and composition of the staff on the Council. The Council shall submit such report to the Committees not later than March 1, 1987.”"
     p "1987—Subsec. (e). " ["Pub. L. 100–180" -> "/us/pl/100/180"] " realigned margins of subsec. (e)."
-    hash "30b9bf917ff7953f5fef24ae325ec2884cf6bf5cfaf36dc57f64061634798fb7"
+    hash "69ee2e31fb58bdb845c7deb5b84f705d84baaf27d75f5dba3a0c9f5cc875a4f7"
   }
   note "/us/usc/t10/s179/note/statutoryNotes/pl.111.383/effective-date-of-2011-amendment" editorial {
     group statutoryNotes
@@ -486,6 +511,9 @@ module "/us/usc/t10/s179" {
   footnote 1 "1" {
     p "See References in Text note below."
   }
+  footnote 2 "2" {
+    p "So in original. Probably should be “6128”."
+  }
   definition "/us/usc/t10/s179/f/6" {
     term "budget"
     kind borrowed
@@ -495,8 +523,8 @@ module "/us/usc/t10/s179" {
     borrowed_words "section 231(f) of this title"
   }
   layers {
-    operative "17207b390eafacd3ba7c0bb83975a9887a4a7e6d36949fa0c540ee42e36352fc"
+    operative "836cd067a62d02ec82ef60acaeb444a82daaad09ea66c314b540305e78c41620"
     enacted "aa3d9f583d3fc30afce0e0ef44784a0c0ef4c34e9b41efd145482904b8828bf5"
-    editorial "69edac7bbbe55978232dabb64ca0e0db20abf4e86798c6c8f4f61904c244686d"
+    editorial "8e7b333b737a7e121cf180187b60eba7f895331e46c0eb2be832da19208ac037"
   }
 }

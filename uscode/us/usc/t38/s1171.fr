@@ -73,29 +73,21 @@ module "/us/usc/t38/s1171" {
       }
       provision "/us/usc/t38/s1171/b/2" paragraph {
         num "2" "(2)"
-        chapeau "The term “Individual Longitudinal Exposure Record” includes—"
-        provision "/us/usc/t38/s1171/b/2/A" subparagraph {
-          num "A" "(A)"
-          content "service records;"
-          hash "3e7c19cc59661d005f35353a70dd44de17ee4689dd5f8a914c9d359dbf82a5c9"
-        }
-        provision "/us/usc/t38/s1171/b/2/B" subparagraph {
-          num "B" "(B)"
-          content "any database maintained by the Department of Defense and shared with the Department of Veterans Affairs to serve as a central portal for exposure-related data that compiles, collates, presents, and provides available occupational and environmental exposure information to support the needs of the Department of Defense and the Department of Veterans Affairs; or"
-          hash "60c8bb09003891643ef8daaf29282e5b117c12ad2344d7748909581f6643450d"
-        }
-        provision "/us/usc/t38/s1171/b/2/C" subparagraph {
-          num "C" "(C)"
-          content "any successor system to a database described in subparagraph (B)."
-          hash "fc74ae8c1c44bb65ddc520d6f6b4da1e073d55e9632ef64c777d596bdc06c6da"
-        }
-        hash "194520c65f4fccd70fbab9d92dde65eed673c57da72f08e6bf2c2390804658d0"
+        content "The term “Individual Longitudinal Exposure Record” means the data system maintained under " ["section 996 of title 10" -> "/us/usc/t10/s996"] "."
+        hash "6805511ee4cb9ead4de63c471279669f6abcb0fe727c782fc766d50cc4a0ace6"
       }
-      hash "9631bd97e8c78915ba73dfa9bf9888257a24d87d89e6566aa75e82de1dc7a327"
+      hash "f2d0eb773879f063da624fb782127aef4e23002d1fa0edbaa85a60626c6dadbb"
     }
-    hash "f81031df3faf69c5e0d4617fcff8134de308a7ca60a0d8eee434231783dc9c76"
+    hash "6d0706d10fe9f2d4c34a5fb98e55556b0b1cc8aa795502c27f6c1ef7ad654b36"
   }
-  credit "(Added " ["Pub. L. 117–168, title II, § 202(a)" -> "/us/pl/117/168/tII/s202/a"] ", Aug. 10, 2022, " ["136 Stat. 1767" -> "/us/stat/136/1767"] ".)"
+  credit "(Added " ["Pub. L. 117–168, title II, § 202(a)" -> "/us/pl/117/168/tII/s202/a"] ", Aug. 10, 2022, " ["136 Stat. 1767" -> "/us/stat/136/1767"] "; amended " ["Pub. L. 119–60, div. A, title V, § 521(b)" -> "/us/pl/119/60/dA/tV/s521/b"] ", Dec. 18, 2025, " ["139 Stat. 864" -> "/us/stat/139/864"] ".)"
+  note "/us/usc/t38/s1171/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (b)(2). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " amended par. (2) generally. Prior to amendment, par. (2) defined the term “Individual Longitudinal Exposure Record”."
+    hash "27351061bfa4c0697ba0af05eec37e173ccfef27a660bc278ad73e344d1c7341"
+  }
   note "/us/usc/t38/s1171/note/statutoryNotes/pl.117.168/correction-of-exposure-records-by-members-of-the-armed-force" enacted {
     group statutoryNotes
     topic "miscellaneous"
@@ -148,14 +140,14 @@ module "/us/usc/t38/s1171" {
   }
   definition "/us/usc/t38/s1171/b/2" {
     term "Individual Longitudinal Exposure Record"
-    kind includes
+    kind means
     words "In this subchapter"
     region "/us/usc/t38/ptII/ch11/schVII"
     basis enacted
   }
   layers {
-    operative "f81031df3faf69c5e0d4617fcff8134de308a7ca60a0d8eee434231783dc9c76"
+    operative "6d0706d10fe9f2d4c34a5fb98e55556b0b1cc8aa795502c27f6c1ef7ad654b36"
     enacted "32e50a466f499a3f5b084b89aec83f68a5408c3ab94989b3eb9bbd1966add55a"
-    editorial "557dc1adda38b5b327ce24ffc9fb9fcd69eebb5d18e87145609f1e0dc3504b03"
+    editorial "22d7036520ba56a2149d477dfad8b905cbe26872cf4f9b7c362774c4618c0a37"
   }
 }

@@ -29,7 +29,27 @@ module "/us/usc/t10/s2920" {
         content "The Secretary of each military department and the head of each Defense Agency shall ensure that their organizations meet the requirements of this subsection."
         hash "1015b8fb011ff6358b488c10ff8a470851dd7791e1687f2d35262bf22dc68ec8"
       }
-      hash "831bf0af8170fcd51202f94aac5839cb92a30cb66ea855925baec35fbaca6549"
+      provision "/us/usc/t10/s2920/a/5" paragraph {
+        num "5" "(5)"
+        content "The Secretary shall establish internal processes to support coordination with external regulatory and planning entities involved in grid reliability, transmission infrastructure, and long-term energy planning, in order to assess and mitigate risks to defense-critical installations, advance the energy security objectives of the Department, and comply with statutory mandates under this section."
+        hash "6145661814527773cbea3c7ea4594694d11b518b7c6b7eef08c2077b3da0a85b"
+      }
+      provision "/us/usc/t10/s2920/a/6" paragraph {
+        num "6" "(6)"
+        chapeau "Coordination under paragraph (5)—"
+        provision "/us/usc/t10/s2920/a/6/A" subparagraph {
+          num "A" "(A)"
+          content "shall include identification of mission-critical loads and infrastructure dependencies and load profiles at or near military installations; and"
+          hash "5ce02feb5b6e109f201f3b30528e590f5e4a30f519fb7d98fb424a9e96e2d098"
+        }
+        provision "/us/usc/t10/s2920/a/6/B" subparagraph {
+          num "B" "(B)"
+          content "may include consultation with relevant Federal and non-Federal entities."
+          hash "f6239a57578140fafc04a3674f04dba8afba4b516c08528ada8f7b0568bfbc26"
+        }
+        hash "5c573418e4ff661bd9c50444f06aeac35c812f65cb22912a6df3bb43e7114af0"
+      }
+      hash "a6c6a50be2f8599b4f9b37b65ce30d26d6b88bb2fc738014a3b358e8ccb48dcf"
     }
     provision "/us/usc/t10/s2920/b" subsection {
       num "b" "(b)"
@@ -288,16 +308,85 @@ module "/us/usc/t10/s2920" {
       }
       hash "76e523b9c9771ba552b50ecf96cbf0a42f1f5edc1c6c2763ca1e32d9ae601461"
     }
-    hash "195b7935ac6416f1a4feff6108c7b45119c632b4401776e4458d6c6cdef90d48"
+    hash "7570fae329975cbf5d47c3fc0b80c88ba2042544653e16cf9a881ece22a44884"
   }
-  credit "(Added " ["Pub. L. 116–283, div. A, title III, § 316(a)" -> "/us/pl/116/283/dA/tIII/s316/a"] ", Jan. 1, 2021, " ["134 Stat. 3516" -> "/us/stat/134/3516"] "; amended " ["Pub. L. 118–159, div. A, title III" -> "/us/pl/118/159/dA/tIII"] ", §§ 313, 314(a), Dec. 23, 2024, " ["138 Stat. 1851" -> "/us/stat/138/1851"] ".)"
-  note "/us/usc/t10/s2920/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 116–283, div. A, title III, § 316(a)" -> "/us/pl/116/283/dA/tIII/s316/a"] ", Jan. 1, 2021, " ["134 Stat. 3516" -> "/us/stat/134/3516"] "; amended " ["Pub. L. 118–159, div. A, title III" -> "/us/pl/118/159/dA/tIII"] ", §§ 313, 314(a), Dec. 23, 2024, " ["138 Stat. 1851" -> "/us/stat/138/1851"] "; " ["Pub. L. 119–60, div. B, title XXVIII, § 2847" -> "/us/pl/119/60/dB/tXXVIII/s2847"] ", Dec. 18, 2025, " ["139 Stat. 1319" -> "/us/stat/139/1319"] ".)"
+  note "/us/usc/t10/s2920/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(5), (6). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added pars. (5) and (6)."
     p "2024—Subsec. (d)(2)(C)(ii). " ["Pub. L. 118–159, § 313" -> "/us/pl/118/159/s313"] ", substituted “2032” for “2027”."
     p "Subsec. (g). " ["Pub. L. 118–159, § 314(a)" -> "/us/pl/118/159/s314/a"] ", substituted “2027” for “2029” in introductory provisions."
-    hash "bed25927bf156ca61b795ca6f042eb0641c770e6b931d85c918812aa6f29dfc2"
+    hash "0df24fcedca3efc682a12a6f1f690b4b1d2d3d35764d4ffb249cc769d37b86db"
+  }
+  note "/us/usc/t10/s2920/note/statutoryNotes/pl.119.60/pilot-program-on-procurement-of-utility-services-for-install" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Pilot Program on Procurement of Utility Services for Installations of the Department of Defense Through Areawide Contracts"
+    p ["Pub. L. 119–60, div. B, title XXVIII, § 2888" -> "/us/pl/119/60/dB/tXXVIII/s2888"] ", Dec. 18, 2025, " ["139 Stat. 1332" -> "/us/stat/139/1332"] ", provided that:"
+    quoted "/us/pl/119/60/dB/tXXVIII/s2888" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Pilot Program Required.—"
+        content "Not later than 30 days after the date of the enactment of this Act [Dec 18, 2025], the Secretary of Defense shall establish a pilot program (in this section referred to as the ‘pilot program’) for the purposes of procuring utility services through an areawide contract with a public utility provider for any utility services that support energy resilience and mission readiness of a military installation."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Deadline for Contracts.—"
+        content "Not later than 180 days after the date of the enactment of this Act, the Secretary of each military department shall enter into at least one areawide contract with a public utility provider pursuant to the pilot program."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Public-private Partnerships.—"
+        content "The Secretary shall carry out the pilot program by entering into one or more public-private partnerships through an areawide contract entered into under the pilot program."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Competition.—"
+        chapeau "In carrying out the pilot program, the Secretary shall, in accordance with part 6.302 of the Federal Acquisition Regulation, develop—"
+        level paragraph {
+          num "1" "“(1)"
+          content "a justification and approval template to be used by all acquisition commands of the military departments when entering into an areawide contract pursuant to the pilot program; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "a process for granting waivers with respect to the requirements of the Defense Federal Acquisition Regulation."
+        }
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Termination Date.—"
+        content "The authority of the Secretary of Defense to carry out the pilot program shall terminate on the date that is one year after the date on which the Secretary commences the pilot program."
+      }
+      level subsection {
+        num "f" "“(f)"
+        heading "Reporting Requirement.—"
+        chapeau "Not later than 90 days after the date on which the pilot program is terminated pursuant to subsection (e), the Secretary of Defense shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a report that includes—"
+        level paragraph {
+          num "1" "“(1)"
+          content "an analysis of the pilot program, including any efficiencies, benefits, and cost-savings associated with utilizing areawide contracts under the pilot program to procure utility services from a public utility provider; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "proposed solutions, including recommended legislative text and modifications to the Federal Acquisition Regulation or policy guidance of the Department of Defense, to overcome any remaining legal and policy hurdles that the Secretary identifies as inhibiting adherence to and implementation of section 2811(b) of the Military Construction Authorization Act for Fiscal Year 2024 (division B of " ["Public Law 118–31" -> "/us/pl/118/31"] "; " ["10 U.S.C. 2920" -> "/us/usc/t10/s2920"] " note)."
+        }
+      }
+      level subsection {
+        num "g" "“(g)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The terms ‘areawide contract’, ‘energy resilience’, and ‘utility service’ have the meanings given such terms in section 2811(b)(3) of such Act."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The term ‘military installation’ has the meaning given such term in " ["section 2801 of title 10" -> "/us/usc/t10/s2801"] ", United States Code.”"
+        }
+      }
+    }
+    hash "8b334af76fc32ac0f077fd5b385b849fd2bf9740655c52684e17535d42fd0015"
   }
   note "/us/usc/t10/s2920/note/statutoryNotes/pl.118.31/department-of-defense-infrastructure-resilience-and-readines" enacted {
     group statutoryNotes
@@ -407,8 +496,8 @@ module "/us/usc/t10/s2920" {
     borrowed_from "/us/usc/t10/s2801/c/4"
   }
   layers {
-    operative "195b7935ac6416f1a4feff6108c7b45119c632b4401776e4458d6c6cdef90d48"
-    enacted "48e779c62a8b7d1af92ec3c0a9ff79202dba3be83f4444fd8cda05af722b5088"
-    editorial "cce5c7179c752c5fcecd3bc784a49e58a5848c63be61765ffc67669d46fce57c"
+    operative "7570fae329975cbf5d47c3fc0b80c88ba2042544653e16cf9a881ece22a44884"
+    enacted "7c372e67d4e82acc94be7a012414e612b723b891e4edb23edfad35cff91fe778"
+    editorial "a16afc5313909c56e6de3f2f52077634c74d4a82601a354c18439d2926e0652c"
   }
 }

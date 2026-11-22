@@ -22,15 +22,25 @@ module "/us/usc/t10/s1599f" {
           }
           provision "/us/usc/t10/s1599f/a/1/A/ii" clause {
             num "ii" "(ii)"
-            content "positions held by elements of the United States Cyber Command enterprise relating to cyberspace operations, including elements assigned to the Joint Task Force-Department of Defense Information Networks; and"
-            hash "b793a574b5a332c9cdea8437d41ae204b8ef47370633ca5a749d905fa52f69f9"
+            content "positions held by elements of the United States Cyber Command enterprise relating to cyberspace operations, including elements assigned to the Joint Task Force-Department of Defense Information Networks;"
+            hash "d0499e104ec52d7a021eb3c5f092d6d2dab3e47d5b31c9ee34d314b17aadcc8a"
           }
           provision "/us/usc/t10/s1599f/a/1/A/iii" clause {
             num "iii" "(iii)"
             content "positions held by elements of the military departments supporting the United States Cyber Command;"
             hash "92c6c53edd360ae6109949ceb4ce0b56391af2106644b4e4ec5104c7c326df27"
           }
-          hash "8161f36aa08c4d6d92da38f5b06977c5840cc0921ddb7d6ef924da95ba0191e7"
+          provision "/us/usc/t10/s1599f/a/1/A/iv" clause {
+            num "iv" "(iv)"
+            content "positions held in combatant commands, defense agencies, and field activities supporting the United States Cyber Command; and"
+            hash "9f06138eb3a951832280567150c5dee01a02eb9ffef65e8f4f381733f64a263f"
+          }
+          provision "/us/usc/t10/s1599f/a/1/A/v" clause {
+            num "v" "(v)"
+            content "up to 500 positions not otherwise described in clauses (i) through (iv) that the Secretary determines are hard-to-fill, highly skilled positions critical to cyberspace planning and operations in defense of, and which advance, U.S. national interests in collaboration with domestic and international partners."
+            hash "d4a339de1efdee1fdbf3ae36f4690c43be6c8b715c463635d5a6802784f9c91c"
+          }
+          hash "3cb5b2ae5ac2d4ddf490d8f6914bc396a359c576145c75c828fed127653e75d9"
         }
         provision "/us/usc/t10/s1599f/a/1/B" subparagraph {
           num "B" "(B)"
@@ -42,49 +52,40 @@ module "/us/usc/t10/s1599f" {
           content "subject to the requirements of subsections (b) and (c), fix the compensation of an individual for service in a qualified position."
           hash "4e72674ea63c055d4e2a6326c154d92702f787c0be15ee28ac6d941e4dbd70cb"
         }
-        hash "55e6f4389a1f8627c41ab725af64d48b7bce7853ee031d77a5b400f0f69ef436"
+        hash "dd302f0c4fb97a1d775fddc66cd87abfcd2ade9cd11fe3ffebb055ebc3333431"
       }
       provision "/us/usc/t10/s1599f/a/2" paragraph {
         num "2" "(2)"
         content "The authority of the Secretary under this subsection applies without regard to the provisions of any other law relating to the appointment, number, classification, or compensation of employees."
         hash "04c1db14d57502e129772788b7f81c195e5a0d43fb295e0a93956df4f548fc15"
       }
-      hash "d36e669c4e789e188970387463d9fa11207e871779c05c6a08ebff0b504b8b02"
+      hash "8e0dbb11386d01b3c63947532217dfbedb8842e101fc5f2b793b72dd30ad96c6"
     }
     provision "/us/usc/t10/s1599f/b" subsection {
       num "b" "(b)"
-      heading "Basic Pay.—"
+      heading "Rates of Pay.—"
+      chapeau "The Secretary—"
       provision "/us/usc/t10/s1599f/b/1" paragraph {
         num "1" "(1)"
-        chapeau "In accordance with this section, the Secretary shall fix the rates of basic pay for any qualified position established under subsection (a)—"
+        chapeau "consistent with paragraph (2), shall fix the rates of basic pay for employees appointed under subsection (a)(1)(B)—"
         provision "/us/usc/t10/s1599f/b/1/A" subparagraph {
           num "A" "(A)"
-          content "in relation to the rates of pay provided for employees in comparable positions in the Department, in which the employee occupying the comparable position performs, manages, or supervises functions that execute the cyber mission of the Department; and"
-          hash "319d9c64ff2b29894fc87116aed82861258b73d3e923a5dd7a7e6da2edf7e158"
+          content "with a rate of pay provided for employees in comparable positions in the Federal Government; and"
+          hash "3bd29df22b40b59d1284db1bc9ef4e7ddab59bff4f165386998ffab586ef6146"
         }
         provision "/us/usc/t10/s1599f/b/1/B" subparagraph {
           num "B" "(B)"
-          content "subject to the same limitations on maximum rates of pay established for such employees by law or regulation."
-          hash "8999da0e62812243122bc5e6a50f5490b5edb7770c0a58a283a08e404c10947d"
+          content "subject to the same limitations on maximum rates of pay established for such employees by statute or regulation; and"
+          hash "bb556e9c9e9899d23c5c3fa16544cfd7f18b00c2dfb1d1afcb46c996b959b8b6"
         }
-        hash "760cff610e362d3a333834b8fba3e1442e8e9ec754196dde81bb849ba583e91d"
+        hash "1e2568769283fe597dd61075dd33ce47b228c41cc60a102be0932be426ebe125"
       }
       provision "/us/usc/t10/s1599f/b/2" paragraph {
         num "2" "(2)"
-        chapeau "The Secretary may—"
-        provision "/us/usc/t10/s1599f/b/2/A" subparagraph {
-          num "A" "(A)"
-          content "consistent with " ["section 5341 of title 5" -> "/us/usc/t5/s5341"] ", adopt such provisions of that title to provide for prevailing rate systems of basic pay; and"
-          hash "55671a8775f363c41562f30b9f3d31b9de25bb6d6339d14a6b437da824bdb5ad"
-        }
-        provision "/us/usc/t10/s1599f/b/2/B" subparagraph {
-          num "B" "(B)"
-          content "apply those provisions to qualified positions for employees in or under which the Department may employ individuals described by section 5342(a)(2)(A) of such title."
-          hash "39c96253617aaa956a0a60773e73ec253dead07be51fd573bc1dfb509d8a135c"
-        }
-        hash "5b050b3b8bdb9dd321aa4d3279278b36dca55da241e93c0f8b729ea8e761f6bb"
+        content "may prescribe a rate of basic pay for such an employee so appointed at a rate not to exceed a rate equal to 150 percent of the maximum rate of basic pay authorized for positions at level I of the Executive Schedule under " ["section 5312 of title 5" -> "/us/usc/t5/s5312"] "."
+        hash "65966a1c776df6a6cc5c74b74304266ae9def1574c7755b4edb4e38fa33575a3"
       }
-      hash "475dcabeea33564892c70306fc9f584e88b8bc2e40f3a92dc23e69e8e298f7ff"
+      hash "a73c7264131bf6be19d8b5adc1463809dba899966e842648f9a0dd63ae0def10"
     }
     provision "/us/usc/t10/s1599f/c" subsection {
       num "c" "(c)"
@@ -179,8 +180,8 @@ module "/us/usc/t10/s1599f" {
       heading "Annual Report.—"
       provision "/us/usc/t10/s1599f/h/1" paragraph {
         num "1" "(1)"
-        content "Not later than one year after the date of the enactment of this section and not less frequently than once each year thereafter until the date that is five years after the date of the enactment of this section, the Director of the Office of Personnel Management, in coordination with the Secretary, shall submit to the appropriate committees of Congress a detailed report on the administration of this section during the most recent one-year period."
-        hash "b520f6227f37ddc60be33a93ce75a031305e2797e24a737eca36cc70e5cd4fcb"
+        content "Not later than one year after the date of the enactment of this section and not less frequently than once each year thereafter until the date that is three years after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2026, the Director of the Office of Personnel Management, in coordination with the Secretary, shall submit to the appropriate committees of Congress a detailed report on the administration of this section during the most recent one-year period."
+        hash "f768129c4d664f294ea81c62a070aabbf746b3c22cb45d191c6014877af5bcfc"
       }
       provision "/us/usc/t10/s1599f/h/2" paragraph {
         num "2" "(2)"
@@ -248,16 +249,36 @@ module "/us/usc/t10/s1599f" {
             content "The number and amounts of recruitment, relocation, and retention incentives paid to employees in qualified positions, disaggregated by occupation, grade, and level or pay band."
             hash "c30db77edd6ed587e19ab9b26e7f2af4e01f8aaf94ba944e8b28794df89536ef"
           }
-          hash "d89579a79fb36012e4b04bbe7a74058e73b78329b3ff1153321e2c9aeea114a6"
+          provision "/us/usc/t10/s1599f/h/2/D/vii" clause {
+            num "vii" "(vii)"
+            content "The total number of positions, the title, duties, and responsibilities of each position, and the location of each position, including the assigned department, agency, command, and cost of establishing, appointing, and paying the salary of such positions."
+            hash "cda1c4b8a288d76022459df7493a579638a59f57f02f6d7e21c070793b64a2c6"
+          }
+          provision "/us/usc/t10/s1599f/h/2/D/viii" clause {
+            num "viii" "(viii)"
+            chapeau "A description of—"
+            provision "/us/usc/t10/s1599f/h/2/D/viii/I" subclause {
+              num "I" "(I)"
+              content "how the Department has used the pay authorities in subsection (b); and"
+              hash "eacec35c7e9f12c792c030c25f60b9520a14638826d9eaa44764696cbcd028a3"
+            }
+            provision "/us/usc/t10/s1599f/h/2/D/viii/II" subclause {
+              num "II" "(II)"
+              content "the effect of such authorities on recruitment and retention in the Cyber Excepted Service."
+              hash "3f1415cc17b22982d0c5a5c8df3f587e9478ad6d04e1c0819a7d1fb91ac5129e"
+            }
+            hash "84d1397f9d0cf29a02b8f8644c7688847d8e45dfdedd03b48dc08bc414c24fd7"
+          }
+          hash "f014a418f1d2e77b05960fb0095706659ebc159fe8b4a961bcb0c34b42df2a37"
         }
         provision "/us/usc/t10/s1599f/h/2/E" subparagraph {
           num "E" "(E)"
           content "A description of the training provided to employees described in subsection (f)(2) on the use of authorities under this section."
           hash "ccb9310af87856bd0b2682dccc1cfca071834f7e4adedc5fb6ed64db48d92757"
         }
-        hash "c35a1779b06327ab9e5f321f4ed4c3c0d00d6152408487fb0e5aa262faaf5028"
+        hash "5fdf97b653ca3fec7545451c30b1e60a007d1b7b8182e2f629ead69a68a40f24"
       }
-      hash "79f690b767acf2347c4a141212628059918dc3dfc76be118f8037d1b37a9663b"
+      hash "ca3d9562d4e3207340a5c0a801ef84964ab420eee3287775ade66b9e49f27a64"
     }
     provision "/us/usc/t10/s1599f/i" subsection {
       num "i" "(i)"
@@ -282,69 +303,91 @@ module "/us/usc/t10/s1599f" {
     }
     provision "/us/usc/t10/s1599f/k" subsection {
       num "k" "(k)"
-      heading "Definitions.—"
-      chapeau "In this section:"
+      heading "Federal Wage System Positions.—"
+      chapeau "The Secretary may—"
       provision "/us/usc/t10/s1599f/k/1" paragraph {
         num "1" "(1)"
+        content "consistent with " ["section 5341 of title 5" -> "/us/usc/t5/s5341"] ", adopt such provisions of that title to provide for prevailing rate systems of basic pay; and"
+        hash "16dcb0184fc4c4e7c73ae8cfbe64f02e7c50ae6428ab31ad1dcfae177f0a8185"
+      }
+      provision "/us/usc/t10/s1599f/k/2" paragraph {
+        num "2" "(2)"
+        content "apply those provisions to qualified positions for employees in or under which the Department may employ individuals described by section 5342(a)(2)(A) of such title."
+        hash "26752933370778788793e0e9fd9884adb1b98a313e0dea741b1fe9a09a0133e1"
+      }
+      hash "f388fdf2c88bb5f0b7c9aec476f4058e8db2f3b4e3967c1d59e1553bcd794c45"
+    }
+    provision "/us/usc/t10/s1599f/l" subsection {
+      num "l" "(l)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1599f/l/1" paragraph {
+        num "1" "(1)"
         chapeau "The term “appropriate committees of Congress” means—"
-        provision "/us/usc/t10/s1599f/k/1/A" subparagraph {
+        provision "/us/usc/t10/s1599f/l/1/A" subparagraph {
           num "A" "(A)"
           content "the Committee on Armed Services, the Committee on Homeland Security and Governmental Affairs, and the Committee on Appropriations of the Senate; and"
           hash "7bb1e1e8c210a0591028ca98ad68fc241f50d4309d34154dbef883dee7c4cff4"
         }
-        provision "/us/usc/t10/s1599f/k/1/B" subparagraph {
+        provision "/us/usc/t10/s1599f/l/1/B" subparagraph {
           num "B" "(B)"
           content "the Committee on Armed Services, the Committee on Oversight and Government Reform, and the Committee on Appropriations of the House of Representatives."
           hash "51113644699a134ff57382f7e8010f9ca3ee1609eeee971e02e5a5b0a750a142"
         }
         hash "060a3dff50c03a618985b6550f4be7c35dc801a8543028f8f3a38a23f8609194"
       }
-      provision "/us/usc/t10/s1599f/k/2" paragraph {
+      provision "/us/usc/t10/s1599f/l/2" paragraph {
         num "2" "(2)"
         content "The term “collective bargaining agreement” has the meaning given that term in " ["section 7103(a)(8) of title 5" -> "/us/usc/t5/s7103/a/8"] "."
         hash "0269a7e1e5ea4cb84788594cc90e73865ac1411891201e2694cefec7bd430c73"
       }
-      provision "/us/usc/t10/s1599f/k/3" paragraph {
+      provision "/us/usc/t10/s1599f/l/3" paragraph {
         num "3" "(3)"
         content "The term “excepted service” has the meaning given that term in " ["section 2103 of title 5" -> "/us/usc/t5/s2103"] "."
         hash "8dc907ae6dd07b1d354a1f47562d4d23d630bef57b417150bde8f5e9ce0b6e79"
       }
-      provision "/us/usc/t10/s1599f/k/4" paragraph {
+      provision "/us/usc/t10/s1599f/l/4" paragraph {
         num "4" "(4)"
         content "The term “preference eligible” has the meaning given that term in " ["section 2108(3) of title 5" -> "/us/usc/t5/s2108/3"] "."
         hash "ece40c86efe942ba43be1c54d1a66c68108a2e053d3e534abc0c31db15b7684d"
       }
-      provision "/us/usc/t10/s1599f/k/5" paragraph {
+      provision "/us/usc/t10/s1599f/l/5" paragraph {
         num "5" "(5)"
         content "The term “qualified position” means a position, designated by the Secretary for the purpose of this section, in which the individual occupying such position performs, manages, or supervises functions that execute the responsibilities of the United States Cyber Command relating to cyber operations."
         hash "c090ecf28e874d025f733e0a17f02bae26f064c5de9c35dc23e9c8705f11aea2"
       }
-      provision "/us/usc/t10/s1599f/k/6" paragraph {
+      provision "/us/usc/t10/s1599f/l/6" paragraph {
         num "6" "(6)"
         content "The term “Senior Executive Service” has the meaning given that term in " ["section 2101a of title 5" -> "/us/usc/t5/s2101a"] "."
         hash "ba588a34252502aea89829d8534fac7ef968ec66c5afccb0b2604c08af2324e0"
       }
-      hash "8709d055aa444cba18c334423584bb7d6df0530c053a7c1f5236c5873c2a84d3"
+      hash "90d66812716addb5a1f5c039a744a83a4a226bf37cb2959104d979fa3f14c72a"
     }
-    hash "45dbdb84226b54973c6303dd260f9cec1c059e9da25d5e6d42d00bf2ba1e7a3b"
+    hash "9dbafe066b014ff3a2b216cc6ba15a629e83a29626e0a6b25b76421a76bc4df4"
   }
-  credit "(Added " ["Pub. L. 114–92, div. A, title XI, § 1107(a)" -> "/us/pl/114/92/dA/tXI/s1107/a"] ", Nov. 25, 2015, " ["129 Stat. 1024" -> "/us/stat/129/1024"] "; amended " ["Pub. L. 114–328, div. A, title XI, § 1103(a)" -> "/us/pl/114/328/dA/tXI/s1103/a"] ", (b)(2), Dec. 23, 2016, " ["130 Stat. 2444" -> "/us/stat/130/2444"] ".)"
-  note "/us/usc/t10/s1599f/note/editorialNotes/pl.114.92/references-in-text" editorial {
+  credit "(Added " ["Pub. L. 114–92, div. A, title XI, § 1107(a)" -> "/us/pl/114/92/dA/tXI/s1107/a"] ", Nov. 25, 2015, " ["129 Stat. 1024" -> "/us/stat/129/1024"] "; amended " ["Pub. L. 114–328, div. A, title XI, § 1103(a)" -> "/us/pl/114/328/dA/tXI/s1103/a"] ", (b)(2), Dec. 23, 2016, " ["130 Stat. 2444" -> "/us/stat/130/2444"] "; " ["Pub. L. 119–60, div. A, title XI, § 1113" -> "/us/pl/119/60/dA/tXI/s1113"] ", Dec. 18, 2025, " ["139 Stat. 1077" -> "/us/stat/139/1077"] ".)"
+  note "/us/usc/t10/s1599f/note/editorialNotes/pl.119.60/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
-    p "The date of the enactment of this section, referred to in subsecs. (h)(1) and (j)(1), is the date of enactment of " ["Pub. L. 114–92" -> "/us/pl/114/92"] ", which was approved Nov. 25, 2015."
-    hash "e05cd79c33f406e38c1f8fba2b5d318e6aee81bea45519b904cbea2abd938695"
+    p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2026, referred to in subsec. (h)(1), is the date of enactment of " ["Pub. L. 119–60" -> "/us/pl/119/60"] ", which was approved Dec. 18, 2025."
+    p "The date of the enactment of this section, referred to in subsec. (j)(1), is the date of enactment of " ["Pub. L. 114–92" -> "/us/pl/114/92"] ", which was approved Nov. 25, 2015."
+    hash "64a71e85042da97ab4021a4e12f52793b9bd6732d4915691f026560293d92561"
   }
-  note "/us/usc/t10/s1599f/note/editorialNotes/pl.114.328/amendments" editorial {
+  note "/us/usc/t10/s1599f/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(1)(A)(iv), (v). " ["Pub. L. 119–60, § 1113(1)" -> "/us/pl/119/60/s1113/1"] ", added cls. (iv) and (v)."
+    p "Subsec. (b). " ["Pub. L. 119–60, § 1113(2)" -> "/us/pl/119/60/s1113/2"] ", amended subsec. (b) generally. Prior to amendment, subsec. (b) related to basic pay."
+    p "Subsec. (h)(1). " ["Pub. L. 119–60, § 1113(3)(A)" -> "/us/pl/119/60/s1113/3/A"] ", substituted “three years after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2026” for “five years after the date of the enactment of this section”."
+    p "Subsec. (h)(2)(D)(vii), (viii). " ["Pub. L. 119–60, § 1113(3)(B)" -> "/us/pl/119/60/s1113/3/B"] ", added cls. (vii) and (viii)."
+    p "Subsecs. (k), (l). " ["Pub. L. 119–60, § 1113(4)" -> "/us/pl/119/60/s1113/4"] ", (5), added subsec. (k) and redesignated former subsec. (k) as (l)."
     p "2016—Subsecs. (f), (g). " ["Pub. L. 114–328, § 1103(a)" -> "/us/pl/114/328/s1103/a"] ", added subsec. (f) and redesignated former subsec. (f) as (g). Former subsec. (g) redesignated (h)."
     p "Subsec. (h). " ["Pub. L. 114–328, § 1103(a)(1)" -> "/us/pl/114/328/s1103/a/1"] ", redesignated subsec. (g) as (h). Former subsec. (h) redesignated (i)."
     p "Subsec. (h)(2)(E). " ["Pub. L. 114–328, § 1103(b)(2)" -> "/us/pl/114/328/s1103/b/2"] ", substituted “employees described in subsection (f)(2) on the use of authorities under this section” for “supervisors of employees in qualified positions at the Department on the use of the new authorities”."
     p "Subsecs. (i) to (k). " ["Pub. L. 114–328, § 1103(a)(1)" -> "/us/pl/114/328/s1103/a/1"] ", redesignated subsecs. (h) to (j) as (i) to (k), respectively."
-    hash "93ba57a3862e97067c03cc2e971c725fef1762ad564b2b2e4bcfcf35b7c93a82"
+    hash "a643ee22cea445a57da4606bc5e712bae5b52e540f70eda40cb2040110dc8b37"
   }
   note "/us/usc/t10/s1599f/note/statutoryNotes/nolaw/change-of-name" editorial {
     group statutoryNotes
@@ -606,14 +649,14 @@ module "/us/usc/t10/s1599f" {
     }
     hash "a02ba577372bafd84dab2bc98e93e4d16e67e6e6a78a3311f6e9b4c4d686f4ea"
   }
-  definition "/us/usc/t10/s1599f/k/1" {
+  definition "/us/usc/t10/s1599f/l/1" {
     term "appropriate committees of Congress"
     kind means
     words "In this section"
     region "/us/usc/t10/s1599f"
     basis enacted
   }
-  definition "/us/usc/t10/s1599f/k/2" {
+  definition "/us/usc/t10/s1599f/l/2" {
     term "collective bargaining agreement"
     kind borrowed
     words "In this section"
@@ -621,7 +664,7 @@ module "/us/usc/t10/s1599f" {
     basis enacted
     borrowed_from "/us/usc/t5/s7103/a/8"
   }
-  definition "/us/usc/t10/s1599f/k/3" {
+  definition "/us/usc/t10/s1599f/l/3" {
     term "excepted service"
     kind borrowed
     words "In this section"
@@ -629,7 +672,7 @@ module "/us/usc/t10/s1599f" {
     basis enacted
     borrowed_from "/us/usc/t5/s2103"
   }
-  definition "/us/usc/t10/s1599f/k/4" {
+  definition "/us/usc/t10/s1599f/l/4" {
     term "preference eligible"
     kind borrowed
     words "In this section"
@@ -637,14 +680,14 @@ module "/us/usc/t10/s1599f" {
     basis enacted
     borrowed_from "/us/usc/t5/s2108/3"
   }
-  definition "/us/usc/t10/s1599f/k/5" {
+  definition "/us/usc/t10/s1599f/l/5" {
     term "qualified position"
     kind means
     words "In this section"
     region "/us/usc/t10/s1599f"
     basis enacted
   }
-  definition "/us/usc/t10/s1599f/k/6" {
+  definition "/us/usc/t10/s1599f/l/6" {
     term "Senior Executive Service"
     kind borrowed
     words "In this section"
@@ -653,8 +696,8 @@ module "/us/usc/t10/s1599f" {
     borrowed_from "/us/usc/t5/s2101a"
   }
   layers {
-    operative "45dbdb84226b54973c6303dd260f9cec1c059e9da25d5e6d42d00bf2ba1e7a3b"
+    operative "9dbafe066b014ff3a2b216cc6ba15a629e83a29626e0a6b25b76421a76bc4df4"
     enacted "2692df6db48d9bbc60f0f68593e4200fec2d855ec3778c3f6521a2be7a7691bd"
-    editorial "372b10049b29fa4c078e84677b49fc43bc740e074a05147379af1863d0dd32a9"
+    editorial "0f10a40f853a21e60417b93114e0fe1d3cfef374ceaa957cc39119aef37e90dd"
   }
 }

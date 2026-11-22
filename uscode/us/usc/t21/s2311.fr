@@ -20,15 +20,30 @@ module "/us/usc/t21/s2311" {
         }
         provision "/us/usc/t21/s2311/a/1/B" subparagraph {
           num "B" "(B)"
-          content "detailing progress the President has made in implementing this subchapter; and"
-          hash "bde00cfa14d06b56b5c303e026ff899fef59b722fe25792463d6e525436a567e"
+          content "detailing progress the President has made in implementing this subchapter;"
+          hash "0a11d49e33fd009094368c9ed1eecc038af044f8014a89466b913ed780208159"
         }
         provision "/us/usc/t21/s2311/a/1/C" subparagraph {
           num "C" "(C)"
-          content "providing an update on cooperative efforts with the governments of Mexico, the People’s Republic of China, and other countries of concern with respect to combating foreign opioid traffickers."
-          hash "4af28c28929531afe49675f72a8c3b0ad58580cdc5284386ce06c2308c4bcfdd"
+          content "providing an update on cooperative efforts with the governments of Mexico, the People’s Republic of China, and other countries of concern with respect to combating foreign opioid traffickers; and"
+          hash "e380765e63142a5c6587bc955f3e3d576cc8113eca08ea911c7ba7948b7ae8e9"
         }
-        hash "795cf58ecb51468596aac6a051b0009f4315ca058647ff9d832153ccd79d3236"
+        provision "/us/usc/t21/s2311/a/1/D" subparagraph {
+          num "D" "(D)"
+          chapeau "assessing whether any senior official of any anti-narcotics, regulatory, law enforcement, intelligence, or customs body of the People’s Republic of China—"
+          provision "/us/usc/t21/s2311/a/1/D/i" clause {
+            num "i" "(i)"
+            content "has directly or indirectly taken actions that have facilitated or advanced foreign opioid trafficking; and"
+            hash "0d6188a984db6d72fab87ccbd03a3bebf02e712186e0a29d977ad8cd3847d8cf"
+          }
+          provision "/us/usc/t21/s2311/a/1/D/ii" clause {
+            num "ii" "(ii)"
+            content "should be identified as a foreign opioid trafficker."
+            hash "317cfc0f61d4c2c0e55b7f785b5d0627cd2f24c6148ba80931bf9f4af46ef58e"
+          }
+          hash "d74787db5e1c24b669c75c0aa720f1c50313a56dad672b87f1ddfbe8d6585b14"
+        }
+        hash "614ec353be152aea25a1fd46c6b5f310b4aa02a7b4665072bcf49e25862c2b31"
       }
       provision "/us/usc/t21/s2311/a/2" paragraph {
         num "2" "(2)"
@@ -38,28 +53,71 @@ module "/us/usc/t21/s2311" {
       }
       provision "/us/usc/t21/s2311/a/3" paragraph {
         num "3" "(3)"
-        heading "Exclusion"
-        content "The President shall not be required to include in a report under paragraph (1) or (2) any persons with respect to which the United States has imposed sanctions before the date of the report under this subchapter or any other provision of law with respect to opioid trafficking."
-        hash "3db43e760c944fd1769ff1419f6d341c64411ac0108b0294b43c555d0a72f0d1"
+        heading "Prioritization"
+        provision "/us/usc/t21/s2311/a/3/A" subparagraph {
+          num "A" "(A)"
+          heading "Defined term"
+          chapeau "In this paragraph, the term “person of the People’s Republic of China” means—"
+          provision "/us/usc/t21/s2311/a/3/A/i" clause {
+            num "i" "(i)"
+            content "an individual who is a citizen or national of the People’s Republic of China; or"
+            hash "904ca04871377281a46eb79fa28985dda578549d7775a4d206be020831dcecda"
+          }
+          provision "/us/usc/t21/s2311/a/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "an entity organized under the laws of the People’s Republic of China or otherwise subject to the jurisdiction of the Government of the People’s Republic of China."
+            hash "5a9457701a46488d5eb42747e9999f22bf510ff04787b7b45816ff2b50d8909f"
+          }
+          hash "10e2b24e9c8717b1d9c074353626d6aac0bb4d61f9e3fa116f0d3dcbd3ef148a"
+        }
+        provision "/us/usc/t21/s2311/a/3/B" subparagraph {
+          num "B" "(B)"
+          heading "In general"
+          chapeau "In preparing the report required under paragraph (1), the President shall direct the Secretary of the Treasury to prioritize, to the greatest extent practicable, the identification of persons of the People’s Republic of China involved in the shipment of fentanyl, fentanyl analogues, fentanyl precursors, precursors for fentanyl analogues, pre-precursors for fentanyl and fentanyl analogues, and equipment for the manufacturing of fentanyl and fentanyl-laced counterfeit pills to Mexico or any other country that is involved in the production of fentanyl trafficked into the United States, including—"
+          provision "/us/usc/t21/s2311/a/3/B/i" clause {
+            num "i" "(i)"
+            content "any entity involved in the production of pharmaceuticals; and"
+            hash "50dfebd54003fc7e9a7343ab42284c480ef360d144952abc8adb3edb7f68b5ba"
+          }
+          provision "/us/usc/t21/s2311/a/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "any person that is acting on behalf of any such entity."
+            hash "78ea1fe05cd839aaf8292db67e4cbed0e9b779370e8640f0ec70f602f9869040"
+          }
+          hash "bab117b7b594b8825652303b87a4a5dd98a62ef7490041b5d154e6e2be5fa261"
+        }
+        provision "/us/usc/t21/s2311/a/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Termination of prioritization"
+          content "The President shall continue the prioritization required under subparagraph (B) until the President certifies to the appropriate congressional committees that the People’s Republic of China is no longer the primary source for the shipment of fentanyl, fentanyl analogues, fentanyl precursors, precursors for fentanyl analogues, pre-precursors for fentanyl and fentanyl analogues, and equipment for the manufacturing of fentanyl and fentanyl-laced counterfeit pills to Mexico or any other country that is involved in the production of fentanyl trafficked into the United States."
+          hash "d31f494e0bea60256bf1a6be9c214a77734795ffd7b0ce04a4b6033cbbd34d02"
+        }
+        hash "0bb7a61544fb2a26dc9e5861e5a287276ef0d17b5bddf799290fc9b015bdc19d"
       }
       provision "/us/usc/t21/s2311/a/4" paragraph {
         num "4" "(4)"
+        heading "Exclusion"
+        content "The President shall not be required to include in a report under paragraph (1) or (2) any persons with respect to which the United States has imposed sanctions before the date of the report under this subchapter or any other provision of law with respect to opioid trafficking."
+        hash "1b54bcaae114ad75e6e78e7689a18f30428f69941fce9c7f852240d12cbeb2d7"
+      }
+      provision "/us/usc/t21/s2311/a/5" paragraph {
+        num "5" "(5)"
         heading "Form of report"
-        provision "/us/usc/t21/s2311/a/4/A" subparagraph {
+        provision "/us/usc/t21/s2311/a/5/A" subparagraph {
           num "A" "(A)"
           heading "In general"
           content "Each report required by paragraph (1) or (2) shall be submitted in unclassified form but may include a classified annex."
           hash "c06f0563d0a182fbeb6bca46327f571e6c8cf3733ef21b859fd7b29ff2552380"
         }
-        provision "/us/usc/t21/s2311/a/4/B" subparagraph {
+        provision "/us/usc/t21/s2311/a/5/B" subparagraph {
           num "B" "(B)"
           heading "Availability to public"
           content "The unclassified portion of a report required by paragraph (1) or (2) shall be made available to the public."
           hash "fa8536742dd1ff94acd46b296083967cfaf1013461b04e97e515eb109d5b4da6"
         }
-        hash "b2f20c7b26d3f0b2d24aac8e86ba97fd377890fcdb52f919532926069a99a17c"
+        hash "cf3733b66686e91c9f32a1b70e43e146c615d306ab259ac704782c83e5b0e939"
       }
-      hash "5f3a178d7f26dcd38efcdd6bfb0d6d7750572baf628d909ee7d840276c5e645c"
+      hash "54c2ad69df8ad8ccc12e9e4fed2eae25d926bd1ae6e11421116dabbecda60c83"
     }
     provision "/us/usc/t21/s2311/b" subsection {
       num "b" "(b)"
@@ -101,8 +159,8 @@ module "/us/usc/t21/s2311" {
     provision "/us/usc/t21/s2311/c" subsection {
       num "c" "(c)"
       heading "Submission of reports"
-      content "Not later than 180 days after December 20, 2019, and annually thereafter until the date that is 5 years after December 20, 2019, the President shall submit the reports required by subsections (a) and (b) to the appropriate congressional committees and leadership."
-      hash "e43c334fe7f8a64eaca71942fb3c3580cbc67a856055b296d1174e337edf3529"
+      content "Not later than 180 days after December 20, 2019, and annually thereafter until December 31, 2030, the President shall submit the reports required by subsections (a) and (b) to the appropriate congressional committees and leadership."
+      hash "2002281d41647c0a6e89b6d6d81edd1e0cbee47b67b34a69ee8169747aed867a"
     }
     provision "/us/usc/t21/s2311/d" subsection {
       num "d" "(d)"
@@ -159,9 +217,9 @@ module "/us/usc/t21/s2311" {
       content "The Secretary of the Treasury, the Attorney General, the Secretary of Defense, the Secretary of State, the Secretary of Homeland Security, and the Director of National Intelligence shall consult among themselves and provide to the President and the Director of the Office of National Drug Control Policy the appropriate and necessary information to enable the President to submit the reports required by subsection (a)."
       hash "cf52231a6fc215ef8286e027de18e8d03d2794adb53091553d4a8ff48daf6867"
     }
-    hash "d67d0ccf02ec35a8225a7a1f16477997f62e424923b55e808f3cc1749e915f06"
+    hash "d27ba6fff79cea87d22e102bba862ff2dd7524d19b1e13b0882adb6d27b9f8f8"
   }
-  credit "(" ["Pub. L. 116–92, div. F, title LXXII, § 7211" -> "/us/pl/116/92/dF/tLXXII/s7211"] ", Dec. 20, 2019, " ["133 Stat. 2263" -> "/us/stat/133/2263"] ".)"
+  credit "(" ["Pub. L. 116–92, div. F, title LXXII, § 7211" -> "/us/pl/116/92/dF/tLXXII/s7211"] ", Dec. 20, 2019, " ["133 Stat. 2263" -> "/us/stat/133/2263"] "; " ["Pub. L. 119–60, div. H, title LXXXIII, § 8315" -> "/us/pl/119/60/dH/tLXXXIII/s8315"] ", Dec. 18, 2025, " ["139 Stat. 1857" -> "/us/stat/139/1857"] ".)"
   note "/us/usc/t21/s2311/note/editorialNotes/pl.116.92/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -169,6 +227,15 @@ module "/us/usc/t21/s2311" {
     p "This subchapter, referred to in subsecs. (a)(1)(B), (3) and (b)(1)(A), (C), was in the original “this subtitle”, meaning subtitle A (§§ 7211–7217) of title LXXII of div. F of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", which is classified principally to this subchapter. For complete classification of subtitle A to the Code, see Tables."
     p "The National Security Act of 1947, referred to in subsec. (b)(2), is " ["act July 26, 1947, ch. 343" -> "/us/act/1947-07-26/ch343"] ", " ["61 Stat. 495" -> "/us/stat/61/495"] ", which is classified principally to chapter 44 (§ 3001 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Tables."
     hash "87f69bf19dd2043db9f0461af7ae07a54ceb661bc613185c29a5cd1e796dbc6a"
+  }
+  note "/us/usc/t21/s2311/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a)(1)(D). " ["Pub. L. 119–60, § 8315(1)(A)" -> "/us/pl/119/60/s8315/1/A"] ", added subpar. (D)."
+    p "Subsec. (a)(3) to (5). " ["Pub. L. 119–60, § 8315(1)(B)" -> "/us/pl/119/60/s8315/1/B"] ", (C), added par. (3) and redesignated former pars. (3) and (4) as (4) and (5), respectively."
+    p "Subsec. (c). " ["Pub. L. 119–60, § 8315(2)" -> "/us/pl/119/60/s8315/2"] ", substituted “December 31, 2030” for “the date that is 5 years after December 20, 2019”."
+    hash "34197ef361a6c667ebdc89823ceea8b56f31f18fa34e5176f16856912afc7e66"
   }
   note "/us/usc/t21/s2311/note/execDoc/pl.116.92/delegation-of-certain-functions-and-authorities-under-the-na" editorial {
     group execDoc
@@ -203,9 +270,16 @@ module "/us/usc/t21/s2311" {
     p "Donald J. Trump."
     hash "8fc91c0967bba8141f5fa47b81d79953f114a5b483d46815ed86500e4f4440da"
   }
+  definition "/us/usc/t21/s2311/a/3/A" {
+    term "person of the People’s Republic of China"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t21/s2311/a/3"
+    basis restated
+  }
   layers {
-    operative "d67d0ccf02ec35a8225a7a1f16477997f62e424923b55e808f3cc1749e915f06"
+    operative "d27ba6fff79cea87d22e102bba862ff2dd7524d19b1e13b0882adb6d27b9f8f8"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "f1b98c2ec94e8dcfc770ba99e056bacef72fcb9ae72548b2ae48af8bdcb68e16"
+    editorial "e0151ef9a9797856d288851aeb03ecdad1f0c052ca68616862673fe7862cb2b3"
   }
 }

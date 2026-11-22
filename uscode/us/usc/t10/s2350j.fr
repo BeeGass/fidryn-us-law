@@ -15,8 +15,8 @@ module "/us/usc/t10/s2350j" {
     provision "/us/usc/t10/s2350j/b" subsection {
       num "b" "(b)"
       heading "Accounting.—"
-      content "Contributions accepted under subsection (a) which are not related to security assistance may be accepted, managed, and expended in dollars or in the currency of the host nation (or, in the case of a contribution from a regional organization, in the currency in which the contribution was provided). Any such contribution shall be placed in an account established for such purpose and shall remain available until expended for the purposes specified in subsection (c). The Secretary of Defense shall establish a separate account for such purpose for each country or regional organization from which such contributions are accepted under subsection (a)."
-      hash "0d9362d764ab98a5f0dbf108c3a0b93017c37f6d1cab639986b56ed5883d3955"
+      content "Contributions accepted under subsection (a) which are not related to security assistance may be accepted, managed, and expended in dollars or in the currency of the host nation (or, in the case of a contribution from another country or a regional organization, in the currency in which the contribution was provided). Any such contribution shall be placed in an account established for such purpose and shall remain available until expended for the purposes specified in subsection (c). The Secretary of Defense shall establish a separate account for such purpose for each country or regional organization from which such contributions are accepted under subsection (a)."
+      hash "8f0a2369e28b51411c1cc32a76729f0110063910fe64cdb960478d9922d6575f"
     }
     provision "/us/usc/t10/s2350j/c" subsection {
       num "c" "(c)"
@@ -24,20 +24,25 @@ module "/us/usc/t10/s2350j" {
       chapeau "Contributions accepted under subsection (a) shall be available only for the payment of the following costs:"
       provision "/us/usc/t10/s2350j/c/1" paragraph {
         num "1" "(1)"
-        content "Compensation for local national employees of the Department of Defense."
-        hash "8de53730bc03244522250a38a467b16388a5312d3cf7b82ebf472d9ecc65cacc"
+        content "Compensation for local national employees of the Department of Defense in the host nation or another country."
+        hash "925c12c3fb6debae9c13bc1f71dff28829b17bcbf23db126b8f27f1e49ab8842"
       }
       provision "/us/usc/t10/s2350j/c/2" paragraph {
         num "2" "(2)"
-        content "Military construction projects of the Department of Defense."
-        hash "8a371e58a75ec072ae11c9c90d0d5fa3ce319a0deb5d44649917c0b02a6d0ed9"
+        content "Military construction projects of the Department of Defense in the host nation or another country."
+        hash "0959d125c5afdb57986920217a0959fc3e8288c95df26201fd983324b05b8da8"
       }
       provision "/us/usc/t10/s2350j/c/3" paragraph {
         num "3" "(3)"
-        content "Supplies and services of the Department of Defense."
-        hash "8010e3c0526e72cbdadb31a9470ca5678590bf27b11bf34b60cf3d2748a00c61"
+        content "Supplies and services of the Department of Defense in the host nation or another country."
+        hash "5d442cc5b0396e025997dda3077a7feb90a3722be5cfb120c98adcd37654770e"
       }
-      hash "9f7ab0f2a1c034ac270c679fecdf85e8e75dbf3ba97944114bdaea310761bd07"
+      provision "/us/usc/t10/s2350j/c/4" paragraph {
+        num "4" "(4)"
+        content "Other logistical and operational support for the armed forces in a deployed or rotational status in a country that is a member of the North Atlantic Treaty Organization."
+        hash "c0e774dd9c22dc3b8e4e7372bc80adf46cd3b60c070181be400134c3b28a3541"
+      }
+      hash "79e6abbe662be355308530a1f149e2b160cdb29971c2ecb67d29ea8e6e237f60"
     }
     provision "/us/usc/t10/s2350j/d" subsection {
       num "d" "(d)"
@@ -154,15 +159,35 @@ module "/us/usc/t10/s2350j" {
         }
         provision "/us/usc/t10/s2350j/f/2/E" subparagraph {
           num "E" "(E)"
-          content "The amount of such burden sharing contributions expended, by eligible category, including compensation for local national employees, military construction projects, and supplies and services of the Department of Defense."
-          hash "375595682be5ffb5ef4afe9f30b9f66ff2439fd0c5491cf1af4dc1e8d2abbdae"
+          chapeau "The amount of such burden sharing contributions expended, by eligible category, including compensation for—"
+          provision "/us/usc/t10/s2350j/f/2/E/i" clause {
+            num "i" "(i)"
+            content "local national employees;"
+            hash "8ad3a4cc2e3c9637d2f8fecdb4e6c44c414f8ee6473ec92cd3e8998ddacd7271"
+          }
+          provision "/us/usc/t10/s2350j/f/2/E/ii" clause {
+            num "ii" "(ii)"
+            content "military construction projects;"
+            hash "ace2b23fe97664766271854b633ade03956d41bc5af33cdb9d274a5271f0eb37"
+          }
+          provision "/us/usc/t10/s2350j/f/2/E/iii" clause {
+            num "iii" "(iii)"
+            content "supplies and services of the Department of Defense; and"
+            hash "2521a5be12cf1127b301c0788b3e2de232ded64d45da7303eb6eb54fcb5398c4"
+          }
+          provision "/us/usc/t10/s2350j/f/2/E/iv" clause {
+            num "iv" "(iv)"
+            content "other logistical and operational support for the armed forces in a deployed or rotational status in a country that is a member of the North Atlantic Treaty Organization."
+            hash "40b6b69a54c91368e7338fa7d1782068ebdd67644e0c96bd2fb965d0a701f751"
+          }
+          hash "28f0a166a46142aab60e38b1120a3cf56b20add59b3c565f169ba01df90c332b"
         }
         provision "/us/usc/t10/s2350j/f/2/F" subparagraph {
           num "F" "(F)"
           content "Any other matter the Secretary of Defense considers relevant."
           hash "f924bf653857ce19e3c3492d5ad6e8d9ad017c7b1901cc2da43fa8b28b04df25"
         }
-        hash "9ffe80007e558100f7a41dbe845d34540b17e281b1f8d622f2d9f0616d4a3154"
+        hash "b5002c32c948c1ed49421c938b2713de896b0d3595a359aea4e5d6297ee5730a"
       }
       provision "/us/usc/t10/s2350j/f/3" paragraph {
         num "3" "(3)"
@@ -180,11 +205,27 @@ module "/us/usc/t10/s2350j" {
         }
         hash "3df8b9beaf2fd4d48571f0b4ec8d4346b018b2c4cc3d9ca57cbeaca7470c47d3"
       }
-      hash "bb8f837fa543a42560a9cb2b939d8d48f67a85502cf89460c21d5e544b1ff929"
+      hash "d1ab9ee7cf772d07f495318d189a676b7aade2cfd0d79fd9424eb01cadf180bb"
     }
-    hash "fc68374716dc78f5c166599e68cbc60decedc46884f01a5259c333ac1917896a"
+    provision "/us/usc/t10/s2350j/g" subsection {
+      num "g" "(g)"
+      heading "Other Logistical and Operational Support for the Armed Forces Defined.—"
+      chapeau "In this section, the term “other logistical and operational support for the armed forces”—"
+      provision "/us/usc/t10/s2350j/g/1" paragraph {
+        num "1" "(1)"
+        content "means the reasonable and proper costs of the armed forces for fuel, transportation, force protection (including cyber protection), training ammunition, utilities, and medical and maintenance services, including services required to maintain infrastructure, pre-positioned stocks, and equipment in good working order; and"
+        hash "b28e09c37ba488fd9f601fd4063c8d0499791b9244bf5d21f1bdac844da1e9ec"
+      }
+      provision "/us/usc/t10/s2350j/g/2" paragraph {
+        num "2" "(2)"
+        content "does not include pay, allowances, and other normal benefits to which members of the United States armed forces are entitled."
+        hash "82213d99527ac7e394080521949de3e22e30a929bdc336d2b602297c40a8f2ac"
+      }
+      hash "25ac4769351cd82ff42826a791a554a355fd4e9a53959aca94de74647577f7de"
+    }
+    hash "94d48a0921af492fe85ae08c35e467a63b12dc4023dec309ebdc3a882d754e63"
   }
-  credit "(Added " ["Pub. L. 103–160, div. A, title XIV, § 1402(a)" -> "/us/pl/103/160/dA/tXIV/s1402/a"] ", Nov. 30, 1993, " ["107 Stat. 1825" -> "/us/stat/107/1825"] "; amended " ["Pub. L. 103–337, div. A, title X, § 1070(a)(10)" -> "/us/pl/103/337/dA/tX/s1070/a/10"] ", Oct. 5, 1994, " ["108 Stat. 2856" -> "/us/stat/108/2856"] "; " ["Pub. L. 104–106, div. A, title XIII, § 1331" -> "/us/pl/104/106/dA/tXIII/s1331"] ", Feb. 10, 1996, " ["110 Stat. 482" -> "/us/stat/110/482"] "; " ["Pub. L. 106–65, div. A, title X, § 1067(1)" -> "/us/pl/106/65/dA/tX/s1067/1"] ", div. B, title XXVIII, § 2801, Oct. 5, 1999, " ["113 Stat. 774" -> "/us/stat/113/774"] ", 845; " ["Pub. L. 108–136, div. A, title X" -> "/us/pl/108/136/dA/tX"] ", §§ 1031(a)(18), 1043(b)(12), Nov. 24, 2003, " ["117 Stat. 1597" -> "/us/stat/117/1597"] ", 1611; " ["Pub. L. 115–91, div. A, title X, § 1051(a)(15)" -> "/us/pl/115/91/dA/tX/s1051/a/15"] ", div. B, title XXVIII, § 2801(f), Dec. 12, 2017, " ["131 Stat. 1561" -> "/us/stat/131/1561"] ", 1845; " ["Pub. L. 116–283, div. A, title XII, § 1299B" -> "/us/pl/116/283/dA/tXII/s1299B"] ", Jan. 1, 2021, " ["134 Stat. 3998" -> "/us/stat/134/3998"] ".)"
+  credit "(Added " ["Pub. L. 103–160, div. A, title XIV, § 1402(a)" -> "/us/pl/103/160/dA/tXIV/s1402/a"] ", Nov. 30, 1993, " ["107 Stat. 1825" -> "/us/stat/107/1825"] "; amended " ["Pub. L. 103–337, div. A, title X, § 1070(a)(10)" -> "/us/pl/103/337/dA/tX/s1070/a/10"] ", Oct. 5, 1994, " ["108 Stat. 2856" -> "/us/stat/108/2856"] "; " ["Pub. L. 104–106, div. A, title XIII, § 1331" -> "/us/pl/104/106/dA/tXIII/s1331"] ", Feb. 10, 1996, " ["110 Stat. 482" -> "/us/stat/110/482"] "; " ["Pub. L. 106–65, div. A, title X, § 1067(1)" -> "/us/pl/106/65/dA/tX/s1067/1"] ", div. B, title XXVIII, § 2801, Oct. 5, 1999, " ["113 Stat. 774" -> "/us/stat/113/774"] ", 845; " ["Pub. L. 108–136, div. A, title X" -> "/us/pl/108/136/dA/tX"] ", §§ 1031(a)(18), 1043(b)(12), Nov. 24, 2003, " ["117 Stat. 1597" -> "/us/stat/117/1597"] ", 1611; " ["Pub. L. 115–91, div. A, title X, § 1051(a)(15)" -> "/us/pl/115/91/dA/tX/s1051/a/15"] ", div. B, title XXVIII, § 2801(f), Dec. 12, 2017, " ["131 Stat. 1561" -> "/us/stat/131/1561"] ", 1845; " ["Pub. L. 116–283, div. A, title XII, § 1299B" -> "/us/pl/116/283/dA/tXII/s1299B"] ", Jan. 1, 2021, " ["134 Stat. 3998" -> "/us/stat/134/3998"] "; " ["Pub. L. 119–60, div. A, title XII, § 1246" -> "/us/pl/119/60/dA/tXII/s1246"] ", Dec. 18, 2025, " ["139 Stat. 1105" -> "/us/stat/139/1105"] ".)"
   note "/us/usc/t10/s2350j/note/editorialNotes/pl.94.412/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -199,10 +240,15 @@ module "/us/usc/t10/s2350j" {
     p "Section, as added by " ["Pub. L. 103–160" -> "/us/pl/103/160"] ", consists of text of " ["Pub. L. 102–190, div. A, title X, § 1045" -> "/us/pl/102/190/dA/tX/s1045"] ", Dec. 5, 1991, " ["105 Stat. 1465" -> "/us/stat/105/1465"] ", as amended by " ["Pub. L. 102–484, div. A, title XIII, § 1305(a)" -> "/us/pl/102/484/dA/tXIII/s1305/a"] ", (b), Oct. 23, 1992, " ["106 Stat. 2546" -> "/us/stat/106/2546"] ", and revised by " ["Pub. L. 103–160" -> "/us/pl/103/160"] ", in subsec. (a), by substituting “The Secretary” for “During fiscal years 1992 and 1993, the Secretary”, inserting “, after consultation with the Secretary of State,” after “Secretary of Defense”, and substituting “from any country or regional organization designated for purposes of this section by the Secretary of Defense, in consultation with the Secretary of State” for “from Japan, Kuwait, and the Republic of Korea”, and in former subsec. (f), by substituting “each fiscal year” for “each quarter of fiscal years 1992 and 1993”, “Congress” for “congressional defense committees”, “each country and regional organization from which contributions have been accepted by the Secretary under subsection (a)” for “Japan, Kuwait, and the Republic of Korea”, and “the preceding fiscal year” for “the preceding quarter” in pars. (1) and (2)."
     hash "d4c8e3580d63d5f399a4d4f92c9418d6fd4c63284383f4dee17775eb2a7729a0"
   }
-  note "/us/usc/t10/s2350j/note/editorialNotes/pl.116.283/amendments" editorial {
+  note "/us/usc/t10/s2350j/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (b). " ["Pub. L. 119–60, § 1246(1)" -> "/us/pl/119/60/s1246/1"] ", inserted “another country or” before “a regional organization”."
+    p "Subsec. (c)(1) to (3). " ["Pub. L. 119–60, § 1246(2)(A)" -> "/us/pl/119/60/s1246/2/A"] "–(C), inserted “in the host nation or another country” before period at end."
+    p "Subsec. (c)(4). " ["Pub. L. 119–60, § 1246(2)(D)" -> "/us/pl/119/60/s1246/2/D"] ", added par. (4)."
+    p "Subsec. (f)(2)(E). " ["Pub. L. 119–60, § 1246(3)" -> "/us/pl/119/60/s1246/3"] ", amended subpar. (E) generally. Prior to amendment, subpar. (E) read as follows: “The amount of such burden sharing contributions expended, by eligible category, including compensation for local national employees, military construction projects, and supplies and services of the Department of Defense.”"
+    p "Subsec. (g). " ["Pub. L. 119–60, § 1246(4)" -> "/us/pl/119/60/s1246/4"] ", added subsec. (g)."
     p "2021—Subsec. (f). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " added subsec. (f)."
     p "2017—Subsec. (e)(2). " ["Pub. L. 115–91, § 2801(f)(2)" -> "/us/pl/115/91/s2801/f/2"] ", which directed striking out “or, if earlier, the end of the 14-day period beginning on the date on which a copy of the report is provided”, was executed by striking out “or, if earlier, the end of the 14-day period beginning on the date on which a copy of that report is provided” after “regarding the project”, to reflect the probable intent of Congress."
     p ["Pub. L. 115–91, § 2801(f)(1)" -> "/us/pl/115/91/s2801/f/1"] ", substituted “14-day period” for “21-day period”."
@@ -224,7 +270,7 @@ module "/us/usc/t10/s2350j" {
     p "Subsec. (g). " ["Pub. L. 104–106, § 1331(c)(2)" -> "/us/pl/104/106/s1331/c/2"] ", added subsec. (g)."
     p "1994—Subsec. (a). " ["Pub. L. 103–337, § 1070(a)(10)(A)" -> "/us/pl/103/337/s1070/a/10/A"] ", inserted a comma after second reference to “Secretary of State”."
     p "Subsec. (f). " ["Pub. L. 103–337, § 1070(a)(10)(B)" -> "/us/pl/103/337/s1070/a/10/B"] ", struck out “the” before “Congress” in introductory provisions."
-    hash "9b53577dc18d366c737cca9605104f3dad0148f44cd48a736c7307b12e74e995"
+    hash "88cf687914ec0d2a407d142d7b8a6e495e3abd1799d0ddebe495d7e7acc95fff"
   }
   note "/us/usc/t10/s2350j/note/statutoryNotes/pl.114.328/temporary-authority-for-acceptance-and-use-of-contributions" enacted {
     group statutoryNotes
@@ -293,8 +339,8 @@ module "/us/usc/t10/s2350j" {
     basis enacted
   }
   layers {
-    operative "fc68374716dc78f5c166599e68cbc60decedc46884f01a5259c333ac1917896a"
+    operative "94d48a0921af492fe85ae08c35e467a63b12dc4023dec309ebdc3a882d754e63"
     enacted "bc9d9393e95b1e945664144b93506e9fca5cf1f573fef7b5c0af638a804eeaf4"
-    editorial "adb1eadafc0f6326d63d979912bcc83bd35d46a62e3e32ae5de79305db7ae9b7"
+    editorial "062d6c82969502ec9c69648bf6ffbdb3f3fed2f7dac4c2e7d1f9ccef51ed4e58"
   }
 }

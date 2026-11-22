@@ -9,13 +9,13 @@ module "/us/usc/t10/s4211" {
     provision "/us/usc/t10/s4211/a" subsection {
       num "a" "(a)"
       heading "Acquisition Strategy Required.—"
-      content "There shall be an acquisition strategy for each major defense acquisition program and each major system approved by a milestone decision authority."
-      hash "c5709cf592e32c6762a5a3c418e62656fd182d0b4bbcf8130c1a8171b24b7717"
+      content "There shall be an acquisition strategy for each major defense acquisition program and each major system approved by a decision authority."
+      hash "30c2a5c4ada7fbd5db1bca7f5d90a5a710692b951932990f26e02fb360915372"
     }
     provision "/us/usc/t10/s4211/b" subsection {
       num "b" "(b)"
       heading "Responsible Official.—"
-      chapeau "For each acquisition strategy required by subsection (a), the Under Secretary of Defense for Acquisition and Sustainment, or the milestone decision authority, when the milestone decision authority is the service acquisition executive of the military department that is managing the program, is responsible for issuing and maintaining the requirements for—"
+      chapeau "For each acquisition strategy required by subsection (a), the Under Secretary of Defense for Acquisition and Sustainment, or the decision authority, when the decision authority is the service acquisition executive of the military department that is managing the program, is responsible for issuing and maintaining the requirements for—"
       provision "/us/usc/t10/s4211/b/1" paragraph {
         num "1" "(1)"
         content "the content of the strategy; and"
@@ -26,23 +26,23 @@ module "/us/usc/t10/s4211" {
         content "the review and approval process for the strategy."
         hash "356638f7ab2bc2f22783c3172667707fc4e7a9b2d6c48effe26ee6f9e6b5dfeb"
       }
-      hash "a66dcfbd38bf9ca87d2687fbcad387b95640e1463b48aa8e6aff7ef579f58e1e"
+      hash "7c98be04432f6631546fd0a6262b2d0c53504ecdd17863e89eff01430effe9cc"
     }
     provision "/us/usc/t10/s4211/c" subsection {
       num "c" "(c)"
       heading "Considerations.—"
       provision "/us/usc/t10/s4211/c/1" paragraph {
         num "1" "(1)"
-        chapeau "In issuing requirements for the content of an acquisition strategy for a major defense acquisition program or major system, the Under Secretary, or the milestone decision authority, when the milestone decision authority is the service acquisition executive of the military department that is managing the program, shall ensure that—"
+        chapeau "In issuing requirements for the content of an acquisition strategy for a major defense acquisition program or major system, the Under Secretary, or the decision authority, when the decision authority is the service acquisition executive of the military department that is managing the program, shall ensure that—"
         provision "/us/usc/t10/s4211/c/1/A" subparagraph {
           num "A" "(A)"
-          content "the strategy clearly describes the proposed top-level business and technical management approach for the program or system, in sufficient detail to allow the milestone decision authority to assess the viability of the proposed approach, the method of implementing laws and policies, and program objectives;"
-          hash "191a19792bc6cafb43cbdf4bc2c36899f9cf742f40e1516fabf399870ec13f1a"
+          content "the strategy clearly describes the proposed business case and capability management approach for the program or system, and to the maximum extent practicable, describes how capability requirements will be met through delivery of such program or system;"
+          hash "c5202d6088fe56c74e09579ae4f56206f5fb3898ff2d1b4a88e2c505825d367c"
         }
         provision "/us/usc/t10/s4211/c/1/B" subparagraph {
           num "B" "(B)"
-          content "the strategy contains a clear explanation of how the strategy is designed to be implemented with available resources, such as time, funding, and management capacity;"
-          hash "eacc39f0e5c88eaaf51cd778801d162862036279a594bc8ddd40009c7a18659a"
+          content "the strategy contains a clear explanation of the resources, such as time, funding, and management capacity, necessary to meet capability requirements;"
+          hash "a8d31080d4ed45dde49bf5c4f627c99671e2f834732cb27a045fbd7899a57811"
         }
         provision "/us/usc/t10/s4211/c/1/C" subparagraph {
           num "C" "(C)"
@@ -54,203 +54,81 @@ module "/us/usc/t10/s4211" {
           content "the strategy considers the items listed in paragraph (2)."
           hash "8ed849aa3f114bc9c9d3ffa038b3f956816d370198890b145b89296074709ae2"
         }
-        hash "30b5f1d2addb24d24c6ffb7051b31514552acef9978a6b429247f30499aa2596"
+        hash "9c9234bd7f0db3f1d3cd49730164b5f1c50f7cbdb0ce19af6414a18eca625fe2"
       }
       provision "/us/usc/t10/s4211/c/2" paragraph {
         num "2" "(2)"
         chapeau "Each strategy shall, where appropriate, consider the following:"
         provision "/us/usc/t10/s4211/c/2/A" subparagraph {
           num "A" "(A)"
-          content "An approach that delivers required capability in increments, each depending on available mature technology, and that recognizes up front the need for future capability improvements."
-          hash "caa4949567647d042dcc090987f606d513fc10069ce4c2e64cb05a9f128aa5cc"
+          content "An approach that delivers required capabilities in increments, each depending on available mature technology, and that recognizes up front the need for future capability improvements or transitions to alternative end items through use of continuous competition."
+          hash "43acfb18e777f6ef569408417b0095edb1417837e63044f49a46039a4d2daffc"
         }
         provision "/us/usc/t10/s4211/c/2/B" subparagraph {
           num "B" "(B)"
-          content "Acquisition approach, including industrial base considerations in accordance with " ["section 4820 of this title" -> "/us/usc/t10/s4820"] "."
-          hash "a9a39f28d11a47d0fec0292f4b336cb10a85bfb0331f2c3e4a3d2848ca1a5776"
+          content "Requirements related to logistics, maintenance, and sustainment in accordance with sections 2464 and 2466 of this title, and the acquisition of technical data, computer software, and associated licenses, to enable such requirements in accordance with sections 3771 through 3775 of this title."
+          hash "be3b2e7a2384aa99435c6ff71e7b2fcea143d3444cb53e25b8c8e26adba1f3cc"
         }
         provision "/us/usc/t10/s4211/c/2/C" subparagraph {
           num "C" "(C)"
-          content "Risk management, including such methods as competitive prototyping at the system, subsystem, or component level."
-          hash "27aa86496829af9152c453f81c4a128e24f135fa5597d73d159b6f9f096fc540"
+          content "A process for collaborative interaction and market research with the science and technology community, including Department of Defense science and technology reinvention laboratories, government innovation cells, academia, small businesses, nontraditional defense contractors, and other contractors."
+          hash "d8d628f282059f5ecb2706d83a118c452e241552a0077a21d63879071c47181d"
         }
         provision "/us/usc/t10/s4211/c/2/D" subparagraph {
           num "D" "(D)"
-          content "Business strategy, including measures to ensure competition at the system and subsystem level throughout the life-cycle of the program or system in accordance with " ["section 4324 of this title" -> "/us/usc/t10/s4324"] "."
-          hash "e86888e724e76c91cf0dbcc6cd402e961857de6bf5c0c92ae93195d5a99784f5"
+          content "Identification of enterprise-wide designs and standards in support of an architecture that provides for an integrated suite of capabilities that focuses on simplicity of implementation and speed of delivery."
+          hash "48b0e765aaaf20fd219b0afab47281f39130ca8af567ea929c1c1b9a82ce7670"
         }
         provision "/us/usc/t10/s4211/c/2/E" subparagraph {
           num "E" "(E)"
-          chapeau "Contracting strategy, including—"
-          provision "/us/usc/t10/s4211/c/2/E/i" clause {
-            num "i" "(i)"
-            content "contract type and how the type selected relates to level of program risk in each acquisition phase;"
-            hash "5c2bd74fd24b69561c51a387ef8dd25e4c7a5c99f687a317d87b381b7c9a0de2"
-          }
-          provision "/us/usc/t10/s4211/c/2/E/ii" clause {
-            num "ii" "(ii)"
-            content "how the plans for the program or system to reduce risk enable the use of fixed-price elements in subsequent contracts and the timing of the use of those fixed price elements;"
-            hash "1717174d9e18e45287687ffa4c7bd43b8b27dc9c251236d0013cd04f53124aa8"
-          }
-          provision "/us/usc/t10/s4211/c/2/E/iii" clause {
-            num "iii" "(iii)"
-            content "market research; and"
-            hash "8c7be8790b92129a32b6d46c8c4054733dd348af8d435e829b73a61c709ce8ba"
-          }
-          provision "/us/usc/t10/s4211/c/2/E/iv" clause {
-            num "iv" "(iv)"
-            content "consideration of small business participation."
-            hash "77c1eca6a4de467f9d6558be6063301687deec3b1ac185d8005d21283cbd917d"
-          }
-          hash "ddf500d7ecaf4d06ff943633af5ff8628d5e5c72a2bc19ecfd9a4347f9eafa36"
+          content "Overarching roadmaps that create integrated strategic schedules of legacy systems and new capabilities."
+          hash "f5089ed61e72debe3ce2cc72d5110cfb0553bb181455f5c577324a89d1ee2dc7"
         }
         provision "/us/usc/t10/s4211/c/2/F" subparagraph {
           num "F" "(F)"
-          content "Intellectual property strategy in accordance with sections 3771 through 3775 of this title."
-          hash "ebdafcad8e6c1ce53136f70b6d5767a9208b2c30bfe700989f4e87e8ee155342"
+          content "A contracting strategy that develops long-term partnerships with multiple companies to actively contribute to architectures, development, production, and sustainment across the capabilities to be developed by decomposing large systems into smaller sets of projects across time and technical component."
+          hash "d7955652ad613e8ce5abdbb08b88fd7f0f10b293cf4c4f60cfef6f0ada1833b9"
         }
         provision "/us/usc/t10/s4211/c/2/G" subparagraph {
           num "G" "(G)"
-          content "International involvement, including foreign military sales and cooperative opportunities, in accordance with " ["section 2350a of this title" -> "/us/usc/t10/s2350a"] "."
-          hash "0a619daca65fcc68fad3847b4dc637f71e6dc636074ab107cd9355160aebcfba"
+          content "An assignment of roles and responsibilities of key personnel of the acquisition workforce, identification of external stakeholder dependencies, and the need for subject matter expert inputs at critical points in the program, including the need for special hiring authority or advisory and assistance services, in order to deliver the desired capabilities."
+          hash "213cb95f8fb225811f4b0d06f3359b91fc84996a375c9aeac0851512bdcf318c"
         }
         provision "/us/usc/t10/s4211/c/2/H" subparagraph {
           num "H" "(H)"
-          content "Multiyear procurement in accordance with " ["section 3501 of this title" -> "/us/usc/t10/s3501"] "."
-          hash "86bf609ff7667f6e5667caa069d74ba6c3f76f6acaadeb6555f95e3f7701304f"
+          content "A process of testing and experimentation with the test community and end users to ensure continuous user feedback, acceptance, and development of concepts of operations."
+          hash "6586c1580e699c571939254dab79ddc1d06cc860e928556d3a5ebadc2c54be30"
         }
-        provision "/us/usc/t10/s4211/c/2/I" subparagraph {
-          num "I" "(I)"
-          content "Integration of current intelligence assessments into the acquisition process."
-          hash "2476958f3fada9e756a7f4ce58fe2c548c35cc5eb12531f499da944db9cd213a"
-        }
-        provision "/us/usc/t10/s4211/c/2/J" subparagraph {
-          num "J" "(J)"
-          content "Requirements related to logistics, maintenance, and sustainment in accordance with sections 2464 and 2466 of this title."
-          hash "d5bed5c911387546f18490b10d535b16e224aaf529725fdf47dd9dcc3699099e"
-        }
-        hash "0db0adffc2fbbdc7adf448ec48876616b5a3cccb85a43ce7b9fbb55bee532e96"
+        hash "062712ba3811ae37746d6c7bd7a6c53ff2d41ebe64a52db67abf7f3e1552b71c"
       }
-      hash "467f38584e1caef3d31529e800570726ada3c83a4275ce3572f94b63957144d4"
+      hash "d7f9fecdce9d3e35b5509c4db9ab0c83c28b491cfbebf1f93f32619e01f6945d"
     }
     provision "/us/usc/t10/s4211/d" subsection {
       num "d" "(d)"
       heading "Review.—"
-      provision "/us/usc/t10/s4211/d/1" paragraph {
-        num "1" "(1)"
-        chapeau "The milestone decision authority shall review and approve, as appropriate, the acquisition strategy for a major defense acquisition program or major system at each of the following times:"
-        provision "/us/usc/t10/s4211/d/1/A" subparagraph {
-          num "A" "(A)"
-          content "Milestone A approval."
-          hash "e38c1792fd182efe76cce599c917741e3526fb340abedd6d4541ae102a4741c3"
-        }
-        provision "/us/usc/t10/s4211/d/1/B" subparagraph {
-          num "B" "(B)"
-          content "The decision to release the request for proposals for development of the program or system."
-          hash "32ceaf4c12068bab9c6ccef53d5033753a06b0a671025013c2c360f5f0fa831b"
-        }
-        provision "/us/usc/t10/s4211/d/1/C" subparagraph {
-          num "C" "(C)"
-          content "Milestone B approval."
-          hash "dcd9b5d5b9a89b1dd0d61ef2c090af9b26bc9207c43704fd05ccea3ee751a84b"
-        }
-        provision "/us/usc/t10/s4211/d/1/D" subparagraph {
-          num "D" "(D)"
-          content "Each subsequent milestone."
-          hash "ae489adb2c7f3abbe30d9d41428eaea884103533e56843c85e517d66763fd55f"
-        }
-        provision "/us/usc/t10/s4211/d/1/E" subparagraph {
-          num "E" "(E)"
-          content "Review of any decision to enter into full-rate production."
-          hash "b5e455a89c5fb4c49854d63d16ac2a197f3c90ad0667ba830eca062cae81ef83"
-        }
-        provision "/us/usc/t10/s4211/d/1/F" subparagraph {
-          num "F" "(F)"
-          chapeau "When there has been—"
-          provision "/us/usc/t10/s4211/d/1/F/i" clause {
-            num "i" "(i)"
-            content "a significant change to the cost of the program or system;"
-            hash "758a309546fa6d98a2791488d1b933e8277e47b44b90c714ed7aa8e6c23ed6aa"
-          }
-          provision "/us/usc/t10/s4211/d/1/F/ii" clause {
-            num "ii" "(ii)"
-            content "a critical change to the cost of the program or system;"
-            hash "6c810ad407558bca7673fb300550c31ed97d7fc08905d99b577e3e0017f0dc27"
-          }
-          provision "/us/usc/t10/s4211/d/1/F/iii" clause {
-            num "iii" "(iii)"
-            content "a significant change to the schedule of the program or system; or"
-            hash "f33cdd41878d1b8421dfffb229fb4f4a6da5ddf05cb3c9bdfbe424754cbdc142"
-          }
-          provision "/us/usc/t10/s4211/d/1/F/iv" clause {
-            num "iv" "(iv)"
-            content "a significant change to the performance of the program or system."
-            hash "ddaee3729b84f3e7facac668b896e14c5fa6dae76216a8b39e98bf7fa0119505"
-          }
-          hash "50ee19ebe9f1b12f4865521942ef2337be0f5e5e98f4ee981d8a03fb7051676e"
-        }
-        provision "/us/usc/t10/s4211/d/1/G" subparagraph {
-          num "G" "(G)"
-          content "Any other time considered relevant by the milestone decision authority."
-          hash "413ea1172d62fbd72cbe07c3059e921fd40753b437eb6dfe345416f771992ff0"
-        }
-        hash "5e6c3db9ad60607a93d2297181d36bf470a3421e9b8d1d9b213b4982db4fac66"
-      }
-      provision "/us/usc/t10/s4211/d/2" paragraph {
-        num "2" "(2)"
-        content "If the milestone decision authority revises an acquisition strategy for a program or system because of a change described in paragraph (1)(F), the milestone decision authority shall provide notice of the revision to the congressional defense committees."
-        hash "34790b90cf519ebe780507c9a898e3a28eb6902dea2886167ad9f706ffe86678"
-      }
-      hash "58cb2698ad345a5d79519808a6503ee4c96683f5f23db627fac906bfd96811b3"
+      content "The decision authority shall review and approve, as appropriate, the acquisition strategy for a major defense acquisition program or major system prior to the acquisition decision memorandum and ensure that the strategy is updated at regular intervals to incorporate significant changes to program requirements, resourcing, or acquisition decisions."
+      hash "f32ac70821487331e2e86aa3186b7d8bc6a6ecaee956793e6242aacdf9734685"
     }
     provision "/us/usc/t10/s4211/e" subsection {
       num "e" "(e)"
-      heading "Definitions.—"
-      chapeau "In this section:"
-      provision "/us/usc/t10/s4211/e/1" paragraph {
-        num "1" "(1)"
-        content "The term “Milestone A approval” means a decision to enter into technology maturation and risk reduction pursuant to guidance prescribed by the Secretary of Defense for the management of Department of Defense acquisition programs."
-        hash "cae3d4a24a501a9013de41e7231f1d38b02d1628720ba5e06af528e635ae7b68"
-      }
-      provision "/us/usc/t10/s4211/e/2" paragraph {
-        num "2" "(2)"
-        content "The term “Milestone B approval” has the meaning provided in " ["section 4172(e)(7) of this title" -> "/us/usc/t10/s4172/e/7"] "."
-        hash "05508b561ef122c46541f279f21daf639738a3e278b44faa9c2e9e0c61d5f6b4"
-      }
-      provision "/us/usc/t10/s4211/e/3" paragraph {
-        num "3" "(3)"
-        content "The term “milestone decision authority”, with respect to a major defense acquisition program or major system, means the official within the Department of Defense designated with the overall responsibility and authority for acquisition decisions for the program or system, including authority to approve entry of the program or system into the next phase of the acquisition process."
-        hash "dc0cbe7dac3d9431038826712f18b4b4792efd5cca9ae1a4cd94f3483315fdc3"
-      }
-      provision "/us/usc/t10/s4211/e/4" paragraph {
-        num "4" "(4)"
-        content "The term “management capacity”, with respect to a major defense acquisition program or major system, means the capacity to manage the program or system through the use of highly qualified organizations and personnel with appropriate experience, knowledge, and skills."
-        hash "14def4c530897b7aff341777f4459a38ed65ea88869509de204e457d0de0fdc4"
-      }
-      provision "/us/usc/t10/s4211/e/5" paragraph {
-        num "5" "(5)"
-        content "The term “significant change to the cost”, with respect to a major defense acquisition program or major system, means a significant cost growth threshold, as that term is defined in " ["section 4371(a)(2) of this title" -> "/us/usc/t10/s4371/a/2"] "."
-        hash "dcfc6bcf0b3a022a07fc3c0e084fac5ac1e1af42930fa79bc78b3b0f4a5398d1"
-      }
-      provision "/us/usc/t10/s4211/e/6" paragraph {
-        num "6" "(6)"
-        content "The term “critical change to the cost”, with respect to a major defense acquisition program or major system, means a critical cost growth threshold, as that term is defined in " ["section 4371(a)(3) of this title" -> "/us/usc/t10/s4371/a/3"] "."
-        hash "22ce7366395679fe2395849e3153426955aa155651b29028f07da9f7f816b45d"
-      }
-      provision "/us/usc/t10/s4211/e/7" paragraph {
-        num "7" "(7)"
-        content "The term “significant change to the schedule”, with respect to a major defense acquisition program or major system, means any schedule delay greater than six months in a reported event."
-        hash "2988981bfd2bd5d3f80320c3c0108481c866de9a4662fd26336c63385e99be51"
-      }
-      hash "4f2ef7439a832a18c7ad7ca34031ebe3d112ab728c6f55394bd708b31dd99ca3"
+      heading "Decision Authority Defined.—"
+      content "In this section, the term “decision authority”, with respect to a major defense acquisition program or major system, means the official within the Department of Defense designated with the overall responsibility and authority for acquisition decisions for the program or system, including authority to approve entry of the program or system into the next phase of the acquisition process."
+      hash "dfd90e793479ccc4ad0ccce2d0459b11717e31d204ba7ddf056815616d7dd7be"
     }
-    hash "45ed686dc81e25d98a1ac3f6e4dde6106c0a1b2ac54f159d8f4759d68732e7f0"
+    hash "3443e8bff8ab815985f110bdc745cae2ba16d1043c182ed1195c4aab530e75c5"
   }
-  credit "(Added " ["Pub. L. 114–92, div. A, title VIII, § 821(a)(1)" -> "/us/pl/114/92/dA/tVIII/s821/a/1"] ", Nov. 25, 2015, " ["129 Stat. 897" -> "/us/stat/129/897"] ", § 2431a; amended " ["Pub. L. 114–328, div. A, title VIII, § 848" -> "/us/pl/114/328/dA/tVIII/s848"] ", Dec. 23, 2016, " ["130 Stat. 2292" -> "/us/stat/130/2292"] "; " ["Pub. L. 115–91, div. A, title X, § 1081(a)(39)" -> "/us/pl/115/91/dA/tX/s1081/a/39"] ", Dec. 12, 2017, " ["131 Stat. 1596" -> "/us/stat/131/1596"] "; " ["Pub. L. 116–92, div. A, title IX, § 902(70)" -> "/us/pl/116/92/dA/tIX/s902/70"] ", Dec. 20, 2019, " ["133 Stat. 1551" -> "/us/stat/133/1551"] "; renumbered § 4211 and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1847(b)(1)" -> "/us/pl/116/283/dA/tXVIII/s1847/b/1"] ", (2), Jan. 1, 2021, " ["134 Stat. 4253" -> "/us/stat/134/4253"] "; " ["Pub. L. 117–81, div. A, title XVII, § 1701(s)(1)" -> "/us/pl/117/81/dA/tXVII/s1701/s/1"] ", Dec. 27, 2021, " ["135 Stat. 2149" -> "/us/stat/135/2149"] "; " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(39)" -> "/us/pl/118/159/dA/tXVII/s1701/a/39"] ", Dec. 23, 2024, " ["138 Stat. 2205" -> "/us/stat/138/2205"] ".)"
-  note "/us/usc/t10/s4211/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 114–92, div. A, title VIII, § 821(a)(1)" -> "/us/pl/114/92/dA/tVIII/s821/a/1"] ", Nov. 25, 2015, " ["129 Stat. 897" -> "/us/stat/129/897"] ", § 2431a; amended " ["Pub. L. 114–328, div. A, title VIII, § 848" -> "/us/pl/114/328/dA/tVIII/s848"] ", Dec. 23, 2016, " ["130 Stat. 2292" -> "/us/stat/130/2292"] "; " ["Pub. L. 115–91, div. A, title X, § 1081(a)(39)" -> "/us/pl/115/91/dA/tX/s1081/a/39"] ", Dec. 12, 2017, " ["131 Stat. 1596" -> "/us/stat/131/1596"] "; " ["Pub. L. 116–92, div. A, title IX, § 902(70)" -> "/us/pl/116/92/dA/tIX/s902/70"] ", Dec. 20, 2019, " ["133 Stat. 1551" -> "/us/stat/133/1551"] "; renumbered § 4211 and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1847(b)(1)" -> "/us/pl/116/283/dA/tXVIII/s1847/b/1"] ", (2), Jan. 1, 2021, " ["134 Stat. 4253" -> "/us/stat/134/4253"] "; " ["Pub. L. 117–81, div. A, title XVII, § 1701(s)(1)" -> "/us/pl/117/81/dA/tXVII/s1701/s/1"] ", Dec. 27, 2021, " ["135 Stat. 2149" -> "/us/stat/135/2149"] "; " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(39)" -> "/us/pl/118/159/dA/tXVII/s1701/a/39"] ", Dec. 23, 2024, " ["138 Stat. 2205" -> "/us/stat/138/2205"] "; " ["Pub. L. 119–60, div. A, title XVIII, § 1805(a)" -> "/us/pl/119/60/dA/tXVIII/s1805/a"] ", Dec. 18, 2025, " ["139 Stat. 1235" -> "/us/stat/139/1235"] ".)"
+  note "/us/usc/t10/s4211/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 1805(a)(1)" -> "/us/pl/119/60/s1805/a/1"] ", struck out “milestone” before “decision authority”."
+    p "Subsec. (b). " ["Pub. L. 119–60, § 1805(a)(2)" -> "/us/pl/119/60/s1805/a/2"] ", in introductory provisions, struck out “milestone” before “decision authority” in two places."
+    p "Subsec. (c)(1). " ["Pub. L. 119–60, § 1805(a)(3)(A)(i)" -> "/us/pl/119/60/s1805/a/3/A/i"] ", in introductory provisions, struck out “milestone” before “decision authority” in two places."
+    p "Subsec. (c)(1)(A). " ["Pub. L. 119–60, § 1805(a)(3)(A)(ii)" -> "/us/pl/119/60/s1805/a/3/A/ii"] ", amended subpar. (A) generally. Prior to amendment, subpar. (A) read as follows: “the strategy clearly describes the proposed top-level business and technical management approach for the program or system, in sufficient detail to allow the milestone decision authority to assess the viability of the proposed approach, the method of implementing laws and policies, and program objectives;”."
+    p "Subsec. (c)(1)(B). " ["Pub. L. 119–60, § 1805(a)(3)(A)(iii)" -> "/us/pl/119/60/s1805/a/3/A/iii"] ", substituted “the resources, such as time, funding, and management capacity, necessary to meet capability requirements” for “how the strategy is designed to be implemented with available resources, such as time, funding, and management capacity”."
+    p "Subsec. (c)(2). " ["Pub. L. 119–60, § 1805(a)(3)(B)" -> "/us/pl/119/60/s1805/a/3/B"] ", amended par. (2) generally. Prior to amendment, par. (2) related to considerations for each acquisition strategy for a major defense acquisition program or major system."
+    p "Subsecs. (d), (e). " ["Pub. L. 119–60, § 1805(a)(4)" -> "/us/pl/119/60/s1805/a/4"] ", added subsecs. (d) and (e) and struck out former subsecs. (d) and (e) which related to times for review and approval of the acquisition strategy and provided definitions for the section, respectively."
     p "2024—Subsec. (a). " ["Pub. L. 118–159, § 1701(a)(39)(B)" -> "/us/pl/118/159/s1701/a/39/B"] ", struck out “, each major automated information system,” after “defense acquisition program”."
     p "Subsec. (c)(1). " ["Pub. L. 118–159, § 1701(a)(39)(A)" -> "/us/pl/118/159/s1701/a/39/A"] ", struck out “, major automated information system,” after “defense acquisition program” in introductory provisions."
     p "Subsec. (c)(2)(H). " ["Pub. L. 118–159, § 1701(a)(39)(C)" -> "/us/pl/118/159/s1701/a/39/C"] ", substituted “" ["section 3501 of this title" -> "/us/usc/t10/s3501"] "” for “sections 3501 through 3511 of this title”."
@@ -271,7 +149,7 @@ module "/us/usc/t10/s4211" {
     p "Subsec. (c)(1). " ["Pub. L. 114–328, § 848(2)(A)" -> "/us/pl/114/328/s848/2/A"] ", in introductory provisions, inserted “, or the milestone decision authority, when the milestone decision authority is the service acquisition executive of the military department that is managing the program,” after “the Under Secretary”."
     p "Subsec. (c)(2)(C). " ["Pub. L. 114–328, § 848(2)(B)" -> "/us/pl/114/328/s848/2/B"] ", struck out “, in accordance with " ["section 2431b of this title" -> "/us/usc/t10/s2431b"] "” before period at end."
     p "Subsec. (d). " ["Pub. L. 114–328, § 848(3)" -> "/us/pl/114/328/s848/3"] ", substituted “The” for “(1) Subject to the authority, direction, and control of the Under Secretary of Defense for Acquisition, Technology, and Logistics, the” and, in par. (2), inserted “because of a change described in paragraph (1)(F)” after “for a program or system”."
-    hash "a81a0240acb15dbfea463fbe6607ba204bbacdfe0b710e11185140851fb68801"
+    hash "5fc661c8696d15b9dba6beb2fac9874526c468a7f8ab0cdf894be55d396bd150"
   }
   note "/us/usc/t10/s4211/note/statutoryNotes/pl.117.81/effective-date-of-2021-amendment" editorial {
     group statutoryNotes
@@ -281,55 +159,8 @@ module "/us/usc/t10/s4211" {
     p "Amendment by " ["Pub. L. 116–283" -> "/us/pl/116/283"] " effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see " ["section 1801(d) of Pub. L. 116–283" -> "/us/pl/116/283/s1801/d"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
     hash "ad8e4ca161c3ac5304ef09fa43efa9aafdbd68880bb5c569a4e65271b08e5281"
   }
-  definition "/us/usc/t10/s4211/e/1" {
-    term "Milestone A approval"
-    kind means
-    words "In this section"
-    region "/us/usc/t10/s4211"
-    basis enacted
-  }
-  definition "/us/usc/t10/s4211/e/2" {
-    term "Milestone B approval"
-    kind borrowed
-    words "In this section"
-    region "/us/usc/t10/s4211"
-    basis enacted
-    borrowed_from "/us/usc/t10/s4172/e/7"
-  }
-  definition "/us/usc/t10/s4211/e/3" {
-    term "milestone decision authority"
-    kind means
-    words "In this section"
-    condition "with respect to a major defense acquisition program or major system"
-    region "/us/usc/t10/s4211"
-    basis enacted
-  }
-  definition "/us/usc/t10/s4211/e/4" {
-    term "management capacity"
-    kind means
-    words "In this section"
-    condition "with respect to a major defense acquisition program or major system"
-    region "/us/usc/t10/s4211"
-    basis enacted
-  }
-  definition "/us/usc/t10/s4211/e/5" {
-    term "significant change to the cost"
-    kind means
-    words "In this section"
-    condition "with respect to a major defense acquisition program or major system"
-    region "/us/usc/t10/s4211"
-    basis enacted
-  }
-  definition "/us/usc/t10/s4211/e/6" {
-    term "critical change to the cost"
-    kind means
-    words "In this section"
-    condition "with respect to a major defense acquisition program or major system"
-    region "/us/usc/t10/s4211"
-    basis enacted
-  }
-  definition "/us/usc/t10/s4211/e/7" {
-    term "significant change to the schedule"
+  definition "/us/usc/t10/s4211/e" {
+    term "decision authority"
     kind means
     words "In this section"
     condition "with respect to a major defense acquisition program or major system"
@@ -337,8 +168,8 @@ module "/us/usc/t10/s4211" {
     basis enacted
   }
   layers {
-    operative "45ed686dc81e25d98a1ac3f6e4dde6106c0a1b2ac54f159d8f4759d68732e7f0"
+    operative "3443e8bff8ab815985f110bdc745cae2ba16d1043c182ed1195c4aab530e75c5"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "39ade4fed7388988579fc8ee31ca9965d72cc006706ed3889b33060e1200f222"
+    editorial "87afb6d5b39a06c885cc9bd49f69c3c3c384d03da36950ac13fb196a56efbd80"
   }
 }

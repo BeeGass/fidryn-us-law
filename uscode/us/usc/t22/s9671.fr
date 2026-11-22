@@ -9,8 +9,8 @@ module "/us/usc/t22/s9671" {
     provision "/us/usc/t22/s9671/a" subsection {
       num "a" "(a)"
       heading "Limitation on support for single entity"
-      content "No entity receiving support from the Corporation under subchapter II of this chapter may receive more than an amount equal to 5 percent of the Corporation’s maximum contingent liability authorized under " ["section 9633 of this title" -> "/us/usc/t22/s9633"] "."
-      hash "80b7f4dc7e36c4c4366f33d6ff6d2a18cf39cf2cc89fccc7ceb03be59bc77337"
+      content "No entity receiving support from the Corporation under subchapter II of this chapter may receive more than an amount equal to 2.5 percent of the Corporation’s maximum contingent liability authorized under " ["section 9633 of this title" -> "/us/usc/t22/s9633"] "."
+      hash "f919dfcc36fae9832457437a0a399611d74bcf1b7abf997e9b230dffba80a47d"
     }
     provision "/us/usc/t22/s9671/b" subsection {
       num "b" "(b)"
@@ -159,15 +159,101 @@ module "/us/usc/t22/s9671" {
       }
       hash "7bf92f28b19b13a469b35debefff63a42e5eef900bdb02847286e0d99fcca4e6"
     }
-    hash "95383810496aad761eace379fceb235019fd0e26c6d35fb252dd737e4a79ee7d"
+    provision "/us/usc/t22/s9671/j" subsection {
+      num "j" "(j)"
+      heading "Policies with respect to state-owned enterprises, anticompetitive practices, and countries of concern"
+      provision "/us/usc/t22/s9671/j/1" paragraph {
+        num "1" "(1)"
+        heading "Policy"
+        content "The Corporation shall develop appropriate policies and guidelines for support provided under subchapter II of this chapter for a project involving a state-owned enterprise, sovereign wealth fund, or a parastatal entity to ensure such support is provided consistent with appropriate principles and practices of competitive neutrality."
+        hash "2bc96dca48297090460806a04039c999a775f937984e49e3dff0fb1675577d95"
+      }
+      provision "/us/usc/t22/s9671/j/2" paragraph {
+        num "2" "(2)"
+        heading "Prohibitions"
+        provision "/us/usc/t22/s9671/j/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Anticompetitive practices"
+          content "The Corporation may not provide support under subchapter II of this chapter for a project that involves a private sector entity engaged in anticompetitive practices."
+          hash "6c92d6d4747c2f7fe76aa9c58c1e52f122fbf36858c2230c740cecce3095e06c"
+        }
+        provision "/us/usc/t22/s9671/j/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Countries of concern"
+          content "The Corporation may not provide support under subchapter II of this chapter for projects that would be operated, managed, or controlled by the government of a county of concern or a state-owned enterprise that belongs to or is under the control of a country of concern."
+          hash "4ced3a03d78e8a05b7f340871f3839be85c26076dd4f8d98b3b09c7cf30856c9"
+        }
+        provision "/us/usc/t22/s9671/j/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Exception"
+          chapeau "The President may waive the restriction under subparagraph (B) on a project-by-project basis if the President submits to the appropriate congressional committees—"
+          provision "/us/usc/t22/s9671/j/2/C/i" clause {
+            num "i" "(i)"
+            content "a certification, which may be included as a classified or confidential annex to a report required by " ["section 9656 of this title" -> "/us/usc/t22/s9656"] ", that such support is important to the national security interests of the United States; and"
+            hash "fc9acd95078145db88866d1b465398ff3713d48c0cf2bb3b5e0795829c96f249"
+          }
+          provision "/us/usc/t22/s9671/j/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "a written justification of how such support directly counters or significantly limits the influence of an entity described in such subparagraph."
+            hash "ecb4d85cfa81a773855aa076f3eabd4b7c629645355f48cbe870ebd4b7e269dd"
+          }
+          hash "d93c9685f2e6354cd86876e7b7dd600d1adea998381061c80f595b981d163a51"
+        }
+        hash "fbb197afd5c58cbdbcd566077f9b14def1d8755fb1604bbd7083979fdba5e672"
+      }
+      provision "/us/usc/t22/s9671/j/3" paragraph {
+        num "3" "(3)"
+        heading "Definitions"
+        chapeau "In this subsection:"
+        provision "/us/usc/t22/s9671/j/3/A" subparagraph {
+          num "A" "(A)"
+          heading "Control"
+          chapeau "The term “control”, with respect to an enterprise, means the power by any means to control the enterprise regardless of—"
+          provision "/us/usc/t22/s9671/j/3/A/i" clause {
+            num "i" "(i)"
+            content "the level of ownership; and"
+            hash "e40060a0c07a2448b288811cef1c57f68d7ea9bf2463c48387476505f0fff0b1"
+          }
+          provision "/us/usc/t22/s9671/j/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "whether or not the power is exercised."
+            hash "0d9ccf7fb03058fbb9b2eee01dc572eaa5011a796ef178b78af35b9f9cee89a3"
+          }
+          hash "b5e4c944dea3cffa19d5255cdde28228f155a00f9f6cf89ca558a1051ed5a18e"
+        }
+        provision "/us/usc/t22/s9671/j/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Owned"
+          content "The term “owned”, with respect to an enterprise, means a majority or controlling interest, whether by value or voting interest, of the shares of that enterprise, including through fiduciaries, agents, or other means."
+          hash "542b26ae1b7ce4ef0380e554ee4cfdb3b5579df172632899369b265fd4bc1b8e"
+        }
+        provision "/us/usc/t22/s9671/j/3/C" subparagraph {
+          num "C" "(C)"
+          heading "State-owned enterprise"
+          content "The term “state-owned enterprise” means any enterprise established for a commercial or business purpose that is directly owned or controlled by one or more governments, including any agency, instrumentality, subdivision, or other unit of government at any level of jurisdiction."
+          hash "660b2cb1601a87eab3609a68ff841d14248723841d5bfafa8dc32befd65e96a6"
+        }
+        hash "d7ccc65b399e39ca757812f4b1156e9736166a1b46718fa88350663aa2944673"
+      }
+      hash "2f67f60d0e0b163ec7b8a1ddbdc0a58df64ade5f4e0718cf833e35e6113c256f"
+    }
+    hash "e7501d03fdba98dbd6595f318ef072fc3740943efdfe98137f500e5193d630e2"
   }
-  credit "(" ["Pub. L. 115–254, div. F, title V, § 1451" -> "/us/pl/115/254/dF/tV/s1451"] ", Oct. 5, 2018, " ["132 Stat. 3507" -> "/us/stat/132/3507"] ".)"
+  credit "(" ["Pub. L. 115–254, div. F, title V, § 1451" -> "/us/pl/115/254/dF/tV/s1451"] ", Oct. 5, 2018, " ["132 Stat. 3507" -> "/us/stat/132/3507"] "; " ["Pub. L. 119–60, div. H, title LXXXVII, § 8758" -> "/us/pl/119/60/dH/tLXXXVII/s8758"] ", Dec. 18, 2025, " ["139 Stat. 1968" -> "/us/stat/139/1968"] ".)"
   note "/us/usc/t22/s9671/note/editorialNotes/pl.115.254/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "This chapter, referred to in subsec. (i), was in the original “this division”, meaning division F of " ["Pub. L. 115–254" -> "/us/pl/115/254"] ", Oct. 5, 2018, " ["132 Stat. 3485" -> "/us/stat/132/3485"] ", which is classified principally to this chapter. For complete classification of division F to the Code, see Short Title note set out under " ["section 9601 of this title" -> "/us/usc/t22/s9601"] " and Tables."
     hash "8208819a024c54d33347541d520af028f25084a6b9848a1b659151059a3357fe"
+  }
+  note "/us/usc/t22/s9671/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 8758(1)" -> "/us/pl/119/60/s8758/1"] ", substituted “2.5 percent” for “5 percent”."
+    p "Subsec. (j). " ["Pub. L. 119–60, § 8758(2)" -> "/us/pl/119/60/s8758/2"] ", added subsec. (j)."
+    hash "82362c6c9dd4b28a92ab4f9a2c9a57403c2a1e3f8d8927b2b9748ace53ff21fe"
   }
   definition "/us/usc/t22/s9671/b/2" {
     term "United States person"
@@ -176,9 +262,32 @@ module "/us/usc/t22/s9671" {
     region "/us/usc/t22/s9671/b"
     basis restated
   }
+  definition "/us/usc/t22/s9671/j/3/A" {
+    term "control"
+    kind means
+    words "In this subsection"
+    condition "with respect to an enterprise"
+    region "/us/usc/t22/s9671/j"
+    basis restated
+  }
+  definition "/us/usc/t22/s9671/j/3/B" {
+    term "owned"
+    kind means
+    words "In this subsection"
+    condition "with respect to an enterprise"
+    region "/us/usc/t22/s9671/j"
+    basis restated
+  }
+  definition "/us/usc/t22/s9671/j/3/C" {
+    term "state-owned enterprise"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t22/s9671/j"
+    basis restated
+  }
   layers {
-    operative "95383810496aad761eace379fceb235019fd0e26c6d35fb252dd737e4a79ee7d"
+    operative "e7501d03fdba98dbd6595f318ef072fc3740943efdfe98137f500e5193d630e2"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "ca7a935ab0122cc4bbb4638a89665801f51f10b2917e562ccd8154fc018f549d"
+    editorial "da5617e6e70e3db692f8f6187e52edcfe1a082d12b983d1c63d15546dad7abd1"
   }
 }

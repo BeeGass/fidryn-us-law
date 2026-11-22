@@ -114,7 +114,7 @@ module "/us/usc/t10/s1370" {
         }
         provision "/us/usc/t10/s1370/b/5/C" subparagraph {
           num "C" "(C)"
-          content "in the case of officers to be retired in the grade of brigadier general or major general in the Army, Air Force, Marine Corps, or Space Force or rear admiral (lower half) or rear admiral in the Navy, the number equal to 10 percent of the authorized active-duty strength for that fiscal year for officers of that armed force in the applicable grade."
+          content "in the case of officers to be retired in the grade of brigadier general or major general in the Army, Air Force, Marine Corps, or Space Force or rear admiral (lower half) or rear admiral in the Navy, the number equal to 10 percent" mark "1" 1 " of the authorized active-duty strength for that fiscal year for officers of that armed force in the applicable grade."
           hash "fe4f86304db40e3cf212d6b3ca5f51991edd1580507cae58a424c69a9ac35380"
         }
         hash "db958ef015bd8be5b3189339f6213a7210d45126155beed2c30bd1ffc15cd24b"
@@ -415,6 +415,16 @@ module "/us/usc/t10/s1370" {
     p "Subsec. (f)(6)(B). " ["Pub. L. 118–31, § 1741(a)(5)(F)(ii)(II)" -> "/us/pl/118/31/s1741/a/5/F/ii/II"] ", substituted “Marine Corps, or Space Force or vice admiral or admiral in the Navy” for “or Marine Corps, vice admiral or admiral in the Navy, or an equivalent grade in the Space Force,”."
     hash "d8642c0d1b9040c6c2d891c7cdcb41fc0cee8e578c6f7b938635dafbbb5b6994"
   }
+  note "/us/usc/t10/s1370/note/statutoryNotes/pl.119.60/temporary-increase-in-fiscal-year-percentage-limitation-for" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Temporary Increase in Fiscal Year Percentage Limitation for Reduction or Waiver of Service-In-Grade Requirement for General and Flag Officers To Be Retired in Pay Grades O–7 and O–8"
+    p ["Pub. L. 119–60, div. A, title V, § 505" -> "/us/pl/119/60/dA/tV/s505"] ", Dec. 18, 2025, " ["139 Stat. 858" -> "/us/stat/139/858"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tV/s505" {
+      p "“During the period beginning on the date of the enactment of this Act [Dec. 18, 2025] and ending on September 30, 2027, subparagraph (C) of " ["section 1370(b)(5) of title 10" -> "/us/usc/t10/s1370/b/5"] ", United States Code, shall be applied by substituting ‘15 percent’ for ‘10 percent’.”"
+    }
+    hash "ad2cb1fe3fabf4b5dcdb35865398ac71715421197b66e3b19f4f53a147a69ce8"
+  }
   note "/us/usc/t10/s1370/note/statutoryNotes/pl.116.283/other-references" enacted {
     group statutoryNotes
     topic "miscellaneous"
@@ -432,6 +442,9 @@ module "/us/usc/t10/s1370" {
     p "For provisions relating to the time-in-grade requirement for voluntary retirement of officers not subsequently promoted, see " ["section 629 of Pub. L. 96–513" -> "/us/pl/96/513/s629"] ", set out as a note under " ["section 611 of this title" -> "/us/usc/t10/s611"] "."
     hash "4eb9f0cc670f801c69251090b0463717c055f5599d26562774670d187e96272e"
   }
+  footnote 1 "1" {
+    p "See Temporary Increase in Fiscal Year Percentage Limitation for Reduction or Waiver of Service-In-Grade Requirement for General and Flag Officers To Be Retired in Pay Grades O–7 and O–8 note below."
+  }
   definition "/us/usc/t10/s1370/g" {
     term "highest permanent grade"
     kind means
@@ -441,7 +454,7 @@ module "/us/usc/t10/s1370" {
   }
   layers {
     operative "3a4d2fc587c11fc955704dd5e9682d546cab67aa910139ec37a87da886e345be"
-    enacted "9976daeeb439072dbeaa22ad05699d97f2ba3bd083d1aadfd6567308a3edadb3"
-    editorial "4489e55b97fc959d41d1a0b3df07aac01df8fd10b7511b9985b18f621149d6d0"
+    enacted "7c6432e577dcc35297278113169f0ae8107f4c7e82789b33abd5904361b2fd21"
+    editorial "5b50a92793d33592be377c132c28c032408f1de31a9ebc844c67e7cf0b8284cb"
   }
 }

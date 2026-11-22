@@ -6,25 +6,36 @@ module "/us/usc/t5/s3301" {
   provision "/us/usc/t5/s3301" section {
     num "3301" "§ 3301."
     heading "Civil service; generally"
-    chapeau "The President may—"
-    provision "/us/usc/t5/s3301/1" paragraph {
-      num "1" "(1)"
-      content "prescribe such regulations for the admission of individuals into the civil service in the executive branch as will best promote the efficiency of that service;"
-      hash "e5dc3c071f18178ead0c255f630797c6cb15dc026ab93ff8d62d9a5493260465"
+    provision "/us/usc/t5/s3301/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "The President may—"
+      provision "/us/usc/t5/s3301/a/1" paragraph {
+        num "1" "(1)"
+        content "prescribe such regulations for the admission of individuals into the civil service in the executive branch as will best promote the efficiency of that service;"
+        hash "e5dc3c071f18178ead0c255f630797c6cb15dc026ab93ff8d62d9a5493260465"
+      }
+      provision "/us/usc/t5/s3301/a/2" paragraph {
+        num "2" "(2)"
+        content "ascertain the fitness of applicants as to age, health, character, knowledge, and ability for the employment sought; and"
+        hash "5cd9d957d7ae436b05f1a2e53b2816298f56d4cd8d195847b6a25b1bcc409a69"
+      }
+      provision "/us/usc/t5/s3301/a/3" paragraph {
+        num "3" "(3)"
+        content "appoint and prescribe the duties of individuals to make inquiries for the purpose of this section."
+        hash "a1862c674ad11f89d48878bbd9afc7e98e58a9b8b154f65dbaa7e73fbe7de791"
+      }
+      hash "1ff71ee92f94e2e5d62ba9fae129f0b9e221376ad86ccde7737ad630a26cb620"
     }
-    provision "/us/usc/t5/s3301/2" paragraph {
-      num "2" "(2)"
-      content "ascertain the fitness of applicants as to age, health, character, knowledge, and ability for the employment sought; and"
-      hash "5cd9d957d7ae436b05f1a2e53b2816298f56d4cd8d195847b6a25b1bcc409a69"
+    provision "/us/usc/t5/s3301/b" subsection {
+      num "b" "(b)"
+      heading "DOD Procedures.—"
+      content "The President may authorize the Department of Defense to determine the qualification, examination, and assessment procedures for positions in the competitive service based primarily on job-related competencies and skills, including the use of structured interviews, technical evaluations, or skills-based assessments, and alternative assessments."
+      hash "18f932f0f77eda96aeae50f8072f4666e7980abe40e63415c140130eff8ab3c2"
     }
-    provision "/us/usc/t5/s3301/3" paragraph {
-      num "3" "(3)"
-      content "appoint and prescribe the duties of individuals to make inquiries for the purpose of this section."
-      hash "a1862c674ad11f89d48878bbd9afc7e98e58a9b8b154f65dbaa7e73fbe7de791"
-    }
-    hash "546509649a98253139b687e472c38acd5c8bc565c1703c0a0e409927447454e6"
+    hash "6ec7744dc7f7f3673ab3b360912861539a55e2db6b81ca0f9cd8eb946b61f16a"
   }
-  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 417" -> "/us/stat/80/417"] ".)"
+  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 417" -> "/us/stat/80/417"] "; " ["Pub. L. 119–60, div. A, title XI, § 1110(a)" -> "/us/pl/119/60/dA/tXI/s1110/a"] ", Dec. 18, 2025, " ["139 Stat. 1075" -> "/us/stat/139/1075"] ".)"
   note "/us/usc/t5/s3301/note/ungrouped/nolaw/h.575118c7918c32b3" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -49,6 +60,13 @@ module "/us/usc/t5/s3301" {
     p "The words “civil service in the executive branch” are substituted for “civil service of the United States” to confirm the grant of authority in view of the definition of “civil service” in section 2101. The word “will” is substituted for “may”. The words “for the employment sought” are substituted for “for the branch of service into which he seeks to enter” as the latter are archaic since there are no “branches” within the executive branch. The word “applicant” is substituted for “candidate”."
     p "Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report."
     hash "575118c7918c32b3aa26dc21c5786bd978e192ff11dec4e03e7789d786565828"
+  }
+  note "/us/usc/t5/s3301/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 119–60" -> "/us/pl/119/60"] " designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
+    hash "08c793ba831cea019fdb03bcbb4c2ae052d69877ffcbd7405b9d86fb6ac8767b"
   }
   note "/us/usc/t5/s3301/note/statutoryNotes/pl.105.277/short-title-of-1998-amendment" enacted {
     group statutoryNotes
@@ -1167,8 +1185,8 @@ module "/us/usc/t5/s3301" {
     hash "33717733e8a00abd793e2d1f405c513afb42e4c04a6fa34ecdcd44606e8a19a3"
   }
   layers {
-    operative "546509649a98253139b687e472c38acd5c8bc565c1703c0a0e409927447454e6"
+    operative "6ec7744dc7f7f3673ab3b360912861539a55e2db6b81ca0f9cd8eb946b61f16a"
     enacted "99b5d43d1f89e3d35cd135be68acc32f77112fa44695fc1558d7964ef05969c7"
-    editorial "2aaa835900f8647d46badad8238970bd12b344a8c8767cc74d9212a5d899a34e"
+    editorial "2565825cd1e7fdd57f526fa72c6f163f30f22bc8c65e8be4a65936a044a988e9"
   }
 }

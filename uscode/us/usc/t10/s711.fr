@@ -4,7 +4,7 @@ module "/us/usc/t10/s711" {
   source "usc10.xml"
   positive_law true
   provision "/us/usc/t10/s711" section {
-    num "711" "§ 711." mark "1" 1
+    num "711" "§ 711."
     heading "Senior members of Military Staff Committee of United Nations: appointment"
     content "The President, by and with the advice and consent of the Senate, may appoint an officer of the Army, an officer of the Navy or the Marine Corps, and an officer of the Air Force or the Space Force, as senior members of the Military Staff Committee of the United Nations."
     hash "01a7968b2b63a883650be2f8309dd0e06323c351c41c6826eada58e96f46c7a5"
@@ -31,6 +31,18 @@ module "/us/usc/t10/s711" {
     p "The words “Within the limitations as to numbers in grade prescribed in this Act”, so far as they relate to the Army and the Air Force, are omitted as executed by the declaration of the national emergency on December 16, 1950, in accordance with an opinion of the Judge Advocate General of the Army (JAGA 1951/6180, 17 Oct. 1951). So far as they relate to the Navy and the Marine Corps they are omitted as surplusage. The words “may appoint” are inserted to make it explicit that the revised section prescribes the appointment as well as the rank and pay that go with it. The word “grade” is substituted for the word “rank”. The words “Navy or Marine Corps” are substituted for the words “Navy, including the Marine Corps”. The words “Army, * * * Air Force” are substituted for the words “Army less the Air Corps * * * Air Corps”. The words “pay and allowances of a vice admiral or lieutenant general” are omitted as surplusage, since this is implicit upon appointment to the grade. The words “and Naval” are omitted to conform to the name “Military Staff Committee” established by Article 47 of the United Nations Charter."
     hash "bf884a130c59d4cf3c6277fd683f0368a55586336a4e3793f5ce6b2bae382ed0"
   }
+  note "/us/usc/t10/s711/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    hash "d2249fa95f7a5fa57636f2eac8029ae932a82ad5be9b3292174c041fef8488ca"
+  }
+  note "/us/usc/t10/s711/note/editorialNotes/nolaw/another-section-711-was-renumbered-710a-of-this-title" editorial {
+    group editorialNotes
+    topic "miscellaneous"
+    heading "Another section 711 was renumbered 710a of this title."
+    hash "9a7fa3b00dcf322a2feb8004bd75cb1f79fdd375f25d38665c049b1a9feebfc1"
+  }
   note "/us/usc/t10/s711/note/editorialNotes/pl.116.283/amendments" editorial {
     group editorialNotes
     topic "amendments"
@@ -39,12 +51,9 @@ module "/us/usc/t10/s711" {
     p "2016—" ["Pub. L. 114–328" -> "/us/pl/114/328"] " struck out second sentence which read as follows: “An officer so appointed has the grade of lieutenant general or vice admiral, as the case may be, while serving under that appointment.”"
     hash "a1d509c2195744e5fff9bb381041e6984e6914e4d43596121d40c7227b2186ac"
   }
-  footnote 1 "1" {
-    p "Another section 711 is set out in chapter 40 of this title."
-  }
   layers {
     operative "01a7968b2b63a883650be2f8309dd0e06323c351c41c6826eada58e96f46c7a5"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "33e519363a60f1cbf6d9c426793110c99295096f9e99c03723c30764acaf397e"
+    editorial "63064481df6ef2157c862645cb47004f1619db5cc43c3c06ddda372d9ad79738"
   }
 }

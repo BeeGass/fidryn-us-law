@@ -36,10 +36,10 @@ module "/us/usc/t10/s8669b" {
         }
         provision "/us/usc/t10/s8669b/a/2/B" subparagraph {
           num "B" "(B)"
-          content "operates independently of chains-of-command for acquisition program management."
-          hash "c5b7aaf1736f2c2d0d395e71609374b4ff0098076d1cdb90d76903e4c583f5cd"
+          content "reports directly to the portfolio acquisition executive, established under " ["section 1732 of this title" -> "/us/usc/t10/s1732"] "."
+          hash "85eb1c40b8709afdf74357e12e3d545f4b53ff6690ac97ac718cd4318060fa74"
         }
-        hash "decb3691fc8cba2876aee872ff9536e74147aa213f96403440df2e29d160510c"
+        hash "012ed4d186ce29df18b5f0e282bc0aacc6a6229a5de35ba03902740c696ca3d5"
       }
       provision "/us/usc/t10/s8669b/a/3" paragraph {
         num "3" "(3)"
@@ -65,13 +65,22 @@ module "/us/usc/t10/s8669b" {
         content "Subject to paragraphs (4) and (5), the Secretary may reassign a Senior Technical Authority or remove an individual from designation as a Senior Technical Authority in furtherance of Department of the Navy mission needs."
         hash "e8dec70bd70be8bd566f6fff9d7c8c3a591d618627013a059f9db7887f2bcdac"
       }
-      hash "813bcb4bff6b673a739fc2b91dae713beda9cb7138dba4e84120c7fc54936288"
+      hash "b70e167bd4c81bafb0eb6b9ddc79ff3d733340af075f52010e713eb4ae96caf9"
     }
     provision "/us/usc/t10/s8669b/b" subsection {
       num "b" "(b)"
       heading "Responsibilities and Authority.—"
-      content "Each Senior Technical Authority shall be responsible for, and have the authority to, establish, monitor, and approve technical standards, tools, and processes for the class of naval vessels for which designated under this section in conformance with applicable laws and Department of Defense and Department of the Navy policies, requirements, architectures, and standards."
-      hash "21c0220ae20d04d366a5b304c4c650110f494ee7c37895e44536f8de63c3f7ab"
+      provision "/us/usc/t10/s8669b/b/1" paragraph {
+        num "1" "(1)"
+        content "Each Senior Technical Authority shall be responsible for, and have the authority to, establish, monitor, and approve technical standards, tools, and processes for the class of naval vessels for which designated under this section in conformance with applicable laws and Department of Defense and Department of the Navy policies, requirements, architectures, and standards."
+        hash "81abfb092265a038dc1ad7b5e5aff427147f67fd414b6d6138549497f6161d9b"
+      }
+      provision "/us/usc/t10/s8669b/b/2" paragraph {
+        num "2" "(2)"
+        content "Each Senior Technical Authority shall also be responsible for the determination that all design requirements for a vessel class are directly related to a key performance parameter or key system attribute established in the capability development document for such class. Any such requirement that the Senior Technical Authority determines is unnecessary to meet a key performance parameter or key system attribute shall not be approved."
+        hash "c11b8510740d57054ebe4037ae5e82526114a884d223e7d8665c2a595d1d6b76"
+      }
+      hash "ff7bc52090e86285f9a78bd7fe4ee95f105013a75b371adc56de1450ed76aa58"
     }
     provision "/us/usc/t10/s8669b/c" subsection {
       num "c" "(c)"
@@ -187,14 +196,14 @@ module "/us/usc/t10/s8669b" {
       }
       provision "/us/usc/t10/s8669b/d/3" paragraph {
         num "3" "(3)"
-        content "The term “Milestone A approval” has the meaning given that term in " ["section 4211 of this title" -> "/us/usc/t10/s4211"] "."
-        hash "9ea4a69188d3c799d9fa5f897114580e172ab6bff581a2eca3bf24581ff6ae5e"
+        content "The term “Milestone A approval” means a decision to enter into technology maturation and risk reduction pursuant to guidance prescribed by the Secretary of Defense for the management of Department of Defense acquisition programs."
+        hash "d1aa86218402798b0cab19bc86461d021e9b9988a4398868bc360139f1a93d08"
       }
-      hash "6b6d2bd4e072721fa57eadbe9892efd833c0581b38ca2b55cb6e1112f99cd759"
+      hash "2b6668420cc1ffddab488205d58bc7c2a810d2bdaad092ce5dd26a7ba16894f1"
     }
-    hash "1eb89f516d12b2cf05ddac28b2f5114efb246292b621e57cf2c70080a96c24ae"
+    hash "55f7223ff30a5c050da780415f05d818b4719a566360cb21b8feecb0517d5db4"
   }
-  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1034(a)" -> "/us/pl/116/92/dA/tX/s1034/a"] ", Dec. 20, 2019, " ["133 Stat. 1580" -> "/us/stat/133/1580"] "; amended " ["Pub. L. 116–283, div. A, title XVIII, § 1883(b)(2)" -> "/us/pl/116/283/dA/tXVIII/s1883/b/2"] ", Jan. 1, 2021, " ["134 Stat. 4294" -> "/us/stat/134/4294"] ".)"
+  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1034(a)" -> "/us/pl/116/92/dA/tX/s1034/a"] ", Dec. 20, 2019, " ["133 Stat. 1580" -> "/us/stat/133/1580"] "; amended " ["Pub. L. 116–283, div. A, title XVIII, § 1883(b)(2)" -> "/us/pl/116/283/dA/tXVIII/s1883/b/2"] ", Jan. 1, 2021, " ["134 Stat. 4294" -> "/us/stat/134/4294"] "; " ["Pub. L. 119–60, div. A, title X, § 1013" -> "/us/pl/119/60/dA/tX/s1013"] ", div. A, title XVIII, § 1805(b)(2), Dec. 18, 2025, " ["139 Stat. 1030" -> "/us/stat/139/1030"] ", 1236.)"
   note "/us/usc/t10/s8669b/note/editorialNotes/pl.116.92/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -202,12 +211,15 @@ module "/us/usc/t10/s8669b" {
     p "The date of the enactment of the National Defense Authorization Act for Fiscal Year 2020 and such date of enactment, referred to in subsec. (a)(1), is the date of enactment of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", which was approved Dec. 20, 2019."
     hash "cdf2c6f6a5d341ed6f09664770dc4360571b8c21276586e53d60f11e921a13c0"
   }
-  note "/us/usc/t10/s8669b/note/editorialNotes/pl.116.283/amendments" editorial {
+  note "/us/usc/t10/s8669b/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(2)(B). " ["Pub. L. 119–60, § 1013(1)" -> "/us/pl/119/60/s1013/1"] ", amended subpar. (B) generally. Prior to amendment, subpar. (B) read as follows: “operates independently of chains-of-command for acquisition program management.”"
+    p "Subsec. (b). " ["Pub. L. 119–60, § 1013(2)" -> "/us/pl/119/60/s1013/2"] ", designated existing provisions as par. (1) and added par. (2)."
+    p "Subsec. (d)(3). " ["Pub. L. 119–60, § 1805(b)(2)" -> "/us/pl/119/60/s1805/b/2"] ", substituted “means a decision to enter into technology maturation and risk reduction pursuant to guidance prescribed by the Secretary of Defense for the management of Department of Defense acquisition programs.” for “has the meaning given that term in " ["section 4211 of this title" -> "/us/usc/t10/s4211"] ".”"
     p "2021—Subsec. (d)(3). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " substituted “section 4211” for “section 2431a”."
-    hash "5076a4e30634086d3d07c00221bb4af7f40223f601111ecf8498368f7e921c80"
+    hash "9e5df55abf344556f08dd86f35b0ec58df3dc7d49557706a6fa7fc5993e0a732"
   }
   note "/us/usc/t10/s8669b/note/statutoryNotes/pl.116.283/effective-date-of-2021-amendment" editorial {
     group statutoryNotes
@@ -215,6 +227,43 @@ module "/us/usc/t10/s8669b" {
     heading "Effective Date of 2021 Amendment"
     p "Amendment by " ["section 1883(b)(2) of Pub. L. 116–283" -> "/us/pl/116/283/s1883/b/2"] " effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see " ["section 1801(d) of Pub. L. 116–283" -> "/us/pl/116/283/s1801/d"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
     hash "bf6409c8360c00ae7f2f8911949b758340de349179ecd1e1a90b8cada8466b56"
+  }
+  note "/us/usc/t10/s8669b/note/statutoryNotes/pl.119.60/exemption-of-unmanned-surface-vessels-and-unmanned-underwate" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Exemption of Unmanned Surface Vessels and Unmanned Underwater Vehicles From Certain Technical Authority Requirements"
+    p ["Pub. L. 119–60, div. A, title X, § 1020" -> "/us/pl/119/60/dA/tX/s1020"] ", Dec. 18, 2025, " ["139 Stat. 1033" -> "/us/stat/139/1033"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tX/s1020" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Exemption From Senior Technical Authority Requirements.—"
+        content "Unmanned surface vessels and unmanned underwater vehicles acquired or developed by the Department of the Navy are exempt from any requirement for oversight by a senior technical authority established under " ["section 8669b of title 10" -> "/us/usc/t10/s8669b"] ", United States Code, except the requirements, specifications, and approvals described in subsection (c)."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Limitation Relating to Office of the Chief Engineer.—"
+        content "Subject to subsection (c), the Chief Engineer of the Naval Sea Systems Command may not establish any requirement, specification, or approval for an unmanned surface vessel or an unmanned underwater vehicle unless such action is approved in advance by the program manager responsible for the respective unmanned system."
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Exceptions.—"
+        content "As the Secretary of the Navy considers appropriate, unmanned surface vessels and unmanned underwater vehicles may be subject to requirements, specifications, and approvals established by technical domain managers or technical warrant holders with responsibility for cybersecurity, ordnance and explosives, or warfare systems, without advanced approval described in subsection (b)."
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The term ‘unmanned surface vessel’ means a vessel designed to operate on the surface of the water without an onboard human crew."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The term ‘unmanned underwater vehicle’ means a vehicle designed to operate below the surface of the water without an onboard human crew.”"
+        }
+      }
+    }
+    hash "4b30c694566541e161b44cdb628cc80089dcd733d895867e722d85a11342cad6"
   }
   definition "/us/usc/t10/s8669b/d/2" {
     term "future-years defense program"
@@ -226,15 +275,14 @@ module "/us/usc/t10/s8669b" {
   }
   definition "/us/usc/t10/s8669b/d/3" {
     term "Milestone A approval"
-    kind borrowed
+    kind means
     words "In this section"
     region "/us/usc/t10/s8669b"
     basis enacted
-    borrowed_from "/us/usc/t10/s4211"
   }
   layers {
-    operative "1eb89f516d12b2cf05ddac28b2f5114efb246292b621e57cf2c70080a96c24ae"
-    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "849a1c924652c662adeff20a0e50fa0c650e812dbccb7d93bf00a4f3742f768c"
+    operative "55f7223ff30a5c050da780415f05d818b4719a566360cb21b8feecb0517d5db4"
+    enacted "95be0b9d9ab583eadb6054d1e2a2c2f6e690737fad3559970dd0f5d32cbcabc1"
+    editorial "56b600c297306da912960cb0a08e3386ed1fbdd983b004737598bb968eef76be"
   }
 }

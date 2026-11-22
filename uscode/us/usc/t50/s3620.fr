@@ -9,8 +9,8 @@ module "/us/usc/t50/s3620" {
     provision "/us/usc/t50/s3620/a" subsection {
       num "a" "(a)"
       heading "Notification"
-      content "Not later than 30 days after the date on which the Director of the National Security Agency determines the occurrence of an intelligence collection adjustment, the Director shall submit to the congressional intelligence committees, the Committee on Appropriations of the Senate, and the Committee on Appropriations of the House of Representatives a notification of the intelligence collection adjustment."
-      hash "d8e629ce20926642c9b7a71f2bf308fab100caa3d614c6f82a964d3db2da7c3b"
+      content "Not later than 30 days after the date on which the Director of the National Security Agency determines that a covered intelligence collection or sharing adjustment has occurred, the Director shall submit to the congressional intelligence committees, the Committee on Appropriations of the Senate, and the Committee on Appropriations of the House of Representatives a summary of such adjustment and the cause of such adjustment."
+      hash "6cf8a1781469c77fd85730648a2a095d7b56d54912288b885d66287f40361356"
     }
     provision "/us/usc/t50/s3620/b" subsection {
       num "b" "(b)"
@@ -24,15 +24,33 @@ module "/us/usc/t50/s3620" {
       }
       provision "/us/usc/t50/s3620/b/2" paragraph {
         num "2" "(2)"
-        heading "Intelligence collection adjustment"
-        content "The term “intelligence collection adjustment” includes a change by the United States Government to a policy on intelligence collection or the prioritization thereof that results in a significant loss of intelligence."
-        hash "88ac8be55b7f80d7bed79b9e6a683da946424f12017b6b680537c115bcd36dfa"
+        heading "Covered intelligence collection or sharing adjustment"
+        chapeau "The term “covered intelligence collection or sharing adjustment” means an action or inaction by the National Security Agency that results in a significant change to—"
+        provision "/us/usc/t50/s3620/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the quantity of intelligence collected by the National Security Agency with respect to a foreign country, foreign organization, or senior leader of a foreign country or foreign organization; or"
+          hash "f09591c8979524a5e1e03191df4318f3f410bc5524f55bcd063c091739ffd1d2"
+        }
+        provision "/us/usc/t50/s3620/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "policies or practices of the National Security Agency with respect to the sharing of intelligence with a foreign country, organization of foreign countries, or organization of countries of which the United States is a member."
+          hash "b15698d9173ee3adc3795ed4a32572fb5324155ca397ecc3ed283da792643cbe"
+        }
+        hash "62ea03eb6c6ec1f29fd640238c0e804a1a6021c12bbd7c824299ce08cf78f3be"
       }
-      hash "099f3a0dbac3c2567247b777f99d39b3cab694c6e4f30e224e95ef74691e7392"
+      hash "79711778c5cbee2db60978025159f85bf7696820b1f9d3ff691e100cd3bd9204"
     }
-    hash "1a418f82856c9152bf7bb68f0fc8bde94df730c222a76ecc79134268f1307850"
+    hash "3ab1bba631a980f13d8fed521a72ada4848e715a2da8c7e7b9982ad1915cccdb"
   }
-  credit "(" ["Pub. L. 86–36, § 22" -> "/us/pl/86/36/s22"] ", as added " ["Pub. L. 118–31, div. G, title III, § 7351" -> "/us/pl/118/31/dG/tIII/s7351"] ", Dec. 22, 2023, " ["137 Stat. 1064" -> "/us/stat/137/1064"] ".)"
+  credit "(" ["Pub. L. 86–36, § 22" -> "/us/pl/86/36/s22"] ", as added " ["Pub. L. 118–31, div. G, title III, § 7351" -> "/us/pl/118/31/dG/tIII/s7351"] ", Dec. 22, 2023, " ["137 Stat. 1064" -> "/us/stat/137/1064"] "; amended " ["Pub. L. 119–60, div. F, title LXVIII, § 6802" -> "/us/pl/119/60/dF/tLXVIII/s6802"] ", Dec. 18, 2025, " ["139 Stat. 1654" -> "/us/stat/139/1654"] ".)"
+  note "/us/usc/t50/s3620/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 6802(1)" -> "/us/pl/119/60/s6802/1"] ", substituted “that a covered intelligence collection or sharing adjustment has occurred” for “the occurrence of an intelligence collection adjustment” and “summary of such adjustment and the cause of such adjustment” for “notification of the intelligence collection adjustment”."
+    p "Subsec. (b)(2). " ["Pub. L. 119–60, § 6802(2)" -> "/us/pl/119/60/s6802/2"] ", amended par. (2) generally. Prior to amendment, text read as follows: “The term ‘intelligence collection adjustment’ includes a change by the United States Government to a policy on intelligence collection or the prioritization thereof that results in a significant loss of intelligence.”"
+    hash "53efc931c4d97fec1a7124cf9e447f0b02afa2e91b80305d96acfdeed7d06583"
+  }
   definition "/us/usc/t50/s3620/b/1" {
     term "congressional intelligence committees"
     kind borrowed
@@ -42,15 +60,15 @@ module "/us/usc/t50/s3620" {
     borrowed_from "/us/usc/t50/s3003"
   }
   definition "/us/usc/t50/s3620/b/2" {
-    term "intelligence collection adjustment"
-    kind includes
+    term "covered intelligence collection or sharing adjustment"
+    kind means
     words "In this section"
     region "/us/usc/t50/s3620"
     basis restated
   }
   layers {
-    operative "1a418f82856c9152bf7bb68f0fc8bde94df730c222a76ecc79134268f1307850"
+    operative "3ab1bba631a980f13d8fed521a72ada4848e715a2da8c7e7b9982ad1915cccdb"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "c4a8f1175421719a96558916c9332e823427c05674ae3de783ce127a4a0aef17"
+    editorial "0126b546245589587aebb5e28041500b3df95ddc929166b8202d25593f1cdfb8"
   }
 }

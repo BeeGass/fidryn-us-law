@@ -384,14 +384,29 @@ module "/us/usc/t10/s1073d" {
       }
       provision "/us/usc/t10/s1073d/f/2" paragraph {
         num "2" "(2)"
-        content "Each notification under paragraph (1) shall contain information demonstrating, with respect to the military medical treatment facility for which the modification in scope has been proposed, the extent to which the commander of the military installation at which the facility is located has been consulted regarding such modification, to ensure that the proposed modification in scope would have no impact on the operational plan for such installation."
-        hash "cc705b14fc90eaa0344a318d697b781ab994cc649286e9a90acb4a031346ee36"
+        chapeau "Each notification under paragraph (1) shall contain, with respect to the military medical treatment facility for which the modification in scope has been proposed, the following:"
+        provision "/us/usc/t10/s1073d/f/2/A" subparagraph {
+          num "A" "(A)"
+          content "An endorsement from the Chairman of the Joint Chiefs of Staff that the proposed modification will have no effect on operational requirements of the armed forces."
+          hash "992eb05514c79ebbebabfcde5fab9c4f635bfe0f06ea8329f907eed6d9200dee"
+        }
+        provision "/us/usc/t10/s1073d/f/2/B" subparagraph {
+          num "B" "(B)"
+          content "An endorsement from the Surgeon General of the military department concerned that the proposed modification will have no effect on the training or readiness of military medical personnel in the military department concerned."
+          hash "3ae2e235ded4ee5563919b4643a904c30116153ea1f1242a1cade40525ef9643"
+        }
+        provision "/us/usc/t10/s1073d/f/2/C" subparagraph {
+          num "C" "(C)"
+          content "An assessment from the Director of the Defense Health Agency that explains how members of the armed forces and covered beneficiaries receiving services at the facility will continue to receive care."
+          hash "8f16ed718946148b4605e8035536f0779c0e235b38c8d062518f40bb92ab6dfe"
+        }
+        hash "69ad6dfbab047cea3777865a21bf191b4db1b965e6117590e0e042afd5647f51"
       }
-      hash "2d94278750f3122bcc02f3cdbf72ab6ddfe3cba0f1bb350e4295169b149ef8a9"
+      hash "3f34f1bda81661c43289703db70c3a99975a8736956e094f62d8452a33836776"
     }
-    hash "7cdb221f59781bc1a0ac1a87f485fdefb364536041e1843fca31ec30f5f9b067"
+    hash "4dc605e94617138308faaa45daff074c872de4add2f1d919eb8ff98d5540fafc"
   }
-  credit "(Added " ["Pub. L. 114–328, div. A, title VII, § 703(a)(1)" -> "/us/pl/114/328/dA/tVII/s703/a/1"] ", Dec. 23, 2016, " ["130 Stat. 2197" -> "/us/stat/130/2197"] "; amended " ["Pub. L. 115–91, div. A, title VII, § 711" -> "/us/pl/115/91/dA/tVII/s711"] ", Dec. 12, 2017, " ["131 Stat. 1436" -> "/us/stat/131/1436"] "; " ["Pub. L. 117–263, div. A, title VII" -> "/us/pl/117/263/dA/tVII"] ", §§ 712, 713(a), 714(a), 715, Dec. 23, 2022, " ["136 Stat. 2657" -> "/us/stat/136/2657"] ", 2659, 2660; " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(19)" -> "/us/pl/118/159/dA/tXVII/s1701/a/19"] ", Dec. 23, 2024, " ["138 Stat. 2204" -> "/us/stat/138/2204"] ".)"
+  credit "(Added " ["Pub. L. 114–328, div. A, title VII, § 703(a)(1)" -> "/us/pl/114/328/dA/tVII/s703/a/1"] ", Dec. 23, 2016, " ["130 Stat. 2197" -> "/us/stat/130/2197"] "; amended " ["Pub. L. 115–91, div. A, title VII, § 711" -> "/us/pl/115/91/dA/tVII/s711"] ", Dec. 12, 2017, " ["131 Stat. 1436" -> "/us/stat/131/1436"] "; " ["Pub. L. 117–263, div. A, title VII" -> "/us/pl/117/263/dA/tVII"] ", §§ 712, 713(a), 714(a), 715, Dec. 23, 2022, " ["136 Stat. 2657" -> "/us/stat/136/2657"] ", 2659, 2660; " ["Pub. L. 118–159, div. A, title XVII, § 1701(a)(19)" -> "/us/pl/118/159/dA/tXVII/s1701/a/19"] ", Dec. 23, 2024, " ["138 Stat. 2204" -> "/us/stat/138/2204"] "; " ["Pub. L. 119–60, div. A, title VII, § 714" -> "/us/pl/119/60/dA/tVII/s714"] ", Dec. 18, 2025, " ["139 Stat. 922" -> "/us/stat/139/922"] ".)"
   note "/us/usc/t10/s1073d/note/editorialNotes/pl.114.328/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
@@ -399,17 +414,18 @@ module "/us/usc/t10/s1073d" {
     p "Section 706 of the National Defense Authorization Act for Fiscal Year 2017, referred to in subsec. (d)(2), is " ["section 706 of Pub. L. 114–328" -> "/us/pl/114/328/s706"] ", which is set out as a note under " ["section 1096 of this title" -> "/us/usc/t10/s1096"] "."
     hash "5b65e42b8c99db4714bfe58f0043dea2cd8a3aac4e4d657fe7cd6b1fb6a1b227"
   }
-  note "/us/usc/t10/s1073d/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s1073d/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (f)(2). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " struck out “information demonstrating” after “shall contain”, substituted “the following:” for “the extent to which the commander of the military installation at which the facility is located has been consulted regarding such modification, to ensure that the proposed modification in scope would have no impact on the operational plan for such installation.”, and added subpars. (A) to (C)."
     p "2024—Subsec. (b)(5)(C)(ii). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " substituted “fulfill” for “fulfil”."
     p "2022—Subsec. (b)(3)(D). " ["Pub. L. 117–263, § 712" -> "/us/pl/117/263/s712"] ", substituted “, level two, or level three” for “or level two”."
     p "Subsec. (b)(4). " ["Pub. L. 117–263, § 713(a)" -> "/us/pl/117/263/s713/a"] ", amended par. (4) generally. Prior to amendment, par. (4) read as follows: “The Secretary may designate a medical center as a regional center of excellence for unique and highly specialized health care services, including with respect to polytrauma, organ transplantation, and burn care.”"
     p "Subsec. (b)(5). " ["Pub. L. 117–263, § 714(a)" -> "/us/pl/117/263/s714/a"] ", added par. (5)."
     p "Subsec. (f). " ["Pub. L. 117–263, § 715" -> "/us/pl/117/263/s715"] ", added subsec. (f)."
     p "2017—Subsec. (e). " ["Pub. L. 115–91" -> "/us/pl/115/91"] " added subsec. (e)."
-    hash "eaea3d765b4252989d1650c8bb58aef20c6b7f653768b0f96c48ae76e9d9f668"
+    hash "c1b06072a88ca222a30399d117d07354248ab149b718be366c004e1f5e0e1a2e"
   }
   note "/us/usc/t10/s1073d/note/statutoryNotes/pl.117.263/deadline" enacted {
     group statutoryNotes
@@ -569,8 +585,8 @@ module "/us/usc/t10/s1073d" {
     basis enacted
   }
   layers {
-    operative "7cdb221f59781bc1a0ac1a87f485fdefb364536041e1843fca31ec30f5f9b067"
+    operative "4dc605e94617138308faaa45daff074c872de4add2f1d919eb8ff98d5540fafc"
     enacted "21e417bfd655d66976a034b713de1ffaea7675438f3f105f2610445d40199bc5"
-    editorial "be3708139cc1c819adca4efdb187ad20c6ba46e67c23f046c7f4bfc31aa50d67"
+    editorial "1abaada2e4ed92b1ae6dc940bfbde2c3bab57492b7c90a2ac9b969bf42c644f3"
   }
 }

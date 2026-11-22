@@ -9,13 +9,24 @@ module "/us/usc/t10/s1562a" {
     provision "/us/usc/t10/s1562a/a" subsection {
       num "a" "(a)"
       heading "Designation of Responsible Component.—"
-      content "The Secretary of Defense shall designate a component of the Office of the Secretary of Defense to be responsible for documenting and tracking all covered allegations of retaliation and shall ensure that the Secretaries concerned and the Inspector General of the Department of Defense provide to such component the information required to be documented and tracked as described in subsection (b)."
-      hash "5d12ef7ecbff03c9ed18d860561d367d083e5a7cd6e1d2cf9b0f588fdf8cd9bb"
+      provision "/us/usc/t10/s1562a/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        content "The Secretary of Defense shall designate a component of the Office of the Secretary of Defense to be responsible for documenting and tracking all covered allegations of retaliation and shall ensure that the Secretaries concerned and the Inspector General of the Department of Defense provide to such component the information required to be documented and tracked as described in subsection (b)."
+        hash "b1c1beba8678ac553b7deaf4ef0d4a2640efc7cdfd4a3504766ebe419700ad3c"
+      }
+      provision "/us/usc/t10/s1562a/a/2" paragraph {
+        num "2" "(2)"
+        heading "Coast guard.—"
+        content "The Secretary of the department in which the Coast Guard is operating shall designate the Commandant of the Coast Guard to be responsible for carrying out the requirements of this section with respect to members of the Coast Guard when the Coast Guard is not operating as a service in the Navy."
+        hash "631b330f952ea479d52d6e4efbf84c99680597d38d61decbd12c4a0dbce2dd32"
+      }
+      hash "015de052848333a5148c72d3ede3dfb2e272ee24dcc844c7fc723e1c6f52b40c"
     }
     provision "/us/usc/t10/s1562a/b" subsection {
       num "b" "(b)"
       heading "Tracking of Allegations.—"
-      chapeau "The head of the component designated by the Secretary under subsection (a) shall document and track each covered allegation of retaliation, including—"
+      chapeau "The head of the component designated by the Secretary and the Commandant of the Coast Guard under subsection (a) shall document and track each covered allegation of retaliation, including—"
       provision "/us/usc/t10/s1562a/b/1" paragraph {
         num "1" "(1)"
         content "that such an allegation has been reported and by whom;"
@@ -33,8 +44,8 @@ module "/us/usc/t10/s1562a" {
       }
       provision "/us/usc/t10/s1562a/b/4" paragraph {
         num "4" "(4)"
-        content "the Department of Defense component or other entity responsible for the investigation of or inquiry into the allegation;"
-        hash "37ce9a071f424034a25fbedcf610c47dae9a1ce565972c81acdbea3b5f3dea51"
+        content "the component or other entity responsible for the investigation of or inquiry into the allegation;"
+        hash "dfaff7938b1bf1bb222fa72f669c0630f795d29fab01d7dd015c5f0103368598"
       }
       provision "/us/usc/t10/s1562a/b/5" paragraph {
         num "5" "(5)"
@@ -53,10 +64,10 @@ module "/us/usc/t10/s1562a" {
       }
       provision "/us/usc/t10/s1562a/b/8" paragraph {
         num "8" "(8)"
-        content "any other element of information pertaining to the allegation determined appropriate by the Secretary or the head of the component designated by the Secretary."
-        hash "acd5d7ea42949cd8322ff631a26a3d410577e8ac4d4593e2aad7dbc4c98d3705"
+        content "any other element of information pertaining to the allegation determined appropriate by the Secretary or the head of the component designated by the Secretary or with respect to the Coast Guard, the component designated by the Commandant of the Coast Guard."
+        hash "71e764fa0a43b8294bd4a4b44199384c8efecdc8323ecb3da33045d840382225"
       }
-      hash "f897294d138c0fb649e8851611f1f91cdc0f018c4c4f6ab637ae4cfbc21ba41a"
+      hash "1f4893f7b164b85cc86ed01ad432055aac39aac90a5f96efd1fa8280fd43a50d"
     }
     provision "/us/usc/t10/s1562a/c" subsection {
       num "c" "(c)"
@@ -92,8 +103,8 @@ module "/us/usc/t10/s1562a" {
         chapeau "without regard to whether the allegation is reported to or investigated or inquired into by—"
         provision "/us/usc/t10/s1562a/c/2/A" subparagraph {
           num "A" "(A)"
-          content "the Department of Defense Inspector General or any other inspector general;"
-          hash "af7e6c79b7816b6f6efce7d745c82655fe5698a7b5fc57fb8a0fc0a2b8cb12ea"
+          content "the Department of Defense Inspector General, the Inspector General of the Department of Homeland Security, or any other inspector general;"
+          hash "1578e66d438df4fdbfb3d9dde405211ab0a57b2867e52d608bae4d594ceb554b"
         }
         provision "/us/usc/t10/s1562a/c/2/B" subparagraph {
           num "B" "(B)"
@@ -107,21 +118,34 @@ module "/us/usc/t10/s1562a" {
         }
         provision "/us/usc/t10/s1562a/c/2/D" subparagraph {
           num "D" "(D)"
-          content "another military or civilian law enforcement organization; or"
-          hash "3227ff2ba87a53f6421dcfb1042b4bb681afee05b37f15bcc277e7135d1c2bb7"
+          content "another armed force or civilian law enforcement organization; or"
+          hash "35bc5b480c5f035e2b1dfa3ecb9adc553cb2baa875aeaa78c060e571b742e492"
         }
         provision "/us/usc/t10/s1562a/c/2/E" subparagraph {
           num "E" "(E)"
-          content "any other organization, officer, or employee of the Department of Defense."
-          hash "7f55cc812182a9f939bca9547946bb81458a9e0ef329d55d55772b4834cd8d48"
+          content "any other organization, officer, or employee of the Department of Defense or department in which the Coast Guard is operating when not operating as a service in the Navy for members of the Coast Guard."
+          hash "dd6bb56d9d4403a48c903812394bb0b0edb21baacafeddc32d3716a5b1499d3b"
         }
-        hash "32da95858b475a01b6c7552239304c77cdc88e797c6536e8ae95b5ab4f39b66f"
+        hash "f273590f8dab392dea9fe131c843c9a29fee631366e1925cac23d7d63f2f13c2"
       }
-      hash "48e016c9b39d9da02df3c9089494249ff8165cf0d42511cc40ba8980ff416139"
+      hash "cb717da2ede5260bc93982bf616488c08ee9caff824a2f1bcb007c4bd259c43e"
     }
-    hash "258cc95073152684694d9c38f5cef9a481219f0a06622e120afd74e1c1e56e05"
+    hash "4de45d3d2a70ec0cdfe07b5e8d092e332ff429bec43c0b7dfda7b04d05dcadc9"
   }
-  credit "(Added " ["Pub. L. 117–81, div. A, title V, § 544(a)" -> "/us/pl/117/81/dA/tV/s544/a"] ", Dec. 27, 2021, " ["135 Stat. 1710" -> "/us/stat/135/1710"] ".)"
+  credit "(Added " ["Pub. L. 117–81, div. A, title V, § 544(a)" -> "/us/pl/117/81/dA/tV/s544/a"] ", Dec. 27, 2021, " ["135 Stat. 1710" -> "/us/stat/135/1710"] "; amended " ["Pub. L. 119–60, div. G, title LXXV, § 7521" -> "/us/pl/119/60/dG/tLXXV/s7521"] ", Dec. 18, 2025, " ["139 Stat. 1813" -> "/us/stat/139/1813"] ".)"
+  note "/us/usc/t10/s1562a/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a). " ["Pub. L. 119–60, § 7521(1)" -> "/us/pl/119/60/s7521/1"] ", designated existing provisions as par. (1), inserted heading, and added par. (2)."
+    p "Subsec. (b). " ["Pub. L. 119–60, § 7521(2)(A)" -> "/us/pl/119/60/s7521/2/A"] ", inserted “and the Commandant of the Coast Guard” after “Secretary” in introductory provisions."
+    p "Subsec. (b)(4). " ["Pub. L. 119–60, § 7521(2)(C)" -> "/us/pl/119/60/s7521/2/C"] ", struck out “Department of Defense” before “component”."
+    p "Subsec. (b)(8). " ["Pub. L. 119–60, § 7521(2)(B)" -> "/us/pl/119/60/s7521/2/B"] ", inserted “or with respect to the Coast Guard, the component designated by the Commandant of the Coast Guard” before period at end."
+    p "Subsec. (c)(2)(A). " ["Pub. L. 119–60, § 7521(3)(A)" -> "/us/pl/119/60/s7521/3/A"] ", inserted “, the Inspector General of the Department of Homeland Security,” before “or any other inspector general”."
+    p "Subsec. (c)(2)(D). " ["Pub. L. 119–60, § 7521(3)(B)" -> "/us/pl/119/60/s7521/3/B"] ", substituted “armed force” for “military”."
+    p "Subsec. (c)(2)(E). " ["Pub. L. 119–60, § 7521(3)(C)" -> "/us/pl/119/60/s7521/3/C"] ", inserted “or department in which the Coast Guard is operating when not operating as a service in the Navy for members of the Coast Guard” after “Department of Defense”."
+    hash "92489b1e79242b3a161b6c073e7fd39fbb9be4bdfe0fe9b9d607b2861469f0f6"
+  }
   definition "/us/usc/t10/s1562a/c" {
     term "covered allegation of retaliation"
     kind means
@@ -130,8 +154,8 @@ module "/us/usc/t10/s1562a" {
     basis enacted
   }
   layers {
-    operative "258cc95073152684694d9c38f5cef9a481219f0a06622e120afd74e1c1e56e05"
+    operative "4de45d3d2a70ec0cdfe07b5e8d092e332ff429bec43c0b7dfda7b04d05dcadc9"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "2999e29f15748d3c28f0f6cbaaea20a49cb3ecb5b0991cbcc149a58ad1529630"
+    editorial "292f7d3951ccd124fd53d9de7e5d58c075336f2f6c456153b514c6a8d404b1bc"
   }
 }

@@ -1,0 +1,37 @@
+edition 2
+module "/us/usc/t10/stA/ptVI/sptB/ch606/schI" {
+  within "/us/usc/t10/stA/ptVI/sptB/ch606"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptVI/sptB/ch606/schI" subchapter {
+    num "I" "SUBCHAPTER I—"
+    heading "PERSONNEL MANAGEMENT"
+    member "/us/usc/t10/s6241"
+    member "/us/usc/t10/s6242"
+    member "/us/usc/t10/s6243"
+    member "/us/usc/t10/s6244"
+    hash "65ee65013dfdc679b0b297ceb09348ce560a3a8c5bdf6f61c91fff78b242fd9f"
+  }
+  note "/us/usc/t10/stA/ptVI/sptB/ch606/schI/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Subchapter analysis added pursuant to operation of " ["section 102 of this title" -> "/us/usc/t10/s102"] "."
+    hash "31e9f72743981582a0b1072428bedc2b62255a787798f1d28cd2182806ac413c"
+  }
+  note "/us/usc/t10/stA/ptVI/sptB/ch606/schI/note/statutoryNotes/pl.119.60/national-security-positions-within-the-department-of-energy" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "National Security Positions Within the Department of Energy"
+    p ["Pub. L. 119–60, div. C, title XXXI, § 3127" -> "/us/pl/119/60/dC/tXXXI/s3127"] ", Dec. 18, 2025, " ["139 Stat. 1470" -> "/us/stat/139/1470"] ", provided that:"
+    quoted "/us/pl/119/60/dC/tXXXI/s3127" {
+      p "“The Secretary of Energy shall treat any position in the Department of Energy which requires the performance of duties funded with amounts from subfunctional category 053, atomic energy defense activities, as a position necessary to fulfill the national security responsibilities of the Department of Energy.”"
+    }
+    hash "db5deb7688bb5123cc966d0076a07923dcea5a01d0aac72bb57c596cf375bc6c"
+  }
+  layers {
+    operative "65ee65013dfdc679b0b297ceb09348ce560a3a8c5bdf6f61c91fff78b242fd9f"
+    enacted "8277156df77beefd1cc3d79ec55ce507390a65ae8f9956ba349d02188443ab05"
+    editorial "0e9684a192965cd3229a35e460783d9883ac98cf8f9014cb10f5da6cd49fa8fc"
+  }
+}

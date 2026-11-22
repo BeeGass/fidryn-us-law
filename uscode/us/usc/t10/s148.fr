@@ -64,17 +64,22 @@ module "/us/usc/t10/s148" {
           }
           provision "/us/usc/t10/s148/c/1/B/ii" clause {
             num "ii" "(ii)"
-            content "to inform the program objective memorandum process; and"
-            hash "3e382e39b6dd60e38f892f0bc241d3684ad7cba986ad2bb78b8247e018dcfe62"
+            content "to inform the program objective memorandum process;"
+            hash "c78c458cf55ac324bfdd334bcac0af2a1d4d6f4d2810e1a5d01efb1bcb67622d"
           }
-          hash "10ca6575f376de490992028168f37683b9e89ae26844f9d47e0a998c2fb2aeab"
+          hash "0082ba79643ada8d103e7acc60143b5ec31da5d278c7113e4c6a208f74af2691"
         }
         provision "/us/usc/t10/s148/c/1/C" subparagraph {
           num "C" "(C)"
-          content "identifying any shortfalls in the supply chain for energetic materials and developing plans to alleviate any shortfalls through the expansion of the energetic materials industrial base to include critical contractors, subcontractors, and suppliers."
-          hash "de79a714713fe9b86d515c636f29f3793dae18d4b961e554f6800ca1b1be40e5"
+          content "identifying any shortfalls in the supply chain for energetic materials and developing plans to alleviate any shortfalls through the expansion of the energetic materials industrial base to include critical contractors, subcontractors, and suppliers; and"
+          hash "aa9feee72ade57d6c506fe6ec1de39186dd16bca2832d66954dee7f9a9d0c049"
         }
-        hash "763a48567b229e88ff5435c593fa3b57ad683e843c8b00be622487097190bad5"
+        provision "/us/usc/t10/s148/c/1/D" subparagraph {
+          num "D" "(D)"
+          content "identifying raw material waste produced during the explosives manufacturing process and developing plans to reduce waste and optimize production."
+          hash "952a4347865e1e20adc7a9fb3c19ec46e7a854bbea91998739ce701aca4931d7"
+        }
+        hash "1f9f42e61b418ac2d7767850ba562a9adda38611aa50ea175d47eb240beb65b6"
       }
       provision "/us/usc/t10/s148/c/2" paragraph {
         num "2" "(2)"
@@ -141,7 +146,7 @@ module "/us/usc/t10/s148" {
         content "Carry out such other responsibilities relating to energetic materials as the Secretary shall specify."
         hash "9ead10c957a931abe9072ae42b2b4033532fd649a3b544539fbc7896407e8ea8"
       }
-      hash "8df10906345b1e71c6c80b16ec96fc940a86afab479447116d31f0fd532a7e1e"
+      hash "67422cfafd9df9efb9c443ad2ddabfd4ecfa4d7a99906cb321294f74d0b75705"
     }
     provision "/us/usc/t10/s148/d" subsection {
       num "d" "(d)"
@@ -184,15 +189,16 @@ module "/us/usc/t10/s148" {
       }
       hash "f2b7fc33524945048fc75f5e7af313167b999b452c69225ad23b01162c2286c2"
     }
-    hash "23d7ff8198ece68533230f2a8a1071e008b03f791e515e082862f60a46275d67"
+    hash "cf240bed841d2275ea61b93386cf293d06ffa85915149c53df1e91421cb4bb79"
   }
-  credit "(Added " ["Pub. L. 118–31, div. A, title II, § 241(a)" -> "/us/pl/118/31/dA/tII/s241/a"] ", Dec. 22, 2023, " ["137 Stat. 205" -> "/us/stat/137/205"] "; amended " ["Pub. L. 118–159, div. A, title II, § 211" -> "/us/pl/118/159/dA/tII/s211"] ", Dec. 23, 2024, " ["138 Stat. 1823" -> "/us/stat/138/1823"] ".)"
-  note "/us/usc/t10/s148/note/editorialNotes/pl.118.159/amendments" editorial {
+  credit "(Added " ["Pub. L. 118–31, div. A, title II, § 241(a)" -> "/us/pl/118/31/dA/tII/s241/a"] ", Dec. 22, 2023, " ["137 Stat. 205" -> "/us/stat/137/205"] "; amended " ["Pub. L. 118–159, div. A, title II, § 211" -> "/us/pl/118/159/dA/tII/s211"] ", Dec. 23, 2024, " ["138 Stat. 1823" -> "/us/stat/138/1823"] "; " ["Pub. L. 119–60, div. A, title II, § 251" -> "/us/pl/119/60/dA/tII/s251"] ", Dec. 18, 2025, " ["139 Stat. 800" -> "/us/stat/139/800"] ".)"
+  note "/us/usc/t10/s148/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (c)(1)(D). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added subpar. (D)."
     p "2024—Subsec. (d). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " amended subsec. (d) generally. Prior to amendment, text read as follows: “The Secretary of Defense shall ensure that the Office is budgeted for and funded in a manner sufficient to ensure the Office has the staff and other resources necessary to effectively carry out the responsibilities specified in subsection (c).”"
-    hash "b0b41226f30cc71143434ca8652b8658b78dbb9e69c95525315fa188a9188930"
+    hash "797941971f318b312e2c707f73cb760528ca7fe274c5d5928cdcac656ff7e61a"
   }
   definition "/us/usc/t10/s148/e" {
     term "energetic materials"
@@ -202,8 +208,8 @@ module "/us/usc/t10/s148" {
     basis enacted
   }
   layers {
-    operative "23d7ff8198ece68533230f2a8a1071e008b03f791e515e082862f60a46275d67"
+    operative "cf240bed841d2275ea61b93386cf293d06ffa85915149c53df1e91421cb4bb79"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "42a84bc6ad38e71e3060b9c08d273c9c40350a5b38dc6566a8797f85cbb24487"
+    editorial "dc73ec603e7b04f496e181c4ff18a0b8875a869000ff7bb94e257ad6bb5e9c2d"
   }
 }

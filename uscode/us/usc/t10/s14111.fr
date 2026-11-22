@@ -25,7 +25,22 @@ module "/us/usc/t10/s14111" {
         content "In the case of an officer recommended by a selection board for promotion to a grade below brigadier general or rear admiral (lower half), the name of the officer may also be removed from the report of the selection board by the Secretary of Defense or the Deputy Secretary of Defense."
         hash "0f4e37d9149dad49e4276549bbe2bdb6408ba91231b0a530747d26036b4eec7d"
       }
-      hash "cedb68d3e9c9deae9782938e0ed398ca03875448dc2d88c263ae36b5e2ee89df"
+      provision "/us/usc/t10/s14111/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "The Secretary of Defense shall notify the congressional defense committees of the removal of the name of an officer from the report of a selection board by the President or the Secretary or Deputy Secretary of Defense under paragraph (1) or paragraph (2), respectively, for any reason other than misconduct—"
+        provision "/us/usc/t10/s14111/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "not later than 30 days after the name of an officer is removed; and"
+          hash "5b4a501dd430f748f3b16f69324d64e9cb8b362e6a76aa1653e4deb8347a4352"
+        }
+        provision "/us/usc/t10/s14111/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "prior to submission to the Senate of a promotion list with respect to such report pursuant to " ["section 12203 of this title" -> "/us/usc/t10/s12203"] "."
+          hash "c528f2cd33838f12b28e5ea26857f49bb5e2307fadfb348ebb002e93660a6822"
+        }
+        hash "240cdfdd241e6206d4e37796afee9362c274d1b35b2c9aa50c9efa00246a260c"
+      }
+      hash "9da1d072e5914af6addd18de2b64f59213adee123aa136b6625f35068be02892"
     }
     provision "/us/usc/t10/s14111/c" subsection {
       num "c" "(c)"
@@ -33,9 +48,9 @@ module "/us/usc/t10/s14111" {
       content "If the Secretary of a military department or the Secretary of Defense makes a recommendation under this section that the name of an officer be removed from the report of a promotion board and the recommendation is accompanied by information that was not presented to that promotion board, that information shall be made available to that officer. The officer shall then be afforded a reasonable opportunity to submit comments on that information to the officials making the recommendation and the officials reviewing the recommendation. If an eligible officer cannot be given access to such information because of its classification status, the officer shall, to the maximum extent practicable, be provided with an appropriate summary of the information."
       hash "4fa743304b742358ad81c575c9554c034291835e54ab38209367c69920c90c6c"
     }
-    hash "91166c53e8cd9ff5e5c1d8f07f475de0964c241cbac1855b91305db70b9bd304"
+    hash "efedf60c7e4854a89eaf88b0706ef8b019992fb7db730546c08f48731957f9ed"
   }
-  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1611" -> "/us/pl/103/337/dA/tXVI/s1611"] ", Oct. 5, 1994, " ["108 Stat. 2929" -> "/us/stat/108/2929"] "; amended " ["Pub. L. 109–364, div. A, title V, § 513(b)" -> "/us/pl/109/364/dA/tV/s513/b"] ", Oct. 17, 2006, " ["120 Stat. 2185" -> "/us/stat/120/2185"] ".)"
+  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1611" -> "/us/pl/103/337/dA/tXVI/s1611"] ", Oct. 5, 1994, " ["108 Stat. 2929" -> "/us/stat/108/2929"] "; amended " ["Pub. L. 109–364, div. A, title V, § 513(b)" -> "/us/pl/109/364/dA/tV/s513/b"] ", Oct. 17, 2006, " ["120 Stat. 2185" -> "/us/stat/120/2185"] "; " ["Pub. L. 119–60, div. A, title V, § 503(b)" -> "/us/pl/119/60/dA/tV/s503/b"] ", Dec. 18, 2025, " ["139 Stat. 855" -> "/us/stat/139/855"] ".)"
   note "/us/usc/t10/s14111/note/editorialNotes/pl.103.337/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -43,12 +58,13 @@ module "/us/usc/t10/s14111" {
     p "Provisions similar to those in subsecs. (a) and (b) of this section were contained in section 5898(b) and (c) of this title, prior to repeal by " ["Pub. L. 103–337, § 1629(b)(2)" -> "/us/pl/103/337/s1629/b/2"] "."
     hash "237a7ac3a46d9b7c00d7f7eb6373120da998c37a6185c68ba67bbd61cf31b228"
   }
-  note "/us/usc/t10/s14111/note/editorialNotes/pl.109.364/amendments" editorial {
+  note "/us/usc/t10/s14111/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (b)(3). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added par. (3)."
     p "2006—Subsec. (b). " ["Pub. L. 109–364" -> "/us/pl/109/364"] " designated existing provisions as par. (1), substituted “Except as provided in paragraph (2), the” for “The”, and added par. (2)."
-    hash "991034814f930a21effc72bdbb6bd858195ee88c07b7f3fd1232e18e99794149"
+    hash "e9df090de35997d1130e925bfa3e32a18aff735119d18d31c9a12338583bf265"
   }
   note "/us/usc/t10/s14111/note/statutoryNotes/pl.109.364/effective-date-of-2006-amendment" editorial {
     group statutoryNotes
@@ -72,8 +88,8 @@ module "/us/usc/t10/s14111" {
     hash "74a108c008e48d3b4ea9b11ea306624b6bcd6e0689aedbeb263f31f85fcc3d59"
   }
   layers {
-    operative "91166c53e8cd9ff5e5c1d8f07f475de0964c241cbac1855b91305db70b9bd304"
+    operative "efedf60c7e4854a89eaf88b0706ef8b019992fb7db730546c08f48731957f9ed"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "643dfe6080e39d89fdddb7681a2f8146063d52727aa4549f1dc56a3a906835f3"
+    editorial "886a597fd459fbc309750d85b2732ca0d3e9c7499a6e8518c9ed1bd4a7c4dba9"
   }
 }

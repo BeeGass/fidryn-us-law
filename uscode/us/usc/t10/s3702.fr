@@ -16,29 +16,39 @@ module "/us/usc/t10/s3702" {
         chapeau "An offeror for a prime contract under a chapter 137 legacy provision to be entered into using procedures other than sealed-bid procedures that is only expected to receive one bid shall be required to submit cost or pricing data before the award of a contract if—"
         provision "/us/usc/t10/s3702/a/1/A" subparagraph {
           num "A" "(A)"
-          content "in the case of a prime contract entered into after June 30, 2018, the price of the contract to the United States is expected to exceed $2,000,000; and"
-          hash "e79d2d66eb5e5fca9bd5dad53854ffecf4af249db960a620a3b0dacd89a54510"
+          content "in the case of a prime contract entered into after June 30, 2026, the price of the contract to the United States is expected to exceed $10,000,000; and"
+          hash "72c20b328835980c0011cc6faf1865ad866273b8893600c86d92b35dff2cce48"
         }
         provision "/us/usc/t10/s3702/a/1/B" subparagraph {
           num "B" "(B)"
-          content "in the case of a prime contract entered into on or before June 30, 2018, the price of the contract to the United States is expected to exceed $750,000."
-          hash "3c39ced3fa71a5bad2a4fd1913e2cbcd55106a8f858780aff1ff8a94a4c5af6e"
+          content "in the case of a prime contract entered into on or before June 30, 2026, the price of the contract to the United States is expected to exceed $2,000,000."
+          hash "0403d66359aade1a2ffab42b608792e9f2d8e05b04ef971a0cb26811dab3fa9e"
         }
-        hash "5e2f3252dcc7b5cdd25ad0e67791f05aa4f600a4aa387e045ac3ae029eef1e43"
+        hash "d22f49770356f28cdc5b5cdada56d3d2b1592e6feb0a226c8cdcb0df0c9d420b"
       }
       provision "/us/usc/t10/s3702/a/2" paragraph {
         num "2" "(2)"
         heading "Contractor.—"
-        content "The contractor for a prime contract under a chapter 137 legacy provision shall be required to submit cost or pricing data before the pricing of a change or modification to the contract if the price adjustment is expected to exceed $2,000,000."
-        hash "576944d4b1348b3edfe41fd2924810e786dcc984f7ceac408b81abb625895eea"
+        content "The contractor for a prime contract under a chapter 137 legacy provision shall be required to submit cost or pricing data before the pricing of a change or modification to the contract if the price adjustment is expected to exceed $10,000,000."
+        hash "08b5780ff8fd35ed596e4374ca09a8c3b03723935a9ebeaccd4ed96e2fee2e71"
       }
       provision "/us/usc/t10/s3702/a/3" paragraph {
         num "3" "(3)"
         heading "Offeror for subcontract.—"
         provision "/us/usc/t10/s3702/a/3/A" subparagraph {
           num "A" "(A)"
-          content "An offeror for a subcontract (at any tier) of a contract under this chapter shall be required to submit cost or pricing data before the award of the subcontract if the prime contractor and each higher-tier subcontractor have been required to make available cost or pricing data under this chapter and the price of the subcontract is expected to exceed $2,000,000."
-          hash "3443b07e003b529d2a3f915a77322e3637b673840bd2c5959e3453ad58e63bd7"
+          chapeau "An offeror for a subcontract (at any tier) of a contract under this chapter shall be required to submit cost or pricing data before the award of the subcontract if the prime contractor and each higher-tier subcontractor have been required to make available cost or pricing data under this chapter and—"
+          provision "/us/usc/t10/s3702/a/3/A/i" clause {
+            num "i" "(i)"
+            content "in the case of a prime contract entered into after June 30, 2026, the price of the subcontract is expected to exceed $10,000,000; or"
+            hash "6e71b2f94eb7cf612a5c47b75060863ba1cf8550ddbede1029b8d030350103ad"
+          }
+          provision "/us/usc/t10/s3702/a/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "in the case of a prime contract entered into on or before June 30, 2026, the price of the subcontract is expected to exceed $2,000,000.." mark "1" 1
+            hash "974abb9b733f15b66024ce7b4bc1aa7f20cb0296028669800ce0820a805b50e7"
+          }
+          hash "b093cb7bc5b59a4dcdfcbd16fe401df1ab0de7f1f3194305e64110796474744c"
         }
         provision "/us/usc/t10/s3702/a/3/B" subparagraph {
           num "B" "(B)"
@@ -64,17 +74,17 @@ module "/us/usc/t10/s3702" {
           }
           provision "/us/usc/t10/s3702/a/3/B/ii" clause {
             num "ii" "(ii)"
-            content "The submission of prices paid under clause (i) by an offereor" mark "1" 1 " with respect to a subcontract shall be deemed to be the submission of cost or pricing data by such offeror with respect to such subcontract as required by subparagraph (A) if a contracting officer of the Department of Defense determines that the prices submitted under such clause are fair and reasonable based on supported cost or pricing data within the last 12 months."
-            hash "bfed124b9f8bc2021dae893b3aa8979bbcf8cbc54dc27c471118ca0d480f3f62"
+            content "The submission of prices paid under clause (i) by an offeror with respect to a subcontract shall be deemed to be the submission of cost or pricing data by such offeror with respect to such subcontract as required by subparagraph (A) if a contracting officer of the Department of Defense determines that the prices submitted under such clause are fair and reasonable based on supported cost or pricing data within the last 12 months."
+            hash "93495b26410e5387323083e174681a8faab79728e83677b05a08fa71b917cb56"
           }
           provision "/us/usc/t10/s3702/a/3/B/iii" clause {
             num "iii" "(iii)"
             content "In this subparagraph, the term “covered goods and services” means, with respect to an offeror for a subcontract (at any tier), the goods and services such offeror would provide under such subcontract."
             hash "e73aae51f6fe5f74a9b2143c85e162e7ffdac919512484bc1f2faeef8f4857ff"
           }
-          hash "ab2c1f31395784e1c9ee3598a8b8d83ad2fb30cb561e97b98da6797d2fe5894e"
+          hash "75c899b03b5671f3b73aea2cb4c24958a834a23916c3b2723f6a8834a0485fb9"
         }
-        hash "05fec5ce26f95fdf68961a9ee8f69638373e193a84f4bf0e7b028d9d89fbbe4a"
+        hash "f405e79e377a2b4a3682db4cb61595448f04bda7188713554f2cd5d5cae50e13"
       }
       provision "/us/usc/t10/s3702/a/4" paragraph {
         num "4" "(4)"
@@ -82,7 +92,7 @@ module "/us/usc/t10/s3702" {
         content "The subcontractor for a subcontract covered by paragraph (3) shall be required to submit cost or pricing data before the pricing of a change or modification to the subcontract if the price adjustment is expected to exceed $2,000,000."
         hash "cc6468875563d1a765d219642a84f5afa5bfd27340136a13b00a45a57e646599"
       }
-      hash "1a7a39e9691df2d9409caa9c0137b52dc8d154cc328cae8a9eaf811e3fbb59f5"
+      hash "ed5c474bbb3e774809bdbf7bd34fc6b7c402c45c2ce42625b67fd205e329b678"
     }
     provision "/us/usc/t10/s3702/b" subsection {
       num "b" "(b)"
@@ -130,9 +140,9 @@ module "/us/usc/t10/s3702" {
       content "Effective on October 1 of each year that is divisible by 5, each amount set forth in subsection (a) shall be adjusted in accordance with " ["section 1908 of title 41" -> "/us/usc/t41/s1908"] "."
       hash "8e4c96c2e0343c997754652176b6d108b2986bc947c1f0e53bf42a6d7a3345c8"
     }
-    hash "4186f15528284a2ea7dc750a6b95b5bd94dbe297640b9757ac09c5062eb34bf0"
+    hash "7819d81d327825603b10f3ad0404c747be22f89b1e4b47a8ca680caf1b0a7b7e"
   }
-  credit "(Added and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1831(a)" -> "/us/pl/116/283/dA/tXVIII/s1831/a"] ", (c), Jan. 1, 2021, " ["134 Stat. 4209" -> "/us/stat/134/4209"] "; " ["Pub. L. 117–81, div. A, title VIII, § 804(b)" -> "/us/pl/117/81/dA/tVIII/s804/b"] ", title XVII, § 1701(b)(10)(B)–(G), (c)(3), Dec. 27, 2021, " ["135 Stat. 1816" -> "/us/stat/135/1816"] ", 2133, 2134, 2136; " ["Pub. L. 118–31, div. A, title XVIII, § 1801(a)(29)" -> "/us/pl/118/31/dA/tXVIII/s1801/a/29"] ", Dec. 22, 2023, " ["137 Stat. 684" -> "/us/stat/137/684"] "; " ["Pub. L. 118–159, div. A, title VIII, § 815" -> "/us/pl/118/159/dA/tVIII/s815"] ", Dec. 23, 2024, " ["138 Stat. 1980" -> "/us/stat/138/1980"] ".)"
+  credit "(Added and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1831(a)" -> "/us/pl/116/283/dA/tXVIII/s1831/a"] ", (c), Jan. 1, 2021, " ["134 Stat. 4209" -> "/us/stat/134/4209"] "; " ["Pub. L. 117–81, div. A, title VIII, § 804(b)" -> "/us/pl/117/81/dA/tVIII/s804/b"] ", title XVII, § 1701(b)(10)(B)–(G), (c)(3), Dec. 27, 2021, " ["135 Stat. 1816" -> "/us/stat/135/1816"] ", 2133, 2134, 2136; " ["Pub. L. 118–31, div. A, title XVIII, § 1801(a)(29)" -> "/us/pl/118/31/dA/tXVIII/s1801/a/29"] ", Dec. 22, 2023, " ["137 Stat. 684" -> "/us/stat/137/684"] "; " ["Pub. L. 118–159, div. A, title VIII, § 815" -> "/us/pl/118/159/dA/tVIII/s815"] ", Dec. 23, 2024, " ["138 Stat. 1980" -> "/us/stat/138/1980"] "; " ["Pub. L. 119–60, div. A, title XVII, § 1701(a)(25)" -> "/us/pl/119/60/dA/tXVII/s1701/a/25"] ", title XVIII, § 1804(c), Dec. 18, 2025, " ["139 Stat. 1209" -> "/us/stat/139/1209"] ", 1234.)"
   note "/us/usc/t10/s3702/note/editorialNotes/pl.116.283/codification" editorial {
     group editorialNotes
     topic "codification"
@@ -140,10 +150,17 @@ module "/us/usc/t10/s3702" {
     p "The text of subsec. (a) of " ["section 2306a of this title" -> "/us/usc/t10/s2306a"] ", which was transferred to this section and amended by " ["Pub. L. 116–283, § 1831(c)" -> "/us/pl/116/283/s1831/c"] ", was based on " ["Pub. L. 99–500, § 101(c) [title X, § 952(a)]" -> "/us/pl/99/500/s101/c/tX/s952/a"] ", Oct. 18, 1986, " ["100 Stat. 1783–82" -> "/us/stat/100/1783-82"] ", 1783–166, and " ["Pub. L. 99–591, § 101(c) [title X, § 952(a)]" -> "/us/pl/99/591/s101/c/tX/s952/a"] ", Oct. 30, 1986, " ["100 Stat. 3341–82" -> "/us/stat/100/3341-82"] ", 3341–166; " ["Pub. L. 99–661, div. A, title IX" -> "/us/pl/99/661/dA/tIX"] ", formerly title IV, § 952(a), Nov. 14, 1986, " ["100 Stat. 3945" -> "/us/stat/100/3945"] ", renumbered title IX, " ["Pub. L. 100–26, § 3(5)" -> "/us/pl/100/26/s3/5"] ", Apr. 21, 1987, " ["101 Stat. 273" -> "/us/stat/101/273"] "; " ["Pub. L. 100–180, div. A, title VIII, § 804(b)(1)" -> "/us/pl/100/180/dA/tVIII/s804/b/1"] ", Dec. 4, 1987, " ["101 Stat. 1125" -> "/us/stat/101/1125"] "; " ["Pub. L. 101–510, div. A, title VIII, § 803(a)(1)" -> "/us/pl/101/510/dA/tVIII/s803/a/1"] ", Nov. 5, 1990, " ["104 Stat. 1589" -> "/us/stat/104/1589"] "; " ["Pub. L. 102–25, title VII, § 701(b)" -> "/us/pl/102/25/tVII/s701/b"] ", Apr. 6, 1991, " ["105 Stat. 113" -> "/us/stat/105/113"] "; " ["Pub. L. 102–190, div. A, title VIII, § 804(a)" -> "/us/pl/102/190/dA/tVIII/s804/a"] "–(c)(1), Dec. 5, 1991, " ["105 Stat. 1415" -> "/us/stat/105/1415"] ", 1416; " ["Pub. L. 103–355, title I" -> "/us/pl/103/355/tI"] ", §§ 1201, 1202(b), Oct. 13, 1994, " ["108 Stat. 3273" -> "/us/stat/108/3273"] ", 3274; " ["Pub. L. 105–85, div. A, title X, § 1073(a)(46)" -> "/us/pl/105/85/dA/tX/s1073/a/46"] ", Nov. 18, 1997, " ["111 Stat. 1902" -> "/us/stat/111/1902"] "; " ["Pub. L. 105–261, div. A, title VIII, § 805(a)" -> "/us/pl/105/261/dA/tVIII/s805/a"] ", Oct. 17, 1998, " ["112 Stat. 2083" -> "/us/stat/112/2083"] "; " ["Pub. L. 114–328, div. A, title VIII, § 822(1)" -> "/us/pl/114/328/dA/tVIII/s822/1"] ", Dec. 23, 2016, " ["130 Stat. 2276" -> "/us/stat/130/2276"] "; " ["Pub. L. 115–91, div. A, title VIII, § 811(a)(1)" -> "/us/pl/115/91/dA/tVIII/s811/a/1"] ", Dec. 12, 2017, " ["131 Stat. 1459" -> "/us/stat/131/1459"] "; " ["Pub. L. 116–283, div. A, § 814(a)(1)" -> "/us/pl/116/283/dA/s814/a/1"] ", Jan. 1, 2021, " ["134 Stat. 3479" -> "/us/stat/134/3479"] "; " ["Pub. L. 117–81, div. A, title VIII, § 804(a)" -> "/us/pl/117/81/dA/tVIII/s804/a"] ", Dec. 27, 2021, " ["135 Stat. 1816" -> "/us/stat/135/1816"] ". " ["Pub. L. 99–500" -> "/us/pl/99/500"] ", " ["Pub. L. 99–591" -> "/us/pl/99/591"] ", and " ["Pub. L. 99–661" -> "/us/pl/99/661"] " added identical sections. " ["Pub. L. 99–591" -> "/us/pl/99/591"] " is a corrected version of " ["Pub. L. 99–500" -> "/us/pl/99/500"] "."
     hash "03cfa8cd8fdc0e0e2e2ac0d036bd3679fa9b2af0f41c4f2485fb2942f98d7190"
   }
-  note "/us/usc/t10/s3702/note/editorialNotes/pl.118.159/amendments" editorial {
+  note "/us/usc/t10/s3702/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(1)(A). " ["Pub. L. 119–60, § 1804(c)(1)(B)" -> "/us/pl/119/60/s1804/c/1/B"] ", substituted “$10,000,000” for “$2,000,000”."
+    p ["Pub. L. 119–60, § 1804(c)(1)(A)" -> "/us/pl/119/60/s1804/c/1/A"] ", substituted “June 30, 2026” for “June 30, 2018”."
+    p "Subsec. (a)(1)(B). " ["Pub. L. 119–60, § 1804(c)(1)(C)" -> "/us/pl/119/60/s1804/c/1/C"] ", substituted “$2,000,000” for “$750,000”."
+    p ["Pub. L. 119–60, § 1804(c)(1)(A)" -> "/us/pl/119/60/s1804/c/1/A"] ", substituted “June 30, 2026” for “June 30, 2018”."
+    p "Subsec. (a)(2). " ["Pub. L. 119–60, § 1804(c)(2)" -> "/us/pl/119/60/s1804/c/2"] ", substituted “$10,000,000” for “$2,000,000”."
+    p "Subsec. (a)(3)(A). " ["Pub. L. 119–60, § 1804(c)(3)" -> "/us/pl/119/60/s1804/c/3"] ", substituted “chapter and—” and cls. (i) and (ii) for “chapter and the price of the subcontract is expected to exceed $2,000,000”."
+    p "Subsec. (a)(3)(B)(ii). " ["Pub. L. 119–60, § 1701(a)(25)" -> "/us/pl/119/60/s1701/a/25"] ", substituted “offeror” for “offereor”."
     p "2024—Subsec. (a)(3). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " designated existing provisions as subpar. (A) and added subpar. (B)."
     p "2023—Subsec. (a)(4). " ["Pub. L. 118–31, § 1801(a)(29)(A)" -> "/us/pl/118/31/s1801/a/29/A"] ", substituted “paragraph (3)” for “subparagraph (C)”."
     p "Subsec. (f). " ["Pub. L. 118–31, § 1801(a)(29)(B)" -> "/us/pl/118/31/s1801/a/29/B"] ", substituted “paragraphs (1) and (2) of such subsection” for “subparagraphs (B) and (C) of such paragraph”."
@@ -168,7 +185,7 @@ module "/us/usc/t10/s3702" {
     p ["Pub. L. 116–283, § 1831(c)(8)(B)" -> "/us/pl/116/283/s1831/c/8/B"] ", substituted “subsection (a)” for “paragraph (1)”."
     p ["Pub. L. 116–283, § 1831(c)(8)(A)" -> "/us/pl/116/283/s1831/c/8/A"] ", as amended by " ["Pub. L. 117–81, § 804(b)" -> "/us/pl/117/81/s804/b"] ", inserted heading."
     p "Subsec. (g). " ["Pub. L. 116–283, § 1831(c)(9)" -> "/us/pl/116/283/s1831/c/9"] ", after redesignation of " ["section 2306a(a)(7) of this title" -> "/us/usc/t10/s2306a/a/7"] " as subsec. (g) of this section, inserted heading and substituted “subsection (a)” for “paragraph (1)”."
-    hash "b30f973612648eba15c8cd85bb3e8b24fbb5c1df8299ffea97a3e2ed03d3c8ef"
+    hash "69a4ed802ad8963b63382a7dd1d33199917a9e2af354877527e2e594348954df"
   }
   note "/us/usc/t10/s3702/note/statutoryNotes/pl.117.81/effective-date-of-2021-amendment" editorial {
     group statutoryNotes
@@ -277,7 +294,7 @@ module "/us/usc/t10/s3702" {
     hash "c6969af411ad2d4a711cd3362061af4bd15de7606573f701a8ee072744f8816e"
   }
   footnote 1 "1" {
-    p "So in original. Probably should be “offeror”."
+    p "So in original."
   }
   definition "/us/usc/t10/s3702/a/3/B/iii" {
     term "covered goods and services"
@@ -287,8 +304,8 @@ module "/us/usc/t10/s3702" {
     basis enacted
   }
   layers {
-    operative "4186f15528284a2ea7dc750a6b95b5bd94dbe297640b9757ac09c5062eb34bf0"
+    operative "7819d81d327825603b10f3ad0404c747be22f89b1e4b47a8ca680caf1b0a7b7e"
     enacted "9956f1689d759d3026c4cd325b6419f8064ed26b01d85cf6217de8cb13d59af6"
-    editorial "8f4f186647bf3b3ff2e9f70c63e5a9a1ccf828dcfc9d2d1bec651cf0bb7ca02a"
+    editorial "7d421eded509ea2ae9dc9efd3258c91db99889ada41d76cf7a0bd9e9e3949149"
   }
 }

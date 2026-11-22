@@ -12,21 +12,21 @@ module "/us/usc/t10/s2680" {
       chapeau "Beginning in fiscal year 2027, and each fiscal year thereafter, each Secretary of a military department shall—"
       provision "/us/usc/t10/s2680/a/1" paragraph {
         num "1" "(1)"
-        content "calculate (in accordance with subsection (b)) the cumulative plant replacement value of the total inventory of facilities on each military installation under the jurisdiction of the Secretary concerned; and"
-        hash "865c6afdd5b9287e2e0c242894b4e1d55c827b3991197402767d1e490c4a1b3d"
+        content "calculate (in accordance with subsection (b)) the cumulative plant replacement value of the total inventory of covered facilities on each military installation under the jurisdiction of the Secretary concerned; and"
+        hash "c586afd6d4470394972073b7465329ae2c3eff0d72c6b476f19726a9e35feb80"
       }
       provision "/us/usc/t10/s2680/a/2" paragraph {
         num "2" "(2)"
         content "invest in the budget for facilities sustainment, restoration, and modernization of that military department, a total amount equal to not less than the percentage specified in subsection (c) of the cumulative plant replacement value described in paragraph (1)."
         hash "fd9dc29821dbd3265975c65466a91129294be023dfeaabdcb57a39acc14279da"
       }
-      hash "f101c33b31ade73f3a1f7551114f3f1efc3ee8ffae47fc2afdb95b663e581638"
+      hash "1fceb70315beb238fde62fdb34df1fdd6c84343bfa4eadb933251abbf9cef978"
     }
     provision "/us/usc/t10/s2680/b" subsection {
       num "b" "(b)"
       heading "Exclusion.—"
-      content "In making any calculation pursuant to paragraph (1) of subsection (a), each Secretary of a military department shall exclude any facility under the jurisdiction of such Secretary that is scheduled for demolition during the two-year period beginning after the date of such calculation."
-      hash "9b2de86bb46842949aa0e8789a2502a4cb03cee726c035b14fed03c8f0d2fbb6"
+      content "In making any calculation pursuant to paragraph (1) of subsection (a), each Secretary of a military department shall exclude any covered facility under the jurisdiction of such Secretary that is scheduled for demolition during the two-year period beginning after the date of such calculation."
+      hash "28280d6a09b785f01ce08e918e162fb2dac65db9984503790f1701761809fbe4"
     }
     provision "/us/usc/t10/s2680/c" subsection {
       num "c" "(c)"
@@ -65,20 +65,85 @@ module "/us/usc/t10/s2680" {
       }
       provision "/us/usc/t10/s2680/d/2" paragraph {
         num "2" "(2)"
-        content "a list of facilities under the jurisdiction of that Secretary, disaggregated by military installation and location, that are scheduled for demolition during the two-year period beginning after the date of the submission of such budget, which shall include cost and schedule estimates."
-        hash "f84732447a8cc6bbd97f07ebc4724a6908c126d9f3e8f5d5fee16105d994d42c"
+        content "a list of covered facilities under the jurisdiction of that Secretary, disaggregated by military installation and location, that are scheduled for demolition during the two-year period beginning after the date of the submission of such budget, which shall include cost and schedule estimates."
+        hash "c5ba562c3fa82234fdc7dcca77839acb8c16d8778151bd218c6b32b3d1442ccf"
       }
-      hash "377a52b9776528656c32addf43a9a42d7231599b5857ff86506627db1d5d7740"
+      hash "14f36caa60f94977564342a6825df0fac766bd7edb3a8f95984b3c50a9b3db9d"
     }
     provision "/us/usc/t10/s2680/e" subsection {
       num "e" "(e)"
-      heading "Plant Replacement Value Defined.—"
-      content "In this section, the term “plant replacement value” means, with respect to a facility, the cost to replace such facility using construction costs (including labor and materials) and standards (including methodologies and codes) in effect as of the date such cost is calculated."
-      hash "d965362aca341c57fe8ebe47f6d5a9177d3581d41a1afcee307f239364f22fcd"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2680/e/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “covered facility” means a facility (as defined in " ["section 2801 of this title" -> "/us/usc/t10/s2801"] "), except that such term does not include—"
+        provision "/us/usc/t10/s2680/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "a facility identified as closed, disposed of, or scheduled for divestment from the inventory of the Department of Defense;"
+          hash "727b3eadb7e37b365d8da36372a7c17bb12a6118e814965d455f795772468d4b"
+        }
+        provision "/us/usc/t10/s2680/e/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "a facility in which the Department does not have a total ownership interest, including—"
+          provision "/us/usc/t10/s2680/e/1/B/i" clause {
+            num "i" "(i)"
+            content "a facility leased by the Department; and"
+            hash "864a9af02765d9db6d6860a59fab2241389ee3d7b39065f110689cf6343bc23b"
+          }
+          provision "/us/usc/t10/s2680/e/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "a facility in which the Department has a lesser property interest under a governing legal instrument; or"
+            hash "1d5153c1d272955ba7138d8e2efedb503ffc65a09cef02a891908c708f07f4ee"
+          }
+          hash "8dc4c0d3800bffa8b80a71b3b4ca2f4e3481de4bedd5f93fb3ca55629ea851b0"
+        }
+        provision "/us/usc/t10/s2680/e/1/C" subparagraph {
+          num "C" "(C)"
+          chapeau "a facility for which the Department uses—"
+          provision "/us/usc/t10/s2680/e/1/C/i" clause {
+            num "i" "(i)"
+            content "nonappropriated funds; or"
+            hash "51ca36138e7b5604dfcadb570eef0f20d6e2ac24eeac5ec0b544892783d68015"
+          }
+          provision "/us/usc/t10/s2680/e/1/C/ii" clause {
+            num "ii" "(ii)"
+            content "amounts appropriated or otherwise made available for military family housing."
+            hash "abddcb216320e5c5ca38aa4f32b70c21c235688de2aa5da0dd6010663ac72078"
+          }
+          hash "85b42989db151baf448d5b8c2adc8f7b1806e80d5c2a34664552f0438512a19c"
+        }
+        hash "8e96f50304c60ba900014f52eb9f312f4cadd548d81f70f49a01b5de105d377d"
+      }
+      provision "/us/usc/t10/s2680/e/2" paragraph {
+        num "2" "(2)"
+        chapeau "The term “plant replacement value” means, with respect to a covered facility, the cost to replace the covered facility using amounts appropriated for facilities sustainment, restoration, and modernization from the following accounts:"
+        provision "/us/usc/t10/s2680/e/2/A" subparagraph {
+          num "A" "(A)"
+          content "Operation and maintenance."
+          hash "273fe8f8747c6cba396f58390703f6567a45f7f9818ed473cc16f78ef5556689"
+        }
+        provision "/us/usc/t10/s2680/e/2/B" subparagraph {
+          num "B" "(B)"
+          content "Military construction."
+          hash "73d85f827ce00ccbc1dd14b32b6ed68121574851b65f5079dd0bd9ad50d1c954"
+        }
+        provision "/us/usc/t10/s2680/e/2/C" subparagraph {
+          num "C" "(C)"
+          content "Research, development, test, and evaluation."
+          hash "4a7c1c50d36c5d8a78dbc857f087f545dd43ad7922701a8de097218f7c97a2a4"
+        }
+        provision "/us/usc/t10/s2680/e/2/D" subparagraph {
+          num "D" "(D)"
+          content "Working capital funds."
+          hash "a7c4d4ee6a3535b0ca73953a93a5c64207a84ddcb4430a1638ce10d00ce84bb1"
+        }
+        hash "8538bd5edcfbd2a1bedbec1a0f3c4f285fd89e0da9c7d454259a5108328af4ea"
+      }
+      hash "f139039ea03aea33f595025c36feeda95e8009cd3f83460a7b701ad830d192ce"
     }
-    hash "9ae899a9c4b3b5670f6fffbfc8f476c53de40aa69bcc3d663874a98729a31372"
+    hash "55c94fee88fdf08de9b4b62fddff7a66aa87189305c0abd3d6f67a61b536d416"
   }
-  credit "(Added " ["Pub. L. 118–159, div. B, title XXVIII, § 2841(a)" -> "/us/pl/118/159/dB/tXXVIII/s2841/a"] ", Dec. 23, 2024, " ["138 Stat. 2262" -> "/us/stat/138/2262"] ".)"
+  credit "(Added " ["Pub. L. 118–159, div. B, title XXVIII, § 2841(a)" -> "/us/pl/118/159/dB/tXXVIII/s2841/a"] ", Dec. 23, 2024, " ["138 Stat. 2262" -> "/us/stat/138/2262"] "; amended " ["Pub. L. 119–60, div. B, title XXVIII, § 2841" -> "/us/pl/119/60/dB/tXXVIII/s2841"] ", Dec. 18, 2025, " ["139 Stat. 1316" -> "/us/stat/139/1316"] ".)"
   note "/us/usc/t10/s2680/note/editorialNotes/pl.102.190/prior-provisions" editorial {
     group editorialNotes
     topic "priorProvisions"
@@ -86,6 +151,16 @@ module "/us/usc/t10/s2680" {
     p "A prior section 2680, added " ["Pub. L. 102–190, div. B, title XXVIII, § 2863(a)(1)" -> "/us/pl/102/190/dB/tXXVIII/s2863/a/1"] ", Dec. 5, 1991, " ["105 Stat. 1560" -> "/us/stat/105/1560"] "; amended " ["Pub. L. 103–160, div. B, title XXVIII, § 2807(a)" -> "/us/pl/103/160/dB/tXXVIII/s2807/a"] ", Nov. 30, 1993, " ["107 Stat. 1887" -> "/us/stat/107/1887"] "; " ["Pub. L. 104–106, div. B, title XXVIII, § 2820(a)" -> "/us/pl/104/106/dB/tXXVIII/s2820/a"] ", (b), Feb. 10, 1996, " ["110 Stat. 556" -> "/us/stat/110/556"] "; " ["Pub. L. 106–65, div. A, title X, § 1067(1)" -> "/us/pl/106/65/dA/tX/s1067/1"] ", div. B, title XXVIII, § 2811, Oct. 5, 1999, " ["113 Stat. 774" -> "/us/stat/113/774"] ", 851; " ["Pub. L. 107–314, div. A, title X, § 1062(a)(13)" -> "/us/pl/107/314/dA/tX/s1062/a/13"] ", Dec. 2, 2002, " ["116 Stat. 2650" -> "/us/stat/116/2650"] "; " ["Pub. L. 108–136, div. A, title X, § 1031(a)(31)" -> "/us/pl/108/136/dA/tX/s1031/a/31"] ", Nov. 24, 2003, " ["117 Stat. 1600" -> "/us/stat/117/1600"] ", related to leases of land for special operations activities, prior to repeal by " ["Pub. L. 111–383, div. B, title XXVIII, § 2814(a)" -> "/us/pl/111/383/dB/tXXVIII/s2814/a"] ", Jan. 7, 2011, " ["124 Stat. 4464" -> "/us/stat/124/4464"] "."
     p "Another prior section 2680, added " ["Pub. L. 87–651, title I, § 112(c)" -> "/us/pl/87/651/tI/s112/c"] ", Sept. 7, 1962, " ["76 Stat. 511" -> "/us/stat/76/511"] "; amended " ["Pub. L. 89–718, § 20" -> "/us/pl/89/718/s20"] ", Nov. 2, 1966, " ["80 Stat. 1118" -> "/us/stat/80/1118"] ", authorized reimbursement of moving expenses to owners of property acquired for public works projects, prior to repeal by " ["Pub. L. 91–646, title II, § 220(a)(3)" -> "/us/pl/91/646/tII/s220/a/3"] ", Jan. 2, 1971, " ["84 Stat. 1903" -> "/us/stat/84/1903"] ". See section 4601 et seq. of Title 42, The Public Health and Welfare."
     hash "b31936b457ce8941d9eaabd84f8abd27f87cdffdc9902843f877afa773a8eb83"
+  }
+  note "/us/usc/t10/s2680/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (a)(1). " ["Pub. L. 119–60, § 2841(1)" -> "/us/pl/119/60/s2841/1"] ", substituted “total inventory of covered facilities” for “total inventory of facilities”."
+    p "Subsec. (b). " ["Pub. L. 119–60, § 2841(2)" -> "/us/pl/119/60/s2841/2"] ", substituted “covered facility” for “facility”."
+    p "Subsec. (d)(2). " ["Pub. L. 119–60, § 2841(3)" -> "/us/pl/119/60/s2841/3"] ", substituted “covered facilities” for “facilities”."
+    p "Subsec. (e). " ["Pub. L. 119–60, § 2841(4)" -> "/us/pl/119/60/s2841/4"] ", added subsec. (e) and struck out former subsec. (e). Prior to amendment, text read as follows: “In this section, the term ‘plant replacement value’ means, with respect to a facility, the cost to replace such facility using construction costs (including labor and materials) and standards (including methodologies and codes) in effect as of the date such cost is calculated.”"
+    hash "4cc2520df92c5c28d5063074ae634c3da8adb266f915b9dd840af91ff9d08dbe"
   }
   note "/us/usc/t10/s2680/note/statutoryNotes/pl.111.383/effect-of-repeal" enacted {
     group statutoryNotes
@@ -97,7 +172,14 @@ module "/us/usc/t10/s2680" {
     }
     hash "fc3f7cc8393b98e72195954dd47953f9e4c5b57c0ab14515e6327cead7e4bd5c"
   }
-  definition "/us/usc/t10/s2680/e" {
+  definition "/us/usc/t10/s2680/e/1" {
+    term "covered facility"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2680"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2680/e/2" {
     term "plant replacement value"
     kind means
     words "In this section"
@@ -105,8 +187,8 @@ module "/us/usc/t10/s2680" {
     basis enacted
   }
   layers {
-    operative "9ae899a9c4b3b5670f6fffbfc8f476c53de40aa69bcc3d663874a98729a31372"
+    operative "55c94fee88fdf08de9b4b62fddff7a66aa87189305c0abd3d6f67a61b536d416"
     enacted "f7a6f7c3833da9051591f54db93627f91d8445122e9159f9e0da7552d42f0d22"
-    editorial "900f59a9b52c66f6e0b9d065f582ad5eb9bc45393a4e055befa0081d185f62e9"
+    editorial "c200b73bfb93a38cfe8ca97bf638328342cbe55b6accaea4bd2b15d5a26ada18"
   }
 }

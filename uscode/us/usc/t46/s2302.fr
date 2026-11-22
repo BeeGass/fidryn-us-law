@@ -13,8 +13,30 @@ module "/us/usc/t46/s2302" {
     }
     provision "/us/usc/t46/s2302/b" subsection {
       num "b" "(b)"
-      content "A person operating a vessel in a grossly negligent manner that endangers the life, limb, or property of a person commits a class A misdemeanor."
-      hash "c23d7e454a527d4bf828422d71849f58f85672d7ad7f9f2574ff4de2f535dcb9"
+      heading "Grossly Negligent Operation.—"
+      provision "/us/usc/t46/s2302/b/1" paragraph {
+        num "1" "(1)"
+        heading "Misdemeanor.—"
+        content "A person operating a vessel in a grossly negligent manner that endangers the life, limb, or property of a person commits a class A misdemeanor."
+        hash "3c3a3d0c84822942b47e00b41182b05e7fb19445a64a2d5b714c20887c0b9fdf"
+      }
+      provision "/us/usc/t46/s2302/b/2" paragraph {
+        num "2" "(2)"
+        heading "Felony.—"
+        chapeau "A person operating a vessel in a grossly negligent manner that results in serious bodily injury, as defined in " ["section 1365(h)(3) of title 18" -> "/us/usc/t18/s1365/h/3"] "—"
+        provision "/us/usc/t46/s2302/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "commits a class E felony; and"
+          hash "0cb13090d4e27c4a47dd27cbe218e030c600cc8f0445a178ac1d1ad26ae51ca4"
+        }
+        provision "/us/usc/t46/s2302/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "may be assessed a civil penalty of not more than $35,000."
+          hash "a0f4bca390736ad3738978a786913a31239898b000e9b0f35474b88d0047bf9a"
+        }
+        hash "c29de30923fb69dea76f3806adb41d9975cefa034e200d41d4960b25e3959992"
+      }
+      hash "0034c386e6791cd50e3df03f4b921863fbb0ef86b3c49b3eb79666087e0c3379"
     }
     provision "/us/usc/t46/s2302/c" subsection {
       num "c" "(c)"
@@ -90,9 +112,9 @@ module "/us/usc/t46/s2302" {
       }
       hash "03d1cce2f7b4a8d85045fed203a8e17951da02c0f8c0c63137b7c3f8d7c76b56"
     }
-    hash "86211d21e61270fe6746f1bfa5016cb17f3d1256b8f015b426a80f722320c099"
+    hash "14d0cdfba39bb291c80f0ac3bcc19928079807244e592fb85df589e67125f95e"
   }
-  credit "(" ["Pub. L. 98–89" -> "/us/pl/98/89"] ", Aug. 26, 1983, " ["97 Stat. 508" -> "/us/stat/97/508"] "; " ["Pub. L. 98–557, § 7(a)" -> "/us/pl/98/557/s7/a"] ", Oct. 30, 1984, " ["98 Stat. 2862" -> "/us/stat/98/2862"] "; " ["Pub. L. 101–380, title IV" -> "/us/pl/101/380/tIV"] ", §§ 4105(b)(2), 4302(a), Aug. 18, 1990, " ["104 Stat. 513" -> "/us/stat/104/513"] ", 537; " ["Pub. L. 102–587, title V, § 5102" -> "/us/pl/102/587/tV/s5102"] ", Nov. 4, 1992, " ["106 Stat. 5071" -> "/us/stat/106/5071"] "; " ["Pub. L. 105–383, title III" -> "/us/pl/105/383/tIII"] ", §§ 302(a), 304(c), title IV, § 408(a), Nov. 13, 1998, " ["112 Stat. 3417" -> "/us/stat/112/3417"] ", 3419, 3430; " ["Pub. L. 107–295, title III, § 325" -> "/us/pl/107/295/tIII/s325"] ", Nov. 25, 2002, " ["116 Stat. 2105" -> "/us/stat/116/2105"] ".)"
+  credit "(" ["Pub. L. 98–89" -> "/us/pl/98/89"] ", Aug. 26, 1983, " ["97 Stat. 508" -> "/us/stat/97/508"] "; " ["Pub. L. 98–557, § 7(a)" -> "/us/pl/98/557/s7/a"] ", Oct. 30, 1984, " ["98 Stat. 2862" -> "/us/stat/98/2862"] "; " ["Pub. L. 101–380, title IV" -> "/us/pl/101/380/tIV"] ", §§ 4105(b)(2), 4302(a), Aug. 18, 1990, " ["104 Stat. 513" -> "/us/stat/104/513"] ", 537; " ["Pub. L. 102–587, title V, § 5102" -> "/us/pl/102/587/tV/s5102"] ", Nov. 4, 1992, " ["106 Stat. 5071" -> "/us/stat/106/5071"] "; " ["Pub. L. 105–383, title III" -> "/us/pl/105/383/tIII"] ", §§ 302(a), 304(c), title IV, § 408(a), Nov. 13, 1998, " ["112 Stat. 3417" -> "/us/stat/112/3417"] ", 3419, 3430; " ["Pub. L. 107–295, title III, § 325" -> "/us/pl/107/295/tIII/s325"] ", Nov. 25, 2002, " ["116 Stat. 2105" -> "/us/stat/116/2105"] "; " ["Pub. L. 119–60, div. G, title LXXIII, § 7311" -> "/us/pl/119/60/dG/tLXXIII/s7311"] ", Dec. 18, 2025, " ["139 Stat. 1759" -> "/us/stat/139/1759"] ".)"
   note "/us/usc/t46/s2302/note/ungrouped/pl.92.75/noheading" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -126,10 +148,11 @@ module "/us/usc/t46/s2302" {
     p "Section 2302 states that the negligent operation of a vessel is prohibited. These acts are subject to civil and criminal penalties and the involved vessel is subject to an in rem action. The negligent operation provisions have their genesis in the Act of April 25, 1940, " ["54 Stat. 167" -> "/us/stat/54/167"] ", when Congress prescribed that no person shall operate any motorboat or any vessel in a reckless or negligent manner. This provision was directed at all vessels and not those solely engaged in recreational boating. When the Federal Boat Safety Act of 1971, " ["P.L. 92–75" -> "/us/pl/92/75"] ", " ["85 Stat. 217" -> "/us/stat/85/217"] " (" ["46 U.S.C. 1461" -> "/us/usc/t46/s1461"] ") was enacted it adopted the reckless or negligent operation provisions of the 1940 Act. It adopted for the first time a provision for assessing civil penalties in addition to criminal penalties. It dropped the word “reckless” because of redundancy. It also combined the two classes of vessels; “any motorboat or any vessel” into one class by using the word “vessel” and defined vessel as including every description of watercraft."
     hash "1e2f588bebf6bec59fc2315a25303ae91f179574c8b95416c85ad09bd84d1e98"
   }
-  note "/us/usc/t46/s2302/note/editorialNotes/pl.107.295/amendments" editorial {
+  note "/us/usc/t46/s2302/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (b). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “A person operating a vessel in a grossly negligent manner that endangers the life, limb, or property of a person commits a class A misdemeanor.”"
     p "2002—Subsec. (a). " ["Pub. L. 107–295" -> "/us/pl/107/295"] " substituted “$5,000 in the case of a recreational vessel, or $25,000 in the case of any other vessel” for “$1,000”"
     p "1998—" ["Pub. L. 105–383, § 302(a)(1)" -> "/us/pl/105/383/s302/a/1"] ", substituted “Penalties for negligent operations and interfering with safe operation” for “Penalties for negligent operations” in section catchline."
     p "Subsec. (a). " ["Pub. L. 105–383, § 302(a)(2)" -> "/us/pl/105/383/s302/a/2"] ", substituted “or interfering with the safe operation of a vessel, so as to endanger” for “that endangers”."
@@ -141,7 +164,7 @@ module "/us/usc/t46/s2302" {
     p "Subsec. (c)(1). " ["Pub. L. 101–380, § 4302(a)(2)(B)" -> "/us/pl/101/380/s4302/a/2/B"] ", substituted “is liable” for “liable”."
     p "Subsec. (c)(2). " ["Pub. L. 101–380, § 4302(a)(2)(C)" -> "/us/pl/101/380/s4302/a/2/C"] ", amended par. (2) generally. Prior to amendment, par. (2) read as follows: “fined not more than $5,000, imprisoned for not more than one year, or both.”"
     p "1984—Subsecs. (c), (d). " ["Pub. L. 98–557" -> "/us/pl/98/557"] " added subsec. (c) and redesignated former subsec. (c) as (d)."
-    hash "bbb9315963c3bd90cd94a9aea0dd25ccd885457f37cc6de5c296c03426f195c4"
+    hash "f2e15dbfef3441d0630f5a27a5cd219e45ae5ae7261024c1bdf61328f6f730aa"
   }
   note "/us/usc/t46/s2302/note/statutoryNotes/pl.105.383/effective-date-of-1998-amendment" enacted {
     group statutoryNotes
@@ -168,8 +191,8 @@ module "/us/usc/t46/s2302" {
     basis enacted
   }
   layers {
-    operative "86211d21e61270fe6746f1bfa5016cb17f3d1256b8f015b426a80f722320c099"
+    operative "14d0cdfba39bb291c80f0ac3bcc19928079807244e592fb85df589e67125f95e"
     enacted "b1273aa09d1299a57d8e19577c6f5ea5fee137f9b84f06ce2d3db51e4cdc351a"
-    editorial "e6e33e42ac8b732cfed238147c6cca343d6e4becfb6dee4c942d1c0b393f90af"
+    editorial "4143f385f78f7600f3f950bd1d9f74080a1054e03b5d41694e86ebc60b382f03"
   }
 }

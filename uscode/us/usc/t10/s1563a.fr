@@ -11,27 +11,56 @@ module "/us/usc/t10/s1563a" {
       heading "In General.—"
       provision "/us/usc/t10/s1563a/a/1" paragraph {
         num "1" "(1)"
-        content "Under regulations prescribed by the Secretary of Defense, the Secretary may make an honorary promotion (whether or not posthumous) of a former member or retired member of the armed forces to any grade not exceeding the grade of major general or rear admiral (upper half) if the Secretary determines that the promotion is merited."
-        hash "3774e677e25f6755819b0346fbd4d486d147ff683c6b7cbbe00df13f5cb72396"
+        content "Under regulations prescribed by the Secretary of Defense, the Secretary of a military department may make an honorary promotion, including a posthumous honorary promotion, of a former member or retired member of the armed forces to any grade not exceeding the grade of major general or rear admiral (upper half)."
+        hash "14b86a21a342190de88cdab11c3fdc566735f57216a2957b8be45389cc77faca"
       }
       provision "/us/usc/t10/s1563a/a/2" paragraph {
         num "2" "(2)"
-        content "The authority to make an honorary promotion under this subsection shall apply notwithstanding that the promotion is not otherwise authorized by law."
-        hash "6833f578ad6119b359099fb40f8666ed2f2740738fd0fd591c89ba4d9d80cd78"
+        content "The honorary grade to which a member described in paragraph (1) is promoted shall be commensurate with such member’s contributions to the armed forces or the national defense."
+        hash "c100941608f475fa59340eb87ddf5ca04faacf814b24342c070556dd6281b6d0"
       }
-      hash "96e4589e0f1906d343768591a8559428936d699be2d2c38477469c7305077264"
+      provision "/us/usc/t10/s1563a/a/3" paragraph {
+        num "3" "(3)"
+        content "The Secretary of a military department is not authorized to make an honorary promotion under paragraph (1) solely on the basis that a member described in paragraph (1) was recommended for such promotion prior to separating from the armed forces."
+        hash "9c3c5a6c8b9422d2ace49d9a97d14ada10d6f5709911177cd723e365f46cafe9"
+      }
+      provision "/us/usc/t10/s1563a/a/4" paragraph {
+        num "4" "(4)"
+        provision "/us/usc/t10/s1563a/a/4/A" subparagraph {
+          num "A" "(A)"
+          content "The Secretary of a military department is only authorized to make an honorary promotion under paragraph (1) upon receipt of a favorable recommendation by a board of at least three independent officers convened specifically for the purpose of reviewing the proposed honorary promotion."
+          hash "99b787621d6ee0ac45cf35b7ef75dada4072efed950fe20c1a41414cbdb8bdf4"
+        }
+        provision "/us/usc/t10/s1563a/a/4/B" subparagraph {
+          num "B" "(B)"
+          chapeau "For purposes of this paragraph, an officer is an independent officer if—"
+          provision "/us/usc/t10/s1563a/a/4/B/i" clause {
+            num "i" "(i)"
+            content "the officer has no relationship with the former member or retired member of the armed forces whose proposed honorary promotion is the subject of review by the board on which such officer will serve under this paragraph; and"
+            hash "179c1a38afe67fda15dda015a439871ad2447275f78f0fa7ec7068dd7f271bd1"
+          }
+          provision "/us/usc/t10/s1563a/a/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "the officer has no personal interest in the proposed honorary promotion."
+            hash "3364945c2055fbaa11613d53e3fba6071bbe59b06672b37ebabafda08688657b"
+          }
+          hash "1f96506d13d7f7cd8c20c4aa802fbd6b27400475223c37a1e810237351e468ee"
+        }
+        hash "37dc1479cbc4ae73e5976eef153b416592c1e1772e4de357f898f6fb40fa7f0c"
+      }
+      hash "45357d6d7c7e4bc7543888518d094b181e439ff9750df2ca03f8cc86656c2130"
     }
     provision "/us/usc/t10/s1563a/b" subsection {
       num "b" "(b)"
       heading "Notice to Congress.—"
-      content "The Secretary may not make an honorary promotion pursuant to subsection (a) until 60 days after the date on which the Secretary submits to the Committees on Armed Services of the Senate and the House of Representatives a notice of the determination to make the promotion, including a detailed discussion of the rationale supporting the determination."
-      hash "28d47a325b641dab0656c139dc5a9361445aa858dd85f43c084acf776ffb153d"
+      content "The Secretary of a military department may not make an honorary promotion pursuant to subsection (a) until 60 days after the date on which the Secretary submits to the Committees on Armed Services of the Senate and the House of Representatives a notice of the determination to make the promotion, including a detailed discussion of the rationale supporting the determination."
+      hash "f6e2725c4fa66c4a9d0a37e33d8f482b50f451bb15b420a879fbbfd636e14935"
     }
     provision "/us/usc/t10/s1563a/c" subsection {
       num "c" "(c)"
       heading "Notice of Promotion.—"
-      content "Upon making an honorary promotion pursuant to subsection (a), the Secretary shall expeditiously notify the former member or retired member concerned, or the next of kin of such former member or retired member if such former member or retired member is deceased, of the promotion."
-      hash "b81a4664f20527a34d641813a93e8bc8f4787468047662d9cebdd31c47bbe5f6"
+      content "Upon making an honorary promotion pursuant to subsection (a), the Secretary of the military department concerned shall expeditiously notify the former member or retired member concerned, or the next of kin of such former member or retired member if such former member or retired member is deceased, of the promotion."
+      hash "40be1698d6193eaada3b1e6aa15ec8c46f9bc5abf22bdf8412619204300f729e"
     }
     provision "/us/usc/t10/s1563a/d" subsection {
       num "d" "(d)"
@@ -39,19 +68,23 @@ module "/us/usc/t10/s1563a" {
       content "Any promotion pursuant to this section is honorary, and shall not affect the pay, retired pay, or other benefits from the United States to which the former member or retired member concerned is entitled or would have been entitled based on the military service of such former member or retired member, nor affect any benefits to which any other person is or may become entitled based on the military service of such former member or retired member."
       hash "5a89a546425655669e02e1b87ea44e4a1ccfb7316047f3ae7c46847163e77b6f"
     }
-    hash "af3037f44e0a4ade9d2d0c1d1d0f66c4ccd8eb071284c12bcc29aebef4b07f75"
+    hash "daba20e42b05d305b9c13023c196a8aed7ac987489a932764adad4153c746b72"
   }
-  credit "(Added " ["Pub. L. 116–283, div. A, title V, § 523(a)" -> "/us/pl/116/283/dA/tV/s523/a"] ", Jan. 1, 2021, " ["134 Stat. 3597" -> "/us/stat/134/3597"] "; amended " ["Pub. L. 118–31, div. A, title XVII, § 1741(a)(6)" -> "/us/pl/118/31/dA/tXVII/s1741/a/6"] ", Dec. 22, 2023, " ["137 Stat. 680" -> "/us/stat/137/680"] ".)"
-  note "/us/usc/t10/s1563a/note/editorialNotes/pl.118.31/amendments" editorial {
+  credit "(Added " ["Pub. L. 116–283, div. A, title V, § 523(a)" -> "/us/pl/116/283/dA/tV/s523/a"] ", Jan. 1, 2021, " ["134 Stat. 3597" -> "/us/stat/134/3597"] "; amended " ["Pub. L. 118–31, div. A, title XVII, § 1741(a)(6)" -> "/us/pl/118/31/dA/tXVII/s1741/a/6"] ", Dec. 22, 2023, " ["137 Stat. 680" -> "/us/stat/137/680"] "; " ["Pub. L. 119–60, div. A, title V, § 523" -> "/us/pl/119/60/dA/tV/s523"] ", Dec. 18, 2025, " ["139 Stat. 864" -> "/us/stat/139/864"] ".)"
+  note "/us/usc/t10/s1563a/note/editorialNotes/pl.119.60/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2025—Subsec. (a)(1). " ["Pub. L. 119–60, § 523(1)(A)" -> "/us/pl/119/60/s523/1/A"] ", substituted “the Secretary of a military department may make an honorary promotion, including a posthumous honorary promotion, of a former” for “the Secretary may make an honorary promotion (whether or not posthumous) of a former” and struck out “if the Secretary determines that the promotion is merited” before period at end."
+    p "Subsec. (a)(2) to (4). " ["Pub. L. 119–60, § 523(1)(B)" -> "/us/pl/119/60/s523/1/B"] ", added pars. (2) to (4) and struck out former par. (2) which read as follows: “The authority to make an honorary promotion under this subsection shall apply notwithstanding that the promotion is not otherwise authorized by law.”"
+    p "Subsec. (b). " ["Pub. L. 119–60, § 523(2)" -> "/us/pl/119/60/s523/2"] ", substituted “The Secretary of a military department” for “The Secretary”."
+    p "Subsec. (c). " ["Pub. L. 119–60, § 523(3)" -> "/us/pl/119/60/s523/3"] ", substituted “the Secretary of the military department concerned” for “the Secretary”."
     p "2023—Subsec. (a)(1). " ["Pub. L. 118–31" -> "/us/pl/118/31"] " substituted “general or” for “general,” and struck out “, or an equivalent grade in the Space Force” after “rear admiral (upper half)”."
-    hash "574320859b3c45da3e40b8232cdb35eb8941b64bebcc95b60c6a395e376bb6c3"
+    hash "6bdad53105817b3404a85030c69e41dc8e826db454c0c8b48c09710dfb9e8756"
   }
   layers {
-    operative "af3037f44e0a4ade9d2d0c1d1d0f66c4ccd8eb071284c12bcc29aebef4b07f75"
+    operative "daba20e42b05d305b9c13023c196a8aed7ac987489a932764adad4153c746b72"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "85a802d129244683e29957312833ff7520a0a0f4058c466e4460efc25d4af17c"
+    editorial "402711e581e2070bd57259741193be1eea2dd6c4d3e5a2490d38474ddecc21ca"
   }
 }

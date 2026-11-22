@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t14/s1138" {
+  within "/us/usc/t14/stI/ch11/schII"
+  source "usc14.xml"
+  positive_law true
+  provision "/us/usc/t14/s1138" section {
+    num "1138" "§ 1138."
+    heading "Service life extension programs"
+    provision "/us/usc/t14/s1138/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Requirements for a Level 1 or Level 2 acquisition project or program under sections 1131 through 1134 shall not apply to an acquisition by the Coast Guard that is a service life extension program."
+      hash "f9428fc5d91235b871de09ae3755949f5678a09e35c9d8ad8d9f16328a383078"
+    }
+    provision "/us/usc/t14/s1138/b" subsection {
+      num "b" "(b)"
+      heading "Service Life Extension Program Defined.—"
+      content "In this section, the term “service life extension program” means a capital investment that is solely intended to extend the service life and address obsolescence of components or systems of a particular capability or asset."
+      hash "c3139035804292154dfd1d9dec63119926006d502cf287fd1df22bb7b3e28abb"
+    }
+    hash "b6635c4e07e54802df18d4eb7fd745c878942c7bbd0651734ec556bcf5638cdc"
+  }
+  credit "(Added " ["Pub. L. 119–60, div. G, title LXXII, § 7212(a)" -> "/us/pl/119/60/dG/tLXXII/s7212/a"] ", Dec. 18, 2025, " ["139 Stat. 1693" -> "/us/stat/139/1693"] ".)"
+  definition "/us/usc/t14/s1138/b" {
+    term "service life extension program"
+    kind means
+    words "In this section"
+    region "/us/usc/t14/s1138"
+    basis enacted
+  }
+  layers {
+    operative "b6635c4e07e54802df18d4eb7fd745c878942c7bbd0651734ec556bcf5638cdc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b5b950b3978f4537fff5bbf451866751d8b27acc57d367a84d22a4d0522e2cb6"
+  }
+}

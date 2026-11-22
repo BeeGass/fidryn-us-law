@@ -5,10 +5,10 @@ module "/us/usc/t10/s723" {
   positive_law true
   provision "/us/usc/t10/s723" section {
     num "723" "§ 723."
-    heading "Support of Federal authorities in response to civil disturbances: requirement for use of members of the Armed Forces and Federal law enforcement personnel"
+    heading "Support of civil authorities: requirement for use of members of the Armed Forces and Federal law enforcement personnel"
     provision "/us/usc/t10/s723/a" subsection {
       num "a" "(a)"
-      heading "Requirement.—"
+      heading "Response to Civil Disturbances.—"
       chapeau "Whenever a member of the armed forces (including the National Guard) or Federal law enforcement personnel provide support to Federal authorities to respond to a civil disturbance, each individual employed in the capacity of providing such support shall visibly display—"
       provision "/us/usc/t10/s723/a/1" paragraph {
         num "1" "(1)"
@@ -20,30 +20,46 @@ module "/us/usc/t10/s723" {
         content "the name of the armed force, Federal entity, or other organization by which such individual is employed."
         hash "157f9bfa118cd6783588bcbd53dc4b65fb9457e7bd0f9e5eb7c975de47be7655"
       }
-      hash "fc1986381f687b84da3fe2a644e958f609f69846c575eb74d98fc77c89d00cad"
+      hash "13dea91ae51b549acbc0010d21ce097bfa449b1830f059d5343afba1cbc249a8"
     }
     provision "/us/usc/t10/s723/b" subsection {
       num "b" "(b)"
+      heading "Support to Civilian Law Enforcement Agencies by Members of the Armed Forces.—"
+      content "Whenever a member of the armed forces (including the National Guard) provides support to civilian law enforcement agencies, each such member providing such support shall visibly display the name of the armed force in which such member operates."
+      hash "7966b584428299af53bd5bc89f780812888b4b4657c69d0f03c5f27e6753e8be"
+    }
+    provision "/us/usc/t10/s723/c" subsection {
+      num "c" "(c)"
       heading "Exception.—"
-      chapeau "The requirement under subsection (a) shall not apply to individuals referred to in such subsection who—"
-      provision "/us/usc/t10/s723/b/1" paragraph {
+      chapeau "The requirements under subsections (a) and (b) shall not apply to individuals referred to in any such subsection who—"
+      provision "/us/usc/t10/s723/c/1" paragraph {
         num "1" "(1)"
         content "do not wear a uniform or other distinguishing clothing or equipment in the regular performance of their official duties; or"
         hash "604f2afd86b1e0d727bd2a6f4e5ebe73d6c7f2314f53033217ab39305ae442c6"
       }
-      provision "/us/usc/t10/s723/b/2" paragraph {
+      provision "/us/usc/t10/s723/c/2" paragraph {
         num "2" "(2)"
         content "are engaged in undercover operations in the regular performance of their official duties."
         hash "09daea778d27c236d3308e653fc01a593e65675987a22bbb4ed364a628f3b485"
       }
-      hash "de834d60cf8ecfa047c4d98dfa6fa2864ffb142c367e02355495ffba46288347"
+      hash "004d073ab0b079d3672fe41b826d242567cd546f8eeed398b6f0c4a9e7d6be65"
     }
-    hash "71e434eb97e2a8b4a1dc7ee78efaccb3ebea28d2201d6f574df02378877e9b7c"
+    hash "db3015e8420c0e819c4983d409c2ad64615b5bfecc9b8e54d48850d433470e10"
   }
-  credit "(Added " ["Pub. L. 116–283, div. A, title X, § 1064(a)" -> "/us/pl/116/283/dA/tX/s1064/a"] ", Jan. 1, 2021, " ["134 Stat. 3860" -> "/us/stat/134/3860"] ".)"
+  credit "(Added " ["Pub. L. 116–283, div. A, title X, § 1064(a)" -> "/us/pl/116/283/dA/tX/s1064/a"] ", Jan. 1, 2021, " ["134 Stat. 3860" -> "/us/stat/134/3860"] "; amended " ["Pub. L. 119–60, div. A, title X, § 1043(a)(1)" -> "/us/pl/119/60/dA/tX/s1043/a/1"] ", (b)(1), Dec. 18, 2025, " ["139 Stat. 1037" -> "/us/stat/139/1037"] ".)"
+  note "/us/usc/t10/s723/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—" ["Pub. L. 119–60, § 1043(b)(1)" -> "/us/pl/119/60/s1043/b/1"] ", substituted “civil authorities” for “Federal authorities in response to civil disturbances” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 119–60, § 1043(a)(1)" -> "/us/pl/119/60/s1043/a/1"] ", substituted “Response to Civil Disturbances” for “Requirement” in heading."
+    p "Subsec. (b). " ["Pub. L. 119–60, § 1043(a)(3)" -> "/us/pl/119/60/s1043/a/3"] ", added subsec. (b). Former subsec. (b) redesignated (c)."
+    p "Subsec. (c). " ["Pub. L. 119–60, § 1043(a)(2)" -> "/us/pl/119/60/s1043/a/2"] ", (4), redesignated subsec. (b) as (c) and, in introductory provisions, substituted “requirements under subsections (a) and (b)” for “requirement under subsection (a)” and “any such subsection” for “such subsection”."
+    hash "d279736da265dfc6cbc2a26e461652bb563bc3860521bcc49b86a02ccea8c715"
+  }
   layers {
-    operative "71e434eb97e2a8b4a1dc7ee78efaccb3ebea28d2201d6f574df02378877e9b7c"
+    operative "db3015e8420c0e819c4983d409c2ad64615b5bfecc9b8e54d48850d433470e10"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "4d069af98514feaf26fdd80ce242faf98e3969d20f644e71d26e500bd541609c"
+    editorial "f5e9a2d0d1d1a0092b9f1a17328d9890056129bdf1a5e95a37135408bf7da6c2"
   }
 }

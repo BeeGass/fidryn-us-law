@@ -22,15 +22,20 @@ module "/us/usc/t10/s120" {
       }
       provision "/us/usc/t10/s120/b/2" paragraph {
         num "2" "(2)"
-        content "The Secretary of Defense shall be responsible for prioritizing travel when requests exceed available executive airlift capability."
-        hash "26aee7e3b15f18d0e62121a5f8214dee3a5582e91516cc64046e725fd781637a"
+        content "The Secretary of Defense shall establish standards for prioritizing access to executive aircraft controlled by the Secretaries of the military departments among authorized users of such aircraft within the Federal Government."
+        hash "9976b5fb2cf4a02d40891e39e25ee28230deeebbe617707e00e29713559e0f97"
       }
       provision "/us/usc/t10/s120/b/3" paragraph {
         num "3" "(3)"
-        content "The Secretary of a military department shall maintain overall authority for scheduling the required use travelers of that military department on executive aircraft controlled by the Secretary. When an executive aircraft controlled by the Secretary of a military department is not supporting required use travelers of that military department, the Secretary of the military department shall make such executive aircraft available for scheduling of other required use travelers."
-        hash "55e591956858ba1d07502d4e99a1e5d2e97eaa6bc73e4fde41a01b56ac011b3d"
+        content "The Secretary of Defense shall assign a career appointee (as that term is defined in " ["section 3132(a) of title 5" -> "/us/usc/t5/s3132/a"] ") in the Senior Executive Service of the Department of Defense to coordinate the efficient tasking of executive aircraft controlled by the Secretaries of the military departments and compliance with rules, regulations, policies, and guidance relating to such aircraft, including the standards established under paragraph (2). The career appointee shall, as determined by the Secretary of Defense, have knowledge and experience relating to executive aircraft, including familiarity with the executive aircraft fleets controlled by the Secretaries of the military departments and procedures for the prioritization of executive aircraft users."
+        hash "a46910df1884ca0f53498d8b5c6e63ec5f54144b1fe5f9f912f273e41c16447c"
       }
-      hash "d5e22b959ceafe94ea417c4359080183ec7f1506715733fedb51cbad9515fbc9"
+      provision "/us/usc/t10/s120/b/4" paragraph {
+        num "4" "(4)"
+        content "The Secretary of a military department shall maintain overall authority for scheduling the required use travelers of that military department on executive aircraft controlled by the Secretary. When an executive aircraft controlled by the Secretary of a military department is not supporting required use travelers of that military department, the Secretary of the military department shall make such executive aircraft available for scheduling of other required use travelers."
+        hash "4de249e7ed9a851900b77508a6ded0f06f75ddda810c2055176ed11d4c91e146"
+      }
+      hash "3ea754bda0b7bd1fbb2100e7039e245abed86cdb7bf463170eec3932c1ec14ee"
     }
     provision "/us/usc/t10/s120/c" subsection {
       num "c" "(c)"
@@ -63,15 +68,40 @@ module "/us/usc/t10/s120" {
       }
       hash "e837e8fa02f0d70bfabf7fee8c58ee9e66d74a63e6faff2eca29bfbd251b5931"
     }
-    hash "6659cca396bc9b0caf69a355ed82c5265647baca23f9aed319d992b2518be8af"
+    hash "03f4a9ea7690c460c03a2c274dd7f311a20fad4e026559bae8615109787d28c2"
   }
-  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1051(a)" -> "/us/pl/116/92/dA/tX/s1051/a"] ", Dec. 20, 2019, " ["133 Stat. 1590" -> "/us/stat/133/1590"] ".)"
+  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1051(a)" -> "/us/pl/116/92/dA/tX/s1051/a"] ", Dec. 20, 2019, " ["133 Stat. 1590" -> "/us/stat/133/1590"] "; amended " ["Pub. L. 119–60, div. A, title I, § 161(b)(1)" -> "/us/pl/119/60/dA/tI/s161/b/1"] ", Dec. 18, 2025, " ["139 Stat. 767" -> "/us/stat/139/767"] ".)"
   note "/us/usc/t10/s120/note/editorialNotes/pl.116.92/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "The date of the enactment of this section, referred to in subsecs. (b) and (d), is the date of enactment of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", which was approved Dec. 20, 2019."
     hash "ecd037d46b9ad520e5518f6463066b2c230c944a2f545a3d9f6341eaf206cbf0"
+  }
+  note "/us/usc/t10/s120/note/editorialNotes/pl.119.60/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (b)(2) to (4). " ["Pub. L. 119–60" -> "/us/pl/119/60"] " added pars. (2) and (3), redesignated former par. (3) as (4), and struck out former par. (2) which read as follows: “The Secretary of Defense shall be responsible for prioritizing travel when requests exceed available executive airlift capability.”"
+    hash "86282091edd95c270cea9c573faf7d23d9102c3c077ea8303c27e926b88611a0"
+  }
+  note "/us/usc/t10/s120/note/statutoryNotes/pl.119.60/timelines" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Timelines"
+    p ["Pub. L. 119–60, div. A, title I, § 161(b)(2)" -> "/us/pl/119/60/dA/tI/s161/b/2"] ", Dec. 18, 2025, " ["139 Stat. 768" -> "/us/stat/139/768"] ", provided that:"
+    quoted "/us/pl/119/60/dA/tI/s161/b/2" {
+      p "“The Secretary of Defense shall—"
+      level subparagraph {
+        num "A" "“(A)"
+        content "establish the standards required by paragraph (2) of such section 120(b) (as amended by this section) not later than December 1, 2025; and"
+      }
+      level subparagraph {
+        num "B" "“(B)"
+        content "assign the career appointee required by paragraph (3) of such section 120(b) (as amended by this section) not later than January 1, 2026.”"
+      }
+    }
+    hash "7fd7f865a38b9f9fbec6a131e389cc02b70b925e1c531e4447259b3cf3f99aab"
   }
   definition "/us/usc/t10/s120/d/1" {
     term "required use traveler"
@@ -90,8 +120,8 @@ module "/us/usc/t10/s120" {
     borrowed_words "Department of Defense directive 4500.43, as in effect on the date of the enactment of this section"
   }
   layers {
-    operative "6659cca396bc9b0caf69a355ed82c5265647baca23f9aed319d992b2518be8af"
-    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "383434ab330dbd4de5f3b43078ca030b1880ebcd3434a46769fa8dfc2e985044"
+    operative "03f4a9ea7690c460c03a2c274dd7f311a20fad4e026559bae8615109787d28c2"
+    enacted "f58a95ac620b68d2b5e7e178d113ff0a8eba7eeba9518ec2d3903118467d8b3c"
+    editorial "2724f93979d78fef050f0f4ab4029e0274634d51d376fe3fe9ae927f4926069c"
   }
 }
