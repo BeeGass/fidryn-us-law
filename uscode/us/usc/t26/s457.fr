@@ -471,7 +471,7 @@ module "/us/usc/t26/s457" {
       provision "/us/usc/t26/s457/e/14" paragraph {
         num "14" "(14)"
         heading "Treatment of qualified governmental excess benefit arrangements"
-        content "Subsections (b)(2) and (c)(1) shall not apply to any qualified governmental excess benefit arrangement (as defined in section 415(m)(3)), and benefits provided under such an arrangement shall not be taken into account in determining whether any other plan is an eligible deferred compensation plan."
+        content "Subsections (b)(2) and (c)(1)" mark "1" 1 " shall not apply to any qualified governmental excess benefit arrangement (as defined in section 415(m)(3)), and benefits provided under such an arrangement shall not be taken into account in determining whether any other plan is an eligible deferred compensation plan."
         hash "245780f3956202097ddf6f73d9809f1fc8d3b2c1827e5ec6af35420870e15ba5"
       }
       provision "/us/usc/t26/s457/e/15" paragraph {
@@ -759,12 +759,13 @@ module "/us/usc/t26/s457" {
     p "For inflation adjustment of certain items in this section, see Internal Revenue Notices listed in a table under " ["section 401 of this title" -> "/us/usc/t26/s401"] "."
     hash "c651f50537204d5351843c21ecff5a507ff696244f7335a10f3d49b9fb415e6a"
   }
-  note "/us/usc/t26/s457/note/editorialNotes/nolaw/references-in-text" editorial {
+  note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
     p "Section 8101 of the Elementary and Secondary Education Act of 1965, referred to in subsec. (e)(11)(D)(ii)(I), is classified to " ["section 7801 of Title 20" -> "/us/usc/t20/s7801"] ", Education."
-    hash "0e442853045ea82237b232b85c483786ef26ca2ae9ef9705fc67207a3aaa2909"
+    p "Subsec. (c) of this section, referred to in subsec. (e)(14), was amended generally by " ["Pub. L. 107–16, title VI, § 615(a)" -> "/us/pl/107/16/tVI/s615/a"] ", June 7, 2001, " ["115 Stat. 102" -> "/us/stat/115/102"] ", and, as so amended, no longer contains paragraphs. See 2001 Amendment note below."
+    hash "7d7409329f8e4fdc7690c0f9c8e5caf1fa8d6d47aeb4132e93ba36bbf766239e"
   }
   note "/us/usc/t26/s457/note/editorialNotes/pl.117.328/amendments" editorial {
     group editorialNotes
@@ -1294,12 +1295,16 @@ module "/us/usc/t26/s457" {
     }
     hash "11f4462c63213472412e60dd89c8688d43ff084df568501ef66223d24b458633"
   }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
   definition "/us/usc/t26/s457/b" {
     term "eligible deferred compensation plan"
     kind means
     words "For purposes of this section"
     region "/us/usc/t26/s457"
     basis restated
+    see_note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text"
   }
   definition "/us/usc/t26/s457/e/1" {
     term "eligible employer"
@@ -1307,6 +1312,7 @@ module "/us/usc/t26/s457" {
     words "For purposes of this section"
     region "/us/usc/t26/s457"
     basis restated
+    see_note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text"
   }
   definition "/us/usc/t26/s457/e/3" {
     term "participant"
@@ -1314,6 +1320,7 @@ module "/us/usc/t26/s457" {
     words "For purposes of this section"
     region "/us/usc/t26/s457"
     basis restated
+    see_note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text"
   }
   definition "/us/usc/t26/s457/e/4" {
     term "beneficiary"
@@ -1321,6 +1328,7 @@ module "/us/usc/t26/s457" {
     words "For purposes of this section"
     region "/us/usc/t26/s457"
     basis restated
+    see_note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text"
   }
   definition "/us/usc/t26/s457/e/5" {
     term "includible compensation"
@@ -1329,6 +1337,7 @@ module "/us/usc/t26/s457" {
     region "/us/usc/t26/s457"
     basis restated
     borrowed_words "section 415(c)(3)"
+    see_note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text"
   }
   definition "/us/usc/t26/s457/e/11/C" {
     term "qualified services"
@@ -1350,6 +1359,7 @@ module "/us/usc/t26/s457" {
     words "For purposes of this section"
     region "/us/usc/t26/s457"
     basis restated
+    see_note "/us/usc/t26/s457/note/editorialNotes/pl.107.16/references-in-text"
   }
   definition "/us/usc/t26/s457/f/3/A" {
     term "plan"
@@ -1373,6 +1383,6 @@ module "/us/usc/t26/s457" {
   layers {
     operative "e315d924e630354051359eb5a3819eb5bc22847a27ae70b0ceaff8e0fa84fb7b"
     enacted "35e870d49bcc55419f5d86d6dc2020029fc3adc79383d33620f86750b6602cf1"
-    editorial "637c3a9e0dd5dfca954501c0818d211ea81b65f22344bb31cc630b6469841919"
+    editorial "de94a0c01dfed1c6d4b013cdd72ffdb37b6c4f96d5dde9daa35fb3fb847e2d54"
   }
 }

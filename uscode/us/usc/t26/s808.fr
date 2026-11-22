@@ -101,7 +101,7 @@ module "/us/usc/t26/s808" {
       provision "/us/usc/t26/s808/f/1" paragraph {
         num "1" "(1)"
         heading "In general"
-        content "The amount determined under paragraph (1) of subsection (c) for the year of change shall (before any reduction under paragraph (2) of subsection (c)) be reduced by so much of the accelerated policyholder dividends deduction for such year as does not exceed the 1984 fresh-start adjustment for policyholder dividends (to the extent such adjustment was not previously taken into account under this subsection)."
+        content "The amount determined under paragraph (1) of subsection (c)" mark "1" 1 " for the year of change shall (before any reduction under paragraph (2) of subsection (c))" mark "1" 1 " be reduced by so much of the accelerated policyholder dividends deduction for such year as does not exceed the 1984 fresh-start adjustment for policyholder dividends (to the extent such adjustment was not previously taken into account under this subsection)."
         hash "e20cfc994345482b0344392444d764f2d2c7a8871428050baa25f9b4c847eeb4"
       }
       provision "/us/usc/t26/s808/f/2" paragraph {
@@ -180,12 +180,13 @@ module "/us/usc/t26/s808" {
     hash "86773ea5ad760eeda371a9c6bdd879ea7216bddc149ed667485f67f90454c894"
   }
   credit "(Added " ["Pub. L. 98–369, div. A, title II, § 211(a)" -> "/us/pl/98/369/dA/tII/s211/a"] ", July 18, 1984, " ["98 Stat. 732" -> "/us/stat/98/732"] "; amended " ["Pub. L. 99–514, title XVIII, § 1821(b)" -> "/us/pl/99/514/tXVIII/s1821/b"] ", (c), Oct. 22, 1986, " ["100 Stat. 2838" -> "/us/stat/100/2838"] "; " ["Pub. L. 108–218, title II, § 205(b)(3)" -> "/us/pl/108/218/tII/s205/b/3"] ", Apr. 10, 2004, " ["118 Stat. 610" -> "/us/stat/118/610"] "; " ["Pub. L. 115–97, title I, § 13517(b)(1)" -> "/us/pl/115/97/tI/s13517/b/1"] ", Dec. 22, 2017, " ["131 Stat. 2147" -> "/us/stat/131/2147"] ".)"
-  note "/us/usc/t26/s808/note/editorialNotes/pl.98.369/references-in-text" editorial {
+  note "/us/usc/t26/s808/note/editorialNotes/pl.108.218/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
+    p "Subsection (c), referred to in subsec. (f)(1), was amended generally by " ["Pub. L. 108–218, title II, § 205(b)(3)" -> "/us/pl/108/218/tII/s205/b/3"] ", Apr. 10, 2004, " ["118 Stat. 610" -> "/us/stat/118/610"] ", and, as so amended, no longer contains paragraphs. See 2004 Amendment note below."
     p "The date of enactment of the Tax Reform Act of 1984, referred to in subsec. (f)(4), is the date of enactment of " ["Pub. L. 98–369, div. A" -> "/us/pl/98/369/dA"] ", which was approved July 18, 1984."
-    hash "42e02673a2264a26be12ac71d5db26aeb5f4f097c625b745f02b45e47da74f35"
+    hash "1a450310c5f48ccdc3cea1a2fbd6410548bad7d9251ae76343b66366dfb2bc31"
   }
   note "/us/usc/t26/s808/note/editorialNotes/pl.115.97/amendments" editorial {
     group editorialNotes
@@ -233,6 +234,9 @@ module "/us/usc/t26/s808" {
     heading "Plan Amendments Not Required Until January 1, 1989"
     p "For provisions directing that if any amendments made by subtitle A or subtitle C of title XI [§§ 1101–1147 and 1171–1177] or title XVIII [§§ 1800–1899A] of " ["Pub. L. 99–514" -> "/us/pl/99/514"] " require an amendment to any plan, such plan amendment shall not be required to be made before the first plan year beginning on or after Jan. 1, 1989, see " ["section 1140 of Pub. L. 99–514" -> "/us/pl/99/514/s1140"] ", as amended, set out as a note under " ["section 401 of this title" -> "/us/usc/t26/s401"] "."
     hash "24271d6211ca9ede0c3599384c8a89693a10d2e9ce5890886a62d3b1c587dba0"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
   }
   definition "/us/usc/t26/s808/a" {
     term "policyholder dividend"
@@ -300,6 +304,6 @@ module "/us/usc/t26/s808" {
   layers {
     operative "86773ea5ad760eeda371a9c6bdd879ea7216bddc149ed667485f67f90454c894"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "1963f9e1cdc4b606c0d14f509a8265105259d9cb046352be5ced7b858cd97d2b"
+    editorial "6d63deb248b63b895c2cc112e1c0132bc8783aa3228f643698c043a59d0e59ab"
   }
 }
