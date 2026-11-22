@@ -1,0 +1,157 @@
+edition 2
+module "/us/usc/t26/s3241" {
+  within "/us/usc/t26/stC/ch22/schE"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s3241" section {
+    num "3241" "§ 3241."
+    heading "Determination of tier 2 tax rate based on average account benefits ratio"
+    provision "/us/usc/t26/s3241/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "For purposes of sections 3201(b), 3211(b), and 3221(b), the applicable percentage for any calendar year is the percentage determined in accordance with the table in subsection (b)."
+      hash "f667a4a1df4d3962d4adb67f98a7ed6a6352453a8cea09cb5cbdb2f68a805257"
+    }
+    provision "/us/usc/t26/s3241/b" subsection {
+      num "b" "(b)"
+      heading "Tax rate schedule"
+      content {
+        table {
+          head {
+            th span 2 1 "Average account benefits ratio"
+            th span 1 2 "Applicable percentage for sections 3211(b) and 3221(b)"
+            th span 1 2 "Applicable percentage for section 3201(b)"
+          }
+          head {
+            th "At least"
+            th "But less than"
+          }
+          body {
+            td ".............."
+            td "2.5"
+            td "22.1"
+            td "4.9"
+          }
+          body {
+            td "2.5"
+            td "3.0"
+            td "18.1"
+            td "4.9"
+          }
+          body {
+            td "3.0"
+            td "3.5"
+            td "15.1"
+            td "4.9"
+          }
+          body {
+            td "3.5"
+            td "4.0"
+            td "14.1"
+            td "4.9"
+          }
+          body {
+            td "4.0"
+            td "6.1"
+            td "13.1"
+            td "4.9"
+          }
+          body {
+            td "6.1"
+            td "6.5"
+            td "12.6"
+            td "4.4"
+          }
+          body {
+            td "6.5"
+            td "7.0"
+            td "12.1"
+            td "3.9"
+          }
+          body {
+            td "7.0"
+            td "7.5"
+            td "11.6"
+            td "3.4"
+          }
+          body {
+            td "7.5"
+            td "8.0"
+            td "11.1"
+            td "2.9"
+          }
+          body {
+            td "8.0"
+            td "8.5"
+            td "10.1"
+            td "1.9"
+          }
+          body {
+            td "8.5"
+            td "9.0"
+            td "9.1"
+            td "0.9"
+          }
+          body {
+            td "9.0"
+            td ".............."
+            td "8.2"
+            td "0"
+          }
+        }
+      }
+      hash "8043eb1abe04d09bbcd14ee1c514b42dd9e68010ee8271fa6112a296b12c86d1"
+    }
+    provision "/us/usc/t26/s3241/c" subsection {
+      num "c" "(c)"
+      heading "Definitions related to determination of rates of tax"
+      provision "/us/usc/t26/s3241/c/1" paragraph {
+        num "1" "(1)"
+        heading "Average account benefits ratio"
+        content "For purposes of this section, the term “average account benefits ratio” means, with respect to any calendar year, the average determined by the Secretary of the account benefits ratios for the 10 most recent fiscal years ending before such calendar year. If the amount determined under the preceding sentence is not a multiple of 0.1, such amount shall be increased to the next highest multiple of 0.1."
+        hash "d6200310255baf0c68abf4e09a8c120ccd97fcb811541cac06499ac4eec544e9"
+      }
+      provision "/us/usc/t26/s3241/c/2" paragraph {
+        num "2" "(2)"
+        heading "Account benefits ratio"
+        content "For purposes of this section, the term “account benefits ratio” means, with respect to any fiscal year, the amount determined by the Railroad Retirement Board by dividing the fair market value of the assets in the Railroad Retirement Account and of the National Railroad Retirement Investment Trust (and for years before 2002, the Social Security Equivalent Benefits Account) as of the close of such fiscal year by the total benefits and administrative expenses paid from the Railroad Retirement Account and the National Railroad Retirement Investment Trust during such fiscal year."
+        hash "76652a0d16fe6f33ac3c407177c404b6361501377814ebf8e62af2f7d758e787"
+      }
+      hash "503c86fb582f632069a8ea1cae2746aa2d2b24c939744f0a5e65219ca126763d"
+    }
+    provision "/us/usc/t26/s3241/d" subsection {
+      num "d" "(d)"
+      heading "Notice"
+      content "No later than December 1 of each calendar year, the Secretary shall publish a notice in the Federal Register of the rates of tax determined under this section which are applicable for the following calendar year."
+      hash "cf38935f37e3f88449f9ff37b05d1e77da426a4014f30672bb6e35b2e3906954"
+    }
+    hash "7d17accd953733dc5de34f544a6cfc8f5dc1d905093ac84a3f300bf7240d9d60"
+  }
+  credit "(Added " ["Pub. L. 107–90, title II, § 204(d)" -> "/us/pl/107/90/tII/s204/d"] ", Dec. 21, 2001, " ["115 Stat. 892" -> "/us/stat/115/892"] ".)"
+  note "/us/usc/t26/s3241/note/statutoryNotes/pl.107.90/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Subchapter applicable to calendar years beginning after Dec. 31, 2001, see " ["section 204(f) of Pub. L. 107–90" -> "/us/pl/107/90/s204/f"] ", set out as an Effective and Termination Dates of 2001 Amendments note under " ["section 24 of this title" -> "/us/usc/t26/s24"] "."
+    hash "e3d5116839af7bfa6ca8f05472f8cd1104219ffd87fd10244568b332898fea13"
+  }
+  definition "/us/usc/t26/s3241/c/1" {
+    term "average account benefits ratio"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s3241"
+    basis restated
+  }
+  definition "/us/usc/t26/s3241/c/2" {
+    term "account benefits ratio"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s3241"
+    basis restated
+  }
+  layers {
+    operative "7d17accd953733dc5de34f544a6cfc8f5dc1d905093ac84a3f300bf7240d9d60"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bd2ecde948ccc950b06a3ae2bf29d4bde52d8d484850f030fa8ad4f1b51e3a17"
+  }
+}

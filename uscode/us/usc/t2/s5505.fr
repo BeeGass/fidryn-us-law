@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t2/s5505" {
+  within "/us/usc/t2/ch55/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s5505" section {
+    num "5505" "§ 5505."
+    heading "Payments from applicable accounts of House of Representatives"
+    provision "/us/usc/t2/s5505/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "No payment may be made from the applicable accounts of the House of Representatives (as determined by the Committee on House Oversight of the House of Representatives), unless sanctioned by that Committee. Payments on vouchers approved in the manner directed by that Committee shall be deemed, held, and taken, and are declared to be conclusive upon all the departments and officers of the Government."
+      hash "d6d89b900451260168872db45c6e9fee9a5b0b0ac3a9e26632065f6ea73aad7c"
+    }
+    provision "/us/usc/t2/s5505/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "As used in this section—"
+      provision "/us/usc/t2/s5505/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “applicable accounts of the House of Representatives” means accounts for salaries and expenses of committees (other than the Committee on Appropriations), the computer support organization of the House of Representatives, and allowances and expenses of Members of the House of Representatives, officers of the House of Representatives, and administrative and support offices of the House of Representatives; and"
+        hash "db6f25c9877c7951a4ffce259260d3649d170dc9a06f86a7a854dd21a57ea1ea"
+      }
+      provision "/us/usc/t2/s5505/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “Member of the House of Representatives” means a Representative in, or a Delegate or Resident Commissioner to, the Congress."
+        hash "852a71f4f5be7940c2e175e7bfdd961b5764ed9da4e96f5bbee4763a06c27a5d"
+      }
+      hash "a30f772c75249d9fa58ec63a15a6fd0ef89478faa3507aeea499c00a9ac32ce5"
+    }
+    hash "db4f97c000895705a7c41aa1edadb414a1791f3b302563eb87e0307fd484eeb5"
+  }
+  credit "(" ["Pub. L. 104–186, title I, § 105" -> "/us/pl/104/186/tI/s105"] ", Aug. 20, 1996, " ["110 Stat. 1721" -> "/us/stat/110/1721"] ".)"
+  note "/us/usc/t2/s5505/note/editorialNotes/pl.104.186/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 95–1 of this title" -> "/us/usc/t2/s95–1"] " prior to editorial reclassification and renumbering as this section."
+    p "Section is comprised of " ["section 105 of Pub. L. 104–186" -> "/us/pl/104/186/s105"] ". Subsec. (c) of " ["section 105 of Pub. L. 104–186" -> "/us/pl/104/186/s105"] " amended former " ["section 95 of this title" -> "/us/usc/t2/s95"] "."
+    hash "b9850e346f0c4cf22c7188f35958efd740d5eb847a377312b6a365b5c4bce00c"
+  }
+  note "/us/usc/t2/s5505/note/editorialNotes/pl.104.186/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in former " ["section 95 of this title" -> "/us/usc/t2/s95"] " prior to amendment of that section by " ["Pub. L. 104–186, title I, § 105(c)" -> "/us/pl/104/186/tI/s105/c"] ", Aug. 20, 1996, " ["110 Stat. 1722" -> "/us/stat/110/1722"] "."
+    hash "2114a8d99430be9fcaca223984a5b8f412b58102310f783451f063e7af6cfdde"
+  }
+  note "/us/usc/t2/s5505/note/statutoryNotes/nolaw/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999."
+    hash "f8776ab71fbddad6e6846cc8015946e23005a2f97cc8a9d5b4b1606f54b93dc4"
+  }
+  definition "/us/usc/t2/s5505/b/1" {
+    term "applicable accounts of the House of Representatives"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t2/s5505"
+    basis restated
+  }
+  definition "/us/usc/t2/s5505/b/2" {
+    term "Member of the House of Representatives"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t2/s5505"
+    basis restated
+  }
+  layers {
+    operative "db4f97c000895705a7c41aa1edadb414a1791f3b302563eb87e0307fd484eeb5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a26dffd4f76cd66ba16218ad74c9dc887e326d240687fa97719d739e26d8c8b5"
+  }
+}

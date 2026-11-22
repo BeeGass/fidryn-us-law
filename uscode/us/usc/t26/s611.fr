@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t26/s611" {
+  within "/us/usc/t26/stA/ch1/schI/ptI"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s611" section {
+    num "611" "§ 611."
+    heading "Allowance of deduction for depletion"
+    provision "/us/usc/t26/s611/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "In the case of mines, oil and gas wells, other natural deposits, and timber, there shall be allowed as a deduction in computing taxable income a reasonable allowance for depletion and for depreciation of improvements, according to the peculiar conditions in each case; such reasonable allowance in all cases to be made under regulations prescribed by the Secretary. For purposes of this part, the term “mines” includes deposits of waste or residue, the extraction of ores or minerals from which is treated as mining under section 613(c). In any case in which it is ascertained as a result of operations or of development work that the recoverable units are greater or less than the prior estimate thereof, then such prior estimate (but not the basis for depletion) shall be revised and the allowance under this section for subsequent taxable years shall be based on such revised estimate."
+      hash "33df7e9a317368e8ab49b08f3fb3e2923c7ecbd255ff164144e017a99df7b2dd"
+    }
+    provision "/us/usc/t26/s611/b" subsection {
+      num "b" "(b)"
+      heading "Special rules"
+      provision "/us/usc/t26/s611/b/1" paragraph {
+        num "1" "(1)"
+        heading "Leases"
+        content "In the case of a lease, the deduction under this section shall be equitably apportioned between the lessor and lessee."
+        hash "3579c7d2d126c3524a00b333bc5f1ca73a434f6452337478106b515c8ed7ad3f"
+      }
+      provision "/us/usc/t26/s611/b/2" paragraph {
+        num "2" "(2)"
+        heading "Life tenant and remainderman"
+        content "In the case of property held by one person for life with remainder to another person, the deduction under this section shall be computed as if the life tenant were the absolute owner of the property and shall be allowed to the life tenant."
+        hash "81c047a95c6ba5d83eaafb9cae21b632e9ab36834106db80fbc2985d0ec4e996"
+      }
+      provision "/us/usc/t26/s611/b/3" paragraph {
+        num "3" "(3)"
+        heading "Property held in trust"
+        content "In the case of property held in trust, the deduction under this section shall be apportioned between the income beneficiaries and the trustee in accordance with the pertinent provisions of the instrument creating the trust, or, in the absence of such provisions, on the basis of the trust income allocable to each."
+        hash "6b4003db4715a754c3d31b97aa9174e151e27545960ae7b50371be2102d09712"
+      }
+      provision "/us/usc/t26/s611/b/4" paragraph {
+        num "4" "(4)"
+        heading "Property held by estate"
+        content "In the case of an estate, the deduction under this section shall be apportioned between the estate and the heirs, legatees, and devisees on the basis of the income of the estate allocable to each."
+        hash "3068134c4906716f24dbe3ad272ae16370347d46c698bbf3b6fe053839e20801"
+      }
+      hash "6ba961865b45e06e1c00b0be73483e709226d880ada2881cf8c12011863b4bcc"
+    }
+    provision "/us/usc/t26/s611/c" subsection {
+      num "c" "(c)"
+      heading "Cross reference"
+      content "For other rules applicable to depreciation of improvements, see section 167."
+      hash "a22b5ad0e8f89d6d0da319988bcdc666ccfcb0c23d4d0d022668e8bd45336487"
+    }
+    hash "271c2e696338f8240e4cbee73133927a04faace694b42697198d359a2a62f987"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 207" -> "/us/stat/68A/207"] "; " ["Pub. L. 85–866, title I, § 35" -> "/us/pl/85/866/tI/s35"] ", Sept. 2, 1958, " ["72 Stat. 1632" -> "/us/stat/72/1632"] "; " ["Pub. L. 94–455, title XIX, § 1906(b)(13)(A)" -> "/us/pl/94/455/tXIX/s1906/b/13/A"] ", Oct. 4, 1976, " ["90 Stat. 1834" -> "/us/stat/90/1834"] ".)"
+  note "/us/usc/t26/s611/note/editorialNotes/pl.94.455/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—Subsec. (a). " ["Pub. L. 94–455" -> "/us/pl/94/455"] " struck out “or his delegate” after “Secretary”."
+    p "1958—Subsec. (d)(4). " ["Pub. L. 85–866" -> "/us/pl/85/866"] " substituted “devisees” for “devises”."
+    hash "10b7575801a3c3d5ee3f5e742d038b6ae96c31b3eeacf624a986fece4414c02e"
+  }
+  note "/us/usc/t26/s611/note/statutoryNotes/pl.85.866/effective-date-of-1958-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1958 Amendment"
+    p "Amendment by " ["Pub. L. 85–866" -> "/us/pl/85/866"] " applicable to taxable years beginning after Dec. 31, 1953, and ending after Aug. 16, 1954, see " ["section 1(c)(1) of Pub. L. 85–866" -> "/us/pl/85/866/s1/c/1"] ", set out as a note under " ["section 165 of this title" -> "/us/usc/t26/s165"] "."
+    hash "592a01236c609d6cf1c8a278996804f232a0c7971df585572d8067c00405c865"
+  }
+  definition "/us/usc/t26/s611/a" {
+    term "mines"
+    kind includes
+    words "For purposes of this part"
+    region "/us/usc/t26/stA/ch1/schI/ptI"
+    basis restated
+  }
+  layers {
+    operative "271c2e696338f8240e4cbee73133927a04faace694b42697198d359a2a62f987"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ba3d268da629d47d82c2e585aad05af0e6510334b62aaffa30a920e952a17449"
+  }
+}

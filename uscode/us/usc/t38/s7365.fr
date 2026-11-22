@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t38/s7365" {
+  within "/us/usc/t38/ptV/ch73/schIV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7365" section {
+    num "7365" "§ 7365."
+    heading "Coverage of employees under certain Federal tort claims laws"
+    provision "/us/usc/t38/s7365/a" subsection {
+      num "a" "(a)"
+      chapeau "An employee of a corporation established under this subchapter who is described by subsection (b) shall be considered an employee of the Government, or a medical care employee of the Veterans Health Administration, for purposes of the following provisions of law:"
+      provision "/us/usc/t38/s7365/a/1" paragraph {
+        num "1" "(1)"
+        content ["Section 1346(b) of title 28" -> "/us/usc/t28/s1346/b"] "."
+        hash "a1cd458d273a9d405769b4add9b6e2fd6a08969e9fd01c9b3ab6988b8f72ef95"
+      }
+      provision "/us/usc/t38/s7365/a/2" paragraph {
+        num "2" "(2)"
+        content "Chapter 171 of title 28."
+        hash "6dc6818371768affc6d8d5e4ecb1771fd08d2224b4ed50c6024a5d2b8296bcc9"
+      }
+      provision "/us/usc/t38/s7365/a/3" paragraph {
+        num "3" "(3)"
+        content ["Section 7316 of this title" -> "/us/usc/t38/s7316"] "."
+        hash "049379680ba20bf004fd2ff0cf36bab669e4043e7bd1225fb8a2075c430d0e38"
+      }
+      hash "75788f70486e2efbed0b4deeaeca07de4ad942bb46884b774d6bc66711eb81e1"
+    }
+    provision "/us/usc/t38/s7365/b" subsection {
+      num "b" "(b)"
+      chapeau "An employee described in this subsection is an employee who—"
+      provision "/us/usc/t38/s7365/b/1" paragraph {
+        num "1" "(1)"
+        content "has an appointment with the Department, whether with or without compensation;"
+        hash "c1a00079128966f09071b76d730936426feaa46464ee541c5437b1283518d603"
+      }
+      provision "/us/usc/t38/s7365/b/2" paragraph {
+        num "2" "(2)"
+        content "is directly or indirectly involved or engaged in research or education and training that is approved in accordance with procedures established by the Under Secretary for Health for research or education and training; and"
+        hash "03ad66a2154d07c3dab583672d34b646a6decab2b920fb40d32c989850f3e994"
+      }
+      provision "/us/usc/t38/s7365/b/3" paragraph {
+        num "3" "(3)"
+        content "performs such duties under the supervision of Department personnel."
+        hash "be2c898211e580d82fad426eba10879922f217fbf91dfec7eadb0250ff98cab2"
+      }
+      hash "ebef6571544bb8093ccadf568a17a7e8907ecc1571861c94e738d008b848dc74"
+    }
+    hash "110ae5a5810f73793055e2fcf3176aa89eee5daff2ef730ba4d8c9d32946b5c2"
+  }
+  credit "(Added " ["Pub. L. 108–170, title IV, § 402(a)(1)" -> "/us/pl/108/170/tIV/s402/a/1"] ", Dec. 6, 2003, " ["117 Stat. 2061" -> "/us/stat/117/2061"] ", § 7364A; renumbered § 7365, " ["Pub. L. 111–163, title VIII, § 805(a)" -> "/us/pl/111/163/tVIII/s805/a"] ", May 5, 2010, " ["124 Stat. 1179" -> "/us/stat/124/1179"] ".)"
+  note "/us/usc/t38/s7365/note/editorialNotes/pl.100.322/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 7365, added " ["Pub. L. 100–322, title II, § 204(a)" -> "/us/pl/100/322/tII/s204/a"] ", May 20, 1988, " ["102 Stat. 511" -> "/us/stat/102/511"] ", § 4165; renumbered § 7365, " ["Pub. L. 102–40, title IV, § 401(a)(4)(B)" -> "/us/pl/102/40/tIV/s401/a/4/B"] ", May 7, 1991, " ["105 Stat. 221" -> "/us/stat/105/221"] ", which required any corporation established under this subchapter to be subject to applicable State law, was repealed by " ["Pub. L. 111–163, title VIII, § 801(b)(2)" -> "/us/pl/111/163/tVIII/s801/b/2"] ", May 5, 2010, " ["124 Stat. 1176" -> "/us/stat/124/1176"] "."
+    hash "e6eb091dd77a8865ad8ce5e18d2b1c6774e7267389f004ec8528bcf2d8c9c386"
+  }
+  note "/us/usc/t38/s7365/note/editorialNotes/pl.111.163/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2010—" ["Pub. L. 111–163" -> "/us/pl/111/163"] " renumbered " ["section 7364A of this title" -> "/us/usc/t38/s7364A"] " as this section."
+    hash "e33e413448cfc26b6ba4c29844d0345802c2d8418c58033677e382e8c10def9f"
+  }
+  layers {
+    operative "110ae5a5810f73793055e2fcf3176aa89eee5daff2ef730ba4d8c9d32946b5c2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7b790e6a267650edd6c21a82a2465180f2312438b60f2de80cec577b1d0b191c"
+  }
+}

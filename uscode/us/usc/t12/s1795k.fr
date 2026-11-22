@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t12/s1795k" {
+  within "/us/usc/t12/ch14/schIII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s1795k" section {
+    num "1795k" "§ 1795k."
+    heading "State and local tax exemption"
+    provision "/us/usc/t12/s1795k/a" subsection {
+      num "a" "(a)"
+      heading "Franchise, activities, etc., of Central Liquidity Facility; exception"
+      content "The Central Liquidity Facility, and its franchise, activities, capital reserves, surplus, and income, shall be exempt from all State and local taxation now or hereafter imposed, other than taxes on real property held by the Facility (to the same extent, according to its value, as other similar property held by other persons is taxed)."
+      hash "dcb031c7609613a1b9b18a6693887c0bcdb9dfe54f248fe6cbe947c2699d231a"
+    }
+    provision "/us/usc/t12/s1795k/b" subsection {
+      num "b" "(b)"
+      heading "Notes, bonds, debentures and other obligations of Central Liquidity Facility; exceptions"
+      provision "/us/usc/t12/s1795k/b/1" paragraph {
+        num "1" "(1)"
+        content "Except as provided in paragraph (2), the notes, bonds, debentures, and other obligations issued on behalf of the Central Liquidity Facility and the income therefrom shall be exempt from all State and local taxation now or hereafter imposed."
+        hash "12cb554f1871f3c1b7dff436c2cc80768f73357ff18e4cce3dbf728d7d70a2de"
+      }
+      provision "/us/usc/t12/s1795k/b/2" paragraph {
+        num "2" "(2)"
+        content "Any obligation described in paragraph (1) shall not be exempt from State or local gift, estate, inheritance, legacy, succession, or other wealth transfer taxes."
+        hash "91686c97cca90459f931fc0f9690d54e1ccd35e8830959171469330ec6209879"
+      }
+      hash "ebe06b896fd7bf2bae67207db5e5b98b5c9c1cd1581766a53a3ec469ecfb45d8"
+    }
+    provision "/us/usc/t12/s1795k/c" subsection {
+      num "c" "(c)"
+      heading "“State” defined; tax status"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t12/s1795k/c/1" paragraph {
+        num "1" "(1)"
+        content "the term “State” includes the District of Columbia; and"
+        hash "3fbff45e8b775c1e80c739f7b4123994c0d3dc130d6eb946d529a19f6e21eb8d"
+      }
+      provision "/us/usc/t12/s1795k/c/2" paragraph {
+        num "2" "(2)"
+        content "taxes imposed by counties or municipalities, or any territory, dependency, or possession of the United States shall be treated as local taxes."
+        hash "57772ad512600af8732ca9f041c503fc1dcadc00d5344648544ffcd02c48ca92"
+      }
+      hash "d838dc125990f452037d5b706b1b4ca2a384a540d3a2f2b5eaaab453747b1aa8"
+    }
+    hash "2baceb1dab894c6f946090cba215a5aeec09d4d84d074c5965635167c31a79f5"
+  }
+  credit "(" ["June 26, 1934, ch. 750" -> "/us/act/1934-06-26/ch750"] ", title III, § 312, as added " ["Pub. L. 98–369, div. B, title VIII, § 2813(a)(2)" -> "/us/pl/98/369/dB/tVIII/s2813/a/2"] ", July 18, 1984, " ["98 Stat. 1206" -> "/us/stat/98/1206"] ".)"
+  note "/us/usc/t12/s1795k/note/statutoryNotes/pl.98.369/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 98–369, div. B, title VIII, § 2813(c)" -> "/us/pl/98/369/dB/tVIII/s2813/c"] ", July 18, 1984, " ["98 Stat. 1207" -> "/us/stat/98/1207"] ", provided that:"
+    quoted "/us/pl/98/369/dB/tVIII/s2813/c" {
+      p "“The amendments made by this section [enacting this section and amending " ["section 1795b of this title" -> "/us/usc/t12/s1795b"] " and " ["section 501 of Title 26" -> "/us/usc/t26/s501"] ", Internal Revenue Code] shall take effect on October 1, 1979.”"
+    }
+    hash "b00858c8e55af08a13bab48afe2a981a0ada11bccd2cd557ebab1776dde694f7"
+  }
+  definition "/us/usc/t12/s1795k/c/1" {
+    term "State"
+    kind includes
+    words "For purposes of this section"
+    region "/us/usc/t12/s1795k"
+    basis restated
+  }
+  layers {
+    operative "2baceb1dab894c6f946090cba215a5aeec09d4d84d074c5965635167c31a79f5"
+    enacted "8159da7dc3e0924636a0d6114f5b54eb62caae46f6c7d216948721427aea8077"
+    editorial "4d486ecb936ddf87730b890f4d479763359849499c4019ff6eb77af10504fd2c"
+  }
+}

@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t11/s1306" {
+  within "/us/usc/t11/ch13/schI"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1306" section {
+    num "1306" "§ 1306."
+    heading "Property of the estate"
+    provision "/us/usc/t11/s1306/a" subsection {
+      num "a" "(a)"
+      chapeau "Property of the estate includes, in addition to the property specified in " ["section 541 of this title" -> "/us/usc/t11/s541"] "—"
+      provision "/us/usc/t11/s1306/a/1" paragraph {
+        num "1" "(1)"
+        content "all property of the kind specified in such section that the debtor acquires after the commencement of the case but before the case is closed, dismissed, or converted to a case under chapter 7, 11, or 12 of this title, whichever occurs first; and"
+        hash "010ecc99783602eb5914b961ee7eb59bbf0fd624794a89d4b9d6f710361c5f11"
+      }
+      provision "/us/usc/t11/s1306/a/2" paragraph {
+        num "2" "(2)"
+        content "earnings from services performed by the debtor after the commencement of the case but before the case is closed, dismissed, or converted to a case under chapter 7, 11, or 12 of this title, whichever occurs first."
+        hash "75db2376d0bbacd63e3208e8118f8fb9c479035c4271a9ae4fed2dca31e2f6bb"
+      }
+      hash "d6a4b4f9801e1224c8af8669a7f58f60ef015b53017c9f75b6576dc1a637b1ae"
+    }
+    provision "/us/usc/t11/s1306/b" subsection {
+      num "b" "(b)"
+      content "Except as provided in a confirmed plan or order confirming a plan, the debtor shall remain in possession of all property of the estate."
+      hash "d60d707380da39d9c18f347d244bf6b5c681d7fb86febddd8cd6f6f63a94795e"
+    }
+    hash "d512ccf2ea872fa16c53ed0131a308b6227355486699a1519bb5a948a47a2032"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2647" -> "/us/stat/92/2647"] "; " ["Pub. L. 99–554, title II, § 257(u)" -> "/us/pl/99/554/tII/s257/u"] ", Oct. 27, 1986, " ["100 Stat. 3116" -> "/us/stat/100/3116"] ".)"
+  note "/us/usc/t11/s1306/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s1306/note/ungrouped/nolaw/legislative-statements" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "legislative statements"
+    p "Section 1306(a)(2) adopts a provision contained in the Senate amendment in preference to a similar provision contained in the House bill."
+    hash "9a8642c5b03f6da5dbb4fb27bca847c7f4b51b0c78ff35225d25b44d53da7f6c"
+  }
+  note "/us/usc/t11/s1306/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 541 is expressly made applicable to chapter 13 cases by section 103(a). Section 1306 broadens the definition of property of the estate for chapter 13 purposes to include all property acquired and all earnings from services performed by the debtor after the commencement of the case."
+    p "Subsection (b) nullifies the effect of section 521(3), otherwise applicable, by providing that a chapter 13 debtor need not surrender possession of property of the estate, unless required by the plan or order of confirmation."
+    hash "603cfc1ad97cc0fe880910bcebf32588e005cee5f1185ba28d12c1b1fcde544c"
+  }
+  note "/us/usc/t11/s1306/note/editorialNotes/pl.99.554/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1986—Subsec. (a). " ["Pub. L. 99–554" -> "/us/pl/99/554"] " inserted reference to chapter 12 in pars. (1) and (2)."
+    hash "43c5799f1d72b70263303d3d55279e17b510538dd98543a0ae7698de7c7d9bec"
+  }
+  note "/us/usc/t11/s1306/note/statutoryNotes/pl.99.554/effective-date-of-1986-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["Pub. L. 99–554" -> "/us/pl/99/554"] " effective 30 days after Oct. 27, 1986, but not applicable to cases commenced under this title before that date, see section 302(a), (c)(1) of " ["Pub. L. 99–554" -> "/us/pl/99/554"] ", set out as a note under " ["section 581 of Title 28" -> "/us/usc/t28/s581"] ", Judiciary and Judicial Procedure."
+    hash "12f96e0ac2682b7ba8d4831802aa87def9983ae1c064843b27b653a5d08c8d50"
+  }
+  layers {
+    operative "d512ccf2ea872fa16c53ed0131a308b6227355486699a1519bb5a948a47a2032"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "eb1a5562b2635b68719fd158d79a5080326146ae90a5023e2ca2dd1968c1dd6b"
+  }
+}

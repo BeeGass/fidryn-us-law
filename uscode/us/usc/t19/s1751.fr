@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t19/s1751" {
+  within "/us/usc/t19/ch6"
+  source "usc19.xml"
+  positive_law false
+  provision "/us/usc/t19/s1751" section {
+    num "1751" "§ 1751."
+    heading "Designation of fairs"
+    provision "/us/usc/t19/s1751/a" subsection {
+      num "a" "(a)"
+      heading "Notice to Secretary of the Treasury"
+      content "When the Secretary of Commerce is satisfied that the public interest in promoting trade will be served by allowance of the privileges provided for in this chapter to any fair to be held in the United States, he shall so advise the Secretary of the Treasury, designating (1) the name of the fair, (2) the place where the fair will be held, (3) the date when the fair will open and the date when it will close, and (4) the name of the operator of the fair."
+      hash "c863b294a58b21d89eae67cb2dfa3eb4284afc0497925b6ba79dc12cfc5b6545"
+    }
+    provision "/us/usc/t19/s1751/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "For purposes of this chapter—"
+      provision "/us/usc/t19/s1751/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “fair” means any fair, exhibition, or exposition designated by the Secretary of Commerce pursuant to this section."
+        hash "2bb876a3448565f45dfe6f2a8df80b6d599b95f37c5037122c92d6741fabf29c"
+      }
+      provision "/us/usc/t19/s1751/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “closing date” in the case of any fair means the date designated pursuant to subsection (a)(3) as the date when the fair will close, or (if earlier) the date on which such fair actually closes."
+        hash "bfaa347bcdd7b7334700e4467511db0878704fea6eb555b813fd5a445eff90db"
+      }
+      hash "09125a70af4b2d9c04fc54760c2c9dfa090afcc1953652e3869323a7a099cb7b"
+    }
+    provision "/us/usc/t19/s1751/c" subsection {
+      num "c" "(c)"
+      heading "Regulations"
+      content "The Secretary of Commerce may prescribe such regulations as he deems necessary or appropriate to carry out the provisions of this section."
+      hash "7df1d2cca77b7a908dd8c9075c8b326df1aa5fde6dbbb72dd3f6a9c19a6dfd75"
+    }
+    hash "1b47bf211605c1a420e322e2add01581e74333187327a54b2f82f08922153ee5"
+  }
+  credit "(" ["Pub. L. 86–14, § 2" -> "/us/pl/86/14/s2"] ", Apr. 22, 1959, " ["73 Stat. 18" -> "/us/stat/73/18"] ".)"
+  note "/us/usc/t19/s1751/note/statutoryNotes/pl.86.14/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 86–14, § 1" -> "/us/pl/86/14/s1"] ", Apr. 22, 1959, " ["73 Stat. 18" -> "/us/stat/73/18"] ", provided:"
+    quoted "/us/pl/86/14/s1" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Trade Fair Act of 1959’.”"
+    }
+    hash "d2d53e6a21c04d80cfec279861d17907d0dd84f1418d062e7fd5b68f1e89d684"
+  }
+  definition "/us/usc/t19/s1751/b/1" {
+    term "fair"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t19/ch6"
+    basis restated
+  }
+  definition "/us/usc/t19/s1751/b/2" {
+    term "closing date"
+    kind means
+    words "For purposes of this chapter"
+    condition "in the case of any fair"
+    region "/us/usc/t19/ch6"
+    basis restated
+  }
+  layers {
+    operative "1b47bf211605c1a420e322e2add01581e74333187327a54b2f82f08922153ee5"
+    enacted "8c74f0962b0069353231bbe1d41466705954d334b243b347086900f60548da4e"
+    editorial "68146fa11026baf54c8adcbc3a6715227293e228dd26d7f5ea4319f44cc808e1"
+  }
+}

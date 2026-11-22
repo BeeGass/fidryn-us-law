@@ -1,0 +1,347 @@
+edition 2
+module "/us/usc/t42/s17011" {
+  within "/us/usc/t42/ch152/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s17011" section {
+    num "17011" "§ 17011."
+    heading "Transportation electrification"
+    provision "/us/usc/t42/s17011/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t42/s17011/a/1" paragraph {
+        num "1" "(1)"
+        heading "Administrator"
+        content "The term “Administrator” means the Administrator of the Environmental Protection Agency."
+        hash "e66444f1ab59709b3f35f4653ef1a21aaf1f14abd947735299e132c4e247400d"
+      }
+      provision "/us/usc/t42/s17011/a/2" paragraph {
+        num "2" "(2)"
+        heading "Battery"
+        content "The term “battery” means an electrochemical energy storage system powered directly by electrical current."
+        hash "4ae968e5223c85f98a469204a641af8f0d4ef3507a827650742b36236fb2bc27"
+      }
+      provision "/us/usc/t42/s17011/a/3" paragraph {
+        num "3" "(3)"
+        heading "Electric transportation technology"
+        chapeau "The term “electric transportation technology” means—"
+        provision "/us/usc/t42/s17011/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "technology used in vehicles that use an electric motor for all or part of the motive power of the vehicles, including battery electric, hybrid electric, plug-in hybrid electric, fuel cell, and plug-in fuel cell vehicles, or rail transportation; or"
+          hash "30e10deca4fbeb71aa9b06f617d132c5d115b535ad72c76701a04d56706c7e47"
+        }
+        provision "/us/usc/t42/s17011/a/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "equipment relating to transportation or mobile sources of air pollution that use an electric motor to replace an internal combustion engine for all or part of the work of the equipment, including—"
+          provision "/us/usc/t42/s17011/a/3/B/i" clause {
+            num "i" "(i)"
+            content "corded electric equipment linked to transportation or mobile sources of air pollution; and"
+            hash "c9326e3a691d895f809a67f3b1479714dfe06d179331f107305f0e0f8f8176d3"
+          }
+          provision "/us/usc/t42/s17011/a/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "electrification technologies at airports, ports, truck stops, and material-handling facilities."
+            hash "7f1f4edb28e3d4f0a0d13f9ea771dd0811eded66fa8392c7a0e8ebde512f68fa"
+          }
+          hash "65ff77465c506b2328ef300e6aa4aa14fb537c885242d167c6eb38aac6418676"
+        }
+        hash "1a0d4ca84738e59e5ada64a9ca50a5ed860099c0d41108c13bf218d435cd55d7"
+      }
+      provision "/us/usc/t42/s17011/a/4" paragraph {
+        num "4" "(4)"
+        heading "Nonroad vehicle"
+        chapeau "The term “nonroad vehicle” means a vehicle—"
+        provision "/us/usc/t42/s17011/a/4/A" subparagraph {
+          num "A" "(A)"
+          chapeau "powered—"
+          provision "/us/usc/t42/s17011/a/4/A/i" clause {
+            num "i" "(i)"
+            content "by a nonroad engine, as that term is defined in " ["section 7550 of this title" -> "/us/usc/t42/s7550"] "; or"
+            hash "6b7c9d4712f3f9e9f361978552f14cc0ca1354e077cddd632d227ecb7805c41f"
+          }
+          provision "/us/usc/t42/s17011/a/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "fully or partially by an electric motor powered by a fuel cell, a battery, or an off-board source of electricity; and"
+            hash "c57731903ba6981108a423cdc22db561a8ec760772c669f15b16cb1eb3707940"
+          }
+          hash "a301d810f00d0057dcab246054996df68a52b395a08748b4dec3aad3aed8a650"
+        }
+        provision "/us/usc/t42/s17011/a/4/B" subparagraph {
+          num "B" "(B)"
+          content "that is not a motor vehicle or a vehicle used solely for competition."
+          hash "324b23a18ae62e7cd44544d5f446f7c70513fbc0cdcd942ab773343d0e993d2e"
+        }
+        hash "5cc0f41c0ea93979ab6659745112f67638ad65663abd4118986af37aa3415e4a"
+      }
+      provision "/us/usc/t42/s17011/a/5" paragraph {
+        num "5" "(5)"
+        heading "Plug-in electric drive vehicle"
+        chapeau "The term “plug-in electric drive vehicle” means a vehicle that—"
+        provision "/us/usc/t42/s17011/a/5/A" subparagraph {
+          num "A" "(A)"
+          content "draws motive power from a battery with a capacity of at least 4 kilowatt-hours;"
+          hash "69c7bdd90cbef00fec7eafc8cbab4035a19517ba85244e4dc63c4d899edf14a4"
+        }
+        provision "/us/usc/t42/s17011/a/5/B" subparagraph {
+          num "B" "(B)"
+          content "can be recharged from an external source of electricity for motive power; and"
+          hash "cbebd723caef4f08d94469907809ee49f75d4804a29c8b0e33c9e0b14b16a500"
+        }
+        provision "/us/usc/t42/s17011/a/5/C" subparagraph {
+          num "C" "(C)"
+          content "is a light-, medium-, or heavy-duty motor vehicle or nonroad vehicle (as those terms are defined in " ["section 7550 of this title" -> "/us/usc/t42/s7550"] ")."
+          hash "c14319a242dba0a631787b1eaf20fcfe30d97f6bc15a2f7f0e64c3422d8c4b06"
+        }
+        hash "7ef160a9747e06b99fa5b10b63e621256a5337b4c4a2b59396a54706023362f8"
+      }
+      provision "/us/usc/t42/s17011/a/6" paragraph {
+        num "6" "(6)"
+        heading "Qualified electric transportation project"
+        chapeau "The term “qualified electric transportation project” means an electric transportation technology project that would significantly reduce emissions of criteria pollutants, greenhouse gas emissions, and petroleum, including—"
+        provision "/us/usc/t42/s17011/a/6/A" subparagraph {
+          num "A" "(A)"
+          content "shipside or shoreside electrification for vessels;"
+          hash "71e4cf3c32cb17a9d88f1adf929598cfcc2926f207c0639ee1216340db082a03"
+        }
+        provision "/us/usc/t42/s17011/a/6/B" subparagraph {
+          num "B" "(B)"
+          content "truck-stop electrification;"
+          hash "2c9447a2dea3af0405ca42dc8a3c473fb1c622e5148e0d866022ebc6e260a5d0"
+        }
+        provision "/us/usc/t42/s17011/a/6/C" subparagraph {
+          num "C" "(C)"
+          content "electric truck refrigeration units;"
+          hash "dd30b7b3fdd6e8fef5d8484c1b868888723a13dcffac1743144c58bb8d235b20"
+        }
+        provision "/us/usc/t42/s17011/a/6/D" subparagraph {
+          num "D" "(D)"
+          content "battery-powered auxiliary power units for trucks;"
+          hash "d39d6d54b87a9cebc7045d266bd1a096efb26a9e3d47e0b31b6a4dd316eb4803"
+        }
+        provision "/us/usc/t42/s17011/a/6/E" subparagraph {
+          num "E" "(E)"
+          content "electric airport ground support equipment;"
+          hash "e5245cb670e4031c532ee14b61d35966e1fca6263c654769625bc2e29670b8b3"
+        }
+        provision "/us/usc/t42/s17011/a/6/F" subparagraph {
+          num "F" "(F)"
+          content "electric material and cargo handling equipment;"
+          hash "6519d3ecc5f5abbbd15cb636ba04f6484f529c7a0bf0622aeb67691d2163246e"
+        }
+        provision "/us/usc/t42/s17011/a/6/G" subparagraph {
+          num "G" "(G)"
+          content "electric or dual-mode electric rail;"
+          hash "dd5f80e47e6b45a4a4438679cb18e5d50779e1f140964ce99fdb682f85282aa0"
+        }
+        provision "/us/usc/t42/s17011/a/6/H" subparagraph {
+          num "H" "(H)"
+          content "any distribution upgrades needed to supply electricity to the project; and"
+          hash "36b1931214889008b16621d310d4498a142520e85e1dc140cf5d5b3c34d2b3a7"
+        }
+        provision "/us/usc/t42/s17011/a/6/I" subparagraph {
+          num "I" "(I)"
+          content "any ancillary infrastructure, including panel upgrades, battery chargers, in-situ transformers, and trenching."
+          hash "17ddd0c6b1a0e0fe3c5e861da35695d10f5b1e268a03435871d40c939cdf5382"
+        }
+        hash "34691281d4ae9166f2eb77457712e00ac2934f899d7cd4f99f81a6e77d079aab"
+      }
+      hash "8da34249e5eb40493599863bc3812ba82905b815e82d607787aa03bffea2c827"
+    }
+    provision "/us/usc/t42/s17011/b" subsection {
+      num "b" "(b)"
+      heading "Plug-in electric drive vehicle program"
+      provision "/us/usc/t42/s17011/b/1" paragraph {
+        num "1" "(1)"
+        heading "Establishment"
+        content "The Secretary shall establish a competitive program to provide grants on a cost-shared basis to State governments, local governments, metropolitan transportation authorities, air pollution control districts, private or nonprofit entities, or combinations of those governments, authorities, districts, and entities, to carry out one or more projects to encourage the use of plug-in electric drive vehicles or other emerging electric vehicle technologies, as determined by the Secretary."
+        hash "4c7f49863555683a53b599d224bbc724cb018c29c9566231875b0fbe2c338dff"
+      }
+      provision "/us/usc/t42/s17011/b/2" paragraph {
+        num "2" "(2)"
+        heading "Administration"
+        content "The Secretary shall, in consultation with the Secretary of Transportation and the Administrator, establish requirements for applications for grants under this section, including reporting of data to be summarized for dissemination to grantees and the public, including safety, vehicle, and component performance, and vehicle and component life cycle costs."
+        hash "83d30ed16a476668d969eea894c15fef585fb29083801063ee65376419277db6"
+      }
+      provision "/us/usc/t42/s17011/b/3" paragraph {
+        num "3" "(3)"
+        heading "Priority"
+        chapeau "In making awards under this subsection, the Secretary shall—"
+        provision "/us/usc/t42/s17011/b/3/A" subparagraph {
+          num "A" "(A)"
+          chapeau "give priority consideration to applications that—"
+          provision "/us/usc/t42/s17011/b/3/A/i" clause {
+            num "i" "(i)"
+            content "encourage early widespread use of vehicles described in paragraph (1); and"
+            hash "352f80770e981b005bb5c576a67d816c1faffff00a3465cb56be66eefdd5f500"
+          }
+          provision "/us/usc/t42/s17011/b/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "are likely to make a significant contribution to the advancement of the production of the vehicles in the United States; and"
+            hash "2701826142c378dc5fc840fb5fcb75ec0c9b9727fa79414830b39c4967ef0abe"
+          }
+          hash "adf078a346ed9d79018f6ecd8585bad8aef2782983e4dd308f72fb86334a2fb3"
+        }
+        provision "/us/usc/t42/s17011/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "ensure, to the maximum extent practicable, that the program established under this subsection includes a variety of applications, manufacturers, and end-uses."
+          hash "8c547940d78b1f378d7bf1cdf818d9cf007dec3fdc20a851a24ace5043aecf33"
+        }
+        hash "48c68e1049b5aea4390f64118ebd726a209f06747553ab4db219258bdfadc649"
+      }
+      provision "/us/usc/t42/s17011/b/4" paragraph {
+        num "4" "(4)"
+        heading "Reporting"
+        content "The Secretary shall require a grant recipient under this subsection to submit to the Secretary, on an annual basis, data relating to safety, vehicle performance, life cycle costs, and emissions of vehicles demonstrated under the grant, including emissions of greenhouse gases."
+        hash "635b7d407e128edbed187688500d3e18af0a811ea860af0aab0f70d5efdf94d2"
+      }
+      provision "/us/usc/t42/s17011/b/5" paragraph {
+        num "5" "(5)"
+        heading "Cost sharing"
+        content ["Section 16352 of this title" -> "/us/usc/t42/s16352"] " shall apply to a grant made under this subsection."
+        hash "93077825f004219e9250843af340ebb2f95fb84c39009b24518a25e179d616d4"
+      }
+      provision "/us/usc/t42/s17011/b/6" paragraph {
+        num "6" "(6)"
+        heading "Authorization of appropriations"
+        content "There is authorized to be appropriated to carry out this subsection $90,000,000 for each of fiscal years 2008 through 2012, of which not less than ⅓ of the total amount appropriated shall be available each fiscal year to make grants to local and municipal governments."
+        hash "0128f34e8c809b324f20dbced231230f2883a74b677bf8720a027b4877605e2b"
+      }
+      hash "ef1a9924af931cfdca6e07716ea6c08007e9683883f53e8a3c8d4dc471f33bf9"
+    }
+    provision "/us/usc/t42/s17011/c" subsection {
+      num "c" "(c)"
+      heading "Near-term transportation sector electrification program"
+      provision "/us/usc/t42/s17011/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Not later than 1 year after December 19, 2007, the Secretary, in consultation with the Secretary of Transportation and the Administrator, shall establish a program to provide grants for the conduct of qualified electric transportation projects."
+        hash "ec48a472e6965f540b4d68bce126472feb3f21f90ce64639d510522593436b68"
+      }
+      provision "/us/usc/t42/s17011/c/2" paragraph {
+        num "2" "(2)"
+        heading "Priority"
+        content "In providing grants under this subsection, the Secretary shall give priority to large-scale projects and large-scale aggregators of projects."
+        hash "548f480ee3851d08b56956ea559b30b5231bfb34717de4ec2142ae2903eeedfc"
+      }
+      provision "/us/usc/t42/s17011/c/3" paragraph {
+        num "3" "(3)"
+        heading "Cost sharing"
+        content ["Section 16352 of this title" -> "/us/usc/t42/s16352"] " shall apply to a grant made under this subsection."
+        hash "5457874a9f470e3bd3c2485c49cefd43f7bb43bd14a91410d151106772dd8478"
+      }
+      provision "/us/usc/t42/s17011/c/4" paragraph {
+        num "4" "(4)"
+        heading "Authorization of appropriations"
+        content "There is authorized to be appropriated to carry out this subsection $95,000,000 for each of fiscal years 2008 through 2013."
+        hash "bc5481f2f774a79f6006547f65c2879349848aafcdaba2b75922d4491959af54"
+      }
+      hash "ec4428c0d43ef20cc00f1d160a0619d9b3776add8f5842304580b7c9ad6c81fe"
+    }
+    provision "/us/usc/t42/s17011/d" subsection {
+      num "d" "(d)"
+      heading "Education program"
+      provision "/us/usc/t42/s17011/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The Secretary shall develop a nationwide electric drive transportation technology education program under which the Secretary shall provide—"
+        provision "/us/usc/t42/s17011/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "teaching materials to secondary schools and high schools; and"
+          hash "babc888c1a16257f01f9e531bbd4f1953a7f904a46767c954c4f6afedd4e7829"
+        }
+        provision "/us/usc/t42/s17011/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "assistance for programs relating to electric drive system and component engineering to institutions of higher education."
+          hash "15ded34fc02966e329dc948237268587770e790d470451cbe449bb4a68e5c68d"
+        }
+        hash "729da80f1c43b75fd2a02f068ebbe1f4c895ee8c0ef5e840ed6c6f3a3023c047"
+      }
+      provision "/us/usc/t42/s17011/d/2" paragraph {
+        num "2" "(2)"
+        heading "Electric vehicle competition"
+        content "The program established under paragraph (1) shall include a plug-in hybrid electric vehicle competition for institutions of higher education, which shall be known as the “Dr. Andrew Frank Plug-In Electric Vehicle Competition”."
+        hash "4d5f98c1ef7955ebf9c7f30f4f581b8893d9a5b8b4315338933bd72eb64967e0"
+      }
+      provision "/us/usc/t42/s17011/d/3" paragraph {
+        num "3" "(3)"
+        heading "Engineers"
+        chapeau "In carrying out the program established under paragraph (1), the Secretary shall provide financial assistance to institutions of higher education to create new, or support existing, degree programs to ensure the availability of trained electrical and mechanical engineers with the skills necessary for the advancement of—"
+        provision "/us/usc/t42/s17011/d/3/A" subparagraph {
+          num "A" "(A)"
+          content "plug-in electric drive vehicles; and"
+          hash "649826d50dd2e6ee4c67aa5023260f183adf3a4ba8c3d0dc54611bbc3b83cc7f"
+        }
+        provision "/us/usc/t42/s17011/d/3/B" subparagraph {
+          num "B" "(B)"
+          content "other forms of electric drive transportation technology vehicles."
+          hash "ecc68810fbdf71d6c5e98c81cdc640a1f6782ac85338338b7b0cf3e7d14ea577"
+        }
+        hash "daa5a4f8e92b9010b0d3671d14659bc49d07c91d3b84baaf1f7b82a4738a8615"
+      }
+      provision "/us/usc/t42/s17011/d/4" paragraph {
+        num "4" "(4)"
+        heading "Authorization of appropriations"
+        content "There are authorized to be appropriated such sums as may be necessary to carry out this subsection."
+        hash "b1a2c173d24950bed042f14eee6f9b6b0f622419e52a5074325bc83398a0e58d"
+      }
+      hash "d6acf817fc44f1ba728e6bf14df514e42c8679e0e58170f06f13b8a04b1f3887"
+    }
+    hash "191591cf8a0c2244fcfdc31e04d504d47273711aaf6521d6d943d4cc0b9a989f"
+  }
+  credit "(" ["Pub. L. 110–140, title I, § 131" -> "/us/pl/110/140/tI/s131"] ", Dec. 19, 2007, " ["121 Stat. 1508" -> "/us/stat/121/1508"] ".)"
+  note "/us/usc/t42/s17011/note/statutoryNotes/pl.110.140/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the date that is 1 day after Dec. 19, 2007, see " ["section 1601 of Pub. L. 110–140" -> "/us/pl/110/140/s1601"] ", set out as a note under " ["section 1824 of Title 2" -> "/us/usc/t2/s1824"] ", The Congress."
+    hash "4c564a7a9ab0d6ace70a022cb41e69ce62eb3664ca89b150fc6f239794f3bb1c"
+  }
+  definition "/us/usc/t42/s17011/a/1" {
+    term "Administrator"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s17011"
+    basis restated
+  }
+  definition "/us/usc/t42/s17011/a/2" {
+    term "battery"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s17011"
+    basis restated
+  }
+  definition "/us/usc/t42/s17011/a/3" {
+    term "electric transportation technology"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s17011"
+    basis restated
+  }
+  definition "/us/usc/t42/s17011/a/4" {
+    term "nonroad vehicle"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s17011"
+    basis restated
+  }
+  definition "/us/usc/t42/s17011/a/5" {
+    term "plug-in electric drive vehicle"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s17011"
+    basis restated
+  }
+  definition "/us/usc/t42/s17011/a/6" {
+    term "qualified electric transportation project"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s17011"
+    basis restated
+  }
+  layers {
+    operative "191591cf8a0c2244fcfdc31e04d504d47273711aaf6521d6d943d4cc0b9a989f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c4bc95cd1d29809c5ecfeb4f4deafe4a3081111aaad6b2ec1e70b506bd505aea"
+  }
+}

@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t16/s7143a" {
+  within "/us/usc/t16/ch90/schIII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7143a" section {
+    num "7143a" "§ 7143a."
+    heading "Amounts obligated but unspent; prohibition on use of funds"
+    provision "/us/usc/t16/s7143a/a" subsection {
+      num "a" "(a)"
+      heading "Amounts obligated but unspent"
+      chapeau "Any county funds that were obligated by the applicable participating county before October 1, 2017, but are unspent on October 1, 2020—"
+      provision "/us/usc/t16/s7143a/a/1" paragraph {
+        num "1" "(1)"
+        content "may, at the option of the participating county, be deemed to have been reserved by the participating county on October 1, 2020, for expenditure in accordance with this subchapter; and"
+        hash "fdb0701ae5ee373d726795539e3c2ae61830650010def3202df837deb3327963"
+      }
+      provision "/us/usc/t16/s7143a/a/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t16/s7143a/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "may be used by the participating county for any authorized use under " ["section 7142(a) of this title" -> "/us/usc/t16/s7142/a"] "; and"
+          hash "dcd29724763e27ced9b1ee79cf8023178cd5dc6131989eab43d98fb58bd7c5a2"
+        }
+        provision "/us/usc/t16/s7143a/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "on a determination by the participating county under subparagraph (A) to use the county funds, shall be available for projects initiated after October 1, 2020, subject to " ["section 7144 of this title" -> "/us/usc/t16/s7144"] "."
+          hash "3f3c5d1b8385b50d51d21e3f6dda3bea7bf2fa047f6e79b6f0d78e3a7c70c12e"
+        }
+        hash "4f4aa0f6e2ca8f9f4f6102386aa5bc3d5bf711205b8fe3bdfe2e2147bf25c603"
+      }
+      hash "b17dd562293e95228721a8bfbf15480dda367d27117e39c7c3332f7dd5e1746e"
+    }
+    provision "/us/usc/t16/s7143a/b" subsection {
+      num "b" "(b)"
+      heading "Prohibition on use of funds"
+      content "Notwithstanding any other provision of law, effective beginning on November 15, 2021, no county funds made available under this subchapter may be used by any participating county for any lobbying activity, regardless of the purpose for which the funds are obligated on or before that date."
+      hash "ce027f0616778f0e0eab1daa454297a6d747c9ed60a7fae8fc6776d23956022f"
+    }
+    hash "41a38d65a260db4f9c0ff7cc0b01ce9335010cc7abb15f6e9e4215b62b9fcb2e"
+  }
+  credit "(" ["Pub. L. 106–393, title III, § 304" -> "/us/pl/106/393/tIII/s304"] ", as added " ["Pub. L. 117–58, div. D, title XII, § 41202(g)(2)" -> "/us/pl/117/58/dD/tXII/s41202/g/2"] ", Nov. 15, 2021, " ["135 Stat. 1134" -> "/us/stat/135/1134"] ".)"
+  note "/us/usc/t16/s7143a/note/editorialNotes/pl.106.393/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 304 of Pub. L. 106–393" -> "/us/pl/106/393/s304"] " was renumbered section 305 and is classified to " ["section 7144 of this title" -> "/us/usc/t16/s7144"] "."
+    hash "ca9913b8e8f50fec35bc237866f196c5dc77c6411c9b15020522ff757958f92a"
+  }
+  note "/us/usc/t16/s7143a/note/statutoryNotes/pl.117.58/wage-rate-requirements" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Wage Rate Requirements"
+    p "For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of " ["Pub. L. 117–58" -> "/us/pl/117/58"] ", including authority of Secretary of Labor, see " ["section 18851 of Title 42" -> "/us/usc/t42/s18851"] ", The Public Health and Welfare."
+    hash "d0d62c12a1272182fc886642c471b42da003a76f7a64021d96595988d00f6a80"
+  }
+  layers {
+    operative "41a38d65a260db4f9c0ff7cc0b01ce9335010cc7abb15f6e9e4215b62b9fcb2e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e6cff82d15924d1e34d755d122842dd7c02d21066a9162cdecac848bc548334b"
+  }
+}

@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t7/s618" {
+  within "/us/usc/t7/ch26/schIII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s618" section {
+    num "618" "§ 618."
+    heading "Existing contracts; imposition of tax on vendee; collection"
+    provision "/us/usc/t7/s618/a" subsection {
+      num "a" "(a)"
+      content "If (1) any processor, jobber, or wholesaler has, prior to the date a tax with respect to any commodity is first imposed under this chapter, made a bona fide contract of sale for delivery on or after such date, of any article processed wholly or in chief value from such commodity, and if (2) such contract does not permit the addition to the amount to be paid thereunder of the whole of such tax, then (unless the contract prohibits such addition) the vendee shall pay so much of the tax as is not permitted to be added to the contract price."
+      hash "9186c5c2959a7dc12fc75800be827e7251488a046b93a2ed5839e53d91efc811"
+    }
+    provision "/us/usc/t7/s618/b" subsection {
+      num "b" "(b)"
+      content "Taxes payable by the vendee shall be paid to the vendor at the time the sale is consummated and shall be collected and paid to the United States by the vendor in the same manner as other taxes under this chapter. In case of failure or refusal by the vendee to pay such taxes to the vendor, the vendor shall report the facts to the Commissioner of Internal Revenue who shall cause collections of such taxes to be made from the vendee."
+      hash "9393b774501eac0335413ee5df2aa706aa787dfdf43eaff25762e5e85a50f8f1"
+    }
+    hash "a9b332c2647f4ea402776511b3c43473fd29f7c59cc5389701ef9eb1050e3a9e"
+  }
+  credit "(" ["May 12, 1933, ch. 25" -> "/us/act/1933-05-12/ch25"] ", title I, § 18, " ["48 Stat. 41" -> "/us/stat/48/41"] ".)"
+  note "/us/usc/t7/s618/note/editorialNotes/nolaw/constitutionality" editorial {
+    group editorialNotes
+    topic "constitutionality"
+    heading "Constitutionality"
+    p "Unconstitutionality of processing and floor stock taxes, see note set out under " ["section 616 of this title" -> "/us/usc/t7/s616"] "."
+    hash "14d349b58538d99bd114dc11f7e150debe9132911c185ecd97ef23ba1f8c65b0"
+  }
+  note "/us/usc/t7/s618/note/editorialNotes/nolaw/separability" editorial {
+    group editorialNotes
+    topic "separability"
+    heading "Separability"
+    p "Validity of remainder of this chapter as not affected should any of the provisions of this chapter be declared unconstitutional, see " ["section 614 of this title" -> "/us/usc/t7/s614"] "."
+    hash "8948e121bfd6f2568b7ef580fcbb6c8e0a989279ba67baeb82491b6f815edf27"
+  }
+  note "/us/usc/t7/s618/note/execDoc/nolaw/transfer-of-functions" editorial {
+    group execDoc
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "Functions of all officers of Department of the Treasury, and functions of all agencies and employees of such Department, transferred, with certain exceptions, to Secretary of the Treasury, with power vested in him to authorize their performance or performance of any of his functions, by any of such officers, agencies, and employees, by 1950 Reorg. Plan No. 26, §§ 1, 2, eff. July 31, 1950, 15 F.R. 4935, " ["64 Stat. 1280" -> "/us/stat/64/1280"] ", set out in the Appendix to Title 5, Government Organization and Employees. Commissioner of Internal Revenue, referred to in this section, is an officer of Department of the Treasury."
+    hash "4ea0ec3957bb1f0315335e25f58762726bbe0951edc3fd8d727b6512f8b86c20"
+  }
+  layers {
+    operative "a9b332c2647f4ea402776511b3c43473fd29f7c59cc5389701ef9eb1050e3a9e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3c49c69b59417acd88256d2a7518bbcb822e276b15198f888d5b64ae6c4cfc9d"
+  }
+}

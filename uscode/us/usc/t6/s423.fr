@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t6/s423" {
+  within "/us/usc/t6/ch1/schVIII/ptF"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s423" section {
+    num "423" "§ 423."
+    heading "Increased simplified acquisition threshold for procurements in support of humanitarian or peacekeeping operations or contingency operations"
+    provision "/us/usc/t6/s423/a" subsection {
+      num "a" "(a)"
+      heading "Temporary threshold amounts"
+      chapeau "For a procurement referred to in " ["section 422 of this title" -> "/us/usc/t6/s422"] " that is carried out in support of a humanitarian or peacekeeping operation or a contingency operation, the simplified acquisition threshold definitions shall be applied as if the amount determined under the exception provided for such an operation in those definitions were—"
+      provision "/us/usc/t6/s423/a/1" paragraph {
+        num "1" "(1)"
+        content "in the case of a contract to be awarded and performed, or purchase to be made, inside the United States, $200,000; or"
+        hash "675696eebc1fb8365c1489670370e82c7b8118aaedf2d360f1f2c2713b5af035"
+      }
+      provision "/us/usc/t6/s423/a/2" paragraph {
+        num "2" "(2)"
+        content "in the case of a contract to be awarded and performed, or purchase to be made, outside the United States, $300,000."
+        hash "ac643b66b8697ebc3c2fee685a11c56604ff69f0fdfb46929146ce9ab355f544"
+      }
+      hash "14e8c7572c9961072c9f85947d9068d8e841eec9411b66fadec4929b7fe771ad"
+    }
+    provision "/us/usc/t6/s423/b" subsection {
+      num "b" "(b)"
+      heading "Simplified acquisition threshold definitions"
+      chapeau "In this section, the term “simplified acquisition threshold definitions” means the following:"
+      provision "/us/usc/t6/s423/b/1" paragraph {
+        num "1" "(1)"
+        content ["Section 134 of title 41" -> "/us/usc/t41/s134"] "."
+        hash "743081ca10453b8a604876899085b3a121cb417e1912a2f02157762140ac9ea4"
+      }
+      provision "/us/usc/t6/s423/b/2" paragraph {
+        num "2" "(2)"
+        content ["Section 153 of title 41" -> "/us/usc/t41/s153"] "."
+        hash "9d98a8e402b6c6bfb02948c4e891282ea5bd10046295994e5d3d8f2abab9b337"
+      }
+      provision "/us/usc/t6/s423/b/3" paragraph {
+        num "3" "(3)"
+        content ["Section 3015 of title 10" -> "/us/usc/t10/s3015"] "."
+        hash "ba212e942cc25848a4f63014e4ba62b14eb8bb7b6ef22f38fda595b73c56f757"
+      }
+      hash "9336cc40e8837b8bbd43940f078e78409a9e403f78982d0dca16bee15a36f5b7"
+    }
+    provision "/us/usc/t6/s423/c" subsection {
+      num "c" "(c)"
+      heading "Small business reserve"
+      content "For a procurement carried out pursuant to subsection (a), " ["section 644(j) of title 15" -> "/us/usc/t15/s644/j"] " shall be applied as if the maximum anticipated value identified therein is equal to the amounts referred to in subsection (a)."
+      hash "cd7ff711e32490eb67189e947ca2a18be61a60de8f9f7254411871c38cb2b741"
+    }
+    hash "8e4524fc461f5ffb645268a11716ffc44c075097b5cca95e2b98f65b27163c9b"
+  }
+  credit "(" ["Pub. L. 107–296, title VIII, § 853" -> "/us/pl/107/296/tVIII/s853"] ", Nov. 25, 2002, " ["116 Stat. 2235" -> "/us/stat/116/2235"] "; " ["Pub. L. 117–81, div. A, title XVII, § 1702(c)(2)" -> "/us/pl/117/81/dA/tXVII/s1702/c/2"] ", Dec. 27, 2021, " ["135 Stat. 2155" -> "/us/stat/135/2155"] ".)"
+  note "/us/usc/t6/s423/note/editorialNotes/pl.117.81/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (b). " ["Pub. L. 117–81" -> "/us/pl/117/81"] " added pars. (1) to (3) and struck out former pars. (1) to (3) which read as follows:"
+    p "“(1) Section 4(11) of the Office of Federal Procurement Policy Act (" ["41 U.S.C. 403(11)" -> "/us/usc/t41/s403/11"] ")."
+    p "“(2) Section 309(d) of the Federal Property and Administrative Services Act of 1949 (" ["41 U.S.C. 259(d)" -> "/us/usc/t41/s259/d"] ")."
+    p "“(3) " ["Section 2302(7) of title 10" -> "/us/usc/t10/s2302/7"] ".”"
+    hash "96429977197a1c0303552433b2123ead503a10dd947943158e92139ae3f25b04"
+  }
+  definition "/us/usc/t6/s423/b" {
+    term "simplified acquisition threshold definitions"
+    kind means
+    words "In this section"
+    region "/us/usc/t6/s423"
+    basis restated
+  }
+  layers {
+    operative "8e4524fc461f5ffb645268a11716ffc44c075097b5cca95e2b98f65b27163c9b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3951dc9631bc14ae3abeebf1c8bdf170eff60f99c93b39d7a84771b976de78bd"
+  }
+}

@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t41/s133" {
+  within "/us/usc/t41/stI/dA/ch1/schII"
+  source "usc41.xml"
+  positive_law true
+  provision "/us/usc/t41/s133" section {
+    num "133" "§ 133."
+    heading "Executive agency"
+    chapeau "In division B, the term “executive agency” means—"
+    provision "/us/usc/t41/s133/1" paragraph {
+      num "1" "(1)"
+      content "an executive department specified in " ["section 101 of title 5" -> "/us/usc/t5/s101"] ";"
+      hash "510075970e3cce37574746a288f27dd1ede14a3e024d1fed8cf6299f69f0b6d4"
+    }
+    provision "/us/usc/t41/s133/2" paragraph {
+      num "2" "(2)"
+      content "a military department specified in " ["section 102 of title 5" -> "/us/usc/t5/s102"] ";"
+      hash "c00fadb6b26060607a9e7d1eff533da22f4ba9b114af82837d8ad0ee2c3d469c"
+    }
+    provision "/us/usc/t41/s133/3" paragraph {
+      num "3" "(3)"
+      content "an independent establishment as defined in " ["section 104(1) of title 5" -> "/us/usc/t5/s104/1"] "; and"
+      hash "cd0bd44348fa44744963390758e22c1ee519ac366b88853f5c10e264bb01f0b2"
+    }
+    provision "/us/usc/t41/s133/4" paragraph {
+      num "4" "(4)"
+      content "a wholly owned Government corporation fully subject to chapter 91 of title 31."
+      hash "db35adff69e3cac752157b920155a6e8fc1be61b665ef000b8fa0c9fcba59975"
+    }
+    hash "841029d71f950dc89377d40b3a95d6980beb880953b05f42399a701b488a9087"
+  }
+  credit "(" ["Pub. L. 111–350, § 3" -> "/us/pl/111/350/s3"] ", Jan. 4, 2011, " ["124 Stat. 3682" -> "/us/stat/124/3682"] ".)"
+  note "/us/usc/t41/s133/note/ungrouped/nolaw/h.c729e7fa2a42d715" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "133"
+        td "41:403(1)."
+        td "Pub. L. 93–400, § 4(1), Aug. 30, 1974, 88 Stat. 797; Pub. L. 96–83, § 3, Oct. 10, 1979, 93 Stat. 649; Pub. L. 98–191, § 4, Dec. 1, 1983, 97 Stat. 1326; Pub. L. 103–355, title VIII, § 8001(b)(1)–(3), Oct. 13, 1994, 108 Stat. 3386."
+      }
+    }
+    hash "c729e7fa2a42d715cdb73f3c2effb9797d778c2d9a18f460a8d6185f1f51ccf9"
+  }
+  definition "/us/usc/t41/s133" {
+    term "executive agency"
+    kind means
+    words "In division B"
+    basis unresolved
+  }
+  layers {
+    operative "841029d71f950dc89377d40b3a95d6980beb880953b05f42399a701b488a9087"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "373f8db9c9ca3fa3e733deffe3bff8f59d11f98234957fcfaae1efdfcc151e1a"
+  }
+}

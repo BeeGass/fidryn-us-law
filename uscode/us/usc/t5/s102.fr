@@ -1,0 +1,30 @@
+edition 2
+module "/us/usc/t5/s102" {
+  within "/us/usc/t5/ptI/ch1"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s102" section {
+    num "102" "§ 102."
+    heading "Military departments"
+    content {
+      p "The military departments are:"
+      p "The Department of the Army."
+      p "The Department of the Navy."
+      p "The Department of the Air Force."
+    }
+    hash "1e8520f680a6a31fe703c436c26db520c7226e1f89362f20fdb9329db6d1d66f"
+  }
+  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 378" -> "/us/stat/80/378"] ".)"
+  note "/us/usc/t5/s102/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "The section is supplied to avoid the necessity for defining “military departments” each time it is used in this title. See " ["section 101(7) of title 10" -> "/us/usc/t10/s101/7"] "."
+    hash "a76d3d95cdb89b8c93d57d2dd57f40cda59b81896e85dccdf2efd3105cda3460"
+  }
+  layers {
+    operative "1e8520f680a6a31fe703c436c26db520c7226e1f89362f20fdb9329db6d1d66f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "74c4d50dde9c3d7ca71b33e85b97a6e96fbba5b2112b92bbc25a46e2f8b40b27"
+  }
+}

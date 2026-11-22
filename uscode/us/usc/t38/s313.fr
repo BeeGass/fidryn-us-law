@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t38/s313" {
+  within "/us/usc/t38/ptI/ch3"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s313" section {
+    num "313" "§ 313."
+    heading "Availability of appropriations"
+    provision "/us/usc/t38/s313/a" subsection {
+      num "a" "(a)"
+      content "Funds appropriated to the Department may remain available until expended."
+      hash "b7e16e8902096a0351b62992aba8738ce66669a940036de5a60d1b67f97ff03d"
+    }
+    provision "/us/usc/t38/s313/b" subsection {
+      num "b" "(b)"
+      chapeau "Funds appropriated to the Department may not be used for a settlement of more than $1,000,000 on a construction contract unless—"
+      provision "/us/usc/t38/s313/b/1" paragraph {
+        num "1" "(1)"
+        content "the settlement is audited by an entity outside the Department for reasonableness and appropriateness of expenditures; and"
+        hash "cc47f21688cd46b6c93e00e654b2da90a981d54f25fcf578595032df7ee3523a"
+      }
+      provision "/us/usc/t38/s313/b/2" paragraph {
+        num "2" "(2)"
+        content "the settlement is provided for specifically in an appropriation law."
+        hash "a46802a2ee895996daaad5334a41bef647481efc8b74001d57ce0947ba8e48d6"
+      }
+      hash "33e475f02cdefe542a75a096058120d85660ef0117e53404f282b2fd57006991"
+    }
+    hash "3f390047bad2e8febfde6ec9095e46751236f3128e0a2a2427a277aac3dd159f"
+  }
+  credit "(Added " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] ", Aug. 6, 1991, " ["105 Stat. 383" -> "/us/stat/105/383"] ".)"
+  note "/us/usc/t38/s313/note/editorialNotes/pl.102.83/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior section 313 was renumbered " ["section 1113 of this title" -> "/us/usc/t38/s1113"] "."
+    p "Provisions similar to those in this section were contained in " ["section 203 of this title" -> "/us/usc/t38/s203"] " prior to repeal by " ["Pub. L. 102–83, § 2(a)" -> "/us/pl/102/83/s2/a"] "."
+    hash "e8f0de1046a622e138faf96d8b24d74e07d8ff50aba2e0d35d548d5d3c31742f"
+  }
+  note "/us/usc/t38/s313/note/statutoryNotes/pl.114.113/recurring-expenses-transformational-fund" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Recurring Expenses Transformational Fund"
+    p ["Pub. L. 114–113, div. J, title II, § 243" -> "/us/pl/114/113/dJ/tII/s243"] ", Dec. 18, 2015, " ["129 Stat. 2701" -> "/us/stat/129/2701"] ", provided that:"
+    quoted "/us/pl/114/113/dJ/tII/s243" {
+      p "“There is hereby established in the Treasury of the United States a fund to be known as the ‘Recurring Expenses Transformational Fund’ (the Fund): Provided, That unobligated balances of expired discretionary funds appropriated in this or any succeeding fiscal year from the General Fund of the Treasury to the Department of Veterans Affairs by this or any other Act may be transferred (at the end of the fifth fiscal year after the last fiscal year for which such funds are available for the purposes for which appropriated) into the Fund: Provided further, That amounts deposited in the Fund shall be available until expended, and in addition to such other funds as may be available for such purposes, for facilities infrastructure improvements, including nonrecurring maintenance, at existing hospitals and clinics of the Veterans Health Administration, and information technology systems improvements and sustainment, subject to approval by the Office of Management and Budget: Provided further, That prior to obligation of any amounts in the Fund, the Secretary of Veterans Affairs shall request from the Committees on Appropriations of both Houses of Congress the authority to make such obligation and such Committees issue an approval, or absent a response, a period of 30 days has elapsed.”"
+    }
+    hash "ac29ce2e565f3f12bfbb23732be7dcf5638e34bc8b27853bebc335cdf32543a2"
+  }
+  layers {
+    operative "3f390047bad2e8febfde6ec9095e46751236f3128e0a2a2427a277aac3dd159f"
+    enacted "d5d74de0234d48b23f7c51c6d9aca92c4746b8dae49413a0936982a1f0269e12"
+    editorial "efd2e0fff6bf04a8d836d2f6d0c8bc61834edcd5f7e50159d0903ccb4b638ace"
+  }
+}

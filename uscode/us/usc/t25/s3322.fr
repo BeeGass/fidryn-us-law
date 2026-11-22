@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t25/s3322" {
+  within "/us/usc/t25/ch35/schII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s3322" section {
+    num "3322" "§ 3322."
+    heading "Definitions"
+    chapeau "As used in this subchapter:"
+    provision "/us/usc/t25/s3322/1" paragraph {
+      num "1" "(1)"
+      content "The term “federally funded higher education assistance” means any grant assistance provided to an Indian student from funds made available for such purpose by contract or grant to an Indian tribe from amounts appropriated under the authority of " ["section 13 of this title" -> "/us/usc/t25/s13"] "."
+      hash "2dda903a8d2cb946fe23ea0f4eb8073fa986e7ce5fb8ebab6deadfec9871e4bb"
+    }
+    provision "/us/usc/t25/s3322/2" paragraph {
+      num "2" "(2)"
+      content "The term “eligible Indian tribe or tribal organization” means any Indian tribe or tribal organization that qualifies to administer federally funded higher education assistance under a contract pursuant to the Indian Self-Determination and Education Assistance Act [" ["25 U.S.C. 5301" -> "/us/usc/t25/s5301"] " et seq.] or under a grant pursuant to subchapter I of this chapter."
+      hash "5c6bf81a7bc7e010c75c154e654af23f16a25610e5a69d7757fa8019098941a0"
+    }
+    provision "/us/usc/t25/s3322/3" paragraph {
+      num "3" "(3)"
+      content "The term “Indian” has the meaning given such term in section 4(d) of the Indian Self Determination and Education Assistance Act [" ["25 U.S.C. 5304(d)" -> "/us/usc/t25/s5304/d"] "]."
+      hash "3ff6572416c8abea876a79dca32adb892547b8cff12d9d407896f44e4d7dce91"
+    }
+    hash "8d0734e0de395a4ba28872a132f0e1794b13b6d000f51bad49953eacbcface39"
+  }
+  credit "(" ["Pub. L. 102–325, title XIII, § 1322" -> "/us/pl/102/325/tXIII/s1322"] ", July 23, 1992, " ["106 Stat. 803" -> "/us/stat/106/803"] ".)"
+  note "/us/usc/t25/s3322/note/editorialNotes/pl.93.638/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Indian Self-Determination and Education Assistance Act, referred to in par. (2), is " ["Pub. L. 93–638" -> "/us/pl/93/638"] ", Jan. 4, 1975, " ["88 Stat. 2203" -> "/us/stat/88/2203"] ", which is classified principally to chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5301 of this title" -> "/us/usc/t25/s5301"] " and Tables."
+    hash "f2070dbf4cd04f1619c79a84b0f4409394dd9800955b2b1cd87b928d2e0c5bd6"
+  }
+  definition "/us/usc/t25/s3322/1" {
+    term "federally funded higher education assistance"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t25/ch35/schII"
+    basis restated
+  }
+  definition "/us/usc/t25/s3322/2" {
+    term "eligible Indian tribe or tribal organization"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t25/ch35/schII"
+    basis restated
+  }
+  definition "/us/usc/t25/s3322/3" {
+    term "Indian"
+    kind borrowed
+    words "As used in this subchapter"
+    region "/us/usc/t25/ch35/schII"
+    basis restated
+    borrowed_from "/us/usc/t25/s5304/d"
+  }
+  layers {
+    operative "8d0734e0de395a4ba28872a132f0e1794b13b6d000f51bad49953eacbcface39"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "929d7a175484bccee3ed60b12442179e29472b389118c086f2bcd65b6b6da5f6"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s450j" {
+  within "/us/usc/t25/ch14/schII/ptA"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s450j" section {
+    num "450j" "§ 450j."
+    heading "Transferred"
+    status transferred
+    hash "563c87d4e090f2f88cfa42bfeae484def2e44b4dbdb6a2ca022fcb2213107ed6"
+  }
+  note "/us/usc/t25/s450j/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 450j was editorially reclassified as " ["section 5324 of this title" -> "/us/usc/t25/s5324"] "."
+    hash "1f74b1a25ae7f3c9cc712096b9485eab924848726238b6cda520a492ca089183"
+  }
+  layers {
+    operative "563c87d4e090f2f88cfa42bfeae484def2e44b4dbdb6a2ca022fcb2213107ed6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1727fe74c430ff76374fa4604454230a3998f99ddf64553d1013a0d68b6facae"
+  }
+}

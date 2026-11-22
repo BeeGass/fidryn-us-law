@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t8/s111" {
+  within "/us/usc/t8/ch6/schI"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s111" section {
+    num "111" "§ 111."
+    heading "Transferred"
+    status transferred
+    hash "57c4c0682689dc7e1125720fc33673dbff524427c20ef0597184b83c8a95fd89"
+  }
+  note "/us/usc/t8/s111/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 111 transferred to " ["section 1554 of this title" -> "/us/usc/t8/s1554"] "."
+    hash "38832ae280d7eb83da837c491757a32791942dd493eac7a98e71f2318dac8498"
+  }
+  layers {
+    operative "57c4c0682689dc7e1125720fc33673dbff524427c20ef0597184b83c8a95fd89"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e5834d142b038fec9d20599ead7e8f8150a435cd238e8b64b4cb7e7ee6bb6213"
+  }
+}

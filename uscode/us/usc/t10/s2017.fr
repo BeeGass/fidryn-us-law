@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t10/s2017" {
+  within "/us/usc/t10/stA/ptIII/ch101"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2017" section {
+    num "2017" "§ 2017."
+    heading "Limitation on establishment of postsecondary educational institutions pending notice to Congress"
+    provision "/us/usc/t10/s2017/a" subsection {
+      num "a" "(a)"
+      heading "Limitation.—"
+      content "The Secretary of Defense may not establish a postsecondary educational institution within the Department of Defense until a period of one year has elapsed following the date on which the Secretary notifies the congressional defense committees of the intent of the Secretary to establish the institution."
+      hash "5deaebe6038623320ecdfd4b0e9e357e478788b42b06b578883ba5abe3b8b818"
+    }
+    provision "/us/usc/t10/s2017/b" subsection {
+      num "b" "(b)"
+      heading "Postsecondary Educational Institution Defined.—"
+      content "In this section, the term “postsecondary educational institution” means a school or other educational institution that is intended to provide students with a course of instruction that is comparable, in length and academic rigor, to a course of instruction for which an associate’s, bachelor’s, or graduate degree may be awarded."
+      hash "753f6f3b0586859326a6b3065f6832f18ae2b76482031ab383a08ea6120e936a"
+    }
+    hash "f7a1d4569d89215066cf4ab01c7f558c201e59456efef4edad76d4f21a825f24"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title V, § 553(b)(1)" -> "/us/pl/116/92/dA/tV/s553/b/1"] ", Dec. 20, 2019, " ["133 Stat. 1387" -> "/us/stat/133/1387"] ".)"
+  note "/us/usc/t10/s2017/note/statutoryNotes/pl.116.92/applicability" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Applicability"
+    p ["Pub. L. 116–92, div. A, title V, § 553(b)(3)" -> "/us/pl/116/92/dA/tV/s553/b/3"] ", Dec. 20, 2019, " ["133 Stat. 1387" -> "/us/stat/133/1387"] ", provided that:"
+    quoted "/us/pl/116/92/dA/tV/s553/b/3" {
+      p "“" ["Section 2017 of title 10" -> "/us/usc/t10/s2017"] ", United States Code, as added by paragraph (1), shall apply with respect to postsecondary educational institutions intended to be established by the Secretary of Defense on or after the date of the enactment of this Act [Dec. 20, 2019].”"
+    }
+    hash "5ecfc74e9f9e17b2cdd011aa066607f5e5f4db6dcfac9e4a56578ae6bbafc97d"
+  }
+  definition "/us/usc/t10/s2017/b" {
+    term "postsecondary educational institution"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2017"
+    basis enacted
+  }
+  layers {
+    operative "f7a1d4569d89215066cf4ab01c7f558c201e59456efef4edad76d4f21a825f24"
+    enacted "67917228c322666252cbb6cb3ce1ac2590ffff7ba9c31ac00a552caa61718a75"
+    editorial "e4073d8e5edd4a7647f707039fe404c64bf0b5dccada6225d4881034d293098b"
+  }
+}

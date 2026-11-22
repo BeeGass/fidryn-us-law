@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t18/s1120" {
+  within "/us/usc/t18/ptI/ch51"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1120" section {
+    num "1120" "§ 1120."
+    heading "Murder by escaped prisoners"
+    provision "/us/usc/t18/s1120/a" subsection {
+      num "a" "(a)"
+      heading "Definition.—"
+      content "In this section, “Federal correctional institution” and “term of life imprisonment” have the meanings stated in section 1118."
+      hash "a9626eabc7865e297847b9713712e08a4d3f53f09b812cbc3db761a07bce75b4"
+    }
+    provision "/us/usc/t18/s1120/b" subsection {
+      num "b" "(b)"
+      heading "Offense and Penalty.—"
+      content "A person, having escaped from a Federal correctional institution where the person was confined under a sentence for a term of life imprisonment, kills another shall be punished as provided in sections 1111 and 1112."
+      hash "cc8fd12c2cded8ad9570b685c0f1d637f43d23522c1e9ceabb7009bb65d17648"
+    }
+    hash "fb293318a73b3b9561f35ba5959ae68df2108f284589cb88e836c1ab30400cdb"
+  }
+  credit "(Added " ["Pub. L. 103–322, title VI, § 60012(a)" -> "/us/pl/103/322/tVI/s60012/a"] ", Sept. 13, 1994, " ["108 Stat. 1973" -> "/us/stat/108/1973"] "; amended " ["Pub. L. 104–294, title VI, § 601(c)(2)" -> "/us/pl/104/294/tVI/s601/c/2"] ", Oct. 11, 1996, " ["110 Stat. 3499" -> "/us/stat/110/3499"] ".)"
+  note "/us/usc/t18/s1120/note/editorialNotes/pl.104.294/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—Subsecs. (a), (b). " ["Pub. L. 104–294" -> "/us/pl/104/294"] " substituted “Federal correctional institution” for “Federal prison”."
+    hash "0ad18d31adc8b40ff2c8b1270e54c7eb4e966e8d508117abf49327543cb66eaa"
+  }
+  definition "/us/usc/t18/s1120/a" {
+    term "Federal correctional institution"
+    term "term of life imprisonment"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t18/s1120"
+    basis enacted
+    borrowed_words "section 1118"
+  }
+  layers {
+    operative "fb293318a73b3b9561f35ba5959ae68df2108f284589cb88e836c1ab30400cdb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5ffcf6d9e509087a643dd4da634056d7b0356f5a737802d636b8ba9d80713828"
+  }
+}

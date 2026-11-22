@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t2/s135" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s135" section {
+    num "135" "§ 135."
+    heading "Purchase of books for law library"
+    content "The Librarian shall make the purchases of books for the law library, under the direction of and pursuant to the catalogue furnished him by the Chief Justice of the Supreme Court."
+    hash "c86a11b6092839535c8333966b8d222d804a67eaaa7a31a1c75a50ad9e255830"
+  }
+  credit "(R.S. § 84.)"
+  note "/us/usc/t2/s135/note/editorialNotes/act.1832-07-14.ch221/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 84 derived from " ["act July 14, 1832, ch. 221, § 4" -> "/us/act/1832-07-14/ch221/s4"] ", " ["4 Stat. 579" -> "/us/stat/4/579"] "."
+    hash "3109a6bcd94fefd10f2180714355817f00fe1825a508072828c93346bff6ae10"
+  }
+  layers {
+    operative "c86a11b6092839535c8333966b8d222d804a67eaaa7a31a1c75a50ad9e255830"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bb6917885eb979c54ab622b382d292ab238af6bf3bb06722c206594b683e8a24"
+  }
+}

@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t2/s5591" {
+  within "/us/usc/t2/ch55/schVII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s5591" section {
+    num "5591" "§ 5591."
+    heading "Media support services"
+    provision "/us/usc/t2/s5591/a" subsection {
+      num "a" "(a)"
+      heading "Support services for presidential nominating conventions"
+      content "The responsibilities of positions under the House Press Gallery, the House Periodical Press Gallery, and the House Radio and Television Correspondents’ Gallery shall include providing media support services with respect to the presidential nominating conventions of the national committees of political parties."
+      hash "e45911b9ca8ab76c5329066374c2fad20baecd47e1797af6b32aa3d8e32d4f30"
+    }
+    provision "/us/usc/t2/s5591/b" subsection {
+      num "b" "(b)"
+      heading "Agreements with national committees"
+      content "The Standing Committee of Correspondents may enter into agreements with national committees of political parties under which the committees and persons authorized by the committees may reimburse employees for necessary expenses incurred in carrying out the responsibilities described in subsection (a) and employees may accept such reimbursement."
+      hash "51325a2368aa14465623967a74734e8f4a89a9a015e9c142e5f4525c2460130d"
+    }
+    provision "/us/usc/t2/s5591/c" subsection {
+      num "c" "(c)"
+      heading "Terms and conditions"
+      content "The terms and conditions under which employees exercise responsibilities under subsection (a), and the terms and conditions of any agreement entered into under subsection (b), shall be subject to the approval of the Chief Administrative Officer of the House of Representatives."
+      hash "5d95e7c3613a4f3c9127440442880b7738bda0af6298e0eee204d97efddaee32"
+    }
+    provision "/us/usc/t2/s5591/d" subsection {
+      num "d" "(d)"
+      heading "Definition"
+      content "In this section, the terms “national committee” and “political party” have the meaning given such terms in " ["section 30101 of title 52" -> "/us/usc/t52/s30101"] "."
+      hash "4dcd43902a0711616f9cdd6255a95fd3cf1bc9f0e1987db496b03cf25321831d"
+    }
+    hash "fc1d531b9b634fd7d15ab18aecbe84c5ede6276314561db0bfd3dc8da2e94f66"
+  }
+  credit "(" ["Pub. L. 109–289, div. B, title II, § 20702(b)" -> "/us/pl/109/289/dB/tII/s20702/b"] ", as added " ["Pub. L. 110–5, § 2" -> "/us/pl/110/5/s2"] ", Feb. 15, 2007, " ["121 Stat. 38" -> "/us/stat/121/38"] ".)"
+  note "/us/usc/t2/s5591/note/editorialNotes/pl.109.289/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to section 130l of this title prior to editorial reclassification and renumbering as this section."
+    p "Section is from the Continuing Appropriations Resolution, 2007, which is div. B of " ["Pub. L. 109–289" -> "/us/pl/109/289"] ", and is based on section 107 of title I of H.R. 5521, as passed by the House of Representatives on June 7, 2006, which was enacted into law by " ["section 20702(b) of Pub. L. 109–289" -> "/us/pl/109/289/s20702/b"] ", as added by " ["Pub. L. 110–5" -> "/us/pl/110/5"] "."
+    hash "9141f02e0ddcfb543156c192ee9566e8d579f610ab5b5efe5d780fb45630b364"
+  }
+  definition "/us/usc/t2/s5591/d" {
+    term "national committee"
+    term "political party"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t2/s5591"
+    basis restated
+    borrowed_from "/us/usc/t52/s30101"
+  }
+  layers {
+    operative "fc1d531b9b634fd7d15ab18aecbe84c5ede6276314561db0bfd3dc8da2e94f66"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "10cfc79c758ee14c43172012cff22dd8e5095f2d3c12ebb906c0df6e138bca80"
+  }
+}

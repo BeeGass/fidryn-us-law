@@ -1,0 +1,111 @@
+edition 2
+module "/us/usc/t41/s6310" {
+  within "/us/usc/t41/stII/ch63"
+  source "usc41.xml"
+  positive_law true
+  provision "/us/usc/t41/s6310" section {
+    num "6310" "§ 6310."
+    heading "Requirement for agencies to buy domestically made United States flags"
+    provision "/us/usc/t41/s6310/a" subsection {
+      num "a" "(a)"
+      heading "Requirement.—"
+      content "Except as provided in subsections (b) through (d), funds appropriated or otherwise available to an agency may not be used for the procurement of any flag of the United States, unless such flag has been 100 percent manufactured in the United States from articles, materials, or supplies that have been grown or 100 percent produced or manufactured in the United States."
+      hash "15b46277436314ab3aa918f6041cce28f1f20f75ad14a110bc3ea88c4265e8be"
+    }
+    provision "/us/usc/t41/s6310/b" subsection {
+      num "b" "(b)"
+      heading "Availability Exception.—"
+      content "Subsection (a) does not apply to the extent that the head of the agency concerned determines that satisfactory quality and sufficient quantity of a flag described in such subsection cannot be procured as and when needed at United States market prices."
+      hash "56af1d44b3b276fad92c2c56d51f4986db4238ffe004b6e4ea304780ba0fe522"
+    }
+    provision "/us/usc/t41/s6310/c" subsection {
+      num "c" "(c)"
+      heading "Exception for Certain Procurements.—"
+      chapeau "Subsection (a) does not apply to the following:"
+      provision "/us/usc/t41/s6310/c/1" paragraph {
+        num "1" "(1)"
+        content "Procurements by vessels in foreign waters."
+        hash "7f88bae8d68ad6d79735e1feb0cd058310fe9c8fd2c301d24a9ab6bca2bba8dc"
+      }
+      provision "/us/usc/t41/s6310/c/2" paragraph {
+        num "2" "(2)"
+        content "Procurements for resale purposes in any military commissary, military exchange, or nonappropriated fund instrumentality operated by an agency."
+        hash "b673d144d1a81f73d1421cf47c4c502490fb9334b88670d4c3a80afa176a22f8"
+      }
+      provision "/us/usc/t41/s6310/c/3" paragraph {
+        num "3" "(3)"
+        content "Procurements for amounts less than the simplified acquisition threshold."
+        hash "447ef786f00afdb2c40d11c6c3364d649ac242831911e53dc688371063fbf187"
+      }
+      hash "29ce2fb61ea3db3b5ca5bc156d4230663a8725a8d56ba1e25be802192c4dfe54"
+    }
+    provision "/us/usc/t41/s6310/d" subsection {
+      num "d" "(d)"
+      heading "Presidential Waiver.—"
+      provision "/us/usc/t41/s6310/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        content "The President may waive the requirement in subsection (a) if the President determines a waiver is necessary to comply with any trade agreement to which the United States is a party."
+        hash "cb73662533ad7ee2575eab3d2b40a14cedbbe3f8d5474416345a2bf712ddc654"
+      }
+      provision "/us/usc/t41/s6310/d/2" paragraph {
+        num "2" "(2)"
+        heading "Notice of waiver.—"
+        content "Not later than 30 days after granting a waiver under paragraph (1), the President shall publish a notice of the waiver in the Federal Register."
+        hash "743d18c5a532becf195d1f756118a6f79ce336bc6b07aae9e4089aec1f4ac321"
+      }
+      hash "744fbd4ac9c16910e6a4df2c78a2de184b79888f75240c145bf9cf5037d50280"
+    }
+    provision "/us/usc/t41/s6310/e" subsection {
+      num "e" "(e)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t41/s6310/e/1" paragraph {
+        num "1" "(1)"
+        heading "Agency.—"
+        content "The term “agency” has the meaning given the term “executive agency” in " ["section 102 of title 40" -> "/us/usc/t40/s102"] "."
+        hash "90026ac91c03d595432e69fd6623824340662d1cdf9b43c8f846ed7e88ad2e39"
+      }
+      provision "/us/usc/t41/s6310/e/2" paragraph {
+        num "2" "(2)"
+        heading "Simplified acquisition threshold.—"
+        content "The term “simplified acquisition threshold” has the meaning given that term in section 134."
+        hash "e4bcf87ae4b13d82e6a06011de100bdb84e7380d0816d7604e14d98471f91188"
+      }
+      hash "538e121265a23f59baedaecb388443bc82fe61d2bcbc5383fe5a8530405b24d8"
+    }
+    hash "57b7d7e33b196f4263fb7dd1a133c2ac3efddcb679dcd5097ca3badc76083768"
+  }
+  credit "(Added " ["Pub. L. 118–74, § 2(a)(1)" -> "/us/pl/118/74/s2/a/1"] ", July 30, 2024, " ["138 Stat. 1505" -> "/us/stat/138/1505"] ".)"
+  note "/us/usc/t41/s6310/note/ungrouped/pl.118.74/effective-date" enacted {
+    group ungrouped
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 118–74, § 2(b)" -> "/us/pl/118/74/s2/b"] ", July 30, 2024, " ["138 Stat. 1506" -> "/us/stat/138/1506"] ", provided that:"
+    quoted "/us/pl/118/74/s2/b" {
+      p "“" ["Section 6310 of title 41" -> "/us/usc/t41/s6310"] ", United States Code, as added by subsection (a)(1), shall apply with respect to any contract entered into on or after the date that is 180 days after the date of the enactment of this Act [July 30, 2024].”"
+    }
+    hash "dbb49cf450d1b534a588bfe1974ee8258e23127f5466bb2c13a2a4910dcb0ab8"
+  }
+  definition "/us/usc/t41/s6310/e/1" {
+    term "agency"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t41/s6310"
+    basis enacted
+    borrowed_from "/us/usc/t40/s102"
+  }
+  definition "/us/usc/t41/s6310/e/2" {
+    term "simplified acquisition threshold"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t41/s6310"
+    basis enacted
+    borrowed_words "section 134"
+  }
+  layers {
+    operative "57b7d7e33b196f4263fb7dd1a133c2ac3efddcb679dcd5097ca3badc76083768"
+    enacted "5231c13ccf6212bb2a78382a2350a1d90adf2e6581e6c0e6dfd29545d79f9275"
+    editorial "f0f20344c860e0f0c5a79d000edec31c973b4da27232344586590c04dc62f7b8"
+  }
+}

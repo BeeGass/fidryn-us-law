@@ -1,0 +1,93 @@
+edition 2
+module "/us/usc/t5/s804" {
+  within "/us/usc/t5/ptI/ch8"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s804" section {
+    num "804" "§ 804."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t5/s804/1" paragraph {
+      num "1" "(1)"
+      content "The term “Federal agency” means any agency as that term is defined in section 551(1)."
+      hash "f36f020c583af3f1d7077f6c5a21dfe3a9955ffb638ab9217a450802b298ab0f"
+    }
+    provision "/us/usc/t5/s804/2" paragraph {
+      num "2" "(2)"
+      chapeau "The term “major rule” means any rule that the Administrator of the Office of Information and Regulatory Affairs of the Office of Management and Budget finds has resulted in or is likely to result in—"
+      provision "/us/usc/t5/s804/2/A" subparagraph {
+        num "A" "(A)"
+        content "an annual effect on the economy of $100,000,000 or more;"
+        hash "4f3534139f5f9704078a856f9c438b73290f93a3422e0a6c5d62b837577c5c51"
+      }
+      provision "/us/usc/t5/s804/2/B" subparagraph {
+        num "B" "(B)"
+        content "a major increase in costs or prices for consumers, individual industries, Federal, State, or local government agencies, or geographic regions; or"
+        hash "4824e15191d6bb27d557333e506093c5c49ead1f3a83ac32ecfb0360818ae5c6"
+      }
+      provision "/us/usc/t5/s804/2/C" subparagraph {
+        num "C" "(C)"
+        content "significant adverse effects on competition, employment, investment, productivity, innovation, or on the ability of United States-based enterprises to compete with foreign-based enterprises in domestic and export markets."
+        hash "f48256bf103e6e49efce7b22987dc81f08e5767f256defb98a1e5e3c5a741da6"
+      }
+      continuation "The term does not include any rule promulgated under the Telecommunications Act of 1996 and the amendments made by that Act."
+      hash "4bbcb705e7ce64bb02fbc68773d9d6026e35d3ba033f420c323ada84a27e4627"
+    }
+    provision "/us/usc/t5/s804/3" paragraph {
+      num "3" "(3)"
+      chapeau "The term “rule” has the meaning given such term in section 551, except that such term does not include—"
+      provision "/us/usc/t5/s804/3/A" subparagraph {
+        num "A" "(A)"
+        content "any rule of particular applicability, including a rule that approves or prescribes for the future rates, wages, prices, services, or allowances therefor, corporate or financial structures, reorganizations, mergers, or acquisitions thereof, or accounting practices or disclosures bearing on any of the foregoing;"
+        hash "b506236ba280675b1674b7e88962e502d0db4223b9ee75f1153c1c64382502c7"
+      }
+      provision "/us/usc/t5/s804/3/B" subparagraph {
+        num "B" "(B)"
+        content "any rule relating to agency management or personnel; or"
+        hash "8397ade5ed53f701c9974c9154fefbf965f5b67c85b3fc5d4d4686d3ce987122"
+      }
+      provision "/us/usc/t5/s804/3/C" subparagraph {
+        num "C" "(C)"
+        content "any rule of agency organization, procedure, or practice that does not substantially affect the rights or obligations of non-agency parties."
+        hash "369257a50fa690c99f5c4fd8f8d9708dac9dcbc0e187de3bcf8e2bca50c5b249"
+      }
+      hash "22f8e29bc92b0b0ed1b3dd1b070095d0e8d5edf2fd8ee1f9bf7138251fc24042"
+    }
+    hash "3e87f48fe45e602d7520071fa1456f134b2c0541e229c4a5f6b54cd080822683"
+  }
+  credit "(Added " ["Pub. L. 104–121, title II, § 251" -> "/us/pl/104/121/tII/s251"] ", Mar. 29, 1996, " ["110 Stat. 873" -> "/us/stat/110/873"] ".)"
+  note "/us/usc/t5/s804/note/editorialNotes/pl.104.104/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Telecommunications Act of 1996, referred to in par. (2), is " ["Pub. L. 104–104" -> "/us/pl/104/104"] ", Feb. 8, 1996, " ["110 Stat. 56" -> "/us/stat/110/56"] ". For complete classification of this Act to the Code, see Short Title of 1996 Amendment note set out under " ["section 609 of Title 47" -> "/us/usc/t47/s609"] ", Telecommunications, and Tables."
+    hash "6e4e4cd965339c55626b6c8e2aa4972fcfe1bb36a54a86aaa681110b5252df2b"
+  }
+  definition "/us/usc/t5/s804/1" {
+    term "Federal agency"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptI/ch8"
+    basis enacted
+  }
+  definition "/us/usc/t5/s804/2" {
+    term "major rule"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptI/ch8"
+    basis enacted
+  }
+  definition "/us/usc/t5/s804/3" {
+    term "rule"
+    kind borrowed
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptI/ch8"
+    basis enacted
+    borrowed_words "section 551"
+  }
+  layers {
+    operative "3e87f48fe45e602d7520071fa1456f134b2c0541e229c4a5f6b54cd080822683"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f9ba876fb4e229cb3c94d6e1390218e1ebf2aab312019d0c5f6428f0c3fb3ab4"
+  }
+}

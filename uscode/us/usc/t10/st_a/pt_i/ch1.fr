@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t10/stA/ptI/ch1" {
+  within "/us/usc/t10/stA/ptI"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptI/ch1" chapter {
+    num "1" "CHAPTER 1—"
+    heading "DEFINITIONS, RULES OF CONSTRUCTION, CROSS REFERENCES, AND RELATED MATTERS"
+    member "/us/usc/t10/s101"
+    member "/us/usc/t10/s102"
+    hash "c43a696e2f13cbd42f73ae08bb35307041f5430a4c29edaeec1113fa37cfe060"
+  }
+  note "/us/usc/t10/stA/ptI/ch1/note/editorialNotes/pl.117.263/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—" ["Pub. L. 117–263, div. A, title X, § 1081(e)(1)" -> "/us/pl/117/263/dA/tX/s1081/e/1"] ", (2), Dec. 23, 2022, " ["136 Stat. 2798" -> "/us/stat/136/2798"] ", substituted “DEFINITIONS, RULES OF CONSTRUCTION, CROSS REFERENCES, AND RELATED MATTERS” for “DEFINITIONS” in chapter heading and added item 102. Addition of item 102 was made pursuant to operation of " ["section 102 of this title" -> "/us/usc/t10/s102"] "."
+    hash "498398308d9e5e23bf9129f6a4956b071ef141380d553e529e9232262671391e"
+  }
+  layers {
+    operative "c43a696e2f13cbd42f73ae08bb35307041f5430a4c29edaeec1113fa37cfe060"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7bd270c49e841bd8907634e858afdce70b0176fa2b008c9b65f46b2bc5bcc05a"
+  }
+}

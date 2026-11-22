@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t14/s508" {
+  within "/us/usc/t14/stI/ch5/schI"
+  source "usc14.xml"
+  positive_law true
+  provision "/us/usc/t14/s508" section {
+    num "508" "§ 508."
+    heading "Coast Guard health-care professionals; licensure portability"
+    provision "/us/usc/t14/s508/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Notwithstanding any other provision of law regarding the licensure of health-care providers, a health-care professional described in subsection (b) may practice the health profession or professions of the health-care professional at any location in any State, the District of Columbia, or a Commonwealth, territory, or possession of the United States, regardless of where such health-care professional or the patient is located, if the practice is within the scope of the authorized Federal duties of such health-care professional."
+      hash "e7bca4885db602114e52d2fe62ef9970e412cf7788a1e210280e82fb0d50a87d"
+    }
+    provision "/us/usc/t14/s508/b" subsection {
+      num "b" "(b)"
+      heading "Described Individuals.—"
+      chapeau "A health-care professional described in this subsection is an individual—"
+      provision "/us/usc/t14/s508/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "who is—"
+        provision "/us/usc/t14/s508/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "a member of the Coast Guard;"
+          hash "3a1c1d8d32aa9bb472c0799f45e9deaa3d5d3574788961bd4f939f015567831e"
+        }
+        provision "/us/usc/t14/s508/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "a civilian employee of the Coast Guard;"
+          hash "69c4786466138109a60adb6199dc4a1bf21b564d9fb75f06b28962be4bf1fb62"
+        }
+        provision "/us/usc/t14/s508/b/1/C" subparagraph {
+          num "C" "(C)"
+          content "a member of the Public Health Service who is assigned to the Coast Guard; or"
+          hash "b0bb320bc30185f6d7ed3870afe94e0a6904b2a505c4b105175256724597c4c9"
+        }
+        provision "/us/usc/t14/s508/b/1/D" subparagraph {
+          num "D" "(D)"
+          content "any other health-care professional credentialed and privileged at a Federal health-care institution or location specially designated by the Secretary; and"
+          hash "23a21266a0e62308dd5673cf758142380363aaab22cd1927b4c2aec0aeb23161"
+        }
+        hash "2c8fa092efcae80ba290b377feccaa406b08257dc7cbdafeef2728e175e41caa"
+      }
+      provision "/us/usc/t14/s508/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "who—"
+        provision "/us/usc/t14/s508/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "has a current license to practice medicine, osteopathic medicine, dentistry, or another health profession; and"
+          hash "084b41cab2495423bb6908878e27782933dd01c06defd4e16b63a0d26503f519"
+        }
+        provision "/us/usc/t14/s508/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "is performing authorized duties for the Coast Guard."
+          hash "177373e250b8d319e01dfc4c7877c3d563a37d171065eee55e1c48ef8393105a"
+        }
+        hash "847c27850664a77f225c882a99bdaf43bf2708123e6b193248f0d78ae52650f8"
+      }
+      hash "c6c7961315a187ec0fed4c0d71ddf1f2c6d5c5fdb592914494aacd8ff4101d4f"
+    }
+    provision "/us/usc/t14/s508/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      content "In this section, the terms “license” and “health-care professional” have the meanings given those terms in " ["section 1094(e) of title 10" -> "/us/usc/t10/s1094/e"] "."
+      hash "144397cf728c0fd824dc5790e640cc31117d8a5ac4fc8db8090bf8c883387c3f"
+    }
+    hash "0026e45178afad895e83c30f52ad95a435de75267b9f63bce98892780c57287a"
+  }
+  credit "(Added " ["Pub. L. 115–282, title III, § 305(a)" -> "/us/pl/115/282/tIII/s305/a"] ", Dec. 4, 2018, " ["132 Stat. 4245" -> "/us/stat/132/4245"] ".)"
+  note "/us/usc/t14/s508/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 508 was renumbered " ["section 2711 of this title" -> "/us/usc/t14/s2711"] "."
+    hash "f891fd43d82507f8bef6cd91f737151d4b737f700174c0d3a0c43ba1fce8b06b"
+  }
+  definition "/us/usc/t14/s508/c" {
+    term "license"
+    term "health-care professional"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t14/s508"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1094/e"
+  }
+  layers {
+    operative "0026e45178afad895e83c30f52ad95a435de75267b9f63bce98892780c57287a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8f2f50e1ef165f3aa50cf04b6c179df0ab6abe2ac3bf0ba3517504ede8494dcd"
+  }
+}

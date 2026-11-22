@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t16/s7803" {
+  within "/us/usc/t16/ch97"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7803" section {
+    num "7803" "§ 7803."
+    heading "Authority and responsibility of the Secretary of State"
+    chapeau "The Secretary of State may—"
+    provision "/us/usc/t16/s7803/1" paragraph {
+      num "1" "(1)"
+      content "receive and transmit, on behalf of the United States, reports, requests, recommendations, proposals, decisions, and other communications of and to the Commission;"
+      hash "fdf75f228c77ee2a76473687eb37734f1622c89ac07e7a2a4f0c0ee8c76e24c3"
+    }
+    provision "/us/usc/t16/s7803/2" paragraph {
+      num "2" "(2)"
+      content "in consultation with the Secretary, act upon, or refer to other appropriate authority, any communication pursuant to paragraph (1); and"
+      hash "365ee4bf5d4bfbef58fbd15156e290aa384138e549efbda7f9658160324cf8c4"
+    }
+    provision "/us/usc/t16/s7803/3" paragraph {
+      num "3" "(3)"
+      content "with the concurrence of the Secretary, and in accordance with the South Pacific Fishery Resources Convention, object to decisions of the Commission."
+      hash "c9a37e5aff8c8cadebab8b983f4e3572ec0f6e855ed93ccb60b4e0355d95af4a"
+    }
+    hash "d98b92b9b0cffe7fea745c09112f248cddaa1ad18bb94fdc8a3f1fda4b6f52b8"
+  }
+  credit "(" ["Pub. L. 114–327, title II, § 203" -> "/us/pl/114/327/tII/s203"] ", Dec. 16, 2016, " ["130 Stat. 1989" -> "/us/stat/130/1989"] ".)"
+  layers {
+    operative "d98b92b9b0cffe7fea745c09112f248cddaa1ad18bb94fdc8a3f1fda4b6f52b8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "33e5c7c12a3395551edb5eb80ec4f52b3d44f657d5a40ff63f38b702a06419c2"
+  }
+}

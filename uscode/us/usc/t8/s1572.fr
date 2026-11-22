@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t8/s1572" {
+  within "/us/usc/t8/ch13/schII"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s1572" section {
+    num "1572" "§ 1572."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t8/s1572/1" paragraph {
+      num "1" "(1)"
+      heading "Backlog"
+      content "The term “backlog” means, with respect to an immigration benefit application, the period of time in excess of 180 days that such application has been pending before the Immigration and Naturalization Service."
+      hash "30cf34869cdbb07cca50b002a53568a1a282f21a28287be0ce1dacff2c0a46b6"
+    }
+    provision "/us/usc/t8/s1572/2" paragraph {
+      num "2" "(2)"
+      heading "Immigration benefit application"
+      content "The term “immigration benefit application” means any application or petition to confer, certify, change, adjust, or extend any status granted under the Immigration and Nationality Act [" ["8 U.S.C. 1101" -> "/us/usc/t8/s1101"] " et seq.]."
+      hash "d26cdaebec4b3fe932ebba6bc599899a1f8f06514678d3e08f24944599a4488c"
+    }
+    hash "e69390d73945c0c5cb8d25c0df3aef07664381b280855d541bdaf8416c5a2873"
+  }
+  credit "(" ["Pub. L. 106–313, title II, § 203" -> "/us/pl/106/313/tII/s203"] ", Oct. 17, 2000, " ["114 Stat. 1263" -> "/us/stat/114/1263"] ".)"
+  note "/us/usc/t8/s1572/note/editorialNotes/act.1952-06-27.ch477/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Immigration and Nationality Act, referred to in par. (2), is " ["act June 27, 1952, ch. 477" -> "/us/act/1952-06-27/ch477"] ", " ["66 Stat. 163" -> "/us/stat/66/163"] ", which is classified principally to chapter 12 (§ 1101 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1101 of this title" -> "/us/usc/t8/s1101"] " and Tables."
+    hash "abb4bdfbb9fa9b13784c493ddf4672dbaba23f10edb1d5acc56885bee31199bd"
+  }
+  note "/us/usc/t8/s1572/note/statutoryNotes/nolaw/abolition-of-immigration-and-naturalization-service-and-tran" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Abolition of Immigration and Naturalization Service and Transfer of Functions"
+    p "For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under " ["section 1551 of this title" -> "/us/usc/t8/s1551"] "."
+    hash "bb5f8ed0627cdb04e7d841fdaa19c1759206230c989dfd42757ee345d167d2f1"
+  }
+  definition "/us/usc/t8/s1572/1" {
+    term "backlog"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t8/ch13/schII"
+    basis restated
+  }
+  definition "/us/usc/t8/s1572/2" {
+    term "immigration benefit application"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t8/ch13/schII"
+    basis restated
+  }
+  layers {
+    operative "e69390d73945c0c5cb8d25c0df3aef07664381b280855d541bdaf8416c5a2873"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c709d345b2e3d54b511830217621e339bcff72d5c38d8c9f7c92cc5b03c528f2"
+  }
+}

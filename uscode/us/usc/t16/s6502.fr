@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t16/s6502" {
+  within "/us/usc/t16/ch84"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s6502" section {
+    num "6502" "§ 6502."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t16/s6502/1" paragraph {
+      num "1" "(1)"
+      heading "Federal land"
+      chapeau "The term “Federal land” means—"
+      provision "/us/usc/t16/s6502/1/A" subparagraph {
+        num "A" "(A)"
+        content "land of the National Forest System (as defined in " ["section 1609(a) of this title" -> "/us/usc/t16/s1609/a"] ") administered by the Secretary of Agriculture, acting through the Chief of the Forest Service; and"
+        hash "a3d15892cc98999531a0b0f5cd641e2811f5973caeff84f730b1f9086cbfe445"
+      }
+      provision "/us/usc/t16/s6502/1/B" subparagraph {
+        num "B" "(B)"
+        content "public lands (as defined in " ["section 1702 of title 43" -> "/us/usc/t43/s1702"] "), the surface of which is administered by the Secretary of the Interior, acting through the Director of the Bureau of Land Management."
+        hash "60b4d310774ce10017319e981401419f2bf4db0baa612b4ddb6bb926839e9e54"
+      }
+      hash "cae8899100cd26be317e0c5fb2b7328f9e30fe5a9d690dc8041ad22cc807d242"
+    }
+    provision "/us/usc/t16/s6502/2" paragraph {
+      num "2" "(2)"
+      heading "Indian tribe"
+      content "The term “Indian tribe” has the meaning given the term in " ["section 5304 of title 25" -> "/us/usc/t25/s5304"] "."
+      hash "0e927db33d4aa30f8289c400f43ea93ede413ae3353023a78725349e433d1792"
+    }
+    hash "bb04b3c01e4c8dae2ba1495b705ccc199f214690006c9495bab8262c6417cbb9"
+  }
+  credit "(" ["Pub. L. 108–148, § 3" -> "/us/pl/108/148/s3"] ", Dec. 3, 2003, " ["117 Stat. 1888" -> "/us/stat/117/1888"] ".)"
+  note "/us/usc/t16/s6502/note/editorialNotes/pl.108.148/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 108–148" -> "/us/pl/108/148"] ", Dec. 3, 2003, " ["117 Stat. 1887" -> "/us/stat/117/1887"] ", which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 6501 of this title" -> "/us/usc/t16/s6501"] " and Tables."
+    hash "90708db2637004982da4ff082bc5e538764edba9f00e974c891eb539b570362c"
+  }
+  definition "/us/usc/t16/s6502/1" {
+    term "Federal land"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch84"
+    basis restated
+    see_note "/us/usc/t16/s6502/note/editorialNotes/pl.108.148/references-in-text"
+  }
+  definition "/us/usc/t16/s6502/2" {
+    term "Indian tribe"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t16/ch84"
+    basis restated
+    borrowed_from "/us/usc/t25/s5304"
+    see_note "/us/usc/t16/s6502/note/editorialNotes/pl.108.148/references-in-text"
+  }
+  layers {
+    operative "bb04b3c01e4c8dae2ba1495b705ccc199f214690006c9495bab8262c6417cbb9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c85d51ac7863155d218b615aaeba7b3868ab57f627971fea5d2a3d84887cf0d2"
+  }
+}

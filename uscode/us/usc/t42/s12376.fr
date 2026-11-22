@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t42/s12376" {
+  within "/us/usc/t42/ch127/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s12376" section {
+    num "12376" "§ 12376."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t42/s12376/1" paragraph {
+      num "1" "(1)"
+      content "the term “Conference” means the 1993 White House Conference on Children, Youth, and Families; and"
+      hash "283ed8468232424c65187b185291471135298edb7b2e36087ade7300b1c95470"
+    }
+    provision "/us/usc/t42/s12376/2" paragraph {
+      num "2" "(2)"
+      content "the terms “child”, “youth”, and “young individual” means" mark "1" 1 " an individual who is less than 21 years of age."
+      hash "e12e7de037125fa7930b05cedc4fadbac7277f38ac9a87865194ceb3b8010332"
+    }
+    hash "535cde25e1aa65ec0050c5370441aecf2ad09d3e856effd9566f661ceb548afd"
+  }
+  credit "(" ["Pub. L. 101–501, title IX, § 987" -> "/us/pl/101/501/tIX/s987"] ", Nov. 3, 1990, " ["104 Stat. 1283" -> "/us/stat/104/1283"] ".)"
+  note "/us/usc/t42/s12376/note/statutoryNotes/pl.101.501/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1990, see " ["section 1001(a) of Pub. L. 101–501" -> "/us/pl/101/501/s1001/a"] ", set out as an Effective Date of 1990 Amendment note under " ["section 8621 of this title" -> "/us/usc/t42/s8621"] "."
+    hash "871104e9aa1516a6ddd4ff0ef3dae5fae245cb276092ce15afe9924b722b4ffd"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “mean”."
+  }
+  definition "/us/usc/t42/s12376/1" {
+    term "Conference"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch127/schII"
+    basis restated
+  }
+  definition "/us/usc/t42/s12376/2" {
+    term "child"
+    term "youth"
+    term "young individual"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch127/schII"
+    basis restated
+  }
+  layers {
+    operative "535cde25e1aa65ec0050c5370441aecf2ad09d3e856effd9566f661ceb548afd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a519e39494f5a2f4cde6b25e9c7d0b8dc9c2cf575dd150f71ae7a09887a75a87"
+  }
+}

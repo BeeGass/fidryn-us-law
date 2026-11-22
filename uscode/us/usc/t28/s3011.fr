@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t28/s3011" {
+  within "/us/usc/t28/ptVI/ch176/schA"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s3011" section {
+    num "3011" "§ 3011."
+    heading "Assessment of surcharge on a debt"
+    provision "/us/usc/t28/s3011/a" subsection {
+      num "a" "(a)"
+      heading "Surcharge Authorized.—"
+      content "In an action or proceeding under subchapter B or C, and subject to subsection (b), the United States is entitled to recover a surcharge of 10 percent of the amount of the debt in connection with the recovery of the debt, to cover the cost of processing and handling the litigation and enforcement under this chapter of the claim for such debt."
+      hash "bb45baf00899370e9758dd3fbebd09206a5a07e7806318403b1dd5977345d380"
+    }
+    provision "/us/usc/t28/s3011/b" subsection {
+      num "b" "(b)"
+      heading "Limitation.—"
+      chapeau "Subsection (a) shall not apply if—"
+      provision "/us/usc/t28/s3011/b/1" paragraph {
+        num "1" "(1)"
+        content "the United States receives an attorney’s fee in connection with the enforcement of the claim; or"
+        hash "1d56821099e7c5f3378de5bf4fcf300f627c354ea9f118c1ad31082c3d00bdcb"
+      }
+      provision "/us/usc/t28/s3011/b/2" paragraph {
+        num "2" "(2)"
+        content "the law pursuant to which the action on the claim is based provides any other amount to cover such costs."
+        hash "cb322af45c36777271e102596c4e7d287dc1b3762bb7a211a0267f182b0a4b93"
+      }
+      hash "0ebaad066d3e059c78f933701e3c70a02f72f62f2ff7381afa88e92b4c40c9c3"
+    }
+    hash "df4368e088bbb9e9f931f29e91da8ea6ddb00187082c5d6f7a53733926c856b2"
+  }
+  credit "(Added " ["Pub. L. 101–647, title XXXVI, § 3611" -> "/us/pl/101/647/tXXXVI/s3611"] ", Nov. 29, 1990, " ["104 Stat. 4937" -> "/us/stat/104/4937"] ".)"
+  note "/us/usc/t28/s3011/note/statutoryNotes/pl.101.647/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Nov. 29, 1990, and applicable with respect to certain actions for debts owed the United States pending in court on that effective date, see " ["section 3631 of Pub. L. 101–647" -> "/us/pl/101/647/s3631"] ", set out as a note under " ["section 3001 of this title" -> "/us/usc/t28/s3001"] "."
+    hash "5d2de7708a27d1d97cae3f5fc4237667daef1a1d0f1668fcd3aa2194925bed9b"
+  }
+  layers {
+    operative "df4368e088bbb9e9f931f29e91da8ea6ddb00187082c5d6f7a53733926c856b2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d00d3008b3c1ce5fed5ca577cc5b3e23a7283cb1b5ba09d03c3a346528589e53"
+  }
+}

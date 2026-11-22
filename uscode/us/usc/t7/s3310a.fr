@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t7/s3310a" {
+  within "/us/usc/t7/ch64/schX"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s3310a" section {
+    num "3310a" "§ 3310a."
+    heading "Research equipment grants"
+    provision "/us/usc/t7/s3310a/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Secretary may make competitive grants for the acquisition of special purpose scientific research equipment for use in the food and agricultural sciences programs of eligible institutions."
+      hash "586628bebe301d3daad618aeb9643ba1cbcf3ddb61a5ede1d75e333579c72a30"
+    }
+    provision "/us/usc/t7/s3310a/b" subsection {
+      num "b" "(b)"
+      heading "Maximum amount"
+      content "The amount of a grant made to an eligible institution under this section may not exceed $500,000."
+      hash "ad0536bea4b493658cf4c5b6df367c8d83b1851fd0e00c13b487abd66c6b3397"
+    }
+    provision "/us/usc/t7/s3310a/c" subsection {
+      num "c" "(c)"
+      heading "Prohibition on charge or equipment as indirect costs"
+      chapeau "The cost of acquisition or depreciation of equipment purchased with a grant under this section shall not be—"
+      provision "/us/usc/t7/s3310a/c/1" paragraph {
+        num "1" "(1)"
+        content "charged as an indirect cost against another Federal grant; or"
+        hash "2c29b48a603a2033081b2e75fe93255163d97d754d1725715f6fdcf6b3c05e35"
+      }
+      provision "/us/usc/t7/s3310a/c/2" paragraph {
+        num "2" "(2)"
+        content "included as part of the indirect cost pool for purposes of calculating the indirect cost rate of an eligible institution."
+        hash "38b684bb936407cbc61fabaa061f95759915ffb3a947ee9a51f2bd9d1f59337a"
+      }
+      hash "62843d02ba4f8ce1e07ccdc5d088171dff7f6715fd6e3f98e49f4f66af190bb1"
+    }
+    provision "/us/usc/t7/s3310a/d" subsection {
+      num "d" "(d)"
+      heading "Eligible institutions defined"
+      chapeau "In this section, the term “eligible institution” means—"
+      provision "/us/usc/t7/s3310a/d/1" paragraph {
+        num "1" "(1)"
+        content "a college or university; or"
+        hash "64dc06135e13d95a9406f9eb961cb30f7377344ace2be447660a2ddd4d72c8a2"
+      }
+      provision "/us/usc/t7/s3310a/d/2" paragraph {
+        num "2" "(2)"
+        content "a State cooperative institution."
+        hash "c7f1dc165975b7835c1e930ec0035b2f4cc2f47abc866f33a164c0de7a7bd09e"
+      }
+      hash "27307031a1e09d28b83cd7f66581a8f3ba82c8244f13965d693a6786a2d5a489"
+    }
+    provision "/us/usc/t7/s3310a/e" subsection {
+      num "e" "(e)"
+      heading "Authorization of appropriations"
+      content "There is authorized to be appropriated to carry out this section $5,000,000 for each of fiscal years 2019 through 2023."
+      hash "50b03119dbc95297395d70aab2a5878cd88fa10c2e49199fc1185d2182be604e"
+    }
+    hash "4f8de9d3ee6168704ff82dd3b857e73cf9cc7033047d132a8e828ee91b29c349"
+  }
+  credit "(" ["Pub. L. 95–113, title XIV, § 1462A" -> "/us/pl/95/113/tXIV/s1462A"] ", as added " ["Pub. L. 115–334, title VII, § 7126" -> "/us/pl/115/334/tVII/s7126"] ", Dec. 20, 2018, " ["132 Stat. 4794" -> "/us/stat/132/4794"] ".)"
+  note "/us/usc/t7/s3310a/note/editorialNotes/pl.95.113/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 3310a, " ["Pub. L. 95–113, title XIV, § 1462A" -> "/us/pl/95/113/tXIV/s1462A"] ", as added " ["Pub. L. 107–171, title VII, § 7402" -> "/us/pl/107/171/tVII/s7402"] ", May 13, 2002, " ["116 Stat. 456" -> "/us/stat/116/456"] "; amended " ["Pub. L. 110–234, title VII, § 7133" -> "/us/pl/110/234/tVII/s7133"] ", May 22, 2008, " ["122 Stat. 1228" -> "/us/stat/122/1228"] "; " ["Pub. L. 110–246, § 4(a)" -> "/us/pl/110/246/s4/a"] ", title VII, § 7133, June 18, 2008, " ["122 Stat. 1664" -> "/us/stat/122/1664"] ", 1989, related to research equipment grants, prior to repeal by " ["Pub. L. 113–79, title VII, § 7118" -> "/us/pl/113/79/tVII/s7118"] ", Feb. 7, 2014, " ["128 Stat. 875" -> "/us/stat/128/875"] "."
+    hash "072bde95314a31ad51e5aad93987a4fb7cc7fd5643c0c32d0ffa91ac51902a51"
+  }
+  definition "/us/usc/t7/s3310a/d" {
+    term "eligible institution"
+    kind means
+    words "In this section"
+    region "/us/usc/t7/s3310a"
+    basis restated
+  }
+  layers {
+    operative "4f8de9d3ee6168704ff82dd3b857e73cf9cc7033047d132a8e828ee91b29c349"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "718c24eb664d3e1596d7c63b69246fb3e5459014b2979f171d4114c25cff06a5"
+  }
+}

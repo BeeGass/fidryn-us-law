@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t28a/courtRules/App/rule42" {
+  within "/us/usc/t28a/courtRules/App/tVII"
+  source "usc28a.xml"
+  positive_law false
+  provision "/us/usc/t28a/courtRules/App/rule42" courtRule {
+    num "42" "Rule 42."
+    heading "Voluntary Dismissal"
+    provision "/us/usc/t28a/courtRules/App/rule42/a" subsection {
+      num "a" "(a)"
+      heading "Dismissal in the District Court."
+      content "Before an appeal has been docketed by the circuit clerk, the district court may dismiss the appeal on the filing of a stipulation signed by all parties or on the appellant’s motion with notice to all parties."
+      hash "43220636161e624c600f301ef4c288d6b8d596e3f210c6d9965dbcfc3a6596a2"
+    }
+    provision "/us/usc/t28a/courtRules/App/rule42/b" subsection {
+      num "b" "(b)"
+      heading "Dismissal in the Court of Appeals."
+      provision "/us/usc/t28a/courtRules/App/rule42/b/1" paragraph {
+        num "1" "(1)"
+        content "Stipulated Dismissal. The circuit clerk must dismiss a docketed appeal if the parties file a signed dismissal agreement specifying how costs are to be paid and pay any court fees that are due."
+        hash "f9f58d38aa8715786469ea25c63e79f99505a2d91d9f76a7e6b28e8809d5c2a4"
+      }
+      provision "/us/usc/t28a/courtRules/App/rule42/b/2" paragraph {
+        num "2" "(2)"
+        content "Appellant’s Motion to Dismiss. An appeal may be dismissed on the appellant’s motion on terms agreed to by the parties or fixed by the court."
+        hash "9e1b38c32642e0b9ae1e226da796c16fcddd57ab98f1756075e4b9f9b11404d3"
+      }
+      provision "/us/usc/t28a/courtRules/App/rule42/b/3" paragraph {
+        num "3" "(3)"
+        content "Other Relief. A court order is required for any relief under Rule 42(b)(1) or (2) beyond the dismissal of an appeal—including approving a settlement, vacating an action of the district court or an administrative agency, or remanding the case to either of them."
+        hash "15dd6f851f5a0a95b9bcc8cd47668aedf0fc0e2fd525d593c764a90c23e126e1"
+      }
+      hash "ce53f2ccb1203f877f2f91745d8a21328dc91f80a30122f591efa57153186fbd"
+    }
+    provision "/us/usc/t28a/courtRules/App/rule42/c" subsection {
+      num "c" "(c)"
+      heading "Court Approval."
+      content "This Rule 42 does not alter the legal requirements governing court approval of a settlement, payment, or other consideration."
+      hash "33a58f81955bd15ca57f96941c2ce939fd3cfb354cfc7a6a28f07c840c3cd37b"
+    }
+    provision "/us/usc/t28a/courtRules/App/rule42/d" subsection {
+      num "d" "(d)"
+      heading "Criminal Cases."
+      content "A court may, by local rule, impose requirements to confirm that a defendant has consented to the dismissal of an appeal in a criminal case."
+      hash "79c01dcef2247a241491911679eb0c7819faf12befc333ade12f12e6dda2c655"
+    }
+    hash "446e896c8aa65efe3c51d6255aba1d5dc4d5d6eea5256ea46c7b658d391173a6"
+  }
+  credit "(As amended Apr. 24, 1998, eff. Dec. 1, 1998; Apr. 11, 2022, eff. Dec. 1, 2022.)"
+  note "/us/usc/t28a/courtRules/App/rule42/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1967" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1967"
+    p "Subdivision (a). This subdivision is derived from FRCP 73(a) without change of substance."
+    p "Subdivision (b). The first sentence is a common provision in present circuit rules. The second sentence is added. Compare Supreme Court Rule 60."
+    hash "711f91eeeaaa59c258a51642fa6a2eac18fa0f7fecd56d7e3d93029cb0e192d6"
+  }
+  note "/us/usc/t28a/courtRules/App/rule42/note/ungrouped/nolaw/committee-notes-on-rules-1998-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—1998 Amendment"
+    p "The language of the rule is amended to make the rule more easily understood. In addition to changes made to improve the understanding, the Advisory Committee has changed language to make style and terminology consistent throughout the appellate rules. These changes are intended to be stylistic only."
+    hash "97e657487497e56a4f0384216679fd51a6731d336c900cdee78aa95c4deaab92"
+  }
+  note "/us/usc/t28a/courtRules/App/rule42/note/ungrouped/nolaw/committee-notes-on-rules-2022-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2022 Amendment"
+    p "The amendment restores the requirement, in effect prior to the restyling of the Federal Rules of Appellate Procedure, that the circuit clerk dismiss an appeal if all parties so agree. It also clarifies that the fees that must be paid are court fees, not attorney’s fees. The rule does not alter the legal requirements governing court approval of a settlement, payment, or other consideration. See, e.g., Fed. R. Civ. P. 23(e) (requiring district court approval)."
+    p "The amendment replaces old terminology and clarifies that any relief beyond dismissal of an appeal—including approving a settlement, vacating, or remanding—requires a court order. Pursuant to Rule 20, Rule 42(b) applies to petitions for review and applications to enforce an agency order. For Rule 42(b) to function in such cases, “appeal” should be understood to include a petition for review or application to enforce an agency order."
+    p "The amendment permits local rules that impose requirements to confirm that a defendant has consented to the dismissal of an appeal in a criminal case."
+    hash "d6d791c5b45592fce069f8679632a05a2d94775110352270b5145395a9297471"
+  }
+  layers {
+    operative "446e896c8aa65efe3c51d6255aba1d5dc4d5d6eea5256ea46c7b658d391173a6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b622a50739cc47dfe1093e46c83e31705a9967e755d0c958fd2a5f0fa18ad845"
+  }
+}

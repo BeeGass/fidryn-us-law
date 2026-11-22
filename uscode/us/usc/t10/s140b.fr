@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t10/s140b" {
+  within "/us/usc/t10/stA/ptI/ch4"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s140b" section {
+    num "140b" "[§ 140b."
+    heading "Renumbered § 423]"
+    status renumbered
+    hash "a8e8dffa6f6ea45ff5f5e3c118cde7a2bcba480dd6580d4e659694a93991769a"
+  }
+  note "/us/usc/t10/s140b/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 140b was renumbered " ["section 129 of this title" -> "/us/usc/t10/s129"] "."
+    hash "a812595cc99790dd5d0ea8b482c3529982959ec47a49fd16a4bd9e3153918678"
+  }
+  layers {
+    operative "a8e8dffa6f6ea45ff5f5e3c118cde7a2bcba480dd6580d4e659694a93991769a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ec63991dd8db6ecf85c8dcd3711467829636a24904ec49490f164f0986519746"
+  }
+}

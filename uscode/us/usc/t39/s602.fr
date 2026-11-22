@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t39/s602" {
+  within "/us/usc/t39/ptI/ch6"
+  source "usc39.xml"
+  positive_law true
+  provision "/us/usc/t39/s602" section {
+    num "602" "§ 602."
+    heading "Foreign letters out of the mails"
+    provision "/us/usc/t39/s602/a" subsection {
+      num "a" "(a)"
+      chapeau "Except as provided in " ["section 601 of this title" -> "/us/usc/t39/s601"] ", the master of a vessel departing from the United States for foreign ports may not receive on board or transport any letter which originated in the United States that—"
+      provision "/us/usc/t39/s602/a/1" paragraph {
+        num "1" "(1)"
+        content "has not been regularly received from a United States post office; or"
+        hash "b30ce09d8e85dd7ec751eda5d91a8e76575f31f9ca6402cbdefce19670d9461b"
+      }
+      provision "/us/usc/t39/s602/a/2" paragraph {
+        num "2" "(2)"
+        content "does not relate to the cargo of the vessel."
+        hash "dd5ed48a6bd1fd7ed2775e717b2556125a555aeaa3f793193e3165456f735111"
+      }
+      hash "dd92d441a20135dd06870188b538a36813ef28e10ca5948cf78ac0d11db07a67"
+    }
+    provision "/us/usc/t39/s602/b" subsection {
+      num "b" "(b)"
+      content "The officer of the port empowered to grant clearances shall require from the master of such a vessel, as a condition of clearance, an oath that he does not have under his care or control, and will not receive or transport, any letter contrary to the provisions of this section."
+      hash "dd77ee1eb2ac58a359cb5f24aaea97fdb3c2312370bc3223945bd5881c91e4df"
+    }
+    provision "/us/usc/t39/s602/c" subsection {
+      num "c" "(c)"
+      content "Except as provided in " ["section 1699 of title 18" -> "/us/usc/t18/s1699"] ", the master of a vessel arriving at a port of the United States carrying letters not regularly in the mails shall deposit them in the post office at the port of arrival."
+      hash "9061952c0421373ada611ab2c43ae11547d80582657de7d8d807fbd8122d16ce"
+    }
+    hash "36852f3d2dadb5941c32392ac1284ba826c0a1d5212e8960e2f83a30e9fdbd43"
+  }
+  credit "(" ["Pub. L. 91–375" -> "/us/pl/91/375"] ", Aug. 12, 1970, " ["84 Stat. 727" -> "/us/stat/84/727"] ".)"
+  note "/us/usc/t39/s602/note/statutoryNotes/pl.91.375/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See " ["section 15(a) of Pub. L. 91–375" -> "/us/pl/91/375/s15/a"] ", set out as a note preceding " ["section 101 of this title" -> "/us/usc/t39/s101"] "."
+    hash "d52a0d4226146a1da5ae162cc047aae5dbf039173d175b56a22e74e3bfa49ccd"
+  }
+  layers {
+    operative "36852f3d2dadb5941c32392ac1284ba826c0a1d5212e8960e2f83a30e9fdbd43"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "026bd0114b5ee0899b0f4a394db65ab41aa40330a7ebcfb215482b4d5a0e1443"
+  }
+}

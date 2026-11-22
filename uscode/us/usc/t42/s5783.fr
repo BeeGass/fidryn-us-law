@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s5783" {
+  within "/us/usc/t42/ch72/schV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5783" section {
+    num "5783" "§ 5783."
+    heading "Transferred"
+    status transferred
+    hash "98edea85191769193a5cc99147322d85fdbdfc09d075a6357b2d2062c88302c7"
+  }
+  note "/us/usc/t42/s5783/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5783 was editorially reclassified as " ["section 11313 of Title 34" -> "/us/usc/t34/s11313"] ", Crime Control and Law Enforcement."
+    hash "7f77e1a206e560e774db8208396a15bfdbaf9a5936f2ccf74c70eff221efec97"
+  }
+  layers {
+    operative "98edea85191769193a5cc99147322d85fdbdfc09d075a6357b2d2062c88302c7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "17b58d40cab43e536db0bb78612673b1e72bbc6aedb4a9940d9740a82b7e1596"
+  }
+}

@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t19/s2577" {
+  within "/us/usc/t19/ch13/schII/ptE/spt3"
+  source "usc19.xml"
+  positive_law false
+  provision "/us/usc/t19/s2577" section {
+    num "2577" "§ 2577."
+    heading "Definitions"
+    chapeau "Notwithstanding " ["section 2571 of this title" -> "/us/usc/t19/s2571"] ", for purposes of this part—"
+    provision "/us/usc/t19/s2577/1" paragraph {
+      num "1" "(1)"
+      heading "NAFTA"
+      content "The term “NAFTA” means the North American Free Trade Agreement."
+      hash "35b02f83ed06aba20acdc4eae62255e75d0c8c5c9a187556e564788fa5a6a26b"
+    }
+    provision "/us/usc/t19/s2577/2" paragraph {
+      num "2" "(2)"
+      heading "State"
+      content "The term “State” means any of the several States, the District of Columbia, and the Commonwealth of Puerto Rico."
+      hash "0a794b8a23626dd7e62054f6a95753ea3e7c99418064976f602b6be41538a863"
+    }
+    hash "011630e4acd6e06800aacaa8d4505f49bcea530d509c07bdbc90f8321556cc6e"
+  }
+  credit "(" ["Pub. L. 96–39, title IV, § 481" -> "/us/pl/96/39/tIV/s481"] ", as added " ["Pub. L. 103–182, title III, § 351(a)" -> "/us/pl/103/182/tIII/s351/a"] ", Dec. 8, 1993, " ["107 Stat. 2122" -> "/us/stat/107/2122"] ".)"
+  definition "/us/usc/t19/s2577/1" {
+    term "NAFTA"
+    kind means
+    words "for purposes of this part"
+    region "/us/usc/t19/ch13/schII/ptE"
+    basis restated
+  }
+  definition "/us/usc/t19/s2577/2" {
+    term "State"
+    kind means
+    words "for purposes of this part"
+    region "/us/usc/t19/ch13/schII/ptE"
+    basis restated
+  }
+  layers {
+    operative "011630e4acd6e06800aacaa8d4505f49bcea530d509c07bdbc90f8321556cc6e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f259ce4c58a2864fb0d402e4e27f81e8081e30e697e36cb12c2aa5d140db8fb0"
+  }
+}

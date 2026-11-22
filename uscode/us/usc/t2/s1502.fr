@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t2/s1502" {
+  within "/us/usc/t2/ch25"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1502" section {
+    num "1502" "§ 1502."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t2/s1502/1" paragraph {
+      num "1" "(1)"
+      content "except as provided in " ["section 1555 of this title" -> "/us/usc/t2/s1555"] ", the terms defined under " ["section 658 of this title" -> "/us/usc/t2/s658"] " shall have the meanings as so defined; and"
+      hash "075740c32516607aacce7e38e81580ba9ca71963ea0d1418d333fa9b4d9d0cf4"
+    }
+    provision "/us/usc/t2/s1502/2" paragraph {
+      num "2" "(2)"
+      content "the term “Director” means the Director of the Congressional Budget Office."
+      hash "0387aaf34241c7e6be36bbf00a78b3b03ea6e1298aafb2830d211f58583e0571"
+    }
+    hash "cf051626f52de17b9526c9122550b80be4207dd0b55e796b0c02a4253b8fd7b0"
+  }
+  credit "(" ["Pub. L. 104–4, § 3" -> "/us/pl/104/4/s3"] ", Mar. 22, 1995, " ["109 Stat. 49" -> "/us/stat/109/49"] ".)"
+  note "/us/usc/t2/s1502/note/editorialNotes/pl.104.4/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 104–4" -> "/us/pl/104/4"] ", Mar. 22, 1995, " ["109 Stat. 48" -> "/us/stat/109/48"] ", known as the Unfunded Mandates Reform Act of 1995. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1501 of this title" -> "/us/usc/t2/s1501"] " and Tables."
+    hash "804b629edb7a1390e9585e8f7f9f25aa0b3109b35138c91af26bbd0a8f490f33"
+  }
+  definition "/us/usc/t2/s1502/2" {
+    term "Director"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t2/ch25"
+    basis restated
+    see_note "/us/usc/t2/s1502/note/editorialNotes/pl.104.4/references-in-text"
+  }
+  layers {
+    operative "cf051626f52de17b9526c9122550b80be4207dd0b55e796b0c02a4253b8fd7b0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "35167624cba6a0cbc4c678d2302fd7ac944bfc24b1527a30f6e2ee5cc3200879"
+  }
+}

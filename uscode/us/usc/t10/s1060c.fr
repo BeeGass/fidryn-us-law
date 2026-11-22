@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t10/s1060c" {
+  within "/us/usc/t10/stA/ptII/ch53"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1060c" section {
+    num "1060c" "§ 1060c."
+    heading "Provision of veterinary services"
+    provision "/us/usc/t10/s1060c/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "A veterinary professional described in subsection (b) may provide veterinary services in any State, the District of Columbia, or a territory or possession of the United States, without regard to where such veterinary professional or the patient animal are located, if the provision of such services is within the scope of the authorized duties of such veterinary professional for the Department of Defense."
+      hash "ef1a607ce06f15978111c89ec6c969745e982691429b5466c83a974bbe74a1be"
+    }
+    provision "/us/usc/t10/s1060c/b" subsection {
+      num "b" "(b)"
+      heading "Veterinary Professional Described.—"
+      chapeau "A veterinary professional described in this subsection is an individual who is—"
+      provision "/us/usc/t10/s1060c/b/1" paragraph {
+        num "1" "(1)"
+        provision "/us/usc/t10/s1060c/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "a member of the armed forces, a civilian employee of the Department of Defense, or otherwise credentialed and privileged at a Federal veterinary institution or location designated by the Secretary of Defense for purposes of this section; or"
+          hash "e93b1287dc660be821ff3f38bf3aaf0c39d855973eb649970c772d9335637d59"
+        }
+        provision "/us/usc/t10/s1060c/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "a member of the National Guard performing training or duty under " ["section 502(f) of title 32" -> "/us/usc/t32/s502/f"] ";"
+          hash "0eb1dd66fb1e957f51f4a416a8e664004ccf025056dd8098268a86477cc3b60c"
+        }
+        hash "18b63023280f2b7359f3ee56fda59d04a1828766886192db5c77ad75339f542d"
+      }
+      provision "/us/usc/t10/s1060c/b/2" paragraph {
+        num "2" "(2)"
+        content "certified as a veterinary professional by a certification recognized by the Secretary of Defense; and"
+        hash "dc6473b61ec0365ff8451f6e42a3c207776b4bb5df797e1903d989c19e9e0173"
+      }
+      provision "/us/usc/t10/s1060c/b/3" paragraph {
+        num "3" "(3)"
+        content "currently licensed by a State, the District of Columbia, or a territory or possession of the United States to provide veterinary services."
+        hash "1f6c0a11af3e6a7318497276c40d070f56410fccf90f25ea4acd2add1d6efaeb"
+      }
+      hash "c351a3175d39ccde4672b5d797522072f3fc9a7e51f445ae1d4300dc2d08e491"
+    }
+    hash "4e066ccfeb227c0cde816ea39a7ee081e9e178ec90d8c519d0209a979a706e10"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title VII, § 735(a)" -> "/us/pl/116/92/dA/tVII/s735/a"] ", Dec. 20, 2019, " ["133 Stat. 1462" -> "/us/stat/133/1462"] "; amended " ["Pub. L. 118–159, div. A, title VII, § 733" -> "/us/pl/118/159/dA/tVII/s733"] ", Dec. 23, 2024, " ["138 Stat. 1956" -> "/us/stat/138/1956"] ".)"
+  note "/us/usc/t10/s1060c/note/editorialNotes/pl.118.159/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—" ["Pub. L. 118–159, § 733(1)" -> "/us/pl/118/159/s733/1"] ", struck out “in emergencies” after “veterinary services” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 118–159, § 733(2)" -> "/us/pl/118/159/s733/2"] ", struck out “for the purposes described in subsection (c)” after “veterinary services”."
+    p "Subsec. (c). " ["Pub. L. 118–159, § 733(3)" -> "/us/pl/118/159/s733/3"] ", struck out subsec. (c) which described the purposes of veterinary services in response to certain emergencies."
+    hash "ede2e57f29647924823c8645fb8d4ea0a98315ec7056fa96672e7701d91b472c"
+  }
+  layers {
+    operative "4e066ccfeb227c0cde816ea39a7ee081e9e178ec90d8c519d0209a979a706e10"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "deb2fd723e08a7c99eb907c3c617e185e9a07b51aa4ff1cc4fb067de2a18ca55"
+  }
+}

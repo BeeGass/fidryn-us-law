@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t34/s60102" {
+  within "/us/usc/t34/stVI/ch601"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s60102" section {
+    num "60102" "§ 60102."
+    heading "Definitions"
+    chapeau "In sections 60101 to 60104 of this title:"
+    provision "/us/usc/t34/s60102/1" paragraph {
+      num "1" "(1)"
+      heading "Crime of violence"
+      content "The term “crime of violence” has the same meaning as in " ["section 924(c)(3) of title 18" -> "/us/usc/t18/s924/c/3"] "."
+      hash "fc80ab553a4f6e4f813fe2eefea2037cdb811da0222fb384fe0163a21cbd3d11"
+    }
+    provision "/us/usc/t34/s60102/2" paragraph {
+      num "2" "(2)"
+      heading "Private prisoner transport company"
+      content "The term “private prisoner transport company” means any entity, other than the United States, a State, or an inferior political subdivision of a State, which engages in the business of the transporting for compensation, individuals committed to the custody of any State or of an inferior political subdivision of a State, or any attempt thereof."
+      hash "01811e8c54a66b91102320dc31323d73dcf20a1c4104aabc99d06c2fd703ed17"
+    }
+    provision "/us/usc/t34/s60102/3" paragraph {
+      num "3" "(3)"
+      heading "Violent prisoner"
+      content "The term “violent prisoner” means any individual in the custody of a State or an inferior political subdivision of a State who has previously been convicted of or is currently charged with a crime of violence or any similar statute of a State or the inferior political subdivisions of a State, or any attempt thereof."
+      hash "fc20fa2bd4ec37969afb026655e3dad10d0293b1989b2929526b3d29afea9a7f"
+    }
+    hash "5144b180623d1e989efff58ab78b9ff79118e931349d73faa4b72a871e99f12d"
+  }
+  credit "(" ["Pub. L. 106–560, § 3" -> "/us/pl/106/560/s3"] ", Dec. 21, 2000, " ["114 Stat. 2784" -> "/us/stat/114/2784"] ".)"
+  note "/us/usc/t34/s60102/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 13726a of Title 42" -> "/us/usc/t42/s13726a"] ", The Public Health and Welfare, prior to editorial reclassification and renumbering as this section."
+    hash "0da41e56ae4a87f5bfe5749c08f6b5f8e3b0b5eae17bddb87472353b148f73de"
+  }
+  definition "/us/usc/t34/s60102/1" {
+    term "crime of violence"
+    kind borrowed
+    words "In sections 60101 to 60104 of this title"
+    basis unresolved
+    borrowed_from "/us/usc/t18/s924/c/3"
+  }
+  definition "/us/usc/t34/s60102/2" {
+    term "private prisoner transport company"
+    kind means
+    words "In sections 60101 to 60104 of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t34/s60102/3" {
+    term "violent prisoner"
+    kind means
+    words "In sections 60101 to 60104 of this title"
+    basis unresolved
+  }
+  layers {
+    operative "5144b180623d1e989efff58ab78b9ff79118e931349d73faa4b72a871e99f12d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "37b5862eb242f7a35e5cf2633e202f2ab45ed5ed72c7249ae0d6fff30164d073"
+  }
+}

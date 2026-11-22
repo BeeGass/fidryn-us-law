@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t16/s7911" {
+  within "/us/usc/t16/ch98/schII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7911" section {
+    num "7911" "§ 7911."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t16/s7911/1" paragraph {
+      num "1" "(1)"
+      heading "Federal land"
+      chapeau "The term “Federal land” means—"
+      provision "/us/usc/t16/s7911/1/A" subparagraph {
+        num "A" "(A)"
+        content "any land in the National Forest System (as defined in " ["section 1609(a) of this title" -> "/us/usc/t16/s1609/a"] ") that is administered by the Secretary of Agriculture, acting through the Chief of the Forest Service; and"
+        hash "6bb8f227544be6c44b066b19d5916683bab93cf981714ded4c822374c9276e8a"
+      }
+      provision "/us/usc/t16/s7911/1/B" subparagraph {
+        num "B" "(B)"
+        content "public lands (as defined in " ["section 1702 of title 43" -> "/us/usc/t43/s1702"] "), the surface of which is administered by the Secretary, acting through the Director of the Bureau of Land Management."
+        hash "d1409c89f146a9aa44f1f949ac0ea1e6ec358d864d29451b8794de4000f05d3d"
+      }
+      hash "31dfbbd89887c0fdd99832f2b3e728ce926d2a9d4485bc197f0cc627a205c878"
+    }
+    provision "/us/usc/t16/s7911/2" paragraph {
+      num "2" "(2)"
+      heading "Secretary concerned"
+      chapeau "The term “Secretary concerned” means—"
+      provision "/us/usc/t16/s7911/2/A" subparagraph {
+        num "A" "(A)"
+        content "the Secretary of Agriculture, with respect to land described in paragraph (1)(A); and"
+        hash "eb04ec121f8212635f19f96d4570ce58a620b43367ec45d6b729dd0498c943b5"
+      }
+      provision "/us/usc/t16/s7911/2/B" subparagraph {
+        num "B" "(B)"
+        content "the Secretary, with respect to land described in paragraph (1)(B)."
+        hash "e2ec7ab06870c2690c8c23cbe0370ff860890c2d5e80d76398f886ca30c1aa22"
+      }
+      hash "b399ba994f9435d52278d34ad72e49c297c12912d69f10b301b880b26d2747c4"
+    }
+    hash "bea7917e13797cfd043135573282e030b68ec13d45ba30e8a7606dc18acd7f25"
+  }
+  credit "(" ["Pub. L. 116–9, title IV, § 4101" -> "/us/pl/116/9/tIV/s4101"] ", Mar. 12, 2019, " ["133 Stat. 757" -> "/us/stat/133/757"] ".)"
+  note "/us/usc/t16/s7911/note/statutoryNotes/pl.116.9/definition-of-secretary" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definition of “Secretary”"
+    p "Secretary means the Secretary of the Interior, see " ["section 2 of Pub. L. 116–9" -> "/us/pl/116/9/s2"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t16/s1"] "."
+    hash "e563926b2322d302096d95e2d3f7073f929dd70cb07e920ac6aadb944f70f262"
+  }
+  definition "/us/usc/t16/s7911/1" {
+    term "Federal land"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch98/schII"
+    basis restated
+  }
+  definition "/us/usc/t16/s7911/2" {
+    term "Secretary concerned"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t16/ch98/schII"
+    basis restated
+  }
+  layers {
+    operative "bea7917e13797cfd043135573282e030b68ec13d45ba30e8a7606dc18acd7f25"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "11dc5a41c5c0fe972f48d177b60855772140a8874fc38d19f5b45d571688d8a6"
+  }
+}

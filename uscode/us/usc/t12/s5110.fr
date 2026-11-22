@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t12/s5110" {
+  within "/us/usc/t12/ch51"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5110" section {
+    num "5110" "§ 5110."
+    heading "Background checks of loan originators"
+    provision "/us/usc/t12/s5110/a" subsection {
+      num "a" "(a)"
+      heading "Access to records"
+      content "Notwithstanding any other provision of law, in providing identification and processing functions, the Attorney General shall provide access to all criminal history information to the appropriate State officials responsible for regulating State-licensed loan originators and other financial service providers to the extent criminal history background checks are required under the laws of the State for the licensing of such loan originators or other financial service providers."
+      hash "a199cfaead0c29d0d91040f90ce2113f843cf766a95793c45a5f679fd02ed400"
+    }
+    provision "/us/usc/t12/s5110/b" subsection {
+      num "b" "(b)"
+      heading "Agent"
+      content "For the purposes of this section and in order to reduce the points of contact which the Federal Bureau of Investigation may have to maintain for purposes of subsection (a), the Conference of State Bank Supervisors or a wholly owned subsidiary may be used as a channeling agent of the States for requesting and distributing information between the Department of Justice and the appropriate State agencies ."
+      hash "17f1eb230803d6b39cbe247954f106005eefcc2dd207d1655249be7e1b826c94"
+    }
+    hash "bf7d8b238e35938c67d58814c6cc3b2e4f4764896e845903b803cacf22c72c0b"
+  }
+  credit "(" ["Pub. L. 110–289, div. A, title V, § 1511" -> "/us/pl/110/289/dA/tV/s1511"] ", July 30, 2008, " ["122 Stat. 2819" -> "/us/stat/122/2819"] "; " ["Pub. L. 114–94, div. G, title LXXXVIII, § 88002" -> "/us/pl/114/94/dG/tLXXXVIII/s88002"] ", Dec. 4, 2015, " ["129 Stat. 1799" -> "/us/stat/129/1799"] ".)"
+  note "/us/usc/t12/s5110/note/editorialNotes/pl.114.94/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2015—Subsec. (a). " ["Pub. L. 114–94" -> "/us/pl/114/94"] " inserted “and other financial service providers” after “State-licensed loan originators” and “or other financial service providers” before period at end."
+    hash "1f19c72e009dbf85753d7a416759ef64dcb0b824ed6350ced7d296b6a845914a"
+  }
+  layers {
+    operative "bf7d8b238e35938c67d58814c6cc3b2e4f4764896e845903b803cacf22c72c0b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8a33bdb998ebdd7bc5f13ecba585d6fcba2d7292b6a771a26a24f69ac64b28a6"
+  }
+}

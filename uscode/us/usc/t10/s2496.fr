@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t10/s2496" {
+  within "/us/usc/t10/stA/ptIV/ch147/schIII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2496" section {
+    num "2496" "§ 2496."
+    heading "Sale of certain goods from the Xinjiang Uyghur Autonomous Region prohibited"
+    provision "/us/usc/t10/s2496/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition.—"
+      chapeau "The Secretary of Defense may not knowingly permit the sale, at a commissary store or military exchange, of any good, ware, article, or merchandise—"
+      provision "/us/usc/t10/s2496/a/1" paragraph {
+        num "1" "(1)"
+        content "containing any product mined, produced, or manufactured, wholly or in part, by forced labor from the XUAR; or"
+        hash "283259b9a6ddcd0bc88c5b479135e94a8935719f3bd7a4c0b5cff2dcc6fcdfe1"
+      }
+      provision "/us/usc/t10/s2496/a/2" paragraph {
+        num "2" "(2)"
+        content "from an entity that has used labor from within or transferred from XUAR as part of a “poverty alleviation” or “pairing assistance” program."
+        hash "fcdd6ecb2cced475704da2057cf0cbeaaf209dcc5bf2f19acc8cd83ea53f2766"
+      }
+      hash "9865c1676076d4c0467f38ef6fccdb5b7175f0a6333a8a8a7febda208e14e1bc"
+    }
+    provision "/us/usc/t10/s2496/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s2496/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “forced labor” means any work or service that is exacted from any person under the menace of any penalty for nonperformance and that the worker does not offer to perform."
+        hash "21ab72dbd897a6240158594f179ff8f23dad2cc68905b69c532d02a3e07337ac"
+      }
+      provision "/us/usc/t10/s2496/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “XUAR” means the Xinjiang Uyghur Autonomous Region of the People’s Republic of China."
+        hash "e5598333299f20990c421bb3f1f68d484922d8696090d9b19acc6d29a8cc3da3"
+      }
+      hash "380bb91d76ae0f7c4b66d7bbe7bc9c58b7d79ddf0a9edd8426664d8797ce860e"
+    }
+    hash "4cdf38cb00b8fff1369791c6040bafdd662ff830987f927faa20b8f8bccd42e1"
+  }
+  credit "(Added " ["Pub. L. 117–263, div. A, title VI, § 651(a)" -> "/us/pl/117/263/dA/tVI/s651/a"] ", Dec. 23, 2022, " ["136 Stat. 2639" -> "/us/stat/136/2639"] ".)"
+  definition "/us/usc/t10/s2496/b/1" {
+    term "forced labor"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2496"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2496/b/2" {
+    term "XUAR"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2496"
+    basis enacted
+  }
+  layers {
+    operative "4cdf38cb00b8fff1369791c6040bafdd662ff830987f927faa20b8f8bccd42e1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ddc1cac8d82fee12986fa34d7f347e66a11ab2732a561dd46c250a59d9eb8463"
+  }
+}

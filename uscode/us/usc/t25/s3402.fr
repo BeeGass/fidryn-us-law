@@ -1,0 +1,117 @@
+edition 2
+module "/us/usc/t25/s3402" {
+  within "/us/usc/t25/ch36"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s3402" section {
+    num "3402" "§ 3402."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter, the following definitions apply:"
+    provision "/us/usc/t25/s3402/1" paragraph {
+      num "1" "(1)"
+      heading "Federal agency"
+      content "The term “federal" mark "1" 1 " agency” has the same meaning given the term “agency” in " ["section 551(1) of title 5" -> "/us/usc/t5/s551/1"] "."
+      hash "844afb33f657c9d7e63ed3af418eff5436ae26de4bf56b15606d9d593284a5d5"
+    }
+    provision "/us/usc/t25/s3402/2" paragraph {
+      num "2" "(2)"
+      heading "Indian tribe"
+      provision "/us/usc/t25/s3402/2/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        content "The terms “Indian tribe” and “tribe” have the meaning given the term “Indian tribe” in " ["section 5304 of this title" -> "/us/usc/t25/s5304"] "."
+        hash "eedb487e53eb1781d4bc9f6d4b95e69a13c8f26d35a6c2e4fcdaf6d8cb1cf49f"
+      }
+      provision "/us/usc/t25/s3402/2/B" subparagraph {
+        num "B" "(B)"
+        heading "Inclusion"
+        content "The term “Indian tribe” includes tribal organizations (as defined in " ["section 5304 of this title" -> "/us/usc/t25/s5304"] ")."
+        hash "bb0aef3fdda28190f3ef864c830cdc9e62bab48a4c4c02a7a9b6e76844591dcb"
+      }
+      hash "2f2f8b2ed1ee9b430cbc80d09802f8fc45dbbdafa52fb250ef45f5b5a71789a5"
+    }
+    provision "/us/usc/t25/s3402/3" paragraph {
+      num "3" "(3)"
+      heading "Indian"
+      content "The term “Indian” shall have the meaning given such term in " ["section 5304(d) of this title" -> "/us/usc/t25/s5304/d"] "."
+      hash "efe4ccda440b11141ebbfd6ce34d6883d69094007bda1def9719728d0a82833a"
+    }
+    provision "/us/usc/t25/s3402/4" paragraph {
+      num "4" "(4)"
+      heading "Program"
+      content "The term “program” means a program described in " ["section 3404(a) of this title" -> "/us/usc/t25/s3404/a"] "."
+      hash "ca8ad91ed80e691af36628e64d7a1dcb0fc3040d5f3e1acf7f75998671de7b9c"
+    }
+    provision "/us/usc/t25/s3402/5" paragraph {
+      num "5" "(5)"
+      heading "Secretary"
+      content "Except where otherwise provided, the term “Secretary” means the Secretary of the Interior."
+      hash "ae929fa15d389559a81ffffb392e5c1f4ba61801cdd00f92c2fd58393033ba5e"
+    }
+    hash "0bd84111dd0e57c4e0387b1b56e52970bccfd4cc18050949dbb54f82249df96d"
+  }
+  credit "(" ["Pub. L. 102–477, § 3" -> "/us/pl/102/477/s3"] ", Oct. 23, 1992, " ["106 Stat. 2302" -> "/us/stat/106/2302"] "; " ["Pub. L. 106–568, title XI, § 1103(a)" -> "/us/pl/106/568/tXI/s1103/a"] ", Dec. 27, 2000, " ["114 Stat. 2931" -> "/us/stat/114/2931"] "; " ["Pub. L. 115–93, § 4" -> "/us/pl/115/93/s4"] ", Dec. 18, 2017, " ["131 Stat. 2026" -> "/us/stat/131/2026"] ".)"
+  note "/us/usc/t25/s3402/note/editorialNotes/pl.115.93/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Par. (2). " ["Pub. L. 115–93, § 4(1)" -> "/us/pl/115/93/s4/1"] ", added par. (2) and struck out former par. (2). Prior to amendment, text read as follows: “The terms ‘Indian tribe’ and ‘tribe’ shall have the meaning given the term ‘Indian tribe’ in " ["section 5304(e) of this title" -> "/us/usc/t25/s5304/e"] ".”"
+    p "Pars. (4), (5). " ["Pub. L. 115–93, § 4(2)" -> "/us/pl/115/93/s4/2"] ", (3), added par. (4) and redesignated former par. (4) as (5)."
+    p "2000—" ["Pub. L. 106–568" -> "/us/pl/106/568"] " added par. (1) and redesignated former pars. (1) to (3) as (2) to (4), respectively."
+    hash "c2e385b65e8c0026fd54ab3314006e8ec18f15b5a7969481555334e0fb388fdb"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be capitalized."
+  }
+  definition "/us/usc/t25/s3402/1" {
+    term "federal agency"
+    kind borrowed
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch36"
+    basis restated
+    borrowed_from "/us/usc/t5/s551/1"
+  }
+  definition "/us/usc/t25/s3402/2/A" {
+    term "Indian tribe"
+    term "tribe"
+    kind borrowed
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch36"
+    basis restated
+    borrowed_from "/us/usc/t25/s5304"
+  }
+  definition "/us/usc/t25/s3402/2/B" {
+    term "Indian tribe"
+    kind includes
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch36"
+    basis restated
+  }
+  definition "/us/usc/t25/s3402/3" {
+    term "Indian"
+    kind borrowed
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch36"
+    basis restated
+    borrowed_from "/us/usc/t25/s5304/d"
+  }
+  definition "/us/usc/t25/s3402/4" {
+    term "program"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch36"
+    basis restated
+  }
+  definition "/us/usc/t25/s3402/5" {
+    term "Secretary"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t25/ch36"
+    basis restated
+  }
+  layers {
+    operative "0bd84111dd0e57c4e0387b1b56e52970bccfd4cc18050949dbb54f82249df96d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b7bad7056e2a9ee163718c1ce902a2f9637cf25f01dce46759d4457718633881"
+  }
+}

@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t12/s633" {
+  within "/us/usc/t12/ch6/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s633" section {
+    num "633" "§ 633."
+    heading "Potential liability on foreign accounts"
+    provision "/us/usc/t12/s633/a" subsection {
+      num "a" "(a)"
+      heading "Exceptions from repayment requirement"
+      chapeau "A member bank shall not be required to repay any deposit made at a foreign branch of the bank if the branch cannot repay the deposit due to—"
+      provision "/us/usc/t12/s633/a/1" paragraph {
+        num "1" "(1)"
+        content "an act of war, insurrection, or civil strife; or"
+        hash "666f451c64af8f7e5250a8b489cd9d8973623f8f0447e635316bcc5081ef6124"
+      }
+      provision "/us/usc/t12/s633/a/2" paragraph {
+        num "2" "(2)"
+        content "an action by a foreign government or instrumentality (whether de jure or de facto) in the country in which the branch is located;"
+        hash "7efdf74d16a8df89ad14daefc26ccffa06322409d150cef8431218f5216d3e6d"
+      }
+      continuation "unless the member bank has expressly agreed in writing to repay the deposit under those circumstances."
+      hash "86f8fa4874eb51c0c069a7473ed8bded26029d9f92062a583a26c09856ed3b4e"
+    }
+    provision "/us/usc/t12/s633/b" subsection {
+      num "b" "(b)"
+      heading "Regulations"
+      content "The Board and the Comptroller of the Currency may jointly prescribe such regulations as they deem necessary to implement this section."
+      hash "5e1030f8e1fef74b8d7be93a1304ffcdadcdff343e4a8678c96dc6742366e9e3"
+    }
+    hash "a6e924aa0841cd272ae07fd90ce9d6bd1a957d5e74a38966ac1b4352e0c1e6e8"
+  }
+  credit "(" ["Dec. 23, 1913, ch. 6, § 25C" -> "/us/act/1913-12-23/ch6/s25C"] ", as added " ["Pub. L. 103–325, title III, § 326(a)" -> "/us/pl/103/325/tIII/s326/a"] ", Sept. 23, 1994, " ["108 Stat. 2229" -> "/us/stat/108/2229"] ".)"
+  note "/us/usc/t12/s633/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as section 25C of the Federal Reserve Act, and not as part of section 25A of that Act which comprises this subchapter."
+    hash "cc4e9a10d85f9a4deefef5554bfef5e06aa35275dc3419c5e373c6152e1138e8"
+  }
+  note "/us/usc/t12/s633/note/statutoryNotes/pl.103.325/existing-claims-not-affected" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Existing Claims Not Affected"
+    p ["Pub. L. 103–325, title III, § 326(c)" -> "/us/pl/103/325/tIII/s326/c"] ", Sept. 23, 1994, " ["108 Stat. 2229" -> "/us/stat/108/2229"] ", provided that:"
+    quoted "/us/pl/103/325/tIII/s326/c" {
+      p "“Section 25C of the Federal Reserve Act [this section] (as added by subsection (a)) shall not be applied retroactively and shall not be construed to affect or apply to any claim or cause of action addressed by that section arising from events or circumstances that occurred before the date of enactment of this Act [Sept. 23, 1994].”"
+    }
+    hash "1c828c5176480b7d0ccccbca92f30ed649893d7949447b428f9febad4d52a622"
+  }
+  layers {
+    operative "a6e924aa0841cd272ae07fd90ce9d6bd1a957d5e74a38966ac1b4352e0c1e6e8"
+    enacted "3eae34b9d1c095baa22289491c41481805ff5c18708e36987f0a222358c31b00"
+    editorial "adbace514a04a378c8b20e8f342d5d0bd25614751bb19ee95c72b5bf976e3052"
+  }
+}

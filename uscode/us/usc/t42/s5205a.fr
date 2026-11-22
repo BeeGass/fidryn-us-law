@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t42/s5205a" {
+  within "/us/usc/t42/ch68/schV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5205a" section {
+    num "5205a" "§ 5205a."
+    heading "Certain recoupment prohibited"
+    provision "/us/usc/t42/s5205a/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Notwithstanding any other provision of law, the Agency shall deem any covered disaster assistance to have been properly procured, provided, and utilized, and shall restore any funding of covered disaster assistance previously provided but subsequently withdrawn or deobligated."
+      hash "12932f3e17d3599b9dd7ae9625540d0d191173eba8d7827aab242fc39f5a404a"
+    }
+    provision "/us/usc/t42/s5205a/b" subsection {
+      num "b" "(b)"
+      heading "Covered disaster assistance defined"
+      chapeau "In this section, the term “covered disaster assistance” means assistance—"
+      provision "/us/usc/t42/s5205a/b/1" paragraph {
+        num "1" "(1)"
+        content "provided to a local government pursuant to section 5170b, 5172, or 5173 of this title; and"
+        hash "6b65c83550a2a7b88e5ad2a1eceaab89e37136ffce36db014b9d66d9b0c51eaf"
+      }
+      provision "/us/usc/t42/s5205a/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "with respect to which the inspector general of the Department of Homeland Security has determined, after an audit, that—"
+        provision "/us/usc/t42/s5205a/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the Agency deployed to the local government a Technical Assistance Contractor to review field operations, provide eligibility advice, and assist with day-to-day decisions;"
+          hash "f0366ce2793d8ff2bc631948e563537efcd958ed94d15f211595fdb542a345cc"
+        }
+        provision "/us/usc/t42/s5205a/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the Technical Assistance Contractor provided inaccurate information to the local government; and"
+          hash "ccfeecfacc1307e4cd0ca005bf3de9ba8d993ea7c30488f3a178ee25b418b3b0"
+        }
+        provision "/us/usc/t42/s5205a/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "the local government relied on the inaccurate information to determine that relevant contracts were eligible, reasonable, and reimbursable."
+          hash "76cb444973953437beadf2dc3b6474413b5214d8aedee5d748482d6b03876a90"
+        }
+        hash "3beba38a8ca718a0beaec3d35af97da9a4ae35c1f184b58e31c90da7c940bfd4"
+      }
+      hash "2ba38b0b3c2f2276a8450ff30e8cfeb46b04ceb780a7c19d15dc0069e4807c76"
+    }
+    provision "/us/usc/t42/s5205a/c" subsection {
+      num "c" "(c)"
+      heading "Effective date"
+      content "This section shall be effective on October 5, 2018."
+      hash "2f6e6c2fc51f87828e5be678ed196b93ca48efd4d805c729e08dd38644b4f595"
+    }
+    hash "7eee3f9d99c42f7fbc9394fce1acee81edc654197360278b6593ebd50903e8f1"
+  }
+  credit "(" ["Pub. L. 115–254, div. D, § 1237" -> "/us/pl/115/254/dD/s1237"] ", Oct. 5, 2018, " ["132 Stat. 3464" -> "/us/stat/132/3464"] ".)"
+  note "/us/usc/t42/s5205a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Disaster Recovery Reform Act of 2018 and as part of the FAA Reauthorization Act of 2018, and not as part of the Robert T. Stafford Disaster Relief and Emergency Assistance Act which comprises this chapter."
+    hash "77145a4606cabb2d6a2a804bde2d2f3657af304af47daaffb5e639d60450f209"
+  }
+  note "/us/usc/t42/s5205a/note/statutoryNotes/pl.115.254/definitions" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "For definition of “Agency” as used in this section, see " ["section 1203 of Pub. L. 115–254" -> "/us/pl/115/254/s1203"] ", set out as a note under " ["section 5122 of this title" -> "/us/usc/t42/s5122"] "."
+    hash "269cc32d1b5329b249c69949d07259d3142d13dafb5ca9dff9f55e6f58188d1d"
+  }
+  definition "/us/usc/t42/s5205a/b" {
+    term "covered disaster assistance"
+    kind means
+    words "In this section"
+    region "/us/usc/t42/s5205a"
+    basis restated
+  }
+  layers {
+    operative "7eee3f9d99c42f7fbc9394fce1acee81edc654197360278b6593ebd50903e8f1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a5c58a3f72c7426adc96699c4627f8a383f1daf88385bd3124b5892617414b6f"
+  }
+}

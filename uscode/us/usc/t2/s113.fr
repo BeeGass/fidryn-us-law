@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s113" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s113" section {
+    num "113" "§ 113."
+    heading "Transferred"
+    status transferred
+    hash "119cde76f0d556be2a69d864b925e0d39a0bb1ad071591a97284245f7207db51"
+  }
+  note "/us/usc/t2/s113/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 113 was editorially reclassified as " ["section 4109 of this title" -> "/us/usc/t2/s4109"] "."
+    hash "f54749e9cf99fe633a0a7beb604dbfaa32454c13fef80624db257b41d091f972"
+  }
+  layers {
+    operative "119cde76f0d556be2a69d864b925e0d39a0bb1ad071591a97284245f7207db51"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1bf8564237fb924ecc36843a4559364e9b9fd4c06e11eb94c18d4af3ca2fdc79"
+  }
+}

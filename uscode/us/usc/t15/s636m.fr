@@ -1,0 +1,1022 @@
+edition 2
+module "/us/usc/t15/s636m" {
+  within "/us/usc/t15/ch14A"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s636m" section {
+    num "636m" "§ 636m."
+    heading "Loan forgiveness"
+    provision "/us/usc/t15/s636m/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section—"
+      provision "/us/usc/t15/s636m/a/1" paragraph {
+        num "1" "(1)"
+        content "the term “covered loan” means a loan guaranteed under " ["section 636(a)(36) of this title" -> "/us/usc/t15/s636/a/36"] ";"
+        hash "181a1710a0624ef1b77db02e334038f37f09e422d410fd3657c67ac8799e2b2c"
+      }
+      provision "/us/usc/t15/s636m/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "the term “covered mortgage obligation” means any indebtedness or debt instrument incurred in the ordinary course of business that—"
+        provision "/us/usc/t15/s636m/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "is a liability of the borrower;"
+          hash "c3e011ee9cf79e1b1d302909401c915946cc386017b70487bac74b391600c69b"
+        }
+        provision "/us/usc/t15/s636m/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "is a mortgage on real or personal property; and"
+          hash "d439e53c56c509a849e0c9dcf30f28a111ef534f0799320658f72a2e960a0e39"
+        }
+        provision "/us/usc/t15/s636m/a/2/C" subparagraph {
+          num "C" "(C)"
+          content "was incurred before February 15, 2020;"
+          hash "ab2ec059a857c6a40ed6f7428f4b42b18d5e970f2bd249e6ed05bc40e9d77ef5"
+        }
+        hash "b95cab91962cc18ff00c1a11a5e14fa2779d690899047dc4b82dbb706985915f"
+      }
+      provision "/us/usc/t15/s636m/a/3" paragraph {
+        num "3" "(3)"
+        content "the term “covered operations expenditure” means a payment for any business software or cloud computing service that facilitates business operations, product or service delivery, the processing, payment, or tracking of payroll expenses, human resources, sales and billing functions, or accounting or tracking of supplies, inventory, records and expenses;"
+        hash "117f7cb216e014f0b5d20926c9cf3c36b89c34c8c1c1cb9056717f5615a2f49b"
+      }
+      provision "/us/usc/t15/s636m/a/4" paragraph {
+        num "4" "(4)"
+        chapeau "the term “covered period” means the period—"
+        provision "/us/usc/t15/s636m/a/4/A" subparagraph {
+          num "A" "(A)"
+          content "beginning on the date of the origination of a covered loan; and"
+          hash "54d99fb79d9c66563bf7c2c539d96d8be9ddbf918e48b7c0b36a21ecbfe8990b"
+        }
+        provision "/us/usc/t15/s636m/a/4/B" subparagraph {
+          num "B" "(B)"
+          chapeau "ending on a date selected by the eligible recipient of the covered loan that occurs during the period—"
+          provision "/us/usc/t15/s636m/a/4/B/i" clause {
+            num "i" "(i)"
+            content "beginning on the date that is 8 weeks after such date of origination; and"
+            hash "3395b82f4ade65122eb1875c6db6043d6cc79cbadc6ffc07f337fd4e8327dd6e"
+          }
+          provision "/us/usc/t15/s636m/a/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "ending on the date that is 24 weeks after such date of origination;"
+            hash "d2c7547f47ce5c441d63a4d02051ea302ec577ab75ad9d10f1f2ddc629cf7ab5"
+          }
+          hash "0f23ceeb93f6251504e5cfcccc48795bd32f9fd9c805a9c94d24163423fdd575"
+        }
+        hash "062fc2dbd7819a24d01f8612acded5e5df31a01c4d9b061c5daefa6fef1afc92"
+      }
+      provision "/us/usc/t15/s636m/a/5" paragraph {
+        num "5" "(5)"
+        content "the term “covered property damage cost” means a cost related to property damage and vandalism or looting due to public disturbances that occurred during 2020 that was not covered by insurance or other compensation;"
+        hash "4875f480fdb90d073ead81a99f5eff55d89c517c688b1149e9f93064fddc5173"
+      }
+      provision "/us/usc/t15/s636m/a/6" paragraph {
+        num "6" "(6)"
+        content "the term “covered rent obligation” means rent obligated under a leasing agreement in force before February 15, 2020;"
+        hash "e2ec74452e8036c65402108ae3ffe1e275f734a73f4d07a7bcc30936618b7a34"
+      }
+      provision "/us/usc/t15/s636m/a/7" paragraph {
+        num "7" "(7)"
+        chapeau "the term “covered supplier cost” means an expenditure made by an entity to a supplier of goods for the supply of goods that—"
+        provision "/us/usc/t15/s636m/a/7/A" subparagraph {
+          num "A" "(A)"
+          content "are essential to the operations of the entity at the time at which the expenditure is made; and"
+          hash "eed1c5a0ee546934e606a4b5c63fdbf383277a0747b776a7d9354f62fbb12773"
+        }
+        provision "/us/usc/t15/s636m/a/7/B" subparagraph {
+          num "B" "(B)"
+          chapeau "is made pursuant to a contract, order, or purchase order—"
+          provision "/us/usc/t15/s636m/a/7/B/i" clause {
+            num "i" "(i)"
+            content "in effect at any time before the covered period with respect to the applicable covered loan; or"
+            hash "14acddbce14ccb8a114e55bddbe8399b8214afca37446cfd5ec7d6aeffdbcef4"
+          }
+          provision "/us/usc/t15/s636m/a/7/B/ii" clause {
+            num "ii" "(ii)"
+            content "with respect to perishable goods, in effect before or at any time during the covered period with respect to the applicable covered loan;"
+            hash "8432d8a993c895103b7b26654749a9f934f4e8f1b0bf46f29aa805214234d993"
+          }
+          hash "eb9e41b576b40d8af05d323b3b177ac681d462a78e35b49c605cae142b98cbb1"
+        }
+        hash "920503a3d31fc04fc11faa00532b64b700adcd4a40b020e163c8334c72debbbb"
+      }
+      provision "/us/usc/t15/s636m/a/8" paragraph {
+        num "8" "(8)"
+        content "the term “covered utility payment” means payment for a service for the distribution of electricity, gas, water, transportation, telephone, or internet access for which service began before February 15, 2020;"
+        hash "b4abb21b01275e37e9ae0d4fef146b235ca715284866b52fc2694b73681651f0"
+      }
+      provision "/us/usc/t15/s636m/a/9" paragraph {
+        num "9" "(9)"
+        chapeau "the term “covered worker protection expenditure”—"
+        provision "/us/usc/t15/s636m/a/9/A" subparagraph {
+          num "A" "(A)"
+          content "means an operating or a capital expenditure to facilitate the adaptation of the business activities of an entity to comply with requirements established or guidance issued by the Department of Health and Human Services, the Centers for Disease Control, or the Occupational Safety and Health Administration, or any equivalent requirements established or guidance issued by a State or local government, during the period beginning on March 1, 2020 and ending the date on which the national emergency declared by the President under the National Emergencies Act (" ["50 U.S.C. 1601" -> "/us/usc/t50/s1601"] " et seq.) with respect to the Coronavirus Disease 2019 (COVID–19) expires related to the maintenance of standards for sanitation, social distancing, or any other worker or customer safety requirement related to COVID–19;"
+          hash "4b843cb381502dda4d62f90b1036207ee8eb31b64c6090ef2c534a40ac1f85b8"
+        }
+        provision "/us/usc/t15/s636m/a/9/B" subparagraph {
+          num "B" "(B)"
+          chapeau "may include—"
+          provision "/us/usc/t15/s636m/a/9/B/i" clause {
+            num "i" "(i)"
+            chapeau "the purchase, maintenance, or renovation of assets that create or expand—"
+            provision "/us/usc/t15/s636m/a/9/B/i/I" subclause {
+              num "I" "(I)"
+              content "a drive-through window facility;"
+              hash "847c9f51041cb4c8a4b47b930ee2d765640e69e5982002fde2057e599fe427c7"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/i/II" subclause {
+              num "II" "(II)"
+              content "an indoor, outdoor, or combined air or air pressure ventilation or filtration system;"
+              hash "1336d3c69a280ee1bc0625abf74bb3ae6ff565dbfa79fe4b5be285da5f6e7b1d"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/i/III" subclause {
+              num "III" "(III)"
+              content "a physical barrier such as a sneeze guard;"
+              hash "341edeb094f958525ac50c959beb5c67ae732888b58f6eb193ff92d2bb76f807"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/i/IV" subclause {
+              num "IV" "(IV)"
+              content "an expansion of additional indoor, outdoor, or combined business space;"
+              hash "f98d9201c40bd370d46414b9ca8d98ae1b218bcc0ffd5c345e8d9365d2fefd9f"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/i/V" subclause {
+              num "V" "(V)"
+              content "an onsite or offsite health screening capability; or"
+              hash "f856f7bc606214cecbb8d2782767a2fdd2216c55b4a9df92a92f758aab2c9202"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/i/VI" subclause {
+              num "VI" "(VI)"
+              content "other assets relating to the compliance with the requirements or guidance described in subparagraph (A), as determined by the Administrator in consultation with the Secretary of Health and Human Services and the Secretary of Labor; and"
+              hash "9c3f38e6999b20e8e82b41a341edd94781465bac1aa442bf23c663bcbb930753"
+            }
+            hash "27f1878fc9048887501b2ea7fa10d38270478cb6955994c8c0f65cdf797487f3"
+          }
+          provision "/us/usc/t15/s636m/a/9/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "the purchase of—"
+            provision "/us/usc/t15/s636m/a/9/B/ii/I" subclause {
+              num "I" "(I)"
+              content "covered materials described in section 328.103(a) of title 44, Code of Federal Regulations, or any successor regulation;"
+              hash "c46d0c7fae16dc0a2cd7205c886ee47ad5fbc938872174fb1f2f3e134c3e9d58"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/ii/II" subclause {
+              num "II" "(II)"
+              content "particulate filtering facepiece respirators approved by the National Institute for Occupational Safety and Health, including those approved only for emergency use authorization; or"
+              hash "d6fd4aab177f5fc02fc19aba3e6091b4c9fca01254bdc20f3a17adc9e711edd1"
+            }
+            provision "/us/usc/t15/s636m/a/9/B/ii/III" subclause {
+              num "III" "(III)"
+              content "other kinds of personal protective equipment, as determined by the Administrator in consultation with the Secretary of Health and Human Services and the Secretary of Labor; and"
+              hash "d012fc884c024bbfc6bc4da56bcd96e4cacc51fe8ee897cdacc03c0474132ef3"
+            }
+            hash "d316bc7e3b4417d41cee34eeb2f26352388ef150a37272bc535df3645ad45d4b"
+          }
+          hash "6cecf9446ae5e06c106c2afa6d442138d54c30665c91bcb0e3d9794cb5a42ca2"
+        }
+        provision "/us/usc/t15/s636m/a/9/C" subparagraph {
+          num "C" "(C)"
+          content "does not include residential real property or intangible property;"
+          hash "debe367c3ba575e4c0dcfbb069b3d84c1f65fe4568503f705b00b28927fea4e3"
+        }
+        hash "dccf8d1af21f56823391e7aa81621e917d7019605e803ba8d6359c738ad03fd1"
+      }
+      provision "/us/usc/t15/s636m/a/10" paragraph {
+        num "10" "(10)"
+        content "the term “eligible recipient” means the recipient of a covered loan;"
+        hash "7721d248f1a32412dc3697bc66da542b703484ec4f476e03eae95645da2f8a7a"
+      }
+      provision "/us/usc/t15/s636m/a/11" paragraph {
+        num "11" "(11)"
+        chapeau "the term “expected forgiveness amount” means the amount of principal that a lender reasonably expects a borrower to expend during the covered period on the sum of any—"
+        provision "/us/usc/t15/s636m/a/11/A" subparagraph {
+          num "A" "(A)"
+          content "payroll costs;"
+          hash "b116ab049c7f7d9f01ba7f8e7bba230d126cbeb63ebb916e3a39f33ba60eabd4"
+        }
+        provision "/us/usc/t15/s636m/a/11/B" subparagraph {
+          num "B" "(B)"
+          content "payments of interest on any covered mortgage obligation (which shall not include any prepayment of or payment of principal on a covered mortgage obligation);"
+          hash "685019d4a74eec4325aa1a1d58e4b336c887d210d6dda7133b27ef20ddfe2334"
+        }
+        provision "/us/usc/t15/s636m/a/11/C" subparagraph {
+          num "C" "(C)"
+          content "payments on any covered rent obligation;"
+          hash "656b56a71dd50282cf3b42214846840bececcc42ec43e048ce7303dd0c667915"
+        }
+        provision "/us/usc/t15/s636m/a/11/D" subparagraph {
+          num "D" "(D)"
+          content "covered utility payments;"
+          hash "52ec2093e3507b4dbef9dbe668442f35a12f4ed82250f2f93d7a136eb317d16e"
+        }
+        provision "/us/usc/t15/s636m/a/11/E" subparagraph {
+          num "E" "(E)"
+          content "covered operations expenditures;"
+          hash "4d34b09b295657f73c9433e0031893db1f715ac5a164208467c271266d0ced9f"
+        }
+        provision "/us/usc/t15/s636m/a/11/F" subparagraph {
+          num "F" "(F)"
+          content "covered property damage costs;"
+          hash "6ee8023924ca45a0a38a88becfade5407156cce186eaa7bd5857f37e12bb669d"
+        }
+        provision "/us/usc/t15/s636m/a/11/G" subparagraph {
+          num "G" "(G)"
+          content "covered supplier costs; and"
+          hash "ec1dfba69f36c0fbf86d732fb9cfca84082d56f20e66d73c364d1fd748994b99"
+        }
+        provision "/us/usc/t15/s636m/a/11/H" subparagraph {
+          num "H" "(H)"
+          content "covered worker protection expenditures; and"
+          hash "a7c90dbb85a5fe7ba68a9f3fda49791d16b5f524daf54a688e196307b6a23b6b"
+        }
+        hash "f9fdbba10177ae4546031a3c4b8ae2b50a1cb28212a5570e0273c7b8b429a75b"
+      }
+      provision "/us/usc/t15/s636m/a/12" paragraph {
+        num "12" "(12)"
+        content "the terms “payroll costs” and “seasonal employer” have the meanings given those terms in " ["section 636(a)(36) of this title" -> "/us/usc/t15/s636/a/36"] ". Such payroll costs shall not include qualified wages taken into account in determining the credit allowed under section 2301 of the CARES Act, qualified wages taken into account in determining the credit allowed under subsection (a) or (d) of section 303 of the Taxpayer Certainty and Disaster Relief Act of 2020, or premiums taken into account in determining the credit allowed under " ["section 6432 of title 26" -> "/us/usc/t26/s6432"] ". Such payroll costs shall not include qualified wages taken into account in determining the credit allowed under subsection (a) or (d) of section 303 of the Taxpayer Certainty and Disaster Tax Relief Act of 2020." mark "1" 1
+        hash "76ee0c4f334a071da0dccc44888012ecf38c8d4847dc632a7c37593552c12e8a"
+      }
+      hash "173704a46aa82948d61fab8066c3342c3a37dd1e7baebf1a177a6340fe9df26e"
+    }
+    provision "/us/usc/t15/s636m/b" subsection {
+      num "b" "(b)"
+      heading "Forgiveness"
+      chapeau "An eligible recipient shall be eligible for forgiveness of indebtedness on a covered loan in an amount equal to the sum of the following costs incurred and payments made during the covered period:"
+      provision "/us/usc/t15/s636m/b/1" paragraph {
+        num "1" "(1)"
+        content "Payroll costs."
+        hash "13a1acd3f0bc116fb443e45735de39bf3b44d6993db875b8f866183a22438119"
+      }
+      provision "/us/usc/t15/s636m/b/2" paragraph {
+        num "2" "(2)"
+        content "Any payment of interest on any covered mortgage obligation (which shall not include any prepayment of or payment of principal on a covered mortgage obligation)."
+        hash "e359afd993cc135638f9582122de848d51f26d5a78e6b5bb41a3b4c01acefe2d"
+      }
+      provision "/us/usc/t15/s636m/b/3" paragraph {
+        num "3" "(3)"
+        content "Any payment on any covered rent obligation."
+        hash "6d96af33210d44173d9ad8da21bdd63c3ad3b4aa72f4f29ecebce4c9bf1f4f36"
+      }
+      provision "/us/usc/t15/s636m/b/4" paragraph {
+        num "4" "(4)"
+        content "Any covered utility payment."
+        hash "3d0bba9e77182f631fc2e6789bef80d6a143755d97a43b6a225ff298d8fe860e"
+      }
+      provision "/us/usc/t15/s636m/b/5" paragraph {
+        num "5" "(5)"
+        content "Any covered operations expenditure."
+        hash "03cb6f206fb78a11bd33b0da7a4122128f434f0d505581e6a960ae44496cfb5a"
+      }
+      provision "/us/usc/t15/s636m/b/6" paragraph {
+        num "6" "(6)"
+        content "Any covered property damage cost."
+        hash "9726580b5f8628cd8520e7bd159daa41b3bd64346bc31f774b7ea30e525a39ae"
+      }
+      provision "/us/usc/t15/s636m/b/7" paragraph {
+        num "7" "(7)"
+        content "Any covered supplier cost."
+        hash "5425d64f1621df3f866b05517f9f59b34fc6f19ec130a55406856bcda0bde85d"
+      }
+      provision "/us/usc/t15/s636m/b/8" paragraph {
+        num "8" "(8)"
+        content "Any covered worker protection expenditure."
+        hash "cfd684bec365252f1c7fd7c87d13006010189299e2279ac48c52ec33fd4878ef"
+      }
+      hash "5bf5e1a3699891306ad4017ef088975060ddb69ed392b3a45e68d53878ed0f82"
+    }
+    provision "/us/usc/t15/s636m/c" subsection {
+      num "c" "(c)"
+      heading "Treatment of amounts forgiven"
+      provision "/us/usc/t15/s636m/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Amounts which have been forgiven under this section shall be considered canceled indebtedness by a lender authorized under " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] "."
+        hash "2d777d4731031259313139cc23fba15209f2cce99a33f8c72b931e0a83ba31ee"
+      }
+      provision "/us/usc/t15/s636m/c/2" paragraph {
+        num "2" "(2)"
+        heading "Purchase of guarantees"
+        content "For purposes of the purchase of the guarantee for a covered loan by the Administrator, amounts which are forgiven under this section shall be treated in accordance with the procedures that are otherwise applicable to a loan guaranteed under " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] "."
+        hash "01068b552fa6cd4480e66c78cf8b3962c45ed62b3b461bb5a81478f5aa6b7346"
+      }
+      provision "/us/usc/t15/s636m/c/3" paragraph {
+        num "3" "(3)"
+        heading "Remittance"
+        content "Not later than 90 days after the date on which the amount of forgiveness under this section is determined, the Administrator shall remit to the lender an amount equal to the amount of forgiveness, plus any interest accrued through the date of payment."
+        hash "197a705e9efcc56795a981e220afaa81cfc49feb4d64418ce0c78cf52090c47f"
+      }
+      provision "/us/usc/t15/s636m/c/4" paragraph {
+        num "4" "(4)"
+        heading "Advance purchase of covered loan"
+        provision "/us/usc/t15/s636m/c/4/A" subparagraph {
+          num "A" "(A)"
+          heading "Report"
+          content "A lender authorized under " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] ", or, at the discretion of the Administrator, a third party participant in the secondary market, may, report to the Administrator an expected forgiveness amount on a covered loan or on a pool of covered loans of up to 100 percent of the principal on the covered loan or pool of covered loans, respectively."
+          hash "fb05a5fe904a649c7f4736bf69b6b3faa0ccd63ea0c47db12c3aa79362b9d418"
+        }
+        provision "/us/usc/t15/s636m/c/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Purchase"
+          content "The Administrator shall purchase the expected forgiveness amount described in subparagraph (A) as if the amount were the principal amount of a loan guaranteed under " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] "."
+          hash "b43e9efac6d8e3d03678ada0563670a2e6686be5dc40e4c86018ded305861c3e"
+        }
+        provision "/us/usc/t15/s636m/c/4/C" subparagraph {
+          num "C" "(C)"
+          heading "Timing"
+          content "Not later than 15 days after the date on which the Administrator receives a report under subparagraph (A), the Administrator shall purchase the expected forgiveness amount under subparagraph (B) with respect to each covered loan to which the report relates."
+          hash "da9fc1cfdbe4a62e877f2eec52c9efcc0db900136dc54aa644978c52f11d98ca"
+        }
+        hash "6816f84ad9019e2227cb9458e4e5383cf69c93ea06184f7a05b23291842b7882"
+      }
+      hash "48400528594a56462c95076e2ffd563043cda94d77ebcf9d73a76511ca8cf295"
+    }
+    provision "/us/usc/t15/s636m/d" subsection {
+      num "d" "(d)"
+      heading "Limits on amount of forgiveness"
+      provision "/us/usc/t15/s636m/d/1" paragraph {
+        num "1" "(1)"
+        heading "Amount may not exceed principal"
+        content "The amount of loan forgiveness under this section shall not exceed the principal amount of the financing made available under the applicable covered loan."
+        hash "c23021214f1ffcc50219502b7b97dbdf5b7850f8084e4e0b198c87ba2ab9daa3"
+      }
+      provision "/us/usc/t15/s636m/d/2" paragraph {
+        num "2" "(2)"
+        heading "Reduction based on reduction in number of employees"
+        provision "/us/usc/t15/s636m/d/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "The amount of loan forgiveness under this section shall be reduced, but not increased, by multiplying the amount described in subsection (b) by the quotient obtained by dividing—"
+          provision "/us/usc/t15/s636m/d/2/A/i" clause {
+            num "i" "(i)"
+            content "the average number of full-time equivalent employees per month employed by the eligible recipient during the covered period; by"
+            hash "6450580064cda9a958f4654acc56c08b56370bc3e984feb1087460638bf287c7"
+          }
+          provision "/us/usc/t15/s636m/d/2/A/ii" clause {
+            num "ii" "(ii)"
+            provision "/us/usc/t15/s636m/d/2/A/ii/I" subclause {
+              num "I" "(I)"
+              chapeau "at the election of the borrower—"
+              provision "/us/usc/t15/s636m/d/2/A/ii/I/aa" item {
+                num "aa" "(aa)"
+                content "the average number of full-time equivalent employees per month employed by the eligible recipient during the period beginning on February 15, 2019 and ending on June 30, 2019; or"
+                hash "bcce8e523479c370e5028e88ce0b827216206e82e39a161b1e9ae69e6fc93a83"
+              }
+              provision "/us/usc/t15/s636m/d/2/A/ii/I/bb" item {
+                num "bb" "(bb)"
+                content "the average number of full-time equivalent employees per month employed by the eligible recipient during the period beginning on January 1, 2020 and ending on February 29, 2020; or"
+                hash "ce4e96aa040eceaf4bebb1ddfb6a7f09ad1af1cb0f035c41927bc771b0e00de5"
+              }
+              hash "a3e74ea94d2a28efc3405ef73be1cbd511084e0b901038057a1ae94271116123"
+            }
+            provision "/us/usc/t15/s636m/d/2/A/ii/II" subclause {
+              num "II" "(II)"
+              content "in the case of an eligible recipient that is seasonal employer, as determined by the Administrator, the average number of full-time equivalent employees per month employed by the eligible recipient during the period beginning on February 15, 2019 and ending on June 30, 2019."
+              hash "e911c30a2e28cb007efa7ccf68e36e06f7d948a30d786f93f3323c6cbe3399a6"
+            }
+            hash "d4e9a8318efe950bbba7be3b8bfcb4178f89c3599e949bb6237ac07fb2769404"
+          }
+          hash "467c0f6b473fd4fa257b69a871e09cee843c42b1604b78035426affb081ab401"
+        }
+        provision "/us/usc/t15/s636m/d/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Calculation of average number of employees"
+          content "For purposes of subparagraph (A), the average number of full-time equivalent employees shall be determined by calculating the average number of full-time equivalent employees for each pay period falling within a month."
+          hash "e5e980ce79f2173aae2a4974d172e5740dba30574ca1b200033e6c3d4f07b7e0"
+        }
+        hash "01ffd9ac540e724d37ced6037b497aef6b1d1baaae29da3ca3a4956e766cd4ba"
+      }
+      provision "/us/usc/t15/s636m/d/3" paragraph {
+        num "3" "(3)"
+        heading "Reduction relating to salary and wages"
+        provision "/us/usc/t15/s636m/d/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "The amount of loan forgiveness under this section shall be reduced by the amount of any reduction in total salary or wages of any employee described in subparagraph (B) during the covered period that is in excess of 25 percent of the total salary or wages of the employee during the most recent full quarter during which the employee was employed before the covered period."
+          hash "151d0e0861c90f625e9ec8c2885e47eb1a64b6cb462ca4260e04d931261aeee1"
+        }
+        provision "/us/usc/t15/s636m/d/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Employees described"
+          content "An employee described in this subparagraph is any employee who did not receive, during any single pay period during 2019, wages or salary at an annualized rate of pay in an amount more than $100,000."
+          hash "d9c3ce8b7c04a5f1ac77bf5e442d63b90b97851db20b3d490b3851d3606a3d58"
+        }
+        hash "c8fe3ffe9e760baade4ac5febe8bc8482875877303e93a63c5e6c988f54e04c3"
+      }
+      provision "/us/usc/t15/s636m/d/4" paragraph {
+        num "4" "(4)"
+        heading "Tipped workers"
+        content "An eligible recipient with tipped employees described in " ["section 203(m)(2)(A) of title 29" -> "/us/usc/t29/s203/m/2/A"] " may receive forgiveness for additional wages paid to those employees."
+        hash "f77ddb5afa2e39c8a8049db9ae0a506a997c77feaf07f0b44c0dd282d17a773c"
+      }
+      provision "/us/usc/t15/s636m/d/5" paragraph {
+        num "5" "(5)"
+        heading "Exemption for re-hires"
+        provision "/us/usc/t15/s636m/d/5/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "In a circumstance described in subparagraph (B), the amount of loan forgiveness under this section shall be determined without regard to a reduction in the number of full-time equivalent employees of an eligible recipient or a reduction in the salary of 1 or more employees of the eligible recipient, as applicable, during the period beginning on February 15, 2020 and ending on the date that is 30 days after March 27, 2020."
+          hash "12cc78488fa0ec0e45a442eca57befba63cc9f00b3c7c62185d6a17ea30508fe"
+        }
+        provision "/us/usc/t15/s636m/d/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Circumstances"
+          chapeau "A circumstance described in this subparagraph is a circumstance—"
+          provision "/us/usc/t15/s636m/d/5/B/i" clause {
+            num "i" "(i)"
+            chapeau "in which—"
+            provision "/us/usc/t15/s636m/d/5/B/i/I" subclause {
+              num "I" "(I)"
+              content "during the period beginning on February 15, 2020 and ending on the date that is 30 days after March 27, 2020, there is a reduction, as compared to February 15, 2020, in the number of full-time equivalent employees of an eligible recipient; and"
+              hash "6b98f02c5eacfaddb5d3cc60c26f5110ba1638fc16ba463f942cacd1de615d05"
+            }
+            provision "/us/usc/t15/s636m/d/5/B/i/II" subclause {
+              num "II" "(II)"
+              content "not later than December 31, 2020 (or, with respect to a covered loan made on or after December 27, 2020, not later than the last day of the covered period with respect to such covered loan), the eligible employer has eliminated the reduction in the number of full-time equivalent employees;"
+              hash "da684282893b61d0676b3a6e534d5009b911b9dd747b047bc78ed613525cf7bf"
+            }
+            hash "b561d993e48030f73f2aa288cf061a2da210d579f3752e070ae59065b40a49f1"
+          }
+          provision "/us/usc/t15/s636m/d/5/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "in which—"
+            provision "/us/usc/t15/s636m/d/5/B/ii/I" subclause {
+              num "I" "(I)"
+              content "during the period beginning on February 15, 2020 and ending on the date that is 30 days after March 27, 2020, there is a reduction, as compared to February 15, 2020, in the salary or wages of 1 or more employees of the eligible recipient; and"
+              hash "ea1069649c757a52d6f7819aabc512699c13714dc6e50b245a413e896acbe8d3"
+            }
+            provision "/us/usc/t15/s636m/d/5/B/ii/II" subclause {
+              num "II" "(II)"
+              content "not later than December 31, 2020 (or, with respect to a covered loan made on or after December 27, 2020, not later than the last day of the covered period with respect to such covered loan), the eligible employer has eliminated the reduction in the salary or wages of such employees; or"
+              hash "8dd418ef9e8bf90cbf83d9b4bd8e7c3504fce7eccc0bffe5691c8a8c31674b6c"
+            }
+            hash "f9c547ea43ccfbb33cf409bb33fa245ba0f7eed7159b2c79d782e3c94654284e"
+          }
+          provision "/us/usc/t15/s636m/d/5/B/iii" clause {
+            num "iii" "(iii)"
+            content "in which the events described in clause (i) and (ii) occur."
+            hash "7d34c26d900848954910df1fb9290690e69bd46660c505772be6166ec9864b00"
+          }
+          hash "1ca80b6953423cec48a3a3319a8f1d89f4968d2788c3c60157403dd2175ea499"
+        }
+        hash "a83e49ac40346477d0358a591538c7c66964f438b0dd2ea2a68f478f56c56599"
+      }
+      provision "/us/usc/t15/s636m/d/6" paragraph {
+        num "6" "(6)"
+        heading "Exemptions"
+        content "The Administrator and the Secretary of the Treasury may prescribe regulations granting de minimis exemptions from the requirements under this subsection."
+        hash "481babd8e2df056eb4440c150080471f642bf4ab16aa138139f6b86b8166813b"
+      }
+      provision "/us/usc/t15/s636m/d/7" paragraph {
+        num "7" "(7)"
+        heading "Exemption based on employee availability"
+        chapeau "During the period beginning on February 15, 2020, and ending on December 31, 2020 (or, with respect to a covered loan made on or after December 27, 2020, ending on the last day of the covered period with respect to such covered loan), the amount of loan forgiveness under this section shall be determined without regard to a proportional reduction in the number of full-time equivalent employees if an eligible recipient, in good faith—"
+        provision "/us/usc/t15/s636m/d/7/A" subparagraph {
+          num "A" "(A)"
+          chapeau "is able to document—"
+          provision "/us/usc/t15/s636m/d/7/A/i" clause {
+            num "i" "(i)"
+            content "an inability to rehire individuals who were employees of the eligible recipient on February 15, 2020; and"
+            hash "8ef14167214e4445588579099035724a4510170cfc41e82ed3b9778f502af093"
+          }
+          provision "/us/usc/t15/s636m/d/7/A/ii" clause {
+            num "ii" "(ii)"
+            content "an inability to hire similarly qualified employees for unfilled positions on or before December 31, 2020 (or, with respect to a covered loan made on or after December 27, 2020, on or before the last day of the covered period with respect to such covered loan); or"
+            hash "1ba0ef8dbd8ba364eb5f706a86249eccd8ce149d9187ca0d75ee2bb1f755cf35"
+          }
+          hash "9aa0461fd7daa665898eda3449b063deb8d3e93b0c2ebd26e03a761393897d08"
+        }
+        provision "/us/usc/t15/s636m/d/7/B" subparagraph {
+          num "B" "(B)"
+          content "is able to document an inability to return to the same level of business activity as such business was operating at before February 15, 2020, due to compliance with requirements established or guidance issued by the Secretary of Health and Human Services, the Director of the Centers for Disease Control and Prevention, or the Occupational Safety and Health Administration during the period beginning on March 1, 2020, and ending December 31, 2020 (or, with respect to a covered loan made on or after December 27, 2020, ending on the last day of the covered period with respect to such covered loan), related to the maintenance of standards for sanitation, social distancing, or any other worker or customer safety requirement related to COVID–19."
+          hash "da3ac3a953562a212811287b9b5fd68f8f8bc1e6b08043931d5ad137b29b5fd6"
+        }
+        hash "241cc80dcd55280bb260a3a3b6b4e6183dd6e27f9801bc2da7bb4102abaacf0a"
+      }
+      provision "/us/usc/t15/s636m/d/8" paragraph {
+        num "8" "(8)"
+        heading "Limitation on forgiveness"
+        content "To receive loan forgiveness under this section, an eligible recipient shall use at least 60 percent of the covered loan amount for payroll costs, and may use up to 40 percent of such amount for any payment of interest on any covered mortgage obligation (which shall not include any prepayment of or payment of principal on a covered mortgage obligation), any payment on any covered rent obligation, any payment on any covered operations expenditure, any payment on any covered property damage cost, any payment on any covered supplier cost, any payment on any covered worker protection expenditure, or any covered utility payment."
+        hash "c56623cc79f84b33461c4db7884bf3afef7c03bd8b8f9e13c45541fcd503b87e"
+      }
+      hash "3661749a47158d17b3fb10d0cba282a73fa5dcf2c3d542a54c667a7db5283b06"
+    }
+    provision "/us/usc/t15/s636m/e" subsection {
+      num "e" "(e)"
+      heading "Application"
+      chapeau "Except as provided in subsection (l), an eligible recipient seeking loan forgiveness under this section shall submit to the lender that is servicing the covered loan an application, which shall include—"
+      provision "/us/usc/t15/s636m/e/1" paragraph {
+        num "1" "(1)"
+        chapeau "documentation verifying the number of full-time equivalent employees on payroll and pay rates for the periods described in subsection (d), including—"
+        provision "/us/usc/t15/s636m/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "payroll tax filings reported to the Internal Revenue Service; and"
+          hash "e6a37735a246a58065eafd7de3d481123ba28e118f11c850e7fe65f7234c46f8"
+        }
+        provision "/us/usc/t15/s636m/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "State income, payroll, and unemployment insurance filings;"
+          hash "3efa8402a25a914267c661ef6f36cf268184dc28a0818c8f36bd93383f3df3a4"
+        }
+        hash "826dd9d38b9d64a618b375dbd8a2eb0cc5296995c0120294068de5161d55a008"
+      }
+      provision "/us/usc/t15/s636m/e/2" paragraph {
+        num "2" "(2)"
+        content "documentation, including cancelled checks, payment receipts, transcripts of accounts, purchase orders, orders, invoices, or other documents verifying payments on covered mortgage obligations, payments on covered rent obligations, payments on covered operations expenditures, payments on covered property damage costs, payments on covered supplier costs, payments on covered worker protection expenditures, and covered utility payments;"
+        hash "9b85493ec51f42b239c95e763567a7322aeb18bdfd62f4ed7063e2a1e9cea1ca"
+      }
+      provision "/us/usc/t15/s636m/e/3" paragraph {
+        num "3" "(3)"
+        chapeau "a certification from a representative of the eligible recipient authorized to make such certifications that—"
+        provision "/us/usc/t15/s636m/e/3/A" subparagraph {
+          num "A" "(A)"
+          content "the documentation presented is true and correct; and"
+          hash "0356ba27b9aae0128c3d3c99d8a5ef3b8368ab289a8788a865efda0199acc8de"
+        }
+        provision "/us/usc/t15/s636m/e/3/B" subparagraph {
+          num "B" "(B)"
+          content "the amount for which forgiveness is requested was used to retain employees, make interest payments on a covered mortgage obligation, make payments on a covered rent obligation, make payments on covered operations expenditures, make payments on covered property damage costs, make payments on covered supplier costs, make payments on covered worker protection expenditures, or make covered utility payments; and"
+          hash "55f719bef1761b585c5c900e3e9fc27e0ddd606033ad98a82255ae13d1e9b403"
+        }
+        hash "99bd2b1d59426af130b963022dd20b97efb35034ed1334765d98198203b8288f"
+      }
+      provision "/us/usc/t15/s636m/e/4" paragraph {
+        num "4" "(4)"
+        content "any other documentation the Administrator determines necessary."
+        hash "84cdac2cc70a1ff3a9f6eda0b17b9ee66f180672d1bc9641275b69573b1f4fcb"
+      }
+      hash "921c8ebe5d8d73bb4759ef670c21577421ba5513913b230611452e3298cf126f"
+    }
+    provision "/us/usc/t15/s636m/f" subsection {
+      num "f" "(f)"
+      heading "Prohibition on forgiveness without documentation"
+      content "No eligible recipient shall receive forgiveness under this section without submitting to the lender that is servicing the covered loan the documentation required under subsection (e) or the certification required under subsection (l), as applicable."
+      hash "e072de1812d6cc8fe68a606bb65bd3f410b707f13686943e5fe47be93857852c"
+    }
+    provision "/us/usc/t15/s636m/g" subsection {
+      num "g" "(g)"
+      heading "Decision"
+      content "Not later than 60 days after the date on which a lender receives an application for loan forgiveness under this section from an eligible recipient, the lender shall issue a decision on the an " sup "1" " application."
+      hash "fdebc7bda7a9f85c257b041fa408d50e82e1a16d0bccf2ef98701e336c5ef638"
+    }
+    provision "/us/usc/t15/s636m/h" subsection {
+      num "h" "(h)"
+      heading "Hold harmless"
+      provision "/us/usc/t15/s636m/h/1" paragraph {
+        num "1" "(1)"
+        heading "Definition"
+        content "In this subsection, the term “initial or second draw PPP loan” means a covered loan or a loan under paragraph (37) of " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] "."
+        hash "b406ff3ab580085a36b057043977ce62878503184ce83c8b1a091df48b206bae"
+      }
+      provision "/us/usc/t15/s636m/h/2" paragraph {
+        num "2" "(2)"
+        heading "Reliance"
+        chapeau "A lender may rely on any certification or documentation submitted by an applicant for an initial or second draw PPP loan or an eligible recipient or eligible entity receiving initial or second draw PPP loan that—"
+        provision "/us/usc/t15/s636m/h/2/A" subparagraph {
+          num "A" "(A)"
+          content "is submitted pursuant to all applicable statutory requirements, regulations, and guidance related to initial or second draw PPP loan, including under paragraph (36) or (37) of " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] " and under this section; and"
+          hash "7f53533a2c1c802f4615db21edeb0f1eff052cfc280f69981724e8b71b50c8de"
+        }
+        provision "/us/usc/t15/s636m/h/2/B" subparagraph {
+          num "B" "(B)"
+          content "attests that the applicant, eligible recipient, or eligible entity, as applicable, has accurately provided the certification or documentation to the lender in accordance with the statutory requirements, regulations, and guidance described in subparagraph (A)."
+          hash "cc72650f4e562a513f4f4fdfc30e4904e972b59a085f69f2671ae18a5b2c5ec3"
+        }
+        hash "ad1847a4a41d96266cc97d735becba54281c1cc9089fb22c6726cb99a5e20a3c"
+      }
+      provision "/us/usc/t15/s636m/h/3" paragraph {
+        num "3" "(3)"
+        heading "No enforcement action"
+        chapeau "With respect to a lender that relies on a certification or documentation described in paragraph (2) related to an initial or second draw PPP loan, an enforcement action may not be taken against the lender, and the lender shall not be subject to any penalties relating to loan origination or forgiveness of the initial or second draw PPP loan, if—"
+        provision "/us/usc/t15/s636m/h/3/A" subparagraph {
+          num "A" "(A)"
+          content "the lender acts in good faith relating to loan origination or forgiveness of the initial or second draw PPP loan based on that reliance; and"
+          hash "d69a7bd4496fa19e413cd6d9d017cf5151e0c8b21e384a6af6a8f764e2973fc8"
+        }
+        provision "/us/usc/t15/s636m/h/3/B" subparagraph {
+          num "B" "(B)"
+          content "all other relevant Federal, State, local, and other statutory and regulatory requirements applicable to the lender are satisfied with respect to the initial or second draw PPP loan."
+          hash "3fda79804ee532193a8261be3310063c68e6a2501da7b0c3992ebddaad277906"
+        }
+        hash "db1f215fecd81b6fc0ca50a0a54aa5c821cff2ca41ca36d3bc972eb80d2dcff7"
+      }
+      hash "7813b491adb849a68aefcb555448e8ce768b1317431468c5d31464386f2b5c68"
+    }
+    provision "/us/usc/t15/s636m/i" subsection {
+      num "i" "(i)"
+      heading "Tax treatment"
+      chapeau "For purposes of title 26—"
+      provision "/us/usc/t15/s636m/i/1" paragraph {
+        num "1" "(1)"
+        content "no amount shall be included in the gross income of the eligible recipient by reason of forgiveness of indebtedness described in subsection (b),"
+        hash "f1f85bbce34464c3247f35951cee04ca90a0b21b43018182e094d4abaf3866b3"
+      }
+      provision "/us/usc/t15/s636m/i/2" paragraph {
+        num "2" "(2)"
+        content "no deduction shall be denied, no tax attribute shall be reduced, and no basis increase shall be denied, by reason of the exclusion from gross income provided by paragraph (1), and"
+        hash "5c0b3a114a52b0b5d80bed6b02b6a2e2e6f9d9dee7fb3d9403cec3571a58c452"
+      }
+      provision "/us/usc/t15/s636m/i/3" paragraph {
+        num "3" "(3)"
+        chapeau "in the case of an eligible recipient that is a partnership or S corporation—"
+        provision "/us/usc/t15/s636m/i/3/A" subparagraph {
+          num "A" "(A)"
+          content "any amount excluded from income by reason of paragraph (1) shall be treated as tax exempt income for purposes of sections 705 and 1366 of title 26, and"
+          hash "10b7a4df13d6d01e1ac644e6935e98ed91c259b1981b16fb56dd456f33a0d6b1"
+        }
+        provision "/us/usc/t15/s636m/i/3/B" subparagraph {
+          num "B" "(B)"
+          content "except as provided by the Secretary of the Treasury (or the Secretary’s delegate), any increase in the adjusted basis of a partner’s interest in a partnership under " ["section 705 of title 26" -> "/us/usc/t26/s705"] " with respect to any amount described in subparagraph (A) shall equal the partner’s distributive share of deductions resulting from costs giving rise to forgiveness described in subsection (b)."
+          hash "833757f609654d0e5d27d139eb3559d3b10a362f7c58e7bebb38f02d66b865cf"
+        }
+        hash "286ca95339320520204ea575aa6f6db86033f3274c2f5194d074027915402f7c"
+      }
+      hash "a4e4e6f4dbf1b0fce48c2c0ba475f2206696befb32d478257ada573cded54bd5"
+    }
+    provision "/us/usc/t15/s636m/j" subsection {
+      num "j" "(j)"
+      heading "Rule of construction"
+      content "The cancellation of indebtedness on a covered loan under this section shall not otherwise modify the terms and conditions of the covered loan."
+      hash "e95c52256d7a47d9ff5bea1018ee349a411d8e46fcd15b19dc7be94500c0eac1"
+    }
+    provision "/us/usc/t15/s636m/k" subsection {
+      num "k" "(k)"
+      heading "Regulations"
+      content "Not later than 30 days after March 27, 2020, the Administrator shall issue guidance and regulations implementing this section."
+      hash "e8bb575d974cbdc6af73d0e9493656850e955dcfd45c5ca448ea73a4e80c354b"
+    }
+    provision "/us/usc/t15/s636m/l" subsection {
+      num "l" "(l)"
+      heading "Simplified application"
+      provision "/us/usc/t15/s636m/l/1" paragraph {
+        num "1" "(1)"
+        heading "Covered loans up to $150,000"
+        provision "/us/usc/t15/s636m/l/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "With respect to a covered loan made to an eligible recipient that is not more than $150,000, the covered loan amount shall be forgiven under this section if the eligible recipient—"
+          provision "/us/usc/t15/s636m/l/1/A/i" clause {
+            num "i" "(i)"
+            chapeau "signs and submits to the lender a certification, to be established by the Administrator not later than 24 days after December 27, 2020, which—"
+            provision "/us/usc/t15/s636m/l/1/A/i/I" subclause {
+              num "I" "(I)"
+              content "shall be not more than 1 page in length; and"
+              hash "b85f9f8678ad7961067da6306bc4b1dc34961d7faf33c4b6480fb75750ba9fd5"
+            }
+            provision "/us/usc/t15/s636m/l/1/A/i/II" subclause {
+              num "II" "(II)"
+              chapeau "shall only require the eligible recipient to provide—"
+              provision "/us/usc/t15/s636m/l/1/A/i/II/aa" item {
+                num "aa" "(aa)"
+                content "a description of the number of employees the eligible recipient was able to retain because of the covered loan;"
+                hash "89d1f980bb89a7e2eb2fb1cad99a9cb7a1dd2529b73ba49ae4272c4755d8e46c"
+              }
+              provision "/us/usc/t15/s636m/l/1/A/i/II/bb" item {
+                num "bb" "(bb)"
+                content "the estimated amount of the covered loan amount spent by the eligible recipient on payroll costs; and"
+                hash "b2f105adf93d3351183768896a3c1259b85f46e20e523b8fbfe84dce1baf27c0"
+              }
+              provision "/us/usc/t15/s636m/l/1/A/i/II/cc" item {
+                num "cc" "(cc)"
+                content "the total loan value;"
+                hash "491983091965d19168374ac862de5c0f18a110fdee62ee8cd043ff484906275a"
+              }
+              hash "2cf1112546a15e115d19c0b2093f8bce592e0fb2463ab3f5d9e5ee8c96cc1d72"
+            }
+            hash "040a25a1dea289e40e56ae5d65408265d41a5141cb29b4aab13734b55d4fbbd2"
+          }
+          provision "/us/usc/t15/s636m/l/1/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "attests that the eligible recipient has—"
+            provision "/us/usc/t15/s636m/l/1/A/ii/I" subclause {
+              num "I" "(I)"
+              content "accurately provided the required certification; and"
+              hash "069a123f498c23503930fad827e810d3e93dca726350615d7309a9d336146929"
+            }
+            provision "/us/usc/t15/s636m/l/1/A/ii/II" subclause {
+              num "II" "(II)"
+              content "complied with the requirements under " ["section 636(a)(36) of this title" -> "/us/usc/t15/s636/a/36"] "; and"
+              hash "e9d34acb350b4596618e94ab6e4e6f377335c04a8c9cce3f29b392e50cf5cf2e"
+            }
+            hash "92857a258c85d5d73dd490a01749d9b49d9c1c3dcbfdb463222f5c031cab4d27"
+          }
+          provision "/us/usc/t15/s636m/l/1/A/iii" clause {
+            num "iii" "(iii)"
+            chapeau "retains records relevant to the form that prove compliance with such requirements—"
+            provision "/us/usc/t15/s636m/l/1/A/iii/I" subclause {
+              num "I" "(I)"
+              content "with respect to employment records, for the 4-year period following submission of the form; and"
+              hash "df3a8db211b2df860af40d489aa7c40c05f79fe603178d47ea8233292e9aa1a0"
+            }
+            provision "/us/usc/t15/s636m/l/1/A/iii/II" subclause {
+              num "II" "(II)"
+              content "with respect to other records, for the 3-year period following submission of the form."
+              hash "8a05c4cc8da97bc4a500a147dc5093e00245dbf6be8b90405e7303f5c53831b8"
+            }
+            hash "be32270d5bcc77468691f70aaf00d5f2decc90b8329677116530bf803d4d86d8"
+          }
+          hash "2a7ab3ad55f5be72ce0227a5236cbbf0f98fa65107a91b3696e19c3370ca5139"
+        }
+        provision "/us/usc/t15/s636m/l/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Limitation on requiring additional materials"
+          content "An eligible recipient of a covered loan that is not more than $150,000 shall not, at the time of the application for forgiveness, be required to submit any application or documentation in addition to the certification and information required to substantiate forgiveness."
+          hash "9f8f0387bf850cbaace2c92cfc38a14fdeda4cbfaf37fa22375fe3f84e2bdd61"
+        }
+        provision "/us/usc/t15/s636m/l/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Records for other requirements"
+          content "Nothing in subparagraph (A) or (B) shall be construed to exempt an eligible recipient from having to provide documentation independently to a lender to satisfy relevant Federal, State, local, or other statutory or regulatory requirements, or in connection with an audit as authorized under subparagraph (E)."
+          hash "214909ab47758c47ce2166dd7cc88576fd23258d2baf156bf34f55a91ec199cc"
+        }
+        provision "/us/usc/t15/s636m/l/1/D" subparagraph {
+          num "D" "(D)"
+          heading "Demographic information"
+          content "The certification established by the Administrator under subparagraph (A) shall include a means by which an eligible recipient may, at the discretion of the eligible recipient, submit demographic information of the owner of the eligible recipient, including the sex, race, ethnicity, and veteran status of the owner."
+          hash "819500a2a98802d161f1a102e68611135d82f50472fc458c2cb66e262ef75807"
+        }
+        provision "/us/usc/t15/s636m/l/1/E" subparagraph {
+          num "E" "(E)"
+          heading "Audit authority"
+          chapeau "The Administrator may—"
+          provision "/us/usc/t15/s636m/l/1/E/i" clause {
+            num "i" "(i)"
+            content "review and audit covered loans described in subparagraph (A);"
+            hash "27385e91fa75017532a99e3d13dc925666f4cdc3aa5c347c4c80f9a443d9b3f0"
+          }
+          provision "/us/usc/t15/s636m/l/1/E/ii" clause {
+            num "ii" "(ii)"
+            content "access any records described in subparagraph (A)(iii); and"
+            hash "5b7946ff48616452d54679f41e64aff029dddf6ca2003bb713c10bce1a796b98"
+          }
+          provision "/us/usc/t15/s636m/l/1/E/iii" clause {
+            num "iii" "(iii)"
+            chapeau "in the case of fraud, ineligibility, or other material noncompliance with applicable loan or loan forgiveness requirements, modify—"
+            provision "/us/usc/t15/s636m/l/1/E/iii/I" subclause {
+              num "I" "(I)"
+              content "the amount of a covered loan described in subparagraph (A); or"
+              hash "03c20afc34988551fb3636cd9e0c700428978ebd91d68c5290731c0ea7c74f70"
+            }
+            provision "/us/usc/t15/s636m/l/1/E/iii/II" subclause {
+              num "II" "(II)"
+              content "the loan forgiveness amount with respect to a covered loan described in subparagraph (A)."
+              hash "2536d14f7d11f76c27fe9b11015c53d500ec83536fd0a8439c2236c5de4fcbc9"
+            }
+            hash "6718371c13c2541a3a08c58923c2934d14d19db49f4f324b5c3a8e6d27bf86ae"
+          }
+          hash "6daa5cd2c9ff19868bc7dd2f788897af4d3dd4c2f9da4fce6e2c41e1463bc99b"
+        }
+        hash "7ec5ffd42e4ed9fa1ac976221bb40c5ef9157a06b74ec3a5fb7e03487ff746d8"
+      }
+      provision "/us/usc/t15/s636m/l/2" paragraph {
+        num "2" "(2)"
+        heading "Covered loans of more than $150,000"
+        provision "/us/usc/t15/s636m/l/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "With respect to a covered loan in an amount that is more than $150,000, the eligible recipient shall submit to the lender that is servicing the covered loan the documentation described in subsection (e)."
+          hash "6e0ac5bbbf681934529397a44ce2dda3b7df6fa49591f077752039f8ea143050"
+        }
+        provision "/us/usc/t15/s636m/l/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Demographic information"
+          content "The process for submitting the documentation described in subsection (e) shall include a means by which an eligible recipient may, at the discretion of the eligible recipient, submit demographic information of the owner of the eligible recipient, including the sex, race, ethnicity, and veteran status of the owner."
+          hash "80d973fb7ab50fa9cd52fec64d07b49756cb5d3f1c4057b2700ea38e6c41e767"
+        }
+        hash "94fd03742e66cc7e28e4a10b023a2f382d86a2fb71eb3a97c971e2d3fe788aa3"
+      }
+      provision "/us/usc/t15/s636m/l/3" paragraph {
+        num "3" "(3)"
+        heading "Forgiveness audit plan"
+        provision "/us/usc/t15/s636m/l/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "Not later than 45 days after December 27, 2020, the Administrator shall submit to the Committee on Small Business and Entrepreneurship of the Senate and the Committee on Small Business of the House of Representatives an audit plan that details—"
+          provision "/us/usc/t15/s636m/l/3/A/i" clause {
+            num "i" "(i)"
+            content "the policies and procedures of the Administrator for conducting forgiveness reviews and audits of covered loans; and"
+            hash "52d4ca9e3f41ec52f9c0e2302ecc58690b3a455c94093c3509987bb8c6a55b8c"
+          }
+          provision "/us/usc/t15/s636m/l/3/A/ii" clause {
+            num "ii" "(ii)"
+            content "the metrics that the Administrator shall use to determine which covered loans will be audited."
+            hash "9b957064ec2ca6e5965b685a5c58b8ec3992c70498e4a00caa928e9cdfca6164"
+          }
+          hash "3ad8fe2d9d7fcc9306117e950e5156a9d9709035210297a7043ffd13f1c86af8"
+        }
+        provision "/us/usc/t15/s636m/l/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Reports"
+          chapeau "Not later than 30 days after the date on which the Administrator submits the audit plan required under subparagraph (A), and each month thereafter, the Administrator shall submit to the Committee on Small Business and Entrepreneurship of the Senate and the Committee on Small Business of the House of Representatives a report on the forgiveness review and audit activities of the Administrator under this subsection, which shall include—"
+          provision "/us/usc/t15/s636m/l/3/B/i" clause {
+            num "i" "(i)"
+            content "the number of active reviews and audits;"
+            hash "101db4a06e2314f8e4c5090b3b56165d1cd4f33e3e7007f4c6c57bbe886117ef"
+          }
+          provision "/us/usc/t15/s636m/l/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "the number of reviews and audits that have been ongoing for more than 60 days; and"
+            hash "07f6d720f8a02b0ff7bcbdef0ad20e16222b8bc2fab3eed64c20a566deeb4012"
+          }
+          provision "/us/usc/t15/s636m/l/3/B/iii" clause {
+            num "iii" "(iii)"
+            content "any substantial changes made to the audit plan submitted under subparagraph (A)."
+            hash "98a4ecb1c1d215a869a9f61686ec0ab73751fb28b9b5d0ec3335c1b6ca91b9dd"
+          }
+          hash "3f71e23df6c18b935676c93ecf7e8064400cf1104eb5c744d65a346cb5e0ceea"
+        }
+        hash "227ac9c278cf3bae92ac55d3b7869ebe4d5706efb271a75e3fc929be7078ffd3"
+      }
+      hash "6a51d222e4b30959ba71318f28fae79e69b9962c8f6d97e4286b484546f72907"
+    }
+    hash "05d0a3f59d8898be5c323fa55b0b1f05dc03f0d65c6c90c2cfaaf780040b9f50"
+  }
+  credit "(" ["Pub. L. 85–536, § 2[7A]" -> "/us/pl/85/536/s2/s7A"] ", formerly " ["Pub. L. 116–136, div. A, title I, § 1106" -> "/us/pl/116/136/dA/tI/s1106"] ", Mar. 27, 2020, " ["134 Stat. 297" -> "/us/stat/134/297"] "; " ["Pub. L. 116–142, § 3(b)" -> "/us/pl/116/142/s3/b"] ", June 5, 2020, " ["134 Stat. 641" -> "/us/stat/134/641"] "; renumbered " ["Pub. L. 85–536, § 2[7A]" -> "/us/pl/85/536/s2/s7A"] ", and amended " ["Pub. L. 116–260, div. N, title II, § 276(a)(1)" -> "/us/pl/116/260/dN/tII/s276/a/1"] ", title III, §§ 304(b)(1)(A), (B), (2), 305(a), 306, 307(a), 311(b)(1), 315(b), div. EE, title II, § 206(c)(1), title III, § 303(g), Dec. 27, 2020, " ["134 Stat. 1979" -> "/us/stat/134/1979"] ", 1993, 1994, 1996–1998, 2006, 2011, 3060, 3079; " ["Pub. L. 117–2, title V, § 5001(c)(1)" -> "/us/pl/117/2/tV/s5001/c/1"] ", Mar. 11, 2021, " ["135 Stat. 84" -> "/us/stat/135/84"] ".)"
+  note "/us/usc/t15/s636m/note/editorialNotes/pl.94.412/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The National Emergencies Act, referred to in subsec. (a)(9)(A), is " ["Pub. L. 94–412" -> "/us/pl/94/412"] ", Sept. 14, 1976, " ["90 Stat. 1255" -> "/us/stat/90/1255"] ", which is classified principally to chapter 34 (§ 1601 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1601 of Title 50" -> "/us/usc/t50/s1601"] " and Tables."
+    p "Section 1102 of this Act, referred to in subsec. (a)(12), means " ["section 1102 of div. A of Pub. L. 116–136" -> "/us/pl/116/136/dA/s1102"] "."
+    p "Section 2301 of the CARES Act, referred to in subsec. (a)(12), is " ["section 2301 of Pub. L. 116–136" -> "/us/pl/116/136/s2301"] ", which is set out as a note under " ["section 3111 of Title 26" -> "/us/usc/t26/s3111"] ", Internal Revenue Code."
+    p "Section 303 of the Taxpayer Certainty and Disaster Relief Act of 2020, referred to in subsec. (a)(12), is " ["section 303 of div. EE of Pub. L. 116–260" -> "/us/pl/116/260/dEE/s303"] ", Dec. 27, 2020, " ["134 Stat. 3075" -> "/us/stat/134/3075"] ". Subsec. (d)(3)(C) of section 303 of the Act amended provisions set out as notes under " ["section 3111 of Title 26" -> "/us/usc/t26/s3111"] ", Internal Revenue Code. Subsecs. (a) to (c) and the rest of subsec. (d) of section 303 of the Act are not classified to the Code."
+    hash "408bed4ebec54125bfa3171b1db90aa3a11973aae505a0b8621ee07577b338f1"
+  }
+  note "/us/usc/t15/s636m/note/editorialNotes/pl.116.260/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 9005 of this title" -> "/us/usc/t15/s9005"] " prior to renumbering by " ["section 304(b)(1)(A) of title III of div. N of Pub. L. 116–260" -> "/us/pl/116/260/dN/tIII/s304/b/1/A"] "."
+    hash "22a84d85f4b42568b14c74f638cb98197145ac1dbacc105d42de557c7d5a2833"
+  }
+  note "/us/usc/t15/s636m/note/editorialNotes/pl.117.2/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (a)(12). " ["Pub. L. 117–2, § 5001(c)(1)(B)" -> "/us/pl/117/2/s5001/c/1/B"] ", which directed insertion of “, or premiums taken into account in determining the credit allowed under " ["section 6432 of title 26" -> "/us/usc/t26/s6432"] "” before the period at the end of par. (12), was executed by making the insertion before the period at end of the penultimate sentence, to reflect the probable intent of Congress and the addition of a duplicative final sentence by " ["section 303(g) of Pub. L. 116–260" -> "/us/pl/116/260/s303/g"] ". See 2020 Amendment note below."
+    p ["Pub. L. 117–2, § 5001(c)(1)(A)" -> "/us/pl/117/2/s5001/c/1/A"] ", substituted “CARES Act,” for “CARES Act or”."
+    p "2020—Subsec. (a)(1). " ["Pub. L. 116–260, div. N, § 304(b)(1)(B)(i)" -> "/us/pl/116/260/dN/s304/b/1/B/i"] ", substituted “" ["section 636(a)(36) of this title" -> "/us/usc/t15/s636/a/36"] "” for “paragraph (36) of " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] ", as added by section 1102”."
+    p "Subsec. (a)(3). " ["Pub. L. 116–260, div. N, § 304(b)(2)(A)(v)" -> "/us/pl/116/260/dN/s304/b/2/A/v"] ", added par. (3). Former par. (3) redesignated (4)."
+    p ["Pub. L. 116–142, § 3(b)(1)" -> "/us/pl/116/142/s3/b/1"] ", added par. (3) and struck out former par. (3) which read as follows: “the term ‘covered period’ means the 8-week period beginning on the date of the origination of a covered loan;”."
+    p "Subsec. (a)(4). " ["Pub. L. 116–260, div. N, § 306(A)" -> "/us/pl/116/260/dN/s306/A"] ", amended par. (4) generally. Prior to amendment, par. (4) read as follows: “the term ‘covered period’ means, subject to subsection (l), the period beginning on the date of the origination of a covered loan and ending the earlier of—"
+    p "“(A) the date that is 24 weeks after such date of origination; or"
+    p "“(B) December 31, 2020;”."
+    p ["Pub. L. 116–260, div. N, § 304(b)(2)(A)(iii)" -> "/us/pl/116/260/dN/s304/b/2/A/iii"] ", (iv), redesignated par. (3) as (4). Former par. (4) redesignated (6)."
+    p "Subsec. (a)(5) to (11). " ["Pub. L. 116–260, div. N, § 304(b)(2)(A)(i)" -> "/us/pl/116/260/dN/s304/b/2/A/i"] "–(iv), (vi)–(viii), added pars. (5), (7), and (9) and redesignated former pars. (4), (5), (6), and (7) as (6), (8), (10), and (11), respectively. Former par. (8) redesignated (12)."
+    p "Subsec. (a)(11)(E) to (H). " ["Pub. L. 116–260, div. N, § 304(b)(2)(A)(ix)" -> "/us/pl/116/260/dN/s304/b/2/A/ix"] ", added subpars. (E) to (H)."
+    p "Subsec. (a)(12). " ["Pub. L. 116–260, div. EE, § 303(g)" -> "/us/pl/116/260/dEE/s303/g"] ", inserted at end “Such payroll costs shall not include qualified wages taken into account in determining the credit allowed under subsection (a) or (d) of section 303 of the Taxpayer Certainty and Disaster Tax Relief Act of 2020.”"
+    p ["Pub. L. 116–260, div. EE, § 206(c)(1)" -> "/us/pl/116/260/dEE/s206/c/1"] ", inserted at end “Such payroll costs shall not include qualified wages taken into account in determining the credit allowed under section 2301 of the CARES Act or qualified wages taken into account in determining the credit allowed under subsection (a) or (d) of section 303 of the Taxpayer Certainty and Disaster Relief Act of 2020.”"
+    p ["Pub. L. 116–260, div. N, § 315(b)" -> "/us/pl/116/260/dN/s315/b"] ", amended par. (12) generally. Prior to amendment, par. (12) read as follows: “the term ‘payroll costs’ has the meaning given that term in paragraph (36) of " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] ", as added by section 1102 of this Act.”"
+    p ["Pub. L. 116–260, div. N, § 304(b)(2)(A)(i)" -> "/us/pl/116/260/dN/s304/b/2/A/i"] ", redesignated par. (8) as (12)."
+    p "Subsec. (b)(5) to (8). " ["Pub. L. 116–260, div. N, § 304(b)(2)(B)" -> "/us/pl/116/260/dN/s304/b/2/B"] ", added pars. (5) to (8)."
+    p "Subsec. (c). " ["Pub. L. 116–260, div. N, § 304(b)(1)(B)(ii)" -> "/us/pl/116/260/dN/s304/b/1/B/ii"] ", made technical amendment to references in original act which appear in text wherever appearing as references to " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] "."
+    p "Subsec. (d)(5)(B)(i)(II), (ii)(II). " ["Pub. L. 116–260, div. N, § 311(b)(1)(A)" -> "/us/pl/116/260/dN/s311/b/1/A"] ", inserted “(or, with respect to a covered loan made on or after December 27, 2020, not later than the last day of the covered period with respect to such covered loan)” after “December 31, 2020”."
+    p ["Pub. L. 116–142, § 3(b)(2)(A)" -> "/us/pl/116/142/s3/b/2/A"] ", substituted “December 31, 2020” for “June 30, 2020”."
+    p "Subsec. (d)(7). " ["Pub. L. 116–260, div. N, § 311(b)(1)(B)" -> "/us/pl/116/260/dN/s311/b/1/B"] ", in introductory provisions and subpar. (B) inserted “(or, with respect to a covered loan made on or after December 27, 2020, ending on the last day of the covered period with respect to such covered loan)” after “December 31, 2020” and in subpar. (A)(ii) inserted “(or, with respect to a covered loan made on or after December 27, 2020, on or before the last day of the covered period with respect to such covered loan)” after “December 31, 2020”."
+    p ["Pub. L. 116–142, § 3(b)(2)(B)" -> "/us/pl/116/142/s3/b/2/B"] ", added par. (7)."
+    p "Subsec. (d)(8). " ["Pub. L. 116–260, div. N, § 304(b)(2)(C)" -> "/us/pl/116/260/dN/s304/b/2/C"] ", inserted “any payment on any covered operations expenditure, any payment on any covered property damage cost, any payment on any covered supplier cost, any payment on any covered worker protection expenditure,” after “rent obligation,”."
+    p ["Pub. L. 116–142, § 3(b)(2)(B)" -> "/us/pl/116/142/s3/b/2/B"] ", added par. (8)."
+    p "Subsec. (e). " ["Pub. L. 116–260, div. N, § 307(a)(1)" -> "/us/pl/116/260/dN/s307/a/1"] ", substituted “Except as provided in subsection (l), an eligible” for “An eligible” in introductory provisions."
+    p "Subsec. (e)(2). " ["Pub. L. 116–260, div. N, § 304(b)(2)(D)(i)" -> "/us/pl/116/260/dN/s304/b/2/D/i"] ", inserted “purchase orders, orders, invoices,” after “transcripts of accounts,” and substituted “covered rent obligations, payments on covered operations expenditures, payments on covered property damage costs, payments on covered supplier costs, payments on covered worker protection expenditures,” for “covered lease obligations,”."
+    p "Subsec. (e)(3)(B). " ["Pub. L. 116–260, div. N, § 304(b)(2)(D)(ii)" -> "/us/pl/116/260/dN/s304/b/2/D/ii"] ", inserted “make payments on covered operations expenditures, make payments on covered property damage costs, make payments on covered supplier costs, make payments on covered worker protection expenditures,” after “rent obligation,”."
+    p "Subsec. (f). " ["Pub. L. 116–260, div. N, § 307(a)(2)" -> "/us/pl/116/260/dN/s307/a/2"] ", inserted “or the certification required under subsection (l), as applicable” after “subsection (e)”."
+    p "Subsec. (h). " ["Pub. L. 116–260, div. N, § 305(a)" -> "/us/pl/116/260/dN/s305/a"] ", amended subsec. (h) generally. Prior to amendment, text read as follows: “If a lender has received the documentation required under this section from an eligible recipient attesting that the eligible recipient has accurately verified the payments for payroll costs, payments on covered mortgage obligations, payments on covered lease obligations, or covered utility payments during covered period—"
+    p "“(1) an enforcement action may not be taken against the lender under " ["section 657t(e) of this title" -> "/us/usc/t15/s657t/e"] " relating to loan forgiveness for the payments for payroll costs, payments on covered mortgage obligations, payments on covered lease obligations, or covered utility payments, as the case may be; and"
+    p "“(2) the lender shall not be subject to any penalties by the Administrator relating to loan forgiveness for the payments for payroll costs, payments on covered mortgage obligations, payments on covered lease obligations, or covered utility payments, as the case may be.”"
+    p "Subsec. (i). " ["Pub. L. 116–260, div. N, § 276(a)(1)" -> "/us/pl/116/260/dN/s276/a/1"] ", amended subsec. (i) generally. Prior to amendment, text read as follows: “For purposes of title 26, any amount which (but for this subsection) would be includible in gross income of the eligible recipient by reason of forgiveness described in subsection (b) shall be excluded from gross income.”"
+    p "Subsec. (l). " ["Pub. L. 116–260, div. N, § 307(a)(3)" -> "/us/pl/116/260/dN/s307/a/3"] ", added subsec. (l)."
+    p ["Pub. L. 116–260, div. N, § 306(1)" -> "/us/pl/116/260/dN/s306/1"] ", struck out subsec. (l). Text read as follows: “An eligible recipient that received a covered loan before June 5, 2020, may elect for the covered period applicable to such covered loan to end on the date that is 8 weeks after the date of the origination of such covered loan.”"
+    p ["Pub. L. 116–142, § 3(b)(3)" -> "/us/pl/116/142/s3/b/3"] ", added subsec. (l)."
+    hash "88801fdc031f0cbe93783651c97896ae09e70268be16c304fded347b8e82a5e9"
+  }
+  note "/us/usc/t15/s636m/note/statutoryNotes/pl.117.2/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by " ["Pub. L. 117–2" -> "/us/pl/117/2"] " applicable only with respect to applications for forgiveness of covered loans made under pars. (36) or (37) of " ["section 636(a) of this title" -> "/us/usc/t15/s636/a"] " received on or after Mar. 11, 2021, see " ["section 5001(c)(3) of Pub. L. 117–2" -> "/us/pl/117/2/s5001/c/3"] ", set out as a note under " ["section 636 of this title" -> "/us/usc/t15/s636"] "."
+    hash "6ca883d6e8edff198c3b88712d10c0d0aa6ab5ac2d8fcbac002bfc5de8f35014"
+  }
+  note "/us/usc/t15/s636m/note/statutoryNotes/pl.116.260/effective-date-of-2020-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2020 Amendment"
+    p ["Pub. L. 116–260, div. N, title II, § 276(a)(2)" -> "/us/pl/116/260/dN/tII/s276/a/2"] ", Dec. 27, 2020, " ["134 Stat. 1979" -> "/us/stat/134/1979"] ", provided that:"
+    quoted "/us/pl/116/260/dN/tII/s276/a/2" {
+      p "“The amendment made by this subsection [amending this section] shall apply to taxable years ending after the date of the enactment of the CARES Act [Mar. 27, 2020].”"
+    }
+    p "Amendment by section 304(b)(1)(A), (B), (2) of div. N of " ["Pub. L. 116–260" -> "/us/pl/116/260"] " effective as if included in " ["Pub. L. 116–136" -> "/us/pl/116/136"] " and applicable to any loan made pursuant to " ["section 636(a)(36) of this title" -> "/us/usc/t15/s636/a/36"] " before, on, or after Dec. 27, 2020, including forgiveness of such a loan, with provisions relating to exclusion of loans already forgiven, see " ["section 304(c) of Pub. L. 116–260" -> "/us/pl/116/260/s304/c"] ", set out as a note under " ["section 636 of this title" -> "/us/usc/t15/s636"] "."
+    p ["Pub. L. 116–260, div. N, title III, § 305(b)" -> "/us/pl/116/260/dN/tIII/s305/b"] ", Dec. 27, 2020, " ["134 Stat. 1997" -> "/us/stat/134/1997"] ", provided that:"
+    quoted "/us/pl/116/260/dN/tIII/s305/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall be effective as if included in the CARES Act (" ["Public Law 116–136" -> "/us/pl/116/136"] "; " ["134 Stat. 281" -> "/us/stat/134/281"] ") and shall apply to any loan made pursuant to section 7(a)(36) of the Small Business Act (" ["15 U.S.C. 636(a)(36)" -> "/us/usc/t15/s636/a/36"] ") before, on, or after the date of enactment of this Act [Dec. 27, 2020], including forgiveness of such a loan.”"
+    }
+    p ["Pub. L. 116–260, div. N, title III, § 307(b)" -> "/us/pl/116/260/dN/tIII/s307/b"] ", Dec. 27, 2020, " ["134 Stat. 2000" -> "/us/stat/134/2000"] ", provided that:"
+    quoted "/us/pl/116/260/dN/tIII/s307/b" {
+      p "“The amendments made by subsection (a) [amending this section] shall be effective as if included in the CARES Act (" ["Public Law 116–136" -> "/us/pl/116/136"] "; " ["134 Stat. 281" -> "/us/stat/134/281"] ") and shall apply to any loan made pursuant to section 7(a)(36) of the Small Business Act (" ["15 U.S.C. 636(a)(36)" -> "/us/usc/t15/s636/a/36"] ") before, on, or after the date of enactment of this Act [Dec. 27, 2020], including forgiveness of such a loan.”"
+    }
+    p "Amendment by " ["section 315(b) of div. N of Pub. L. 116–260" -> "/us/pl/116/260/dN/s315/b"] " effective as if included in " ["Pub. L. 116–136" -> "/us/pl/116/136"] " and applicable to any loan made pursuant to " ["section 636(a)(36) of this title" -> "/us/usc/t15/s636/a/36"] " before, on, or after Dec. 27, 2020, including forgiveness of such a loan, see " ["section 315(c) of Pub. L. 116–260" -> "/us/pl/116/260/s315/c"] ", set out as a note under " ["section 636 of this title" -> "/us/usc/t15/s636"] "."
+    p "Except as otherwise provided, amendment by title III of div. N of " ["Pub. L. 116–260" -> "/us/pl/116/260"] " effective on Dec. 27, 2020, and applicable to loans and grants made on or after Dec. 27, 2020, see " ["section 348 of Pub. L. 116–260" -> "/us/pl/116/260/s348"] ", set out as a note under " ["section 636 of this title" -> "/us/usc/t15/s636"] "."
+    hash "a769f7defd9a5fd7a4c9515464a6328f956fb1f90d8b48f624f79cc7a50f4397"
+  }
+  note "/us/usc/t15/s636m/note/statutoryNotes/pl.116.260/modification-of-dates" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Modification of Dates"
+    p ["Pub. L. 116–260, div. N, title III, § 311(b)(2)" -> "/us/pl/116/260/dN/tIII/s311/b/2"] ", Dec. 27, 2020, " ["134 Stat. 2007" -> "/us/stat/134/2007"] ", provided that:"
+    quoted "/us/pl/116/260/dN/tIII/s311/b/2" {
+      p "“The Administrator [of the Small Business Administration] and the Secretary of the Treasury may jointly, by regulation, modify any date in section 7A(d) of the Small Business Act [" ["15 U.S.C. 636m(d)" -> "/us/usc/t15/s636m/d"] "], as redesignated and transferred by section 304 of this Act [probably means " ["section 304 of title III of div. N of Pub. L. 116–260" -> "/us/pl/116/260/dN/tIII/s304"] "], other than a deadline established under an amendment made by paragraph (1) [amending this section], in a manner consistent with the purposes of the Paycheck Protection Program to help businesses retain workers and meet financial obligations.”"
+    }
+    hash "8dc38b17d487e50945af1a2f38cf17b513586f238a3c07edf0b706bbfcc7cf3a"
+  }
+  footnote 1 "1" {
+    p "So in original."
+  }
+  definition "/us/usc/t15/s636m/a/1" {
+    term "covered loan"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/2" {
+    term "covered mortgage obligation"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/3" {
+    term "covered operations expenditure"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/4" {
+    term "covered period"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/5" {
+    term "covered property damage cost"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/6" {
+    term "covered rent obligation"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/7" {
+    term "covered supplier cost"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/8" {
+    term "covered utility payment"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/10" {
+    term "eligible recipient"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/11" {
+    term "expected forgiveness amount"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+  }
+  definition "/us/usc/t15/s636m/a/12" {
+    term "payroll costs"
+    term "seasonal employer"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t15/s636m"
+    basis restated
+    borrowed_from "/us/usc/t15/s636/a/36"
+  }
+  definition "/us/usc/t15/s636m/h/1" {
+    term "initial or second draw PPP loan"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t15/s636m/h"
+    basis restated
+  }
+  layers {
+    operative "05d0a3f59d8898be5c323fa55b0b1f05dc03f0d65c6c90c2cfaaf780040b9f50"
+    enacted "46f89033943b8d5b7116f23b01ee3dc12d1f17dac4e006903605080a3dea207d"
+    editorial "1374d86b85881eb5ab0155c481e37145217a14ba2c5fe3f94e4f1f99f6175ecd"
+  }
+}

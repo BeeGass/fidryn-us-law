@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t42/s2000c" {
+  within "/us/usc/t42/ch21/schIV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s2000c" section {
+    num "2000c" "§ 2000c."
+    heading "Definitions"
+    chapeau "As used in this subchapter—"
+    provision "/us/usc/t42/s2000c/a" subsection {
+      num "a" "(a)"
+      content "“Secretary” means the Secretary of Education."
+      hash "a97ebebbecad7bdd14c70082f32dea947c17f7fc68d5b755392a4b52df8ad750"
+    }
+    provision "/us/usc/t42/s2000c/b" subsection {
+      num "b" "(b)"
+      content "“Desegregation” means the assignment of students to public schools and within such schools without regard to their race, color, religion, sex or national origin, but “desegregation” shall not mean the assignment of students to public schools in order to overcome racial imbalance."
+      hash "a044ab9561063614fb61ecff8967d169f4c5b1f33f12b75aa5db3171b9bede32"
+    }
+    provision "/us/usc/t42/s2000c/c" subsection {
+      num "c" "(c)"
+      content "“Public school” means any elementary or secondary educational institution, and “public college” means any institution of higher education or any technical or vocational school above the secondary school level, provided that such public school or public college is operated by a State, subdivision of a State, or governmental agency within a State, or operated wholly or predominantly from or through the use of governmental funds or property, or funds or property derived from a governmental source."
+      hash "bd60a9a4fb24b02490af5cd99defe60f4bf5bb19caaddae35477b18f5435d4b9"
+    }
+    provision "/us/usc/t42/s2000c/d" subsection {
+      num "d" "(d)"
+      content "“School board” means any agency or agencies which administer a system of one or more public schools and any other agency which is responsible for the assignment of students to or within such system."
+      hash "6d855c6484890dca043dd3b63f17366f4bac705137b323560e11fbf0ae563597"
+    }
+    hash "6f36ea59e5e93e7af27a1a36a8ae12b774f89ed600ec3eb06172ac458fa1d2bb"
+  }
+  credit "(" ["Pub. L. 88–352, title IV, § 401" -> "/us/pl/88/352/tIV/s401"] ", July 2, 1964, " ["78 Stat. 246" -> "/us/stat/78/246"] "; " ["Pub. L. 92–318, title IX, § 906(a)" -> "/us/pl/92/318/tIX/s906/a"] ", June 23, 1972, " ["86 Stat. 375" -> "/us/stat/86/375"] "; " ["Pub. L. 96–88, title III, § 301(a)(1)" -> "/us/pl/96/88/tIII/s301/a/1"] ", title V, § 507, Oct. 17, 1979, " ["93 Stat. 677" -> "/us/stat/93/677"] ", 692.)"
+  note "/us/usc/t42/s2000c/note/editorialNotes/pl.92.318/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1972—Subsec. (b). " ["Pub. L. 92–318" -> "/us/pl/92/318"] " inserted “sex” after “religion,”."
+    hash "07746f8d7e50c0ef02318effed74750da3d669407e298f01c406110cfb696afd"
+  }
+  note "/us/usc/t42/s2000c/note/statutoryNotes/pl.96.88/transfer-of-functions" editorial {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "“Secretary means the Secretary of Education” substituted for “Commissioner means the Commissioner of Education” in subsec. (a) pursuant to sections 301(a)(1) and 507 of " ["Pub. L. 96–88" -> "/us/pl/96/88"] ", which are classified to sections 3441(a)(1) and 3507 of Title 20, Education, and which transferred all functions of Commissioner of Education of Department of Health, Education, and Welfare to Secretary of Education."
+    hash "4ae6ecd0892a04721a7412ce17ec873cf8f8a986b6e812c0e6c43f28f3815365"
+  }
+  definition "/us/usc/t42/s2000c/a" {
+    term "Secretary"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch21/schIV"
+    basis restated
+  }
+  definition "/us/usc/t42/s2000c/b" {
+    term "Desegregation"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch21/schIV"
+    basis restated
+  }
+  definition "/us/usc/t42/s2000c/d" {
+    term "School board"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t42/ch21/schIV"
+    basis restated
+  }
+  layers {
+    operative "6f36ea59e5e93e7af27a1a36a8ae12b774f89ed600ec3eb06172ac458fa1d2bb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e6fa10bd9c311369d4230fdae0df2fc7aace04dc4426565573b386bb30994309"
+  }
+}

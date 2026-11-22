@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t25/s2302" {
+  within "/us/usc/t25/ch25"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s2302" section {
+    num "2302" "§ 2302."
+    heading "Payment of claims"
+    provision "/us/usc/t25/s2302/a" subsection {
+      num "a" "(a)"
+      heading "Authority of Secretary"
+      content "The Secretary is authorized and directed to determine the portion of any unauthorized disbursement to which any individual under this chapter is entitled, and to pay to such individual the amount which the Secretary determines such individual to be entitled. Any payment under this provision shall include interest at a rate of 5 per centum per annum, simple interest, from the date on which such disbursement was made from the trust estate of the deceased Indian."
+      hash "20851e5659312b2849b2f6c62ffa36685d80de75e543b3fc960f18a993b84502"
+    }
+    provision "/us/usc/t25/s2302/b" subsection {
+      num "b" "(b)"
+      heading "Minimum amount for payment"
+      chapeau "No payment shall be made to a person under subsection (a) with respect to any unauthorized disbursement from the trust estate of a deceased Indian if—"
+      provision "/us/usc/t25/s2302/b/1" paragraph {
+        num "1" "(1)"
+        content "the total amount of unauthorized disbursements from such trust estate was less than $50; or"
+        hash "c02547d3d1312c48c402d812510f96d2814203516fd54f9d127854a2af150a3a"
+      }
+      provision "/us/usc/t25/s2302/b/2" paragraph {
+        num "2" "(2)"
+        content "the payment (not including interest) would be less than $10."
+        hash "f02aa0dced4466b3ae7f591a0cb7f556f0ce2999eed4703307d2c76ca781b56e"
+      }
+      hash "cbb37c2d2ce27db8898f5ea1dbb124db5b1c5146b01d7ee4646f61a3900b48d0"
+    }
+    hash "fc40af358ec572afe8a4b401f3ec4609e5027fb6ce3c79dab972f9952a5cdc36"
+  }
+  credit "(" ["Pub. L. 98–500, § 3" -> "/us/pl/98/500/s3"] ", Oct. 19, 1984, " ["98 Stat. 2317" -> "/us/stat/98/2317"] "; " ["Pub. L. 100–581, title II, § 201" -> "/us/pl/100/581/tII/s201"] ", Nov. 1, 1988, " ["102 Stat. 2939" -> "/us/stat/102/2939"] ".)"
+  note "/us/usc/t25/s2302/note/editorialNotes/pl.100.581/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1988—Subsec. (b). " ["Pub. L. 100–581" -> "/us/pl/100/581"] " amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “No payment shall be made under subsection (a) with respect to any unauthorized disbursement from the trust estate of a deceased Indian if the total amount of unauthorized disbursement from such trust estate was less than $50.”"
+    hash "c9078cf0e573f503ef0453954fa41c6b1336e607978e14a64fba41e30605249e"
+  }
+  layers {
+    operative "fc40af358ec572afe8a4b401f3ec4609e5027fb6ce3c79dab972f9952a5cdc36"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5735ddabdb369b54284f571f852adc4e3732201d8cedc9c44bc876aa0d990dcc"
+  }
+}

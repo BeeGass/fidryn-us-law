@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t10/s123b" {
+  within "/us/usc/t10/stA/ptI/ch3"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s123b" section {
+    num "123b" "§ 123b."
+    heading "Forces stationed abroad: limitation on number"
+    provision "/us/usc/t10/s123b/a" subsection {
+      num "a" "(a)"
+      heading "End-Strength Limitation.—"
+      content "No funds appropriated to the Department of Defense may be used to support a strength level of members of the armed forces assigned to permanent duty ashore in nations outside the United States at the end of any fiscal year at a level in excess of 203,000."
+      hash "14f83ba75839d7f1805b25cc0520d67dbbaeea486ad585f5830acf40f4f9759b"
+    }
+    provision "/us/usc/t10/s123b/b" subsection {
+      num "b" "(b)"
+      heading "Exception for Wartime.—"
+      content "Subsection (a) does not apply in the event of a declaration of war or an armed attack on any member nation of the North Atlantic Treaty Organization, Japan, the Republic of Korea, or any other ally of the United States."
+      hash "b851e010f249e5e516322337c077d48012fd1bd296a6d469adcc684504cb6b59"
+    }
+    provision "/us/usc/t10/s123b/c" subsection {
+      num "c" "(c)"
+      heading "Presidential Waiver.—"
+      content "The President may waive the operation of subsection (a) if the President declares an emergency. The President shall immediately notify Congress of any such waiver."
+      hash "6e04ba47c681e9f7ebcb26bcf8def4fe893bca517c95c5f5378546ca9728b638"
+    }
+    hash "f40009267ae49833288ddab213a216fa02792308162d17a3552b481ff58eb135"
+  }
+  credit "(Added " ["Pub. L. 103–337, div. A, title XIII, § 1312(a)(1)" -> "/us/pl/103/337/dA/tXIII/s1312/a/1"] ", Oct. 5, 1994, " ["108 Stat. 2894" -> "/us/stat/108/2894"] ".)"
+  note "/us/usc/t10/s123b/note/editorialNotes/pl.102.484/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["Pub. L. 102–484, div. A, title XIII, § 1302" -> "/us/pl/102/484/dA/tXIII/s1302"] ", Oct. 23, 1992, " ["106 Stat. 2545" -> "/us/stat/106/2545"] ", which was set out as a note under " ["section 113 of this title" -> "/us/usc/t10/s113"] ", prior to repeal by " ["Pub. L. 103–337, § 1312(c)" -> "/us/pl/103/337/s1312/c"] "."
+    hash "e75af82d3b6a230ca865ebce46ead260f2671efe77936a5532ea98e655392705"
+  }
+  note "/us/usc/t10/s123b/note/statutoryNotes/pl.103.337/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 103–337, div. A, title XIII, § 1312(b)" -> "/us/pl/103/337/dA/tXIII/s1312/b"] ", Oct. 5, 1994, " ["108 Stat. 2894" -> "/us/stat/108/2894"] ", provided that:"
+    quoted "/us/pl/103/337/dA/tXIII/s1312/b" {
+      p "“" ["Section 123b of title 10" -> "/us/usc/t10/s123b"] ", United States Code, as added by subsection (a), does not apply with respect to a fiscal year before fiscal year 1996.”"
+    }
+    hash "c8708fa5cadedde6904be1084ce1c305f8ba6a00e19b798b202e2eb10d50b3b6"
+  }
+  layers {
+    operative "f40009267ae49833288ddab213a216fa02792308162d17a3552b481ff58eb135"
+    enacted "db58cfd24745f100402f7ff1d61442857e35bb2f534d32c0a9c846cbe8a5df14"
+    editorial "8953f0977c5d3cf982e17ce168624c6dbededc55d6b93508d342bfedfe791bd8"
+  }
+}

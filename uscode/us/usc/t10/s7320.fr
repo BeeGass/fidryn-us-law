@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t10/s7320" {
+  within "/us/usc/t10/stB/ptII/ch741"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s7320" section {
+    num "7320" "§ 7320."
+    heading "More than thirty years: permanent professors and the Director of Admissions of the United States Military Academy"
+    provision "/us/usc/t10/s7320/a" subsection {
+      num "a" "(a)"
+      content "The Secretary of the Army may retire an officer specified in subsection (b) who has more than 30 years of service as a commissioned officer."
+      hash "b509f8fe0835778d8556572587ddff067995872f2c416384b348295b328eb4fa"
+    }
+    provision "/us/usc/t10/s7320/b" subsection {
+      num "b" "(b)"
+      chapeau "Subsection (a) applies in the case of the following officers:"
+      provision "/us/usc/t10/s7320/b/1" paragraph {
+        num "1" "(1)"
+        content "Any permanent professor of the United States Military Academy."
+        hash "11e72ec41b27e3533ee2e1c755ad96314be0709510cff2e46ac4360bf5e7e078"
+      }
+      provision "/us/usc/t10/s7320/b/2" paragraph {
+        num "2" "(2)"
+        content "The Director of Admissions of the United States Military Academy."
+        hash "6ad7cbc7506d84bc29b2fbadba3c3a4171f95f05094491617b59dbcf33b90a60"
+      }
+      hash "c4a6cd3c8cda0f46d66ed7ff9fcbdc96874436bacbaf8ade17ec2f556bf9aafd"
+    }
+    hash "300bf964cd35da93305d0c4a1d1c0f4c5d83dee375bf386b79db2e2a01089a27"
+  }
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 226" -> "/us/stat/70A/226"] ", § 3920; " ["Pub. L. 104–106, div. A, title V, § 509(a)(1)" -> "/us/pl/104/106/dA/tV/s509/a/1"] ", Feb. 10, 1996, " ["110 Stat. 297" -> "/us/stat/110/297"] "; renumbered § 7320, " ["Pub. L. 115–232, div. A, title VIII, § 808(b)(12)" -> "/us/pl/115/232/dA/tVIII/s808/b/12"] ", Aug. 13, 2018, " ["132 Stat. 1838" -> "/us/stat/132/1838"] ".)"
+  note "/us/usc/t10/s7320/note/ungrouped/nolaw/h.a0adedc148b1d9a9" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "3920"
+        td "10:1079a(c) (proviso)."
+        td "Aug. 7, 1947, ch. 512, § 520(c) (proviso), 61 Stat. 912."
+      }
+    }
+    p "The word “retire” is substituted for the words “direct the retirement of”. The words “as a commissioned officer” are substituted for the word “commissioned”."
+    hash "a0adedc148b1d9a9f8f85867b748438cf0f0d3770c7ba71cda339698edf595cd"
+  }
+  note "/us/usc/t10/s7320/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 7320 was renumbered " ["section 8690 of this title" -> "/us/usc/t10/s8690"] "."
+    hash "a550360f643443e30156e4e16951a997c42156ce461d0bc4756bc1fd9a69b98a"
+  }
+  note "/us/usc/t10/s7320/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 3920 of this title" -> "/us/usc/t10/s3920"] " as this section."
+    p "1996—" ["Pub. L. 104–106" -> "/us/pl/104/106"] " substituted “permanent professors and the Director of Admissions of the United States Military Academy” for “permanent professors of United States Military Academy” in section catchline and amended text generally. Prior to amendment, text read as follows: “The Secretary of the Army may retire any permanent professor of the United States Military Academy who has more than 30 years of service as a commissioned officer.”"
+    hash "fd458d7e15ac57e78e79c9abe8a63fca638bb2d1e34b426051593cca19960ceb"
+  }
+  note "/us/usc/t10/s7320/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  layers {
+    operative "300bf964cd35da93305d0c4a1d1c0f4c5d83dee375bf386b79db2e2a01089a27"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9245c27b299e299b59788117ed9b08e1f1c0b8fa508f9f0a656f7d6f7fa55ab2"
+  }
+}

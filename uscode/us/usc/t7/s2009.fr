@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t7/s2009" {
+  within "/us/usc/t7/ch50/schV"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s2009" section {
+    num "2009" "§ 2009."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t7/s2009/1" paragraph {
+      num "1" "(1)"
+      heading "State"
+      content "The term “State” means each of the 50 States, the District of Columbia, the Commonwealth of Puerto Rico, Guam, the Virgin Islands of the United States, American Samoa, the Commonwealth of the Northern Mariana Islands, the Trust Territory of the Pacific Islands, and the Federated States of Micronesia."
+      hash "ba2e172068327f25ec539aa618ed67003aad5e7c3f2ba3be83f81d1ba666e837"
+    }
+    provision "/us/usc/t7/s2009/2" paragraph {
+      num "2" "(2)"
+      heading "State director"
+      content "The term “State director” means, with respect to a State, the Director of the Rural Economic and Community Development State Office."
+      hash "3401d1cc83108c58a99690c46fc9f5ea78c41b3342e049b4cc2a9ee3beeeb7f0"
+    }
+    hash "eeb4e4243460e61f1155ab11f28d72f06fdc6e84811518134046d4a58b3777be"
+  }
+  credit "(" ["Pub. L. 87–128, title III, § 381A" -> "/us/pl/87/128/tIII/s381A"] ", as added " ["Pub. L. 104–127, title VII, § 761" -> "/us/pl/104/127/tVII/s761"] ", Apr. 4, 1996, " ["110 Stat. 1139" -> "/us/stat/110/1139"] "; amended " ["Pub. L. 107–171, title VI, § 6020(b)(2)" -> "/us/pl/107/171/tVI/s6020/b/2"] ", May 13, 2002, " ["116 Stat. 363" -> "/us/stat/116/363"] ".)"
+  note "/us/usc/t7/s2009/note/editorialNotes/pl.107.171/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—" ["Pub. L. 107–171" -> "/us/pl/107/171"] " redesignated pars. (2) and (3) as (1) and (2), respectively, and struck out heading and text of former par. (1). Text read as follows: “The terms ‘rural’ and ‘rural area’ mean, subject to " ["section 1926(a)(7) of this title" -> "/us/usc/t7/s1926/a/7"] ", a city, town, or unincorporated area that has a population of 50,000 inhabitants or less, other than an urbanized area immediately adjacent to a city, town, or unincorporated area that has a population in excess of 50,000 inhabitants.”"
+    hash "cd71f66719c30cb5f22ade6b2a50ac722b80e8443d3c6dee06df692e2afe643a"
+  }
+  note "/us/usc/t7/s2009/note/statutoryNotes/pl.106.78/definition-of-rural-areas-for-certain-business-and-community" enacted {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definition of Rural Areas for Certain Business and Community Facilities Programs"
+    p ["Pub. L. 106–78, title VII, § 730" -> "/us/pl/106/78/tVII/s730"] ", Oct. 22, 1999, " ["113 Stat. 1164" -> "/us/stat/113/1164"] ", provided that:"
+    quoted "/us/pl/106/78/tVII/s730" {
+      p "“Notwithstanding section 381A of the Consolidated Farm and Rural Development Act (" ["7 U.S.C. 2009" -> "/us/usc/t7/s2009"] "), in fiscal year 2000 and thereafter, the definitions of rural areas for certain business programs administered by the Rural Business-Cooperative Service and the community facilities programs administered by the Rural Housing Service shall be those provided for in statute and regulations prior to the enactment of " ["Public Law 104–127" -> "/us/pl/104/127"] " [Apr. 4, 1996].”"
+    }
+    p "Similar provisions were contained in " ["Pub. L. 105–277, div. A, § 101(a) [title VII, § 735]" -> "/us/pl/105/277/dA/s101/a/tVII/s735"] ", Oct. 21, 1998, " ["112 Stat. 2681" -> "/us/stat/112/2681"] ", 2681–29, prior to repeal by " ["Pub. L. 107–171, title VI, § 6020(b)(3)" -> "/us/pl/107/171/tVI/s6020/b/3"] ", May 13, 2002, " ["116 Stat. 363" -> "/us/stat/116/363"] "."
+    hash "115dac13b6fe11edeb89b4d66be90bbfb64ec01ce0a0313c63e81133f84e15e8"
+  }
+  note "/us/usc/t7/s2009/note/execDoc/nolaw/termination-of-trust-territory-of-the-pacific-islands" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Termination of Trust Territory of the Pacific Islands"
+    p "For termination of Trust Territory of the Pacific Islands, see note set out preceding " ["section 1681 of Title 48" -> "/us/usc/t48/s1681"] ", Territories and Insular Possessions."
+    hash "13c26c34cc723970871fea0d8283f19aab4574150b901e328016103b83c6ed6b"
+  }
+  definition "/us/usc/t7/s2009/1" {
+    term "State"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t7/ch50/schV"
+    basis restated
+  }
+  definition "/us/usc/t7/s2009/2" {
+    term "State director"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t7/ch50/schV"
+    basis restated
+  }
+  layers {
+    operative "eeb4e4243460e61f1155ab11f28d72f06fdc6e84811518134046d4a58b3777be"
+    enacted "fd77b1bdbdacd8a664b338202b732dd7a25eec069d1cb71579a16a6c45ed55e6"
+    editorial "f7f2d8f56c0a2a7f13b3db860ed984a7733a3a0c368ceb677dfd2bf6d8a56393"
+  }
+}

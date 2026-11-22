@@ -1,0 +1,93 @@
+edition 2
+module "/us/usc/t5/s8432d" {
+  within "/us/usc/t5/ptIII/sptG/ch84/schIII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s8432d" section {
+    num "8432d" "§ 8432d."
+    heading "Qualified Roth contribution program"
+    provision "/us/usc/t5/s8432d/a" subsection {
+      num "a" "(a)"
+      heading "Definitions.—"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t5/s8432d/a/1" paragraph {
+        num "1" "(1)"
+        content "the term “qualified Roth contribution program” means a program described in paragraph (1) of section 402A(b) of the Internal Revenue Code of 1986 which meets the requirements of paragraph (2) of such section; and"
+        hash "c0686d542d39c35214bec9f35288380f5fec1c9c882ba00fcec814729c0678cf"
+      }
+      provision "/us/usc/t5/s8432d/a/2" paragraph {
+        num "2" "(2)"
+        content "the terms “designated Roth contribution” and “elective deferral” have the meanings given such terms in section 402A of the Internal Revenue Code of 1986."
+        hash "e8277b99e299ead9edecb856f793a43311fa32f74f9a477fc14427ced03bcafe"
+      }
+      hash "2a0614b3138d875890cd0563868882287fbaa95bfa764bee88eedbcf3dfaa9dd"
+    }
+    provision "/us/usc/t5/s8432d/b" subsection {
+      num "b" "(b)"
+      heading "Authority To Establish.—"
+      content "The Executive Director shall by regulation provide for the inclusion in the Thrift Savings Plan of a qualified Roth contribution program, under such terms and conditions as the Board may prescribe."
+      hash "b205b810933ddf03400eb533135f63c36b00c6f8ad2afed52e3c327b16314713"
+    }
+    provision "/us/usc/t5/s8432d/c" subsection {
+      num "c" "(c)"
+      heading "Required Provisions.—"
+      chapeau "The regulations under subsection (b) shall include—"
+      provision "/us/usc/t5/s8432d/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "provisions under which an election to make designated Roth contributions may be made—"
+        provision "/us/usc/t5/s8432d/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "by any individual who is eligible to make contributions under section 8351, 8432(a), 8440a, 8440b, 8440c, 8440d, or 8440e; and"
+          hash "a9e5f51ccbe1f091c88bd21d0bab936048c74c5dfc50a1decb7ade721266bcd1"
+        }
+        provision "/us/usc/t5/s8432d/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "by any individual, not described in subparagraph (A), who is otherwise eligible to make elective deferrals under the Thrift Savings Plan;"
+          hash "2a6460fec22abb8dce3d408cbfd19af4f8fb0247647876c1ba4a0ee0ff318f98"
+        }
+        hash "873210962c3f8566bfc3bd4c5b19e7cf86d3ea46380905becfd9723595fe43a1"
+      }
+      provision "/us/usc/t5/s8432d/c/2" paragraph {
+        num "2" "(2)"
+        content "any provisions which may, as a result of enactment of this section, be necessary in order to clarify the meaning of any reference to an “account” made in section 8432(f), 8433, 8434(d), 8435, 8437, or any other provision of law; and"
+        hash "2892aac3c8b49fff6224348373d49c7e82f9d537f810c28c925ee7615cfa1a03"
+      }
+      provision "/us/usc/t5/s8432d/c/3" paragraph {
+        num "3" "(3)"
+        content "any other provisions which may be necessary to carry out this section."
+        hash "c48c122f188e9d6ad94c8a5fa7bf229338cbba15c896e56c69c3093c63080f31"
+      }
+      hash "94876ab62bba2e4bd1878c8b7e6c0b045203769782abb6acca2ed8d80573ceaf"
+    }
+    hash "a127e22338c3707e988bad194ccd992f1efafe781fa04ae016ef649238264955"
+  }
+  credit "(Added " ["Pub. L. 111–31, div. B, title I, § 103(a)" -> "/us/pl/111/31/dB/tI/s103/a"] ", June 22, 2009, " ["123 Stat. 1853" -> "/us/stat/123/1853"] ".)"
+  note "/us/usc/t5/s8432d/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 402A of the Internal Revenue Code of 1986, referred to in subsec. (a), is classified to " ["section 402A of Title 26" -> "/us/usc/t26/s402A"] ", Internal Revenue Code."
+    hash "94f1ecc55eee09713b09bf908e6e343be645c0dbc7383a522f5b4e8efa24985a"
+  }
+  definition "/us/usc/t5/s8432d/a/1" {
+    term "qualified Roth contribution program"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t5/s8432d"
+    basis enacted
+  }
+  definition "/us/usc/t5/s8432d/a/2" {
+    term "designated Roth contribution"
+    term "elective deferral"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t5/s8432d"
+    basis enacted
+    borrowed_words "section 402A of the Internal Revenue Code of 1986"
+  }
+  layers {
+    operative "a127e22338c3707e988bad194ccd992f1efafe781fa04ae016ef649238264955"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b7830bb84132d64f52bb8de3e2703da2ad1ac787b54f45dbc7b495957575054d"
+  }
+}

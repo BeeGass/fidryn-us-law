@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t6/s455" {
+  within "/us/usc/t6/ch1/schVIII/ptH"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s455" section {
+    num "455" "§ 455."
+    heading "Miscellaneous authorities"
+    provision "/us/usc/t6/s455/a" subsection {
+      num "a" "(a)"
+      heading "Seal"
+      content "The Department shall have a seal, whose design is subject to the approval of the President."
+      hash "df5e01287dc09080b3296593eb59595e2336a9befdefbdde9ccfcb636cc41f75"
+    }
+    provision "/us/usc/t6/s455/b" subsection {
+      num "b" "(b)"
+      heading "Participation of members of the Armed Forces"
+      content "With respect to the Department, the Secretary shall have the same authorities that the Secretary of Transportation has with respect to the Department of Transportation under " ["section 324 of title 49" -> "/us/usc/t49/s324"] "."
+      hash "cf62a9114f41e1aecb035197985d3afa2392f0fe085f967a9b318ddc55234e14"
+    }
+    provision "/us/usc/t6/s455/c" subsection {
+      num "c" "(c)"
+      heading "Redelegation of functions"
+      content "Unless otherwise provided in the delegation or by law, any function delegated under this chapter may be redelegated to any subordinate."
+      hash "cdf1f37fd3600320062c80f15a5894dc8a0b057ad8e882969baa152b74e97257"
+    }
+    provision "/us/usc/t6/s455/d" subsection {
+      num "d" "(d)"
+      heading "Investigation of certain violent acts, shootings, and mass killings"
+      provision "/us/usc/t6/s455/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "At the request of an appropriate law enforcement official of a State or political subdivision, the Secretary, through deployment of the Secret Service or United States Immigration and Customs Enforcement, may assist in the investigation of violent acts and shootings occurring in a place of public use, and in the investigation of mass killings and attempted mass killings. Any assistance provided by the Secretary under this subsection shall be presumed to be within the scope of Federal office or employment."
+        hash "a9305c18d1fce70d9a5c2f2db839281ab0464b828467c8573e38b840cd43a312"
+      }
+      provision "/us/usc/t6/s455/d/2" paragraph {
+        num "2" "(2)"
+        heading "Definitions"
+        chapeau "For purposes of this subsection—"
+        provision "/us/usc/t6/s455/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "the term “mass killings” means 3 or more killings in a single incident; and"
+          hash "a3b134279e09b2db9925dbed64a7ebc66379956e3beb6f044196324dc80cfe3c"
+        }
+        provision "/us/usc/t6/s455/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "the term “place of public use” has the meaning given that term under " ["section 2332f(e)(6) of title 18" -> "/us/usc/t18/s2332f/e/6"] "."
+          hash "624c11260249ce2a4e796146db5dd79508370a3134b69099f2d71861542e02a6"
+        }
+        hash "93cf15c966de81ffe7e750f18fda3e8e3d030f47282c53559c38f470ff4ee5f4"
+      }
+      hash "8d442a059cb1a264cced4fc9496446d3a1cfb1adf59589dd973daa38eeb04409"
+    }
+    hash "c7abe15ab22593089e5b988c35e87c480a1d7341e9e422587431415dc7d3bae6"
+  }
+  credit "(" ["Pub. L. 107–296, title VIII, § 875" -> "/us/pl/107/296/tVIII/s875"] ", Nov. 25, 2002, " ["116 Stat. 2244" -> "/us/stat/116/2244"] "; " ["Pub. L. 112–265, § 2(b)" -> "/us/pl/112/265/s2/b"] ", Jan. 14, 2013, " ["126 Stat. 2435" -> "/us/stat/126/2435"] ".)"
+  note "/us/usc/t6/s455/note/editorialNotes/pl.107.296/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsec. (c), was in the original “this Act”, meaning " ["Pub. L. 107–296" -> "/us/pl/107/296"] ", Nov. 25, 2002, " ["116 Stat. 2135" -> "/us/stat/116/2135"] ", known as the Homeland Security Act of 2002, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 101 of this title" -> "/us/usc/t6/s101"] " and Tables."
+    hash "44121377bc98c7ae85d78b8ec3cc0e1f4e1ef06572f7f92d0f95fcd707a9b5b7"
+  }
+  note "/us/usc/t6/s455/note/editorialNotes/pl.112.265/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2013—Subsec. (d). " ["Pub. L. 112–265" -> "/us/pl/112/265"] " added subsec (d)."
+    hash "d3e5bcbe3cf1d229d8a82898ea6c86d24a2d4eda0e4076659bef04f02dbc88ee"
+  }
+  definition "/us/usc/t6/s455/d/2/A" {
+    term "mass killings"
+    kind means
+    words "For purposes of this subsection"
+    region "/us/usc/t6/s455/d"
+    basis restated
+  }
+  definition "/us/usc/t6/s455/d/2/B" {
+    term "place of public use"
+    kind borrowed
+    words "For purposes of this subsection"
+    region "/us/usc/t6/s455/d"
+    basis restated
+    borrowed_from "/us/usc/t18/s2332f/e/6"
+  }
+  layers {
+    operative "c7abe15ab22593089e5b988c35e87c480a1d7341e9e422587431415dc7d3bae6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d63e0e2bdbe8f875a123849183a45f7e2a77c70c6637e94f3e937f953b9b53cc"
+  }
+}

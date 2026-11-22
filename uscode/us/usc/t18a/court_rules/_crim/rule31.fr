@@ -1,0 +1,115 @@
+edition 2
+module "/us/usc/t18a/courtRules/Crim/rule31" {
+  within "/us/usc/t18a/courtRules/Crim/tVI"
+  source "usc18a.xml"
+  positive_law false
+  provision "/us/usc/t18a/courtRules/Crim/rule31" courtRule {
+    num "31" "Rule 31."
+    heading "Jury Verdict"
+    provision "/us/usc/t18a/courtRules/Crim/rule31/a" subsection {
+      num "a" "(a)"
+      heading "Return."
+      content "The jury must return its verdict to a judge in open court. The verdict must be unanimous."
+      hash "69d6bd22d10f91b4bcf1be6907cc865a84c425b57f0eb5ec9833e05a12cf2c71"
+    }
+    provision "/us/usc/t18a/courtRules/Crim/rule31/b" subsection {
+      num "b" "(b)"
+      heading "Partial Verdicts, Mistrial, and Retrial."
+      provision "/us/usc/t18a/courtRules/Crim/rule31/b/1" paragraph {
+        num "1" "(1)"
+        content "Multiple Defendants. If there are multiple defendants, the jury may return a verdict at any time during its deliberations as to any defendant about whom it has agreed."
+        hash "3ff68499c397d5db0e5fd11cf809d650f300cb57b3fe4283127469933c072d86"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule31/b/2" paragraph {
+        num "2" "(2)"
+        content "Multiple Counts. If the jury cannot agree on all counts as to any defendant, the jury may return a verdict on those counts on which it has agreed."
+        hash "2e7334dd6d85017f14c0b5cfa3818f61365820cf83b9b4d08b1f19ecebdb0781"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule31/b/3" paragraph {
+        num "3" "(3)"
+        content "Mistrial and Retrial. If the jury cannot agree on a verdict on one or more counts, the court may declare a mistrial on those counts. The government may retry any defendant on any count on which the jury could not agree."
+        hash "8ec085a4a363dd96f4941a69a08fc614f7ba01f13906d04aa8468d1fa1b4669a"
+      }
+      hash "ffc64ecd398822437438244535e1a781161c81305cd5f7f8bd5855badbbc0d7b"
+    }
+    provision "/us/usc/t18a/courtRules/Crim/rule31/c" subsection {
+      num "c" "(c)"
+      heading "Lesser Offense or Attempt."
+      chapeau "A defendant may be found guilty of any of the following:"
+      provision "/us/usc/t18a/courtRules/Crim/rule31/c/1" paragraph {
+        num "1" "(1)"
+        content "an offense necessarily included in the offense charged;"
+        hash "606cc4b139db3c0ab449c31b70986a00dc247f3996299197007e3e5a7a732055"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule31/c/2" paragraph {
+        num "2" "(2)"
+        content "an attempt to commit the offense charged; or"
+        hash "9ae5ebe88ac155bce49f4044ed06e71f51a190e3afd0e7cd669c262c4dc5fe89"
+      }
+      provision "/us/usc/t18a/courtRules/Crim/rule31/c/3" paragraph {
+        num "3" "(3)"
+        content "an attempt to commit an offense necessarily included in the offense charged, if the attempt is an offense in its own right."
+        hash "bf30083f673ba68ad7a205181e36191bae890918a9c7df257ac6a9de5a9197d3"
+      }
+      hash "743cd7d0a1fc615941165551b44631f09afd324df73493aafef1ea6753ce583d"
+    }
+    provision "/us/usc/t18a/courtRules/Crim/rule31/d" subsection {
+      num "d" "(d)"
+      heading "Jury Poll."
+      content "After a verdict is returned but before the jury is discharged, the court must on a party’s request, or may on its own, poll the jurors individually. If the poll reveals a lack of unanimity, the court may direct the jury to deliberate further or may declare a mistrial and discharge the jury."
+      hash "8c413930e157a8f0f9cbffd48630804ef36bcef3ba1a0c3d3b7737dc5a553844"
+    }
+    hash "f891906361df3c1ad58974bdcd860bef9ab75e9e1a434551e1fea4535a6cff0e"
+  }
+  credit "(As amended Apr. 24, 1972, eff. Oct. 1, 1972; Apr. 24, 1998, eff. Dec. 1, 1998; Apr. 17, 2000, eff. Dec. 1, 2000; Apr. 29, 2002, eff. Dec. 1, 2002.)"
+  note "/us/usc/t18a/courtRules/Crim/rule31/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1944" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1944"
+    p "Note to Subdivision (a). This rule is a restatement of existing law and practice. It does not embody any regulation of sealed verdicts, it being contemplated that this matter would be governed by local practice in the various district courts. The rule does not affect the existing statutes relating to qualified verdicts in cases in which capital punishment may be imposed, " ["18 U.S.C. 408a" -> "/us/usc/t18/s408a"] " [now 1201] (Kidnapped persons); sec. 412a [see former 1992] (Wrecking trains); sec. 567 [now 1111] (Verdicts; qualified verdicts)."
+    p "Note to Subdivision (b). This rule is a restatement of existing law, 18 U.S.C. [former] 566 (Verdicts; several joint defendants)."
+    p "Note to Subdivision (c). This rule is a restatement of existing law, 18 U.S.C. [former] 565 (Verdicts; less offense than charged)."
+    p "Note to Subdivision (d). This rule is a restatement of existing law and practice, Mackett v. United States, 90 F.2d 462, 465 (C.C.A. 7th); Bruce v. Chestnut Farms Chevy Chase Dairy, 126 F.2d 224, App.D.C."
+    hash "5781c3f854a171fb546d6663d3ec58089e78b4728c5bf3ef3e946372c722cba7"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule31/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules-1972-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules—1972 Amendment"
+    p "Subdivision (e) is new. It is intended to provide procedural implementation of the recently enacted criminal forfeiture provision of the Organized Crime Control Act of 1970, Title IX, § 1963, and the Comprehensive Drug Abuse Prevention and Control Act of 1970, Title II, § 408(a)(2)."
+    p "The assumption of the draft is that the amount of the interest or property subject to criminal forfeiture is an element of the offense to be alleged and proved. See Advisory Committee Note to rule 7(c)(2)."
+    p "Although special verdict provisions are rare in criminal cases, they are not unknown. See United States v. Spock, 416 F. 2d 165 (1st Cir. 1969), especially footnote 41 where authorities are listed."
+    hash "707f6ebbc460eda61adfa48fe50537dde6a0f163ea280e350a4f267c76c47d73"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule31/note/ungrouped/nolaw/committee-notes-on-rules-1998-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—1998 Amendment"
+    p "The right of a party to have the jury polled is an “undoubted right.” Humphries v. District of Columbia, 174 U.S. 190, 194 (1899). Its purpose is to determine with certainty that “each of the jurors approves of the verdict as returned; that no one has been coerced or induced to sign a verdict to which he does not fully assent.” Id."
+    p "Currently, Rule 31(d) is silent on the precise method of polling the jury. Thus, a court in its discretion may conduct the poll collectively or individually. As one court has noted, although the prevailing view is that the method used is a matter within the discretion of the trial court, United States v. Miller, 59 F.3d 417, 420 (3d Cir. 1995) (citing cases), the preference, nonetheless of the appellate and trial courts, seems to favor individual polling. Id. (citing cases). That is the position taken in the American Bar Association Standards for Criminal Justice § 15–4.5. Those sources favoring individual polling observe that conducting a poll of the jurors collectively saves little time and does not always adequately insure that an individual juror who has been forced to join the majority during deliberations will voice dissent from a collective response. On the other hand, an advantage to individual polling is the “likelihood that it will discourage post-trial efforts to challenge the verdict on allegations of coercion on the part of some of the jurors.” Miller, Id. at 420 (citing Audette v. Isaksen Fishing Corp., 789 F.2d 956, 961, n. 6 (1st Cir. 1986))."
+    p "The Committee is persuaded by the authorities and practice that there are advantages of conducting an individual poll of the jurors. Thus, the rule requires that the jurors be polled individually when a polling is requested, or when polling is directed sua sponte by the court. The amendment, however, leaves to the court the discretion as to whether to conduct a separate poll for each defendant, each count of the indictment or complaint, or on other issues."
+    p "Changes Made to Rule 31 After Publication (“GAP Report”). The Committee changed the rule to require that any polling of the jury must be done before the jury is discharged and it incorporated suggested style changes submitted by the Style Subcommittee."
+    hash "f0e826a64f5c3740a38f9ffddf72a25fda0b31f061da2e045dac83729fc7296e"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule31/note/ungrouped/nolaw/committee-notes-on-rules-2000-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2000 Amendment"
+    p "The rule is amended to reflect the creation of new Rule 32.2, which now governs criminal forfeiture procedures."
+    p "GAP Report—Rule 31. The Committee made no changes to the published draft amendment to Rule 31."
+    hash "7e74cb1b6f0b46f865a29ba05847c47a33a87506a43c1bf5bbb70b491d3d4f16"
+  }
+  note "/us/usc/t18a/courtRules/Crim/rule31/note/ungrouped/nolaw/committee-notes-on-rules-2002-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2002 Amendment"
+    p "The language of Rule 31 has been amended as part of the general restyling of the Criminal Rules to make them more easily understood and to make style and terminology consistent throughout the rules. These changes are intended to be stylistic only."
+    p "Rule 31(b) has been amended to clarify that a jury may return partial verdicts, either as to multiple defendants or multiple counts, or both. See, e.g., United States v. Cunningham, 145 F.3d 1385, 1388–90 (D.C. Cir. 1998) (partial verdicts on multiple defendants and counts). No change in practice is intended."
+    hash "54ac3ca28f410401e442af2c76fbde78a6f24876c2b2543f5a5b373645402ffc"
+  }
+  layers {
+    operative "f891906361df3c1ad58974bdcd860bef9ab75e9e1a434551e1fea4535a6cff0e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b6157e42774b9a1e35e62e4fa71f092abbba3ce5df29043fbd5cc9d01f098680"
+  }
+}

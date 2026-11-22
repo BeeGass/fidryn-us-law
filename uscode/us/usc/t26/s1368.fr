@@ -1,0 +1,265 @@
+edition 2
+module "/us/usc/t26/s1368" {
+  within "/us/usc/t26/stA/ch1/schS/ptII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s1368" section {
+    num "1368" "§ 1368."
+    heading "Distributions"
+    provision "/us/usc/t26/s1368/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "A distribution of property made by an S corporation with respect to its stock to which (but for this subsection) section 301(c) would apply shall be treated in the manner provided in subsection (b) or (c), whichever applies."
+      hash "eaeaa12e3165363f0b9bdce82c4015f8028a42f2fd738cf017f2e039650aa518"
+    }
+    provision "/us/usc/t26/s1368/b" subsection {
+      num "b" "(b)"
+      heading "S corporation having no earnings and profits"
+      chapeau "In the case of a distribution described in subsection (a) by an S corporation which has no accumulated earnings and profits—"
+      provision "/us/usc/t26/s1368/b/1" paragraph {
+        num "1" "(1)"
+        heading "Amount applied against basis"
+        content "The distribution shall not be included in gross income to the extent that it does not exceed the adjusted basis of the stock."
+        hash "5ed22f2916d743d123a547d6313b3a975965cff44c2b4c394593388579f8c756"
+      }
+      provision "/us/usc/t26/s1368/b/2" paragraph {
+        num "2" "(2)"
+        heading "Amount in excess of basis"
+        content "If the amount of the distribution exceeds the adjusted basis of the stock, such excess shall be treated as gain from the sale or exchange of property."
+        hash "f6ccf80750fab251d686fd151fe1c8594b27b6146472ab3531abd7e9e711b7f2"
+      }
+      hash "a383c04597c3baf82cabfdabdce95bc362873d54aa4b6a2dfa30d8f05e0b81db"
+    }
+    provision "/us/usc/t26/s1368/c" subsection {
+      num "c" "(c)"
+      heading "S corporation having earnings and profits"
+      chapeau "In the case of a distribution described in subsection (a) by an S corporation which has accumulated earnings and profits—"
+      provision "/us/usc/t26/s1368/c/1" paragraph {
+        num "1" "(1)"
+        heading "Accumulated adjustments account"
+        content "That portion of the distribution which does not exceed the accumulated adjustments account shall be treated in the manner provided by subsection (b)."
+        hash "6f112fcd10b8320ae7713b3a1bfe97a71c2208acc5a72986555ec1c8b34070ec"
+      }
+      provision "/us/usc/t26/s1368/c/2" paragraph {
+        num "2" "(2)"
+        heading "Dividend"
+        content "That portion of the distribution which remains after the application of paragraph (1) shall be treated as a dividend to the extent it does not exceed the accumulated earnings and profits of the S corporation."
+        hash "d5fb759f5f8251389aeba7811a9148b17d51315d001f060f76ac5686c1edfd8c"
+      }
+      provision "/us/usc/t26/s1368/c/3" paragraph {
+        num "3" "(3)"
+        heading "Treatment of remainder"
+        content "Any portion of the distribution remaining after the application of paragraph (2) of this subsection shall be treated in the manner provided by subsection (b)."
+        hash "7e4fc0f617ba6132504507ecb3416557ec3e33c9d2fe6868f9b95ee919d3d451"
+      }
+      continuation "Except to the extent provided in regulations, if the distributions during the taxable year exceed the amount in the accumulated adjustments account at the close of the taxable year, for purposes of this subsection, the balance of such account shall be allocated among such distributions in proportion to their respective sizes."
+      hash "324780ba0890e03a32c3eb56a067534ff03e2b1a3efe3c830a6d19317b905157"
+    }
+    provision "/us/usc/t26/s1368/d" subsection {
+      num "d" "(d)"
+      heading "Certain adjustments taken into account"
+      chapeau "Subsections (b) and (c) shall be applied by taking into account (to the extent proper)—"
+      provision "/us/usc/t26/s1368/d/1" paragraph {
+        num "1" "(1)"
+        content "the adjustments to the basis of the shareholder’s stock described in section 1367, and"
+        hash "48dbae0aa299225822ac49d91061a96532f1aba93f4b779f007795770e1967f9"
+      }
+      provision "/us/usc/t26/s1368/d/2" paragraph {
+        num "2" "(2)"
+        content "the adjustments to the accumulated adjustments account which are required by subsection (e)(1)."
+        hash "bcb83fc167e2c483b3765d1cdf086f331a723fe5017303257666cd5c7b26e77f"
+      }
+      continuation "In the case of any distribution made during any taxable year, the adjusted basis of the stock shall be determined with regard to the adjustments provided in paragraph (1) of section 1367(a) for the taxable year."
+      hash "72d7296e8d469b54030d44e577e8537cd03eb994155336051787d20439bdc754"
+    }
+    provision "/us/usc/t26/s1368/e" subsection {
+      num "e" "(e)"
+      heading "Definitions and special rules"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s1368/e/1" paragraph {
+        num "1" "(1)"
+        heading "Accumulated adjustments account"
+        provision "/us/usc/t26/s1368/e/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Except as otherwise provided in this paragraph, the term “accumulated adjustments account” means an account of the S corporation which is adjusted for the S period in a manner similar to the adjustments under section 1367 (except that no adjustment shall be made for income (and related expenses) which is exempt from tax under this title and the phrase “(but not below zero)” shall be disregarded in section 1367(a)(2)) and no adjustment shall be made for Federal taxes attributable to any taxable year in which the corporation was a C corporation."
+          hash "6b87430ea87721134bac9a85841fad3e5fd85a8d25f62ca9c155c043eb3b9555"
+        }
+        provision "/us/usc/t26/s1368/e/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Amount of adjustment in the case of redemptions"
+          content "In the case of any redemption which is treated as an exchange under section 302(a) or 303(a), the adjustment in the accumulated adjustments account shall be an amount which bears the same ratio to the balance in such account as the number of shares redeemed in such redemption bears to the number of shares of stock in the corporation immediately before such redemption."
+          hash "b9eb2fb78b6e91fa457ff10fb9b070e3adfc3d9dae56cd36d5b2aee0ebfd53cc"
+        }
+        provision "/us/usc/t26/s1368/e/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Net loss for year disregarded"
+          provision "/us/usc/t26/s1368/e/1/C/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "In applying this section to distributions made during any taxable year, the amount in the accumulated adjustments account as of the close of such taxable year shall be determined without regard to any net negative adjustment for such taxable year."
+            hash "55474494868b8dedef3d10c671cede3a2d2b7730d77023f049340841a9028a76"
+          }
+          provision "/us/usc/t26/s1368/e/1/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Net negative adjustment"
+            chapeau "For purposes of clause (i), the term “net negative adjustment” means, with respect to any taxable year, the excess (if any) of—"
+            provision "/us/usc/t26/s1368/e/1/C/ii/I" subclause {
+              num "I" "(I)"
+              content "the reductions in the account for the taxable year (other than for distributions), over"
+              hash "d3abeca7726c1a12fe4444e1ccc2565cbbc1be322ac93b859a76e7163d23b1f7"
+            }
+            provision "/us/usc/t26/s1368/e/1/C/ii/II" subclause {
+              num "II" "(II)"
+              content "the increases in such account for such taxable year."
+              hash "c4f38d97266478c037c8818ca8fb762fc57ca7c920aa2c02f2b7533febb1f00d"
+            }
+            hash "c83a82064de3b9ca3f229dca5ac14b64e30f5579db41de7982a5be66a61db36c"
+          }
+          hash "1f50b0fbb47f97a8b59775d60e22f3bb4952dbe24faeea33ca7a9cdec3bea5b6"
+        }
+        hash "1f78be4d02e38d08a330b0f5a51989af51902ca7b19f662899da29e648b71716"
+      }
+      provision "/us/usc/t26/s1368/e/2" paragraph {
+        num "2" "(2)"
+        heading "S period"
+        content "The term “S period” means the most recent continuous period during which the corporation has been an S corporation. Such period shall not include any taxable year beginning before January 1, 1983."
+        hash "05c01ffd0671810c475cac2a94b42ca9e57bc9f7a07a755eced1b0064263a23b"
+      }
+      provision "/us/usc/t26/s1368/e/3" paragraph {
+        num "3" "(3)"
+        heading "Election to distribute earnings first"
+        provision "/us/usc/t26/s1368/e/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "An S corporation may, with the consent of all of its affected shareholders, elect to have paragraph (1) of subsection (c) not apply to all distributions made during the taxable year for which the election is made."
+          hash "c21747123da6764f360759920cb99ccc75250c5a1750216583a02e15994a841f"
+        }
+        provision "/us/usc/t26/s1368/e/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Affected shareholder"
+          content "For purposes of subparagraph (A), the term “affected shareholder” means any shareholder to whom a distribution is made by the S corporation during the taxable year."
+          hash "2586cac56055dd2394747f4e498a163547d8afc7c0d34569feff522b0d71bf1c"
+        }
+        hash "c735619cbf18c6228d22791634a613a4cc958803353dd2f01224b72b284dec3a"
+      }
+      hash "7b3d364ef2550a4c2df78f83f09488e87f041fd2573806e69f6fdb9b66112ee5"
+    }
+    provision "/us/usc/t26/s1368/f" subsection {
+      num "f" "(f)"
+      heading "Restricted bank director stock"
+      chapeau "If a director receives a distribution (not in part or full payment in exchange for stock) from an S corporation with respect to any restricted bank director stock (as defined in section 1361(f)), the amount of such distribution—"
+      provision "/us/usc/t26/s1368/f/1" paragraph {
+        num "1" "(1)"
+        content "shall be includible in gross income of the director, and"
+        hash "3aee223580f9627e71f6f71fce2defa50a3090955dd272a8c88ad4a80785c474"
+      }
+      provision "/us/usc/t26/s1368/f/2" paragraph {
+        num "2" "(2)"
+        content "shall be deductible by the corporation for the taxable year of such corporation in which or with which ends the taxable year in which such amount is included in the gross income of the director."
+        hash "d286d896b752569819624c7097d5ce613c6bd678f7f004c5e62ce80eb2299ae1"
+      }
+      hash "b4090b754117f521b7806ba005cecc8a3c403883606188c227a3b61c08412c80"
+    }
+    hash "f554acec8ff6932a251fc4372b2bbb8f192f0ef1cd3683101fde86c6e7ca8679"
+  }
+  credit "(Added " ["Pub. L. 97–354, § 2" -> "/us/pl/97/354/s2"] ", Oct. 19, 1982, " ["96 Stat. 1680" -> "/us/stat/96/1680"] "; amended " ["Pub. L. 97–448, title III, § 305(d)(2)" -> "/us/pl/97/448/tIII/s305/d/2"] ", Jan. 12, 1983, " ["96 Stat. 2399" -> "/us/stat/96/2399"] "; " ["Pub. L. 98–369, div. A, title VII, § 721(r)" -> "/us/pl/98/369/dA/tVII/s721/r"] ", July 18, 1984, " ["98 Stat. 970" -> "/us/stat/98/970"] "; " ["Pub. L. 99–514, title XVIII, § 1879(m)(1)(B)" -> "/us/pl/99/514/tXVIII/s1879/m/1/B"] ", Oct. 22, 1986, " ["100 Stat. 2910" -> "/us/stat/100/2910"] "; " ["Pub. L. 104–188, title I, § 1309(a)(2)" -> "/us/pl/104/188/tI/s1309/a/2"] "–(c), Aug. 20, 1996, " ["110 Stat. 1783" -> "/us/stat/110/1783"] "; " ["Pub. L. 110–28, title VIII, § 8232(b)" -> "/us/pl/110/28/tVIII/s8232/b"] ", May 25, 2007, " ["121 Stat. 197" -> "/us/stat/121/197"] "; " ["Pub. L. 115–141, div. U, title IV, § 401(a)(193)" -> "/us/pl/115/141/dU/tIV/s401/a/193"] ", Mar. 23, 2018, " ["132 Stat. 1193" -> "/us/stat/132/1193"] ".)"
+  note "/us/usc/t26/s1368/note/editorialNotes/pl.115.141/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (f)(2). " ["Pub. L. 115–141" -> "/us/pl/115/141"] " substituted “is included” for “in included”."
+    p "2007—Subsec. (f). " ["Pub. L. 110–28" -> "/us/pl/110/28"] " added subsec. (f)."
+    p "1996—Subsec. (d). " ["Pub. L. 104–188, § 1309(a)(2)" -> "/us/pl/104/188/s1309/a/2"] ", inserted at end “In the case of any distribution made during any taxable year, the adjusted basis of the stock shall be determined with regard to the adjustments provided in paragraph (1) of section 1367(a) for the taxable year.”"
+    p "Subsec. (e)(1)(A). " ["Pub. L. 104–188, § 1309(c)" -> "/us/pl/104/188/s1309/c"] ", substituted “as otherwise provided in this paragraph” for “as provided in subparagraph (B)” and “section 1367(a)(2)” for “section 1367(b)(2)(A)”."
+    p "Subsec. (e)(1)(C). " ["Pub. L. 104–188, § 1309(b)" -> "/us/pl/104/188/s1309/b"] ", added subpar. (C)."
+    p "1986—Subsec. (e)(1)(A). " ["Pub. L. 99–514" -> "/us/pl/99/514"] " inserted “and no adjustment shall be made for Federal taxes attributable to any taxable year in which the corporation was a C corporation” before period at end."
+    p "1984—Subsec. (c). " ["Pub. L. 98–369, § 721(r)(2)" -> "/us/pl/98/369/s721/r/2"] ", inserted “Except to the extent provided in regulations, if the distributions during the taxable year exceed the amount in the accumulated adjustments account at the close of the taxable year, for purposes of this subsection, the balance of such account shall be allocated among such distributions in proportion to their respective sizes.”"
+    p "Subsec. (e)(1)(A). " ["Pub. L. 98–369, § 721(r)(1)" -> "/us/pl/98/369/s721/r/1"] ", substituted “(except that no adjustment shall be made for income (and related expenses) which is exempt from tax under this title and the phrase ‘(but not below zero)’ shall be disregarded in section 1367(b)(2)(A))” for “(except that no adjustment shall be made for income which is exempt from tax under this title and no adjustment shall be made for any expense not deductible in computing the corporation’s taxable income and not properly chargeable to capital account)”."
+    p "1983—Subsec. (e)(3). " ["Pub. L. 97–448" -> "/us/pl/97/448"] " added par. (3)."
+    hash "9f169f336f90f1b25700884ef2cac1289f3f78e44b30c14df49e0a437b8fb20b"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.110.28/effective-date-of-2007-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2007 Amendment"
+    p "Amendment by " ["Pub. L. 110–28" -> "/us/pl/110/28"] " applicable to taxable years beginning after Dec. 31, 2006, with special rule for treatment as second class of stock, see " ["section 8232(c) of Pub. L. 110–28" -> "/us/pl/110/28/s8232/c"] ", set out as a note under " ["section 1361 of this title" -> "/us/usc/t26/s1361"] "."
+    hash "37bb36e8f94984ab804556fd43ac98b0ea9b8584706ce50a4267c2018fbb1cf3"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.104.188/effective-date-of-1996-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1996 Amendment"
+    p "Amendment by " ["Pub. L. 104–188" -> "/us/pl/104/188"] " applicable to taxable years beginning after Dec. 31, 1996, see " ["section 1317(a) of Pub. L. 104–188" -> "/us/pl/104/188/s1317/a"] ", set out as a note under " ["section 641 of this title" -> "/us/usc/t26/s641"] "."
+    hash "53999ce09a02238f89af2a6f7c80b64ff718f907c09448234f0f8858ffd0b401"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.99.514/effective-date-of-1986-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p "Amendment by " ["Pub. L. 99–514" -> "/us/pl/99/514"] " applicable to taxable years beginning after Dec. 31, 1982, see " ["section 1879(m)(2) of Pub. L. 99–514" -> "/us/pl/99/514/s1879/m/2"] ", set out as a note under " ["section 1361 of this title" -> "/us/usc/t26/s1361"] "."
+    hash "355de5e13a6b602cda669ab48a087bde2b994e9d0624f832edc6703e12862b9a"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.98.369/effective-date-of-1984-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p "Amendment by " ["Pub. L. 98–369" -> "/us/pl/98/369"] " effective as if included in the Subchapter S Revision Act of 1982, " ["Pub. L. 97–354" -> "/us/pl/97/354"] ", see " ["section 721(y)(1) of Pub. L. 98–369" -> "/us/pl/98/369/s721/y/1"] ", set out as a note under " ["section 1361 of this title" -> "/us/usc/t26/s1361"] "."
+    hash "f1af363da03fba46612a29874d868addcb480e70e2c493c11c69cfb3f912aa2e"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.97.448/effective-date-of-1983-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1983 Amendment"
+    p ["Pub. L. 97–448, title III, § 311(c)(4)" -> "/us/pl/97/448/tIII/s311/c/4"] ", Jan. 12, 1983, " ["96 Stat. 2411" -> "/us/stat/96/2411"] ", provided that:"
+    quoted "/us/pl/97/448/tIII/s311/c/4" {
+      p "“The amendments made by subsection (d) of section 305 [amending this section and sections 221, 1374, and 4975 of this title, enacting provisions set out as a note under " ["section 1361 of this title" -> "/us/usc/t26/s1361"] ", and amending provisions set out as a note under " ["section 1361 of this title" -> "/us/usc/t26/s1361"] "] shall take effect on the date of the enactment of the Subchapter S Revision Act of 1982 [Oct. 19, 1982].”"
+    }
+    hash "204bdf8689cc85d8b124fa9867857c2e4d453cdaeb89d8067912e4f9aca8dd97"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.97.354/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to taxable years beginning after Dec. 31, 1982, see " ["section 6(a) of Pub. L. 97–354" -> "/us/pl/97/354/s6/a"] ", set out as a note under " ["section 1361 of this title" -> "/us/usc/t26/s1361"] "."
+    hash "3a719253d446b54b34d116c60896614eee7485eb21a7545c7d7f65400356e3c1"
+  }
+  note "/us/usc/t26/s1368/note/statutoryNotes/pl.99.514/plan-amendments-not-required-until-january-1-1989" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Plan Amendments Not Required Until January 1, 1989"
+    p "For provisions directing that if any amendments made by subtitle A or subtitle C of title XI [§§ 1101–1147 and 1171–1177] or title XVIII [§§ 1800–1899A] of " ["Pub. L. 99–514" -> "/us/pl/99/514"] " require an amendment to any plan, such plan amendment shall not be required to be made before the first plan year beginning on or after Jan. 1, 1989, see " ["section 1140 of Pub. L. 99–514" -> "/us/pl/99/514/s1140"] ", as amended, set out as a note under " ["section 401 of this title" -> "/us/usc/t26/s401"] "."
+    hash "24271d6211ca9ede0c3599384c8a89693a10d2e9ce5890886a62d3b1c587dba0"
+  }
+  definition "/us/usc/t26/s1368/e/1/A" {
+    term "accumulated adjustments account"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s1368"
+    basis restated
+  }
+  definition "/us/usc/t26/s1368/e/1/C/ii" {
+    term "net negative adjustment"
+    kind means
+    words "For purposes of clause (i)"
+    basis unresolved
+  }
+  definition "/us/usc/t26/s1368/e/2" {
+    term "S period"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s1368"
+    basis restated
+  }
+  definition "/us/usc/t26/s1368/e/3/B" {
+    term "affected shareholder"
+    kind means
+    words "For purposes of subparagraph (A)"
+    basis unresolved
+  }
+  layers {
+    operative "f554acec8ff6932a251fc4372b2bbb8f192f0ef1cd3683101fde86c6e7ca8679"
+    enacted "b2adaea41dece7c8d5add2da29f7b729a9e24dd2cb32bb788e54efdf7c778e9e"
+    editorial "4188de62c5653ffcf5360a9c1f19286dd483d69be0939df7fe49bc3a8b0b7cc8"
+  }
+}

@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t50/s4000" {
+  within "/us/usc/t50/ch50/schV"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s4000" section {
+    num "4000" "§ 4000."
+    heading "Income taxes"
+    provision "/us/usc/t50/s4000/a" subsection {
+      num "a" "(a)"
+      heading "Deferral of tax"
+      content "Upon notice to the Internal Revenue Service or the tax authority of a State or a political subdivision of a State, the collection of income tax on the income of a servicemember falling due before or during military service shall be deferred for a period not more than 180 days after termination of or release from military service, if a servicemember’s ability to pay such income tax is materially affected by military service."
+      hash "73b2a4ffec542e384cfef06c10516a45594ecf5dba53c3c7a09603690534f269"
+    }
+    provision "/us/usc/t50/s4000/b" subsection {
+      num "b" "(b)"
+      heading "Accrual of interest or penalty"
+      content "No interest or penalty shall accrue for the period of deferment by reason of nonpayment on any amount of tax deferred under this section."
+      hash "6e6295e5eb9bfbdf69158933698068884ccfa3fad5afb402ecd018c6a0496092"
+    }
+    provision "/us/usc/t50/s4000/c" subsection {
+      num "c" "(c)"
+      heading "Statute of limitations"
+      content "The running of a statute of limitations against the collection of tax deferred under this section, by seizure or otherwise, shall be suspended for the period of military service of the servicemember and for an additional period of 270 days thereafter."
+      hash "0fbd6db7c2df0ca18c71294cc53a735f839f6f4c3d3789df241e8a11e7ff2ef4"
+    }
+    provision "/us/usc/t50/s4000/d" subsection {
+      num "d" "(d)"
+      heading "Application limitation"
+      content "This section shall not apply to the tax imposed on employees by " ["section 3101 of title 26" -> "/us/usc/t26/s3101"] "."
+      hash "cde1903a5736eb44c70eb5d5b8a11b7259b151f00383d69290d1c1bdb3dec1d1"
+    }
+    hash "93f616d47209888fdfc5325e2db22b52bc4484503c2de5ea024743d96170355c"
+  }
+  credit "(" ["Oct. 17, 1940, ch. 888" -> "/us/act/1940-10-17/ch888"] ", title V, § 510, as added " ["Pub. L. 108–189, § 1" -> "/us/pl/108/189/s1"] ", Dec. 19, 2003, " ["117 Stat. 2858" -> "/us/stat/117/2858"] ".)"
+  note "/us/usc/t50/s4000/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to section 570 of the former Appendix to this title prior to editorial reclassification and renumbering as this section."
+    hash "538549c14bb649c15da6d061ab4c97e80af26082d9c2fa605bbad4d2092b93dc"
+  }
+  note "/us/usc/t50/s4000/note/editorialNotes/act.1940-10-17.ch888/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 510 of " ["act Oct. 17, 1940, ch. 888" -> "/us/act/1940-10-17/ch888"] ", art. V, " ["54 Stat. 1189" -> "/us/stat/54/1189"] "; " ["Pub. L. 102–12, § 9(23)" -> "/us/pl/102/12/s9/23"] ", Mar. 18, 1991, " ["105 Stat. 41" -> "/us/stat/105/41"] ", related to leave of absence for homestead entrymen to perform farm labor, prior to the general amendment of this Act by " ["Pub. L. 108–189" -> "/us/pl/108/189"] "."
+    hash "a13d5ac92895e19e0b3ca2aef93f494c60d91893010a5cb0269c37d3fe6a9950"
+  }
+  note "/us/usc/t50/s4000/note/statutoryNotes/pl.108.189/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to any case not final before Dec. 19, 2003, see " ["section 3 of Pub. L. 108–189" -> "/us/pl/108/189/s3"] ", set out as a note under " ["section 3901 of this title" -> "/us/usc/t50/s3901"] "."
+    hash "c429ac18589b47ae91b8f03f29f7c9b288d25a6f39253502a8598cf46815916a"
+  }
+  layers {
+    operative "93f616d47209888fdfc5325e2db22b52bc4484503c2de5ea024743d96170355c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "eed1755e5ca71913638733195de23012b6d6736e619261d0113b40931b39a9e4"
+  }
+}

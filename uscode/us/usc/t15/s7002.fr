@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t15/s7002" {
+  within "/us/usc/t15/ch96/schI"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7002" section {
+    num "7002" "§ 7002."
+    heading "Exemption to preemption"
+    provision "/us/usc/t15/s7002/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "A State statute, regulation, or other rule of law may modify, limit, or supersede the provisions of " ["section 7001 of this title" -> "/us/usc/t15/s7001"] " with respect to State law only if such statute, regulation, or rule of law—"
+      provision "/us/usc/t15/s7002/a/1" paragraph {
+        num "1" "(1)"
+        content "constitutes an enactment or adoption of the Uniform Electronic Transactions Act as approved and recommended for enactment in all the States by the National Conference of Commissioners on Uniform State Laws in 1999, except that any exception to the scope of such Act enacted by a State under section 3(b)(4) of such Act shall be preempted to the extent such exception is inconsistent with this subchapter or subchapter II, or would not be permitted under paragraph (2)(A)(ii) of this subsection; or"
+        hash "a7b5fdc841cf4ed2fe2225d4aabe49e1122d75ef05541e738d8876aaa072a254"
+      }
+      provision "/us/usc/t15/s7002/a/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t15/s7002/a/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "specifies the alternative procedures or requirements for the use or acceptance (or both) of electronic records or electronic signatures to establish the legal effect, validity, or enforceability of contracts or other records, if—"
+          provision "/us/usc/t15/s7002/a/2/A/i" clause {
+            num "i" "(i)"
+            content "such alternative procedures or requirements are consistent with this subchapter and subchapter II; and"
+            hash "1efc919f7b8227518ea13b02ae832da37769d7a1e83aad330933c3c3a3d8703e"
+          }
+          provision "/us/usc/t15/s7002/a/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "such alternative procedures or requirements do not require, or accord greater legal status or effect to, the implementation or application of a specific technology or technical specification for performing the functions of creating, storing, generating, receiving, communicating, or authenticating electronic records or electronic signatures; and"
+            hash "14e29d838960daa0981c75fcdd32b2d83c546b90a409a42057db229b769619cd"
+          }
+          hash "381797c0271149b0ee0d8c679630eabbc20ae88b5217752e7a0d96c27951f167"
+        }
+        provision "/us/usc/t15/s7002/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "if enacted or adopted after June 30, 2000, makes specific reference to this chapter."
+          hash "37990dd554f4de3d9d2715ecfc59db3d2053fcb11a594ebcc191659c5c6234e4"
+        }
+        hash "401a32dc4949b37d3a375828e64fe3bf9aadc4257a53892f37084c16423855a4"
+      }
+      hash "b3e7be43a89851aed66b0f7f9c254648742f82f15f74fe0511e03df7d902c14c"
+    }
+    provision "/us/usc/t15/s7002/b" subsection {
+      num "b" "(b)"
+      heading "Exceptions for actions by States as market participants"
+      content "Subsection (a)(2)(A)(ii) shall not apply to the statutes, regulations, or other rules of law governing procurement by any State, or any agency or instrumentality thereof."
+      hash "7c4df44a70f796205989db611fabe466415ab3c447c29ccc6438979e30f17db3"
+    }
+    provision "/us/usc/t15/s7002/c" subsection {
+      num "c" "(c)"
+      heading "Prevention of circumvention"
+      content "Subsection (a) does not permit a State to circumvent this subchapter or subchapter II through the imposition of nonelectronic delivery methods under section 8(b)(2) of the Uniform Electronic Transactions Act."
+      hash "0b2b769b5348a90130aae8599a7248ac08263939327595b37a2cab243b966dbe"
+    }
+    hash "3df0d99b05271bdf5c96e6d4f9f5f071db26970f6d4bd2cf41e1d2540f842f03"
+  }
+  credit "(" ["Pub. L. 106–229, title I, § 102" -> "/us/pl/106/229/tI/s102"] ", June 30, 2000, " ["114 Stat. 467" -> "/us/stat/114/467"] ".)"
+  note "/us/usc/t15/s7002/note/statutoryNotes/pl.106.229/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 2000, with exceptions relating to record retention and certain loans, see " ["section 107 of Pub. L. 106–229" -> "/us/pl/106/229/s107"] ", set out as a note under " ["section 7001 of this title" -> "/us/usc/t15/s7001"] "."
+    hash "e8d036bbb54190dfc31bde33e77b008de43a6c6f9a4e000bd5ebf7d2fa3b8ac1"
+  }
+  layers {
+    operative "3df0d99b05271bdf5c96e6d4f9f5f071db26970f6d4bd2cf41e1d2540f842f03"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aecbe3e6bb1bfb29bd72e43df75387dd110394d0d273c92cb388a6dcdd1a359d"
+  }
+}

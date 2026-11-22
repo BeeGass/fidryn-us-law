@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t10/s1412" {
+  within "/us/usc/t10/stA/ptII/ch71"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1412" section {
+    num "1412" "§ 1412."
+    heading "Administrative provisions"
+    provision "/us/usc/t10/s1412/a" subsection {
+      num "a" "(a)"
+      heading "Rounding.—"
+      content "Amounts computed under this chapter, if not a multiple of $1, shall be rounded to the next lower multiple of $1."
+      hash "6b9a0cd8cf1265c81af8fb618ac7694a14dacff9e2fa374c1ce7126027f14eb1"
+    }
+    provision "/us/usc/t10/s1412/b" subsection {
+      num "b" "(b)"
+      heading "Payment Date.—"
+      content "Amounts of retired pay and retainer pay due a retired member of the uniformed services shall be paid on the first day of each month beginning after the month in which the right to such pay accrues."
+      hash "800c943db9a5583aac9335f5eedf024a7a0b52330132ea5665eb877616c5e5a5"
+    }
+    hash "cf80256bcaeb3ab2b6f4a3cc4831ed6d3bea90ddd778e6d4fc26420d425cff36"
+  }
+  credit "(Added " ["Pub. L. 99–348, title I, § 105" -> "/us/pl/99/348/tI/s105"] ", July 1, 1986, " ["100 Stat. 691" -> "/us/stat/100/691"] "; amended " ["Pub. L. 111–383, div. A, title VI, § 632(a)" -> "/us/pl/111/383/dA/tVI/s632/a"] ", (b)(1), Jan. 7, 2011, " ["124 Stat. 4240" -> "/us/stat/124/4240"] ".)"
+  note "/us/usc/t10/s1412/note/editorialNotes/pl.111.383/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2011—" ["Pub. L. 111–383, § 632(b)(1)" -> "/us/pl/111/383/s632/b/1"] ", substituted “Administrative provisions” for “Rounding to next lower dollar” in section catchline."
+    p ["Pub. L. 111–383, § 632(a)" -> "/us/pl/111/383/s632/a"] ", designated existing provisions as subsec. (a), inserted heading, and added subsec. (b)."
+    hash "7e5cf1190b580f7e4526c6435ada1832aaedd53b7e95d4959d8a39d2a4346322"
+  }
+  note "/us/usc/t10/s1412/note/statutoryNotes/pl.111.383/effective-date-of-2011-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2011 Amendment"
+    p ["Pub. L. 111–383, div. A, title VI, § 632(c)" -> "/us/pl/111/383/dA/tVI/s632/c"] ", Jan. 7, 2011, " ["124 Stat. 4240" -> "/us/stat/124/4240"] ", provided that:"
+    quoted "/us/pl/111/383/dA/tVI/s632/c" {
+      p "“Subsection (b) of " ["section 1412 of title 10" -> "/us/usc/t10/s1412"] ", United States Code, as added by subsection (a), shall apply beginning with the first month that begins more than 30 days after the date of the enactment of this Act [Jan. 7, 2011].”"
+    }
+    hash "0e90be65047fa6fe49fa3409aa1f25916445ad9f16daede0e0641860d678dc84"
+  }
+  layers {
+    operative "cf80256bcaeb3ab2b6f4a3cc4831ed6d3bea90ddd778e6d4fc26420d425cff36"
+    enacted "5988f2fe1c38c9361a8d9f0fd5cbf37717d351746bc2922c67c67d2b7f80fe58"
+    editorial "dce51662503022a77ccd4a1d20be36fa5d2f9748556ee0b0047a9a4e15730dec"
+  }
+}

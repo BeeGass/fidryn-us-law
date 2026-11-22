@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t43/s2101" {
+  within "/us/usc/t43/ch39"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s2101" section {
+    num "2101" "§ 2101."
+    heading "Findings"
+    chapeau "The Congress finds that—"
+    provision "/us/usc/t43/s2101/a" subsection {
+      num "a" "(a)"
+      content "States have the responsibility for management of a broad range of living and nonliving resources in State waters and submerged lands; and"
+      hash "152f118d3b3f46c0eff3407cece809e9074aef4c4c1f857aedffdf4216902b4d"
+    }
+    provision "/us/usc/t43/s2101/b" subsection {
+      num "b" "(b)"
+      content "included in the range of resources are certain abandoned shipwrecks, which have been deserted and to which the owner has relinquished ownership rights with no retention."
+      hash "c1dee95f9b608f35e6ca8628523ce57eab66ff6702ac5341a859465991645c1c"
+    }
+    hash "328bc12b29345ac2ec54fa8d8d9ff462ae020668d062faa8e290b67f7323e38c"
+  }
+  credit "(" ["Pub. L. 100–298, § 2" -> "/us/pl/100/298/s2"] ", Apr. 28, 1988, " ["102 Stat. 432" -> "/us/stat/102/432"] ".)"
+  note "/us/usc/t43/s2101/note/statutoryNotes/pl.100.298/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 100–298, § 1" -> "/us/pl/100/298/s1"] ", Apr. 28, 1988, " ["102 Stat. 432" -> "/us/stat/102/432"] ", provided that:"
+    quoted "/us/pl/100/298/s1" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Abandoned Shipwreck Act of 1987’.”"
+    }
+    hash "f011564fca4617142f3e58f2cb4851a0526ce1279711a35d94ba3f7089882edd"
+  }
+  layers {
+    operative "328bc12b29345ac2ec54fa8d8d9ff462ae020668d062faa8e290b67f7323e38c"
+    enacted "af0b039364687551199fdb318a6b9bdfe55b1c71b69d017457c7924466a03062"
+    editorial "b0bbf739c405ad6784439028d55bded2417dbb4d582b41636e7dc41c6469119d"
+  }
+}

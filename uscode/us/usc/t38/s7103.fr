@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t38/s7103" {
+  within "/us/usc/t38/ptV/ch71"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7103" section {
+    num "7103" "§ 7103."
+    heading "Reconsideration; correction of obvious errors"
+    provision "/us/usc/t38/s7103/a" subsection {
+      num "a" "(a)"
+      content "The decision of the Board determining a matter under " ["section 7102 of this title" -> "/us/usc/t38/s7102"] " is final unless the Chairman orders reconsideration of the decision in accordance with subsection (b). Such an order may be made on the Chairman’s initiative or upon motion of the claimant."
+      hash "fc18f2d2a51080ac628f66ea24015ec4d7981460f1697e740de68a2a6769e100"
+    }
+    provision "/us/usc/t38/s7103/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t38/s7103/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "Upon the order of the Chairman for reconsideration of the decision in a case, the case shall be referred—"
+        provision "/us/usc/t38/s7103/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "in the case of a matter originally decided by a single member of the Board, to a panel of not less than three members of the Board; or"
+          hash "82bdc4b1a94a1362d03b77ce6dfb4bfb34a0de1b6ac1e6bd8ceb24add7613357"
+        }
+        provision "/us/usc/t38/s7103/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "in the case of a matter originally decided by a panel of members of the Board, to an enlarged panel of the Board."
+          hash "c6625f0b6ca80829290c36828f781005e98d34a4d6f4dae5e4de60c2d222807e"
+        }
+        hash "b139b91defd8596df04d0789f9c5c531fb10711273f7f7d1ac8ecb994585a25e"
+      }
+      provision "/us/usc/t38/s7103/b/2" paragraph {
+        num "2" "(2)"
+        content "A panel referred to in paragraph (1) may not include the member, or any member of the panel, that made the decision subject to reconsideration."
+        hash "691d706432dbe2f757128a39413481084ee0d42f2331d72b9736a6aec86eb9c9"
+      }
+      provision "/us/usc/t38/s7103/b/3" paragraph {
+        num "3" "(3)"
+        content "A panel reconsidering a case under this subsection shall render its decision after reviewing the entire record before the Board. The decision of the panel shall be made by a majority vote of the members of the panel. The decision of the panel shall constitute the final decision of the Board."
+        hash "3a09fce17ce4da26891adec1adecf5c41dd0433896d1854649da680c1545b324"
+      }
+      hash "05232b9d666b1b54e46f255bb42e862ee4da11b4583c851a7f436c7b147fa9ca"
+    }
+    provision "/us/usc/t38/s7103/c" subsection {
+      num "c" "(c)"
+      content "The Board on its own motion may correct an obvious error in the record, without regard to whether there has been a motion or order for reconsideration."
+      hash "52e03fda2b64075c06ec118bb13ae02c06f9cc6c9d5153de0a37ec2c36b0d8e8"
+    }
+    hash "d14aac8fc72f13770cc21ef58551b40c11cafa5e7bf846fc85096c16c2355dc9"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1241" -> "/us/stat/72/1241"] ", § 4003; " ["Pub. L. 100–687, div. A, title II, § 202(a)" -> "/us/pl/100/687/dA/tII/s202/a"] ", Nov. 18, 1988, " ["102 Stat. 4110" -> "/us/stat/102/4110"] "; renumbered § 7103, " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; " ["Pub. L. 103–271, § 6(a)" -> "/us/pl/103/271/s6/a"] ", July 1, 1994, " ["108 Stat. 741" -> "/us/stat/108/741"] "; " ["Pub. L. 115–55, § 2" -> "/us/pl/115/55/s2"] "(o), Aug. 23, 2017, " ["131 Stat. 1111" -> "/us/stat/131/1111"] ".)"
+  note "/us/usc/t38/s7103/note/editorialNotes/pl.115.55/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Subsec. (b)(1). " ["Pub. L. 115–55" -> "/us/pl/115/55"] " substituted “decided” for “heard” in subpars. (A) and (B)."
+    p "1994—" ["Pub. L. 103–271" -> "/us/pl/103/271"] " amended section generally. Prior to amendment, text read as follows:"
+    p "“(a) Decisions by a section of the Board shall be made by a majority of the members of the section. The decision of the section is final unless the Chairman orders reconsideration of the case."
+    p "“(b) If the Chairman orders reconsideration in a case, the case shall upon reconsideration be heard by an expanded section of the Board. When a case is heard by an expanded section of the Board after such a motion for reconsideration, the decision of a majority of the members of the expanded section shall constitute the final decision of the Board."
+    p "“(c) Notwithstanding subsections (a) and (b) of this section, the Board on its own motion may correct an obvious error in the record.”"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4003 of this title" -> "/us/usc/t38/s4003"] " as this section."
+    p "1988—" ["Pub. L. 100–687" -> "/us/pl/100/687"] ", in amending section generally, added subsec. (a), struck out former subsec. (a) which provided that determination of section, when unanimous, be final determination of Board, added subsec. (b), struck out former subsec. (b) which provided that when there is disagreement among members of section, concurrence of Chairman with majority of members of section shall constitute final determination of Board, and added subsec. (c)."
+    hash "a4d27f560b0826a3e512251e054d8c772904568376e858fd6f9fafea0f9a21f3"
+  }
+  note "/us/usc/t38/s7103/note/statutoryNotes/pl.115.55/effective-date-of-2017-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2017 Amendment"
+    p "Amendment by " ["Pub. L. 115–55" -> "/us/pl/115/55"] " applicable to all claims for which the Secretary of Veterans Affairs provides notice of a decision under " ["section 5104 of this title" -> "/us/usc/t38/s5104"] " on or after the later of 540 days after Aug. 23, 2017, or 30 days after the date on which the Secretary submits to Congress a certification of certain capabilities of the Department of Veterans Affairs to carry out the new appeals system established by " ["Pub. L. 115–55" -> "/us/pl/115/55"] " and to address appeals of decisions on legacy claims, with provision for early applicability of the new appeals system to certain claims, see " ["section 2(x) of Pub. L. 115–55" -> "/us/pl/115/55/s2/x"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t38/s101"] ", and bracketed note thereunder."
+    hash "572ff2e6cdecfbaa4a4766ef40c0bbd2bef9c428d8d7f3e3eaa71ab6ed30c649"
+  }
+  note "/us/usc/t38/s7103/note/statutoryNotes/pl.100.687/effective-date-of-1988-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1988 Amendment"
+    p "Amendment by " ["Pub. L. 100–687" -> "/us/pl/100/687"] " effective Jan. 1, 1989, see " ["section 401(d) of Pub. L. 100–687" -> "/us/pl/100/687/s401/d"] ", set out as an Effective Date note under " ["section 7251 of this title" -> "/us/usc/t38/s7251"] "."
+    hash "2acbefaa90a9e0619bcd7ad18b2f754c826f67f8a541c38a8d42285a590bd8d4"
+  }
+  layers {
+    operative "d14aac8fc72f13770cc21ef58551b40c11cafa5e7bf846fc85096c16c2355dc9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9ed16e48e7bac8816f6d2d0a0da991d4e6ecfe50547a03d54ac2edafe4b9079d"
+  }
+}

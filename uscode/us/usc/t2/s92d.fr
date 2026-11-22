@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s92d" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s92d" section {
+    num "92d" "§ 92d."
+    heading "Transferred"
+    status transferred
+    hash "d76a15f6ef1e1dfc2498b3c1cf7a9d2b56377292f281cf7d6e748476e44ad8fe"
+  }
+  note "/us/usc/t2/s92d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 92d was editorially reclassified as " ["section 5326 of this title" -> "/us/usc/t2/s5326"] "."
+    hash "ef99f4d2911d8ec63f49a8feafd04da512d1619101116ad8112071927eb882e4"
+  }
+  layers {
+    operative "d76a15f6ef1e1dfc2498b3c1cf7a9d2b56377292f281cf7d6e748476e44ad8fe"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f07faa4345062cc711f07252f213a6acc8bdea356f505c77c796248b60f6092c"
+  }
+}

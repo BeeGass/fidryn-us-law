@@ -1,0 +1,66 @@
+edition 2
+module "/us/usc/t5/s5505" {
+  within "/us/usc/t5/ptIII/sptD/ch55/schI"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s5505" section {
+    num "5505" "§ 5505."
+    heading "Monthly pay periods; computation of pay"
+    chapeau "The pay period for an individual in the service of the United States whose pay is monthly or annual covers one calendar month, and the following rules for division of time and computation of pay for services performed govern:"
+    provision "/us/usc/t5/s5505/1" paragraph {
+      num "1" "(1)"
+      content "A month’s pay is one-twelfth of a year’s pay."
+      hash "7cb9319e56f80d713c4a878ffeec55c66527b09e29643929e8743be669f993a3"
+    }
+    provision "/us/usc/t5/s5505/2" paragraph {
+      num "2" "(2)"
+      content "A day’s pay is one-thirtieth of a month’s pay."
+      hash "77854cfbc9a0fb65f65702dd6789861d2a098d6521ac54929c14d28e4c11dee5"
+    }
+    provision "/us/usc/t5/s5505/3" paragraph {
+      num "3" "(3)"
+      content "The 31st day of a calendar month is ignored in computing pay, except that one day’s pay is forfeited for one day’s unauthorized absence on the 31st day of a calendar month."
+      hash "93509f63154d1242f95664e4bdc7a3f1aefa15fe5c973c79ed38f0856cd76016"
+    }
+    provision "/us/usc/t5/s5505/4" paragraph {
+      num "4" "(4)"
+      content "For each day of the month elapsing before entering the service, one day’s pay is deducted from the first month’s pay of the individual."
+      hash "bdc151a5f7794a79cecd51a9b98f9ad98ffd96a327a7fd2d463b3f20912e9dc4"
+    }
+    continuation "This section does not apply to an employee whose pay is computed under " ["section 5504(b) of this title" -> "/us/usc/t5/s5504/b"] "."
+    hash "455522c3102e7d6eb880031b69e9b7ac7bbea83c796ba58e542a3d0c391cf46f"
+  }
+  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 476" -> "/us/stat/80/476"] ".)"
+  note "/us/usc/t5/s5505/note/ungrouped/nolaw/h.3eb29c544520f150" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Derivation"
+        th "U.S. Code"
+        th {
+          p "Revised Statutes and"
+          p "Statutes at Large"
+        }
+      }
+      body {
+        td ""
+        td "5 U.S.C. 84."
+        td {
+          p "June 30, 1906, ch. 3914, § 6, 34 Stat. 763."
+          p "June 30, 1945, ch. 212, § 604(c) (2d sentence), 59 Stat. 303."
+        }
+      }
+    }
+    p "Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report."
+    hash "3eb29c544520f150805a39ad1f60a7578aead66e5442e859faa69147fbb5f563"
+  }
+  layers {
+    operative "455522c3102e7d6eb880031b69e9b7ac7bbea83c796ba58e542a3d0c391cf46f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2aa17eb327e74a29949869e224a67c943a465989282137e3f5ae71bed98e26e7"
+  }
+}

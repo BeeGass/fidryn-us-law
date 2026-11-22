@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t46/s109" {
+  within "/us/usc/t46/stI/ch1"
+  source "usc46.xml"
+  positive_law true
+  provision "/us/usc/t46/s109" section {
+    num "109" "§ 109."
+    heading "Foreign commerce or trade"
+    provision "/us/usc/t46/s109/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "In this title, the terms “foreign commerce” and “foreign trade” mean commerce or trade between a place in the United States and a place in a foreign country."
+      hash "763458d340852ef88d027aca6793ff574b8ca12041e691871c19fd63330b59f2"
+    }
+    provision "/us/usc/t46/s109/b" subsection {
+      num "b" "(b)"
+      heading "Capital Construction Funds and Construction-Differential Subsidies.—"
+      content "In the context of capital construction funds under chapter 535 of this title, and in the context of construction-differential subsidies under title V of the Merchant Marine Act, 1936, the terms “foreign commerce” and “foreign trade” also include, in the case of liquid and dry bulk cargo carrying services, trading between foreign ports in accordance with normal commercial bulk shipping practices in a manner that will permit bulk vessels of the United States to compete freely with foreign bulk vessels in their operation or competition for charters, subject to regulations prescribed by the Secretary of Transportation."
+      hash "62d977d1570788aff36a4b0d649f2aebfb8b25e2acc629402e3675ece76eaa87"
+    }
+    hash "220f421dbf719e4a262c1a671ea7dc71c5003b9cef3f46a9e2be041db5bace4b"
+  }
+  credit "(" ["Pub. L. 109–304, § 4" -> "/us/pl/109/304/s4"] ", Oct. 6, 2006, " ["120 Stat. 1487" -> "/us/stat/120/1487"] ".)"
+  note "/us/usc/t46/s109/note/ungrouped/nolaw/h.2f3cb5e138b1ee5d" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "109"
+        td "46 App.:1244(a)."
+        td "June 29, 1936, ch. 858, title IX, § 905(a), 49 Stat. 2016; June 23, 1938, ch. 600, § 39(a), 52 Stat. 964; Pub. L. 91–469, § 28, Oct. 21, 1970, 84 Stat. 1034; Pub. L. 92–402, § 2, Aug. 22, 1972, 86 Stat. 617; Pub. L. 97–31, § 12(133)(A), Aug. 6, 1981, 95 Stat. 165."
+      }
+    }
+    p "In subsection (a), the words “its Territories or possessions, or the District of Columbia” are omitted because of the definition of “United States” in this chapter."
+    hash "2f3cb5e138b1ee5da03e1b56539d9fb809cd96746764bee8d4eb6893c5ca135b"
+  }
+  note "/us/usc/t46/s109/note/editorialNotes/act.1936-06-29.ch858/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Merchant Marine Act, 1936, referred to in subsec. (b), is " ["act June 29, 1936, ch. 858" -> "/us/act/1936-06-29/ch858"] ", " ["49 Stat. 1985" -> "/us/stat/49/1985"] ". Title V of the Act enacted provisions set out as notes under " ["section 53101 of this title" -> "/us/usc/t46/s53101"] ". For complete classification of this Act to the Code, see Short Title of 1936 Amendment note set out under " ["section 101 of this title" -> "/us/usc/t46/s101"] " and Tables."
+    hash "6e0933716960f96e18dd96321da58e5eb176b732b592829781c3138eafc74932"
+  }
+  definition "/us/usc/t46/s109/a" {
+    term "foreign commerce"
+    term "foreign trade"
+    kind means
+    words "In this title"
+    region "/us/usc/t46"
+    basis enacted
+  }
+  definition "/us/usc/t46/s109/b" {
+    term "foreign commerce"
+    term "foreign trade"
+    kind includes
+    words unstated
+    condition "In the context of capital construction funds under chapter 535 of this title, and in the context of construction-differential subsidies under title V of the Merchant Marine Act, 1936"
+    basis unresolved
+  }
+  layers {
+    operative "220f421dbf719e4a262c1a671ea7dc71c5003b9cef3f46a9e2be041db5bace4b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a85147b2763b66721d5e9f923da223559e60307b32957718254bed0f9a36ea2d"
+  }
+}

@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t5/s105" {
+  within "/us/usc/t5/ptI/ch1"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s105" section {
+    num "105" "§ 105."
+    heading "Executive agency"
+    content "For the purpose of this title, “Executive agency” means an Executive department, a Government corporation, and an independent establishment."
+    hash "e269ffb2bcf4b2cdf544c29afd3bc617621d8d5c0b1fa9927170321903032d59"
+  }
+  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 379" -> "/us/stat/80/379"] ".)"
+  note "/us/usc/t5/s105/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "The section is supplied to avoid the necessity for defining “Executive agency” each time it is used in this title."
+    hash "6b34a14772c9b4290d0fac7f9372917896a6d8761d2a6d396a42d0fa22486328"
+  }
+  definition "/us/usc/t5/s105" {
+    term "Executive agency"
+    kind means
+    words "For the purpose of this title"
+    region "/us/usc/t5"
+    basis enacted
+  }
+  layers {
+    operative "e269ffb2bcf4b2cdf544c29afd3bc617621d8d5c0b1fa9927170321903032d59"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b7226eabc6fc0b318e31f168bb6f1244a10cf94adeb5cd6efe08305f9a029994"
+  }
+}

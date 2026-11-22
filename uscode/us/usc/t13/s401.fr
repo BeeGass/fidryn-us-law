@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t13/s401" {
+  within "/us/usc/t13/ch10"
+  source "usc13.xml"
+  positive_law true
+  provision "/us/usc/t13/s401" section {
+    num "401" "§ 401."
+    heading "Exchange of census information with Bureau of Economic Analysis"
+    provision "/us/usc/t13/s401/a" subsection {
+      num "a" "(a)"
+      heading "Exchange of Information.—"
+      content "The Bureau of the Census shall exchange with the Bureau of Economic Analysis of the Department of Commerce information collected under this title, and under the International Investment and Trade in Services Survey Act, that pertains to any business enterprise that is operating in the United States, if the Secretary of Commerce determines such information is appropriate to augment and improve the quality of data collected under the International Investment and Trade in Services Survey Act. Information provided to the Bureau of Economic Analysis by the Bureau of the Census shall be only those data collected directly from respondents by the Bureau of the Census."
+      hash "277d6083e07aef151452a6fd7d8c4b3a996206b3660159a8b74e83f7192e1ce1"
+    }
+    provision "/us/usc/t13/s401/b" subsection {
+      num "b" "(b)"
+      heading "Requests for Information.—"
+      content "The Director of the Bureau requesting information under this section shall make the request in writing and shall certify that the information will be used only for statistical activities performed to improve the quality of data collected under the authority of title 13, United States Code, and the International Investment and Trade in Services Survey Act."
+      hash "89481160b0f6b99bea58c54285af071f8dba06d27ce3afcbd5b123829890ec9c"
+    }
+    provision "/us/usc/t13/s401/c" subsection {
+      num "c" "(c)"
+      heading "Definition.—"
+      content "As used in subsection (a), the terms “business enterprise” and “United States” have the meanings given those terms in section 3 of the International Investment and Trade in Services Survey Act."
+      hash "3885919add55b2ea29679c024b4f61c7d315ce990fa2f16582f7ac3a7cd8d83a"
+    }
+    hash "f0a48531595968398323214a3d26a7956bb881ad8ce895cc3cab899b54aea947"
+  }
+  credit "(Added " ["Pub. L. 101–533, § 5(a)" -> "/us/pl/101/533/s5/a"] ", Nov. 7, 1990, " ["104 Stat. 2347" -> "/us/stat/104/2347"] ".)"
+  note "/us/usc/t13/s401/note/editorialNotes/pl.94.472/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The International Investment and Trade in Services Survey Act, referred to in text, is " ["Pub. L. 94–472" -> "/us/pl/94/472"] ", Oct. 11, 1976, " ["90 Stat. 2059" -> "/us/stat/90/2059"] ", which is classified generally to chapter 46 (§ 3101 et seq.) of Title 22, Foreign Relations and Intercourse. Section 3 of the Act is classified to " ["section 3102 of Title 22" -> "/us/usc/t22/s3102"] ". For complete classification of this Act to the Code, see Short Title note set out under " ["section 3101 of Title 22" -> "/us/usc/t22/s3101"] " and Tables."
+    hash "7834f7f7a13e62ed65f9a3357eb884af6e57eaa2f44daac98d20244a55296c1c"
+  }
+  definition "/us/usc/t13/s401/c" {
+    term "business enterprise"
+    term "United States"
+    kind borrowed
+    words "As used in subsection (a)"
+    basis unresolved
+    borrowed_words "section 3 of the International Investment and Trade in Services Survey Act"
+  }
+  layers {
+    operative "f0a48531595968398323214a3d26a7956bb881ad8ce895cc3cab899b54aea947"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "403b98a46e4f8a625314cf96e154575947ae4ce4dd673c02f2b6597262d1fcb5"
+  }
+}

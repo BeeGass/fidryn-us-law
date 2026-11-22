@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t10/s12101" {
+  within "/us/usc/t10/stE/ptII/ch1203"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12101" section {
+    num "12101" "§ 12101."
+    heading "Definition"
+    content "In this chapter, the term “enlistment” means original enlistment or reenlistment."
+    hash "f9bb9bc5da057b7f4fc8744b2ca271a6e98a3465311fd41589a931f687ed537b"
+  }
+  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1662(b)(1)" -> "/us/pl/103/337/dA/tXVI/s1662/b/1"] ", Oct. 5, 1994, " ["108 Stat. 2988" -> "/us/stat/108/2988"] ".)"
+  note "/us/usc/t10/s12101/note/statutoryNotes/pl.103.337/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Dec. 1, 1994, except as otherwise provided, see " ["section 1691 of Pub. L. 103–337" -> "/us/pl/103/337/s1691"] ", set out as a note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "759be3f6557d4312ec8a7631c7928e106dbc2c966ad612a7ce42addf1068dfb4"
+  }
+  definition "/us/usc/t10/s12101" {
+    term "enlistment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stE/ptII/ch1203"
+    basis enacted
+  }
+  layers {
+    operative "f9bb9bc5da057b7f4fc8744b2ca271a6e98a3465311fd41589a931f687ed537b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ad652fa7a1230138891c3c099a13d000755fa55c7f9195508640aab0830ffb0b"
+  }
+}

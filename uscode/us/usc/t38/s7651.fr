@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t38/s7651" {
+  within "/us/usc/t38/ptV/ch76/schV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7651" section {
+    num "7651" "§ 7651."
+    heading "Authority for program"
+    provision "/us/usc/t38/s7651/a" subsection {
+      num "a" "(a)"
+      content "As part of the Educational Assistance Program, the Secretary of Veterans Affairs may select qualified individuals to receive assistance under this subchapter."
+      hash "f706756d91a29cb5f1228719ab17d71e337e178b45e052f820f14cf178b85d4c"
+    }
+    provision "/us/usc/t38/s7651/b" subsection {
+      num "b" "(b)"
+      content "To be eligible to receive assistance under this subchapter, an individual must be accepted for enrollment or be enrolled as a full-time student at a qualifying educational institution in a course of education or training that is approved by the Secretary and that leads toward completion of a degree in a health profession involving direct patient care or care incident to direct patient care."
+      hash "3294232d5f052cb97097e009dcb52f6ede8223b848a7edb2fad7fe3be79de8ff"
+    }
+    hash "583bf549cf6e67c46c000f5d6d07b815a2b27062bb6d828ea8bc5a1ccbefb784"
+  }
+  credit "(Added " ["Pub. L. 101–366, title II, § 205(a)(1)" -> "/us/pl/101/366/tII/s205/a/1"] ", Aug. 15, 1990, " ["104 Stat. 439" -> "/us/stat/104/439"] ", § 4351; renumbered § 7651, " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ".)"
+  note "/us/usc/t38/s7651/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 4351 of this title" -> "/us/usc/t38/s4351"] " as this section."
+    hash "824855fb1bead4e492ae28909b9baaa92af5b01a4494a68c93c2d9fb4bc8085d"
+  }
+  layers {
+    operative "583bf549cf6e67c46c000f5d6d07b815a2b27062bb6d828ea8bc5a1ccbefb784"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "289048e0e6b6ccb2ae8eb4558bd769bdfdcfb2330957a6d8be88c2249f01189f"
+  }
+}

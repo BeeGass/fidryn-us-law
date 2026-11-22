@@ -1,0 +1,97 @@
+edition 2
+module "/us/usc/t10/s120" {
+  within "/us/usc/t10/stA/ptI/ch2"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s120" section {
+    num "120" "§ 120."
+    heading "Department of Defense executive aircraft controlled by Secretaries of military departments"
+    provision "/us/usc/t10/s120/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary of Defense shall ensure that the Chief of the Air Force Special Air Mission Office is given the responsibility for coordination of scheduling all Department of Defense executive aircraft controlled by the Secretaries of the military departments in order to support required use travelers."
+      hash "446a71a3b6172a5ea3466fd51de2a4581a735a4fce7e89dbbd6d9587ff1788e8"
+    }
+    provision "/us/usc/t10/s120/b" subsection {
+      num "b" "(b)"
+      heading "Responsibilities.—"
+      provision "/us/usc/t10/s120/b/1" paragraph {
+        num "1" "(1)"
+        content "Not later than 180 days after the date of the enactment of this section, the Secretary of each of the military departments shall execute a memorandum of understanding with the Air Force Special Air Mission Office regarding oversight and management of executive aircraft controlled by that military department."
+        hash "1102106f54e9b3c42b997fcc8b06f92a8393e9b648592f9735a958e9d07236be"
+      }
+      provision "/us/usc/t10/s120/b/2" paragraph {
+        num "2" "(2)"
+        content "The Secretary of Defense shall be responsible for prioritizing travel when requests exceed available executive airlift capability."
+        hash "26aee7e3b15f18d0e62121a5f8214dee3a5582e91516cc64046e725fd781637a"
+      }
+      provision "/us/usc/t10/s120/b/3" paragraph {
+        num "3" "(3)"
+        content "The Secretary of a military department shall maintain overall authority for scheduling the required use travelers of that military department on executive aircraft controlled by the Secretary. When an executive aircraft controlled by the Secretary of a military department is not supporting required use travelers of that military department, the Secretary of the military department shall make such executive aircraft available for scheduling of other required use travelers."
+        hash "55e591956858ba1d07502d4e99a1e5d2e97eaa6bc73e4fde41a01b56ac011b3d"
+      }
+      hash "d5e22b959ceafe94ea417c4359080183ec7f1506715733fedb51cbad9515fbc9"
+    }
+    provision "/us/usc/t10/s120/c" subsection {
+      num "c" "(c)"
+      heading "Limitations.—"
+      provision "/us/usc/t10/s120/c/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of Defense may not establish a new command and control organization to support aircraft."
+        hash "ab38a4465339fd1d893458dfa766a8f35b20dd13db1947e3c072f1f08c52b937"
+      }
+      provision "/us/usc/t10/s120/c/2" paragraph {
+        num "2" "(2)"
+        content "No executive aircraft controlled by the Secretary of a military department may be permanently stationed at any location without a required use traveler without the approval of the Secretary of Defense."
+        hash "0793adb27a1e3d508206cadbbc8155a623776b3d52436fd7979b06e930e0b220"
+      }
+      hash "09a983b751cea376e49aaea2a034ed419e3d5d626283e1884a86db4d9f0fe9c4"
+    }
+    provision "/us/usc/t10/s120/d" subsection {
+      num "d" "(d)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s120/d/1" paragraph {
+        num "1" "(1)"
+        content "The term “required use traveler” has the meaning given such term in Department of Defense directive 4500.56, as in effect on the date of the enactment of this section."
+        hash "ddeb2d0747494a04ba7ea443de4c98f2a7ee851c91832f16d997da069b958492"
+      }
+      provision "/us/usc/t10/s120/d/2" paragraph {
+        num "2" "(2)"
+        content "The term “executive aircraft” has the meaning given such term in Department of Defense directive 4500.43, as in effect on the date of the enactment of this section."
+        hash "8ac2d2e2ab03ad930cdcfea2586c41327cf4127721bb9f82676551f35d97247a"
+      }
+      hash "e837e8fa02f0d70bfabf7fee8c58ee9e66d74a63e6faff2eca29bfbd251b5931"
+    }
+    hash "6659cca396bc9b0caf69a355ed82c5265647baca23f9aed319d992b2518be8af"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title X, § 1051(a)" -> "/us/pl/116/92/dA/tX/s1051/a"] ", Dec. 20, 2019, " ["133 Stat. 1590" -> "/us/stat/133/1590"] ".)"
+  note "/us/usc/t10/s120/note/editorialNotes/pl.116.92/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of this section, referred to in subsecs. (b) and (d), is the date of enactment of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", which was approved Dec. 20, 2019."
+    hash "ecd037d46b9ad520e5518f6463066b2c230c944a2f545a3d9f6341eaf206cbf0"
+  }
+  definition "/us/usc/t10/s120/d/1" {
+    term "required use traveler"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s120"
+    basis enacted
+    borrowed_words "Department of Defense directive 4500.56, as in effect on the date of the enactment of this section"
+  }
+  definition "/us/usc/t10/s120/d/2" {
+    term "executive aircraft"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s120"
+    basis enacted
+    borrowed_words "Department of Defense directive 4500.43, as in effect on the date of the enactment of this section"
+  }
+  layers {
+    operative "6659cca396bc9b0caf69a355ed82c5265647baca23f9aed319d992b2518be8af"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "383434ab330dbd4de5f3b43078ca030b1880ebcd3434a46769fa8dfc2e985044"
+  }
+}

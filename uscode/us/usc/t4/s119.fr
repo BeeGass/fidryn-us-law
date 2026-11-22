@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t4/s119" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s119" section {
+    num "119" "§ 119."
+    heading "Electronic databases for nationwide standard numeric jurisdictional codes"
+    provision "/us/usc/t4/s119/a" subsection {
+      num "a" "(a)"
+      heading "Electronic Database.—"
+      provision "/us/usc/t4/s119/a/1" paragraph {
+        num "1" "(1)"
+        heading "Provision of database.—"
+        content "A State may provide an electronic database to a home service provider or, if a State does not provide such an electronic database to home service providers, then the designated database provider may provide an electronic database to a home service provider."
+        hash "a6ee833c9a0c342ea607bb90bfcf61b86053a7164a80e1b4fef3ffa28769a6aa"
+      }
+      provision "/us/usc/t4/s119/a/2" paragraph {
+        num "2" "(2)"
+        heading "Format.—"
+        provision "/us/usc/t4/s119/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "Such electronic database, whether provided by the State or the designated database provider, shall be provided in a format approved by the American National Standards Institute’s Accredited Standards Committee X12, that, allowing for de minimis deviations, designates for each street address in the State, including to the extent practicable, any multiple postal street addresses applicable to one street location, the appropriate taxing jurisdictions, and the appropriate code for each taxing jurisdiction, for each level of taxing jurisdiction, identified by one nationwide standard numeric code."
+          hash "8b435c961b36d8fc853ceeb7474a93fe241c8ed33b89dcbeac7cbc57ba6724c2"
+        }
+        provision "/us/usc/t4/s119/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "Such electronic database shall also provide the appropriate code for each street address with respect to political subdivisions which are not taxing jurisdictions when reasonably needed to determine the proper taxing jurisdiction."
+          hash "09326958ad1d17962f291e7637b465bd2cc3805ca7a4fa6c79585d7bc4633bd6"
+        }
+        provision "/us/usc/t4/s119/a/2/C" subparagraph {
+          num "C" "(C)"
+          content "The nationwide standard numeric codes shall contain the same number of numeric digits with each digit or combination of digits referring to the same level of taxing jurisdiction throughout the United States using a format similar to FIPS 55–3 or other appropriate standard approved by the Federation of Tax Administrators and the Multistate Tax Commission, or their successors. Each address shall be provided in standard postal format."
+          hash "a3af6878c4188deb30c0d56c43fc2669f05de29e49963d8416635bc0ec4a8677"
+        }
+        hash "c6947c4ffdadb1a902ed4d64663200e2564863ebab2d832082a7ae0f79894d1d"
+      }
+      hash "44965f8d661722a01eca690999a90746f42d2db60ce31d52e0b9ae6d609604cd"
+    }
+    provision "/us/usc/t4/s119/b" subsection {
+      num "b" "(b)"
+      heading "Notice; Updates.—"
+      content "A State or designated database provider that provides or maintains an electronic database described in subsection (a) shall provide notice of the availability of the then current electronic database, and any subsequent revisions thereof, by publication in the manner normally employed for the publication of informational tax, charge, or fee notices to taxpayers in such State."
+      hash "b06a94f6247b4773ea77018e77a2db45da8ff7052c715eaf2e668218105b91af"
+    }
+    provision "/us/usc/t4/s119/c" subsection {
+      num "c" "(c)"
+      heading "User Held Harmless.—"
+      content "A home service provider using the data contained in an electronic database described in subsection (a) shall be held harmless from any tax, charge, or fee liability that otherwise would be due solely as a result of any error or omission in such database provided by a State or designated database provider. The home service provider shall reflect changes made to such database during a calendar quarter not later than 30 days after the end of such calendar quarter for each State that issues notice of the availability of an electronic database reflecting such changes under subsection (b)."
+      hash "443c4dcdf4f77cea3394005b581c8aed61dba8f4c53f3c241dca3422c7eb112a"
+    }
+    hash "adca0d1d7176c9d8d6d579e4af86b78679fbfb22398bf6c5e27a7ed19ed0728b"
+  }
+  credit "(Added " ["Pub. L. 106–252, § 2(a)" -> "/us/pl/106/252/s2/a"] ", July 28, 2000, " ["114 Stat. 627" -> "/us/stat/114/627"] ".)"
+  note "/us/usc/t4/s119/note/statutoryNotes/pl.106.252/effective-date-application-of-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date; Application of Amendment"
+    p "Section effective July 28, 2000, and applicable only to customer bills issued after the first day of the first month beginning more than 2 years after July 28, 2000, see " ["section 3 of Pub. L. 106–252" -> "/us/pl/106/252/s3"] ", set out as a note under " ["section 116 of this title" -> "/us/usc/t4/s116"] "."
+    hash "209b4d3d3efab7d27ddd9f267274575fb7c8613bbd8afa6dadc68ea1a88028ee"
+  }
+  layers {
+    operative "adca0d1d7176c9d8d6d579e4af86b78679fbfb22398bf6c5e27a7ed19ed0728b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f995892e61e7762460b3957f558e1de7d163953f0f08db253fba00665ab5009c"
+  }
+}

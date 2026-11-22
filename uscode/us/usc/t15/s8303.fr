@@ -1,0 +1,48 @@
+edition 2
+module "/us/usc/t15/s8303" {
+  within "/us/usc/t15/ch109/schI/ptA"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s8303" section {
+    num "8303" "§ 8303."
+    heading "Abusive swaps"
+    chapeau "The Commodity Futures Trading Commission or the Securities and Exchange Commission, or both, individually may, by rule or order—"
+    provision "/us/usc/t15/s8303/1" paragraph {
+      num "1" "(1)"
+      chapeau "collect information as may be necessary concerning the markets for any types of—"
+      provision "/us/usc/t15/s8303/1/A" subparagraph {
+        num "A" "(A)"
+        content "swap (as defined in " ["section 1a of title 7" -> "/us/usc/t7/s1a"] "); or"
+        hash "a832cf0172a62046f65ee9ec1edbc5ca458cd1357a9cf22b7394a729d2a8882d"
+      }
+      provision "/us/usc/t15/s8303/1/B" subparagraph {
+        num "B" "(B)"
+        content "security-based swap (as defined in " ["section 1a of title 7" -> "/us/usc/t7/s1a"] "); and"
+        hash "77f5f1ad832dcf70d932b59db5f2abbb1d02cf1a1f331f6259749a05b765d251"
+      }
+      hash "288c8fcbfc203fa31511f23d9fe999b2d1e7503cad5c044010ca16db01bf4a7a"
+    }
+    provision "/us/usc/t15/s8303/2" paragraph {
+      num "2" "(2)"
+      chapeau "issue a report with respect to any types of swaps or security-based swaps that the Commodity Futures Trading Commission or the Securities and Exchange Commission determines to be detrimental to—"
+      provision "/us/usc/t15/s8303/2/A" subparagraph {
+        num "A" "(A)"
+        content "the stability of a financial market; or"
+        hash "f975f0649c5a4a1c2adaf9c2c0c5e175326551713f2f73c740ae968afd67fe87"
+      }
+      provision "/us/usc/t15/s8303/2/B" subparagraph {
+        num "B" "(B)"
+        content "participants in a financial market."
+        hash "ef9ba30b238cd121ac7f9936b3ecda7252e15d7762cc47a352697c863d15fedd"
+      }
+      hash "5eec1fd33fa7322a734dbeaf6fc8f6e92275a3da9301e6cd5300a46b8ac071e9"
+    }
+    hash "1bf80a635e42e2e895580980ae86bd976eaf40aa73c451a11465aad02f82bc22"
+  }
+  credit "(" ["Pub. L. 111–203, title VII, § 714" -> "/us/pl/111/203/tVII/s714"] ", July 21, 2010, " ["124 Stat. 1647" -> "/us/stat/124/1647"] ".)"
+  layers {
+    operative "1bf80a635e42e2e895580980ae86bd976eaf40aa73c451a11465aad02f82bc22"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ce9a2d655ffcbdbec74df73b0030eaf59f374eaf362da297cb544d8e47fff24b"
+  }
+}

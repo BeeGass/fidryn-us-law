@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t11/s762" {
+  within "/us/usc/t11/ch7/schIV"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s762" section {
+    num "762" "§ 762."
+    heading "Notice to the Commission and right to be heard"
+    provision "/us/usc/t11/s762/a" subsection {
+      num "a" "(a)"
+      content "The clerk shall give the notice required by " ["section 342 of this title" -> "/us/usc/t11/s342"] " to the Commission."
+      hash "44f5f0137c589f930862ea35c04a01fea5a6a9862655fe0fd547987c1759debd"
+    }
+    provision "/us/usc/t11/s762/b" subsection {
+      num "b" "(b)"
+      content "The Commission may raise and may appear and be heard on any issue in a case under this chapter."
+      hash "18656f99bc88f24b3bbf6e63cd8cd2cf88bea9c49bd2dad21c12092504a25fa9"
+    }
+    hash "e9c7b6967e90eaefa8eef1112a09be8cf2ac7aefd85ee8ed75df4937ca977de2"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2618" -> "/us/stat/92/2618"] ".)"
+  note "/us/usc/t11/s762/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s762/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 762 provides that the Commission shall be given such notice as is appropriate of an order for relief in a bankruptcy case and that the Commission may raise and may appear and may be heard on any issue in case involving a commodity broker liquidation."
+    hash "851a8488239b2de2a9ebaf03b56471e2b0081e74179dbdb9189a95e424105b07"
+  }
+  layers {
+    operative "e9c7b6967e90eaefa8eef1112a09be8cf2ac7aefd85ee8ed75df4937ca977de2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6a72c53a4271e6917aa50ad64965adf96c1a4fca7cda36c609b964242cbb87d0"
+  }
+}

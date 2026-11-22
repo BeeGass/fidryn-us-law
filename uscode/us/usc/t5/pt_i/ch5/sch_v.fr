@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t5/ptI/ch5/schV" {
+  within "/us/usc/t5/ptI/ch5"
+  source "usc05.xml"
+  positive_law true
+  container "/us/usc/t5/ptI/ch5/schV" subchapter {
+    num "V" "SUBCHAPTER V—"
+    heading "ADMINISTRATIVE CONFERENCE OF THE UNITED STATES"
+    member "/us/usc/t5/s591"
+    member "/us/usc/t5/s592"
+    member "/us/usc/t5/s593"
+    member "/us/usc/t5/s594"
+    member "/us/usc/t5/s595"
+    member "/us/usc/t5/s596"
+    hash "64a449ce2db169e5341d147e2404654ccced082f1469117377d4964fc7d3bed3"
+  }
+  note "/us/usc/t5/ptI/ch5/schV/note/editorialNotes/pl.102.354/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1992—" ["Pub. L. 102–354, § 2(1)" -> "/us/pl/102/354/s2/1"] ", Aug. 26, 1992, " ["106 Stat. 944" -> "/us/stat/106/944"] ", redesignated subchapter III of this chapter as this subchapter."
+    hash "90f854d52eb56692c68cf4f962745889757080267bd0c6e664165eb5626edbd0"
+  }
+  note "/us/usc/t5/ptI/ch5/schV/note/statutoryNotes/pl.104.52/termination-of-administrative-conference-of-united-states" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Termination of Administrative Conference of United States"
+    p ["Pub. L. 104–52, title IV" -> "/us/pl/104/52/tIV"] ", Nov. 19, 1995, " ["109 Stat. 480" -> "/us/stat/109/480"] ", authorized $600,000 for the prompt and orderly termination of the Administrative Conference of the United States by Feb. 1, 1996."
+    hash "dcce49d1f808b62125f5ac6a60e95515a2934129c7c211fd11eb858a49f4800d"
+  }
+  layers {
+    operative "64a449ce2db169e5341d147e2404654ccced082f1469117377d4964fc7d3bed3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "451635311959d72c3d065c5888fbd7414c609d5d69cf92d5bc51517818dcd27c"
+  }
+}

@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t15/s4110" {
+  within "/us/usc/t15/ch67"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s4110" section {
+    num "4110" "§ 4110."
+    heading "Authorization of appropriations; new spending authority"
+    provision "/us/usc/t15/s4110/a" subsection {
+      num "a" "(a)"
+      content "There are authorized to be appropriated such sums as may be necessary for carrying out this chapter."
+      hash "f85db01f22144163f581f39fd065a6c27197a16fa7fc1dc1166ff6af613fc1e4"
+    }
+    provision "/us/usc/t15/s4110/b" subsection {
+      num "b" "(b)"
+      content "Any new spending authority (within the meaning of " ["section 651 of title 2" -> "/us/usc/t2/s651"] ") which is provided under this chapter shall be effective for any fiscal year only to such extent or in such amounts as may be provided in appropriation Acts."
+      hash "8a6e90f64e493a91868ecb1c489ba01ba3592a3926beb37955a20ed782530753"
+    }
+    hash "d7aa4116832904a7c2222ce46ea3080439c57ed8eda36c088706ab3520df7caa"
+  }
+  credit "(" ["Pub. L. 98–373, title I, § 111" -> "/us/pl/98/373/tI/s111"] ", July 31, 1984, " ["98 Stat. 1248" -> "/us/stat/98/1248"] ".)"
+  layers {
+    operative "d7aa4116832904a7c2222ce46ea3080439c57ed8eda36c088706ab3520df7caa"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f50a60f8cd6d2729f40e3cce1541cc8a571d9319b1816b03b66414ae3dadb6cc"
+  }
+}

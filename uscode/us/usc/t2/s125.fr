@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s125" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s125" section {
+    num "125" "§ 125."
+    heading "Transferred"
+    status transferred
+    hash "d79e088bd658c1bd8ba23f4169c081d0b9823fb27ad12c50c0dc028dceae40b8"
+  }
+  note "/us/usc/t2/s125/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 125 was editorially reclassified as " ["section 4553 of this title" -> "/us/usc/t2/s4553"] "."
+    hash "2b83a8b27b0ee91bb6a800c17bda7bef4ecbf79728c7d060db7b2e089e007feb"
+  }
+  layers {
+    operative "d79e088bd658c1bd8ba23f4169c081d0b9823fb27ad12c50c0dc028dceae40b8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3240ddd13515f55284296c26e1ff318aeb451dfa463b65c21258b4da4e3ee157"
+  }
+}

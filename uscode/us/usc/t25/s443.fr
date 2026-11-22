@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s443" {
+  within "/us/usc/t25/ch14/schI"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s443" section {
+    num "443" "§ 443."
+    heading "Transferred"
+    status transferred
+    hash "97ab850abfe99ac5c5cd34e60d5e95a82c5d25a7dd32aea8b5536424bfae81b3"
+  }
+  note "/us/usc/t25/s443/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 443 was editorially reclassified as " ["section 1546 of this title" -> "/us/usc/t25/s1546"] "."
+    hash "440b8354f6d86fc935d28315a9f788b937f2f81dcdcca606d100d03a239eefae"
+  }
+  layers {
+    operative "97ab850abfe99ac5c5cd34e60d5e95a82c5d25a7dd32aea8b5536424bfae81b3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "39610216f3e1b944c56c613ffff4b09fb71d1c96d15b3c224f81ffcdb2e621f1"
+  }
+}

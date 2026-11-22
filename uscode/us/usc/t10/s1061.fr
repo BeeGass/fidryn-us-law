@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t10/s1061" {
+  within "/us/usc/t10/stA/ptII/ch54"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1061" section {
+    num "1061" "§ 1061."
+    heading "Survivors of certain Reserve and Guard members"
+    provision "/us/usc/t10/s1061/a" subsection {
+      num "a" "(a)"
+      heading "Benefits.—"
+      content "The Secretary of Defense shall prescribe regulations to allow dependents of members of the uniformed services described in subsection (b) to use commissary and exchange stores on the same basis as dependents of members of the uniformed services who die while on active duty for a period of more than 30 days."
+      hash "b7dd251fcc6f29cefc6b498335db5a9b10dda504a05c61a7b406b66009cfe330"
+    }
+    provision "/us/usc/t10/s1061/b" subsection {
+      num "b" "(b)"
+      heading "Covered Dependents.—"
+      chapeau "A dependent referred to in subsection (a) is a dependent of a member of a uniformed service who died—"
+      provision "/us/usc/t10/s1061/b/1" paragraph {
+        num "1" "(1)"
+        content "while on active duty, active duty for training, or inactive-duty training (regardless of the period of such duty); or"
+        hash "989e445d37fb82fa0b3fd010fd9620d15d419a6ddf6f877a0bc69c68be8e39d3"
+      }
+      provision "/us/usc/t10/s1061/b/2" paragraph {
+        num "2" "(2)"
+        content "while traveling to or from the place at which the member was to perform, or has performed, active duty, active duty for training, or inactive-duty training (regardless of the period of such duty)."
+        hash "c2c6646e5ed1669224c8076ebbc4dea616fe8584bfc4f1fecddcd0ce4c751ec8"
+      }
+      hash "b00193a0ec0a11e3d10bc2d658d4d4212417ca2fd60f9e0a685d189ab8a57faf"
+    }
+    hash "3f3367ad84d8f942ceb08e3d8139918d4c905518b53affdb478ca4e70dfc86ac"
+  }
+  credit "(Added " ["Pub. L. 100–370, § 1(c)(1)" -> "/us/pl/100/370/s1/c/1"] ", July 19, 1988, " ["102 Stat. 841" -> "/us/stat/102/841"] ".)"
+  note "/us/usc/t10/s1061/note/ungrouped/pl.99.145/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "Section is based on " ["Pub. L. 99–145, title III, § 308" -> "/us/pl/99/145/tIII/s308"] ", Nov. 8, 1985, " ["99 Stat. 618" -> "/us/stat/99/618"] "."
+    hash "5ae3d2cc6862933be6d9128a59e335d070020de77072bab308bc9f649277e783"
+  }
+  layers {
+    operative "3f3367ad84d8f942ceb08e3d8139918d4c905518b53affdb478ca4e70dfc86ac"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "11d79019dab523c163f84103c0275631bea3fb62535b5c266052af368adfcd53"
+  }
+}

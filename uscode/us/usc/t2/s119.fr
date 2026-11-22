@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s119" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s119" section {
+    num "119" "§ 119."
+    heading "Transferred"
+    status transferred
+    hash "6be605c3fa185d82a804f0a61b4aefa8f0caea41c3bab0f36de535a8bd1e83d2"
+  }
+  note "/us/usc/t2/s119/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 119 was editorially reclassified as " ["section 4106 of this title" -> "/us/usc/t2/s4106"] "."
+    hash "4ccf0ab0b1124f33979f48c6312bd0c7f5219f50143cb386d14c631faa20c6bc"
+  }
+  layers {
+    operative "6be605c3fa185d82a804f0a61b4aefa8f0caea41c3bab0f36de535a8bd1e83d2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f6727f061f09b44efd619c363451cb864c490c598d8da7093752fc4f7aa18dbe"
+  }
+}

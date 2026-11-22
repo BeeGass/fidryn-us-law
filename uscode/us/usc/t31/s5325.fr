@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t31/s5325" {
+  within "/us/usc/t31/stIV/ch53/schII"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s5325" section {
+    num "5325" "§ 5325."
+    heading "Identification required to purchase certain monetary instruments"
+    provision "/us/usc/t31/s5325/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "No financial institution may issue or sell a bank check, cashier’s check, traveler’s check, or money order to any individual in connection with a transaction or group of such contemporaneous transactions which involves United States coins or currency (or such other monetary instruments as the Secretary may prescribe) in amounts or denominations of $3,000 or more unless—"
+      provision "/us/usc/t31/s5325/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "the individual has a transaction account with such financial institution and the financial institution—"
+        provision "/us/usc/t31/s5325/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "verifies that fact through a signature card or other information maintained by such institution in connection with the account of such individual; and"
+          hash "9ef9cec44c26dd6ec68b2f84a8eebfda56560f4fb1dff6528d2744f46cb905d5"
+        }
+        provision "/us/usc/t31/s5325/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "records the method of verification in accordance with regulations which the Secretary of the Treasury shall prescribe; or"
+          hash "5358a98ced366f3170d0773d0dfb58d47866999c9c954fe0b663e43ad082393c"
+        }
+        hash "7ce158f1cded01770f055972a3730de5e056eb7f360ea40cb57e4fc8d5414c33"
+      }
+      provision "/us/usc/t31/s5325/a/2" paragraph {
+        num "2" "(2)"
+        content "the individual furnishes the financial institution with such forms of identification as the Secretary of the Treasury may require in regulations which the Secretary shall prescribe and the financial institution verifies and records such information in accordance with regulations which such Secretary shall prescribe."
+        hash "f0cf5d19202c4384e22329ef1a10b9864a62efd13699b2bcdfdb94ac9ac95b5e"
+      }
+      hash "5b8a9b7ff9c7d6ad10ba1bd3b89fb1b7f1d2f898e0d48e299ddaf76ca2be618e"
+    }
+    provision "/us/usc/t31/s5325/b" subsection {
+      num "b" "(b)"
+      heading "Report to Secretary Upon Request.—"
+      content "Any information required to be recorded by any financial institution under paragraph (1) or (2) of subsection (a) shall be reported by such institution to the Secretary of the Treasury at the request of such Secretary."
+      hash "90e261415cdd2fbdf23eeeeb0c390ea3999c7c8196ab022f75032f52dcd36008"
+    }
+    provision "/us/usc/t31/s5325/c" subsection {
+      num "c" "(c)"
+      heading "Transaction Account Defined.—"
+      content "For purposes of this section, the term “transaction account” has the meaning given to such term in section 19(b)(1)(C) of the Federal Reserve Act."
+      hash "1e8479d73996a8f5026cc4c1083c5257a728fad3f38fd4c8398e19476f933276"
+    }
+    hash "286fa67c54a80ec41415d0b4e6812b00fc4dbc1427fc0eee60e1ca132fe35d07"
+  }
+  credit "(Added " ["Pub. L. 100–690, title VI, § 6185(b)" -> "/us/pl/100/690/tVI/s6185/b"] ", Nov. 18, 1988, " ["102 Stat. 4355" -> "/us/stat/102/4355"] ".)"
+  note "/us/usc/t31/s5325/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 19(b)(1)(C) of the Federal Reserve Act, referred to in subsec. (c), is classified to " ["section 461(b)(1)(C) of Title 12" -> "/us/usc/t12/s461/b/1/C"] ", Banks and Banking."
+    hash "b0d58e510666c9f57f28850de4c8b25c80802413e8449656d981cea0132a138a"
+  }
+  definition "/us/usc/t31/s5325/c" {
+    term "transaction account"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t31/s5325"
+    basis enacted
+    borrowed_words "section 19(b)(1)(C) of the Federal Reserve Act"
+  }
+  layers {
+    operative "286fa67c54a80ec41415d0b4e6812b00fc4dbc1427fc0eee60e1ca132fe35d07"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b7830c686ca9f9664c5cd26e1d830fca4ff17177f16e53e0c6afe79f02e5826d"
+  }
+}

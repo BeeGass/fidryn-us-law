@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t42/s18701" {
+  within "/us/usc/t42/ch162"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s18701" section {
+    num "18701" "§ 18701."
+    heading "Definitions"
+    chapeau "In this division:"
+    provision "/us/usc/t42/s18701/1" paragraph {
+      num "1" "(1)"
+      heading "Department"
+      content "The term “Department” means the Department of Energy."
+      hash "1c2de2a52b9f69d0d792b7432431a2737acfc4c7820c978b3e7c9d59f3a81146"
+    }
+    provision "/us/usc/t42/s18701/2" paragraph {
+      num "2" "(2)"
+      heading "Indian Tribe"
+      content "The term “Indian Tribe” has the meaning given the term in " ["section 5304 of title 25" -> "/us/usc/t25/s5304"] "."
+      hash "215706ecb83ccddf973c47402cd645f0cc4442b2665781a4f4b41e630b8eff0d"
+    }
+    provision "/us/usc/t42/s18701/3" paragraph {
+      num "3" "(3)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Energy."
+      hash "c789dacde828cd027fea197711e81949f6a75d0e69d1e91620cf71783179a6ab"
+    }
+    hash "5ea63b72cedd44839beee564051ee732aaa30af30af9e8fa6eeb1244dc12b070"
+  }
+  credit "(" ["Pub. L. 117–58, div. D, § 40001" -> "/us/pl/117/58/dD/s40001"] ", Nov. 15, 2021, " ["135 Stat. 923" -> "/us/stat/135/923"] ".)"
+  note "/us/usc/t42/s18701/note/editorialNotes/pl.117.58/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This division, referred to in text, is div. D of " ["Pub. L. 117–58" -> "/us/pl/117/58"] ", Nov. 15, 2021, " ["135 Stat. 923" -> "/us/stat/135/923"] ", which enacted this chapter and enacted and amended numerous other sections and notes in the Code. For complete classification of div. D to the Code, see Tables."
+    hash "cb82a31e24d4b624dd4cb198ae29aea68c9ac1e743700285ff16023bdc831d2a"
+  }
+  note "/us/usc/t42/s18701/note/statutoryNotes/pl.117.58/wage-rate-requirements" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Wage Rate Requirements"
+    p "For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of " ["Pub. L. 117–58" -> "/us/pl/117/58"] ", including authority of Secretary of Labor, see " ["section 18851 of this title" -> "/us/usc/t42/s18851"] "."
+    hash "07864a3911963fb163015dbf5501bcc59b83155cb2d5b3d862fbf1ffd0f18ab1"
+  }
+  definition "/us/usc/t42/s18701/1" {
+    term "Department"
+    kind means
+    words "In this division"
+    basis unresolved
+  }
+  definition "/us/usc/t42/s18701/2" {
+    term "Indian Tribe"
+    kind borrowed
+    words "In this division"
+    basis unresolved
+    borrowed_from "/us/usc/t25/s5304"
+  }
+  definition "/us/usc/t42/s18701/3" {
+    term "Secretary"
+    kind means
+    words "In this division"
+    basis unresolved
+  }
+  layers {
+    operative "5ea63b72cedd44839beee564051ee732aaa30af30af9e8fa6eeb1244dc12b070"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "474b9b89596359f7245e142d251cd1c3981b155b5908f846af4f299afc877b5c"
+  }
+}

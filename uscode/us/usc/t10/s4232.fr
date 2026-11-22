@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t10/s4232" {
+  within "/us/usc/t10/stA/ptV/sptF/ch322/schII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s4232" section {
+    num "4232" "§ 4232."
+    heading "Prohibition on use of lowest price technically acceptable source selection process"
+    provision "/us/usc/t10/s4232/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Department of Defense shall not use a lowest price technically acceptable source selection process for the engineering and manufacturing development contract of a major defense acquisition program."
+      hash "0a114ba4852cc21a186fd162d56fdede562159e2e43ea246814ff4775fef8ff2"
+    }
+    provision "/us/usc/t10/s4232/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s4232/b/1" paragraph {
+        num "1" "(1)"
+        heading "Lowest price technically acceptable source selection process.—"
+        content "The term “lowest price technically acceptable source selection process” has the meaning given that term in part 15 of the Federal Acquisition Regulation."
+        hash "30c30c4812c0d8b4ca9fc26110dc33b94f2e0e31b8e9fbe9163714e7a536e7a1"
+      }
+      provision "/us/usc/t10/s4232/b/2" paragraph {
+        num "2" "(2)"
+        heading "Engineering and manufacturing development contract.—"
+        content "The term “engineering and manufacturing development contract” means a prime contract for the engineering and manufacturing development of a major defense acquisition program."
+        hash "8f2c24fc3dd7cc9be511d9bf558de5e8e7b2729d25b7e1a8fad7d5ffe431e5e9"
+      }
+      hash "9b4aacde1adecdc9ff61c1d690af864efe8f85a15d07cb78f9bfdd3ecc069c46"
+    }
+    hash "e86eb60f2c76d7bec22ceb263028fc8aec067d54e23aa1fb29a3b4ec2a95b50c"
+  }
+  credit "(Added " ["Pub. L. 115–91, div. A, title VIII, § 832(a)(1)" -> "/us/pl/115/91/dA/tVIII/s832/a/1"] ", Dec. 12, 2017, " ["131 Stat. 1468" -> "/us/stat/131/1468"] ", § 2442; renumbered § 4232 and amended " ["Pub. L. 116–283, div. A, title XVIII, § 1847(c)(2)" -> "/us/pl/116/283/dA/tXVIII/s1847/c/2"] ", Jan. 1, 2021, " ["134 Stat. 4254" -> "/us/stat/134/4254"] ".)"
+  note "/us/usc/t10/s4232/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—" ["Pub. L. 116–283" -> "/us/pl/116/283"] " renumbered " ["section 2442 of this title" -> "/us/usc/t10/s2442"] " as this section and, in subsec. (b), redesignated par. (3) as (2) and struck out former par. (2) which defined “major defense acquisition program”."
+    hash "87e9bc25b459354baef8638f5b2cdceb19a2bef68815da1c2f81bd321e4665a7"
+  }
+  note "/us/usc/t10/s4232/note/statutoryNotes/pl.116.283/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by " ["Pub. L. 116–283" -> "/us/pl/116/283"] " effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see " ["section 1801(d) of Pub. L. 116–283" -> "/us/pl/116/283/s1801/d"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "1202e850cf6d15b05735f8774cf8b28fdcc0288df742123cfe66652f8a8f44bb"
+  }
+  note "/us/usc/t10/s4232/note/statutoryNotes/pl.115.91/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 115–91, div. A, title VIII, § 832(b)" -> "/us/pl/115/91/dA/tVIII/s832/b"] ", Dec. 12, 2017, " ["131 Stat. 1468" -> "/us/stat/131/1468"] ", provided that:"
+    quoted "/us/pl/115/91/dA/tVIII/s832/b" {
+      p "“The requirements of " ["section 2442 of title 10" -> "/us/usc/t10/s2442"] ", United States Code [now " ["10 U.S.C. 4232" -> "/us/usc/t10/s4232"] "], as added by subsection (a), shall apply to major defense acquisition programs for which budgetary authority is requested for fiscal year 2019 or a subsequent fiscal year.”"
+    }
+    hash "4a6ae0af0b789f6c6b6bd2a7de764bbc1337014a94600e28cce6fc78bd4a537e"
+  }
+  definition "/us/usc/t10/s4232/b/1" {
+    term "lowest price technically acceptable source selection process"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s4232"
+    basis enacted
+    borrowed_words "part 15 of the Federal Acquisition Regulation"
+  }
+  definition "/us/usc/t10/s4232/b/2" {
+    term "engineering and manufacturing development contract"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s4232"
+    basis enacted
+  }
+  layers {
+    operative "e86eb60f2c76d7bec22ceb263028fc8aec067d54e23aa1fb29a3b4ec2a95b50c"
+    enacted "d5058155c4c1f8a85a83b65c768e107d34b219ce3f0b0a78ae2dba98035cd390"
+    editorial "5fddf618ad3c27661c2ccaaadf13e2977edc77cf1ba9fa861402dac9559b0638"
+  }
+}

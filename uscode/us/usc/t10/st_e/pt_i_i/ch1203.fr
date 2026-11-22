@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t10/stE/ptII/ch1203" {
+  within "/us/usc/t10/stE/ptII"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stE/ptII/ch1203" chapter {
+    num "1203" "CHAPTER 1203—"
+    heading "ENLISTED MEMBERS"
+    member "/us/usc/t10/s12101"
+    member "/us/usc/t10/s12102"
+    member "/us/usc/t10/s12103"
+    member "/us/usc/t10/s12104"
+    member "/us/usc/t10/s12105"
+    member "/us/usc/t10/s12106"
+    member "/us/usc/t10/s12107"
+    member "/us/usc/t10/s12108"
+    hash "d459346d095c3766729fc7e50082552e1d10a3548b6cc448d8a90103ca14d5c0"
+  }
+  note "/us/usc/t10/stE/ptII/ch1203/note/editorialNotes/pl.107.107/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2001—" ["Pub. L. 107–107, div. A, title V, § 517(f)(2)" -> "/us/pl/107/107/dA/tV/s517/f/2"] ", Dec. 28, 2001, " ["115 Stat. 1096" -> "/us/stat/115/1096"] ", added item 12108."
+    hash "d3a287359b7531d6961e7b33b31e5960be4c90e9fa0427294453c5a39b0de103"
+  }
+  layers {
+    operative "d459346d095c3766729fc7e50082552e1d10a3548b6cc448d8a90103ca14d5c0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a66f9aa6aef591b2f4fa75993214062b43c0fef9a74e8340267387070e370f7c"
+  }
+}

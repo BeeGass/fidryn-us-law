@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s15385" {
+  within "/us/usc/t42/ch146/schII/ptC"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s15385" section {
+    num "15385" "§ 15385."
+    heading "Transferred"
+    status transferred
+    hash "da12dfb5ea51b42510a6827a838afea51ba5b90fc14fce471151b9df159589c1"
+  }
+  note "/us/usc/t42/s15385/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 15385 was editorially reclassified as " ["section 20985 of Title 52" -> "/us/usc/t52/s20985"] ", Voting and Elections."
+    hash "863da02a8b15f0f51763c7c7184bd04725a59284a1e805215099c006cd9dc557"
+  }
+  layers {
+    operative "da12dfb5ea51b42510a6827a838afea51ba5b90fc14fce471151b9df159589c1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9f204cb794afd1bf3307d7a471f45b83ab3977a0453a1d5b1918ee5b25b72afc"
+  }
+}

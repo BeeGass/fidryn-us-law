@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t28/s960" {
+  within "/us/usc/t28/ptIII/ch57"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s960" section {
+    num "960" "§ 960."
+    heading "Tax liability"
+    provision "/us/usc/t28/s960/a" subsection {
+      num "a" "(a)"
+      content "Any officers and agents conducting any business under authority of a United States court shall be subject to all Federal, State and local taxes applicable to such business to the same extent as if it were conducted by an individual or corporation."
+      hash "6f071c0251a80c2363ce60749fe4c34a1d4cfe87863d49fdb4995ce6526ea987"
+    }
+    provision "/us/usc/t28/s960/b" subsection {
+      num "b" "(b)"
+      chapeau "A tax under subsection (a) shall be paid on or before the due date of the tax under applicable nonbankruptcy law, unless—"
+      provision "/us/usc/t28/s960/b/1" paragraph {
+        num "1" "(1)"
+        content "the tax is a property tax secured by a lien against property that is abandoned under " ["section 554 of title 11" -> "/us/usc/t11/s554"] ", within a reasonable period of time after the lien attaches, by the trustee in a case under title 11; or"
+        hash "b80f5c3eee0a41d25b4cb06a6dba08811701e17c9b9614289386b4cc9843149f"
+      }
+      provision "/us/usc/t28/s960/b/2" paragraph {
+        num "2" "(2)"
+        content "payment of the tax is excused under a specific provision of title 11."
+        hash "89d32950f9d2308ba83a55882ed4a2dce3dc7a63f2d3612ded23fc55b3120e50"
+      }
+      hash "18bc77115b0b39acb9341933df22e6511564548256eb7f478feb979293cfa395"
+    }
+    provision "/us/usc/t28/s960/c" subsection {
+      num "c" "(c)"
+      chapeau "In a case pending under chapter 7 of title 11, payment of a tax may be deferred until final distribution is made under " ["section 726 of title 11" -> "/us/usc/t11/s726"] ", if—"
+      provision "/us/usc/t28/s960/c/1" paragraph {
+        num "1" "(1)"
+        content "the tax was not incurred by a trustee duly appointed or elected under chapter 7 of title 11; or"
+        hash "ef4b4c5b2ee1f54035363797e6963dbc0ca6bdc719ebaff5eb109dd3d8664627"
+      }
+      provision "/us/usc/t28/s960/c/2" paragraph {
+        num "2" "(2)"
+        content "before the due date of the tax, an order of the court makes a finding of probable insufficiency of funds of the estate to pay in full the administrative expenses allowed under " ["section 503(b) of title 11" -> "/us/usc/t11/s503/b"] " that have the same priority in distribution under " ["section 726(b) of title 11" -> "/us/usc/t11/s726/b"] " as the priority of that tax."
+        hash "c7ead695ce0bdbe5242b9cffc69d694cf7f0996a9a476256e60857fbb2b7cc56"
+      }
+      hash "02cafce874d3a43d1d529b4a0da46bae4fa4803ba0b12abdb0af14ab0c24b33f"
+    }
+    hash "50f6c41fb37f204a64ce539f221432d8a5c29d539e5de6e19169635b271b9db2"
+  }
+  credit "(" ["June 25, 1948, ch. 646" -> "/us/act/1948-06-25/ch646"] ", " ["62 Stat. 927" -> "/us/stat/62/927"] "; " ["Pub. L. 109–8, title VII, § 712(a)" -> "/us/pl/109/8/tVII/s712/a"] ", Apr. 20, 2005, " ["119 Stat. 127" -> "/us/stat/119/127"] ".)"
+  note "/us/usc/t28/s960/note/ungrouped/act.1934-06-18.ch585/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "Based on title 28, U.S.C., 1940 ed., § 124a (" ["June 18, 1934, ch. 585" -> "/us/act/1934-06-18/ch585"] ", " ["48 Stat. 993" -> "/us/stat/48/993"] ")."
+    p "A proviso in " ["section 124a of title 28" -> "/us/usc/t28/s124a"] ", U.S.C., 1940 ed., relating to taxes accruing prior to the effective date of the 1934 act, was omitted as obsolete."
+    p "References in " ["section 124a of title 28" -> "/us/usc/t28/s124a"] ", U.S.C., 1940 ed., to specific officers was omitted as covered by the words “Any officers.”"
+    p "Word “Federal” was added before “State” in recognition of the liability of such officers for Federal taxes under the revenue laws."
+    p "Changes in phraseology were made."
+    hash "f7d37c5b5b2e0fd41ae65a02378ecec91fa638f358e241957f19fc524268c5e9"
+  }
+  note "/us/usc/t28/s960/note/editorialNotes/pl.109.8/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2005—" ["Pub. L. 109–8" -> "/us/pl/109/8"] " designated existing provisions as subsec. (a) and added subsecs. (b) and (c)."
+    hash "6fb6e0ead80dc35c1609810338b53b9e494d6d64c4cbf989035a21f6da483315"
+  }
+  note "/us/usc/t28/s960/note/statutoryNotes/pl.109.8/effective-date-of-2005-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2005 Amendment"
+    p "Amendment by " ["Pub. L. 109–8" -> "/us/pl/109/8"] " effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under Title 11, Bankruptcy, before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as a note under " ["section 101 of Title 11" -> "/us/usc/t11/s101"] "."
+    hash "c95f83b82b20bd213d74abb4236fa415b90b1033601b3b827dedb65f638148d2"
+  }
+  layers {
+    operative "50f6c41fb37f204a64ce539f221432d8a5c29d539e5de6e19169635b271b9db2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2f627491f2cb6518f0f98e1bef7a23bdc7ee0895258a1c22b373c6eec1879102"
+  }
+}

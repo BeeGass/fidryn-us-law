@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s89" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s89" section {
+    num "89" "§ 89."
+    heading "Transferred"
+    status transferred
+    hash "a12aea70fd73c08186f4689b08c10b562727e7bf2106a55573c21674f673e680"
+  }
+  note "/us/usc/t2/s89/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 89 was editorially reclassified as " ["section 4552 of this title" -> "/us/usc/t2/s4552"] "."
+    hash "aad78eac867dea9b5375ab850ce31141bb9118767965792a9c712b154b8101ff"
+  }
+  layers {
+    operative "a12aea70fd73c08186f4689b08c10b562727e7bf2106a55573c21674f673e680"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a97794ed3dd9dd5a9016973368f368f306a217498e95f104305131b6c4be1b40"
+  }
+}

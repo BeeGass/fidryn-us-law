@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t22/s10201" {
+  within "/us/usc/t22/ch109"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s10201" section {
+    num "10201" "§ 10201."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t22/s10201/1" paragraph {
+      num "1" "(1)"
+      heading "Burmese military"
+      chapeau "The term “Burmese military”—"
+      provision "/us/usc/t22/s10201/1/A" subparagraph {
+        num "A" "(A)"
+        content "means the Armed Forces of Burma, including the army, navy, and air force; and"
+        hash "5c635865e26a1c5904707bda6856d98e1fc1a5df0de4366b1e89b2a0cdf1829b"
+      }
+      provision "/us/usc/t22/s10201/1/B" subparagraph {
+        num "B" "(B)"
+        content "includes security services under the control of the Armed Forces of Burma, such as the police and border guards."
+        hash "5c967d8e7ade0c68d2dcb6f5f7ef247b8b15cf5bc91c18b25a6b74e75b6a5c48"
+      }
+      hash "de90496060c787ee5dfd289bafa65742ea2925f3de85b269e52e0e53c7da838f"
+    }
+    provision "/us/usc/t22/s10201/2" paragraph {
+      num "2" "(2)"
+      heading "Executive Order 14014"
+      content "The term “Executive Order 14014” means Executive Order 14014 (86 Fed. Reg. 9429; relating to blocking property with respect to the situation in Burma)."
+      hash "b844fd3048d52b7aa36e2455db9fec4830210dee56424960c87580b591f95573"
+    }
+    provision "/us/usc/t22/s10201/3" paragraph {
+      num "3" "(3)"
+      heading "Genocide"
+      content "The term “genocide” means any offense described in " ["section 1091(a) of title 18" -> "/us/usc/t18/s1091/a"] "."
+      hash "3bb9c780d54f79a3602d7cd2710816f4e488646fa3cc6ed65e098b4fecd14a2c"
+    }
+    provision "/us/usc/t22/s10201/4" paragraph {
+      num "4" "(4)"
+      heading "War crime"
+      content "The term “war crime” has the meaning given the term in " ["section 2441(c) of title 18" -> "/us/usc/t18/s2441/c"] "."
+      hash "8e3c7d1fff6ae1a04d554269529ddde692dbd24f8bf3cca7ebad8a0fa2d2c595"
+    }
+    hash "bd4634c12dad93a5d52ef60cb9c98a77a30fc77621b6e27cda1a64db430fd48f"
+  }
+  credit "(" ["Pub. L. 117–263, div. E, title LV, § 5568" -> "/us/pl/117/263/dE/tLV/s5568"] ", Dec. 23, 2022, " ["136 Stat. 3361" -> "/us/stat/136/3361"] ".)"
+  note "/us/usc/t22/s10201/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Executive Order 14014, referred to in par. (2), is Ex. Ord. No. 14014, Feb. 10, 2021, 86 F.R. 9429, which is listed in a table under " ["section 1701 of Title 50" -> "/us/usc/t50/s1701"] ", War and National Defense."
+    hash "701981afaec773077eaa9abca18a892c3b4ae81af8e8c59f93830d2551e9de0d"
+  }
+  note "/us/usc/t22/s10201/note/statutoryNotes/pl.117.263/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 117–263, div. E, title LV, § 5567" -> "/us/pl/117/263/dE/tLV/s5567"] ", Dec. 23, 2022, " ["136 Stat. 3361" -> "/us/stat/136/3361"] ", provided that:"
+    quoted "/us/pl/117/263/dE/tLV/s5567" {
+      p "“This subtitle [subtitle E (§§ 5567–5579) of title LV of div. E of " ["Pub. L. 117–263" -> "/us/pl/117/263"] ", enacting this chapter] may be cited as the ‘Burma Unified through Rigorous Military Accountability Act of 2022’ or the ‘BURMA Act of 2022’.”"
+    }
+    hash "7331da9ceb1360ad9e903f7b1972942f5bb400d825b32d5bbe9c85db345ae685"
+  }
+  definition "/us/usc/t22/s10201/2" {
+    term "Executive Order 14014"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch109"
+    basis restated
+  }
+  definition "/us/usc/t22/s10201/3" {
+    term "genocide"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch109"
+    basis restated
+  }
+  definition "/us/usc/t22/s10201/4" {
+    term "war crime"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t22/ch109"
+    basis restated
+    borrowed_from "/us/usc/t18/s2441/c"
+  }
+  layers {
+    operative "bd4634c12dad93a5d52ef60cb9c98a77a30fc77621b6e27cda1a64db430fd48f"
+    enacted "04847c7832f5f2984c2851221ec25818606c15fc0f9a63265f740f60041cf00e"
+    editorial "6dac7bd8013c2fcbe5463a044a807ba649072cb7286598eae949313472d4eb0f"
+  }
+}

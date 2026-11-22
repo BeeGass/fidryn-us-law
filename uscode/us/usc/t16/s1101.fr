@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t16/s1101" {
+  within "/us/usc/t16/ch22"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s1101" section {
+    num "1101" "§ 1101."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter:"
+    provision "/us/usc/t16/s1101/a" subsection {
+      num "a" "(a)"
+      content "The term “Commission” means the Roosevelt Campobello International Park Commission."
+      hash "9a352bda5e7314e1227f490d7fc4578032c9eb0dbecd9629cf4483a5fc7f8d4e"
+    }
+    provision "/us/usc/t16/s1101/b" subsection {
+      num "b" "(b)"
+      content "The term “United States members” means members of the Commission appointed by the President. The term “Canadian members” means members of the Commission appointed by the appropriate authorities in Canada."
+      hash "ad6d74bddbe943a5cf1aee1c7abfedb6910852e1d13cb5928e949e1d3e44e91c"
+    }
+    hash "1d1914bcf0f3e3065046527a6e5920e02e085c8d12b0760564edf605b45cb507"
+  }
+  credit "(" ["Pub. L. 88–363, § 2" -> "/us/pl/88/363/s2"] ", July 7, 1964, " ["78 Stat. 299" -> "/us/stat/78/299"] ".)"
+  note "/us/usc/t16/s1101/note/statutoryNotes/pl.88.363/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 88–363, § 1" -> "/us/pl/88/363/s1"] ", July 7, 1964, " ["78 Stat. 299" -> "/us/stat/78/299"] ", provided:"
+    quoted "/us/pl/88/363/s1" {
+      p "“That this Act [enacting this chapter] may be cited as the ‘Roosevelt Campobello International Park Act’.”"
+    }
+    hash "6320f70200a6de2c475cac64c7603e4cc3278e59c5b3588b4034ebfe071676bf"
+  }
+  definition "/us/usc/t16/s1101/a" {
+    term "Commission"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t16/ch22"
+    basis restated
+  }
+  definition "/us/usc/t16/s1101/b" {
+    term "Canadian members"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t16/ch22"
+    basis restated
+  }
+  definition "/us/usc/t16/s1101/b" {
+    term "United States members"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t16/ch22"
+    basis restated
+  }
+  layers {
+    operative "1d1914bcf0f3e3065046527a6e5920e02e085c8d12b0760564edf605b45cb507"
+    enacted "38fae0409209f31336ce87c03cdad1f8362b4c0f3ab2fba00a724fcae2da5a55"
+    editorial "684887e7180fb7181383d9720ef0503e5507dd3a97bf7e8fba8ffbff4c1e4941"
+  }
+}

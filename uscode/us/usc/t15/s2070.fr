@@ -1,0 +1,79 @@
+edition 2
+module "/us/usc/t15/s2070" {
+  within "/us/usc/t15/ch47"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s2070" section {
+    num "2070" "§ 2070."
+    heading "Criminal penalties"
+    provision "/us/usc/t15/s2070/a" subsection {
+      num "a" "(a)"
+      chapeau "Violation of " ["section 2068 of this title" -> "/us/usc/t15/s2068"] " is punishable by—"
+      provision "/us/usc/t15/s2070/a/1" paragraph {
+        num "1" "(1)"
+        content "imprisonment for not more than 5 years for a knowing and willful violation of that section;"
+        hash "3d9a9b7eaaa318a67d45bd7d5d8d6f9ab50f196e4be0ad4bf78c5241da065238"
+      }
+      provision "/us/usc/t15/s2070/a/2" paragraph {
+        num "2" "(2)"
+        content "a fine determined under " ["section 3571 of title 18" -> "/us/usc/t18/s3571"] "; or"
+        hash "c002288c067b6869ea12c37505d065a3caa7b79cfa673b44fd39ee52fd0e1410"
+      }
+      provision "/us/usc/t15/s2070/a/3" paragraph {
+        num "3" "(3)"
+        content "both."
+        hash "b58fbf80c1ba2607aa93f1d4771e47ecdc4376a20db222069b6677903860fa4c"
+      }
+      hash "c1209788d770e4a1427b9b87fd4a0cb2c7c78f6d04753de820aaf6165a8c7aa1"
+    }
+    provision "/us/usc/t15/s2070/b" subsection {
+      num "b" "(b)"
+      content "Any individual director, officer, or agent of a corporation who knowingly and willfully authorizes, orders, or performs any of the acts or practices constituting in whole or in part a violation of " ["section 2068 of this title" -> "/us/usc/t15/s2068"] " shall be subject to penalties under this section without regard to any penalties to which that corporation may be subject under subsection (a)."
+      hash "d2ea483d37d5c6a049630ad1a1370b2776898f25fc98765f7715706299114f85"
+    }
+    provision "/us/usc/t15/s2070/c" subsection {
+      num "c" "(c)"
+      provision "/us/usc/t15/s2070/c/1" paragraph {
+        num "1" "(1)"
+        content "In addition to the penalties provided by subsection (a), the penalty for a criminal violation of this chapter or any other Act enforced by the Commission may include the forfeiture of assets associated with the violation."
+        hash "7e095a4add2e5d7c53a56e3c4e0f5f06c6410d648c9d5ee81c3acbfc41fb0f95"
+      }
+      provision "/us/usc/t15/s2070/c/2" paragraph {
+        num "2" "(2)"
+        content "In this subsection, the term “criminal violation” means a violation of this chapter or any other Act enforced by the Commission for which the violator is sentenced to pay a fine, be imprisoned, or both."
+        hash "4e21faa3256a6437e20456d55fe0b123d32cda7fba4f48cd9e92de42c01827ce"
+      }
+      hash "8f34c94c53ff1da235679d1dfd4d4786c1d6a93e8124a7d8938ca2d323a3627d"
+    }
+    hash "aba254de1ebeae2fd74c4d0fc116f2892728ce0048afff665a8781678ce04d5c"
+  }
+  credit "(" ["Pub. L. 92–573, § 21" -> "/us/pl/92/573/s21"] ", Oct. 27, 1972, " ["86 Stat. 1225" -> "/us/stat/86/1225"] "; " ["Pub. L. 110–314, title II, § 217(c)(1)" -> "/us/pl/110/314/tII/s217/c/1"] ", (2), (d), Aug. 14, 2008, " ["122 Stat. 3060" -> "/us/stat/122/3060"] ".)"
+  note "/us/usc/t15/s2070/note/editorialNotes/pl.110.314/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2008—Subsec. (a). " ["Pub. L. 110–314, § 217(c)(1)" -> "/us/pl/110/314/s217/c/1"] ", amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Any person who knowingly and willfully violates " ["section 2068 of this title" -> "/us/usc/t15/s2068"] " after having received notice of noncompliance from the Commission shall be fined not more than $50,000 or be imprisoned not more than one year, or both.”"
+    p "Subsec. (b). " ["Pub. L. 110–314, § 217(c)(2)" -> "/us/pl/110/314/s217/c/2"] ", struck out “, and who has knowledge of notice of noncompliance received by the corporation from the Commission,” after “" ["section 2068 of this title" -> "/us/usc/t15/s2068"] "”."
+    p "Subsec. (c). " ["Pub. L. 110–314, § 217(d)" -> "/us/pl/110/314/s217/d"] ", added subsec. (c)."
+    hash "af1b744c8fc6857a945bc6edff692bbd39814a0edad67cbe068b646ea2d00e46"
+  }
+  note "/us/usc/t15/s2070/note/statutoryNotes/pl.92.573/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the sixtieth day following Oct. 27, 1972, see " ["section 34 of Pub. L. 92–573" -> "/us/pl/92/573/s34"] ", set out as a note under " ["section 2051 of this title" -> "/us/usc/t15/s2051"] "."
+    hash "f9ffd2ec630ca077f9ef354d1aa4d0ea4c00e8501840cfcba184966ea8845c20"
+  }
+  definition "/us/usc/t15/s2070/c/2" {
+    term "criminal violation"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t15/s2070/c"
+    basis restated
+  }
+  layers {
+    operative "aba254de1ebeae2fd74c4d0fc116f2892728ce0048afff665a8781678ce04d5c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3f8f10f2ca3600866a0f9ae07f816f5263e0adc6a480fc9de33c33e0da8707e3"
+  }
+}

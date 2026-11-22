@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t5/s6132" {
+  within "/us/usc/t5/ptIII/sptE/ch61/schII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s6132" section {
+    num "6132" "§ 6132."
+    heading "Prohibition of coercion"
+    provision "/us/usc/t5/s6132/a" subsection {
+      num "a" "(a)"
+      chapeau "An employee may not directly or indirectly intimidate, threaten, or coerce, or attempt to intimidate, threaten, or coerce, any other employee for the purpose of interfering with—"
+      provision "/us/usc/t5/s6132/a/1" paragraph {
+        num "1" "(1)"
+        content "such employee’s rights under sections 6122 through 6126 of this title to elect a time of arrival or departure, to work or not to work credit hours, or to request or not to request compensatory time off in lieu of payment for overtime hours; or"
+        hash "4c37e80e4f4d8a4233cca21a58e092016d32a8f3990f5d239822628974bcafdb"
+      }
+      provision "/us/usc/t5/s6132/a/2" paragraph {
+        num "2" "(2)"
+        content "such employee’s right under " ["section 6127(b)(1) of this title" -> "/us/usc/t5/s6127/b/1"] " to vote whether or not to be included within a compressed schedule program or such employee’s right to request an agency determination under " ["section 6127(b)(2) of this title" -> "/us/usc/t5/s6127/b/2"] "."
+        hash "df633421e59aeebb56e769c580fe1c65ee486b21d604dcc28217da9c29e386cc"
+      }
+      hash "6dfea7b4ec857004ff978c8a664307b688e5351c12142f66d557d535245471c5"
+    }
+    provision "/us/usc/t5/s6132/b" subsection {
+      num "b" "(b)"
+      content "For the purpose of subsection (a), the term “intimidate, threaten, or coerce” includes, but is not limited to, promising to confer or conferring any benefit (such as appointment, promotion, or compensation), or effecting or threatening to effect any reprisal (such as deprivation of appointment, promotion, or compensation)."
+      hash "ccdc4daffe118eaeed5769fe6886632657d231609e7e47e317089b665d9f7c80"
+    }
+    hash "38041b38ed7fc09da16a0942830e2b2e53e8079707ea9002cbefbbea9e063911"
+  }
+  credit "(Added " ["Pub. L. 97–221, § 2(a)(2)" -> "/us/pl/97/221/s2/a/2"] ", July 23, 1982, " ["96 Stat. 232" -> "/us/stat/96/232"] ".)"
+  definition "/us/usc/t5/s6132/b" {
+    term "intimidate, threaten, or coerce"
+    kind includes
+    words "For the purpose of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "38041b38ed7fc09da16a0942830e2b2e53e8079707ea9002cbefbbea9e063911"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "15ae540cdf4f98d0a3f5a589ce42f48f6f84382d9d1f87705ccc31b3a38417f4"
+  }
+}

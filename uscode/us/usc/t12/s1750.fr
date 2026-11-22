@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t12/s1750" {
+  within "/us/usc/t12/ch13/schX"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s1750" section {
+    num "1750" "§ 1750."
+    heading "Definitions"
+    content "As used in this subchapter, the terms “mortgage”, “first mortgage”, “mortgagee”, “mortgagor”, “maturity date”, and “State” shall have the same meaning as in " ["section 1707 of this title" -> "/us/usc/t12/s1707"] "."
+    hash "dd4ff5aa430f2c508ed1d435c2ba764a6db0610c656c06441fa75f6986c9c06e"
+  }
+  credit "(" ["June 27, 1934, ch. 847" -> "/us/act/1934-06-27/ch847"] ", title IX, § 901, as added " ["Sept. 1, 1951, ch. 378" -> "/us/act/1951-09-01/ch378"] ", title II, § 201, " ["65 Stat. 295" -> "/us/stat/65/295"] ".)"
+  definition "/us/usc/t12/s1750" {
+    term "mortgage"
+    term "first mortgage"
+    term "mortgagee"
+    term "mortgagor"
+    term "maturity date"
+    term "State"
+    kind borrowed
+    words "As used in this subchapter"
+    region "/us/usc/t12/ch13/schX"
+    basis restated
+    borrowed_from "/us/usc/t12/s1707"
+  }
+  layers {
+    operative "dd4ff5aa430f2c508ed1d435c2ba764a6db0610c656c06441fa75f6986c9c06e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "28616e2d34fd23b85b8bfc026a851f79b5a1b26d6c244f58120290e1e80eac0f"
+  }
+}

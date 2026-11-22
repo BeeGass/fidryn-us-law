@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t12/s288" {
+  within "/us/usc/t12/ch3/schVI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s288" section {
+    num "288" "§ 288."
+    heading "Cancellation of stock held by member bank on insolvency or discontinuance of banking operations for sixty days; repayment of cash-paid subscriptions"
+    content {
+      p "If any member bank shall be declared insolvent and a receiver appointed therefor, the stock held by it in said Federal reserve bank shall be canceled, without impairment of its liability, and all cash-paid subscriptions on said stock, with one-half of 1 per centum per month from the period of last dividend, if earned, not to exceed the book value thereof, shall be first applied to all debts of the insolvent member bank to the Federal reserve bank, and the balance, if any, shall be paid to the receiver of the insolvent bank."
+      p "If any national bank which has not gone into liquidation as provided in " ["section 181 of this title" -> "/us/usc/t12/s181"] ", and for which a receiver has not already been appointed for other lawful cause, shall discontinue its banking operations for a period of sixty days the Comptroller of the Currency may, if he deems it advisable, appoint a receiver for such bank. The stock held by the said national bank in the Federal reserve bank of its district shall thereupon be canceled and said national bank shall receive in payment therefor, under regulations to be prescribed by the Board of Governors of the Federal Reserve System, a sum equal to its cash-paid subscriptions on the shares canceled and one-half of 1 per centum a month from the period of the last dividend, if earned, not to exceed the book value thereof, less any liability of such national bank to the Federal reserve bank."
+    }
+    hash "dc1b1011eb893cb996b3fbe97711b3af08d00c3442cf674907a92ba5ee4d64f5"
+  }
+  credit "(" ["Dec. 23, 1913, ch. 6, § 6" -> "/us/act/1913-12-23/ch6/s6"] ", " ["38 Stat. 258" -> "/us/stat/38/258"] "; " ["Apr. 23, 1930, ch. 207, § 1" -> "/us/act/1930-04-23/ch207/s1"] ", " ["46 Stat. 250" -> "/us/stat/46/250"] "; " ["Aug. 23, 1935, ch. 614" -> "/us/act/1935-08-23/ch614"] ", title II, § 203(a), title III, § 319(b), " ["49 Stat. 704" -> "/us/stat/49/704"] ", 713.)"
+  note "/us/usc/t12/s288/note/editorialNotes/nolaw/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1935—Act Aug. 23, 1935, § 319(b), struck out provision requiring execution of certificate of reduction of capital stock."
+    p "1930—Act Apr. 23, 1930, among other changes, added second par."
+    hash "e6c87ccb9c91b483000012ce1bd15226b47830e03328e55274f000caa88d10c1"
+  }
+  note "/us/usc/t12/s288/note/statutoryNotes/nolaw/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System."
+    hash "0eeba8c016d07929da394241902b7f2f7307bb5da841a7dcaae40c6502e76f36"
+  }
+  note "/us/usc/t12/s288/note/execDoc/nolaw/exception-as-to-transfer-of-functions" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  layers {
+    operative "dc1b1011eb893cb996b3fbe97711b3af08d00c3442cf674907a92ba5ee4d64f5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a9e349b055c65e1752870ae5cdb4612e18b421e6fbe835ce21c0bc53b701419f"
+  }
+}

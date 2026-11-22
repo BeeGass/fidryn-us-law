@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t10/s7001" {
+  within "/us/usc/t10/stB/ptI/ch701"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s7001" section {
+    num "7001" "§ 7001."
+    heading "Definitions"
+    content "In this title, the term “Army” means the Army or Armies referred to in the Constitution of the United States, less that part established by law as the Air Force."
+    hash "26841d174dfaa7f936057ef187143116ee21ae45a9b2441e4c190766b1cfb031"
+  }
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 157" -> "/us/stat/70A/157"] ", § 3001; " ["Pub. L. 100–26, § 7(k)(8)" -> "/us/pl/100/26/s7/k/8"] ", Apr. 21, 1987, " ["101 Stat. 284" -> "/us/stat/101/284"] "; renumbered § 7001, " ["Pub. L. 115–232, div. A, title VIII, § 808(a)" -> "/us/pl/115/232/dA/tVIII/s808/a"] ", Aug. 13, 2018, " ["132 Stat. 1838" -> "/us/stat/132/1838"] ".)"
+  note "/us/usc/t10/s7001/note/ungrouped/nolaw/h.840c9fc0c4eaefc0" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "3001"
+        td {
+          p "5:181–3(a)."
+          p "10:1a(a)."
+        }
+        td "June 28, 1950, ch. 383, § 2(a), 64 Stat. 263."
+      }
+    }
+    p "The words “Army of the United States” and “are synonymous and” are omitted as surplusage, since the term “Army” is used throughout the revised title. 5:181–3(a) (last sentence) and 10:1a(a) (last sentence) are omitted as surplusage."
+    hash "840c9fc0c4eaefc0a30b68765b3ac89738389b0b3d17ff5ea41a237686db0947"
+  }
+  note "/us/usc/t10/s7001/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 3001 of this title" -> "/us/usc/t10/s3001"] " as this section."
+    p "1987—" ["Pub. L. 100–26" -> "/us/pl/100/26"] " inserted “the term” after “In this title,”."
+    hash "3198fadc5a8a684c92c97ad0c24de9b27a5934b1f4ba30c3f40c8f626a9a05a2"
+  }
+  note "/us/usc/t10/s7001/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  note "/us/usc/t10/s7001/note/statutoryNotes/pl.115.232/deeming-rule-for-references-to-provisions-of-title-10-redesi" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Deeming Rule for References to Provisions of Title 10 Redesignated by " ["Pub. L. 115–232" -> "/us/pl/115/232"]
+    p ["Pub. L. 115–232, div. A, title VIII, § 809(t)" -> "/us/pl/115/232/dA/tVIII/s809/t"] ", Aug. 13, 2018, " ["132 Stat. 1844" -> "/us/stat/132/1844"] ", provided that:"
+    quoted "/us/pl/115/232/dA/tVIII/s809/t" {
+      p "“Any reference in a provision of law (other than a provision amended by this section [see Tables for classification]) to a section or chapter redesignated by this part [part II (§§ 806–809) of subtitle A of title VIII of div. A of " ["Pub. L. 115–232" -> "/us/pl/115/232"] ", see Tables for classification] shall be deemed to refer to the section or chapter as so redesignated.”"
+    }
+    hash "c0b3c4ba1b40f47aa5d35ace4e99d3c4179e908d37cc2d06b476975aadaa1028"
+  }
+  definition "/us/usc/t10/s7001" {
+    term "Army"
+    kind means
+    words "In this title"
+    region "/us/usc/t10"
+    basis enacted
+  }
+  layers {
+    operative "26841d174dfaa7f936057ef187143116ee21ae45a9b2441e4c190766b1cfb031"
+    enacted "5d25116003864910ea0bdbc19d11cf90536d7c04fdea43fae7aef1b6548f5e68"
+    editorial "14338ab8464ca9ea6c9dde763cc37388ec7b09b1e16a44fb51df461ee3fed0ee"
+  }
+}

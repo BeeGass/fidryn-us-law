@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t4/s118" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s118" section {
+    num "118" "§ 118."
+    heading "Limitations"
+    chapeau "Sections 116 through 126 of this title do not—"
+    provision "/us/usc/t4/s118/1" paragraph {
+      num "1" "(1)"
+      content "provide authority to a taxing jurisdiction to impose a tax, charge, or fee that the laws of such jurisdiction do not authorize such jurisdiction to impose; or"
+      hash "e50d2a5456892b77d4c71f4ae5f123f25d4d7f49c02f357f8a94740534b5a0da"
+    }
+    provision "/us/usc/t4/s118/2" paragraph {
+      num "2" "(2)"
+      content "modify, impair, supersede, or authorize the modification, impairment, or supersession of the law of any taxing jurisdiction pertaining to taxation except as expressly provided in sections 116 through 126 of this title."
+      hash "c95de3d259503f754e7fafa92d23f38ea999b4bc65f2714d7c68d726d6459851"
+    }
+    hash "6f817d1cb06325b652f78cd93a676c6a39b19f84df9d7c392186de5817f0d08b"
+  }
+  credit "(Added " ["Pub. L. 106–252, § 2(a)" -> "/us/pl/106/252/s2/a"] ", July 28, 2000, " ["114 Stat. 627" -> "/us/stat/114/627"] ".)"
+  note "/us/usc/t4/s118/note/statutoryNotes/pl.106.252/effective-date-application-of-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date; Application of Amendment"
+    p "Section effective July 28, 2000, and applicable only to customer bills issued after the first day of the first month beginning more than 2 years after July 28, 2000, see " ["section 3 of Pub. L. 106–252" -> "/us/pl/106/252/s3"] ", set out as a note under " ["section 116 of this title" -> "/us/usc/t4/s116"] "."
+    hash "209b4d3d3efab7d27ddd9f267274575fb7c8613bbd8afa6dadc68ea1a88028ee"
+  }
+  layers {
+    operative "6f817d1cb06325b652f78cd93a676c6a39b19f84df9d7c392186de5817f0d08b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5039be7e3cf524a7e8fa1759010f0b101affe7710a37dbf2999ded80d3bba3bb"
+  }
+}

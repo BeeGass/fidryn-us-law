@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t10/s2181" {
+  within "/us/usc/t10/stA/ptIII/ch110"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2181" section {
+    num "2181" "§ 2181."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t10/s2181/1" paragraph {
+      num "1" "(1)"
+      content "The terms “captive status” and “former captive” have the meanings given those terms in " ["section 559 of title 37" -> "/us/usc/t37/s559"] "."
+      hash "c9bb217088e519b202f7008280b0f5d3916380611f36baf97ee22a8a9c2543c4"
+    }
+    provision "/us/usc/t10/s2181/2" paragraph {
+      num "2" "(2)"
+      content "The term “dependent” has the meaning given that term in section 551 of that title."
+      hash "3634b88017f4b2f552420be2b225c90e120e166481e4473cc3b4538b29c2e8df"
+    }
+    hash "c87ad1eef0fba96b82504c190c6574c475509f42bf83f73de2812edfebca5864"
+  }
+  credit "(Added " ["Pub. L. 99–399, title VIII, § 806(d)(1)" -> "/us/pl/99/399/tVIII/s806/d/1"] ", Aug. 27, 1986, " ["100 Stat. 887" -> "/us/stat/100/887"] ", and " ["Pub. L. 100–26, § 7(k)(6)" -> "/us/pl/100/26/s7/k/6"] ", Apr. 21, 1987, " ["101 Stat. 284" -> "/us/stat/101/284"] ".)"
+  note "/us/usc/t10/s2181/note/editorialNotes/pl.100.26/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1987—" ["Pub. L. 100–26" -> "/us/pl/100/26"] ", substituted “The terms ‘captive’ ” for “ ‘Captive’ ” in par. (1) and “The term ‘dependent’ ” for “ ‘Dependent’ ” in par. (2)."
+    hash "daf0b1daf5131754b9e19aad26de4927decfcaab9f59c640e18131e2711aaed2"
+  }
+  note "/us/usc/t10/s2181/note/statutoryNotes/pl.99.399/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 99–399, title VIII, § 806(d)(3)" -> "/us/pl/99/399/tVIII/s806/d/3"] ", Aug. 27, 1986, " ["100 Stat. 888" -> "/us/stat/100/888"] ", provided that:"
+    quoted "/us/pl/99/399/tVIII/s806/d/3" {
+      p "“Chapter 110 of title 10, United States Code, as added by paragraph (1), shall apply with respect to persons whose captive status begins after January 21, 1981.”"
+    }
+    hash "66f78c4abf21a574de26377ecbc89008649eee6dc68287a2b8a2924dec545a7a"
+  }
+  definition "/us/usc/t10/s2181/1" {
+    term "captive status"
+    term "former captive"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch110"
+    basis enacted
+    borrowed_from "/us/usc/t37/s559"
+  }
+  definition "/us/usc/t10/s2181/2" {
+    term "dependent"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch110"
+    basis enacted
+    borrowed_words "section 551 of that title"
+  }
+  layers {
+    operative "c87ad1eef0fba96b82504c190c6574c475509f42bf83f73de2812edfebca5864"
+    enacted "000106f554b53a9ebe5d735d3da0c09a6e9338359b555a73ac42198ba6ca3810"
+    editorial "6a117cb58d97cb6a87922dfce4ea99a9f22700b13cfb116a54db2fb1894e5268"
+  }
+}

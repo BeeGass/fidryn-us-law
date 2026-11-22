@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t26/s5067" {
+  within "/us/usc/t26/stE/ch51/schA/ptI/sptE"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s5067" section {
+    num "5067" "§ 5067."
+    heading "Reduced rates not allowed for smuggled or illegally produced beer, wine, or spirits"
+    chapeau "In the case of beer, wine, or distilled spirits that are smuggled into the United States or produced other than as authorized by this chapter—"
+    provision "/us/usc/t26/s5067/1" paragraph {
+      num "1" "(1)"
+      content "the rates of tax under paragraphs (1)(A)(i) and (2) of section 5051(a) shall not apply in the case of any such beer,"
+      hash "0d29bf74b54fdd64dd6abc586c20834206cdcd562c4e96c3867178ebe6be5049"
+    }
+    provision "/us/usc/t26/s5067/2" paragraph {
+      num "2" "(2)"
+      content "the credit under section 5041(c) shall not apply in the case of any such wine, and"
+      hash "14821cc916841f7c0bbd6215f4be288657ff833a15270a7fd2b9bfa180c319ff"
+    }
+    provision "/us/usc/t26/s5067/3" paragraph {
+      num "3" "(3)"
+      content "the rates of tax under section 5001(c) shall not apply in the case of any such distilled spirits."
+      hash "39905cba465016d855db23caa37d4964d334295adc599675c3978da663b6b08a"
+    }
+    hash "b3338fdf43bd12e8510f366bf667304601133ec971e715d794bd785adadc1dee"
+  }
+  credit "(Added " ["Pub. L. 116–260, div. EE, title I, § 108(a)" -> "/us/pl/116/260/dEE/tI/s108/a"] ", Dec. 27, 2020, " ["134 Stat. 3049" -> "/us/stat/134/3049"] ".)"
+  note "/us/usc/t26/s5067/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 5067 was renumbered " ["section 5068 of this title" -> "/us/usc/t26/s5068"] "."
+    hash "06d9c947510e68c6459bd4dc44e6f50236b55ce366c3bf48eb086d77c38a503d"
+  }
+  note "/us/usc/t26/s5067/note/statutoryNotes/pl.116.260/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 116–260, div. EE, title I, § 108(c)" -> "/us/pl/116/260/dEE/tI/s108/c"] ", Dec. 27, 2020, " ["134 Stat. 3049" -> "/us/stat/134/3049"] ", provided that:"
+    quoted "/us/pl/116/260/dEE/tI/s108/c" {
+      p "“The amendments made by this section [enacting this section and transferring former " ["section 5067 of this title" -> "/us/usc/t26/s5067"] " to " ["section 5068 of this title" -> "/us/usc/t26/s5068"] "] shall apply to beer, wine, or distilled spirits, as the case may be, produced after the date of the enactment of this Act [Dec. 27, 2020].”"
+    }
+    hash "85435001d24c8fb71adbc0d0617fa582120182c751cbf07b6a01a8e970ca46de"
+  }
+  layers {
+    operative "b3338fdf43bd12e8510f366bf667304601133ec971e715d794bd785adadc1dee"
+    enacted "e47fbb75b7ff6e8f59640f9fde161733f2d89c64eb2ad5acc1ff535bb8e13a43"
+    editorial "aca5d0ac3f1299b710d731e41a87ec10145c5a72c518310931eb1fae56b4b539"
+  }
+}

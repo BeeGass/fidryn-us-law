@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t2/s4123" {
+  within "/us/usc/t2/ch41/schII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s4123" section {
+    num "4123" "§ 4123."
+    heading "Authority of Attending Physician in response to medical contingencies or public health emergencies at Capitol"
+    provision "/us/usc/t2/s4123/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Attending Physician to Congress shall have the authority and responsibility for overseeing and coordinating the use of medical assets in response to a bioterrorism event and other medical contingencies or public health emergencies occurring within the Capitol Buildings or the United States Capitol Grounds. This shall include the authority to enact quarantine and to declare death. These actions will be carried out in close cooperation and communication with the Commissioner of Public Health, Chief Medical Examiner, and other Public Health Officials of the District of Columbia government."
+      hash "7e2110edec1a0aedd7d76551a89d7742d0250b855f9d6734bb638fa175092f9f"
+    }
+    provision "/us/usc/t2/s4123/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "In this section—"
+      provision "/us/usc/t2/s4123/b/1" paragraph {
+        num "1" "(1)"
+        content "the term “Capitol Buildings” has the meaning given such term in " ["section 5101 of title 40" -> "/us/usc/t40/s5101"] "; and"
+        hash "862fdd609afa6423dbb91277a39fdb5ec0be353f163ea28e4be48a5e018998bc"
+      }
+      provision "/us/usc/t2/s4123/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “United States Capitol Grounds” has the meaning given such term in " ["section 5102(a) of title 40" -> "/us/usc/t40/s5102/a"] "."
+        hash "9fb16d8c48e2e1cb944f0297d82f4aa63061ef248080105445068e5e56c1c219"
+      }
+      hash "ae7e2d72e95ca2b325ff11134227593628fd1f83cc614fc7f3ce8c81d65f9dda"
+    }
+    provision "/us/usc/t2/s4123/c" subsection {
+      num "c" "(c)"
+      heading "Effective date"
+      content "Subsection (a) shall take effect on January 23, 2004, and shall apply during any fiscal year occurring on or after January 23, 2004."
+      hash "6255283da416a5d8ec1e728855be8f0f9954d5a05897f7f0d1621203e4709083"
+    }
+    hash "d7f0dcead129a2bb3eb43679c4f1b2cbf6e8b723a63e7d25ce35f528e297f291"
+  }
+  credit "(" ["Pub. L. 108–199, div. H, § 151" -> "/us/pl/108/199/dH/s151"] ", Jan. 23, 2004, " ["118 Stat. 448" -> "/us/stat/118/448"] ".)"
+  note "/us/usc/t2/s4123/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 121g of this title" -> "/us/usc/t2/s121g"] " prior to editorial reclassification and renumbering as this section."
+    hash "f9c080030f3994b9271071c9adb95a7e98f9c1cca0b69fda528d2a2a4897ab79"
+  }
+  definition "/us/usc/t2/s4123/b/1" {
+    term "Capitol Buildings"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t2/s4123"
+    basis restated
+    borrowed_from "/us/usc/t40/s5101"
+  }
+  definition "/us/usc/t2/s4123/b/2" {
+    term "United States Capitol Grounds"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t2/s4123"
+    basis restated
+    borrowed_from "/us/usc/t40/s5102/a"
+  }
+  layers {
+    operative "d7f0dcead129a2bb3eb43679c4f1b2cbf6e8b723a63e7d25ce35f528e297f291"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f7f2cb2bef848b1a2935d8d7c89b1567e6ef851518de539a6c17b93e5f1ea6f5"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s501" {
+  within "/us/usc/t25/ch14/schVIII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s501" section {
+    num "501" "§ 501."
+    heading "Transferred"
+    status transferred
+    hash "3f83db56c4f96a79abffe8eb3c9701279f30dea72d95f7f6c4919a000334c0c2"
+  }
+  note "/us/usc/t25/s501/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 501 was editorially reclassified as " ["section 5201 of this title" -> "/us/usc/t25/s5201"] "."
+    hash "88a6a5d9f43f7258a3e57bf7330309b9b27a775a94536a03685d176663cf791f"
+  }
+  layers {
+    operative "3f83db56c4f96a79abffe8eb3c9701279f30dea72d95f7f6c4919a000334c0c2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c2fa1b0093c7af5cdff03c101ac09b18293e39ccb55d685f2a46e69cc6a35d18"
+  }
+}

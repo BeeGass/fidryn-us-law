@@ -1,0 +1,366 @@
+edition 2
+module "/us/usc/t47/s227b" {
+  within "/us/usc/t47/ch5/schII/ptI"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s227b" section {
+    num "227b" "§ 227b."
+    heading "Call authentication"
+    provision "/us/usc/t47/s227b/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t47/s227b/a/1" paragraph {
+        num "1" "(1)"
+        heading "STIR/SHAKEN authentication framework"
+        content "The term “STIR/SHAKEN authentication framework” means the secure telephone identity revisited and signature-based handling of asserted information using tokens standards proposed by the information and communications technology industry."
+        hash "b7d767f2bc9328245a1021e1de7790a8dac5ff21da3123a3b206c725918f1e6a"
+      }
+      provision "/us/usc/t47/s227b/a/2" paragraph {
+        num "2" "(2)"
+        heading "Voice service"
+        chapeau "The term “voice service”—"
+        provision "/us/usc/t47/s227b/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "means any service that is interconnected with the public switched telephone network and that furnishes voice communications to an end user using resources from the North American Numbering Plan or any successor to the North American Numbering Plan adopted by the Commission under " ["section 251(e)(1) of this title" -> "/us/usc/t47/s251/e/1"] "; and"
+          hash "c8215161895ed146dceb6e7bcf9d414b8dd80312a0e875e541f1e621791f943f"
+        }
+        provision "/us/usc/t47/s227b/a/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "includes—"
+          provision "/us/usc/t47/s227b/a/2/B/i" clause {
+            num "i" "(i)"
+            content "transmissions from a telephone facsimile machine, computer, or other device to a telephone facsimile machine; and"
+            hash "232a0c7b155eec0c6281e4aa7cae807e94399db699f87927c4b32e3767044e0e"
+          }
+          provision "/us/usc/t47/s227b/a/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "without limitation, any service that enables real-time, two-way voice communications, including any service that requires internet protocol-compatible customer premises equipment (commonly known as “CPE”) and permits out-bound calling, whether or not the service is one-way or two-way voice over internet protocol."
+            hash "3c00f24077d5bf96571191805d115e99af372d64d0bbccb6053f94daa54e5b2f"
+          }
+          hash "e3a0769fea41189cf0721488e2d2c3a17ddaef87e13ff34fd1ce898cd70e8a91"
+        }
+        hash "90c0fd048bb6d0322cc69d0db555ad4cf59eb068546cad5fbcc77e7e0b686e89"
+      }
+      hash "afcd2b66b3cd15dd2d26d82c499b7486ef3d4acef5e623bf931ec5b3d76ef30c"
+    }
+    provision "/us/usc/t47/s227b/b" subsection {
+      num "b" "(b)"
+      heading "Authentication frameworks"
+      provision "/us/usc/t47/s227b/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Subject to paragraphs (2) and (3), and in accordance with paragraph (6), not later than 18 months after December 30, 2019, the Commission shall—"
+        provision "/us/usc/t47/s227b/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "require a provider of voice service to implement the STIR/SHAKEN authentication framework in the internet protocol networks of the provider of voice service; and"
+          hash "c505e93e51d01f900df1020d865685cdeadb8f9c62431a4001bb7eb76aad3f5b"
+        }
+        provision "/us/usc/t47/s227b/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "require a provider of voice service to take reasonable measures to implement an effective call authentication framework in the non-internet protocol networks of the provider of voice service."
+          hash "4e6cdef31bb0c023af7bf5849f035d65ac6ddc93e93472200cf034bfe279bc4e"
+        }
+        hash "a5051974ba550fd5d7fafafffc0249790ad8f512f2d58e2084d87a1fff89f640"
+      }
+      provision "/us/usc/t47/s227b/b/2" paragraph {
+        num "2" "(2)"
+        heading "Implementation"
+        chapeau "The Commission shall not take the action described in paragraph (1) with respect to a provider of voice service if the Commission determines, not later than 12 months after December 30, 2019, that such provider of voice service—"
+        provision "/us/usc/t47/s227b/b/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "in internet protocol networks—"
+          provision "/us/usc/t47/s227b/b/2/A/i" clause {
+            num "i" "(i)"
+            content "has adopted the STIR/SHAKEN authentication framework for calls on the internet protocol networks of the provider of voice service;"
+            hash "d98e4b4b0d03fcf92e7e015ddb235949a8a340036b8b89d1040f91f648c68292"
+          }
+          provision "/us/usc/t47/s227b/b/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "has agreed voluntarily to participate with other providers of voice service in the STIR/SHAKEN authentication framework;"
+            hash "7633a21b8b2945a680b3013a789f5d81d3f4c954f40a35dac0977efb6a76c967"
+          }
+          provision "/us/usc/t47/s227b/b/2/A/iii" clause {
+            num "iii" "(iii)"
+            content "has begun to implement the STIR/SHAKEN authentication framework; and"
+            hash "23f8f800f7c2210f7228488d4758132fd648dc4b91360774a44ef2d60b7aee01"
+          }
+          provision "/us/usc/t47/s227b/b/2/A/iv" clause {
+            num "iv" "(iv)"
+            content "will be capable of fully implementing the STIR/SHAKEN authentication framework not later than 18 months after December 30, 2019; and"
+            hash "3fe8108f795239d8d39d6fec56047d370ab477fc009ee60f93ea63d8aadba693"
+          }
+          hash "77fd0b42fc7de38539f1c212d45b932bbd56fc0e931ee28506812cf4a0d4861e"
+        }
+        provision "/us/usc/t47/s227b/b/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "in non-internet protocol networks—"
+          provision "/us/usc/t47/s227b/b/2/B/i" clause {
+            num "i" "(i)"
+            content "has taken reasonable measures to implement an effective call authentication framework; and"
+            hash "733ed1c406ee2d81a82e7178e95ccb0187b2725eb1a5b4dec6f764500e4d478a"
+          }
+          provision "/us/usc/t47/s227b/b/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "will be capable of fully implementing an effective call authentication framework not later than 18 months after December 30, 2019."
+            hash "d6d6fbe86d060968106e9f2b4ba3be945496d2bcacafa9891e2b7b46cefb1b88"
+          }
+          hash "7a7bcc01cfe12ac4e4ecdb2434817372cf7e80ffb0dd6c0725bff0c5a37b380a"
+        }
+        hash "20845fe51f542f17207617683fbf33e245b785126fd670d95f426299851471d4"
+      }
+      provision "/us/usc/t47/s227b/b/3" paragraph {
+        num "3" "(3)"
+        heading "Implementation report"
+        chapeau "Not later than 12 months after December 30, 2019, the Commission shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on the determination required under paragraph (2), which shall include—"
+        provision "/us/usc/t47/s227b/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "an analysis of the extent to which providers of voice service have implemented the call authentication frameworks described in subparagraphs (A) and (B) of paragraph (1), including whether the availability of necessary equipment and equipment upgrades has impacted such implementation; and"
+          hash "da8bd1c19a749a874e520acf31cadc8d6745887908550b06e5c2814b252afcb3"
+        }
+        provision "/us/usc/t47/s227b/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "an assessment of the efficacy of the call authentication frameworks described in subparagraphs (A) and (B) of paragraph (1) in addressing all aspects of call authentication."
+          hash "7b4e912511aec00dc1e100a8dc726d6476895616ae15b44897decdfde260943e"
+        }
+        hash "1de23af42440c8e049115c2e8b7a39a36734c646fb5b9656e41fdbd906b113ca"
+      }
+      provision "/us/usc/t47/s227b/b/4" paragraph {
+        num "4" "(4)"
+        heading "Review and revision or replacement"
+        chapeau "Not later than 3 years after December 30, 2019, and every 3 years thereafter, the Commission, after public notice and an opportunity for comment, shall—"
+        provision "/us/usc/t47/s227b/b/4/A" subparagraph {
+          num "A" "(A)"
+          content "assess the efficacy of the technologies used for call authentication frameworks implemented under this section;"
+          hash "27447602404278691ed4cd2ffda39a64cfa2ede2699a78410f76c14c21601be8"
+        }
+        provision "/us/usc/t47/s227b/b/4/B" subparagraph {
+          num "B" "(B)"
+          content "based on the assessment under subparagraph (A), revise or replace the call authentication frameworks under this section if the Commission determines it is in the public interest to do so; and"
+          hash "bcc44500be22af8e66fea570f28add4e6a9cb47a289ab345a42b69a2459b508f"
+        }
+        provision "/us/usc/t47/s227b/b/4/C" subparagraph {
+          num "C" "(C)"
+          content "submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on the findings of the assessment under subparagraph (A) and on any actions to revise or replace the call authentication frameworks under subparagraph (B)."
+          hash "7342eb1223dd74f3ac905a4817ae26d244c8e99f67237fbcf64f85cce7b572ff"
+        }
+        hash "2e4b67e9f424d5d23b943537c7a824664fcfdc9f5a8190088f9a48de95ad4ef9"
+      }
+      provision "/us/usc/t47/s227b/b/5" paragraph {
+        num "5" "(5)"
+        heading "Extension of implementation deadline"
+        provision "/us/usc/t47/s227b/b/5/A" subparagraph {
+          num "A" "(A)"
+          heading "Burdens and barriers to implementation"
+          chapeau "Not later than 12 months after December 30, 2019, and as appropriate thereafter, the Commission—"
+          provision "/us/usc/t47/s227b/b/5/A/i" clause {
+            num "i" "(i)"
+            chapeau "shall assess any burdens or barriers to the implementation required by paragraph (1), including—"
+            provision "/us/usc/t47/s227b/b/5/A/i/I" subclause {
+              num "I" "(I)"
+              content "for providers of voice service to the extent the networks of such providers use time-division multiplexing;"
+              hash "86a440dee2ec42ce44f595228192cb5f9f83dd9daf3d5eb685eceb991d97d71e"
+            }
+            provision "/us/usc/t47/s227b/b/5/A/i/II" subclause {
+              num "II" "(II)"
+              content "for small providers of voice service and those in rural areas; and"
+              hash "b5a370567f0c7ac7a61353c79097b002099d206d20190a8e2776890b81857635"
+            }
+            provision "/us/usc/t47/s227b/b/5/A/i/III" subclause {
+              num "III" "(III)"
+              content "the inability to purchase or upgrade equipment to support the call authentication frameworks under this section, or lack of availability of such equipment; and"
+              hash "546fd84a67386e821b4ece272a385311ed5dee6781ec959d9112af499d929513"
+            }
+            hash "d035745fb8e1590dced9be3e00e9aeb750060dbb36e515dd2c740fc419191270"
+          }
+          provision "/us/usc/t47/s227b/b/5/A/ii" clause {
+            num "ii" "(ii)"
+            content "in connection with an assessment under clause (i), may, upon a public finding of undue hardship, delay required compliance with the 18-month time period described in paragraph (1), for a reasonable period of time, for a provider or class of providers of voice service, or type of voice calls, as necessary for that provider or class of providers or type of calls to participate in the implementation in order to address the identified burdens and barriers."
+            hash "cf58aab31d82df5c49b419a39a730f97f97498f39f683e0d3d9b5ac019e959db"
+          }
+          hash "1bfad175722b6a1b69809e1479a96de3ede59ce1bdafc6d27c7cd6f11725a4a8"
+        }
+        provision "/us/usc/t47/s227b/b/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Delay of compliance required for certain non-internet protocol networks"
+          content "Subject to subparagraphs (C) through (F), for any provider or class of providers of voice service, or type of voice calls, only to the extent that such a provider or class of providers of voice service, or type of voice calls, materially relies on a non-internet protocol network for the provision of such service or calls, the Commission shall grant a delay of required compliance under subparagraph (A)(ii) until a call authentication protocol has been developed for calls delivered over non-internet protocol networks and is reasonably available."
+          hash "b6f22d76b1e0bd95df2ea465a4a61d6e8cdd3c986e94cb1d5bf55ffb6a2c5dd9"
+        }
+        provision "/us/usc/t47/s227b/b/5/C" subparagraph {
+          num "C" "(C)"
+          heading "Robocall mitigation program"
+          provision "/us/usc/t47/s227b/b/5/C/i" clause {
+            num "i" "(i)"
+            heading "Program required"
+            content "During the time of a delay of compliance granted under subparagraph (A)(ii), the Commission shall require, pursuant to the authority of the Commission, that any provider subject to such delay shall implement an appropriate robocall mitigation program to prevent unlawful robocalls from originating on the network of the provider."
+            hash "8cf491920532a3e230207ce88cf3a1d268b76c09956c0a0ecb3df4f1505c2ab9"
+          }
+          provision "/us/usc/t47/s227b/b/5/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Additional requirements"
+            content "If the consortium registered under section 13(d) identifies a provider of voice service that is subject to a delay of compliance granted under subparagraph (A)(ii) as repeatedly originating large-scale unlawful robocall campaigns, the Commission shall require such provider to take action to ensure that such provider does not continue to originate such calls."
+            hash "18ee0f7facb79e1ab8a55f1e3ff61fd9bebcf176cd8287a124a3fc58772d43c6"
+          }
+          provision "/us/usc/t47/s227b/b/5/C/iii" clause {
+            num "iii" "(iii)"
+            heading "Minimization of burden"
+            content "The Commission shall make reasonable efforts to minimize the burden of any robocall mitigation required pursuant to clause (ii), which may include prescribing certain specific robocall mitigation practices for providers of voice service that have repeatedly originated large-scale unlawful robocall campaigns."
+            hash "883104b317f8436d7b83bdfdbf4b7fbe7c07e365ceb056df3aabd5f8f6430967"
+          }
+          hash "50371fe523e4b2f0b9c38ca5f2de7d3f74aad46507d1ddc92120c35ab0d89f7a"
+        }
+        provision "/us/usc/t47/s227b/b/5/D" subparagraph {
+          num "D" "(D)"
+          heading "Full participation"
+          content "The Commission shall take reasonable measures to address any issues in an assessment under subparagraph (A)(i) and enable as promptly as reasonable full participation of all classes of providers of voice service and types of voice calls to receive the highest level of trust. Such measures shall include, without limitation, as appropriate, limiting or terminating a delay of compliance granted to a provider under subparagraph (B) if the Commission determines in such assessment that the provider is not making reasonable efforts to develop the call authentication protocol described in such subparagraph."
+          hash "8e3b30c27e6bd195d597bd5574d96a05130e3ce06f79b856b29008ffa48e6984"
+        }
+        provision "/us/usc/t47/s227b/b/5/E" subparagraph {
+          num "E" "(E)"
+          heading "Alternative methodologies"
+          content "The Commission shall identify, in consultation with small providers of voice service and those in rural areas, alternative effective methodologies to protect customers from unauthenticated calls during any delay of compliance granted under subparagraph (A)(ii)."
+          hash "6bde19bff2258325bbea0c83e98289704d3bd874e339353c9bd3860b0394a477"
+        }
+        provision "/us/usc/t47/s227b/b/5/F" subparagraph {
+          num "F" "(F)"
+          heading "Revision of delay of compliance"
+          chapeau "Not less frequently than annually after the first delay of compliance is granted under subparagraph (A)(ii), the Commission—"
+          provision "/us/usc/t47/s227b/b/5/F/i" clause {
+            num "i" "(i)"
+            content "shall consider revising or extending any delay of compliance granted under subparagraph (A)(ii);"
+            hash "4e3e39f22819abbda42d9bc7803ddb3898d2aead6d2d6c275245cf894484d27c"
+          }
+          provision "/us/usc/t47/s227b/b/5/F/ii" clause {
+            num "ii" "(ii)"
+            content "may revise such delay of compliance; and"
+            hash "5cee20bd7723c4489265646d54190465ae438f11b0483bf3c003cbf5753dbfb5"
+          }
+          provision "/us/usc/t47/s227b/b/5/F/iii" clause {
+            num "iii" "(iii)"
+            chapeau "shall issue a public notice with regard to whether such delay of compliance remains necessary, including—"
+            provision "/us/usc/t47/s227b/b/5/F/iii/I" subclause {
+              num "I" "(I)"
+              content "why such delay of compliance remains necessary; and"
+              hash "9b7ff27ac36c84a266488e9d064afdb57c5828d417f1facc35cf964d8546d560"
+            }
+            provision "/us/usc/t47/s227b/b/5/F/iii/II" subclause {
+              num "II" "(II)"
+              content "when the Commission expects to achieve the goal of full participation as described in subparagraph (D)."
+              hash "94968259202338202d33177c14b4d8bba48eacb56d2e84fca09649e4d87d24c5"
+            }
+            hash "b8925a516abefcced84bccccfcf10a0f0f46e67cbf2838cab8614050a2f33618"
+          }
+          hash "1312af061d753c2916850999f5f2e0a1df63ead6615e91a17f0418aecb472d30"
+        }
+        hash "91ccd2792b56dcfacd744c4529d42aa368128fa2a0fb2e17a9da4349dac40310"
+      }
+      provision "/us/usc/t47/s227b/b/6" paragraph {
+        num "6" "(6)"
+        heading "No additional cost to consumers or small business customers"
+        content "The Commission shall prohibit providers of voice service from adding any additional line item charges to consumer or small business customer subscribers for the effective call authentication technology required under paragraph (1)."
+        hash "4a8b172923279a0aa83921bfe034d2182a28b2a600ede9eda481f8dead0de091"
+      }
+      provision "/us/usc/t47/s227b/b/7" paragraph {
+        num "7" "(7)"
+        heading "Accurate identification"
+        content "Not later than 12 months after December 30, 2019, the Commission shall issue best practices that providers of voice service may use as part of the implementation of effective call authentication frameworks under paragraph (1) to take steps to ensure the calling party is accurately identified."
+        hash "d2de785bfcef154317e34844ef2741840dc8394d550864d3d03460ab12f96957"
+      }
+      hash "9c3cd630d60bd477742fe7812b824d9f9d1ca700114cc82fada5a0abea8873ab"
+    }
+    provision "/us/usc/t47/s227b/c" subsection {
+      num "c" "(c)"
+      heading "Safe harbor and other regulations"
+      provision "/us/usc/t47/s227b/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Consistent with the regulations prescribed under subsection (j) of " ["section 227 of this title" -> "/us/usc/t47/s227"] ", as added by section 10, the Commission shall, not later than 1 year after December 30, 2019, promulgate rules—"
+        provision "/us/usc/t47/s227b/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "establishing when a provider of voice service may block a voice call based, in whole or in part, on information provided by the call authentication frameworks under subsection (b), with no additional line item charge;"
+          hash "622b25758b659af82d330abfa478101d9e6398f79ed0e5127597ee9f582e8b5a"
+        }
+        provision "/us/usc/t47/s227b/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "establishing a safe harbor for a provider of voice service from liability for unintended or inadvertent blocking of calls or for the unintended or inadvertent misidentification of the level of trust for individual calls based, in whole or in part, on information provided by the call authentication frameworks under subsection (b);"
+          hash "2b45dfbf9afcb35c73d3be08de1c14f9d1bb2bc3cfdc3f4f8ef0d00d4fe7fb9a"
+        }
+        provision "/us/usc/t47/s227b/c/1/C" subparagraph {
+          num "C" "(C)"
+          content "establishing a process to permit a calling party adversely affected by the information provided by the call authentication frameworks under subsection (b) to verify the authenticity of the calling party’s calls; and"
+          hash "2aa4c4c5f71751a0327364fcd463d069f8a5d4035cd7524bbd1cb7fc3d122cfa"
+        }
+        provision "/us/usc/t47/s227b/c/1/D" subparagraph {
+          num "D" "(D)"
+          content "ensuring that calls originating from a provider of voice service in an area where the provider is subject to a delay of compliance with the time period described in subsection (b)(1) are not unreasonably blocked because the calls are not able to be authenticated."
+          hash "20aa4f04b2007ce17a664bc2fab978ef8b0e87fbfbdad09d987af26990c300ff"
+        }
+        hash "198ff34a58ace73f55f2425b16c12adf2c007b7728650f09011856b6c9f9964e"
+      }
+      provision "/us/usc/t47/s227b/c/2" paragraph {
+        num "2" "(2)"
+        heading "Considerations"
+        chapeau "In establishing the safe harbor under paragraph (1), consistent with the regulations prescribed under subsection (j) of " ["section 227 of this title" -> "/us/usc/t47/s227"] ", as added by section 10, the Commission shall consider limiting the liability of a provider of voice service based on the extent to which the provider of voice service—"
+        provision "/us/usc/t47/s227b/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "blocks or identifies calls based, in whole or in part, on the information provided by the call authentication frameworks under subsection (b);"
+          hash "ab83c44d6f85fc31f5521138ad4c395d6556163126a1ec66b3554da4772f1e0b"
+        }
+        provision "/us/usc/t47/s227b/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "implemented procedures based, in whole or in part, on the information provided by the call authentication frameworks under subsection (b); and"
+          hash "452b409ad62955d841a9aa16f3c61d47d27e62d8bbb82b9bd7c23c5e0c9722eb"
+        }
+        provision "/us/usc/t47/s227b/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "used reasonable care, including making all reasonable efforts to avoid blocking emergency public safety calls."
+          hash "3be8b18bf271f9ab295f4df78c7fc8e0679c72e08a17ee1e49f0c3574280b724"
+        }
+        hash "175cc43b0ba6a25f5e27ecb88d93ac15fbe91479d591dc8724183c3b3c332834"
+      }
+      hash "02e76fcb08f3f79c0e2dd6881ba7962729b5400df0021773a817236d69531dcb"
+    }
+    provision "/us/usc/t47/s227b/d" subsection {
+      num "d" "(d)"
+      heading "Rule of construction"
+      content "Nothing in this section shall preclude the Commission from initiating a rulemaking pursuant to its existing statutory authority."
+      hash "283123ea0308267f04e129d1b974fb9e86b17154d6c3da4fdb1efb66571c8936"
+    }
+    hash "521fa0d1f019a96c0d8ff98bb3ef0025c579d000fee156188fe53beb02eb2445"
+  }
+  credit "(" ["Pub. L. 116–105, § 4" -> "/us/pl/116/105/s4"] ", Dec. 30, 2019, " ["133 Stat. 3276" -> "/us/stat/133/3276"] ".)"
+  note "/us/usc/t47/s227b/note/editorialNotes/pl.116.105/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 13, referred to in subsec. (b)(5)(C)(ii), is " ["section 13 of Pub. L. 116–105" -> "/us/pl/116/105/s13"] ", which is set out as a note under " ["section 227 of this title" -> "/us/usc/t47/s227"] "."
+    p "Section 10, referred to in subsec. (c), means " ["section 10 of Pub. L. 116–105" -> "/us/pl/116/105/s10"] "."
+    hash "5e5d460781e49ead5712edee748c4b57fe56913d10b0456c4cb7bf35bc92aa57"
+  }
+  note "/us/usc/t47/s227b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Pallone-Thune Telephone Robocall Abuse Criminal Enforcement and Deterrence Act, also known as the Pallone-Thune TRACED Act, and not as part of the Communications Act of 1934 which comprises this chapter."
+    hash "68ca65bb99258595c43f84d49566912018d959029d27bf826443666b2978470f"
+  }
+  note "/us/usc/t47/s227b/note/statutoryNotes/pl.116.105/definition" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definition"
+    p "For definition of “Commission” as used in this section, see " ["section 2 of Pub. L. 116–105" -> "/us/pl/116/105/s2"] ", set out as a note under " ["section 227 of this title" -> "/us/usc/t47/s227"] "."
+    hash "5529c8d4ccaca971de86991d8d26224a1f594e5111b283ede9fd2de220a5e707"
+  }
+  definition "/us/usc/t47/s227b/a/1" {
+    term "STIR/SHAKEN authentication framework"
+    kind means
+    words "In this section"
+    region "/us/usc/t47/s227b"
+    basis restated
+  }
+  layers {
+    operative "521fa0d1f019a96c0d8ff98bb3ef0025c579d000fee156188fe53beb02eb2445"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "df71f8d815efd2b4b0b6cb95027ef9c52540c23117bf79ba8d6791d882ea6a4a"
+  }
+}

@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t29/s142" {
+  within "/us/usc/t29/ch7/schI"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s142" section {
+    num "142" "§ 142."
+    heading "Definitions"
+    chapeau "When used in this chapter—"
+    provision "/us/usc/t29/s142/1" paragraph {
+      num "1" "(1)"
+      content "The term “industry affecting commerce” means any industry or activity in commerce or in which a labor dispute would burden or obstruct commerce or tend to burden or obstruct commerce or the free flow of commerce."
+      hash "c9d31de0f625ce8623ccd32dd524317bf7cec9f6558e9cd4cedfad8b9f963d2a"
+    }
+    provision "/us/usc/t29/s142/2" paragraph {
+      num "2" "(2)"
+      content "The term “strike” includes any strike or other concerted stoppage of work by employees (including a stoppage by reason of the expiration of a collective-bargaining agreement) and any concerted slowdown or other concerted interruption of operations by employees."
+      hash "623f8dd223f03a70664629645fb009fb6e065aa300173c48f5730a7a5c8d2601"
+    }
+    provision "/us/usc/t29/s142/3" paragraph {
+      num "3" "(3)"
+      content "The terms “commerce”, “labor disputes”, “employer”, “employee”, “labor organization”, “representative”, “person”, and “supervisor” shall have the same meaning as when used in subchapter II of this chapter."
+      hash "c7db01dc5715b46ec7edbf9c40f82e28a3a47107a581cf6b831043feab3e98e7"
+    }
+    hash "f05344ee9d774b9dea189aef7294d14654a4952f14d99440dbe64b47c9eaf67a"
+  }
+  credit "(" ["June 23, 1947, ch. 120" -> "/us/act/1947-06-23/ch120"] ", title V, § 501, " ["61 Stat. 161" -> "/us/stat/61/161"] ".)"
+  note "/us/usc/t29/s142/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Subchapter II of this chapter, referred to in par. (3), was in the original “the National Labor Relations Act as amended by this Act” [29 U.S.C. § 151 et seq.]."
+    hash "5eaebcee83ca47943aeb5b50206db8c13f62c6d4daf47be95a6e48f5eb54213a"
+  }
+  definition "/us/usc/t29/s142/1" {
+    term "industry affecting commerce"
+    kind means
+    words "When used in this chapter"
+    region "/us/usc/t29/ch7"
+    basis restated
+    see_note "/us/usc/t29/s142/note/editorialNotes/nolaw/references-in-text"
+  }
+  definition "/us/usc/t29/s142/2" {
+    term "strike"
+    kind includes
+    words "When used in this chapter"
+    region "/us/usc/t29/ch7"
+    basis restated
+    see_note "/us/usc/t29/s142/note/editorialNotes/nolaw/references-in-text"
+  }
+  definition "/us/usc/t29/s142/3" {
+    term "commerce"
+    term "labor disputes"
+    term "employer"
+    term "employee"
+    term "labor organization"
+    term "representative"
+    term "person"
+    term "supervisor"
+    kind borrowed
+    words "When used in this chapter"
+    region "/us/usc/t29/ch7"
+    basis restated
+    borrowed_words "subchapter II of this chapter"
+    see_note "/us/usc/t29/s142/note/editorialNotes/nolaw/references-in-text"
+  }
+  layers {
+    operative "f05344ee9d774b9dea189aef7294d14654a4952f14d99440dbe64b47c9eaf67a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d5ddce46e48e7a7badb16b01aaea9cb1c58a7d7694cb92f7b96d1bec273516ca"
+  }
+}

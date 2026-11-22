@@ -1,0 +1,86 @@
+edition 2
+module "/us/usc/t29/s1393" {
+  within "/us/usc/t29/ch18/schIII/stE/pt1"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s1393" section {
+    num "1393" "§ 1393."
+    heading "Actuarial assumptions"
+    provision "/us/usc/t29/s1393/a" subsection {
+      num "a" "(a)"
+      heading "Use by plan actuary in determining unfunded vested benefits of a plan for computing withdrawal liability of employer"
+      chapeau "The corporation may prescribe by regulation actuarial assumptions which may be used by a plan actuary in determining the unfunded vested benefits of a plan for purposes of determining an employer’s withdrawal liability under this part. Withdrawal liability under this part shall be determined by each plan on the basis of—"
+      provision "/us/usc/t29/s1393/a/1" paragraph {
+        num "1" "(1)"
+        content "actuarial assumptions and methods which, in the aggregate, are reasonable (taking into account the experience of the plan and reasonable expectations) and which, in combination, offer the actuary’s best estimate of anticipated experience under the plan, or"
+        hash "13005bd2721f8767363783311b120c4cc2cd31f9e6467a630daa59e7d7a309cc"
+      }
+      provision "/us/usc/t29/s1393/a/2" paragraph {
+        num "2" "(2)"
+        content "actuarial assumptions and methods set forth in the corporation’s regulations for purposes of determining an employer’s withdrawal liability."
+        hash "b594353620f2e3382b42d8764e4c60478cf55e1bf12cf3b06bbc3521356d8372"
+      }
+      hash "a42cc07719d6b8ffc42d289024cdc6fc5b66d489cb246e44bf59367ff7b2c0e9"
+    }
+    provision "/us/usc/t29/s1393/b" subsection {
+      num "b" "(b)"
+      heading "Factors determinative of unfunded vested benefits of plan for computing withdrawal liability of employer"
+      chapeau "In determining the unfunded vested benefits of a plan for purposes of determining an employer’s withdrawal liability under this part, the plan actuary may—"
+      provision "/us/usc/t29/s1393/b/1" paragraph {
+        num "1" "(1)"
+        content "rely on the most recent complete actuarial valuation used for purposes of " ["section 412 of title 26" -> "/us/usc/t26/s412"] " and reasonable estimates for the interim years of the unfunded vested benefits, and"
+        hash "89e9d4a64637cfd234be4ac45f5547520b3be381c152c77d92b00f8ecc8be5a3"
+      }
+      provision "/us/usc/t29/s1393/b/2" paragraph {
+        num "2" "(2)"
+        content "in the absence of complete data, rely on the data available or on data secured by a sampling which can reasonably be expected to be representative of the status of the entire plan."
+        hash "b7281d760769ed7548f9157220e6b6ebb39038a7a1db253bd2ac37625219aaa1"
+      }
+      hash "06ab32a3852e9d7ddbe04168133dd5299543481111e7de1c8802a709cfa848bd"
+    }
+    provision "/us/usc/t29/s1393/c" subsection {
+      num "c" "(c)"
+      heading "Determination of amount of unfunded vested benefits"
+      chapeau "For purposes of this part, the term “unfunded vested benefits” means with respect to a plan, an amount equal to—"
+      provision "/us/usc/t29/s1393/c/A" subparagraph {
+        num "A" "(A)"
+        content "the value of nonforfeitable benefits under the plan, less"
+        hash "9ddbb104bc00367b96ce9cac914f2c007dce32c2bfb7c6ca27fadd27bae23a59"
+      }
+      provision "/us/usc/t29/s1393/c/B" subparagraph {
+        num "B" "(B)"
+        content "the value of the assets of the plan."
+        hash "bea74e1b1217ee9bff82db4a4a7c91bfb72b274a58a77796c8d60d673536cf59"
+      }
+      hash "a9438ff88a1bd1e94348150d7e3b7b4dfc471e830e7246966dcd4223c2c6b63b"
+    }
+    hash "f8ab7f504a22989ee1f92d5e5c9ac193e5ef0fe444ae8d07b7d777314e7e1198"
+  }
+  credit "(" ["Pub. L. 93–406, title IV, § 4213" -> "/us/pl/93/406/tIV/s4213"] ", as added " ["Pub. L. 96–364, title I, § 104(2)" -> "/us/pl/96/364/tI/s104/2"] ", Sept. 26, 1980, " ["94 Stat. 1233" -> "/us/stat/94/1233"] "; amended " ["Pub. L. 101–239, title VII, § 7891(a)(1)" -> "/us/pl/101/239/tVII/s7891/a/1"] ", Dec. 19, 1989, " ["103 Stat. 2445" -> "/us/stat/103/2445"] ".)"
+  note "/us/usc/t29/s1393/note/editorialNotes/pl.101.239/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1989—Subsec. (b)(1). " ["Pub. L. 101–239" -> "/us/pl/101/239"] " substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”, which for purposes of codification was translated as “title 26” thus requiring no change in text."
+    hash "4473e69aad47ccdf4b1752d6282c376dc4a28a3aeb081aada74496929a52ecd5"
+  }
+  note "/us/usc/t29/s1393/note/statutoryNotes/pl.101.239/effective-date-of-1989-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1989 Amendment"
+    p "Amendment by " ["Pub. L. 101–239" -> "/us/pl/101/239"] " effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", to which such amendment relates, see " ["section 7891(f) of Pub. L. 101–239" -> "/us/pl/101/239/s7891/f"] ", set out as a note under " ["section 1002 of this title" -> "/us/usc/t29/s1002"] "."
+    hash "3931cd50e5ec22075159c60cf976ab2a2e1c305640141b2c2732986d9c18aade"
+  }
+  definition "/us/usc/t29/s1393/c" {
+    term "unfunded vested benefits"
+    kind means
+    words "For purposes of this part"
+    region "/us/usc/t29/ch18/schIII/stE/pt1"
+    basis restated
+  }
+  layers {
+    operative "f8ab7f504a22989ee1f92d5e5c9ac193e5ef0fe444ae8d07b7d777314e7e1198"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0117b5dea30762f736bcdfde709d582b3e25e5070b08ac0cf390898527712aa7"
+  }
+}

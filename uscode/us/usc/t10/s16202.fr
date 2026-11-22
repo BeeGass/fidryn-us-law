@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t10/s16202" {
+  within "/us/usc/t10/stE/ptIV/ch1608"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s16202" section {
+    num "16202" "§ 16202."
+    heading "Reserve service: required active duty for training"
+    provision "/us/usc/t10/s16202/a" subsection {
+      num "a" "(a)"
+      heading "Selected Reserve.—"
+      content "A person who is required under an agreement under " ["section 16201 of this title" -> "/us/usc/t10/s16201"] " to serve in the Selected Reserve shall serve not less than 12 days of active duty for training each year during the period of service required by the agreement."
+      hash "bd19e2b34ba2e95474d24c974f24839d09aa55cf91e047dda12cda7c517745ba"
+    }
+    provision "/us/usc/t10/s16202/b" subsection {
+      num "b" "(b)"
+      heading "IRR Service.—"
+      chapeau "A person who is required under an agreement under " ["section 16201 of this title" -> "/us/usc/t10/s16201"] " to serve in the Individual Ready Reserve shall serve—"
+      provision "/us/usc/t10/s16202/b/1" paragraph {
+        num "1" "(1)"
+        content "not less than 30 days of initial active duty for training; and"
+        hash "19581535289392a7c4908782502f38772a48e5a1886a4756bef323b5a95aecf0"
+      }
+      provision "/us/usc/t10/s16202/b/2" paragraph {
+        num "2" "(2)"
+        content "not less than five days of active duty for training each year during the period of service required by the agreement."
+        hash "e7f22530e28058121fa59533629f606188296ebf3d950d9a06bbb6e6e0ccfe6c"
+      }
+      hash "d60d4b8f2301dc82ebcdef40de05e997f4851db9253cf43522d3de529e3e5f26"
+    }
+    hash "512aa059c2c1addc08661d41341544f9027767a31ad412483374f368086d012b"
+  }
+  credit "(Added " ["Pub. L. 100–180, div. A, title VII, § 711(a)(3)" -> "/us/pl/100/180/dA/tVII/s711/a/3"] ", Dec. 4, 1987, " ["101 Stat. 1111" -> "/us/stat/101/1111"] ", § 2129; renumbered § 16202 and amended " ["Pub. L. 103–337, div. A, title XVI, § 1663(c)(3)" -> "/us/pl/103/337/dA/tXVI/s1663/c/3"] ", (6), Oct. 5, 1994, " ["108 Stat. 3007" -> "/us/stat/108/3007"] ", 3008.)"
+  note "/us/usc/t10/s16202/note/editorialNotes/pl.103.337/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—" ["Pub. L. 103–337, § 1663(c)(3)" -> "/us/pl/103/337/s1663/c/3"] ", renumbered " ["section 2129 of this title" -> "/us/usc/t10/s2129"] " as this section."
+    p "Subsecs. (a), (b). " ["Pub. L. 103–337, § 1663(c)(6)" -> "/us/pl/103/337/s1663/c/6"] ", substituted “16201” for “2128”."
+    hash "4cbbf5bf1c380740ecb6cd27ccafee60bbb8ad3321b918576d698403997e7880"
+  }
+  note "/us/usc/t10/s16202/note/statutoryNotes/pl.103.337/effective-date-of-1994-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1994 Amendment"
+    p "Amendment by " ["Pub. L. 103–337" -> "/us/pl/103/337"] " effective Dec. 1, 1994, except as otherwise provided, see " ["section 1691 of Pub. L. 103–337" -> "/us/pl/103/337/s1691"] ", set out as an Effective Date note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "d0e55d5228488f6bd22720f74457c27ebede3fbdcb5979bc8697b7de8a57ffa8"
+  }
+  layers {
+    operative "512aa059c2c1addc08661d41341544f9027767a31ad412483374f368086d012b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a121f6e48e2c8320b4dae1b1bfee63ef74171e6f4da8be7b4d55f00c1d4d9f40"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s1974" {
+  within "/us/usc/t42/ch20/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s1974" section {
+    num "1974" "§ 1974."
+    heading "Transferred"
+    status transferred
+    hash "fbb88c99cec555029e2de4b3f7e74db94e434abf26551c445b997190fba80ace"
+  }
+  note "/us/usc/t42/s1974/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 1974 was editorially reclassified as " ["section 20701 of Title 52" -> "/us/usc/t52/s20701"] ", Voting and Elections."
+    hash "6d90c8a3cf7235b4c8560c3feea4ff19fddbe93ba5f7ed2451f96154218adba8"
+  }
+  layers {
+    operative "fbb88c99cec555029e2de4b3f7e74db94e434abf26551c445b997190fba80ace"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b76ccdc6a362e028ba8be878c3b7b9269a0c33bf1d9f624af8e6ba66bfebb254"
+  }
+}

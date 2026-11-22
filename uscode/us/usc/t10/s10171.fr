@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t10/s10171" {
+  within "/us/usc/t10/stE/ptI/ch1006"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s10171" section {
+    num "10171" "§ 10171."
+    heading "United States Army Reserve Command"
+    provision "/us/usc/t10/s10171/a" subsection {
+      num "a" "(a)"
+      heading "Command.—"
+      content "The United States Army Reserve Command is a separate command of the Army commanded by the Chief of Army Reserve."
+      hash "10dce1a8aa523403206ed73c689c30d5b720fe7041d1782eb4f44061d2a37e18"
+    }
+    provision "/us/usc/t10/s10171/b" subsection {
+      num "b" "(b)"
+      heading "Chain of Command.—"
+      content "Except as otherwise prescribed by the Secretary of Defense, the Secretary of the Army shall prescribe the chain of command for the United States Army Reserve Command."
+      hash "7428a669d306b3b022e2e6274a064190004a695ef94a4912741393cef85ef3df"
+    }
+    provision "/us/usc/t10/s10171/c" subsection {
+      num "c" "(c)"
+      heading "Assignment of Forces.—"
+      chapeau "The Secretary of the Army—"
+      provision "/us/usc/t10/s10171/c/1" paragraph {
+        num "1" "(1)"
+        content "shall assign to the United States Army Reserve Command all forces of the Army Reserve in the continental United States other than forces assigned to the unified combatant command for special operations forces established pursuant to " ["section 167 of this title" -> "/us/usc/t10/s167"] "; and"
+        hash "5bd73d09fffee369aa8fa0d6ef4251b2d225790687fb97739b83ec0b8c17fe38"
+      }
+      provision "/us/usc/t10/s10171/c/2" paragraph {
+        num "2" "(2)"
+        content "except as otherwise directed by the Secretary of Defense in the case of forces assigned to carry out functions of the Secretary of the Army specified in " ["section 7013 of this title" -> "/us/usc/t10/s7013"] ", shall assign all such forces of the Army Reserve to the commander of the United States Atlantic Command."
+        hash "31fa15022c0a94152986240c926e6cba0805b56665b9038fde2cfd26fb6b8e1c"
+      }
+      hash "c23e4b88e8f0f4d3622eefb8913acdef3d2426151be7b3ff345a75a68a424367"
+    }
+    hash "624a7764a42c0d68acbd915561cbca73615e5faf3be58ec6901112b19bf8aab0"
+  }
+  credit "(Added " ["Pub. L. 104–201, div. A, title XII, § 1211(a)(1)" -> "/us/pl/104/201/dA/tXII/s1211/a/1"] ", Sept. 23, 1996, " ["110 Stat. 2689" -> "/us/stat/110/2689"] "; amended " ["Pub. L. 115–232, div. A, title VIII, § 809(a)" -> "/us/pl/115/232/dA/tVIII/s809/a"] ", Aug. 13, 2018, " ["132 Stat. 1840" -> "/us/stat/132/1840"] ".)"
+  note "/us/usc/t10/s10171/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—Subsec. (c)(2). " ["Pub. L. 115–232" -> "/us/pl/115/232"] " substituted “section 7013” for “section 3013”."
+    hash "613066172b40c9fb06e2ff52a5179504a67b80ab6f9b84a1273057b4fbd26e09"
+  }
+  note "/us/usc/t10/s10171/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  note "/us/usc/t10/s10171/note/statutoryNotes/pl.104.201/implementation-schedule-for-reserve-component-commands" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Implementation Schedule for Reserve Component Commands"
+    p ["Pub. L. 104–201, div. A, title XII, § 1211(c)" -> "/us/pl/104/201/dA/tXII/s1211/c"] ", Sept. 23, 1996, " ["110 Stat. 2691" -> "/us/stat/110/2691"] ", provided that:"
+    quoted "/us/pl/104/201/dA/tXII/s1211/c" {
+      p "“Implementation of chapter 1006 of title 10, United States Code, as added by subsection (a), shall begin not later than 90 days after the date of the enactment of this Act [Sept. 23, 1996] and shall be completed not later than one year after such date.”"
+    }
+    hash "604a1ce4fdbd8ebb83402346dfcb5a3b703bc09e7d915cb3039535cec6e9a340"
+  }
+  layers {
+    operative "624a7764a42c0d68acbd915561cbca73615e5faf3be58ec6901112b19bf8aab0"
+    enacted "59964e56dec317493f321aeabc7eb10e0829a292d3d3b2f9087c305cbc2abca1"
+    editorial "89a85c663552e4fdcf1632bb56356845b8cd81906d742203e836b80db9931b68"
+  }
+}

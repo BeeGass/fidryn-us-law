@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t20/s972" {
+  within "/us/usc/t20/ch26A"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s972" section {
+    num "972" "§ 972."
+    heading "Items eligible for indemnity agreements"
+    provision "/us/usc/t20/s972/a" subsection {
+      num "a" "(a)"
+      heading "Works of art; printed or published materials; other artifacts or objects; photographs, motion pictures, or tapes"
+      chapeau "The Council may make an indemnity agreement under this chapter with respect to—"
+      provision "/us/usc/t20/s972/a/1" paragraph {
+        num "1" "(1)"
+        content "works of art, including tapestries, paintings, sculpture, folk art, graphics, and craft arts;"
+        hash "b82febf6bf9e9162ffa4eaaebd3df74a049a7c5c46637a34860c0fb956d47e45"
+      }
+      provision "/us/usc/t20/s972/a/2" paragraph {
+        num "2" "(2)"
+        content "manuscripts, rare documents, books, and other printed or published materials;"
+        hash "773ee7ed9430f2cdd5323758ee9b79231d54bf2df521e08a14df2bbc9a33c8ad"
+      }
+      provision "/us/usc/t20/s972/a/3" paragraph {
+        num "3" "(3)"
+        content "other artifacts or objects; and"
+        hash "b02cb91992e8896e10bfd9e9a919c419dbf0e15a3d930b6feb5eec70cd17dfb4"
+      }
+      provision "/us/usc/t20/s972/a/4" paragraph {
+        num "4" "(4)"
+        content "photographs, motion pictures, or audio and video tape;"
+        hash "499a2062420bdc4999bdf97c0ddca2b6f51f0734d732322715922d39412b86d7"
+      }
+      continuation "which are (A) of educational, cultural, historical, or scientific value, and (B) in the case of international exhibitions, certified by the Secretary of State or his designee as being in the national interest."
+      hash "b00c1cf242f5a2df76bcc8680e06039384d083a3ac9fda6802bf38d4c5fe5140"
+    }
+    provision "/us/usc/t20/s972/b" subsection {
+      num "b" "(b)"
+      heading "Extension of coverage; “on exhibition” defined"
+      provision "/us/usc/t20/s972/b/1" paragraph {
+        num "1" "(1)"
+        content "An indemnity agreement made under this chapter shall cover eligible items while on exhibition in the United States or elsewhere preferably when part of an exchange of exhibitions."
+        hash "cc9813cd3ca3b292bbbfc28f6b4baeb1fff85e85f7b1466efaf4b1241606da27"
+      }
+      provision "/us/usc/t20/s972/b/2" paragraph {
+        num "2" "(2)"
+        content "For purposes of this subsection, the term “on exhibition” includes that period of time beginning on the date the eligible items leave the premises of the lender or place designated by the lender and ending on the date such items are returned to the premises of the lender or place designated by the lender."
+        hash "fa2f0801ef46aae77555b0200d378383dec5ba6b400477c0cc50d1f92e104787"
+      }
+      hash "bda3893be832e556ec2351a5efafc9b4dccbe2a9826dec5bf50bd498252fc712"
+    }
+    hash "950a24e35486ceb8e21e1a8745387ac0c01703f763e58f47cc74c1c6b91ce47a"
+  }
+  credit "(" ["Pub. L. 94–158, § 3" -> "/us/pl/94/158/s3"] ", Dec. 20, 1975, " ["89 Stat. 844" -> "/us/stat/89/844"] "; " ["Pub. L. 99–194, title III, § 302(a)" -> "/us/pl/99/194/tIII/s302/a"] ", Dec. 20, 1985, " ["99 Stat. 1345" -> "/us/stat/99/1345"] "; " ["Pub. L. 110–161, div. F, title IV, § 426(1)" -> "/us/pl/110/161/dF/tIV/s426/1"] ", Dec. 26, 2007, " ["121 Stat. 2151" -> "/us/stat/121/2151"] ".)"
+  note "/us/usc/t20/s972/note/editorialNotes/pl.110.161/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2007—Subsec. (a). " ["Pub. L. 110–161" -> "/us/pl/110/161"] " substituted “(B) in the case of international exhibitions,” for “(B) the exhibition of which is” in concluding provisions."
+    p "1985—Subsec. (b)(1). " ["Pub. L. 99–194" -> "/us/pl/99/194"] ", which directed the substitution of “or elsewhere preferably when part of an exchange of exhibitions” for “, or elsewhere when part of an exchange of exhibitions, but in no case shall both parts of such an exhibition be so covered” was executed by making the substitution for “, or elsewhere when part of an exchange of exhibitions, but in no case shall both parts of such an exchange be so covered”, to reflect the probable intent of Congress."
+    hash "5ecfa1209735cf013bba0199ca2bb65ee3de0d4871f3f4a0347b9cc912c77c0e"
+  }
+  note "/us/usc/t20/s972/note/statutoryNotes/pl.99.194/effective-date-of-1985-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1985 Amendment"
+    p ["Pub. L. 99–194, title III, § 302(b)" -> "/us/pl/99/194/tIII/s302/b"] ", Dec. 20, 1985, " ["99 Stat. 1345" -> "/us/stat/99/1345"] ", provided that:"
+    quoted "/us/pl/99/194/tIII/s302/b" {
+      p "“The amendment made by paragraph (1) [amending this section] shall apply with respect to any exhibition which is certified under section 3(a) of the Arts and Artifacts Indemnity Act [subsec. (a) of this section] after the date of enactment of this Act [Dec. 20, 1985].”"
+    }
+    hash "70143eb57a5e5a09048ce3c98d8339fdb63a7089681225c696ffe79282d41e9c"
+  }
+  definition "/us/usc/t20/s972/b/2" {
+    term "on exhibition"
+    kind includes
+    words "For purposes of this subsection"
+    region "/us/usc/t20/s972/b"
+    basis restated
+  }
+  layers {
+    operative "950a24e35486ceb8e21e1a8745387ac0c01703f763e58f47cc74c1c6b91ce47a"
+    enacted "0c29a56ab57431be8c846b0561fbc40f765fbc93a724d6dc3598128d31b9c69d"
+    editorial "2da8b152c66b3e3a062ba02861097ff930c497a378140e01e2901dd25968f74f"
+  }
+}

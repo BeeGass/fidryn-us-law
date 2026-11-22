@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t6/s312" {
+  within "/us/usc/t6/ch1/schV"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s312" section {
+    num "312" "§ 312."
+    heading "Definition"
+    chapeau "In this subchapter, the term “Nuclear Incident Response Team” means a resource that includes—"
+    provision "/us/usc/t6/s312/1" paragraph {
+      num "1" "(1)"
+      content "those entities of the Department of Energy that perform nuclear or radiological emergency support functions (including accident response, search response, advisory, and technical operations functions), radiation exposure functions at the medical assistance facility known as the Radiation Emergency Assistance Center/Training Site (REAC/TS), radiological assistance functions, and related functions; and"
+      hash "5cd325b191761c407999ac05627aa9800caa4b7faf932da716b4839cb2fe158e"
+    }
+    provision "/us/usc/t6/s312/2" paragraph {
+      num "2" "(2)"
+      content "those entities of the Environmental Protection Agency that perform such support functions (including radiological emergency response functions) and related functions."
+      hash "a924e4bdee67a3430d89d478a7763161e471842d6e60e5ed735b9c5e1db846a2"
+    }
+    hash "2628b05aa1e41ef7f5d5fd7b1d88c2db9fa6c02d8e30a8b2793d0216ddd54e80"
+  }
+  credit "(" ["Pub. L. 107–296, title V, § 502" -> "/us/pl/107/296/tV/s502"] ", formerly § 506, Nov. 25, 2002, " ["116 Stat. 2214" -> "/us/stat/116/2214"] "; renumbered § 502, " ["Pub. L. 109–295, title VI, § 611(9)" -> "/us/pl/109/295/tVI/s611/9"] ", Oct. 4, 2006, " ["120 Stat. 1395" -> "/us/stat/120/1395"] ".)"
+  note "/us/usc/t6/s312/note/editorialNotes/pl.109.295/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 316 of this title" -> "/us/usc/t6/s316"] " prior to renumbering by " ["Pub. L. 109–295" -> "/us/pl/109/295"] "."
+    hash "2f1c354c2d0add05d063e983cbf108353842b2d77f95b9ce31a3fc60b0852fc9"
+  }
+  note "/us/usc/t6/s312/note/editorialNotes/pl.107.296/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 502 of Pub. L. 107–296" -> "/us/pl/107/296/s502"] " was renumbered section 504 and is classified to " ["section 314 of this title" -> "/us/usc/t6/s314"] "."
+    hash "e6a9bf19506e8898ab39b323b0f1fecae43e12e6e062a9260570a968e6b8378e"
+  }
+  definition "/us/usc/t6/s312" {
+    term "Nuclear Incident Response Team"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t6/ch1/schV"
+    basis restated
+  }
+  layers {
+    operative "2628b05aa1e41ef7f5d5fd7b1d88c2db9fa6c02d8e30a8b2793d0216ddd54e80"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "80f3ad42dfc04ed17a8dfad3c280fac7488fab095890618def6912376240512c"
+  }
+}

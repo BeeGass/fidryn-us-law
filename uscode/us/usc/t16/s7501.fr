@@ -1,0 +1,122 @@
+edition 2
+module "/us/usc/t16/s7501" {
+  within "/us/usc/t16/ch94"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7501" section {
+    num "7501" "§ 7501."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t16/s7501/1" paragraph {
+      num "1" "(1)"
+      heading "Coastal county"
+      content "The term “coastal county” has the meaning given the term by the National Oceanic and Atmospheric Administration in the document entitled “NOAA’s List of Coastal Counties for the Bureau of the Census” (or similar successor document)."
+      hash "ab3b331b8b687f34e42052aca900b5926ef38abdab2780aa7b2e02f551c6ca61"
+    }
+    provision "/us/usc/t16/s7501/2" paragraph {
+      num "2" "(2)"
+      heading "Coastal State"
+      content "The term “coastal State” has the meaning given the term “coastal state” in " ["section 1453 of this title" -> "/us/usc/t16/s1453"] "."
+      hash "102b8a15734e2a827bc1a40ecb9f40c1f34e2bbbe1c0df5b34ec2db2b0d8ab8a"
+    }
+    provision "/us/usc/t16/s7501/3" paragraph {
+      num "3" "(3)"
+      heading "Foundation"
+      content "The term “Foundation” means the National Fish and Wildlife Foundation established by " ["section 3701(a) of this title" -> "/us/usc/t16/s3701/a"] "."
+      hash "2cb0575226354eee5aff7ee17397523c9c9241327cde48e13735944b0aaf2bf5"
+    }
+    provision "/us/usc/t16/s7501/4" paragraph {
+      num "4" "(4)"
+      heading "Fund"
+      content "The term “Fund” means the National Oceans and Coastal Security Fund established under " ["section 7503(a) of this title" -> "/us/usc/t16/s7503/a"] "."
+      hash "25fc52233a816bb16345301b88ceb0fb4c1b6535a61ba869b1d28f9b7a1ce70f"
+    }
+    provision "/us/usc/t16/s7501/5" paragraph {
+      num "5" "(5)"
+      heading "Indian tribe"
+      content "The term “Indian tribe” means any federally recognized Indian tribe."
+      hash "fa667a32fd556d9633be2d68d1ec7d25017b315d1d51533d6a04c0e5ae2cda88"
+    }
+    provision "/us/usc/t16/s7501/6" paragraph {
+      num "6" "(6)"
+      heading "Administrator"
+      content "Except as otherwise specifically provided, the term “Administrator” means the Under Secretary of Commerce for Oceans and Atmosphere and Administrator of the National Oceanic and Atmospheric Administration."
+      hash "da70a8d55f0899649e4f705f7162636776c1ccfa457471480d0a07a3449b7333"
+    }
+    provision "/us/usc/t16/s7501/7" paragraph {
+      num "7" "(7)"
+      heading "Tidal shoreline"
+      content "The term “tidal shoreline” has the meaning given that term pursuant to section 923.110(c)(2)(i) of title 15, Code of Federal Regulations, or a similar successor regulation."
+      hash "b465256515a258f021aa82bee057825a6232158345cf388e9f3d0dcb8d8697d9"
+    }
+    hash "7a8271f579904ee890290cfc1ec080705a1b54f31b602215535dc9ac5016eac1"
+  }
+  credit "(" ["Pub. L. 114–113, div. O, title IX, § 902" -> "/us/pl/114/113/dO/tIX/s902"] ", Dec. 18, 2015, " ["129 Stat. 3031" -> "/us/stat/129/3031"] ".)"
+  note "/us/usc/t16/s7501/note/statutoryNotes/pl.114.113/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 114–113, div. O, title IX, § 901" -> "/us/pl/114/113/dO/tIX/s901"] ", Dec. 18, 2015, " ["129 Stat. 3031" -> "/us/stat/129/3031"] ", provided that:"
+    quoted "/us/pl/114/113/dO/tIX/s901" {
+      p "“This title [enacting this chapter] may be cited as the ‘National Oceans and Coastal Security Act’.”"
+    }
+    hash "8d7cec0b9017f6f39470eb1c42ce20c190a0958e9dcc9204d1fee4ed761bb18d"
+  }
+  definition "/us/usc/t16/s7501/1" {
+    term "coastal county"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+    borrowed_words "the National Oceanic and Atmospheric Administration in the document entitled “NOAA’s List of Coastal Counties for the Bureau of the Census” (or similar successor document)"
+  }
+  definition "/us/usc/t16/s7501/2" {
+    term "coastal State"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+    borrowed_from "/us/usc/t16/s1453"
+  }
+  definition "/us/usc/t16/s7501/3" {
+    term "Foundation"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+  }
+  definition "/us/usc/t16/s7501/4" {
+    term "Fund"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+  }
+  definition "/us/usc/t16/s7501/5" {
+    term "Indian tribe"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+  }
+  definition "/us/usc/t16/s7501/6" {
+    term "Administrator"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+  }
+  definition "/us/usc/t16/s7501/7" {
+    term "tidal shoreline"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t16/ch94"
+    basis restated
+    borrowed_words "section 923.110(c)(2)(i) of title 15, Code of Federal Regulations, or a similar successor regulation"
+  }
+  layers {
+    operative "7a8271f579904ee890290cfc1ec080705a1b54f31b602215535dc9ac5016eac1"
+    enacted "c2553db1e0fbff98f5191630386019b1f68253c7aaac6b34ff41cbe2504f02ac"
+    editorial "3c8508adfb397511dc4468ef2bc21d61b50b31b88f5a0870d1676c5f20dcb71d"
+  }
+}

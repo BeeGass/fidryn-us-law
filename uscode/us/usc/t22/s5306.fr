@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t22/s5306" {
+  within "/us/usc/t22/ch62/schI"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s5306" section {
+    num "5306" "§ 5306."
+    heading "Definitions"
+    chapeau "As used in this subchapter:"
+    provision "/us/usc/t22/s5306/1" paragraph {
+      num "1" "(1)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of the Treasury."
+      hash "fc671e214597d456882e6c430f5efe642c9c6ac4d32139aa0e2c77716fa0b2b7"
+    }
+    provision "/us/usc/t22/s5306/2" paragraph {
+      num "2" "(2)"
+      heading "Board"
+      content "The term “Board” means the Board of Governors of the Federal Reserve System."
+      hash "da8259821589074223bee3334d0ba013b3e5fa023756bf2a807439672a63b3b7"
+    }
+    hash "cc71746c27aaa546ae0af33afdd47ced3672516f3632ca1977127dd7035672ff"
+  }
+  credit "(" ["Pub. L. 100–418, title III, § 3006" -> "/us/pl/100/418/tIII/s3006"] ", Aug. 23, 1988, " ["102 Stat. 1375" -> "/us/stat/102/1375"] ".)"
+  note "/us/usc/t22/s5306/note/editorialNotes/pl.100.418/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle A (§§ 3001–3006) of title III of " ["Pub. L. 100–418" -> "/us/pl/100/418"] ", Aug. 23, 1988, " ["102 Stat. 1372" -> "/us/stat/102/1372"] ", which is classified principally to this subchapter. For complete classification of subtitle A to the Code, see Tables."
+    hash "118995bad5abd31be2e3b727cf05cff4acf7699ac913644028929fb5fea8e5e7"
+  }
+  definition "/us/usc/t22/s5306/1" {
+    term "Secretary"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t22/ch62/schI"
+    basis restated
+    see_note "/us/usc/t22/s5306/note/editorialNotes/pl.100.418/references-in-text"
+  }
+  definition "/us/usc/t22/s5306/2" {
+    term "Board"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t22/ch62/schI"
+    basis restated
+    see_note "/us/usc/t22/s5306/note/editorialNotes/pl.100.418/references-in-text"
+  }
+  layers {
+    operative "cc71746c27aaa546ae0af33afdd47ced3672516f3632ca1977127dd7035672ff"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b4f151df702aa453c06cdc1a9941155a320a24d17515345da7efe7092a73d922"
+  }
+}

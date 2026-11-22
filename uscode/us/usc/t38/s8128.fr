@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t38/s8128" {
+  within "/us/usc/t38/ptVI/ch81/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s8128" section {
+    num "8128" "§ 8128."
+    heading "Small business concerns owned and controlled by veterans: contracting priority"
+    provision "/us/usc/t38/s8128/a" subsection {
+      num "a" "(a)"
+      heading "Contracting Priority.—"
+      content "In procuring goods and services pursuant to a contracting preference under this title or any other provision of law, the Secretary shall give priority to a small business concern owned and controlled by veterans, if such business concern also meets the requirements of that contracting preference."
+      hash "4da372e6248704a7a546119d6148e53c7e3fd9312e7f5b7e11b62ffaac0ba186"
+    }
+    provision "/us/usc/t38/s8128/b" subsection {
+      num "b" "(b)"
+      heading "Definition.—"
+      content "For purposes of this section, the term “small business concern owned and controlled by veterans” means a small business concern that is included in the small business database maintained by the Administrator of the Small Business Administration under section 36 of the Small Business Act."
+      hash "5ac92b512b0dc57515d4269cc06fb4ce032fe20fd65b3506634e7a5e57515a17"
+    }
+    hash "a14137d3e54f0597e9fd06a0a52fe5f46d2b5ea55135e70d9800ac51ee879545"
+  }
+  credit "(Added " ["Pub. L. 109–461, title V, § 503(a)(1)" -> "/us/pl/109/461/tV/s503/a/1"] ", Dec. 22, 2006, " ["120 Stat. 3435" -> "/us/stat/120/3435"] "; amended " ["Pub. L. 116–283, div. A, title VIII, § 862(b)(3)(B)" -> "/us/pl/116/283/dA/tVIII/s862/b/3/B"] ", Jan. 1, 2021, " ["134 Stat. 3779" -> "/us/stat/134/3779"] ".)"
+  note "/us/usc/t38/s8128/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 36 of the Small Business Act, referred to in subsec. (b), is classified to " ["section 657f of Title 15" -> "/us/usc/t15/s657f"] ", Commerce and Trade."
+    hash "20de44cdf29af27ab281183cbd101650a576f5304bfd41c1e55c37640485b0ff"
+  }
+  note "/us/usc/t38/s8128/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (b). " ["Pub. L. 116–283" -> "/us/pl/116/283"] " substituted “maintained by the Administrator of the Small Business Administration under section 36 of the Small Business Act” for “maintained by the Secretary under " ["section 8127(f) of this title" -> "/us/usc/t38/s8127/f"] "”."
+    hash "49ffa68b0dca05a95ca97febb4abf99e5d49ce3f1a51b4633a3e2639c4d072cb"
+  }
+  note "/us/usc/t38/s8128/note/statutoryNotes/pl.116.283/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p ["Pub. L. 116–283, div. A, title VIII, § 862(b)(3)" -> "/us/pl/116/283/dA/tVIII/s862/b/3"] ", Jan. 1, 2021, " ["134 Stat. 3778" -> "/us/stat/134/3778"] ", provided that the amendment made by section 862(b)(3)(B) shall take effect on the transfer date, which is 2 years after Jan. 1, 2021, see " ["section 862(a) of Pub. L. 116–283" -> "/us/pl/116/283/s862/a"] ", set out as a note under " ["section 657f of Title 15" -> "/us/usc/t15/s657f"] ", Commerce and Trade."
+    hash "18def62e5cbf289ff7e3a8b392132499d90da6fbc33bc4e4d45de0938b1ae54c"
+  }
+  note "/us/usc/t38/s8128/note/statutoryNotes/pl.109.461/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 109–461, title V, § 503(b)" -> "/us/pl/109/461/tV/s503/b"] ", Dec. 22, 2006, " ["120 Stat. 3436" -> "/us/stat/120/3436"] ", provided that:"
+    quoted "/us/pl/109/461/tV/s503/b" {
+      p "“This section [enacting this section] and the amendments made by this section shall take effect on the date that is 180 days after the date of the enactment of this Act [Dec. 22, 2006].”"
+    }
+    hash "cde6cf629ee53b6ff6e65551ce917a9f3ec30c9331a140243ceae62ffa65331d"
+  }
+  definition "/us/usc/t38/s8128/b" {
+    term "small business concern owned and controlled by veterans"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t38/s8128"
+    basis enacted
+  }
+  layers {
+    operative "a14137d3e54f0597e9fd06a0a52fe5f46d2b5ea55135e70d9800ac51ee879545"
+    enacted "c3528fe2de0f6da29fc03baf13fbfce6e75b5a5257c075776f9d4867e7e3fc0b"
+    editorial "b5266a862aaef7dffacf54fa99f59ff48c07c27a4fa08959377dd3475aad6ec9"
+  }
+}

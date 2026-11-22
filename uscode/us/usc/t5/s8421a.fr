@@ -1,0 +1,156 @@
+edition 2
+module "/us/usc/t5/s8421a" {
+  within "/us/usc/t5/ptIII/sptG/ch84/schII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s8421a" section {
+    num "8421a" "§ 8421a."
+    heading "Reductions on account of earnings from work performed while entitled to an annuity supplement"
+    provision "/us/usc/t5/s8421a/a" subsection {
+      num "a" "(a)"
+      content "Except as provided in subsection (c), the amount of the annuity supplement to which an individual is entitled under section 8421 for any month (determined without regard to subsection (c) of such section) shall be reduced by the amount of any excess earnings of such individual which are required to be charged to such supplement for such month, as determined under subsection (b)."
+      hash "c2b841f11930247d9c1c77645fd384d7f7d333af71e9d93818ddb185e73a657c"
+    }
+    provision "/us/usc/t5/s8421a/b" subsection {
+      num "b" "(b)"
+      chapeau "The amount of an individual’s excess earnings shall be charged to months as follows:"
+      provision "/us/usc/t5/s8421a/b/1" paragraph {
+        num "1" "(1)"
+        provision "/us/usc/t5/s8421a/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "There shall be charged to each month of a year under subsection (a) an amount equal to the individual’s excess earnings (as determined under paragraph (2) with respect to such year), divided by the number of the individual’s supplement entitlement months for such year (as determined under paragraph (3))."
+          hash "b69174099abd327fb50767627c8690d431395db5aa729b6bef5677d78e57edc4"
+        }
+        provision "/us/usc/t5/s8421a/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "Notwithstanding subparagraph (A), the amount charged to a month under subsection (a) may not exceed the amount of the annuity supplement to which the individual is entitled under section 8421 for such month (determined without regard to subsection (c) of such section)."
+          hash "3a2a90d6eb0771f4a703c87cdc2f8870d231fbb850c259ccbbc250ba39791178"
+        }
+        hash "2dc38e02fb4d63a3d117864650d4b6873128f812b42c402ac87fdb99dbdea6cb"
+      }
+      provision "/us/usc/t5/s8421a/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "The excess earnings based on which reductions under subsection (a) shall be made with respect to an individual in a year—"
+        provision "/us/usc/t5/s8421a/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "shall be equal to 50 percent of so much of such individual’s earnings for the immediately preceding year as exceeds the applicable exempt amount for such preceding year; but"
+          hash "8fe4d50654f19671191eb5bedb842e9c20c488615f41cbd8b067fd1a2103e046"
+        }
+        provision "/us/usc/t5/s8421a/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "may not exceed the total amount of the annuity supplement payments to which such individual was entitled for such preceding year under section 8421 (determined without regard to subsection (c) of such section, and without regard to this section)."
+          hash "646add8706c1cb28521897dea0e3ccc9d9e3d306a8cbf2a99657b71a6240a453"
+        }
+        hash "4359ba8b6cc6e4053a768cb70f0325de0971c1fdafc87abb48f931ea140cd7b4"
+      }
+      provision "/us/usc/t5/s8421a/b/3" paragraph {
+        num "3" "(3)"
+        provision "/us/usc/t5/s8421a/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "Subject to subparagraph (B), the number of an individual’s supplement entitlement months for a year shall be 12."
+          hash "6f8ec98acef6d9ab5155d7fbce8c27352ec37a2833191e485fe54bf4a67abd0b"
+        }
+        provision "/us/usc/t5/s8421a/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "The number determined under subparagraph (A) shall be reduced so as not to include any month after which such individual ceases to be entitled to an annuity supplement by reason of section 8421(a)(3)(B), relating to cessation of entitlement upon attaining age 62."
+          hash "d682a244636db341c2d8f69db3d47d8fbdf75ccc01739f23b9ef98e825bb230b"
+        }
+        hash "d6bbe06aa9b4b4271d891777af30bd1ab8a3d9dc5e74aedc73995dc4e9e8316c"
+      }
+      provision "/us/usc/t5/s8421a/b/4" paragraph {
+        num "4" "(4)"
+        provision "/us/usc/t5/s8421a/b/4/A" subparagraph {
+          num "A" "(A)"
+          content "For purposes of this section, and except as provided in subparagraph (B), the “earnings” and the “applicable exempt amount” of an individual shall be determined in a manner consistent with applicable provisions of section 203 of the Social Security Act."
+          hash "4327ff9e646516a2fa339e07528db9c60653a039b90cd2e6fb2f34e6d7fda4b1"
+        }
+        provision "/us/usc/t5/s8421a/b/4/B" subparagraph {
+          num "B" "(B)"
+          chapeau "For purposes of this section—"
+          provision "/us/usc/t5/s8421a/b/4/B/i" clause {
+            num "i" "(i)"
+            content "in determining the excess earnings of any individual, only earnings attributable to periods during which such individual was entitled to an annuity supplement under section 8421 shall be considered; and"
+            hash "8ce9edabbdecf13d0f94861a854fea93aa99f347e539073846fed3c6b69b2afc"
+          }
+          provision "/us/usc/t5/s8421a/b/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "any earnings attributable to a period before attaining the applicable retirement age under section 8412(h) shall not be considered in determining the excess earnings of an individual who retires under section 8412(d)(1) or (e), or section 8414(c)."
+            hash "59788a14c736e7ffdb2a1bee4d59108323eaf8debda4b781271c93a457bb9b06"
+          }
+          hash "bf7deb6a003bd5dd9a39bfbb07b498bce58247d50e4341a2d5a37c48cbfb5ffd"
+        }
+        hash "209dd13c1efd64e2b5686d624067c50c5ccffce9dd916b41269b909f60871abb"
+      }
+      provision "/us/usc/t5/s8421a/b/5" paragraph {
+        num "5" "(5)"
+        content "Notwithstanding paragraphs (1) through (4), the reduction required by subsection (a) shall be effective with respect to the annuity supplement payable for each month in the 12-month period beginning on the first day of the seventh month after the end of the calendar year in which the excess earnings were earned."
+        hash "73c033cc4ee402931dd16fa70bf4e3017d877f3551fe8196435c36521ba41443"
+      }
+      hash "10c2fccba4521aca22d476f856a3e6c00f28eaaadf34b0abb4c35bf04d216222"
+    }
+    provision "/us/usc/t5/s8421a/c" subsection {
+      num "c" "(c)"
+      chapeau "This section shall not apply to an individual described in section 8412(e) during any period in which the individual, after separating from the service as described in that section, is employed as an—"
+      provision "/us/usc/t5/s8421a/c/1" paragraph {
+        num "1" "(1)"
+        content "air traffic control instructor, or supervisor thereof, under contract with the Federal Aviation Administration, including an instructor or supervisor working at an on-site facility (such as an airport); or"
+        hash "787edbce58fa9123a97bc26640c728d1986e2521bdb062ab57a6be1327a806ee"
+      }
+      provision "/us/usc/t5/s8421a/c/2" paragraph {
+        num "2" "(2)"
+        content "air traffic controller pursuant to a contract made with the Secretary of Transportation under " ["section 47124 of title 49" -> "/us/usc/t49/s47124"] "."
+        hash "8b572625a5aec8fbe887e11ea7f3ff35999389e98bd787fd3d3bffc503fe1e61"
+      }
+      hash "a0175ef36ad4a78cfe5fea3aed4794f9720ff358d1318f8e5c3ad72b29d8047d"
+    }
+    provision "/us/usc/t5/s8421a/d" subsection {
+      num "d" "(d)"
+      content "The Office shall prescribe regulations under which this section shall be applied in the case of a reemployed annuitant."
+      hash "8d8c12546f19016fc4f162c9f1d49435acce68538185f76ca0b6aa5508274680"
+    }
+    hash "37efc1219994121aa87a543d56afbe33a62f81ebe0f42f3f296e69b8d3293019"
+  }
+  credit "(Added " ["Pub. L. 99–335, title I, § 101(a)" -> "/us/pl/99/335/tI/s101/a"] ", June 6, 1986, " ["100 Stat. 535" -> "/us/stat/100/535"] "; amended " ["Pub. L. 99–556, title I, § 121" -> "/us/pl/99/556/tI/s121"] ", Oct. 27, 1986, " ["100 Stat. 3134" -> "/us/stat/100/3134"] "; " ["Pub. L. 106–394, § 3(a)" -> "/us/pl/106/394/s3/a"] ", Oct. 30, 2000, " ["114 Stat. 1630" -> "/us/stat/114/1630"] "; " ["Pub. L. 114–251, § 1" -> "/us/pl/114/251/s1"] ", Dec. 8, 2016, " ["130 Stat. 1002" -> "/us/stat/130/1002"] "; " ["Pub. L. 116–92, div. A, title VI, § 608" -> "/us/pl/116/92/dA/tVI/s608"] ", Dec. 20, 2019, " ["133 Stat. 1425" -> "/us/stat/133/1425"] "; " ["Pub. L. 117–225, § 3(b)(2)(A)(iv)" -> "/us/pl/117/225/s3/b/2/A/iv"] ", Dec. 9, 2022, " ["136 Stat. 2296" -> "/us/stat/136/2296"] "; " ["Pub. L. 117–328, div. Y, § 102" -> "/us/pl/117/328/dY/s102"] ", Dec. 29, 2022, " ["136 Stat. 5523" -> "/us/stat/136/5523"] ".)"
+  note "/us/usc/t5/s8421a/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 203 of the Social Security Act, referred to in subsec. (b)(4)(A), is classified to " ["section 403 of Title 42" -> "/us/usc/t42/s403"] ", The Public Health and Welfare."
+    hash "1b58bf4abf272847edc5315d14e4426dee5a374a019a1512b624d67fd73bd25a"
+  }
+  note "/us/usc/t5/s8421a/note/editorialNotes/pl.117.225/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—Subsec. (b)(4)(B)(ii). " ["Pub. L. 117–225" -> "/us/pl/117/225"] " inserted “(1)” after “section 8412(d)”."
+    p "Subsec. (c). " ["Pub. L. 117–328" -> "/us/pl/117/328"] " substituted “as an—” for “as an”, designated remainder of existing provisions as par. (1), and added par. (2)."
+    p "2019—Subsec. (c). " ["Pub. L. 116–92" -> "/us/pl/116/92"] " substituted “as an air traffic control instructor, or supervisor thereof,” for “full-time as an air traffic control instructor” and inserted “or supervisor” after “an instructor”."
+    p "2016—Subsec. (a). " ["Pub. L. 114–251, § 1(1)" -> "/us/pl/114/251/s1/1"] ", substituted “Except as provided in subsection (c), the amount” for “The amount”."
+    p "Subsecs. (c), (d). " ["Pub. L. 114–251, § 1(2)" -> "/us/pl/114/251/s1/2"] ", (3), added subsec. (c) and redesignated former subsec. (c) as (d)."
+    p "2000—Subsec. (b)(5). " ["Pub. L. 106–394" -> "/us/pl/106/394"] " added par. (5)."
+    p "1986—Subsecs. (c), (d). " ["Pub. L. 99–556" -> "/us/pl/99/556"] " redesignated subsec. (d) as (c) and struck out former subsec. (c) which read as follows: “If, after an individual ceases to be entitled to an annuity supplement under section 8421 by reason of subsection (a)(3)(B) of such section, any portion of the individual’s excess earnings remains outstanding, an amount not to exceed 25 percent of the amount otherwise payable to such individual under this chapter for each month shall be deducted from such monthly payment until the full amount of that outstanding portion has been accounted for. To the extent practicable, reductions under this subsection shall be made by a level percentage.”"
+    hash "78fec79b5abbd6f800f86384a9f39df532745a50b82beaa750d20dbd829c6a29"
+  }
+  note "/us/usc/t5/s8421a/note/statutoryNotes/pl.117.225/effective-date-of-2022-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2022 Amendment"
+    p "Amendment by " ["Pub. L. 117–225" -> "/us/pl/117/225"] " effective Dec. 9, 2022, and applicable to an individual who suffers an illness or injury described in certain Code provisions on or after the date that is 2 years after Dec. 9, 2022, see " ["section 3(f) of Pub. L. 117–225" -> "/us/pl/117/225/s3/f"] ", set out as a note under " ["section 8336 of this title" -> "/us/usc/t5/s8336"] "."
+    hash "655008e5769dfa846f4b17866eb9320732a7e5fbe37af7f04659c3cdd5ca8f75"
+  }
+  note "/us/usc/t5/s8421a/note/statutoryNotes/pl.106.394/effective-date-of-2000-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2000 Amendment"
+    p ["Pub. L. 106–394, § 3(b)" -> "/us/pl/106/394/s3/b"] ", Oct. 30, 2000, " ["114 Stat. 1630" -> "/us/stat/114/1630"] ", provided that:"
+    quoted "/us/pl/106/394/s3/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall apply with respect to reductions required to be made in calendar years beginning after the date of the enactment of this Act [Oct. 30, 2000].”"
+    }
+    hash "033e97ae65c38e5c2d9165bfa13b5857fecc792ac25999497ac07f1bc920062d"
+  }
+  layers {
+    operative "37efc1219994121aa87a543d56afbe33a62f81ebe0f42f3f296e69b8d3293019"
+    enacted "8a06844f6fd8b1b2f667342ee93aed3995fe11455b46dcff658e15908175bfd0"
+    editorial "feee6388e5319ed5c38343888b4a0ba78be671773d6eb917ce5a0767ccd09a01"
+  }
+}

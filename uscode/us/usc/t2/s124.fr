@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s124" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s124" section {
+    num "124" "§ 124."
+    heading "Transferred"
+    status transferred
+    hash "efd7b761afa2057cb39299d7a8beaf2728cd925ee2ebffbde58189e48674b6ac"
+  }
+  note "/us/usc/t2/s124/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 124 was editorially reclassified as " ["section 5606 of this title" -> "/us/usc/t2/s5606"] "."
+    hash "c009282e77e2ad056d37205ed1b9f21c998125ea3fea8cb636b057623f04ae23"
+  }
+  layers {
+    operative "efd7b761afa2057cb39299d7a8beaf2728cd925ee2ebffbde58189e48674b6ac"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bc6a9f4e7b6194ac1a7790dad639fddce8c69593ae91c64f2cd72a31029c6221"
+  }
+}

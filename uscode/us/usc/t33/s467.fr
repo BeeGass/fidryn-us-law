@@ -1,0 +1,460 @@
+edition 2
+module "/us/usc/t33/s467" {
+  within "/us/usc/t33/ch9/schVII"
+  source "usc33.xml"
+  positive_law false
+  provision "/us/usc/t33/s467" section {
+    num "467" "§ 467."
+    heading "Definitions"
+    chapeau "In this subchapter, the following definitions apply:"
+    provision "/us/usc/t33/s467/1" paragraph {
+      num "1" "(1)"
+      heading "Administrator"
+      content "The term “Administrator” means the Administrator of the Federal Emergency Management Agency."
+      hash "14182c9e9fb825431ae733afd649a97f6cc70fcdb1ee0935a4a9be12263c52c6"
+    }
+    provision "/us/usc/t33/s467/2" paragraph {
+      num "2" "(2)"
+      heading "Board"
+      content "The term “Board” means a National Dam Safety Review Board established under " ["section 467f(f) of this title" -> "/us/usc/t33/s467f/f"] "."
+      hash "2c788dbc2198214096ed599ad7b99799974e91140c58e438c631a0079d943ec9"
+    }
+    provision "/us/usc/t33/s467/3" paragraph {
+      num "3" "(3)"
+      heading "Dam"
+      chapeau "The term “dam”—"
+      provision "/us/usc/t33/s467/3/A" subparagraph {
+        num "A" "(A)"
+        chapeau "means any artificial barrier that has the ability to impound water, wastewater, or any liquid-borne material, for the purpose of storage or control of water, that—"
+        provision "/us/usc/t33/s467/3/A/i" clause {
+          num "i" "(i)"
+          chapeau "is 25 feet or more in height from—"
+          provision "/us/usc/t33/s467/3/A/i/I" subclause {
+            num "I" "(I)"
+            content "the natural bed of the stream channel or watercourse measured at the downstream toe of the barrier; or"
+            hash "9482438138ce2e4abb9bf757b1736d713ed9b3d70b396326b94db83f4af4de8e"
+          }
+          provision "/us/usc/t33/s467/3/A/i/II" subclause {
+            num "II" "(II)"
+            content "if the barrier is not across a stream channel or watercourse, from the lowest elevation of the outside limit of the barrier;"
+            hash "1c5cf5b3ace71878c7e34726cd8c56860c98cebeb85c32cfa11929ccaa24e223"
+          }
+          hash "78cf7e1efbdbdbec17d7d83483f090b307bdc96fe8489ef45b8a961531356584"
+        }
+        continuation "to the maximum water storage elevation; or"
+        provision "/us/usc/t33/s467/3/A/ii" clause {
+          num "ii" "(ii)"
+          content "has an impounding capacity for maximum storage elevation of 50 acre-feet or more; but"
+          hash "6c9dcbc15ebd1f2488e5dd6a396b5130798f8ed8eb2177eaed6f15bff8094069"
+        }
+        hash "89ed292a45b110c7a97a22579a5551d2315a94b94b1fbd40e2394a507ec9ea34"
+      }
+      provision "/us/usc/t33/s467/3/B" subparagraph {
+        num "B" "(B)"
+        chapeau "does not include—"
+        provision "/us/usc/t33/s467/3/B/i" clause {
+          num "i" "(i)"
+          content "a levee; or"
+          hash "5cf42c7ad08f0222a70a1eb5d900305daac428a5c479e84874a8f5eb4ae1eef1"
+        }
+        provision "/us/usc/t33/s467/3/B/ii" clause {
+          num "ii" "(ii)"
+          chapeau "a barrier described in subparagraph (A) that—"
+          provision "/us/usc/t33/s467/3/B/ii/I" subclause {
+            num "I" "(I)"
+            content "is 6 feet or less in height regardless of storage capacity; or"
+            hash "dac155f26fd499e7408efbbe452c2ac7a56af0d6af737f802885f655bd6d78e1"
+          }
+          provision "/us/usc/t33/s467/3/B/ii/II" subclause {
+            num "II" "(II)"
+            content "has a storage capacity at the maximum water storage elevation that is 15 acre-feet or less regardless of height;"
+            hash "0046a54cc99a43ac9637d15d506c218c42c642ffc0f6da7fa853330c044ef65e"
+          }
+          hash "493ca155671e44a78abacef8760884ea925603eb97a01ba1ac5e46e48598a332"
+        }
+        continuation "unless the barrier, because of the location of the barrier or another physical characteristic of the barrier, is likely to pose a significant threat to human life or property if the barrier fails (as determined by the Administrator)."
+        hash "82003dd5ca4c1a2a4b8ea55a488a584369323bac80e5ed9105632bbb6c47a9b5"
+      }
+      hash "2bcaf439862e74faebca103d4bee9c2bc3fef0fdad7d23e87785d0124dd3628a"
+    }
+    provision "/us/usc/t33/s467/4" paragraph {
+      num "4" "(4)"
+      heading "Eligible high hazard potential dam"
+      provision "/us/usc/t33/s467/4/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        chapeau "The term “eligible high hazard potential dam” means a non-Federal dam that—"
+        provision "/us/usc/t33/s467/4/A/i" clause {
+          num "i" "(i)"
+          content "is located in a State with a State dam safety program;"
+          hash "105cc930e494be36292177d18c40a2c7121db3de35cfab5b85d482c896ae279b"
+        }
+        provision "/us/usc/t33/s467/4/A/ii" clause {
+          num "ii" "(ii)"
+          content "is classified as “high hazard potential” by the State dam safety agency in the State in which the dam is located;"
+          hash "247ff351972df17764f5151ca7707ada97346f9051a753b534bf68bb44e5d867"
+        }
+        provision "/us/usc/t33/s467/4/A/iii" clause {
+          num "iii" "(iii)"
+          chapeau "has an emergency action plan that—"
+          provision "/us/usc/t33/s467/4/A/iii/I" subclause {
+            num "I" "(I)"
+            content "is approved by the relevant State dam safety agency; or"
+            hash "3785c456a4267af36343f970804cd414bcae63d1993b3411ea8853fbfc836a9f"
+          }
+          provision "/us/usc/t33/s467/4/A/iii/II" subclause {
+            num "II" "(II)"
+            content "is in conformance with State law and pending approval by the relevant State dam safety agency;"
+            hash "b768d5a0e13b0d3b4a98018d949a762f8c2ff76c50d902525aa8cb41973c7b25"
+          }
+          hash "d23012f97a4c58770708542673df41b1f665fc5c7a9a0b8899db0a54d83d8e8e"
+        }
+        provision "/us/usc/t33/s467/4/A/iv" clause {
+          num "iv" "(iv)"
+          content "fails to meet minimum dam safety standards of the State in which the dam is located, as determined by the State; and"
+          hash "59d60279ed05f7337027667550f026699ed106695a85947435c6fd7c4f43bb14"
+        }
+        provision "/us/usc/t33/s467/4/A/v" clause {
+          num "v" "(v)"
+          content "poses an unacceptable risk to the public, as determined by the Administrator, in consultation with the Board."
+          hash "61ea6c1ecfc4578b47eefcd1e00b651a52371ffe194896a879cc8dd146cb5715"
+        }
+        hash "9a538f4813bc0c834e820a786b752ce3f4c9c1454074b0be54401e54af777576"
+      }
+      provision "/us/usc/t33/s467/4/B" subparagraph {
+        num "B" "(B)"
+        heading "Exclusion"
+        chapeau "The term “eligible high hazard potential dam” does not include—"
+        provision "/us/usc/t33/s467/4/B/i" clause {
+          num "i" "(i)"
+          content "a licensed hydroelectric dam under a hydropower project with an authorized installed capacity of greater than 1.5 megawatts; or"
+          hash "14dc4474da2e7677c2df5fdab415fa04950bee83355d05f32ce08920faf67d43"
+        }
+        provision "/us/usc/t33/s467/4/B/ii" clause {
+          num "ii" "(ii)"
+          content "a dam built under the authority of the Secretary of Agriculture."
+          hash "7cc156c4b75f5d5a5761069452ad7b0c1edbf5c586237f12d3d4709b79a729e9"
+        }
+        hash "ccd70b4089c5ed1a05d580b91df478b795fe2f3c6aba65a2688f9b4c22677b8e"
+      }
+      hash "1f6b4ed2212c4e03c25e980d65e746a624d97345a21314238bb2d956b8ed24f0"
+    }
+    provision "/us/usc/t33/s467/5" paragraph {
+      num "5" "(5)"
+      heading "Federal agency"
+      content "The term “Federal agency” means a Federal agency that designs, finances, constructs, owns, operates, maintains, or regulates the construction, operation, or maintenance of a dam."
+      hash "763146eee994dcfffa4d6e99bcc92e73b1abb528a5a3ebbc1c719966ea715a9e"
+    }
+    provision "/us/usc/t33/s467/6" paragraph {
+      num "6" "(6)"
+      heading "Federal Guidelines for Dam Safety"
+      content "The term “Federal Guidelines for Dam Safety” means the FEMA publication, numbered 93 and dated June 1979, that defines management practices for dam safety at all Federal agencies."
+      hash "8a6ec7f46a0717792ff6c736a9a9ed31c7c3e3b3140cc1c9f4a4dfc8971b5ff2"
+    }
+    provision "/us/usc/t33/s467/7" paragraph {
+      num "7" "(7)"
+      heading "FEMA"
+      content "The term “FEMA” means the Federal Emergency Management Agency."
+      hash "1105ffede9120c0c350e7c828f04c00a7c98524176a12956fac16b552c5710e1"
+    }
+    provision "/us/usc/t33/s467/8" paragraph {
+      num "8" "(8)"
+      heading "Hazard reduction"
+      content "The term “hazard reduction” means the reduction in the potential consequences to life and property of dam failure."
+      hash "8884e7985996833308cecba5245725f0ee82d1519d7a5c594695c4284433d520"
+    }
+    provision "/us/usc/t33/s467/9" paragraph {
+      num "9" "(9)"
+      heading "ICODS"
+      content "The term “ICODS” means the Interagency Committee on Dam Safety established by " ["section 467e of this title" -> "/us/usc/t33/s467e"] "."
+      hash "e4f73e78f57164610b011ae74e6ff76c0e333c48a3d07dba1df7b98d9832c91f"
+    }
+    provision "/us/usc/t33/s467/10" paragraph {
+      num "10" "(10)"
+      heading "Eligible subrecipient"
+      chapeau "The term “eligible subrecipient”, in the case of a project receiving assistance under " ["section 467f–2 of this title" -> "/us/usc/t33/s467f–2"] ", includes—"
+      provision "/us/usc/t33/s467/10/A" subparagraph {
+        num "A" "(A)"
+        content "a governmental organization; and"
+        hash "728e8091e6eaf9f9feb9829291b90c7570dff6b290d52ab3ca1a2deedb9c053c"
+      }
+      provision "/us/usc/t33/s467/10/B" subparagraph {
+        num "B" "(B)"
+        content "a nonprofit organization."
+        hash "9dd1d774fd9962781a98d36ca1d9487bd28e2ccd664099edb41f7b5f6e8d6d76"
+      }
+      hash "7c42d323416ae167c2fbce0ef7adc32da2b9ce1c85354d3789237dc653b3e300"
+    }
+    provision "/us/usc/t33/s467/11" paragraph {
+      num "11" "(11)"
+      heading "Program"
+      content "The term “Program” means the national dam safety program established under " ["section 467f of this title" -> "/us/usc/t33/s467f"] "."
+      hash "45b4039ccbf05e3e8e039883e213f82c33d960946cbc39b6651f721f562ee1ed"
+    }
+    provision "/us/usc/t33/s467/12" paragraph {
+      num "12" "(12)"
+      heading "Rehabilitation"
+      content "The term “rehabilitation” means the repair, replacement, reconstruction, or removal of a dam that is carried out to meet applicable State dam safety and security standards."
+      hash "d0989e8e78dcc4c8d8c67c97b2850c766220da3da3cf3a29127a68b4d00ab2b8"
+    }
+    provision "/us/usc/t33/s467/13" paragraph {
+      num "13" "(13)"
+      heading "State"
+      content "The term “State” means each of the several States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands, Guam, American Samoa, the Commonwealth of the Northern Mariana Islands, and any other territory or possession of the United States."
+      hash "597ce3b58b9db563f54f842977cffd0ea6fbb2324699ce10dd363b5276fb7072"
+    }
+    provision "/us/usc/t33/s467/14" paragraph {
+      num "14" "(14)"
+      heading "State dam safety agency"
+      content "The term “State dam safety agency” means a State agency that has regulatory authority over the safety of non-Federal dams."
+      hash "729f679ae2b423c91c368510b405dd5deb327ffe2d8caf45128d5b6fc48bc0b6"
+    }
+    provision "/us/usc/t33/s467/15" paragraph {
+      num "15" "(15)"
+      heading "State dam safety program"
+      content "The term “State dam safety program” means a State dam safety program approved and assisted under " ["section 467f(e) of this title" -> "/us/usc/t33/s467f/e"] "."
+      hash "ed00462d2e4f4df2ffc4a8ce1f1d7bc1eca323997a713df851d9ebb4418769fe"
+    }
+    provision "/us/usc/t33/s467/16" paragraph {
+      num "16" "(16)"
+      heading "Underserved community"
+      content "The term “underserved community” means a community with a population of less than 50,000 that has a median household income of less than 80 percent of the statewide median household income."
+      hash "c5ede83f166e0cdb3c50417a4e53aae26c174b11423932ca51ed6db012cceefc"
+    }
+    provision "/us/usc/t33/s467/17" paragraph {
+      num "17" "(17)"
+      heading "United States"
+      content "The term “United States”, when used in a geographical sense, means all of the States."
+      hash "a98d792ed8daf61289dc7dfff9ea5efc04220b4fb5c67c869f580fbf4c16bf6b"
+    }
+    hash "96bca035f5451f2975f9075102c0bdcdaa64ae319e2e83d2011691aee6557a7c"
+  }
+  credit "(" ["Pub. L. 92–367, § 2" -> "/us/pl/92/367/s2"] ", as added " ["Pub. L. 104–303, title II, § 215(c)(4)" -> "/us/pl/104/303/tII/s215/c/4"] ", Oct. 12, 1996, " ["110 Stat. 3685" -> "/us/stat/110/3685"] "; amended " ["Pub. L. 107–310, § 3(e)(2)" -> "/us/pl/107/310/s3/e/2"] ", Dec. 2, 2002, " ["116 Stat. 2451" -> "/us/stat/116/2451"] "; " ["Pub. L. 113–121, title III, § 3001(a)" -> "/us/pl/113/121/tIII/s3001/a"] ", June 10, 2014, " ["128 Stat. 1282" -> "/us/stat/128/1282"] "; " ["Pub. L. 114–322, title IV, § 5006(a)" -> "/us/pl/114/322/tIV/s5006/a"] ", Dec. 16, 2016, " ["130 Stat. 1892" -> "/us/stat/130/1892"] "; " ["Pub. L. 116–260, div. AA, title I, § 132(a)" -> "/us/pl/116/260/dAA/tI/s132/a"] ", Dec. 27, 2020, " ["134 Stat. 2645" -> "/us/stat/134/2645"] "; " ["Pub. L. 118–272, div. A, title I, § 1132(a)" -> "/us/pl/118/272/dA/tI/s1132/a"] ", Jan. 4, 2025, " ["138 Stat. 3021" -> "/us/stat/138/3021"] ".)"
+  note "/us/usc/t33/s467/note/editorialNotes/pl.92.367/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 467, " ["Pub. L. 92–367, § 1" -> "/us/pl/92/367/s1"] ", Aug. 8, 1972, " ["86 Stat. 506" -> "/us/stat/86/506"] "; " ["Pub. L. 99–662, title XII, § 1201(a)" -> "/us/pl/99/662/tXII/s1201/a"] ", Nov. 17, 1986, " ["100 Stat. 4260" -> "/us/stat/100/4260"] ", defined term “dam” as used in this subchapter, prior to repeal by " ["Pub. L. 104–303, § 215(c)(1)" -> "/us/pl/104/303/s215/c/1"] "."
+    p "A prior " ["section 2 of Pub. L. 92–367" -> "/us/pl/92/367/s2"] " was renumbered section 3 by " ["section 215(c)(3) of Pub. L. 104–303" -> "/us/pl/104/303/s215/c/3"] " and is classified to " ["section 467a of this title" -> "/us/usc/t33/s467a"] "."
+    hash "15938112c4e363fee688c9af68055bd9af164a38c10567f5c29466faa6e8da65"
+  }
+  note "/us/usc/t33/s467/note/editorialNotes/pl.118.272/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Pars. (16), (17). " ["Pub. L. 118–272" -> "/us/pl/118/272"] " added par. (16) and redesignated former par. (16) as (17)."
+    p "2020—Par. (4)(A)(iii). " ["Pub. L. 116–260, § 132(a)(1)(A)(i)" -> "/us/pl/116/260/s132/a/1/A/i"] ", added cl. (iii) and struck out former cl. (iii) which read as follows: “has an emergency action plan approved by the relevant State dam safety agency; and”."
+    p "Par. (4)(A)(iv), (v). " ["Pub. L. 116–260, § 132(a)(1)(A)(ii)" -> "/us/pl/116/260/s132/a/1/A/ii"] ", added cls. (iv) and (v) and struck out former cl. (iv) which read as follows: “the State in which the dam is located determines—"
+    p "“(I) fails to meet minimum dam safety standards of the State; and"
+    p "“(II) poses an unacceptable risk to the public.”"
+    p "Par. (4)(B)(i). " ["Pub. L. 116–260, § 132(a)(1)(B)" -> "/us/pl/116/260/s132/a/1/B"] ", inserted “under a hydropower project with an authorized installed capacity of greater than 1.5 megawatts” after “dam”."
+    p "Par. (10). " ["Pub. L. 116–260, § 132(a)(2)" -> "/us/pl/116/260/s132/a/2"] ", substituted “Eligible subrecipient” for “Non-Federal sponsor” in heading and “The term ‘eligible subrecipient’ ” for “The term ‘non-Federal sponsor’ ” in introductory provisions."
+    p "2016—Par. (4). " ["Pub. L. 114–322, § 5006(a)(2)" -> "/us/pl/114/322/s5006/a/2"] ", added par. (4). Former par. (4) redesignated (5)."
+    p "Pars. (5) to (9). " ["Pub. L. 114–322, § 5006(a)(1)" -> "/us/pl/114/322/s5006/a/1"] ", redesignated pars. (4) to (8) as (5) to (9), respectively. Former par. (9) redesignated (11)."
+    p "Par. (10). " ["Pub. L. 114–322, § 5006(a)(3)" -> "/us/pl/114/322/s5006/a/3"] ", added par. (10). Former par. (10) redesignated (13)."
+    p "Par. (11). " ["Pub. L. 114–322, § 5006(a)(1)" -> "/us/pl/114/322/s5006/a/1"] ", redesignated par. (9) as (11). Former par. (11) redesignated (14)."
+    p "Par. (12). " ["Pub. L. 114–322, § 5006(a)(4)" -> "/us/pl/114/322/s5006/a/4"] ", added par. (12). Former par. (12) redesignated (15)."
+    p "Pars. (13) to (16). " ["Pub. L. 114–322, § 5006(a)(1)" -> "/us/pl/114/322/s5006/a/1"] ", redesignated pars. (10) to (13) as (13) to (16), respectively."
+    p "2014—" ["Pub. L. 113–121, § 3001(a)(1)" -> "/us/pl/113/121/s3001/a/1"] ", substituted “Administrator” for “Director” wherever appearing."
+    p "Par. (1). " ["Pub. L. 113–121, § 3001(a)(2)(C)" -> "/us/pl/113/121/s3001/a/2/C"] ", added par. (1). Former par. (1) redesignated (2)."
+    p "Par. (2). " ["Pub. L. 113–121, § 3001(a)(2)(B)" -> "/us/pl/113/121/s3001/a/2/B"] ", redesignated par. (1) as (2). Former par. (2) redesignated (3)."
+    p "Par. (3). " ["Pub. L. 113–121, § 3001(a)(2)(A)" -> "/us/pl/113/121/s3001/a/2/A"] ", (B), redesignated par. (2) as (3) and struck out former par. (3). Prior to amendment, text read as follows: “The term ‘Administrator’ means the Administrator of FEMA.”"
+    p "2002—Par. (1). " ["Pub. L. 107–310, § 3(e)(2)(A)" -> "/us/pl/107/310/s3/e/2/A"] ", substituted “section 467f(f)” for “section 467f(h)”."
+    p "Par. (12). " ["Pub. L. 107–310, § 3(e)(2)(B)" -> "/us/pl/107/310/s3/e/2/B"] ", substituted “section 467f(e)” for “section 467f(f)”."
+    hash "3496be9ea588c0570fd61fa2630e8c97a7d1b6558ea61ab13cdad4a1bcf4901a"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/pl.109.460/short-title-of-2006-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 2006 Amendment"
+    p ["Pub. L. 109–460, § 1(a)" -> "/us/pl/109/460/s1/a"] ", Dec. 22, 2006, " ["120 Stat. 3401" -> "/us/stat/120/3401"] ", provided that:"
+    quoted "/us/pl/109/460/s1/a" {
+      p "“This section [amending sections 467d, 467f, and 467j of this title] may be cited as the ‘Dam Safety Act of 2006’.”"
+    }
+    hash "4ae26b48ab932aa898de9e5ebdbaa28c0c96067293a651ba133b828ad7efd87f"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/pl.107.310/short-title-of-2002-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 2002 Amendment"
+    p ["Pub. L. 107–310, § 1(a)" -> "/us/pl/107/310/s1/a"] ", Dec. 2, 2002, " ["116 Stat. 2450" -> "/us/stat/116/2450"] ", provided that:"
+    quoted "/us/pl/107/310/s1/a" {
+      p "“This Act [enacting " ["section 467g–1 of this title" -> "/us/usc/t33/s467g–1"] " and amending this section and sections 467e to 467g and 467h to 467j of this title] may be cited as the ‘Dam Safety and Security Act of 2002’.”"
+    }
+    hash "7fe5531a6a4ef90fa7a95dc60209886e11bc46365a50c94b0344bf968fd2cae0"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/pl.99.662/short-title-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "shortTitleOfAmendment"
+    heading "Short Title of 1986 Amendment"
+    p ["Pub. L. 99–662, title XII, § 1206" -> "/us/pl/99/662/tXII/s1206"] ", Nov. 17, 1986, " ["100 Stat. 4264" -> "/us/stat/100/4264"] ", provided that:"
+    quoted "/us/pl/99/662/tXII/s1206" {
+      p "“This title [enacting sections 467f to 467n and 2311 of this title and amending this section and sections 467a and 467b of this title] may be cited as the ‘Dam Safety Act of 1986’.”"
+    }
+    hash "8524fede871e375572a2d0f7ddc30dd8033e10c06807ec820476b549c5dab976"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/pl.104.303/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 92–367, § 1" -> "/us/pl/92/367/s1"] ", as added by " ["Pub. L. 104–303, title II, § 215(c)(1)" -> "/us/pl/104/303/tII/s215/c/1"] ", Oct. 12, 1996, " ["110 Stat. 3685" -> "/us/stat/110/3685"] ", provided that:"
+    quoted "/us/pl/104/303/tII/s215/c/1" {
+      p "“This Act [enacting this subchapter] may be cited as the ‘National Dam Safety Program Act’.”"
+    }
+    hash "8c0a3ccc6aafec5e282ee3b00d128c946f15692c7cc0a73d00834c988f869d93"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/nolaw/transfer-of-functions" editorial {
+    group statutoryNotes
+    topic "transferOfFunctions"
+    heading "Transfer of Functions"
+    p "For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see " ["section 315(a)(1) of Title 6" -> "/us/usc/t6/s315/a/1"] ", Domestic Security."
+    p "For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Administrator of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under " ["section 542 of Title 6" -> "/us/usc/t6/s542"] "."
+    hash "d1080a497a6821f1cf485d6edd504df3b1029c95aec155ca46749df638dc4f7b"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/pl.104.303/congressional-statement-of-purpose-national-dam-safety-progr" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Congressional Statement of Purpose; National Dam Safety Program"
+    p ["Pub. L. 104–303, title II, § 215(a)" -> "/us/pl/104/303/tII/s215/a"] ", Oct. 12, 1996, " ["110 Stat. 3685" -> "/us/stat/110/3685"] ", provided that:"
+    quoted "/us/pl/104/303/tII/s215/a" {
+      p "“The purpose of this section [enacting this section and sections 467d to 467j of this title, amending sections 467a to 467c of this title and " ["section 3802 of Title 25" -> "/us/usc/t25/s3802"] ", Indians, repealing former sections 467 and 467d to 467m of this title, and enacting provisions set out as notes under this section] is to reduce the risks to life and property from dam failure in the United States through the establishment and maintenance of an effective national dam safety program to bring together the expertise and resources of the Federal and non-Federal communities in achieving national dam safety hazard reduction. It is not the intent of this section to preempt any other Federal or State authorities nor is it the intent of this section to mandate State participation in the grant assistance program to be established under this section.”"
+    }
+    hash "df71a3e8239c03832707893d0e35998299a6f3ef025eefca0144ddbfb74b5446"
+  }
+  note "/us/usc/t33/s467/note/statutoryNotes/pl.104.303/effect-on-other-dam-safety-programs" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Effect on Other Dam Safety Programs"
+    p ["Pub. L. 104–303, title II, § 215(b)" -> "/us/pl/104/303/tII/s215/b"] ", Oct. 12, 1996, " ["110 Stat. 3685" -> "/us/stat/110/3685"] ", provided that:"
+    quoted "/us/pl/104/303/tII/s215/b" {
+      p "“Nothing in this section (including the amendments made by this section) [enacting this section and sections 467d to 467j of this title, amending sections 467a to 467c of this title and " ["section 3802 of Title 25" -> "/us/usc/t25/s3802"] ", Indians, repealing former sections 467 and 467d to 467m of this title, and enacting provisions set out as notes under this section] shall preempt or otherwise affect any dam safety program of a Federal agency other than the Federal Emergency Management Agency, including any program that regulates, permits, or licenses any activity affecting a dam.”"
+    }
+    hash "c8bb18ab9d1fd932b05e86b74e68c0eda485dd75459d5ef976c3a2c060b1ca9a"
+  }
+  definition "/us/usc/t33/s467/1" {
+    term "Administrator"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/2" {
+    term "Board"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/4/A" {
+    term "eligible high hazard potential dam"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/4/B" {
+    term "eligible high hazard potential dam"
+    kind does_not_include
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/5" {
+    term "Federal agency"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/6" {
+    term "Federal Guidelines for Dam Safety"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/7" {
+    term "FEMA"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/8" {
+    term "hazard reduction"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/9" {
+    term "ICODS"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/10" {
+    term "eligible subrecipient"
+    kind includes
+    words "In this subchapter"
+    condition "in the case of a project receiving assistance under section 467f–2 of this title"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/11" {
+    term "Program"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/12" {
+    term "rehabilitation"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/13" {
+    term "State"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/14" {
+    term "State dam safety agency"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/15" {
+    term "State dam safety program"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/16" {
+    term "underserved community"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  definition "/us/usc/t33/s467/17" {
+    term "United States"
+    kind means
+    words "In this subchapter"
+    condition "when used in a geographical sense"
+    region "/us/usc/t33/ch9/schVII"
+    basis restated
+  }
+  layers {
+    operative "96bca035f5451f2975f9075102c0bdcdaa64ae319e2e83d2011691aee6557a7c"
+    enacted "86de6bdf5bdacfbe57a602731bf4b2aaa56b9bf7fa5f9196e6934ec038e19a81"
+    editorial "6d8aeedabee0c7b1d86519e2936f91ee671b43b02db4d04a51b1b86df729db41"
+  }
+}

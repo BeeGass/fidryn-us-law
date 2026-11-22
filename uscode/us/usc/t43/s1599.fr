@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t43/s1599" {
+  within "/us/usc/t43/ch32A/schII"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s1599" section {
+    num "1599" "§ 1599."
+    heading "Definitions"
+    chapeau "As used in this subchapter—"
+    provision "/us/usc/t43/s1599/a" subsection {
+      num "a" "(a)"
+      content "all terms that are defined in the Colorado River Compact shall have the meanings therein defined;"
+      hash "75f417b6f2bd07af495ae95242481f84e6cd59f30283f3639c96fb92b71c57d7"
+    }
+    provision "/us/usc/t43/s1599/b" subsection {
+      num "b" "(b)"
+      content "“Colorado River Basin States” means the States of Arizona, California, Colorado, Nevada, New Mexico, Utah, and Wyoming."
+      hash "8c2057e66adcdcb5694a930bd061d75bb8579591f1bc7779866a157f5c85d822"
+    }
+    hash "3a6ba9d7a337d7f01ee4184ffd54013d51a2f514f112e6e637b2ef472dfbfa08"
+  }
+  credit "(" ["Pub. L. 93–320, title II, § 209" -> "/us/pl/93/320/tII/s209"] ", June 24, 1974, " ["88 Stat. 275" -> "/us/stat/88/275"] ".)"
+  definition "/us/usc/t43/s1599/b" {
+    term "Colorado River Basin States"
+    kind means
+    words "As used in this subchapter"
+    region "/us/usc/t43/ch32A/schII"
+    basis restated
+  }
+  layers {
+    operative "3a6ba9d7a337d7f01ee4184ffd54013d51a2f514f112e6e637b2ef472dfbfa08"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c8299896fc7b887c71765b496755db4da668cc98fd26a4df2f61fe6797ccee35"
+  }
+}

@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t23/s170" {
+  within "/us/usc/t23/ch1"
+  source "usc23.xml"
+  positive_law true
+  provision "/us/usc/t23/s170" section {
+    num "170" "§ 170."
+    heading "Funding flexibility for transportation emergencies"
+    provision "/us/usc/t23/s170/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Notwithstanding any other provision of law, a State may use up to 100 percent of any covered funds of the State to repair or replace a transportation facility that has suffered serious damage as a result of a natural disaster or catastrophic failure from an external cause."
+      hash "539b4bc16c8871f31d24a11388d66dcc471ec0426abe5d989e25dd754d06ae96"
+    }
+    provision "/us/usc/t23/s170/b" subsection {
+      num "b" "(b)"
+      heading "Declaration of Emergency.—"
+      content "Funds may be used under this section only for a disaster or emergency declared by the President pursuant to the Robert T. Stafford Disaster Relief and Emergency Assistance Act (" ["42 U.S.C. 5121" -> "/us/usc/t42/s5121"] " et seq.)."
+      hash "bc21710c3488924e091f40f10d75b6927d87386b85bd7248e14064617b1f6547"
+    }
+    provision "/us/usc/t23/s170/c" subsection {
+      num "c" "(c)"
+      heading "Repayment.—"
+      content "Funds used under subsection (a) shall be repaid to the program from which the funds were taken in the event that such repairs or replacement are subsequently covered by a supplemental appropriation of funds."
+      hash "4a346542aec0b5fdd648f03678aacb0d3f7d69ac9f78846ef64729cc0d811ca7"
+    }
+    provision "/us/usc/t23/s170/d" subsection {
+      num "d" "(d)"
+      heading "Definitions.—"
+      chapeau "In this section, the following definitions apply:"
+      provision "/us/usc/t23/s170/d/1" paragraph {
+        num "1" "(1)"
+        heading "Covered funds.—"
+        content "The term “covered funds” means any amounts apportioned to a State under section 104(b), other than amounts suballocated to metropolitan areas and other areas of the State under section 133(d), but including any such amounts required to be set aside for a purpose other than the repair or replacement of a transportation facility under this section."
+        hash "e9249e193919568c966c373d070ee4c39e05d695af8e11c81450d6e305a57697"
+      }
+      provision "/us/usc/t23/s170/d/2" paragraph {
+        num "2" "(2)"
+        heading "Transportation facility.—"
+        content "The term “transportation facility” means any facility eligible for assistance under section 125."
+        hash "67c9febfc398dedd525612373e64b56e149b33a73e8fbf38d6759947b4f11fb5"
+      }
+      hash "8e242724853896b096b5a728dff49e297c1b394f14638725d1319fa4c4fefdc8"
+    }
+    hash "91d4b228d1e838f3ecfea372191da1a054e394c4af9df5429d638e21f839eebe"
+  }
+  credit "(Added " ["Pub. L. 112–141, div. A, title I, § 1515(a)" -> "/us/pl/112/141/dA/tI/s1515/a"] ", July 6, 2012, " ["126 Stat. 573" -> "/us/stat/126/573"] ".)"
+  note "/us/usc/t23/s170/note/editorialNotes/pl.93.288/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Robert T. Stafford Disaster Relief and Emergency Assistance Act, referred to in subsec. (b), is " ["Pub. L. 93–288" -> "/us/pl/93/288"] ", May 22, 1974, " ["88 Stat. 143" -> "/us/stat/88/143"] ", which is classified principally to chapter 68 (§ 5121 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5121 of Title 42" -> "/us/usc/t42/s5121"] " and Tables."
+    hash "142114799ca7d80ee8ed53ced45fc95d2593c22f7642c805198792609b24eea7"
+  }
+  note "/us/usc/t23/s170/note/statutoryNotes/pl.112.141/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 2012, see " ["section 3(a) of Pub. L. 112–141" -> "/us/pl/112/141/s3/a"] ", set out as an Effective and Termination Dates of 2012 Amendment note under " ["section 101 of this title" -> "/us/usc/t23/s101"] "."
+    hash "24ed6499bfc3980ada1cd7c668981268b82559b6356040ab5754fcd2717a0063"
+  }
+  definition "/us/usc/t23/s170/d/1" {
+    term "covered funds"
+    kind means
+    words "In this section"
+    region "/us/usc/t23/s170"
+    basis enacted
+  }
+  definition "/us/usc/t23/s170/d/2" {
+    term "transportation facility"
+    kind means
+    words "In this section"
+    region "/us/usc/t23/s170"
+    basis enacted
+  }
+  layers {
+    operative "91d4b228d1e838f3ecfea372191da1a054e394c4af9df5429d638e21f839eebe"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "594b3fdb8f78e327cc73781e4de52d2dbcf867f38aed839cd7f731afb47d258f"
+  }
+}

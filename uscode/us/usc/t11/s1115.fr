@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t11/s1115" {
+  within "/us/usc/t11/ch11/schI"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1115" section {
+    num "1115" "§ 1115."
+    heading "Property of the estate"
+    provision "/us/usc/t11/s1115/a" subsection {
+      num "a" "(a)"
+      chapeau "In a case in which the debtor is an individual, property of the estate includes, in addition to the property specified in section 541—"
+      provision "/us/usc/t11/s1115/a/1" paragraph {
+        num "1" "(1)"
+        content "all property of the kind specified in section 541 that the debtor acquires after the commencement of the case but before the case is closed, dismissed, or converted to a case under chapter 7, 12, or 13, whichever occurs first; and"
+        hash "eaee571a76295a35744d08eb61e9725837a1f40718dea5606c444ebc046d36f9"
+      }
+      provision "/us/usc/t11/s1115/a/2" paragraph {
+        num "2" "(2)"
+        content "earnings from services performed by the debtor after the commencement of the case but before the case is closed, dismissed, or converted to a case under chapter 7, 12, or 13, whichever occurs first."
+        hash "93b8d2bf2b7c2d9e5ceb9612c3ef59e16871f0fbee8f00834c519109e85447ed"
+      }
+      hash "a4482e40d910c9a4a8faed705a7ee378e2efe3d454390e2f1e6d1e5550f7c48a"
+    }
+    provision "/us/usc/t11/s1115/b" subsection {
+      num "b" "(b)"
+      content "Except as provided in section 1104 or a confirmed plan or order confirming a plan, the debtor shall remain in possession of all property of the estate."
+      hash "f0fc366552f571663626f3436876785abb65b6d79ed5a6db91375cf18ed1e100"
+    }
+    hash "78cf46da35075f57e8c86c7ab0462746ad210e714062aa41de53eb0c4aedf053"
+  }
+  credit "(Added " ["Pub. L. 109–8, title III, § 321(a)(1)" -> "/us/pl/109/8/tIII/s321/a/1"] ", Apr. 20, 2005, " ["119 Stat. 94" -> "/us/stat/119/94"] ".)"
+  note "/us/usc/t11/s1115/note/statutoryNotes/pl.109.8/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as an Effective Date of 2005 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "9a9487edc1490adead1fb932572d64d4c17130cda8ad78a207713a725a67e11d"
+  }
+  layers {
+    operative "78cf46da35075f57e8c86c7ab0462746ad210e714062aa41de53eb0c4aedf053"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4d77382f93ff8860a67cfa07cd01b4bf824c383c40cc54cd132e570b43e0a28f"
+  }
+}

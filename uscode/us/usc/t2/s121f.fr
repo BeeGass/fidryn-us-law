@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s121f" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s121f" section {
+    num "121f" "§ 121f."
+    heading "Transferred"
+    status transferred
+    hash "3223d3cce1fb1a206e4142e0ce76efc19ee60d69044860d652a51a03e90fd82c"
+  }
+  note "/us/usc/t2/s121f/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 121f was editorially reclassified as " ["section 2026 of this title" -> "/us/usc/t2/s2026"] "."
+    hash "73b41747b0ae79d033724ef9bb805b231b88142230bdec4a64f9033675b4b7fc"
+  }
+  layers {
+    operative "3223d3cce1fb1a206e4142e0ce76efc19ee60d69044860d652a51a03e90fd82c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "048e50ea9c4896bba9a8f1bd6d189207a2c95044209f2b9ffb950ff3f187451f"
+  }
+}

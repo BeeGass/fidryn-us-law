@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t38/s715" {
+  within "/us/usc/t38/ptI/ch7/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s715" section {
+    num "715" "§ 715."
+    heading "Congressional testimony by employees: treatment as official duty"
+    provision "/us/usc/t38/s715/a" subsection {
+      num "a" "(a)"
+      heading "Congressional Testimony.—"
+      content "An employee of the Department is performing official duty during the period with respect to which the employee is testifying in an official capacity in front of either chamber of Congress, a committee of either chamber of Congress, or a joint or select committee of Congress."
+      hash "de688b0ff815e934567a0cfe9afba743f20b39cef41c55e8861b81d1a83c0e11"
+    }
+    provision "/us/usc/t38/s715/b" subsection {
+      num "b" "(b)"
+      heading "Travel Expenses.—"
+      content "The Secretary shall provide travel expenses, including per diem in lieu of subsistence, in accordance with applicable provisions under subchapter I of chapter 57 of title 5, to any employee of the Department of Veterans Affairs performing official duty described under subsection (a)."
+      hash "6f9bad16f3817d6a91e235901c24aef9294d5866db744962d7b545d0ae430a00"
+    }
+    hash "699e3109daf7c93f16ca96d12934e945901f71c592357c3d5479f2d69681bc8b"
+  }
+  credit "(Added " ["Pub. L. 114–223, div. A, title II, § 247(b)(1)" -> "/us/pl/114/223/dA/tII/s247/b/1"] ", Sept. 29, 2016, " ["130 Stat. 890" -> "/us/stat/130/890"] ".)"
+  note "/us/usc/t38/s715/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 715 and 716 were renumbered sections 1915 and 1916 of this title, respectively."
+    hash "fbd3411fe5c30d7c1df593112d492ce96912887817ec44202e70880620958084"
+  }
+  layers {
+    operative "699e3109daf7c93f16ca96d12934e945901f71c592357c3d5479f2d69681bc8b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aa810739596f0649f3ecfa2df8a498a6a0b947038c465c356218bb4dda0f9649"
+  }
+}

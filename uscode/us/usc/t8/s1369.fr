@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t8/s1369" {
+  within "/us/usc/t8/ch12/schII/ptIX"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s1369" section {
+    num "1369" "§ 1369."
+    heading "Treatment of expenses subject to emergency medical services exception"
+    provision "/us/usc/t8/s1369/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Subject to such amounts as are provided in advance in appropriation Acts, each State or political subdivision of a State that provides medical assistance for care and treatment of an emergency medical condition (as defined in subsection (d)) through a public hospital or other public facility (including a nonprofit hospital that is eligible for an additional payment adjustment under " ["section 1395ww of title 42" -> "/us/usc/t42/s1395ww"] ") or through contract with another hospital or facility to an individual who is an alien not lawfully present in the United States is eligible for payment from the Federal Government of its costs of providing such services, but only to the extent that such costs are not otherwise reimbursed through any other Federal program and cannot be recovered from the alien or another person."
+      hash "ff0684d056318437dbed918fd015441355a09a0fa80a615a6f789c4fd19afadb"
+    }
+    provision "/us/usc/t8/s1369/b" subsection {
+      num "b" "(b)"
+      heading "Confirmation of immigration status required"
+      content "No payment shall be made under this section with respect to services furnished to an individual unless the immigration status of the individual has been verified through appropriate procedures established by the Secretary of Health and Human Services and the Attorney General."
+      hash "9bcf0e65b7bb230cae7ad58b08b85ce077ba19c323a40f44634255c7a3cbb01a"
+    }
+    provision "/us/usc/t8/s1369/c" subsection {
+      num "c" "(c)"
+      heading "Administration"
+      content "This section shall be administered by the Attorney General, in consultation with the Secretary of Health and Human Services."
+      hash "04d4566c697fc9ad71a1cdc0db20102935094266ecd883abb07e5cd4b2e26c27"
+    }
+    provision "/us/usc/t8/s1369/d" subsection {
+      num "d" "(d)"
+      heading "“Emergency medical condition” defined"
+      chapeau "For purposes of this section, the term “emergency medical condition” means a medical condition (including emergency labor and delivery) manifesting itself by acute symptoms of sufficient severity (including severe pain) such that the absence of immediate medical attention could reasonably be expected to result in—"
+      provision "/us/usc/t8/s1369/d/1" paragraph {
+        num "1" "(1)"
+        content "placing the patient’s health in serious jeopardy,"
+        hash "ebd22191832c7f9423509597dc44feace565b906dc6ceb54d8c0a696234bb6c1"
+      }
+      provision "/us/usc/t8/s1369/d/2" paragraph {
+        num "2" "(2)"
+        content "serious impairment to bodily functions, or"
+        hash "fb60b8573f8fa8de620b265598b2399cc44158d5e7c971e6d362db6dad750cad"
+      }
+      provision "/us/usc/t8/s1369/d/3" paragraph {
+        num "3" "(3)"
+        content "serious dysfunction of any bodily organ or part."
+        hash "6c7d8385903c40eec073bbc098fe07d471e3561ea4dcf8bea86872b138eaa25b"
+      }
+      hash "41977e704a69c318752a0d7463fffa79dc850e9615371d246fc3d7f3d46db826"
+    }
+    provision "/us/usc/t8/s1369/e" subsection {
+      num "e" "(e)"
+      heading "Effective date"
+      content "Subsection (a) shall apply to medical assistance for care and treatment of an emergency medical condition furnished on or after January 1, 1997."
+      hash "06d2c088f443da669c6a596e288f022a70114f7050029dd8c87fede20c8ca6f3"
+    }
+    hash "e1ff2f19d6b392d742374aadc99d8d840d84d0297729aca40025e6e5d5542c23"
+  }
+  credit "(" ["Pub. L. 104–208, div. C, title V, § 562" -> "/us/pl/104/208/dC/tV/s562"] ", Sept. 30, 1996, " ["110 Stat. 3009–682" -> "/us/stat/110/3009-682"] ".)"
+  note "/us/usc/t8/s1369/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, and also as part of the Omnibus Consolidated Appropriations Act, 1997, and not as part of the Immigration and Nationality Act which comprises this chapter."
+    hash "3c4755fe975b61be37c78ee2fd610b53f1c3155f317efafe5f84a3bf9ba5de60"
+  }
+  note "/us/usc/t8/s1369/note/statutoryNotes/nolaw/abolition-of-immigration-and-naturalization-service-and-tran" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Abolition of Immigration and Naturalization Service and Transfer of Functions"
+    p "For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under " ["section 1551 of this title" -> "/us/usc/t8/s1551"] "."
+    hash "bb5f8ed0627cdb04e7d841fdaa19c1759206230c989dfd42757ee345d167d2f1"
+  }
+  definition "/us/usc/t8/s1369/d" {
+    term "emergency medical condition"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t8/s1369"
+    basis restated
+  }
+  layers {
+    operative "e1ff2f19d6b392d742374aadc99d8d840d84d0297729aca40025e6e5d5542c23"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "06a81ac2d46c85b897bf1b7a83ab7703d4735c6ceb005cbc6e02c6a58b616cdb"
+  }
+}

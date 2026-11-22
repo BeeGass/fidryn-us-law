@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t11/s562" {
+  within "/us/usc/t11/ch5/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s562" section {
+    num "562" "§ 562."
+    heading "Timing of damage measurement in connection with swap agreements, securities contracts, forward contracts, commodity contracts, repurchase agreements, and master netting agreements"
+    provision "/us/usc/t11/s562/a" subsection {
+      num "a" "(a)"
+      chapeau "If the trustee rejects a swap agreement, securities contract (as defined in section 741), forward contract, commodity contract (as defined in section 761), repurchase agreement, or master netting agreement pursuant to section 365(a), or if a forward contract merchant, stockbroker, financial institution, securities clearing agency, repo participant, financial participant, master netting agreement participant, or swap participant liquidates, terminates, or accelerates such contract or agreement, damages shall be measured as of the earlier of—"
+      provision "/us/usc/t11/s562/a/1" paragraph {
+        num "1" "(1)"
+        content "the date of such rejection; or"
+        hash "40d72b6cd34550f8750ab7fb5a3a90ed1cee7e42edc60699ba9a2592d81ddf84"
+      }
+      provision "/us/usc/t11/s562/a/2" paragraph {
+        num "2" "(2)"
+        content "the date or dates of such liquidation, termination, or acceleration."
+        hash "0969c6e55aabe525629f2c7438cdc2f43b7b272058ce094527df818b7a070c1b"
+      }
+      hash "7ad81785af16d0005f2198ce6c7325ddae8c83d7722e067316d98248db5d1eb8"
+    }
+    provision "/us/usc/t11/s562/b" subsection {
+      num "b" "(b)"
+      content "If there are not any commercially reasonable determinants of value as of any date referred to in paragraph (1) or (2) of subsection (a), damages shall be measured as of the earliest subsequent date or dates on which there are commercially reasonable determinants of value."
+      hash "9d9d7509a7466410aa9d60ff933f5b67fcc4d5bcd818dac83ec723214a54e70b"
+    }
+    provision "/us/usc/t11/s562/c" subsection {
+      num "c" "(c)"
+      chapeau "For the purposes of subsection (b), if damages are not measured as of the date or dates of rejection, liquidation, termination, or acceleration, and the forward contract merchant, stockbroker, financial institution, securities clearing agency, repo participant, financial participant, master netting agreement participant, or swap participant or the trustee objects to the timing of the measurement of damages—"
+      provision "/us/usc/t11/s562/c/1" paragraph {
+        num "1" "(1)"
+        content "the trustee, in the case of an objection by a forward contract merchant, stockbroker, financial institution, securities clearing agency, repo participant, financial participant, master netting agreement participant, or swap participant; or"
+        hash "15a3db2c75ba1d15d05b94fd7b03389876b2e1a62499e9479df0fed45cf36389"
+      }
+      provision "/us/usc/t11/s562/c/2" paragraph {
+        num "2" "(2)"
+        content "the forward contract merchant, stockbroker, financial institution, securities clearing agency, repo participant, financial participant, master netting agreement participant, or swap participant, in the case of an objection by the trustee,"
+        hash "dd1316cec99ba516868d560e5906d3058a54cea74922cfa7d72ff3bbf453c5d2"
+      }
+      continuation "has the burden of proving that there were no commercially reasonable determinants of value as of such date or dates."
+      hash "01446fcb057d6e98d6773823123359c2607a132268d34cffe0e39211df5d07e1"
+    }
+    hash "517057b9dcf9268fff9e5a840fd256bab48a9ac43281dda691e5822b08134f65"
+  }
+  credit "(Added " ["Pub. L. 109–8, title IX, § 910(a)(1)" -> "/us/pl/109/8/tIX/s910/a/1"] ", Apr. 20, 2005, " ["119 Stat. 184" -> "/us/stat/119/184"] ".)"
+  note "/us/usc/t11/s562/note/statutoryNotes/pl.109.8/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as an Effective Date of 2005 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "9a9487edc1490adead1fb932572d64d4c17130cda8ad78a207713a725a67e11d"
+  }
+  layers {
+    operative "517057b9dcf9268fff9e5a840fd256bab48a9ac43281dda691e5822b08134f65"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e75daad661835cad072e4f9a031717904a457914d9de88cad116463bd0e48641"
+  }
+}

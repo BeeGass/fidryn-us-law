@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t25/s443b" {
+  within "/us/usc/t25/ch14/schI"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s443b" section {
+    num "443b" "§ 443b."
+    heading "Transferred"
+    status transferred
+    hash "d0626cda7f96fd153f8421989b2dd63b098883e8a4071a264f47764bca50c86a"
+  }
+  note "/us/usc/t25/s443b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 443b was editorially reclassified as a note under " ["section 1457 of Title 43" -> "/us/usc/t43/s1457"] ", Public Lands."
+    p "Section was formerly classified to " ["section 93 of Title 45" -> "/us/usc/t45/s93"] ", Railroads."
+    hash "5be79ab6125d56fd8382610ce23e85464adaf68a6cda2c4f988826e4a1ef9f66"
+  }
+  layers {
+    operative "d0626cda7f96fd153f8421989b2dd63b098883e8a4071a264f47764bca50c86a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cefc23fe2b7895f7034fa667c48c26a84c87c2d01f769744a11c160e58d71165"
+  }
+}

@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t44/ch9" {
+  within "/us/usc/t44"
+  source "usc44.xml"
+  positive_law true
+  container "/us/usc/t44/ch9" chapter {
+    num "9" "CHAPTER 9—"
+    heading "CONGRESSIONAL RECORD"
+    member "/us/usc/t44/s901"
+    member "/us/usc/t44/s902"
+    member "/us/usc/t44/s903"
+    member "/us/usc/t44/s904"
+    member "/us/usc/t44/s905"
+    member "/us/usc/t44/s906"
+    member "/us/usc/t44/s907"
+    member "/us/usc/t44/s908"
+    member "/us/usc/t44/s909"
+    member "/us/usc/t44/s910"
+    hash "13a079a24f59e8d4200298dc163af0328c93a13c2d79ad105f438b5b13ec6dfd"
+  }
+  note "/us/usc/t44/ch9/note/editorialNotes/pl.93.314/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1974—" ["Pub. L. 93–314, § 1(c)" -> "/us/pl/93/314/s1/c"] ", June 8, 1974, " ["88 Stat. 239" -> "/us/stat/88/239"] ", struck out “; subscription” in item 906, and substituted “subscriptions; sale of current, individual numbers and bound sets; postage rate” for “sale of current numbers and bound sets” in item 910."
+    hash "05aa887a410dcddef1a622fee6fb50a7119b95c093b82629df16a0018cf34b75"
+  }
+  note "/us/usc/t44/ch9/note/statutoryNotes/pl.94.575/federal-records-management-provisions-without-effect-on-chap" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Federal Records Management Provisions Without Effect on Chapter"
+    p "Authority and responsibilities under chapter not limited or repealed by Federal Records Management Amendments of 1976, see " ["section 5(b) of Pub. L. 94–575" -> "/us/pl/94/575/s5/b"] ", set out as a note under " ["section 2901 of this title" -> "/us/usc/t44/s2901"] "."
+    hash "2aa82106cfdf361d12934da51c9b91739d251f62d6b36c7e51db63b1c7ee0123"
+  }
+  layers {
+    operative "13a079a24f59e8d4200298dc163af0328c93a13c2d79ad105f438b5b13ec6dfd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d5f1a20d84767116f68b45dd3c6352cce8375634e7213c1edd9b1ca677d428b1"
+  }
+}

@@ -1,0 +1,98 @@
+edition 2
+module "/us/usc/t18/s4130" {
+  within "/us/usc/t18/ptIII/ch307"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s4130" section {
+    num "4130" "§ 4130."
+    heading "Additional markets"
+    provision "/us/usc/t18/s4130/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "Except as provided in subsection (b), notwithstanding any other provision of law, Federal Prison Industries may sell products to—"
+      provision "/us/usc/t18/s4130/a/1" paragraph {
+        num "1" "(1)"
+        content "public entities for use in penal or correctional institutions;"
+        hash "3d196db28f192653bcf5b87c292cea49c7dae46c4e8bb5b2d643be1129168e8d"
+      }
+      provision "/us/usc/t18/s4130/a/2" paragraph {
+        num "2" "(2)"
+        content "public entities for use in disaster relief or emergency response;"
+        hash "55aaf2efb78335dacfaadd4da48ffb9d66c992522cc810bf9684dffc57d631e2"
+      }
+      provision "/us/usc/t18/s4130/a/3" paragraph {
+        num "3" "(3)"
+        content "the government of the District of Columbia; and"
+        hash "1eb810252d39f4df6395669428a22ff0898b97493ec64cb43927210a2bb596c4"
+      }
+      provision "/us/usc/t18/s4130/a/4" paragraph {
+        num "4" "(4)"
+        content "any organization described in subsection (c)(3), (c)(4), or (d) of section 501 of the Internal Revenue Code of 1986 that is exempt from taxation under section 501(a) of such Code."
+        hash "9f6865410d60ae21589f89137aa1771a344bcce08769003d23d756c470517817"
+      }
+      hash "902785a3e232169fedc4e79031480a92bb544028f6e4985b7a3dbb5842399e1e"
+    }
+    provision "/us/usc/t18/s4130/b" subsection {
+      num "b" "(b)"
+      heading "Office Furniture.—"
+      content "Federal Prison Industries may not sell office furniture to the organizations described in subsection (a)(4)."
+      hash "3b9687d33d1705989ec64b952f68f9e7895a81fbb6e4b6a28ff51cafda810e5d"
+    }
+    provision "/us/usc/t18/s4130/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t18/s4130/c/1" paragraph {
+        num "1" "(1)"
+        content "The term “office furniture” means any product or service offering intended to meet the furnishing needs of the workplace, including office, healthcare, educational, and hospitality environments."
+        hash "a3f11d037e944f81e7518c643a0d97df158a9d00a33814295b8a44d73c540625"
+      }
+      provision "/us/usc/t18/s4130/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “public entity” means a State, a subdivision of a State, an Indian tribe, and an agency or governmental corporation or business of any of the foregoing."
+        hash "5aab47a0fc407444a435eb304041c0a71d5ee5d6c43fed2dd50d5cc753dda703"
+      }
+      provision "/us/usc/t18/s4130/c/3" paragraph {
+        num "3" "(3)"
+        content "The term “State” means a State, the District of Columbia, the Commonwealth of Puerto Rico, Guam, American Samoa, the Northern Mariana Islands, and the United States Virgin Islands."
+        hash "56147bbe3ee7a8d8354a72d3e8dcb03140eed70d8138ac44a14782da39d5063f"
+      }
+      hash "daf550d5036353853da9a08caad838d558cd6b7e0c6f70a1c6cea718fa51b7a0"
+    }
+    hash "990e81fd82750cd84cce3d48e8694a8b8a83b888e7958ae27e929009488409b4"
+  }
+  credit "(Added " ["Pub. L. 115–391, title VI, § 605(a)" -> "/us/pl/115/391/tVI/s605/a"] ", Dec. 21, 2018, " ["132 Stat. 5242" -> "/us/stat/132/5242"] ".)"
+  note "/us/usc/t18/s4130/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 501 of the Internal Revenue Code of 1986, referred to in subsec. (a)(4), is classified to " ["section 501 of Title 26" -> "/us/usc/t26/s501"] ", Internal Revenue Code."
+    hash "98b98f4de71812dbac80f22a107f7595aa65a4196ffe5ffa2c99da50431b6bfd"
+  }
+  definition "/us/usc/t18/s4130/c/1" {
+    term "office furniture"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s4130"
+    basis enacted
+  }
+  definition "/us/usc/t18/s4130/c/2" {
+    term "public entity"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s4130"
+    basis enacted
+  }
+  definition "/us/usc/t18/s4130/c/3" {
+    term "State"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s4130"
+    basis enacted
+  }
+  layers {
+    operative "990e81fd82750cd84cce3d48e8694a8b8a83b888e7958ae27e929009488409b4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "da3ab1408b041b54464cd5d1b6072e22a0511d6e380a6c3c36225fc52bcaaedc"
+  }
+}

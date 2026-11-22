@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t28/s509B" {
+  within "/us/usc/t28/ptII/ch31"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s509B" section {
+    num "509B" "§ 509B."
+    heading "Section to enforce human rights laws"
+    provision "/us/usc/t28/s509B/a" subsection {
+      num "a" "(a)"
+      content "Not later than 90 days after the date of the enactment of the Human Rights Enforcement Act of 2009, the Attorney General shall establish a section within the Criminal Division of the Department of Justice with responsibility for the enforcement of laws against suspected participants in serious human rights offenses."
+      hash "239b1b8cc29f11420c999a422a9f85875347e984f06c76b32bb166d586f0edff"
+    }
+    provision "/us/usc/t28/s509B/b" subsection {
+      num "b" "(b)"
+      chapeau "The section established under subsection (a) is authorized to—"
+      provision "/us/usc/t28/s509B/b/1" paragraph {
+        num "1" "(1)"
+        content "take appropriate legal action against individuals suspected of participating in serious human rights offenses; and"
+        hash "f7156fa9bf7f125a8a4794c4463b317918449d129f3c6363d2cb31593291cd51"
+      }
+      provision "/us/usc/t28/s509B/b/2" paragraph {
+        num "2" "(2)"
+        content "coordinate any such legal action with the United States Attorney for the relevant jurisdiction."
+        hash "2610b76b83f9998038974aee69ebd5e11ffe41c2f7953da81d4ac68a61de2d1f"
+      }
+      hash "3ffb7a95486ee429a8121e9d13c8a2ee2590d234ee6c713297eab56a644450e6"
+    }
+    provision "/us/usc/t28/s509B/c" subsection {
+      num "c" "(c)"
+      content "The Attorney General shall, as appropriate, consult with the Secretary of Homeland Security and the Secretary of State."
+      hash "33596d8e2fc5fc210459a6c996a0b43e2ae209abd36d271d3a1f67372e525c6d"
+    }
+    provision "/us/usc/t28/s509B/d" subsection {
+      num "d" "(d)"
+      content "In determining the appropriate legal action to take against individuals who are suspected of committing serious human rights offenses under Federal law, the section shall take into consideration the availability of criminal prosecution under the laws of the United States for such offenses or in a foreign jurisdiction that is prepared to undertake a prosecution for the conduct that forms the basis for such offenses."
+      hash "1e1a503dbbc3bbaa5087f5b8d551724f1210c098f26e5d3efaf20df7030af3c0"
+    }
+    provision "/us/usc/t28/s509B/e" subsection {
+      num "e" "(e)"
+      content "The term “serious human rights offenses” includes violations of Federal criminal laws relating to genocide, torture, war crimes, and the use or recruitment of child soldiers under sections 1091, 2340, 2340A, 2441, and 2442 of title 18, United States Code."
+      hash "b879e28ffe2c1ae92a5b3aa85a9ef68d7c48d77e47c4f2957ce3b200b7a78c02"
+    }
+    hash "6133496602a01d40a37f65fbcc247718efdaf8a276e5af785e5151f866862fe8"
+  }
+  credit "(Added " ["Pub. L. 111–122, § 2(b)" -> "/us/pl/111/122/s2/b"] ", Dec. 22, 2009, " ["123 Stat. 3480" -> "/us/stat/123/3480"] ".)"
+  note "/us/usc/t28/s509B/note/editorialNotes/pl.111.122/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of the Human Rights Enforcement Act of 2009, referred to in subsec. (a), is the date of enactment of " ["Pub. L. 111–122" -> "/us/pl/111/122"] ", which was approved Dec. 22, 2009."
+    hash "e88d15cbb7891ba2eb614358ae129da2497235ae7a1d2309fb7dd9666b79c1d4"
+  }
+  definition "/us/usc/t28/s509B/e" {
+    term "serious human rights offenses"
+    kind includes
+    words unstated
+    basis unresolved
+  }
+  layers {
+    operative "6133496602a01d40a37f65fbcc247718efdaf8a276e5af785e5151f866862fe8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "efe4becc06cd3980107b2345a4b90b2f81b72aa91152db6d18ababeeaccde652"
+  }
+}

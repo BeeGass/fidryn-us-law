@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t18/s2247" {
+  within "/us/usc/t18/ptI/ch109A"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s2247" section {
+    num "2247" "§ 2247."
+    heading "Repeat offenders"
+    provision "/us/usc/t18/s2247/a" subsection {
+      num "a" "(a)"
+      heading "Maximum Term of Imprisonment.—"
+      content "The maximum term of imprisonment for a violation of this chapter after a prior sex offense conviction shall be twice the term otherwise provided by this chapter, unless section 3559(e) applies."
+      hash "4f480cafbae6a1c947726bae13decbbf99e929d0f88f7aae13eaaabcf7fdb9f6"
+    }
+    provision "/us/usc/t18/s2247/b" subsection {
+      num "b" "(b)"
+      heading "Prior Sex Offense Conviction Defined.—"
+      content "In this section, the term “prior sex offense conviction” has the meaning given that term in section 2426(b)."
+      hash "cd413008d6a778980a28dcd2fe06c637761d47c52cb3fa19ce7c1568f34d6c69"
+    }
+    hash "ddb98ba3899625a9fa1d6a20eea762f75905cc0696316956571e431e01fbb4cf"
+  }
+  credit "(Added " ["Pub. L. 103–322, title IV, § 40111(a)" -> "/us/pl/103/322/tIV/s40111/a"] ", Sept. 13, 1994, " ["108 Stat. 1903" -> "/us/stat/108/1903"] "; amended " ["Pub. L. 105–314, title III, § 303" -> "/us/pl/105/314/tIII/s303"] ", Oct. 30, 1998, " ["112 Stat. 2979" -> "/us/stat/112/2979"] "; " ["Pub. L. 108–21, title I, § 106(b)" -> "/us/pl/108/21/tI/s106/b"] ", Apr. 30, 2003, " ["117 Stat. 655" -> "/us/stat/117/655"] ".)"
+  note "/us/usc/t18/s2247/note/editorialNotes/pl.108.21/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2003—Subsec. (a). " ["Pub. L. 108–21" -> "/us/pl/108/21"] " inserted “, unless section 3559(e) applies” before period at end."
+    p "1998—" ["Pub. L. 105–314" -> "/us/pl/105/314"] " reenacted section catchline without change and amended text generally. Prior to amendment, text read as follows: “Any person who violates a provision of this chapter, after one or more prior convictions for an offense punishable under this chapter, or after one or more prior convictions under the laws of any State relating to aggravated sexual abuse, sexual abuse, or abusive sexual contact have become final, is punishable by a term of imprisonment up to twice that otherwise authorized.”"
+    hash "26a95590db26e3e1f62b1792483562bfa3072b1f9dd66088de8b31345b7f9b2c"
+  }
+  definition "/us/usc/t18/s2247/b" {
+    term "prior sex offense conviction"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t18/s2247"
+    basis enacted
+    borrowed_words "section 2426(b)"
+  }
+  layers {
+    operative "ddb98ba3899625a9fa1d6a20eea762f75905cc0696316956571e431e01fbb4cf"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "03479b0c7c241519844d5ccac41b4174799c53cf09e8e0cc75da398da16328e5"
+  }
+}

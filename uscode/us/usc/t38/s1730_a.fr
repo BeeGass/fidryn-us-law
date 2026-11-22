@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t38/s1730A" {
+  within "/us/usc/t38/ptII/ch17/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1730A" section {
+    num "1730A" "§ 1730A."
+    heading "Prohibition on collection of copayments from certain veterans"
+    provision "/us/usc/t38/s1730A/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition.—"
+      content "Notwithstanding subsections (f) and (g) of section 1710 and " ["section 1722A(a) of this title" -> "/us/usc/t38/s1722A/a"] " or any other provision of law, the Secretary may not require a covered veteran to make any copayment for the receipt of hospital care or medical services under the laws administered by the Secretary."
+      hash "904947297c136af1e4d8cc866152d7ce2d206163dbad39d35dff227fadf551f2"
+    }
+    provision "/us/usc/t38/s1730A/b" subsection {
+      num "b" "(b)"
+      heading "Covered Veteran Defined.—"
+      chapeau "In this section, the term “covered veteran” means a veteran who—"
+      provision "/us/usc/t38/s1730A/b/1" paragraph {
+        num "1" "(1)"
+        content "is catastrophically disabled, as defined by the Secretary; or"
+        hash "7dd4ee1840f372c8d6ac9e87e81c182622660a81e1e34353b038d1691aa28e67"
+      }
+      provision "/us/usc/t38/s1730A/b/2" paragraph {
+        num "2" "(2)"
+        content "is an Indian or urban Indian (as those terms are defined in section 4 of the Indian Health Care Improvement Act (" ["25 U.S.C. 1603" -> "/us/usc/t25/s1603"] "))."
+        hash "fa6d2b76428a6fc967dca2d34b15dcf1853a3d4aabb5e189db3ecd06114c7d6d"
+      }
+      hash "519d261dc47977e96211fd6152f5f1a8b11b870f4bff741233c3901d0d700a98"
+    }
+    hash "d284015ef63514d264518930aff6c8f4f8abc69fd624d5d6c594b5b1fdc6b05c"
+  }
+  credit "(Added " ["Pub. L. 111–163, title V, § 511(a)" -> "/us/pl/111/163/tV/s511/a"] ", May 5, 2010, " ["124 Stat. 1164" -> "/us/stat/124/1164"] "; amended " ["Pub. L. 116–315, title III, § 3002(a)" -> "/us/pl/116/315/tIII/s3002/a"] ", Jan. 5, 2021, " ["134 Stat. 4990" -> "/us/stat/134/4990"] ".)"
+  note "/us/usc/t38/s1730A/note/editorialNotes/pl.116.315/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—" ["Pub. L. 116–315" -> "/us/pl/116/315"] " substituted “certain” for “catastrophically disabled” in section catchline, designated existing provisions as subsec. (a) and inserted heading, substituted “a covered veteran” for “a veteran who is catastrophically disabled, as defined by the Secretary,”, and added subsec. (b)."
+    hash "2032c065322e1e757df6c2da7351cce41ca496a3a85d569c781f188a6158865e"
+  }
+  note "/us/usc/t38/s1730A/note/statutoryNotes/pl.116.315/effective-date-of-2021-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p ["Pub. L. 116–315, title III, § 3002(c)" -> "/us/pl/116/315/tIII/s3002/c"] ", Jan. 5, 2021, " ["134 Stat. 4991" -> "/us/stat/134/4991"] ", provided that:"
+    quoted "/us/pl/116/315/tIII/s3002/c" {
+      p "“The amendments made by this section [amending this section] shall take effect on the day that is one year after the date of the enactment of this Act [Jan. 5, 2021].”"
+    }
+    hash "47ff78108a1d6372a556c6020697c34e040b8852cd5330a85fd38b639d51d7e8"
+  }
+  definition "/us/usc/t38/s1730A/b" {
+    term "covered veteran"
+    kind means
+    words "In this section"
+    region "/us/usc/t38/s1730A"
+    basis enacted
+  }
+  layers {
+    operative "d284015ef63514d264518930aff6c8f4f8abc69fd624d5d6c594b5b1fdc6b05c"
+    enacted "b50d18cf4cff4b9358ff143bdf934176ca8c83288003d64c1eb13cdd287a0bcf"
+    editorial "2c8240b60d6afe7add929536eb3d09cbfec5677b4f20f8c06f074859deba7815"
+  }
+}

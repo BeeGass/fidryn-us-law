@@ -1,0 +1,385 @@
+edition 2
+module "/us/usc/t12/s4402" {
+  within "/us/usc/t12/ch45/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4402" section {
+    num "4402" "§ 4402."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t12/s4402/1" paragraph {
+      num "1" "(1)"
+      heading "Broker or dealer"
+      chapeau "The term “broker or dealer” means—"
+      provision "/us/usc/t12/s4402/1/A" subparagraph {
+        num "A" "(A)"
+        content "any company that is registered or licensed under Federal or State law to engage in the business of brokering, underwriting, or dealing in securities in the United States; and"
+        hash "9fa1ff0e3bcf861b4d4b23f8541ffcbf1fe01d7d61c2cd386565406f66b01073"
+      }
+      provision "/us/usc/t12/s4402/1/B" subparagraph {
+        num "B" "(B)"
+        content "to the extent consistent with this title," mark "1" 1 " as determined by the Board of Governors of the Federal Reserve System, any company that is an affiliate of a company described in subparagraph (A) and that is engaged in the business of entering into netting contracts."
+        hash "5f1cabe18de4498af491c5c78354b6ab32aafa8cc2bc30adbbbd619f1734616f"
+      }
+      hash "37743d2e318c7a45617a4b488d038690a06dffc302423367731153529a706210"
+    }
+    provision "/us/usc/t12/s4402/2" paragraph {
+      num "2" "(2)"
+      heading "Clearing organization"
+      chapeau "The term “clearing organization” means a clearinghouse, clearing association, clearing corporation, or similar organization—"
+      provision "/us/usc/t12/s4402/2/A" subparagraph {
+        num "A" "(A)"
+        chapeau "that provides clearing, netting, or settlement services for its members and—"
+        provision "/us/usc/t12/s4402/2/A/i" clause {
+          num "i" "(i)"
+          content "in which all members other than the clearing organization itself are financial institutions or other clearing organizations; or"
+          hash "c8c1266a5adb49a0ebc36fe3f7aeda80f3f9ba676803dd69aae9a0b2fd2d0264"
+        }
+        provision "/us/usc/t12/s4402/2/A/ii" clause {
+          num "ii" "(ii)"
+          content "which is registered as a clearing agency under the Securities Exchange Act of 1934 [" ["15 U.S.C. 78a" -> "/us/usc/t15/s78a"] " et seq.], or is exempt from such registration by order of the Securities and Exchange Commission; or"
+          hash "a6a6909e25e3a9dfffe129af09129b571e4c4d6239b195b871dcc03f2c115074"
+        }
+        hash "e38a7b949ce2a0758e6b4d04bd88ebd7dfbc4ad2af77129f0aa26abf14d0ce21"
+      }
+      provision "/us/usc/t12/s4402/2/B" subparagraph {
+        num "B" "(B)"
+        content "that is registered as a derivatives clearing organization under " ["section 7a–1 of title 7" -> "/us/usc/t7/s7a–1"] ", that has been granted an exemption under " ["section 6(c)(1) of title 7" -> "/us/usc/t7/s6/c/1"] ", or that is a multilateral clearing organization (as defined in section 4421 " sup "1" " of this title)."
+        hash "8175197941e682629880bf6d5d268a34da99950447bbc8357f944192b096c768"
+      }
+      hash "eb2a84dbec5737ad96e0bac4b746aa9b6ae5686e8f0e383ac05a425d48dca627"
+    }
+    provision "/us/usc/t12/s4402/3" paragraph {
+      num "3" "(3)"
+      heading "Covered clearing obligation"
+      content "The term “covered clearing obligation” means an obligation of a member of a clearing organization to make payment to another member of a clearing organization, subject to a netting contract."
+      hash "773fdd0247d3d20a292514d6bf9fe778753858a02b136586c8cc278811719593"
+    }
+    provision "/us/usc/t12/s4402/4" paragraph {
+      num "4" "(4)"
+      heading "Covered contractual payment entitlement"
+      chapeau "The term “covered contractual payment entitlement” means—"
+      provision "/us/usc/t12/s4402/4/A" subparagraph {
+        num "A" "(A)"
+        content "an entitlement of a financial institution to receive a payment, subject to a netting contract from another financial institution; and"
+        hash "99a048a87c1ab4aa6373b40c9f0abf22f43fccf1f39fa42ff8db094ba955f24d"
+      }
+      provision "/us/usc/t12/s4402/4/B" subparagraph {
+        num "B" "(B)"
+        content "an entitlement of a member of a clearing organization to receive payment, subject to a netting contract, from another member of a clearing organization of a covered clearing obligation."
+        hash "9b32584341c88e43231f560c62033b0f2f10adbd4dfe8959a241e6bb62edc318"
+      }
+      hash "55ee36511066c8d3ce378e5259f96de4ba42c6c563e48fc96d65e92bfc7f378a"
+    }
+    provision "/us/usc/t12/s4402/5" paragraph {
+      num "5" "(5)"
+      heading "Covered contractual payment obligation"
+      chapeau "The term “covered contractual payment obligation” means—"
+      provision "/us/usc/t12/s4402/5/A" subparagraph {
+        num "A" "(A)"
+        content "an obligation of a financial institution to make payment, subject to a netting contract to another financial institution; and"
+        hash "7da15b940f15076cf7133eb493bc79eef2a12153577bcf18e9b5db96f3ae087c"
+      }
+      provision "/us/usc/t12/s4402/5/B" subparagraph {
+        num "B" "(B)"
+        content "a covered clearing obligation."
+        hash "bb09d5a05d565fc15485f3847d45ef2d5192d538be85d4ebcb99dcba7a82d063"
+      }
+      hash "ed5bd57a31f5d29c929c1fdad9fd01f06a49795968fd3ad65cdd431d8d1afeca"
+    }
+    provision "/us/usc/t12/s4402/6" paragraph {
+      num "6" "(6)"
+      heading "Depository institution"
+      chapeau "The term “depository institution” means—"
+      provision "/us/usc/t12/s4402/6/A" subparagraph {
+        num "A" "(A)"
+        content "a depository institution as defined in section 19(b)(1)(A) of the Federal Reserve Act [" ["12 U.S.C. 461(b)(1)(A)" -> "/us/usc/t12/s461/b/1/A"] "] (other than clause (vii));"
+        hash "d6773b73fbf2dc4645c53535b53379d21d2d4d36a724f099ef64314872b30c8c"
+      }
+      provision "/us/usc/t12/s4402/6/B" subparagraph {
+        num "B" "(B)"
+        content "an uninsured national bank or an uninsured State bank that is a member of the Federal Reserve System, if the national bank or State member bank is not eligible to make application to become an insured bank under " ["section 1815 of this title" -> "/us/usc/t12/s1815"] ";"
+        hash "a8b31ec47f3cd43f0f4b843c77f3e5194f117ab58d02ad23a2386d698f78a972"
+      }
+      provision "/us/usc/t12/s4402/6/C" subparagraph {
+        num "C" "(C)"
+        content "a branch or agency of a foreign bank, a foreign bank and any branch or agency of the foreign bank, or the foreign bank that established the branch or agency, as those terms are defined in section 1(b) of the International Banking Act of 1978 [" ["12 U.S.C. 3101" -> "/us/usc/t12/s3101"] "];"
+        hash "61fd02f84a7f3ea459509590ddb1ac5866d9af736d99f2b0f87b7e3abb706fee"
+      }
+      provision "/us/usc/t12/s4402/6/D" subparagraph {
+        num "D" "(D)"
+        content "a corporation chartered under section 25(a) " sup "1" " of the Federal Reserve Act [" ["12 U.S.C. 611" -> "/us/usc/t12/s611"] " et seq.]; or"
+        hash "715e87623d6187d499d73e353fe9e4db22178050bbd408c6e840af3382b42868"
+      }
+      provision "/us/usc/t12/s4402/6/E" subparagraph {
+        num "E" "(E)"
+        content "a corporation having an agreement or undertaking with the Board of Governors of the Federal Reserve System under section 25 of the Federal Reserve Act [" ["12 U.S.C. 601" -> "/us/usc/t12/s601"] " et seq.]."
+        hash "9e47f5531e3a576469fdf529b11df0e556780a4f7a62281723aa84c077b19651"
+      }
+      hash "822db102604b194298ebc692fc6363ef4ef052abbe5b4710b931b817bd791f7a"
+    }
+    provision "/us/usc/t12/s4402/7" paragraph {
+      num "7" "(7)"
+      heading "Failed financial institution"
+      chapeau "The term “failed financial institution” means a financial institution that—"
+      provision "/us/usc/t12/s4402/7/A" subparagraph {
+        num "A" "(A)"
+        content "fails to satisfy a covered contractual payment obligation when due;"
+        hash "411c133e6b10722a72c90744be134c21a2d7dbd21c115aa955410de972766d55"
+      }
+      provision "/us/usc/t12/s4402/7/B" subparagraph {
+        num "B" "(B)"
+        content "has commenced or had commenced against it insolvency, liquidation, reorganization, receivership (including the appointment of a receiver), conservatorship, or similar proceedings; or"
+        hash "c128a12aa4104ab13fb291e9cc610fcf2b4622c477e1cde74042305bcec4aae7"
+      }
+      provision "/us/usc/t12/s4402/7/C" subparagraph {
+        num "C" "(C)"
+        content "has generally ceased to meet its obligations when due."
+        hash "c4d6a4340860a358d895be14148b951fa1cf25b18daf8dbaac9e2940b34ac3e3"
+      }
+      hash "2145ee377c3756576dbb1e7945045bbacec319c28350cb6f318eb33393eaeb08"
+    }
+    provision "/us/usc/t12/s4402/8" paragraph {
+      num "8" "(8)"
+      heading "Failed member"
+      chapeau "The term “failed member” means any member that—"
+      provision "/us/usc/t12/s4402/8/A" subparagraph {
+        num "A" "(A)"
+        content "fails to satisfy a covered clearing obligation when due,"
+        hash "b6d4c17367b8c50c2e8a294ea78a925c520d3524de390d2e054cbdbf31008e9e"
+      }
+      provision "/us/usc/t12/s4402/8/B" subparagraph {
+        num "B" "(B)"
+        content "has commenced or had commenced against it insolvency, liquidation, reorganization, receivership (including the appointment of a receiver), conservatorship, or similar proceedings, or"
+        hash "6f353989cb9427ecb4541c5d4c50e6ee7194a8cd4009a7983020f60f7e3675cd"
+      }
+      provision "/us/usc/t12/s4402/8/C" subparagraph {
+        num "C" "(C)"
+        content "has generally ceased to meet its obligations when due."
+        hash "c4d6a4340860a358d895be14148b951fa1cf25b18daf8dbaac9e2940b34ac3e3"
+      }
+      hash "9d47a244574888a056f40bd7c2c1ec4dfa51b737ca12d86319663a2059e1766e"
+    }
+    provision "/us/usc/t12/s4402/9" paragraph {
+      num "9" "(9)"
+      heading "Financial institution"
+      content "The term “financial institution” means a broker or dealer, a depository institution, a futures commission merchant, or any other institution as determined by the Board of Governors of the Federal Reserve System."
+      hash "fbd7e6e6ee522df8b21eb6317e50ef896ea1aa9990f11872830179b31fe9f779"
+    }
+    provision "/us/usc/t12/s4402/10" paragraph {
+      num "10" "(10)"
+      heading "Futures commission merchant"
+      content "The term “futures commission merchant” means a company that is registered or licensed under Federal law to engage in the business of selling futures and options in commodities."
+      hash "72ba1f656eedd4be965ea20cfda18caff3053858e996251afcce99f765bd164c"
+    }
+    provision "/us/usc/t12/s4402/11" paragraph {
+      num "11" "(11)"
+      heading "Member"
+      content "The term “member” means a member of or participant in a clearing organization, and includes the clearing organization and any other clearing organization with which such clearing organization has a netting contract."
+      hash "97c9ed5bc2049f350c9d41042de6f6be62cf9f98644789e16eca88120179fdcf"
+    }
+    provision "/us/usc/t12/s4402/12" paragraph {
+      num "12" "(12)"
+      heading "Net entitlement"
+      content "The term “net entitlement” means the amount by which the covered contractual payment entitlements of a financial institution or member exceed the covered contractual payment obligations of the institution or member after netting under a netting contract."
+      hash "1f55315c4132a247826c95fe813c4eedf08af89b4b71591288a63d7e4ffef288"
+    }
+    provision "/us/usc/t12/s4402/13" paragraph {
+      num "13" "(13)"
+      heading "Net obligation"
+      content "The term “net obligation” means the amount by which the covered contractual payment obligations of a financial institution or member exceed the covered contractual payment entitlements of the institution or member after netting under a netting contract."
+      hash "eaafe4dfb52130cd804e19461671b13f9cc19052eaa9a2b603a6576b015e623a"
+    }
+    provision "/us/usc/t12/s4402/14" paragraph {
+      num "14" "(14)"
+      heading "Netting contract"
+      provision "/us/usc/t12/s4402/14/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        chapeau "The term “netting contract”—"
+        provision "/us/usc/t12/s4402/14/A/i" clause {
+          num "i" "(i)"
+          content "means a contract or agreement between 2 or more financial institutions, clearing organizations, or members that provides for netting present or future payment obligations or payment entitlements (including liquidation or close out values relating to such obligations or entitlements) among the parties to the agreement; and"
+          hash "e9c38527e215d874099722ab9e094e21ee0cfce6e78468262a3254568c5e3635"
+        }
+        provision "/us/usc/t12/s4402/14/A/ii" clause {
+          num "ii" "(ii)"
+          content "includes the rules of a clearing organization."
+          hash "cd6d81a82ecd8c9a23f2c8cedc85efc73600a090da4ec23c89cf052bfb66a981"
+        }
+        hash "82ef10a12de6da20be10495d1ab1a2af50467a3e1012d0be90eb2899a978b361"
+      }
+      provision "/us/usc/t12/s4402/14/B" subparagraph {
+        num "B" "(B)"
+        heading "Invalid contracts not included"
+        content "The term “netting contract” does not include any contract or agreement that is invalid under or precluded by Federal law."
+        hash "3f15272d0282486bdee1da3d23d679efc1c63844222d8623316d0a3ff660aeed"
+      }
+      hash "b383af74fcb9b62540218668ac40cebd0df3702478c56ef162e77eded70b34ef"
+    }
+    provision "/us/usc/t12/s4402/15" paragraph {
+      num "15" "(15)"
+      heading "Payment"
+      content "The term “payment” means a payment of United States dollars, another currency, or a composite currency, and a noncash delivery, including a payment or delivery to liquidate an unmatured obligation."
+      hash "de6a0fb99f65ec139c6f70ce68350ff1dcfd2af9f8b19c123eb24c144db98732"
+    }
+    hash "30904301e8a303aa28a1619ca664c862edd1e9d8582b28aad2d62aebd6348fe7"
+  }
+  credit "(" ["Pub. L. 102–242, title IV, § 402" -> "/us/pl/102/242/tIV/s402"] ", Dec. 19, 1991, " ["105 Stat. 2372" -> "/us/stat/105/2372"] "; " ["Pub. L. 102–550, title XVI, § 1606(a)" -> "/us/pl/102/550/tXVI/s1606/a"] ", Oct. 28, 1992, " ["106 Stat. 4087" -> "/us/stat/106/4087"] "; " ["Pub. L. 106–554, § 1(a)(5) [title I, §§ 112(a)(2), 123(b)]" -> "/us/pl/106/554/s1/a/5/tI/s112/a/2"] ", Dec. 21, 2000, " ["114 Stat. 2763" -> "/us/stat/114/2763"] ", 2763A–391, 2763A–411; " ["Pub. L. 109–8, title IX, § 906(a)" -> "/us/pl/109/8/tIX/s906/a"] ", Apr. 20, 2005, " ["119 Stat. 167" -> "/us/stat/119/167"] ".)"
+  note "/us/usc/t12/s4402/note/editorialNotes/pl.102.242/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This title, referred to in par. (1)(B), means title IV of " ["Pub. L. 102–242" -> "/us/pl/102/242"] ", Dec. 19, 1991, " ["105 Stat. 2371" -> "/us/stat/105/2371"] ". For complete classification of title IV to the Code, see Tables."
+    p "The Securities Exchange Act of 1934, referred to in par. (2)(A)(ii), is " ["act June 6, 1934, ch. 404" -> "/us/act/1934-06-06/ch404"] ", " ["48 Stat. 881" -> "/us/stat/48/881"] ", which is classified principally to chapter 2B (§ 78a et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see " ["section 78a of Title 15" -> "/us/usc/t15/s78a"] " and Tables."
+    p ["Section 4421 of this title" -> "/us/usc/t12/s4421"] ", referred to in par. (2)(B), was repealed by " ["Pub. L. 111–203, title VII, § 740" -> "/us/pl/111/203/tVII/s740"] ", July 21, 2010, " ["124 Stat. 1729" -> "/us/stat/124/1729"] "."
+    p "Section 25(a) of the Federal Reserve Act, referred to in par. (6), which is classified to subchapter II (§ 611 et seq.) of chapter 6 of this title, was renumbered section 25A of that act by " ["Pub. L. 102–242, title I, § 142(e)(2)" -> "/us/pl/102/242/tI/s142/e/2"] ", Dec. 19, 1991, " ["105 Stat. 2281" -> "/us/stat/105/2281"] ". Section 25 of the Federal Reserve Act is classified to subchapter I (§ 601 et seq.) of chapter 6 of this title."
+    hash "50c02cca52fc487c1b6e4fc5abff17bdd7695846f8e2b6a5438020673f09d240"
+  }
+  note "/us/usc/t12/s4402/note/editorialNotes/pl.109.8/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2005—Par. (2)(A)(ii). " ["Pub. L. 109–8, § 906(a)(1)(A)" -> "/us/pl/109/8/s906/a/1/A"] ", inserted before semicolon “, or is exempt from such registration by order of the Securities and Exchange Commission”."
+    p "Par. (2)(B). " ["Pub. L. 109–8, § 906(a)(1)(B)" -> "/us/pl/109/8/s906/a/1/B"] ", inserted before period at end “, that has been granted an exemption under " ["section 6(c)(1) of title 7" -> "/us/usc/t7/s6/c/1"] ", or that is a multilateral clearing organization (as defined in " ["section 4421 of this title" -> "/us/usc/t12/s4421"] ")”."
+    p "Par. (6)(B). " ["Pub. L. 109–8, § 906(a)(2)(B)" -> "/us/pl/109/8/s906/a/2/B"] ", added subpar. (B). Former subpar. (B) redesignated (C)."
+    p "Par. (6)(C). " ["Pub. L. 109–8, § 906(a)(2)(A)" -> "/us/pl/109/8/s906/a/2/A"] ", (C), redesignated subpar. (B) as (C) and amended it generally. Prior to amendment, subpar. (C) read as follows: “a branch or agency as defined in section 1(b) of the International Banking Act of 1978;”. Former subpar. (C) redesignated (D)."
+    p "Par. (6)(D), (E). " ["Pub. L. 109–8, § 906(a)(2)(A)" -> "/us/pl/109/8/s906/a/2/A"] ", redesignated subpars. (C) and (D) as (D) and (E), respectively."
+    p "Par. (11). " ["Pub. L. 109–8, § 906(a)(3)" -> "/us/pl/109/8/s906/a/3"] ", inserted before period at end “and any other clearing organization with which such clearing organization has a netting contract”."
+    p "Par. (14)(A)(i). " ["Pub. L. 109–8, § 906(a)(4)" -> "/us/pl/109/8/s906/a/4"] ", amended cl. (i) generally. Prior to amendment, cl. (i) read as follows: “means a contract or agreement between 2 or more financial institutions or members, that—"
+    p "“(I) is governed by the laws of the United States, any State, or any political subdivision of any State, and"
+    p "“(II) provides for netting present or future payment obligations or payment entitlements (including liquidation or close-out values relating to the obligations or entitlements) among the parties to the agreement; and”."
+    p "Par. (15). " ["Pub. L. 109–8, § 906(a)(5)" -> "/us/pl/109/8/s906/a/5"] ", added par. (15)."
+    p "2000—" ["Pub. L. 106–554, § 1(a)(5) [title I, § 112(a)(2)]" -> "/us/pl/106/554/s1/a/5/tI/s112/a/2"] ", substituted “this subchapter” for “this chapter” in introductory provisions."
+    p "Par. (2)(B). " ["Pub. L. 106–554, § 1(a)(5) [title I, § 123(b)]" -> "/us/pl/106/554/s1/a/5/tI/s123/b"] ", added subpar. (B) and struck out former subpar. (B) which read as follows: “that performs clearing functions for a contract market designated pursuant to the Commodity Exchange Act.”"
+    p "1992—Par. (14)(B). " ["Pub. L. 102–550" -> "/us/pl/102/550"] " substituted “Federal law” for “Federal commodities law”."
+    hash "b0431c804752ec869cdd11f0f9f7fad85ada18eea93bb9bd2ac9fd6b9bc351df"
+  }
+  note "/us/usc/t12/s4402/note/statutoryNotes/pl.109.8/effective-date-of-2005-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2005 Amendment"
+    p "Amendment by " ["Pub. L. 109–8" -> "/us/pl/109/8"] " effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under Title 11, Bankruptcy, before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as a note under " ["section 101 of Title 11" -> "/us/usc/t11/s101"] "."
+    hash "c95f83b82b20bd213d74abb4236fa415b90b1033601b3b827dedb65f638148d2"
+  }
+  note "/us/usc/t12/s4402/note/statutoryNotes/pl.102.550/effective-date-of-1992-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1992 Amendment"
+    p "Amendment by " ["Pub. L. 102–550" -> "/us/pl/102/550"] " effective as if included in the Federal Deposit Insurance Corporation Improvement Act of 1991, " ["Pub. L. 102–242" -> "/us/pl/102/242"] ", as of Dec. 19, 1991, see " ["section 1609(a) of Pub. L. 102–550" -> "/us/pl/102/550/s1609/a"] ", set out as a note under " ["section 191 of this title" -> "/us/usc/t12/s191"] "."
+    hash "13729845dd06c70a1ecc1bc4b4360b648be8bde3739146c9737f0ef23e88b2ad"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t12/s4402/1" {
+    term "broker or dealer"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/2" {
+    term "clearing organization"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/3" {
+    term "covered clearing obligation"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/4" {
+    term "covered contractual payment entitlement"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/5" {
+    term "covered contractual payment obligation"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/6" {
+    term "depository institution"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/7" {
+    term "failed financial institution"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/8" {
+    term "failed member"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/9" {
+    term "financial institution"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/10" {
+    term "futures commission merchant"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/11" {
+    term "member"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/12" {
+    term "net entitlement"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/13" {
+    term "net obligation"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/14/B" {
+    term "netting contract"
+    kind does_not_include
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  definition "/us/usc/t12/s4402/15" {
+    term "payment"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch45/schI"
+    basis restated
+  }
+  layers {
+    operative "30904301e8a303aa28a1619ca664c862edd1e9d8582b28aad2d62aebd6348fe7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "62a26beac02cf71fc5dd28c5cb98e4a16c1d651142b0ae49ab58ea3c2506f11f"
+  }
+}

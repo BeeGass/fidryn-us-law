@@ -1,0 +1,692 @@
+edition 2
+module "/us/usc/t26/s4682" {
+  within "/us/usc/t26/stD/ch38/schD"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s4682" section {
+    num "4682" "§ 4682."
+    heading "Definitions and special rules"
+    provision "/us/usc/t26/s4682/a" subsection {
+      num "a" "(a)"
+      heading "Ozone-depleting chemical"
+      chapeau "For purposes of this subchapter—"
+      provision "/us/usc/t26/s4682/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The term “ozone-depleting chemical” means any substance—"
+        provision "/us/usc/t26/s4682/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "which, at the time of the sale or use by the manufacturer, producer, or importer, is listed as an ozone-depleting chemical in the table contained in paragraph (2), and"
+          hash "e9f85e67c660b1259a8d1e2c9f079fe7687cd4fe52acc785daa4a673a8cb08d4"
+        }
+        provision "/us/usc/t26/s4682/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "which is manufactured or produced in the United States or entered into the United States for consumption, use, or warehousing."
+          hash "e3ae4e1d0d471214624c44be074262f841e6328e373c5dc59a0767f49a19dd89"
+        }
+        hash "0e38e25c3e0c8a10ba9dc45395b2599791148bee01efd70f40f6e3ff27dfc36a"
+      }
+      provision "/us/usc/t26/s4682/a/2" paragraph {
+        num "2" "(2)"
+        heading "Ozone-depleting chemicals"
+        content {
+          table {
+            head {
+              th "Common name:"
+              th "Chemical nomenclature:"
+            }
+            body {
+              td "CFC–11"
+              td "trichlorofluoromethane"
+            }
+            body {
+              td "CFC–12"
+              td "dichlorodifluoromethane"
+            }
+            body {
+              td "CFC–113"
+              td "trichlorotrifluoroethane"
+            }
+            body {
+              td "CFC–114"
+              td "1,2-dichloro-1,1,2,2-tetra- fluoroethane"
+            }
+            body {
+              td "CFC–115"
+              td "chloropentafluoroethane"
+            }
+            body {
+              td "Halon-1211"
+              td "bromochlorodifluoro- methane"
+            }
+            body {
+              td "Halon-1301"
+              td "bromotrifluoromethane"
+            }
+            body {
+              td "Halon-2402"
+              td "dibromotetrafluoroethane"
+            }
+            body {
+              td "Carbon tetrachloride"
+              td "Tetrachloromethane"
+            }
+            body {
+              td "Methyl chloroform"
+              td "1,1,1-trichloroethane"
+            }
+            body {
+              td "CFC–13"
+              td "CF3Cl"
+            }
+            body {
+              td "CFC–111"
+              td "C2FCl5"
+            }
+            body {
+              td "CFC–112"
+              td "C2F2Cl4"
+            }
+            body {
+              td "CFC–211"
+              td "C3FCl7"
+            }
+            body {
+              td "CFC–212"
+              td "C3F2Cl6"
+            }
+            body {
+              td "CFC–213"
+              td "C3F3Cl5"
+            }
+            body {
+              td "CFC–214"
+              td "C3F4Cl4"
+            }
+            body {
+              td "CFC–215"
+              td "C3F5Cl3"
+            }
+            body {
+              td "CFC–216"
+              td "C3F6Cl2"
+            }
+            body {
+              td "CFC–217"
+              td "C3F7Cl."
+            }
+          }
+        }
+        hash "a45e52f685e5063314907522cfd6bde9e7ed73dd2c5c852ca0d18923113af1cb"
+      }
+      hash "879d576f10b3daeeb9c879b6719449ea26a0fef7348b9222fcdfa8e22bdba3cc"
+    }
+    provision "/us/usc/t26/s4682/b" subsection {
+      num "b" "(b)"
+      heading "Ozone-depletion factor"
+      content {
+        p "For purposes of this subchapter, the term “ozone-depletion factor” means, with respect to an ozone-depleting chemical, the factor assigned to such chemical under the following table:"
+        table {
+          head {
+            th "Ozone-depleting chemical:"
+            th "Ozone-depletion factor:"
+          }
+          body {
+            td "CFC–11"
+            td "1.0"
+          }
+          body {
+            td "CFC–12"
+            td "1.0"
+          }
+          body {
+            td "CFC–113"
+            td "0.8"
+          }
+          body {
+            td "CFC–114"
+            td "1.0"
+          }
+          body {
+            td "CFC–115"
+            td "0.6"
+          }
+          body {
+            td "Halon-1211"
+            td "3.0"
+          }
+          body {
+            td "Halon-1301"
+            td "10.0"
+          }
+          body {
+            td "Halon-2402"
+            td "6.0"
+          }
+          body {
+            td "Carbon tetrachloride"
+            td "1.1"
+          }
+          body {
+            td "Methyl chloroform"
+            td "0.1"
+          }
+          body {
+            td "CFC–13"
+            td "1.0"
+          }
+          body {
+            td "CFC–111"
+            td "1.0"
+          }
+          body {
+            td "CFC–112"
+            td "1.0"
+          }
+          body {
+            td "CFC–211"
+            td "1.0"
+          }
+          body {
+            td "CFC–212"
+            td "1.0"
+          }
+          body {
+            td "CFC–213"
+            td "1.0"
+          }
+          body {
+            td "CFC–214"
+            td "1.0"
+          }
+          body {
+            td "CFC–215"
+            td "1.0"
+          }
+          body {
+            td "CFC–216"
+            td "1.0"
+          }
+          body {
+            td "CFC–217"
+            td "1.0."
+          }
+        }
+      }
+      hash "8265a6f04b8249c91cc4c111b377ebdc6807634bef1422b79020bfd2d9a1113c"
+    }
+    provision "/us/usc/t26/s4682/c" subsection {
+      num "c" "(c)"
+      heading "Imported taxable product"
+      chapeau "For purposes of this subchapter—"
+      provision "/us/usc/t26/s4682/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The term “imported taxable product” means any product (other than an ozone-depleting chemical) entered into the United States for consumption, use, or warehousing if any ozone-depleting chemical was used as material in the manufacture or production of such product."
+        hash "7ed3dfa4063cb38fa58aa2e8f22125491dfcb43f4c81898c9dd9cb486d4a6741"
+      }
+      provision "/us/usc/t26/s4682/c/2" paragraph {
+        num "2" "(2)"
+        heading "De minimis exception"
+        content "The term “imported taxable product” shall not include any product specified in regulations prescribed by the Secretary as using a de minimis amount of ozone-depleting chemicals as materials in the manufacture or production thereof. The preceding sentence shall not apply to any product in which any ozone-depleting chemical (other than methyl chloroform) is used for purposes of refrigeration or air conditioning, creating an aerosol or foam, or manufacturing electronic components."
+        hash "47df2355698fd235e04e89ced223381cdc174de193fab1e1e767e0a563e61db1"
+      }
+      hash "6113bbe27e304264f554eed5aa1764897ecd96ecdfda01db319aaf264d411e4b"
+    }
+    provision "/us/usc/t26/s4682/d" subsection {
+      num "d" "(d)"
+      heading "Exceptions"
+      provision "/us/usc/t26/s4682/d/1" paragraph {
+        num "1" "(1)"
+        heading "Recycling"
+        content "No tax shall be imposed by section 4681 on any ozone-depleting chemical which is diverted or recovered in the United States as part of a recycling process (and not as part of the original manufacturing or production process), or on any recycled Halon-1301 or recycled Halon-2402 imported from any country which is a signatory to the Montreal Protocol on Substances that Deplete the Ozone Layer."
+        hash "fe114d22b9c29e4bb332206d7bfcf5d6f9598fe8e663951553078000a38c92aa"
+      }
+      provision "/us/usc/t26/s4682/d/2" paragraph {
+        num "2" "(2)"
+        heading "Use in further manufacture"
+        provision "/us/usc/t26/s4682/d/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "No tax shall be imposed by section 4681—"
+          provision "/us/usc/t26/s4682/d/2/A/i" clause {
+            num "i" "(i)"
+            content "on the use of any ozone-depleting chemical in the manufacture or production of any other chemical if the ozone-depleting chemical is entirely consumed in such use,"
+            hash "03ff33f039885560b9bd6fbcc7099d33e5c110c920932e1e9f746982effd16e8"
+          }
+          provision "/us/usc/t26/s4682/d/2/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "on the sale by the manufacturer, producer, or importer of any ozone-depleting chemical—"
+            provision "/us/usc/t26/s4682/d/2/A/ii/I" subclause {
+              num "I" "(I)"
+              content "for a use by the purchaser which meets the requirements of clause (i), or"
+              hash "fb5cdba4af6b47750883157131300cb7853f573ba9e735276d1abf72205985cd"
+            }
+            provision "/us/usc/t26/s4682/d/2/A/ii/II" subclause {
+              num "II" "(II)"
+              content "for resale by the purchaser to a second purchaser for a use by the second purchaser which meets the requirements of clause (i)."
+              hash "6c9152458472ac8e8cd20c558112c7ec4af4001b546d55cffde731aead8f92de"
+            }
+            hash "ea98c6ffd196abf0ace8a8d35d972c7bbfc121f6aa754ee05f6ba6018d164bea"
+          }
+          continuation "Clause (ii) shall apply only if the manufacturer, producer, and importer, and the 1st and 2d purchasers (if any), meet such registration requirements as may be prescribed by the Secretary."
+          hash "7f0ede85c75b69af208d692a6b7d3d6a3bd2c347d780f2a4a1f4f681db431309"
+        }
+        provision "/us/usc/t26/s4682/d/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Credit or refund"
+          chapeau "Under regulations prescribed by the Secretary, if—"
+          provision "/us/usc/t26/s4682/d/2/B/i" clause {
+            num "i" "(i)"
+            content "a tax under this subchapter was paid with respect to any ozone-depleting chemical, and"
+            hash "72044e82ea9bee457e3dfbf13fbdf4528c18adc1203591c652f2545c521da347"
+          }
+          provision "/us/usc/t26/s4682/d/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "such chemical was used (and entirely consumed) by any person in the manufacture or production of any other chemical,"
+            hash "70f22599067bb6e36761e51136cfbd63e5a56ef50ffe34755153b64bbcbfd19b"
+          }
+          continuation "then an amount equal to the tax so paid shall be allowed as a credit or refund (without interest) to such person in the same manner as if it were an overpayment of tax imposed by section 4681."
+          hash "2e04b53fc65ed5a1f48a913211a0a01a6fb641f01a6d83b523b9f2777f9d4f4f"
+        }
+        hash "a05dfbea19752763b1ca2e04239757e2082b7d9c462e7bccfb6356cbbbf4d2d0"
+      }
+      provision "/us/usc/t26/s4682/d/3" paragraph {
+        num "3" "(3)"
+        heading "Exports"
+        provision "/us/usc/t26/s4682/d/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Except as provided in subparagraph (B), rules similar to the rules of section 4662(e) (other than section 4662(e)(2)(A)(ii)(II)) shall apply for purposes of this subchapter."
+          hash "d90392f1aff814378edbb024bbfe533e444c58cd21d0ada5a4f9f23f93e53331"
+        }
+        provision "/us/usc/t26/s4682/d/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Limit on benefit"
+          provision "/us/usc/t26/s4682/d/3/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "The aggregate tax benefit allowable under subparagraph (A) with respect to ozone-depleting chemicals manufactured, produced, or imported by any person during a calendar year shall not exceed the sum of—"
+            provision "/us/usc/t26/s4682/d/3/B/i/I" subclause {
+              num "I" "(I)"
+              content "the amount equal to the 1986 export percentage of the aggregate tax which would (but for this subsection and subsection (g)) be imposed by this subchapter with respect to the maximum quantity of ozone-depleting chemicals permitted to be manufactured or produced by such person during such calendar year under regulations prescribed by the Environmental Protection Agency (other than chemicals with respect to which subclause (II) applies),"
+              hash "43c9926f9057341a2e4acbb0f4eb64bba878861280c75e50bba1aca52778d300"
+            }
+            provision "/us/usc/t26/s4682/d/3/B/i/II" subclause {
+              num "II" "(II)"
+              content "the aggregate tax which would (but for this subsection and subsection (g)) be imposed by this subchapter with respect to any additional production allowance granted to such person with respect to ozone-depleting chemicals manufactured or produced by such person during such calendar year by the Environmental Protection Agency under 40 CFR Part 82 (as in effect on September 14, 1989), and"
+              hash "beead697badf2a74784dd35618c8dd6b56e09c36f80c8a8af3c76ed84ed1868e"
+            }
+            provision "/us/usc/t26/s4682/d/3/B/i/III" subclause {
+              num "III" "(III)"
+              content "the aggregate tax which was imposed by this subchapter with respect to ozone-depleting chemicals imported by such person during the calendar year."
+              hash "669584376bae05d549e7d53ce2d232e2ce9cd3d0124fa3c981408a79d9949da3"
+            }
+            hash "4ff657b24cfd3e9224c775f615360886480ba4e00823c78b689649dae7200639"
+          }
+          provision "/us/usc/t26/s4682/d/3/B/ii" clause {
+            num "ii" "(ii)"
+            heading "1986 export percentage"
+            content "A person’s 1986 export percentage is the percentage equal to the ozone-depletion factor adjusted pounds of ozone-depleting chemicals manufactured or produced by such person during 1986 which were exported during 1986, divided by the ozone-depletion factor adjusted pounds of all ozone-depleting chemicals manufactured or produced by such person during 1986. The percentage determined under the preceding sentence shall be computed by taking into account the sum of such person’s direct 1986 exports (as determined by the Environmental Protection Agency) and such person’s indirect 1986 exports (as allocated to such person by such Agency in determining such person’s consumption and production rights for ozone-depleting chemicals)."
+            hash "a352a01fbd8e0837bc0d0d3d3d460bfa1403d55bcb65487b0c103b80eca34274"
+          }
+          hash "8ce9c17a14ff4c946d77ea85d84226f633eab544baddbcb9a66ac646efc04235"
+        }
+        provision "/us/usc/t26/s4682/d/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Separate application of limit for newly listed chemicals"
+          provision "/us/usc/t26/s4682/d/3/C/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "Subparagraph (B) shall be applied separately with respect to newly listed chemicals and other chemicals."
+            hash "b83ad6f2e6882979e6e41cafff366e5d61d49eb7916477c8176cf886e53c1631"
+          }
+          provision "/us/usc/t26/s4682/d/3/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Application to newly listed chemicals"
+            chapeau "In applying subparagraph (B) to newly listed chemicals—"
+            provision "/us/usc/t26/s4682/d/3/C/ii/I" subclause {
+              num "I" "(I)"
+              content "subparagraph (B) shall be applied by substituting “1989” for “1986” each place it appears, and"
+              hash "3e6e27f8dd5ccac5e4d7afbdd0c8b2621c9244996745885eec7e663e60ec7c5d"
+            }
+            provision "/us/usc/t26/s4682/d/3/C/ii/II" subclause {
+              num "II" "(II)"
+              content "clause (i)(II) thereof shall be applied by substituting for the regulations referred to therein any regulations (whether or not prescribed by the Secretary) which the Secretary determines are comparable to the regulations referred to in such clause with respect to newly listed chemicals."
+              hash "eb23c533b4a558bdd8c2c29a644a26105ee7449419fc18fa3924ca25b94d28dd"
+            }
+            hash "bd976910ffa9aa00d7e267a726a2effb7ce1dfee14dc38cd1a705108c7ed4276"
+          }
+          provision "/us/usc/t26/s4682/d/3/C/iii" clause {
+            num "iii" "(iii)"
+            heading "Newly listed chemical"
+            content "For purposes of this subparagraph, the term “newly listed chemical” means any substance which appears in the table contained in subsection (a)(2) below Halon-2402."
+            hash "c8a786bb1dee66d9bb5fc79e6ba23df2ad8341d84c2191c28c33c8577c48ab01"
+          }
+          hash "618ed5d2c12e3ea520fd926f7f7bcd9fcc5fea76e8d55464ed9c9a2ff063a075"
+        }
+        hash "7dc45dc871f59b171b20f7a15f5762450eaad1a16e652b41f45a2eb5b4e5728d"
+      }
+      hash "ccc51d9b70443d867b18b7bfb9a453f92d7c3c613814f312ddb7f2af3e11eb08"
+    }
+    provision "/us/usc/t26/s4682/e" subsection {
+      num "e" "(e)"
+      heading "Other definitions"
+      chapeau "For purposes of this subchapter—"
+      provision "/us/usc/t26/s4682/e/1" paragraph {
+        num "1" "(1)"
+        heading "Importer"
+        content "The term “importer” means the person entering the article for consumption, use, or warehousing."
+        hash "c3d324bdf1eda4772d7583024a66883b16eb9c3684bf1a2595b7ff9a606bb2d0"
+      }
+      provision "/us/usc/t26/s4682/e/2" paragraph {
+        num "2" "(2)"
+        heading "United States"
+        content "The term “United States” has the meaning given such term by section 4612(a)(4)."
+        hash "f1544894ef008cdd425e9f821e272a8a7aad922cb793d469d54e4ba90ed25901"
+      }
+      hash "e09e9873b384fc9adb671341bc213a4c4b2ed4c41eb0e3498200e0f4b32032c5"
+    }
+    provision "/us/usc/t26/s4682/f" subsection {
+      num "f" "(f)"
+      heading "Special rules"
+      provision "/us/usc/t26/s4682/f/1" paragraph {
+        num "1" "(1)"
+        heading "Fractional parts of a pound"
+        content "In the case of a fraction of a pound, the tax imposed by this subchapter shall be the same fraction of the amount of such tax imposed on a whole pound."
+        hash "d8a95d073030e05fa759d58bfc9952bc24ff0d2d79c3261494fc9fff9006fb6e"
+      }
+      provision "/us/usc/t26/s4682/f/2" paragraph {
+        num "2" "(2)"
+        heading "Disposition of revenues from Puerto Rico and the Virgin Islands"
+        content "The provisions of subsections (a)(3) and (b)(3) of section 7652 shall not apply to any tax imposed by this subchapter."
+        hash "8f968d330e872b0909192c32565d4e48e2d7006de5f76d6481b23a31ad699570"
+      }
+      hash "ebbbfefbf60d6bf78d6a75615a899e8f923bc8b8a88265457e135f59cd7e2491"
+    }
+    provision "/us/usc/t26/s4682/g" subsection {
+      num "g" "(g)"
+      heading "Chemicals used as propellants in metered-dose inhalers"
+      provision "/us/usc/t26/s4682/g/1" paragraph {
+        num "1" "(1)"
+        heading "Exemption from tax"
+        provision "/us/usc/t26/s4682/g/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "No tax shall be imposed by section 4681 on—"
+          provision "/us/usc/t26/s4682/g/1/A/i" clause {
+            num "i" "(i)"
+            content "any use of any substance as a propellant in metered-dose inhalers, or"
+            hash "49da61f17929bb7d621cd2d0873a9eea96f800beff9404df9a8656bbab5d83c7"
+          }
+          provision "/us/usc/t26/s4682/g/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "any qualified sale by the manufacturer, producer, or importer of any substance."
+            hash "1435e7054c0e3563648c46ea231349839396566e1bc423fad63c3e8a6bc2ee40"
+          }
+          hash "64d9140eab71c214a99b2d854a3332250079dc734780e6b1d543c89c6c7c6d61"
+        }
+        provision "/us/usc/t26/s4682/g/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Qualified sale"
+          chapeau "For purposes of subparagraph (A), the term “qualified sale” means any sale by the manufacturer, producer, or importer of any substance—"
+          provision "/us/usc/t26/s4682/g/1/B/i" clause {
+            num "i" "(i)"
+            content "for use by the purchaser as a propellant in metered dose inhalers, or"
+            hash "ae7bbed570080d35c1e442fc9bad504d186054225bf35aa011710168823442ae"
+          }
+          provision "/us/usc/t26/s4682/g/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "for resale by the purchaser to a 2d purchaser for such use by the 2d purchaser."
+            hash "853b1a61c67c07ad412f7edd217cc686beaab5e2283b9da108b50383147479d3"
+          }
+          continuation "The preceding sentence shall apply only if the manufacturer, producer, and importer, and the 1st and 2d purchasers (if any) meet such registration requirements as may be prescribed by the Secretary."
+          hash "11bf9d2ed8a82c468db8a8b766c72c27ba4aa4f3c1785e4a1fec4250f7f2fae3"
+        }
+        hash "92359b6e3a762de765a95086b2a1e7c701e4b9713857a337bcf19930cc4b67f6"
+      }
+      provision "/us/usc/t26/s4682/g/2" paragraph {
+        num "2" "(2)"
+        heading "Overpayments"
+        content "If any substance on which tax was paid under this subchapter is used by any person as a propellant in metered-dose inhalers, credit or refund without interest shall be allowed to such person in an amount equal to the tax so paid. Amounts payable under the preceding sentence with respect to uses during the taxable year shall be treated as described in section 34(a) for such year unless claim thereof has been timely filed under this paragraph."
+        hash "9471a741ef602818ed351cecbcce5486c6497a0209ce7371b40531afaacdc5dc"
+      }
+      hash "019f5332b16aca733c2d2d52fc25679f9a04ad4e740a06a5e8c5e08c9e4e2b9d"
+    }
+    provision "/us/usc/t26/s4682/h" subsection {
+      num "h" "(h)"
+      heading "Imposition of floor stocks taxes"
+      provision "/us/usc/t26/s4682/h/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        provision "/us/usc/t26/s4682/h/1/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "If, on any tax-increase date, any ozone-depleting chemical is held by any person (other than the manufacturer, producer, or importer thereof) for sale or for use in further manufacture, there is hereby imposed a floor stocks tax."
+          hash "3f430d3f08b15fa6df59c1a93a34813f604a53ced88d13d99faa9d239d6caca1"
+        }
+        provision "/us/usc/t26/s4682/h/1/B" subparagraph {
+          num "B" "(B)"
+          heading "Amount of tax"
+          chapeau "The amount of the tax imposed by subparagraph (A) shall be the excess (if any) of—"
+          provision "/us/usc/t26/s4682/h/1/B/i" clause {
+            num "i" "(i)"
+            content "the tax which would be imposed under section 4681 on such substance if the sale of such chemical by the manufacturer, producer, or importer thereof had occurred on the tax-increase date, over"
+            hash "8e4e9d5eab63efb4d9d302c3c5bcbe008af373168b282fe7da5fcb233d83f2a9"
+          }
+          provision "/us/usc/t26/s4682/h/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "the prior tax (if any) imposed by this subchapter on such substance."
+            hash "5f8ee22421f6e022591605ef1220a0fd99882a53f1dd8c674fab2a0c754d6b67"
+          }
+          hash "c0d338a754ac9a1241c38dbb3a792676da9d6ffd49478a5a66ade6115637954b"
+        }
+        provision "/us/usc/t26/s4682/h/1/C" subparagraph {
+          num "C" "(C)"
+          heading "Tax-increase date"
+          content "For purposes of this paragraph, the term “tax-increase date” means January 1 of any calendar year."
+          hash "e915730a1759de6c1e25e1bbc1de6e76339cefec667f0a38e21cf781238e9cff"
+        }
+        hash "568d6a8c1e80e6d4f09d5a41fe8995ad72061a19f5025a15cdcf7ae7c39b584b"
+      }
+      provision "/us/usc/t26/s4682/h/2" paragraph {
+        num "2" "(2)"
+        heading "Due date"
+        content "The taxes imposed by this subsection on January 1 of any calendar year shall be paid on or before June 30 of such year."
+        hash "94a9369ccc256e409b14a51c4f8a80cbc716376bbcda058284e21d73df1a1b7b"
+      }
+      provision "/us/usc/t26/s4682/h/3" paragraph {
+        num "3" "(3)"
+        heading "Application of other laws"
+        content "All other provisions of law, including penalties, applicable with respect to the taxes imposed by section 4681 shall apply to the floor stocks taxes imposed by this subsection."
+        hash "2d9a7e57d6ff109fd8317257d12d59c8b7a3c2af2a64ef83987f4c0271d43a86"
+      }
+      hash "93a8339561e6e88a8b3eeabd29867c48d39712da8e835f8c891374f82de06f7a"
+    }
+    hash "7f806bfca527474384754483e03f9876e54593888d93323edc200b5160343f01"
+  }
+  credit "(Added " ["Pub. L. 101–239, title VII, § 7506(a)" -> "/us/pl/101/239/tVII/s7506/a"] ", Dec. 19, 1989, " ["103 Stat. 2365" -> "/us/stat/103/2365"] "; amended " ["Pub. L. 101–508, title XI" -> "/us/pl/101/508/tXI"] ", §§ 11203(a), (b), (d), 11701(g), Nov. 5, 1990, " ["104 Stat. 1388–421" -> "/us/stat/104/1388-421"] ", 1388–422, 1388–508; " ["Pub. L. 102–486, title XIX" -> "/us/pl/102/486/tXIX"] ", §§ 1931(b), (c), 1932(a)–(c), Oct. 24, 1992, " ["106 Stat. 3029–3031" -> "/us/stat/106/3029-3031"] "; " ["Pub. L. 104–188, title I, § 1803(a)(1)" -> "/us/pl/104/188/tI/s1803/a/1"] ", (b), Aug. 20, 1996, " ["110 Stat. 1892" -> "/us/stat/110/1892"] ", 1893; " ["Pub. L. 105–34, title IX, § 903(a)" -> "/us/pl/105/34/tIX/s903/a"] ", title XIV, § 1432(c)(2), Aug. 5, 1997, " ["111 Stat. 873" -> "/us/stat/111/873"] ", 1051; " ["Pub. L. 113–295, div. A, title II, § 221(a)(107)" -> "/us/pl/113/295/dA/tII/s221/a/107"] ", Dec. 19, 2014, " ["128 Stat. 4053" -> "/us/stat/128/4053"] ".)"
+  note "/us/usc/t26/s4682/note/editorialNotes/pl.96.510/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 4682, added " ["Pub. L. 96–510, title II, § 231(a)" -> "/us/pl/96/510/tII/s231/a"] ", Dec. 11, 1980, " ["94 Stat. 2804" -> "/us/stat/94/2804"] ", was contained in subchapter C of this chapter, prior to repeal by " ["Pub. L. 99–499, title V, § 514(a)(1)" -> "/us/pl/99/499/tV/s514/a/1"] ", (c), Oct. 17, 1986, " ["100 Stat. 1767" -> "/us/stat/100/1767"] ", effective Oct. 1, 1983, with provision for waiver of statute of limitations on claims for overpayment."
+    hash "9b4b37552b9e7a9e477787eee41599085aba86c1a9bdffb466b1b167a03b95f2"
+  }
+  note "/us/usc/t26/s4682/note/editorialNotes/pl.113.295/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2014—Subsec. (h). " ["Pub. L. 113–295" -> "/us/pl/113/295"] " redesignated pars. (2) to (4) as (1) to (3), respectively, in par. (1), as so redesignated, substituted “In general” for “Other tax-increase dates” in heading and struck out “after 1991” after “calendar year” in subpar. (C), and struck out former par. (1), which read as follows: “On any ozone-depleting chemical which on January 1, 1990, is held by any person (other than the manufacturer, producer, or importer thereof) for sale or for use in further manufacture, there is hereby imposed a floor stocks tax in an amount equal to the tax which would be imposed by section 4681 on such chemical if the sale of such chemical by the manufacturer, producer, or importer thereof had occurred during 1990.”"
+    p "1997—Subsec. (d)(1). " ["Pub. L. 105–34, § 903(a)" -> "/us/pl/105/34/s903/a"] ", substituted “recycled Halon-1301 or recycled Halon-2402” for “recycled halon”."
+    p "Subsec. (g). " ["Pub. L. 105–34, § 1432(c)(2)" -> "/us/pl/105/34/s1432/c/2"] ", amended subsec. (g) generally. Prior to amendment, subsec. (g) consisted of pars. (1) to (5) relating to taxes imposed during 1990 to 1993 on halons, chemicals used in rigid foam insulation, and methyl chloroform and taxes imposed on chemicals used as propellants in metered-dose inhalers."
+    p "1996—Subsec. (d)(1). " ["Pub. L. 104–188, § 1803(a)(1)" -> "/us/pl/104/188/s1803/a/1"] ", inserted before period at end “, or on any recycled halon imported from any country which is a signatory to the Montreal Protocol on Substances that Deplete the Ozone Layer”."
+    p "Subsec. (g)(4). " ["Pub. L. 104–188, § 1803(b)" -> "/us/pl/104/188/s1803/b"] ", amended par. (4) generally, substituting provisions relating to chemicals used as propellants in metered-dose inhalers for provisions relating to chemicals used for sterilizing medical instruments and as propellants in metered-dose inhalers, including provisions relating to rate of tax, overpayments, and applicable period."
+    p "1992—Subsec. (g)(2)(A). " ["Pub. L. 102–486, § 1932(a)" -> "/us/pl/102/486/s1932/a"] ", in table, for sales or use during 1993, decreased applicable percentages from 3.3, 1.0, and 1.6 to 2.49, 0.75, and 1.24 in the case of Halon-1211, Halon-1301, and Halon-2402, respectively, and struck out applicable percentages for sales or use during 1991 and 1992."
+    p "Subsec. (g)(2)(B). " ["Pub. L. 102–486, § 1931(b)" -> "/us/pl/102/486/s1931/b"] ", in table decreased applicable percentage in the case of sales or use in 1993 from 10 to 7.46."
+    p "Subsec. (g)(4), (5). " ["Pub. L. 102–486, § 1932(b)" -> "/us/pl/102/486/s1932/b"] ", (c), added pars. (4) and (5)."
+    p "Subsec. (h)(2)(C). " ["Pub. L. 102–486, § 1931(c)" -> "/us/pl/102/486/s1931/c"] ", substituted “any calendar year after 1991” for “1991, 1992, 1993, and 1994”."
+    p "1990—Subsecs. (a)(2), (b). " ["Pub. L. 101–508, § 11203(a)" -> "/us/pl/101/508/s11203/a"] ", inserted items for “Carbon tetrachloride” through “CFC–217” in tables."
+    p "Subsec. (c)(2). " ["Pub. L. 101–508, § 11203(d)(1)" -> "/us/pl/101/508/s11203/d/1"] ", inserted “(other than methyl chloroform)”."
+    p "Subsec. (d)(3)(B)(i). " ["Pub. L. 101–508, § 11701(g)(1)" -> "/us/pl/101/508/s11701/g/1"] ", substituted “, produced, or imported” for “or produced” in introductory provisions."
+    p "Subsec. (d)(3)(B)(i)(I). " ["Pub. L. 101–508, § 11701(g)(2)" -> "/us/pl/101/508/s11701/g/2"] ", amended subcl. (I) generally. Prior to amendment, subcl. (I) read as follows: “the amount equal to the 1986 export percentage of the aggregate tax imposed by this subchapter with respect to ozone-depleting chemicals manufactured or produced by such person during such calendar year (other than chemicals with respect to which subclause (II) applies), and”."
+    p "Subsec. (d)(3)(B)(i)(II). " ["Pub. L. 101–508, § 11701(g)(3)" -> "/us/pl/101/508/s11701/g/3"] ", substituted “tax which would (but for this subsection and subsection (g)) be imposed” for “tax imposed”."
+    p "Subsec. (d)(3)(B)(i)(III). " ["Pub. L. 101–508, § 11701(g)(4)" -> "/us/pl/101/508/s11701/g/4"] ", added subcl. (III)."
+    p "Subsec. (d)(3)(B)(ii). " ["Pub. L. 101–508, § 11701(g)(5)" -> "/us/pl/101/508/s11701/g/5"] ", substituted last sentence for former last sentence which read as follows: “The percentage determined under the preceding sentence shall be based on data published by the Environmental Protection Agency.”"
+    p "Subsec. (d)(3)(C). " ["Pub. L. 101–508, § 11203(b)" -> "/us/pl/101/508/s11203/b"] ", added subpar. (C)."
+    p "Subsec. (h)(3). " ["Pub. L. 101–508, § 11203(d)(2)" -> "/us/pl/101/508/s11203/d/2"] ", substituted “June 30” for “April 1”."
+    hash "a049edef22439a85499ed0796884a7a4f839aff446de5172e2e37d9da7a6220b"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.113.295/effective-date-of-2014-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2014 Amendment"
+    p "Amendment by " ["Pub. L. 113–295" -> "/us/pl/113/295"] " effective Dec. 19, 2014, subject to a savings provision, see " ["section 221(b) of Pub. L. 113–295" -> "/us/pl/113/295/s221/b"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "e6d4e912fee5b45ed8db1047dd3d0df3288011bf664fb593548376ee977f78bf"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.105.34/effective-date-of-1997-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1997 Amendment"
+    p ["Pub. L. 105–34, title IX, § 903(b)" -> "/us/pl/105/34/tIX/s903/b"] ", Aug. 5, 1997, " ["111 Stat. 873" -> "/us/stat/111/873"] ", provided that:"
+    quoted "/us/pl/105/34/tIX/s903/b" {
+      p "“The amendment made by subsection (a) [amending this section] shall take effect on the date of the enactment of this Act [Aug. 5, 1997].”"
+    }
+    hash "0e8b51dcd861c2c8bb76dcad0ef36536140309f9532fbd410ba0d9d239e2b1a9"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.104.188/effective-date-of-1996-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1996 Amendment"
+    p ["Pub. L. 104–188, title I, § 1803(c)" -> "/us/pl/104/188/tI/s1803/c"] ", Aug. 20, 1996, " ["110 Stat. 1893" -> "/us/stat/110/1893"] ", provided that:"
+    quoted "/us/pl/104/188/tI/s1803/c" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "Recycled halon.—"
+        level subparagraph {
+          num "A" "“(A)"
+          heading "In general.—"
+          content "Except as provided in subparagraph (B), the amendment made by subsection (a)(1) [amending this section] shall take effect on January 1, 1997."
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          heading "Halon-1211.—"
+          content "In the case of Halon-1211, the amendment made by subsection (a)(1) shall take effect on January 1, 1998."
+        }
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Metered-dose inhalers.—"
+        content "The amendment made by subsection (b) [amending this section] shall take effect on the 7th day after the date of the enactment of this Act [Aug. 20, 1996].”"
+      }
+    }
+    hash "ea1d64413612525cf72c90aa525b8fe042bac577e78aae3bb1664d64eac6485f"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.102.486/effective-date-of-1992-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1992 Amendment"
+    p "Amendment by section 1931(b), (c) of " ["Pub. L. 102–486" -> "/us/pl/102/486"] " applicable to taxable chemicals sold or used on or after Jan. 1, 1993, see " ["section 1931(d) of Pub. L. 102–486" -> "/us/pl/102/486/s1931/d"] ", set out as a note under " ["section 4681 of this title" -> "/us/usc/t26/s4681"] "."
+    p ["Pub. L. 102–486, title XIX, § 1932(d)" -> "/us/pl/102/486/tXIX/s1932/d"] ", Oct. 24, 1992, " ["106 Stat. 3031" -> "/us/stat/106/3031"] ", provided that:"
+    quoted "/us/pl/102/486/tXIX/s1932/d" {
+      p "“The amendments made by this section [amending this section] shall apply to sales and uses on or after January 1, 1993.”"
+    }
+    hash "88eaa64697870403d195f965704af24734cb2d43806b2577a46b7ed2e223306e"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.101.508/effective-date-of-1990-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1990 Amendment"
+    p "Amendment by section 11203(a), (b), and (d) of " ["Pub. L. 101–508" -> "/us/pl/101/508"] " effective Jan. 1, 1991, see " ["section 11203(e) of Pub. L. 101–508" -> "/us/pl/101/508/s11203/e"] ", set out as a note under " ["section 4681 of this title" -> "/us/usc/t26/s4681"] "."
+    p "Amendment by " ["section 11701(g) of Pub. L. 101–508" -> "/us/pl/101/508/s11701/g"] " effective, except as otherwise provided, as if included in the provision of the Revenue Reconciliation Act of 1989, " ["Pub. L. 101–239, title VII" -> "/us/pl/101/239/tVII"] ", to which such amendment relates, see " ["section 11701(n) of Pub. L. 101–508" -> "/us/pl/101/508/s11701/n"] ", set out as a note under " ["section 42 of this title" -> "/us/usc/t26/s42"] "."
+    hash "e7c385df2f0f7ae8ca7ee45140bc937c465da36e56b95aaea2dc859e95ced613"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.104.188/certification-system" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Certification System"
+    p ["Pub. L. 104–188, title I, § 1803(a)(2)" -> "/us/pl/104/188/tI/s1803/a/2"] ", Aug. 20, 1996, " ["110 Stat. 1892" -> "/us/stat/110/1892"] ", provided that:"
+    quoted "/us/pl/104/188/tI/s1803/a/2" {
+      p "“The Secretary of the Treasury, after consultation with the Administrator of the Environmental Protection Agency, shall develop a certification system to ensure compliance with the recycling requirement for imported halon under section 4682(d)(1) of the Internal Revenue Code of 1986, as amended by paragraph (1).”"
+    }
+    hash "2df9b8e5a935f4c79e8d47b7b5fc8bdce2ff7c6aafe497522509ab7f1b26a3bd"
+  }
+  note "/us/usc/t26/s4682/note/statutoryNotes/pl.101.508/deposits-for-first-quarter-of-1991" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Deposits for First Quarter of 1991"
+    p ["Pub. L. 101–508, title XI, § 11203(f)" -> "/us/pl/101/508/tXI/s11203/f"] ", Nov. 5, 1990, " ["104 Stat. 1388–423" -> "/us/stat/104/1388-423"] ", provided that:"
+    quoted "/us/pl/101/508/tXI/s11203/f" {
+      p "“No deposit of any tax imposed by subchapter D of chapter 38 of the Internal Revenue Code of 1986 on any substance treated as an ozone-depleting chemical by reason of the amendment made by subsection (a)(1) [amending this section] shall be required to be made before April 1, 1991.”"
+    }
+    hash "bc7adbe7e781aaff79f11a27f51f33f256dfa528d5dacd73a0ccceab3208784e"
+  }
+  definition "/us/usc/t26/s4682/a/1" {
+    term "ozone-depleting chemical"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch38/schD"
+    basis restated
+  }
+  definition "/us/usc/t26/s4682/b" {
+    term "ozone-depletion factor"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch38/schD"
+    basis restated
+  }
+  definition "/us/usc/t26/s4682/c/1" {
+    term "imported taxable product"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch38/schD"
+    basis restated
+  }
+  definition "/us/usc/t26/s4682/c/2" {
+    term "imported taxable product"
+    kind does_not_include
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch38/schD"
+    basis restated
+  }
+  definition "/us/usc/t26/s4682/d/3/C/iii" {
+    term "newly listed chemical"
+    kind means
+    words "For purposes of this subparagraph"
+    region "/us/usc/t26/s4682/d/3/C"
+    basis restated
+  }
+  definition "/us/usc/t26/s4682/e/1" {
+    term "importer"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch38/schD"
+    basis restated
+  }
+  definition "/us/usc/t26/s4682/e/2" {
+    term "United States"
+    kind borrowed
+    words "For purposes of this subchapter"
+    region "/us/usc/t26/stD/ch38/schD"
+    basis restated
+    borrowed_words "section 4612(a)(4)"
+  }
+  definition "/us/usc/t26/s4682/g/1/B" {
+    term "qualified sale"
+    kind means
+    words "For purposes of subparagraph (A)"
+    basis unresolved
+  }
+  definition "/us/usc/t26/s4682/h/1/C" {
+    term "tax-increase date"
+    kind means
+    words "For purposes of this paragraph"
+    region "/us/usc/t26/s4682/h/1"
+    basis restated
+  }
+  layers {
+    operative "7f806bfca527474384754483e03f9876e54593888d93323edc200b5160343f01"
+    enacted "7e051459d3537d678d819b4ee2b5f0530e0d2f1fbad72375f685870a6c6c770b"
+    editorial "1f9f84f8e0f354a2a102ab0ef4c4c77f2e361b7c2c2fc7331048b011f6aa87e8"
+  }
+}

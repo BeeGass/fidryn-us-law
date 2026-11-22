@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t42/s6730" {
+  within "/us/usc/t42/ch80/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s6730" section {
+    num "6730" "§ 6730."
+    heading "Payments"
+    provision "/us/usc/t42/s6730/a" subsection {
+      num "a" "(a)"
+      heading "Time and amount"
+      content "From the amount allocated for State and local governments under " ["section 6723 of this title" -> "/us/usc/t42/s6723"] ", the Secretary shall pay not later than five days after the beginning of each quarter to each State and to each local government which has filed a statement of assurances under " ["section 6725 of this title" -> "/us/usc/t42/s6725"] ", an amount equal to the amount allocated to such State or local government under " ["section 6723 of this title" -> "/us/usc/t42/s6723"] "."
+      hash "2b9e93e8a8296402ba4ca87a752639770ea7831fb7b6459295446a7c2ad264d7"
+    }
+    provision "/us/usc/t42/s6730/b" subsection {
+      num "b" "(b)"
+      heading "Adjustments"
+      content "Payments under this subchapter may be made with necessary adjustments on account of overpayments or underpayments."
+      hash "e00fb1985a781fb25fbce84b766fdee70d0c492b7f07962553a3c1d6422f2187"
+    }
+    provision "/us/usc/t42/s6730/c" subsection {
+      num "c" "(c)"
+      heading "Termination"
+      chapeau "No amount shall be paid to any State or local government under the provisions of this section for any calendar quarter if—"
+      provision "/us/usc/t42/s6730/c/1" paragraph {
+        num "1" "(1)"
+        content "the average rate of unemployment within the jurisdiction of such State or local government during the most recent calendar quarter which ended three months before the beginning of such calendar quarter was less than 4.5 percent, or"
+        hash "79f287c97fa3559941c7949c635d798fa2fcc616b402700c4defa95b54983ec9"
+      }
+      provision "/us/usc/t42/s6730/c/2" paragraph {
+        num "2" "(2)"
+        content "the rate of unemployment within the jurisdiction of such government for the last month of the most recent calendar quarter which ended three months before the beginning of such calendar quarter did not exceed 4.5 percent."
+        hash "f9c1bacd8de4c3c815ce031356dc83c84f0bfcb9e602ccc6b996f0a02191bfb5"
+      }
+      hash "7b0148a5c5f6d2a763968bb34286f376e3fc9c5d73ff4558eca342184564a77c"
+    }
+    hash "d87c249710a77b5ad693476e4b3ded304db822d98702aa649292746b2a493a5e"
+  }
+  credit "(" ["Pub. L. 94–369, title II, § 210" -> "/us/pl/94/369/tII/s210"] ", July 22, 1976, " ["90 Stat. 1009" -> "/us/stat/90/1009"] "; " ["Pub. L. 94–447, title II, § 201" -> "/us/pl/94/447/tII/s201"] " (5), Oct. 1, 1976, " ["90 Stat. 1498" -> "/us/stat/90/1498"] ".)"
+  note "/us/usc/t42/s6730/note/editorialNotes/pl.94.447/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1976—Subsec. (c)(1). " ["Pub. L. 94–447" -> "/us/pl/94/447"] " substituted “4.5 percent, or” for “4.5 percent, and”."
+    hash "4ef3733515f74367c3dec8b94bfcec2ab9bd7ca4c422b1508a9c9bab513ff7f4"
+  }
+  layers {
+    operative "d87c249710a77b5ad693476e4b3ded304db822d98702aa649292746b2a493a5e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "18e03f1096cb8722a3a88fa168291881debcc4684f6a0eb36d2e156a26345ec1"
+  }
+}

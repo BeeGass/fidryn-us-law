@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t10/s2245" {
+  within "/us/usc/t10/stA/ptIV/ch134/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2245" section {
+    num "2245" "§ 2245."
+    heading "Use of aircraft for proficiency flying: limitation"
+    provision "/us/usc/t10/s2245/a" subsection {
+      num "a" "(a)"
+      content "An aircraft under the jurisdiction of a military department may not be used by a member of the armed forces for the purpose of proficiency flying except in accordance with regulations prescribed by the Secretary of Defense."
+      hash "adc63fe480a39a2929556f4bef2690fe93006d129599c86bcc349b83792b6874"
+    }
+    provision "/us/usc/t10/s2245/b" subsection {
+      num "b" "(b)"
+      chapeau "Such regulations—"
+      provision "/us/usc/t10/s2245/b/1" paragraph {
+        num "1" "(1)"
+        content "may not require proficiency flying by a member except to the extent required for the member to maintain flying proficiency in anticipation of the member’s assignment to combat operations; and"
+        hash "7cbacdd7b4185f4953455adf63c41e63f21004adb3aa4ef7d4ae714f4e2fcccf"
+      }
+      provision "/us/usc/t10/s2245/b/2" paragraph {
+        num "2" "(2)"
+        content "may not permit proficiency flying in the case of a member who is assigned to a course of instruction of 90 days or more."
+        hash "7d0ec516ce0fa8f55e80d5d4566cd36ab7333937d466c1802ca60ea9b251353b"
+      }
+      hash "f928f3b003c0c1a8c38ed908e6db9f0595ec387fd6fecec16aa8b4aa4a416658"
+    }
+    provision "/us/usc/t10/s2245/c" subsection {
+      num "c" "(c)"
+      content "In this section, the term “proficiency flying” means flying performed under competent orders by a rated or designated member of the armed forces while serving in a non-aviation assignment or in an assignment in which skills would normally not be maintained in the performance of assigned duties."
+      hash "39f8607c8f8caec927506987b7cbb35dbd0744596f48f3929b126d34fae7609c"
+    }
+    hash "e6457d96a92fff728e7d7e9cf7b7be2b3e7cacc20c3919fb9725d9a43482c439"
+  }
+  credit "(Added " ["Pub. L. 101–510, div. A, title XIV, § 1481(e)(1)" -> "/us/pl/101/510/dA/tXIV/s1481/e/1"] ", Nov. 5, 1990, " ["104 Stat. 1706" -> "/us/stat/104/1706"] "; amended " ["Pub. L. 110–181, div. A, title X, § 1077" -> "/us/pl/110/181/dA/tX/s1077"] ", Jan. 28, 2008, " ["122 Stat. 333" -> "/us/stat/122/333"] ".)"
+  note "/us/usc/t10/s2245/note/editorialNotes/pl.101.165/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["Pub. L. 101–165, title IX, § 9006" -> "/us/pl/101/165/tIX/s9006"] ", Nov. 21, 1989, " ["103 Stat. 1130" -> "/us/stat/103/1130"] ", which was set out as a note under " ["section 2241 of this title" -> "/us/usc/t10/s2241"] ", prior to repeal by " ["Pub. L. 101–510, § 1481(e)(3)" -> "/us/pl/101/510/s1481/e/3"] "."
+    hash "e3abb0f822a98fb94fb45a861be6dcacc8c8153de4a31ba8cb1cd88fb2b4e9b2"
+  }
+  note "/us/usc/t10/s2245/note/editorialNotes/pl.110.181/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2008—Subsec. (c). " ["Pub. L. 110–181" -> "/us/pl/110/181"] " amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “In this section, the term ‘proficiency flying’ has the meaning given that term in Department of Defense Directive 1340.4.”"
+    hash "8adf2cff8139b71e64dfe7d2c83e3bb61b724bbb6d22fec760a7fea28a840fef"
+  }
+  definition "/us/usc/t10/s2245/c" {
+    term "proficiency flying"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2245"
+    basis enacted
+  }
+  layers {
+    operative "e6457d96a92fff728e7d7e9cf7b7be2b3e7cacc20c3919fb9725d9a43482c439"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "547a8ee6c21832948f4d56c766b900ab1fd218d811ba0469787c55c13f5f0dc1"
+  }
+}

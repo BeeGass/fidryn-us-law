@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t12/s5911" {
+  within "/us/usc/t12/ch56"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5911" section {
+    num "5911" "§ 5911."
+    heading "Application of existing insolvency law"
+    chapeau "In accordance with otherwise applicable law, an insolvency proceeding with respect to a permitted payment stablecoin issuer shall occur as follows:"
+    provision "/us/usc/t12/s5911/1" paragraph {
+      num "1" "(1)"
+      content "A depository institution (as defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] ") shall be resolved by the Federal Deposit Insurance Corporation, National Credit Union Administration, or State payment stablecoin regulator, as applicable."
+      hash "8b59a40a85ed52e8869affa2f594e792b25f3490c79cff253a45bbb00bd54aa3"
+    }
+    provision "/us/usc/t12/s5911/2" paragraph {
+      num "2" "(2)"
+      content "A subsidiary of a depository institution (as defined in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] ") or a nonbank entity may be considered a debtor under title 11."
+      hash "4a3684f4305e910d7a52dbfac5cb64da86d669338bfb9ec659489cfce5b4d87b"
+    }
+    hash "7e53aad7ecd6adee488fa7605e23a68e50d0598266b33b312364d852df9df075"
+  }
+  credit "(" ["Pub. L. 119–27, § 11(g)" -> "/us/pl/119/27/s11/g"] ", July 18, 2025, " ["139 Stat. 458" -> "/us/stat/139/458"] ".)"
+  note "/us/usc/t12/s5911/note/ungrouped/nolaw/delayed-effective-date-of-section" editorial {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Delayed Effective Date of Section"
+    p "For delayed effective date of section, see Effective Date note below."
+    hash "d9ba060525b23e74a165a9481dac6454b7bcae515e73d02ca95c33452d04007d"
+  }
+  note "/us/usc/t12/s5911/note/statutoryNotes/pl.119.27/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the earlier of the date that is 18 months after July 18, 2025, or the date that is 120 days after the date on which the primary Federal payment stablecoin regulators issue any final regulations implementing " ["Pub. L. 119–27" -> "/us/pl/119/27"] ", see " ["section 20 of Pub. L. 119–27" -> "/us/pl/119/27/s20"] ", set out as a note under " ["section 5901 of this title" -> "/us/usc/t12/s5901"] "."
+    hash "fb873d2be005f411e9d7d15a7aab4d829db50a1e9a25c9303f4939affb1e9a11"
+  }
+  layers {
+    operative "7e53aad7ecd6adee488fa7605e23a68e50d0598266b33b312364d852df9df075"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "10c08b699694860066baa0aaccba24d4d8b2d248874818671d7607677f67f8a6"
+  }
+}

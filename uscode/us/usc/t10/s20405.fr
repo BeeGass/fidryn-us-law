@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t10/s20405" {
+  within "/us/usc/t10/stF/ptI/ch2009"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s20405" section {
+    num "20405" "§ 20405."
+    heading "Force shaping authority"
+    provision "/us/usc/t10/s20405/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      chapeau "The Secretary of the Air Force may, solely for the purpose of restructuring the Space Force—"
+      provision "/us/usc/t10/s20405/a/1" paragraph {
+        num "1" "(1)"
+        content "discharge an officer described in subsection (b); or"
+        hash "7990c4a6adf3ba89136f96e9be631bb341d7b603594e9940220fb1be91f6f33d"
+      }
+      provision "/us/usc/t10/s20405/a/2" paragraph {
+        num "2" "(2)"
+        content "involuntarily release such an officer from sustained duty."
+        hash "ffdb0421fd8c26cf144fb92e71f4f22bfb767504cc9b1257b0b77c97e76d3402"
+      }
+      hash "da71a5674eba0866f4b9bcd28c309c65588abba58dd411211fb83ac0561460d4"
+    }
+    provision "/us/usc/t10/s20405/b" subsection {
+      num "b" "(b)"
+      heading "Covered Officers.—"
+      provision "/us/usc/t10/s20405/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "The authority under this section may be exercised in the case of an officer of the Space Force serving on sustained duty who—"
+        provision "/us/usc/t10/s20405/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "has completed not more than six years of service as a commissioned officer in the armed forces; or"
+          hash "ac7a415a7270867e4ff12f8b0677b3a141ea84d3ccc7ebbe7f021ad548b5a877"
+        }
+        provision "/us/usc/t10/s20405/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "has completed more than six years of service as a commissioned officer in the armed forces, but has not completed the minimum service obligation applicable to that officer."
+          hash "c75e97cbbdc4a2476f5a9b1563e6bfc1aaad2000fadc45415c0a974bae2b6286"
+        }
+        hash "5a32c07ca872a5388b76cb67bb51fec9a33096942d98690dcd619c721b0b1a83"
+      }
+      provision "/us/usc/t10/s20405/b/2" paragraph {
+        num "2" "(2)"
+        content "In this subsection, the term “minimum service obligation”, with respect to a member of the Space Force, means the initial period of required active duty service applicable to the member, together with any additional period of required active duty service incurred by that member during the member’s initial period of required active duty service."
+        hash "078676787f04e5e9ad89d096be92f475f9e55d2a6bc7ebb36f8d0c80e9a4da87"
+      }
+      hash "af5a2905e71bc1911e3a8d74a63a69a0c47e5f42ec40428550ac7abdf27e33a0"
+    }
+    provision "/us/usc/t10/s20405/c" subsection {
+      num "c" "(c)"
+      heading "Regulations.—"
+      content "The Secretary of the Air Force shall prescribe regulations for the exercise of the Secretary’s authority under this section."
+      hash "5b000940854dd129fc4e079ae61821963aa65e05033b47d440490d302394d886"
+    }
+    hash "ed038782e67f2c9e04b7709f4702e2beae8eed8978cc14f7624b536a930015c5"
+  }
+  credit "(Added " ["Pub. L. 118–31, div. A, title XVII, § 1718(a)" -> "/us/pl/118/31/dA/tXVII/s1718/a"] ", Dec. 22, 2023, " ["137 Stat. 658" -> "/us/stat/137/658"] ".)"
+  definition "/us/usc/t10/s20405/b/2" {
+    term "minimum service obligation"
+    kind means
+    words "In this subsection"
+    condition "with respect to a member of the Space Force"
+    region "/us/usc/t10/s20405/b"
+    basis enacted
+  }
+  layers {
+    operative "ed038782e67f2c9e04b7709f4702e2beae8eed8978cc14f7624b536a930015c5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "64e1f9a318133bccc2d0a3e9a3e75fff993ee791224bcfe9b01db65248b41a80"
+  }
+}

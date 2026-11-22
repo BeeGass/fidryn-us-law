@@ -1,0 +1,50 @@
+edition 2
+module "/us/usc/t38/s1963" {
+  within "/us/usc/t38/ptII/ch19/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1963" section {
+    num "1963" "§ 1963."
+    heading "Authority for payment of interest on settlements"
+    provision "/us/usc/t38/s1963/a" subsection {
+      num "a" "(a)"
+      content "Subject to subsection (b) of this section, the Secretary may pay interest on the proceeds of a United States Government Life Insurance policy from the date the policy matures to the date of payment of the proceeds to the beneficiary or, in the case of an endowment policy, to the policyholder."
+      hash "f9187ce0c1f685967b648a2b220f0bfac85eb6a5a8feeb5034482a9707946fc5"
+    }
+    provision "/us/usc/t38/s1963/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t38/s1963/b/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary may pay interest under subsection (a) of this section only if the Secretary determines that the payment of such interest is administratively and actuarially sound for the settlement option involved."
+        hash "f702d405388eeaf979849a844942d7c8e2fdbcf89aece4524b5fc97d001aa3ba"
+      }
+      provision "/us/usc/t38/s1963/b/2" paragraph {
+        num "2" "(2)"
+        content "Interest paid under subsection (a) shall be at the rate that is established by the Secretary for dividends held on credit or deposit in policyholders’ accounts."
+        hash "65a0bacb5de33db270dcf9a3eb407c6cd1f00b24b47eca7fbfc92e5f534dac7d"
+      }
+      hash "f170b976f8a6c7b4c18338d45dddb6c651d52da07425490ccdd286cf4571c6ad"
+    }
+    hash "a0dc997cf28d19a8bfd4bbfa3ea3716ea677a901ee7eaf6b649ccf82f386a320"
+  }
+  credit "(Added " ["Pub. L. 100–687, div. B, title XIV, § 1401(a)(2)" -> "/us/pl/100/687/dB/tXIV/s1401/a/2"] ", Nov. 18, 1988, " ["102 Stat. 4128" -> "/us/stat/102/4128"] ", § 763; renumbered § 1963 and amended " ["Pub. L. 102–83" -> "/us/pl/102/83"] ", §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, " ["105 Stat. 404–406" -> "/us/stat/105/404-406"] ".)"
+  note "/us/usc/t38/s1963/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 763 of this title" -> "/us/usc/t38/s763"] " as this section and substituted “Secretary” for “Administrator” wherever appearing."
+    hash "d22ce4d20143efd7fd8e1c36b46d6d9a842be0895bbd412b99778d5d59a0c416"
+  }
+  note "/us/usc/t38/s1963/note/statutoryNotes/pl.100.687/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective with respect to insurance policies maturing after Nov. 18, 1988, see " ["section 1401(a)(3) of Pub. L. 100–687" -> "/us/pl/100/687/s1401/a/3"] ", set out as a note under " ["section 1928 of this title" -> "/us/usc/t38/s1928"] "."
+    hash "609234e4842ec23ce60e62b681da43c50f6e64806b86156f071ff8419c179e5a"
+  }
+  layers {
+    operative "a0dc997cf28d19a8bfd4bbfa3ea3716ea677a901ee7eaf6b649ccf82f386a320"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "803035ae62153cb21745eb7e66d3216fedfbc46a7a1d2cc7194abe1a9bd71fc3"
+  }
+}

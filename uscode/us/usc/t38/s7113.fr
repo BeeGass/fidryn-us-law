@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t38/s7113" {
+  within "/us/usc/t38/ptV/ch71"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7113" section {
+    num "7113" "§ 7113."
+    heading "Evidentiary record before the Board of Veterans’ Appeals"
+    provision "/us/usc/t38/s7113/a" subsection {
+      num "a" "(a)"
+      heading "Cases With No Request for a Hearing or Additional Evidence.—"
+      content "For cases in which a hearing before the Board of Veterans’ Appeals is not requested in the notice of disagreement and no request was made to submit evidence, the evidentiary record before the Board shall be limited to the evidence of record at the time of the decision of the agency of original jurisdiction on appeal."
+      hash "c33b14ba09e8d59e1b5c9308171e63dc662681b35c3da9c6c7214263f49887ed"
+    }
+    provision "/us/usc/t38/s7113/b" subsection {
+      num "b" "(b)"
+      heading "Cases With a Request for a Hearing.—"
+      provision "/us/usc/t38/s7113/b/1" paragraph {
+        num "1" "(1)"
+        content "Except as provided in paragraph (2), for cases in which a hearing is requested in the notice of disagreement, the evidentiary record before the Board shall be limited to the evidence of record at the time of the decision of the agency of original jurisdiction on appeal."
+        hash "a9619bdd3a95945834363c166db5f0763f83c5a39d02ae79a4090b545d230d4d"
+      }
+      provision "/us/usc/t38/s7113/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "The evidentiary record before the Board for cases described in paragraph (1) shall include each of the following, which the Board shall consider in the first instance:"
+        provision "/us/usc/t38/s7113/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "Evidence submitted by the appellant and his or her representative, if any, at the Board hearing."
+          hash "725f237b03ca94ba32f766e46df470c961fdc0a1611e4f27f51dda11853dbe38"
+        }
+        provision "/us/usc/t38/s7113/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "Evidence submitted by the appellant and his or her representative, if any, within 90 days following the Board hearing."
+          hash "f27500638938430428f01afdca3fd5cfd8cd98d29960ec81a3d594e7e2c50a3c"
+        }
+        hash "f891da19bd77c68f33c7f6f85c2b20688d33efad4b1b9e4553e69e5fcf6b8f69"
+      }
+      hash "4663ce776c232d6bc6c96b34aef46bb440cde654a3d38dc4730747bcf9cb579a"
+    }
+    provision "/us/usc/t38/s7113/c" subsection {
+      num "c" "(c)"
+      heading "Cases With No Request for a Hearing and With a Request for Additional Evidence.—"
+      provision "/us/usc/t38/s7113/c/1" paragraph {
+        num "1" "(1)"
+        content "Except as provided in paragraph (2), for cases in which a hearing is not requested in the notice of disagreement but an opportunity to submit evidence is requested, the evidentiary record before the Board shall be limited to the evidence considered by the agency of original jurisdiction in the decision on appeal."
+        hash "bd294ded00ca64e6b0bf5ed1e91120fc75b918c64da2af0fb23d338b6be500d2"
+      }
+      provision "/us/usc/t38/s7113/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "The evidentiary record before the Board for cases described in paragraph (1) shall include each of the following, which the Board shall consider in the first instance:"
+        provision "/us/usc/t38/s7113/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "Evidence submitted by the appellant and his or her representative, if any, with the notice of disagreement."
+          hash "261b5a5652739572c4f1c3a93bd9cb3aca560605ec548a2d847206edce70db1c"
+        }
+        provision "/us/usc/t38/s7113/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "Evidence submitted by the appellant and his or her representative, if any, within 90 days following receipt of the notice of disagreement."
+          hash "b66f4a5276c01f52e808b04d95d44805de84e4e1b7f82319702dd5fdc973ad84"
+        }
+        hash "8464933b5ee566d2599b9009a615f23561a57405d6b5b0af272a7496e948c83f"
+      }
+      hash "ec85e876e308443ea94820c72a6fce20943e3e77f569525a96571cf4816563b7"
+    }
+    hash "ebbe03f23b066c3865c32d2c785e784df2fcc163a4511cc58bc0d7a842064ba2"
+  }
+  credit "(Added " ["Pub. L. 115–55, § 2(w)(1)" -> "/us/pl/115/55/s2/w/1"] ", Aug. 23, 2017, " ["131 Stat. 1114" -> "/us/stat/131/1114"] ".)"
+  note "/us/usc/t38/s7113/note/statutoryNotes/pl.115.55/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to all claims for which the Secretary of Veterans Affairs provides notice of a decision under " ["section 5104 of this title" -> "/us/usc/t38/s5104"] " on or after the later of 540 days after Aug. 23, 2017, or 30 days after the date on which the Secretary submits to Congress a certification of certain capabilities of the Department of Veterans Affairs to carry out the new appeals system established by " ["Pub. L. 115–55" -> "/us/pl/115/55"] " and to address appeals of decisions on legacy claims, with provision for early applicability of the new appeals system to certain claims, see " ["section 2(x) of Pub. L. 115–55" -> "/us/pl/115/55/s2/x"] ", set out as an Effective Date of 2017 Amendment note under " ["section 101 of this title" -> "/us/usc/t38/s101"] ", and bracketed note thereunder."
+    hash "71d8b9a53b333f0bf0350b897bcf5ebc6f6701cfee6b48acbf1f97f3c17256a5"
+  }
+  layers {
+    operative "ebbe03f23b066c3865c32d2c785e784df2fcc163a4511cc58bc0d7a842064ba2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3598e8a8bc9b391493fbff45c3e08fff85498360d8db932b1dce0e218be0e39b"
+  }
+}

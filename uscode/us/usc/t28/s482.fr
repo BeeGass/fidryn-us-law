@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t28/s482" {
+  within "/us/usc/t28/ptI/ch23"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s482" section {
+    num "482" "§ 482."
+    heading "Definitions"
+    content "As used in this chapter, the term “judicial officer” means a United States district court judge or a United States magistrate judge."
+    hash "fd11674f905e7a21473334377b4b2ea30847a66803c199be38ebb692168a0be8"
+  }
+  credit "(Added " ["Pub. L. 101–650, title I, § 103(a)" -> "/us/pl/101/650/tI/s103/a"] ", title III, § 321, Dec. 1, 1990, " ["104 Stat. 5096" -> "/us/stat/104/5096"] ", 5117.)"
+  note "/us/usc/t28/s482/note/statutoryNotes/pl.101.650/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "“United States magistrate judge” substituted for “United States magistrate” in text pursuant to " ["section 321 of Pub. L. 101–650" -> "/us/pl/101/650/s321"] ", set out as a note under " ["section 631 of this title" -> "/us/usc/t28/s631"] "."
+    hash "38bb8c62e58786ca66b0f595682845e394cdd9154e4cc8fd6106fcde8748c205"
+  }
+  definition "/us/usc/t28/s482" {
+    term "judicial officer"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t28/ptI/ch23"
+    basis enacted
+  }
+  layers {
+    operative "fd11674f905e7a21473334377b4b2ea30847a66803c199be38ebb692168a0be8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0dde26f4411968d1b9fad606fb41384ed93b621f895138427de7fd42f56979d6"
+  }
+}

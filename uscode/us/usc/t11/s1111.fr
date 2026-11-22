@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t11/s1111" {
+  within "/us/usc/t11/ch11/schI"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1111" section {
+    num "1111" "§ 1111."
+    heading "Claims and interests"
+    provision "/us/usc/t11/s1111/a" subsection {
+      num "a" "(a)"
+      content "A proof of claim or interest is deemed filed under " ["section 501 of this title" -> "/us/usc/t11/s501"] " for any claim or interest that appears in the schedules filed under section 521(a)(1) or 1106(a)(2) of this title, except a claim or interest that is scheduled as disputed, contingent, or unliquidated."
+      hash "44ed763e4177dfe42ac3e62489ae528a1fe9a46ff23a0eefb54b385441deb41c"
+    }
+    provision "/us/usc/t11/s1111/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t11/s1111/b/1" paragraph {
+        num "1" "(1)"
+        provision "/us/usc/t11/s1111/b/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "A claim secured by a lien on property of the estate shall be allowed or disallowed under " ["section 502 of this title" -> "/us/usc/t11/s502"] " the same as if the holder of such claim had recourse against the debtor on account of such claim, whether or not such holder has such recourse, unless—"
+          provision "/us/usc/t11/s1111/b/1/A/i" clause {
+            num "i" "(i)"
+            content "the class of which such claim is a part elects, by at least two-thirds in amount and more than half in number of allowed claims of such class, application of paragraph (2) of this subsection; or"
+            hash "ce78aa77757ac03498f43094763b85cabbdcdad65b2ac35c62fb14d6c44a5686"
+          }
+          provision "/us/usc/t11/s1111/b/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "such holder does not have such recourse and such property is sold under " ["section 363 of this title" -> "/us/usc/t11/s363"] " or is to be sold under the plan."
+            hash "0c959cd77dafa036b90c99cdee48efe4f4167935bf6932dbf2763221e8af4601"
+          }
+          hash "0595eb1cd17b82e871af5e398cefaebffbfe38ce7bcd2905446cb0431f375fb3"
+        }
+        provision "/us/usc/t11/s1111/b/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "A class of claims may not elect application of paragraph (2) of this subsection if—"
+          provision "/us/usc/t11/s1111/b/1/B/i" clause {
+            num "i" "(i)"
+            content "the interest on account of such claims of the holders of such claims in such property is of inconsequential value; or"
+            hash "2bafb735cd268b494d0304af01f9b9e55b16636c9285e58ec2746cddefc907b6"
+          }
+          provision "/us/usc/t11/s1111/b/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "the holder of a claim of such class has recourse against the debtor on account of such claim and such property is sold under " ["section 363 of this title" -> "/us/usc/t11/s363"] " or is to be sold under the plan."
+            hash "19e833ac9734f9f0c6c5d766af9005da3a9799293cc3e07916e8f76d56542db0"
+          }
+          hash "3a12b49e891b87d5b1f0331ed7cdbce630ad300adeb63e4af2e07e96ddc52f50"
+        }
+        hash "7576b21cd0467dd4b64dc1e9a5fed089c95b16bcba800236ff28ec41c755167a"
+      }
+      provision "/us/usc/t11/s1111/b/2" paragraph {
+        num "2" "(2)"
+        content "If such an election is made, then notwithstanding " ["section 506(a) of this title" -> "/us/usc/t11/s506/a"] ", such claim is a secured claim to the extent that such claim is allowed."
+        hash "949894c47dd05f302c12ca8f7e3f0acfde2d088ccb26d176e022d07f704dc671"
+      }
+      hash "cf24f8a2368b32205a8b9102224d45ca2fcff27695a18c8e755aa7747f7abf82"
+    }
+    hash "c828ed9a66083b8a9ceca30bb11e6a70760e404c1adbe62bb3e20726d4d85c58"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2630" -> "/us/stat/92/2630"] "; " ["Pub. L. 111–327, § 2(a)(32)" -> "/us/pl/111/327/s2/a/32"] ", Dec. 22, 2010, " ["124 Stat. 3561" -> "/us/stat/124/3561"] ".)"
+  note "/us/usc/t11/s1111/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s1111/note/ungrouped/nolaw/legislative-statements" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "legislative statements"
+    p "A discussion of section 1111(b) of the House amendment is best considered in the context of confirmation and will therefore, be discussed in connection with section 1129."
+    hash "89808833943408d889fef9630601653fb632dae190abf59631a0ba97d5b22784"
+  }
+  note "/us/usc/t11/s1111/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "This section dispenses with the need for every creditor and equity security holder to file a proof of claim or interest in a reorganization case. Usually the debtor’s schedules are accurate enough that they will suffice to determine the claims or interests allowable in the case. Thus, the section specifies that any claim or interest included on the debtor’s schedules is deemed filed under section 501. This does not apply to claims or interests that are scheduled as disputed, contingent, or unliquidated."
+    hash "0c05041aba177d881808e10aed1906c0fc29d8d0f15af74e150a528d0e1a0f69"
+  }
+  note "/us/usc/t11/s1111/note/editorialNotes/pl.111.327/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2010—Subsec. (a). " ["Pub. L. 111–327" -> "/us/pl/111/327"] " substituted “521(a)(1)” for “521(1)”."
+    hash "e0808196097507f94f7953347a29a83a2cff92db4ac6480d5c7e0380cb1c3f67"
+  }
+  layers {
+    operative "c828ed9a66083b8a9ceca30bb11e6a70760e404c1adbe62bb3e20726d4d85c58"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7f89e62701395ef941748222c38b25e75a62bca19b105f29f0ac86aa81246ff2"
+  }
+}

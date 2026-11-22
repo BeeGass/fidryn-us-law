@@ -1,0 +1,57 @@
+edition 2
+module "/us/usc/t2/s5345" {
+  within "/us/usc/t2/ch53/schIII"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s5345" section {
+    num "5345" "§ 5345."
+    heading "Annotated United States Code for Members of House of Representatives to be paid for from Members’ Representational Allowance"
+    provision "/us/usc/t2/s5345/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Clerk of the House of Representatives shall, at the request of a Member of the House of Representatives, furnish to the Member, for official use only, one set of a privately published annotated version of the United States Code, including supplements and pocket parts. The furnishing of a set of the United States Code under this section shall be in lieu of any distribution under " ["section 212 of title 1" -> "/us/usc/t1/s212"] " and shall be paid for from the Members’ Representational Allowance."
+      hash "4bb2b589148d27c743e449a8ec560ce2a46963008c4cfe60279f83993e9d2374"
+    }
+    provision "/us/usc/t2/s5345/b" subsection {
+      num "b" "(b)"
+      heading "“Member of the House of Representatives” defined"
+      content "As used in this section, the term “Member of the House of Representatives” means a Representative in, or a Delegate or Resident Commissioner to, the Congress."
+      hash "3bf999caee41531cd9ae6a708bc2856e7e090d1783a055fe27d5db52efccb6e6"
+    }
+    provision "/us/usc/t2/s5345/c" subsection {
+      num "c" "(c)"
+      heading "Regulations"
+      content "The Committee on House Oversight of the House of Representatives shall have authority to prescribe regulations to carry out this section."
+      hash "eba52938438c675f44fc68b346b2a916f6a7b4db6ecf78a4de1d7cd1ffd93cae"
+    }
+    hash "f9284676dd003e137872d9dbaca7682d76a6e605412d96575b3e10b2f2378343"
+  }
+  credit "(" ["Pub. L. 104–186, title I, § 107" -> "/us/pl/104/186/tI/s107"] ", Aug. 20, 1996, " ["110 Stat. 1723" -> "/us/stat/110/1723"] ".)"
+  note "/us/usc/t2/s5345/note/editorialNotes/pl.104.186/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 54 of this title" -> "/us/usc/t2/s54"] " prior to editorial reclassification and renumbering as this section."
+    p "Section is comprised of " ["section 107 of Pub. L. 104–186" -> "/us/pl/104/186/s107"] ". Subsec. (d) of " ["section 107 of Pub. L. 104–186" -> "/us/pl/104/186/s107"] " repealed former " ["section 54 of this title" -> "/us/usc/t2/s54"] "."
+    hash "b09cb4eaba69727bdf7d7af7a89117b8be6eb7bf47131d63d94990cd0bc3fbcb"
+  }
+  note "/us/usc/t2/s5345/note/statutoryNotes/nolaw/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999."
+    hash "f8776ab71fbddad6e6846cc8015946e23005a2f97cc8a9d5b4b1606f54b93dc4"
+  }
+  definition "/us/usc/t2/s5345/b" {
+    term "Member of the House of Representatives"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t2/s5345"
+    basis restated
+  }
+  layers {
+    operative "f9284676dd003e137872d9dbaca7682d76a6e605412d96575b3e10b2f2378343"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c5cf187b0c0ff1baf030ebea8a032e5e1772a4301ac120f0359f32ddb446a9fc"
+  }
+}

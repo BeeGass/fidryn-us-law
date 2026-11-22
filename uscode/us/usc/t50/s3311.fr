@@ -1,0 +1,88 @@
+edition 2
+module "/us/usc/t50/s3311" {
+  within "/us/usc/t50/ch45/schI"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3311" section {
+    num "3311" "§ 3311."
+    heading "Submittal to Congress by heads of elements of intelligence community of plans for orderly shutdown in event of absence of appropriations"
+    provision "/us/usc/t50/s3311/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Whenever the head of an applicable agency submits a plan to the Director of the Office of Management and Budget in accordance with section 124 of Office of Management and Budget Circular A–11, pertaining to agency operations in the absence of appropriations, or any successor circular of the Office that requires the head of an applicable agency to submit to the Director a plan for an orderly shutdown in the event of the absence of appropriations, such head shall submit a copy of such plan to the following:"
+      provision "/us/usc/t50/s3311/a/1" paragraph {
+        num "1" "(1)"
+        content "The congressional intelligence committees."
+        hash "e97bd19ec5c9145ec580a488ae35dc009b73f588ad9f4f659b8b2355d72477de"
+      }
+      provision "/us/usc/t50/s3311/a/2" paragraph {
+        num "2" "(2)"
+        content "The Subcommittee on Defense of the Committee on Appropriations of the Senate."
+        hash "807ebf4d799982cdc4eb31f161c1567f81b9d599219bcc08a7e3b2585daae382"
+      }
+      provision "/us/usc/t50/s3311/a/3" paragraph {
+        num "3" "(3)"
+        content "The Subcommittee on Defense of the Committee on Appropriations of the House of Representatives."
+        hash "fa30973e9658eca0f9bcbb9e0e2ab18a7d251e9537f9ddbab1fcb8ddd7274cd4"
+      }
+      provision "/us/usc/t50/s3311/a/4" paragraph {
+        num "4" "(4)"
+        chapeau "In the case of a plan for an element of the intelligence community that is within the Department of Defense, to—"
+        provision "/us/usc/t50/s3311/a/4/A" subparagraph {
+          num "A" "(A)"
+          content "the Committee on Armed Services of the Senate; and"
+          hash "6469b44965accab29b4ffce05dc58d9b2fee9a26ce8130415404a19fb4121834"
+        }
+        provision "/us/usc/t50/s3311/a/4/B" subparagraph {
+          num "B" "(B)"
+          content "the Committee on Armed Services of the House of Representatives."
+          hash "1cc282fa75c700a443147967efe6ed2d889101d98ca5b7f54deacc199684353b"
+        }
+        hash "6d4c0edbfd8e678dc5ecdce50e3450e555cddb3596eba10200f84c63d5a9466c"
+      }
+      hash "190a55d61da0f716639d4c81cf1c0d2e915259c6c4a15067ea4442d63a4d5509"
+    }
+    provision "/us/usc/t50/s3311/b" subsection {
+      num "b" "(b)"
+      heading "Head of an applicable agency defined"
+      chapeau "In this section, the term “head of an applicable agency” includes the following:"
+      provision "/us/usc/t50/s3311/b/1" paragraph {
+        num "1" "(1)"
+        content "The Director of National Intelligence."
+        hash "68612d7d802bb809d08206934964c1c38f364cd3f3cf83bfa51ff3d5deedc6eb"
+      }
+      provision "/us/usc/t50/s3311/b/2" paragraph {
+        num "2" "(2)"
+        content "The Director of the Central Intelligence Agency."
+        hash "3f57ebc5f19bdecac949f6d34b69196cf44472ec5568e0ab7a4c7d737edebde0"
+      }
+      provision "/us/usc/t50/s3311/b/3" paragraph {
+        num "3" "(3)"
+        content "Each head of each element of the intelligence community that is within the Department of Defense."
+        hash "6404e04e429ebe554964b48a79409d1ac091e4a6d650533ba627ea7ec3fd99d9"
+      }
+      hash "f257c007886a5eba25d6ecb1b3f972a0e97558fedb9cfb1e636281e787399fb9"
+    }
+    hash "8360ce70034d10b1d6e74f089f10d881402fa3334ba4bc6ee43f1ad9b9b662b8"
+  }
+  credit "(" ["Pub. L. 113–126, title III, § 323" -> "/us/pl/113/126/tIII/s323"] ", July 7, 2014, " ["128 Stat. 1401" -> "/us/stat/128/1401"] ".)"
+  note "/us/usc/t50/s3311/note/statutoryNotes/pl.113.126/definition" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definition"
+    p "For definition of “congressional intelligence committees” referred to in subsec. (a)(1), see " ["section 2 of Pub. L. 113–126" -> "/us/pl/113/126/s2"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
+    hash "1acf16ab11fec6c43a8ab74b40d990f6b2606a005fcc57afe9491224ba2bda64"
+  }
+  definition "/us/usc/t50/s3311/b" {
+    term "head of an applicable agency"
+    kind includes
+    words "In this section"
+    region "/us/usc/t50/s3311"
+    basis restated
+  }
+  layers {
+    operative "8360ce70034d10b1d6e74f089f10d881402fa3334ba4bc6ee43f1ad9b9b662b8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "011a926032d1c0eb5ab06320ad08125af2e106702b37f1743ffdc51c23fb5eda"
+  }
+}

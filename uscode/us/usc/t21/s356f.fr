@@ -1,0 +1,105 @@
+edition 2
+module "/us/usc/t21/s356f" {
+  within "/us/usc/t21/ch9/schV/ptA"
+  source "usc21.xml"
+  positive_law false
+  provision "/us/usc/t21/s356f" section {
+    num "356f" "§ 356f."
+    heading "Hospital repackaging of drugs in shortage"
+    provision "/us/usc/t21/s356f/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t21/s356f/a/1" paragraph {
+        num "1" "(1)"
+        heading "Drug"
+        content "The term “drug” excludes any controlled substance (as such term is defined in " ["section 802 of this title" -> "/us/usc/t21/s802"] ")."
+        hash "7fd32a4856b201c8758980548b1eeea27c703ee065b08654029e2bba4ee4f6e0"
+      }
+      provision "/us/usc/t21/s356f/a/2" paragraph {
+        num "2" "(2)"
+        heading "Health system"
+        content "The term “health system” means a collection of hospitals that are owned and operated by the same entity and that share access to databases with drug order information for their patients."
+        hash "87d35ff2fa8b375ed4f275112536de8ec5d3474092d16ad4c547ca4eec391b8f"
+      }
+      provision "/us/usc/t21/s356f/a/3" paragraph {
+        num "3" "(3)"
+        heading "Repackage"
+        chapeau "For the purposes of this section only, the term “repackage”, with respect to a drug, means to divide the volume of a drug into smaller amounts in order to—"
+        provision "/us/usc/t21/s356f/a/3/A" subparagraph {
+          num "A" "(A)"
+          content "extend the supply of a drug in response to the placement of the drug on a drug shortage list under " ["section 356e of this title" -> "/us/usc/t21/s356e"] "; and"
+          hash "527b35de727ca824e431017bac74e187688e9588fd5a759e8ef8eea6c9571e05"
+        }
+        provision "/us/usc/t21/s356f/a/3/B" subparagraph {
+          num "B" "(B)"
+          content "facilitate access to the drug by hospitals within the same health system."
+          hash "dab725eac9645c2fa433ce3a56f971c84e7278a699434cb26bc6ba2fd25484a3"
+        }
+        hash "c762ce36727b6f33d90d37f1fdcecc359fb67a88a51e957c26b5ae609bf0f8e0"
+      }
+      hash "63080f301823659c3d361ef6a2c0aaadea572e97351f1c28c7a94b2cdad266d9"
+    }
+    provision "/us/usc/t21/s356f/b" subsection {
+      num "b" "(b)"
+      heading "Exclusion from registration"
+      chapeau "Notwithstanding any other provision of this chapter, a hospital shall not be considered an establishment for which registration is required under " ["section 360 of this title" -> "/us/usc/t21/s360"] " solely because it repackages a drug and transfers it to another hospital within the same health system in accordance with the conditions in subsection (c)—"
+      provision "/us/usc/t21/s356f/b/1" paragraph {
+        num "1" "(1)"
+        content "during any period in which the drug is listed on the drug shortage list under " ["section 356e of this title" -> "/us/usc/t21/s356e"] "; or"
+        hash "8c3c58e83878ad810c1b6cfcbc49a77c7aaa9e0b168afa6a3a8aae56b45d9c62"
+      }
+      provision "/us/usc/t21/s356f/b/2" paragraph {
+        num "2" "(2)"
+        content "during the 60-day period following any period described in paragraph (1)."
+        hash "d54558f91061b7dd6bcc4b1388314502ae7665db49ca23c80bce10e1611be821"
+      }
+      hash "3b99932cb9a85f776fa30e67f6508a211a855b478cb28aa4e673a28850dba956"
+    }
+    provision "/us/usc/t21/s356f/c" subsection {
+      num "c" "(c)"
+      heading "Conditions"
+      chapeau "Subsection (b) shall only apply to a hospital, with respect to the repackaging of a drug for transfer to another hospital within the same health system, if the following conditions are met:"
+      provision "/us/usc/t21/s356f/c/1" paragraph {
+        num "1" "(1)"
+        heading "Drug for intrasystem use only"
+        content "In no case may a drug that has been repackaged in accordance with this section be sold or otherwise distributed by the health system or a hospital within the system to an entity or individual that is not a hospital within such health system."
+        hash "102f3cd48a93a230d0252b3fb98f5b0ffc7b4659a83a9341172b2dcf06c08c4d"
+      }
+      provision "/us/usc/t21/s356f/c/2" paragraph {
+        num "2" "(2)"
+        heading "Compliance with State rules"
+        content "Repackaging of a drug under this section shall be done in compliance with applicable State requirements of each State in which the drug is repackaged and received."
+        hash "250d1f0900a41b1ce4e3afc7b5d7d973702657550fd40dd4c409d61b7fd9af5a"
+      }
+      hash "a3793d86eae7680d77ac44ce77b9b33fd4240888a8525ef8a325aa2e5b2f98c3"
+    }
+    provision "/us/usc/t21/s356f/d" subsection {
+      num "d" "(d)"
+      heading "Termination"
+      content "This section shall not apply on or after the date on which the Secretary issues final guidance that clarifies the policy of the Food and Drug Administration regarding hospital pharmacies repackaging and safely transferring repackaged drugs to other hospitals within the same health system during a drug shortage."
+      hash "eb33ea0e2c8bacde808df06541a9f3ee822198bfdcfe53b2693740775c69449f"
+    }
+    hash "7c3bc3e035377f89961ada5fc9d55755729a8fa8fa2eee07b24866f0cc703388"
+  }
+  credit "(" ["June 25, 1938, ch. 675, § 506F" -> "/us/act/1938-06-25/ch675/s506F"] ", as added " ["Pub. L. 112–144, title X, § 1007" -> "/us/pl/112/144/tX/s1007"] ", July 9, 2012, " ["126 Stat. 1106" -> "/us/stat/126/1106"] ".)"
+  definition "/us/usc/t21/s356f/a/2" {
+    term "health system"
+    kind means
+    words "In this section"
+    region "/us/usc/t21/s356f"
+    basis restated
+  }
+  definition "/us/usc/t21/s356f/a/3" {
+    term "repackage"
+    kind means
+    words "For the purposes of this section only"
+    condition "with respect to a drug"
+    basis unresolved
+  }
+  layers {
+    operative "7c3bc3e035377f89961ada5fc9d55755729a8fa8fa2eee07b24866f0cc703388"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0fe7d448886b0fa399e7ec85a5d0e32e05e4cab47c42bce1e66154d332c28631"
+  }
+}

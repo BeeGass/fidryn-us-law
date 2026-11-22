@@ -1,0 +1,87 @@
+edition 2
+module "/us/usc/t42/s12103" {
+  within "/us/usc/t42/ch126"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s12103" section {
+    num "12103" "§ 12103."
+    heading "Additional definitions"
+    chapeau "As used in this chapter:"
+    provision "/us/usc/t42/s12103/1" paragraph {
+      num "1" "(1)"
+      heading "Auxiliary aids and services"
+      chapeau "The term “auxiliary aids and services” includes—"
+      provision "/us/usc/t42/s12103/1/A" subparagraph {
+        num "A" "(A)"
+        content "qualified interpreters or other effective methods of making aurally delivered materials available to individuals with hearing impairments;"
+        hash "bcd85941424e5379d71a15579d286fa679463fa90eef1e14a55049806be813ae"
+      }
+      provision "/us/usc/t42/s12103/1/B" subparagraph {
+        num "B" "(B)"
+        content "qualified readers, taped texts, or other effective methods of making visually delivered materials available to individuals with visual impairments;"
+        hash "c9e92e8b3792e017938de9fbfc3b141d9aa77e845dfa577d2380d0dea3d3f73a"
+      }
+      provision "/us/usc/t42/s12103/1/C" subparagraph {
+        num "C" "(C)"
+        content "acquisition or modification of equipment or devices; and"
+        hash "93d7c0b481d2bc271a3a1c427450f0de3a456c277e964159b99f9bf5e202fe3d"
+      }
+      provision "/us/usc/t42/s12103/1/D" subparagraph {
+        num "D" "(D)"
+        content "other similar services and actions."
+        hash "0d9f375f9d765747daf93f5ddfdb11fce8e30b24f5d82dcecbc7ee390c63f912"
+      }
+      hash "6585317e6baf4d5de87a05c283744b999e7782a49f76532a07df48f305a6c377"
+    }
+    provision "/us/usc/t42/s12103/2" paragraph {
+      num "2" "(2)"
+      heading "State"
+      content "The term “State” means each of the several States, the District of Columbia, the Commonwealth of Puerto Rico, Guam, American Samoa, the Virgin Islands of the United States, the Trust Territory of the Pacific Islands, and the Commonwealth of the Northern Mariana Islands.”."
+      hash "779c6cfbc6ccc1402b3e1a25e325d1b6db074b90bbed121c30381a1b1d6bb4e4"
+    }
+    hash "63c40e495efd86593486b4f5273e534eff6c38b9e6e567239add14a7b4c89c34"
+  }
+  credit "(" ["Pub. L. 101–336, § 4" -> "/us/pl/101/336/s4"] ", as added " ["Pub. L. 110–325, § 4(b)" -> "/us/pl/110/325/s4/b"] ", Sept. 25, 2008, " ["122 Stat. 3556" -> "/us/stat/122/3556"] ".)"
+  note "/us/usc/t42/s12103/note/editorialNotes/pl.101.336/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 101–336" -> "/us/pl/101/336"] ", July 26, 1990, " ["104 Stat. 327" -> "/us/stat/104/327"] ", which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 12101 of this title" -> "/us/usc/t42/s12101"] " and Tables."
+    hash "8ef03e12e78235090734cb851558537cf5ccd99e3dbdcbf59e2ffdce340be71d"
+  }
+  note "/us/usc/t42/s12103/note/statutoryNotes/pl.110.325/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 1, 2009, see " ["section 8 of Pub. L. 110–325" -> "/us/pl/110/325/s8"] ", set out as an Effective Date of 2008 Amendment note under " ["section 705 of Title 29" -> "/us/usc/t29/s705"] ", Labor."
+    hash "22feb0cac6001898f9e6c98468669f72ae35d61bd24af3b6f7b34adc04492a97"
+  }
+  note "/us/usc/t42/s12103/note/execDoc/nolaw/termination-of-trust-territory-of-the-pacific-islands" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Termination of Trust Territory of the Pacific Islands"
+    p "For termination of Trust Territory of the Pacific Islands, see note set out preceding " ["section 1681 of Title 48" -> "/us/usc/t48/s1681"] ", Territories and Insular Possessions."
+    hash "13c26c34cc723970871fea0d8283f19aab4574150b901e328016103b83c6ed6b"
+  }
+  definition "/us/usc/t42/s12103/1" {
+    term "auxiliary aids and services"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t42/ch126"
+    basis restated
+    see_note "/us/usc/t42/s12103/note/editorialNotes/pl.101.336/references-in-text"
+  }
+  definition "/us/usc/t42/s12103/2" {
+    term "State"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t42/ch126"
+    basis restated
+    see_note "/us/usc/t42/s12103/note/editorialNotes/pl.101.336/references-in-text"
+  }
+  layers {
+    operative "63c40e495efd86593486b4f5273e534eff6c38b9e6e567239add14a7b4c89c34"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "89b372fb109be8fe370a8b674fc903262a14f2291959c3ab3f397aea40489068"
+  }
+}

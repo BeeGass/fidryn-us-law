@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t12/s5303" {
+  within "/us/usc/t12/ch53"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5303" section {
+    num "5303" "§ 5303."
+    heading "Antitrust savings clause"
+    content "Nothing in this Act, or any amendment made by this Act, shall be construed to modify, impair, or supersede the operation of any of the antitrust laws, unless otherwise specified. For purposes of this section, the term “antitrust laws” has the same meaning as in subsection (a) of " ["section 12 of title 15" -> "/us/usc/t15/s12"] ", except that such term includes " ["section 45 of title 15" -> "/us/usc/t15/s45"] ", to the extent that such section 45 applies to unfair methods of competition."
+    hash "edee9e9e3e6f0889b715705ac9ef660ca7c7f3b7b767c72d085e7280c1929807"
+  }
+  credit "(" ["Pub. L. 111–203, § 6" -> "/us/pl/111/203/s6"] ", July 21, 2010, " ["124 Stat. 1390" -> "/us/stat/124/1390"] ".)"
+  note "/us/usc/t12/s5303/note/editorialNotes/pl.111.203/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This Act, referred to in text, is " ["Pub. L. 111–203" -> "/us/pl/111/203"] ", July 21, 2010, " ["124 Stat. 1376" -> "/us/stat/124/1376"] ", known as the Dodd-Frank Wall Street Reform and Consumer Protection Act, which enacted this chapter and chapters 108 (§ 8201 et seq.) and 109 (§ 8301 et seq.) of Title 15, Commerce and Trade, and enacted, amended, and repealed numerous other sections and notes in the Code. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5301 of this title" -> "/us/usc/t12/s5301"] " and Tables."
+    hash "af8c363a4de66ba7fb916dbf1591057b5821cea8da790fed6b3a481353cd57db"
+  }
+  note "/us/usc/t12/s5303/note/statutoryNotes/pl.111.203/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 1 day after July 21, 2010, except as otherwise provided, see " ["section 4 of Pub. L. 111–203" -> "/us/pl/111/203/s4"] ", set out as a note under " ["section 5301 of this title" -> "/us/usc/t12/s5301"] "."
+    hash "a516154370e2a69e4fede977f8eb383d49b6d4f3c7d0673cf30c45e89a0a91bd"
+  }
+  definition "/us/usc/t12/s5303" {
+    term "antitrust laws"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t12/s5303"
+    basis restated
+    borrowed_from "/us/usc/t15/s12"
+  }
+  layers {
+    operative "edee9e9e3e6f0889b715705ac9ef660ca7c7f3b7b767c72d085e7280c1929807"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ebee736d2b22050f826ff5d156d23e956c0e4ab7fe8a27b48a9348945fc15528"
+  }
+}

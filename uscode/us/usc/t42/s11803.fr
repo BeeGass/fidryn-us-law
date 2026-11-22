@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t42/s11803" {
+  within "/us/usc/t42/ch123/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s11803" section {
+    num "11803" "§ 11803."
+    heading "Approval of applications"
+    chapeau "In selecting among applications submitted under " ["section 11802(a) of this title" -> "/us/usc/t42/s11802/a"] ", the Secretary shall give priority to applicants who propose to carry out projects and activities—"
+    provision "/us/usc/t42/s11803/1" paragraph {
+      num "1" "(1)"
+      content "for the purposes specified in " ["section 11801 of this title" -> "/us/usc/t42/s11801"] " in geographical areas in which frequent and severe drug-related crimes are committed by gangs whose membership is composed primarily of youth, and"
+      hash "49725e71e2d91bd52b997625218dcdb656ab316675079f1968959bc6be354ea9"
+    }
+    provision "/us/usc/t42/s11803/2" paragraph {
+      num "2" "(2)"
+      content "that the applicant demonstrates have the broad support of community based organizations in such geographical areas."
+      hash "be93f0be82ded85b2e13176ba82fed9dc2257a0d6c6e727c6bbac8643a0ba9be"
+    }
+    hash "e4401144d0b5137c602d2311ccd7324108695d4f602f306b4fef9863254314ce"
+  }
+  credit "(" ["Pub. L. 100–690, title III, § 3503" -> "/us/pl/100/690/tIII/s3503"] ", Nov. 18, 1988, " ["102 Stat. 4255" -> "/us/stat/102/4255"] "; " ["Pub. L. 101–204, title X, § 1001(a)" -> "/us/pl/101/204/tX/s1001/a"] ", Dec. 7, 1989, " ["103 Stat. 1826" -> "/us/stat/103/1826"] ".)"
+  note "/us/usc/t42/s11803/note/editorialNotes/pl.101.204/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1989—Par. (2). " ["Pub. L. 101–204" -> "/us/pl/101/204"] " substituted “have” for “that it has”."
+    hash "b28559bdcd34530afc6df659b4299e544f0625f5d965db7d3ca79e8fdb2b403a"
+  }
+  layers {
+    operative "e4401144d0b5137c602d2311ccd7324108695d4f602f306b4fef9863254314ce"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "26f9a01d0ccc86d4f2d18c6a34ec29243089f9d360be2827190776eb0cda172a"
+  }
+}

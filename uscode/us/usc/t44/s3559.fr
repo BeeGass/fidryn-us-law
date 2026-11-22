@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t44/s3559" {
+  within "/us/usc/t44/ch35/schII"
+  source "usc44.xml"
+  positive_law true
+  provision "/us/usc/t44/s3559" section {
+    num "3559" "§ 3559."
+    heading "Federal websites required to be mobile friendly"
+    provision "/us/usc/t44/s3559/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "If, on or after the date that is 180 days after the date of the enactment of this section, an agency creates a website that is intended for use by the public or conducts a redesign of an existing legacy website that is intended for use by the public, the agency shall ensure to the greatest extent practicable that the website is mobile friendly."
+      hash "21ca7ba9456e6091d2668307b7ce80c13bd0eff43ada28930b19fbf22049f02d"
+    }
+    provision "/us/usc/t44/s3559/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t44/s3559/b/1" paragraph {
+        num "1" "(1)"
+        heading "Agency.—"
+        content "The term “agency” has the meaning given that term in " ["section 551 of title 5" -> "/us/usc/t5/s551"] "."
+        hash "8a2adc7c20bb26c31f59d34d7b95732a4aa10f26930a0c7608a9487e861f7b82"
+      }
+      provision "/us/usc/t44/s3559/b/2" paragraph {
+        num "2" "(2)"
+        heading "Mobile friendly.—"
+        content "The term “mobile friendly” means, with respect to a website, that the website is configured in such a way that the website may be navigated, viewed, and accessed on a smartphone, tablet computer, or similar mobile device."
+        hash "056b6511928b35cc53337560d3c8a980d7820d425064252364ae127b6247ade9"
+      }
+      hash "2a43e09c79f7a1a2377bb58fe88fdc14b067cb6627da84e8761600ab51752cda"
+    }
+    hash "f3ad9aa2a91db9e710c7eab6eb9c58c8eba9ff4be7b5298957573feb93813344"
+  }
+  credit "(Added " ["Pub. L. 115–114, § 2(a)" -> "/us/pl/115/114/s2/a"] ", Jan. 10, 2018, " ["131 Stat. 2278" -> "/us/stat/131/2278"] ".)"
+  note "/us/usc/t44/s3559/note/editorialNotes/pl.115.114/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of this section, referred to in subsec. (a), is the date of enactment of " ["Pub. L. 115–114" -> "/us/pl/115/114"] ", which was approved Jan. 10, 2018."
+    hash "1dbc52c075dbb903b30990adb18e2b4a5832d0c96bbf8bbf9939353643d8b208"
+  }
+  definition "/us/usc/t44/s3559/b/1" {
+    term "agency"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t44/s3559"
+    basis enacted
+    borrowed_from "/us/usc/t5/s551"
+  }
+  definition "/us/usc/t44/s3559/b/2" {
+    term "mobile friendly"
+    kind means
+    words "In this section"
+    region "/us/usc/t44/s3559"
+    basis enacted
+  }
+  layers {
+    operative "f3ad9aa2a91db9e710c7eab6eb9c58c8eba9ff4be7b5298957573feb93813344"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "130d3c72630e3c510211379716a0b331a83d3bd67ed0b685eb07260410bb0ea6"
+  }
+}

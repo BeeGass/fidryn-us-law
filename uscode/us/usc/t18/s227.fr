@@ -1,0 +1,87 @@
+edition 2
+module "/us/usc/t18/s227" {
+  within "/us/usc/t18/ptI/ch11"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s227" section {
+    num "227" "§ 227."
+    heading "Wrongfully influencing a private entity’s employment decisions by a Member of Congress or an officer or employee of the legislative or executive branch"
+    provision "/us/usc/t18/s227/a" subsection {
+      num "a" "(a)"
+      chapeau "Whoever, being a covered government person, with the intent to influence, solely on the basis of partisan political affiliation, an employment decision or employment practice of any private entity—"
+      provision "/us/usc/t18/s227/a/1" paragraph {
+        num "1" "(1)"
+        content "takes or withholds, or offers or threatens to take or withhold, an official act, or"
+        hash "9b025800bfd005fb41bae2cd02fd760983cc50d80e2dce4b31d30cc2ccab4458"
+      }
+      provision "/us/usc/t18/s227/a/2" paragraph {
+        num "2" "(2)"
+        content "influences, or offers or threatens to influence, the official act of another,"
+        hash "fc5d1d1d9565987ac9b8bc96db39bc2f4a31776cf7651e9aa88ece2bed422ac3"
+      }
+      continuation "shall be fined under this title or imprisoned for not more than 15 years, or both, and may be disqualified from holding any office of honor, trust, or profit under the United States."
+      hash "a4256c30366238ebc8b522c05dc43186e237c9b16aa1f4796feabc07b91d55fb"
+    }
+    provision "/us/usc/t18/s227/b" subsection {
+      num "b" "(b)"
+      chapeau "In this section, the term “covered government person” means—"
+      provision "/us/usc/t18/s227/b/1" paragraph {
+        num "1" "(1)"
+        content "a Senator or Representative in, or a Delegate or Resident Commissioner to, the Congress;"
+        hash "228fc25e4116a238b4d3b9754012adfd1dd7f6755e9da7ee7807bb2a3bcb74c5"
+      }
+      provision "/us/usc/t18/s227/b/2" paragraph {
+        num "2" "(2)"
+        content "an employee of either House of Congress; or"
+        hash "3ba676364bfb1f69382ef96409f880e8bd06d82cd7e28bc4e1fabce5d9fcc104"
+      }
+      provision "/us/usc/t18/s227/b/3" paragraph {
+        num "3" "(3)"
+        content "the President, Vice President, an employee of the United States Postal Service or the Postal Regulatory Commission, or any other executive branch employee (as such term is defined under " ["section 2105 of title 5" -> "/us/usc/t5/s2105"] ", United States Code)."
+        hash "09a3c4027af25f00484ecf26a2c6a9d1fd402dacd3e461d57960d55011df7f33"
+      }
+      hash "6205b75dc66f81391fa97d586a24bc9b7fe63509412980e494ba01b23412a34f"
+    }
+    hash "4bd8c989a94f818f8ea6b489d3cdb80aea3506474b67eb77e90d3d2e9ca3333a"
+  }
+  credit "(Added " ["Pub. L. 110–81, title I, § 102(a)" -> "/us/pl/110/81/tI/s102/a"] ", Sept. 14, 2007, " ["121 Stat. 739" -> "/us/stat/121/739"] "; amended " ["Pub. L. 112–105, § 18(a)" -> "/us/pl/112/105/s18/a"] ", Apr. 4, 2012, " ["126 Stat. 304" -> "/us/stat/126/304"] ".)"
+  note "/us/usc/t18/s227/note/editorialNotes/pl.112.105/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2012—" ["Pub. L. 112–105" -> "/us/pl/112/105"] " inserted “or an officer or employee of the legislative or executive branch” after “Congress” in section catchline, designated existing provisions as subsec. (a), substituted “a covered government person” for “a Senator or Representative in, or a Delegate or Resident Commissioner to, the Congress or an employee of either House of Congress” in introductory provisions, and added subsec. (b)."
+    hash "fa8f25352409b265f28f204d5374d7ca3e4b7e6eea441dab5ac192eec8f794a8"
+  }
+  note "/us/usc/t18/s227/note/statutoryNotes/pl.110.81/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 110–81, title I, § 105(b)" -> "/us/pl/110/81/tI/s105/b"] ", Sept. 14, 2007, " ["121 Stat. 741" -> "/us/stat/121/741"] ", provided that:"
+    quoted "/us/pl/110/81/tI/s105/b" {
+      p "“The amendments made by section 102 [enacting this section] shall take effect on the date of the enactment of this Act [Sept. 14, 2007].”"
+    }
+    hash "8741a3edadaf7f6ef54b03a6a15bc989d955e5ba479eb50d1bdb1ac57a1f57c9"
+  }
+  note "/us/usc/t18/s227/note/statutoryNotes/pl.110.81/construction" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Construction"
+    p ["Pub. L. 110–81, title I, § 102(b)" -> "/us/pl/110/81/tI/s102/b"] ", Sept. 14, 2007, " ["121 Stat. 739" -> "/us/stat/121/739"] ", provided that:"
+    quoted "/us/pl/110/81/tI/s102/b" {
+      p "“Nothing in " ["section 227 of title 18" -> "/us/usc/t18/s227"] ", United States Code, as added by this section, shall be construed to create any inference with respect to whether the activity described in " ["section 227 of title 18" -> "/us/usc/t18/s227"] ", United States Code, was a criminal or civil offense before the enactment of this Act [Sept. 14, 2007], including under section 201(b), 201(c), any of sections 203 through 209, or section 872, of title 18, United States Code.”"
+    }
+    hash "84d267a2cf796e541b64d5e4f4da1a228047fd1501107cab993ee7842ee4b8e3"
+  }
+  definition "/us/usc/t18/s227/b" {
+    term "covered government person"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s227"
+    basis enacted
+  }
+  layers {
+    operative "4bd8c989a94f818f8ea6b489d3cdb80aea3506474b67eb77e90d3d2e9ca3333a"
+    enacted "fbebfbe8d4797277904c648fe40d49fb1328b7b36dfdaf62f68829b8bb12e5b4"
+    editorial "cb6a8e47c722e53039e382b4b07dadb420bb46ebdecd3329423a7306c056abbe"
+  }
+}

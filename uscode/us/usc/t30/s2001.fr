@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t30/s2001" {
+  within "/us/usc/t30/ch32"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s2001" section {
+    num "2001" "§ 2001."
+    heading "Findings"
+    chapeau "Congress finds that—"
+    provision "/us/usc/t30/s2001/1" paragraph {
+      num "1" "(1)"
+      content "in order to promote energy independence and meet the increasing demand for energy, the United States will require a diversified portfolio of substantially increased quantities of electricity, natural gas, and transportation fuels;"
+      hash "b784d4da92c5449dd1fa64ff9ca7d9bd2841d2f5b5bc1ee462c1feebedaa9097"
+    }
+    provision "/us/usc/t30/s2001/2" paragraph {
+      num "2" "(2)"
+      content "according to the report submitted to Congress by the National Research Council entitled “Charting the Future of Methane Hydrate Research in the United States”, the total United States resources of gas hydrates have been estimated to be on the order of 200,000 trillion cubic feet;"
+      hash "362c3e5c33edc90093721c899bfd3527ccd672b31f334b882fbd2a685f58a15e"
+    }
+    provision "/us/usc/t30/s2001/3" paragraph {
+      num "3" "(3)"
+      content "according to the report of the National Commission on Energy Policy entitled “Ending the Energy Stalemate—A Bipartisan Strategy to Meet America’s Energy Challenge”, and dated December 2004, the United States may be endowed with over one-fourth of the methane hydrate deposits in the world;"
+      hash "027f274a4ada352e5688001fc06f6f1ca1b9252e5ee0059aece0c06b74a32ed1"
+    }
+    provision "/us/usc/t30/s2001/4" paragraph {
+      num "4" "(4)"
+      content "according to the Energy Information Administration, a shortfall in natural gas supply from conventional and unconventional sources is expected to occur in or about 2020; and"
+      hash "b04ab79b7fefab2d4f19cb14c35c9910d1204f9254177947437c06b8add0088c"
+    }
+    provision "/us/usc/t30/s2001/5" paragraph {
+      num "5" "(5)"
+      content "the National Academy of Sciences states that methane hydrate may have the potential to alleviate the projected shortfall in the natural gas supply."
+      hash "f62c5f61e7c6884b02a27bfc1fde88e7318322fe50cfbb1638c951652607f381"
+    }
+    hash "e7cabeac82f23c429e8a51df4d8498fffaf2a2c921b06ddda10c974b9ddd75cf"
+  }
+  credit "(" ["Pub. L. 106–193, § 2" -> "/us/pl/106/193/s2"] ", as added " ["Pub. L. 109–58, title IX, § 968(a)" -> "/us/pl/109/58/tIX/s968/a"] ", Aug. 8, 2005, " ["119 Stat. 894" -> "/us/stat/119/894"] ".)"
+  note "/us/usc/t30/s2001/note/editorialNotes/pl.106.193/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 2 of Pub. L. 106–193" -> "/us/pl/106/193/s2"] " was set out in a note under " ["section 1902 of this title" -> "/us/usc/t30/s1902"] " prior to the general amendment of " ["Pub. L. 106–193" -> "/us/pl/106/193"] " by " ["Pub. L. 109–58" -> "/us/pl/109/58"] "."
+    hash "107d86f6d89d0267e4ed285a47e8df6d50d652c72cb8d9e732cc075ad32d4123"
+  }
+  note "/us/usc/t30/s2001/note/statutoryNotes/pl.109.58/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 106–193, § 1" -> "/us/pl/106/193/s1"] ", as added by " ["Pub. L. 109–58, title IX, § 968(a)" -> "/us/pl/109/58/tIX/s968/a"] ", Aug. 8, 2005, " ["119 Stat. 894" -> "/us/stat/119/894"] ", provided that:"
+    quoted "/us/pl/109/58/tIX/s968/a" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Methane Hydrate Research and Development Act of 2000’.”"
+    }
+    hash "0ba444670ac3209658393113ae4025e81c7e2cff7fafaef55e69c6f22cbccd13"
+  }
+  note "/us/usc/t30/s2001/note/statutoryNotes/pl.109.58/reclassification" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Reclassification"
+    p ["Pub. L. 109–58, title IX, § 968(b)" -> "/us/pl/109/58/tIX/s968/b"] ", Aug. 8, 2005, " ["119 Stat. 898" -> "/us/stat/119/898"] ", provided that:"
+    quoted "/us/pl/109/58/tIX/s968/b" {
+      p "“The Law Revision Counsel shall reclassify the Methane Hydrate Research and Development Act of 2000 (" ["30 U.S.C. 1902" -> "/us/usc/t30/s1902"] " note; " ["Public Law 106–193" -> "/us/pl/106/193"] ") to a new chapter at the end of title 30, United States Code.”"
+    }
+    hash "8d28840674a5499fd64b6c79cd34efa1af1e5adef5119230af6aa69710ca9e04"
+  }
+  layers {
+    operative "e7cabeac82f23c429e8a51df4d8498fffaf2a2c921b06ddda10c974b9ddd75cf"
+    enacted "edfed3cfc6c5347f97f23ce38253b9e4d4978a95eb586e58212fdeeb46bc2e54"
+    editorial "885a983fd94c507b84904df2769bbf01416b3100f85f89f5aafcd6a8e3827107"
+  }
+}

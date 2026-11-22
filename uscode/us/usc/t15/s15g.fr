@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t15/s15g" {
+  within "/us/usc/t15/ch1"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s15g" section {
+    num "15g" "§ 15g."
+    heading "Definitions"
+    chapeau "For the purposes of sections 15c, 15d, 15e, and 15f of this title:"
+    provision "/us/usc/t15/s15g/1" paragraph {
+      num "1" "(1)"
+      chapeau "The term “State attorney general” means the chief legal officer of a State, or any other person authorized by State law to bring actions under " ["section 15c of this title" -> "/us/usc/t15/s15c"] ", and includes the Corporation Counsel of the District of Columbia, except that such term does not include any person employed or retained on—"
+      provision "/us/usc/t15/s15g/1/A" subparagraph {
+        num "A" "(A)"
+        content "a contingency fee based on a percentage of the monetary relief awarded under this section; or"
+        hash "fa316571417c5d4003444afe5435a6c14153dbb8d643a5b63dc01ad2c48d4e00"
+      }
+      provision "/us/usc/t15/s15g/1/B" subparagraph {
+        num "B" "(B)"
+        content "any other contingency fee basis, unless the amount of the award of a reasonable attorney’s fee to a prevailing plaintiff is determined by the court under " ["section 15c(d)(1) of this title" -> "/us/usc/t15/s15c/d/1"] "."
+        hash "9ed027884a9058d5001791b0276c0366b2969973d78e19602e87fceb7c805e88"
+      }
+      hash "257b9b99ad9e62222cda278c2ffba19db35969a44da7229fa084833cc8e2c445"
+    }
+    provision "/us/usc/t15/s15g/2" paragraph {
+      num "2" "(2)"
+      content "The term “State” means a State, the District of Columbia, the Commonwealth of Puerto Rico, and any other territory or possession of the United States."
+      hash "af1a3746b7548c5a1c24e595d7f8331caaf4f55d7303a9980a50cc58a5ad536f"
+    }
+    provision "/us/usc/t15/s15g/3" paragraph {
+      num "3" "(3)"
+      content "The term “natural persons” does not include proprietorships or partnerships."
+      hash "a85e22ba3d4e924d7a03c43419d7c91b9fe49810db7f05a7ad047923e76bd5d2"
+    }
+    hash "3d742596fec79284eb66bc9f4e4483119394ca3c7a2dfef6dd7aa376b988c09a"
+  }
+  credit "(" ["Oct. 15, 1914, ch. 323, § 4G" -> "/us/act/1914-10-15/ch323/s4G"] ", as added " ["Pub. L. 94–435, title III, § 301" -> "/us/pl/94/435/tIII/s301"] ", Sept. 30, 1976, " ["90 Stat. 1396" -> "/us/stat/90/1396"] ".)"
+  note "/us/usc/t15/s15g/note/statutoryNotes/pl.94.435/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Injuries sustained prior to Sept. 30, 1976, not covered by this section, see " ["section 304 of Pub. L. 94–435" -> "/us/pl/94/435/s304"] ", set out as a note under " ["section 15c of this title" -> "/us/usc/t15/s15c"] "."
+    hash "461e589475068ca3020138f602bbf06f0299e8a636cd17534b20e1bb6dad0ad6"
+  }
+  definition "/us/usc/t15/s15g/1" {
+    term "State attorney general"
+    kind means
+    words "For the purposes of sections 15c, 15d, 15e, and 15f of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t15/s15g/2" {
+    term "State"
+    kind means
+    words "For the purposes of sections 15c, 15d, 15e, and 15f of this title"
+    basis unresolved
+  }
+  definition "/us/usc/t15/s15g/3" {
+    term "natural persons"
+    kind does_not_include
+    words "For the purposes of sections 15c, 15d, 15e, and 15f of this title"
+    basis unresolved
+  }
+  layers {
+    operative "3d742596fec79284eb66bc9f4e4483119394ca3c7a2dfef6dd7aa376b988c09a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "54af8ac51622addc13c700d704353187ff2b59bf82ff7d55ca902368f1a9a5d6"
+  }
+}

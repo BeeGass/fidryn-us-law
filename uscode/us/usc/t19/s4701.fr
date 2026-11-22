@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t19/s4701" {
+  within "/us/usc/t19/ch29/schVII"
+  source "usc19.xml"
+  positive_law false
+  provision "/us/usc/t19/s4701" section {
+    num "4701" "§ 4701."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t19/s4701/1" paragraph {
+      num "1" "(1)"
+      heading "Environmental law"
+      content "The term “environmental law” has the meaning given the term in article 24.1 of the USMCA."
+      hash "f28b546a08cde492bb507eb00907c41ad58c9d97471d7df5f5820caeb737192e"
+    }
+    provision "/us/usc/t19/s4701/2" paragraph {
+      num "2" "(2)"
+      heading "Environmental obligations"
+      chapeau "The term “environmental obligations” means obligations relating to the environment under—"
+      provision "/us/usc/t19/s4701/2/A" subparagraph {
+        num "A" "(A)"
+        content "chapter 1 of the USMCA (relating to initial provisions and general definitions); and"
+        hash "35f90a4fa10d30222cc995b69d57ca7e5d4991da9eaa2ac3fbaff708960019ee"
+      }
+      provision "/us/usc/t19/s4701/2/B" subparagraph {
+        num "B" "(B)"
+        content "chapter 24 of the USMCA (relating to environment)."
+        hash "a63f5110a70c2137daa87a4351abf9bbdff99d3c6d068d7d78a00b98a847519c"
+      }
+      hash "2f1149291ac816fe0d54a65ec7ee67e11f04f42ff5d1b189c64c5517165e32ff"
+    }
+    hash "1cdbebb836f589e606671f1dce734b8e461e592d5fe9f3dc18c18d8d87a1450a"
+  }
+  credit "(" ["Pub. L. 116–113, title VIII, § 801" -> "/us/pl/116/113/tVIII/s801"] ", Jan. 29, 2020, " ["134 Stat. 90" -> "/us/stat/134/90"] ".)"
+  note "/us/usc/t19/s4701/note/editorialNotes/pl.116.113/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this title”, meaning title VIII of " ["Pub. L. 116–113" -> "/us/pl/116/113"] ", Jan. 29, 2020, " ["134 Stat. 90" -> "/us/stat/134/90"] ", which is classified principally to this subchapter. For complete classification of title VIII to the Code, see Tables."
+    hash "580dbf75a740f44b51fc6c19376519be6dbddf60b20fea9155ca53e67c259347"
+  }
+  definition "/us/usc/t19/s4701/1" {
+    term "environmental law"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t19/ch29/schVII"
+    basis restated
+    borrowed_words "article 24.1 of the USMCA"
+    see_note "/us/usc/t19/s4701/note/editorialNotes/pl.116.113/references-in-text"
+  }
+  definition "/us/usc/t19/s4701/2" {
+    term "environmental obligations"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t19/ch29/schVII"
+    basis restated
+    see_note "/us/usc/t19/s4701/note/editorialNotes/pl.116.113/references-in-text"
+  }
+  layers {
+    operative "1cdbebb836f589e606671f1dce734b8e461e592d5fe9f3dc18c18d8d87a1450a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "32754153133edeef9c351a61224b07b83bc6fe2b1446088b4eb2747e65ffc8cc"
+  }
+}

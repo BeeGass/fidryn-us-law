@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t38/s7301" {
+  within "/us/usc/t38/ptV/ch73/schI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7301" section {
+    num "7301" "§ 7301."
+    heading "Functions of Veterans Health Administration: in general"
+    provision "/us/usc/t38/s7301/a" subsection {
+      num "a" "(a)"
+      content "There is in the Department of Veterans Affairs a Veterans Health Administration. The Under Secretary for Health is the head of the Administration. The Under Secretary for Health may be referred to as the Chief Medical Director."
+      hash "c05fef9d1de803250b208c0b6c73a7bf6a775a14c11513a59950aab0c5168a2c"
+    }
+    provision "/us/usc/t38/s7301/b" subsection {
+      num "b" "(b)"
+      content "The primary function of the Administration is to provide a complete medical and hospital service for the medical care and treatment of veterans, as provided in this title and in regulations prescribed by the Secretary pursuant to this title."
+      hash "df0497196e259231a11740fbd07d0a800608fb6508a74b389e12f52f1879809e"
+    }
+    hash "1b88dd283482ba87ded0187e2d7d0be7c542a2021502955f2121114fbb53e524"
+  }
+  credit "(Added " ["Pub. L. 102–40, title IV, § 401(a)(3)" -> "/us/pl/102/40/tIV/s401/a/3"] ", May 7, 1991, " ["105 Stat. 211" -> "/us/stat/105/211"] "; amended " ["Pub. L. 102–405, title III, § 302(c)(1)" -> "/us/pl/102/405/tIII/s302/c/1"] ", (2), Oct. 9, 1992, " ["106 Stat. 1984" -> "/us/stat/106/1984"] ".)"
+  note "/us/usc/t38/s7301/note/editorialNotes/pl.102.405/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1992—Subsec. (a). " ["Pub. L. 102–405" -> "/us/pl/102/405"] " substituted “Under Secretary for Health is” for “Chief Medical Director is” and inserted at end “The Under Secretary for Health may be referred to as the Chief Medical Director.”"
+    hash "3df0e43ce6e513d76d78d1b847295820f3f4e2f23f7c049c1604557f59c030dc"
+  }
+  layers {
+    operative "1b88dd283482ba87ded0187e2d7d0be7c542a2021502955f2121114fbb53e524"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5aa6dd6dca6c0b6edcdd9cbef525e77ae140fe3850d5a8c1af9d2b8bfff41d3a"
+  }
+}

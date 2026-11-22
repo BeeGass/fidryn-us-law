@@ -1,0 +1,131 @@
+edition 2
+module "/us/usc/t42/s8502" {
+  within "/us/usc/t42/ch93"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s8502" section {
+    num "8502" "§ 8502."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t42/s8502/1" paragraph {
+      num "1" "(1)"
+      chapeau "The term “severe energy supply interruption”, when used with respect to motor fuel or any other energy source, means a national energy supply shortage of such energy source which the President determines—"
+      provision "/us/usc/t42/s8502/1/A" subparagraph {
+        num "A" "(A)"
+        content "is, or is likely to be, of significant scope and duration;"
+        hash "a343362be48f4b0dee30e23dbe7348604aef7e58642dcd3ff8199218ca133f43"
+      }
+      provision "/us/usc/t42/s8502/1/B" subparagraph {
+        num "B" "(B)"
+        content "may cause major adverse impact on national security or the national economy; and"
+        hash "1d6114a19bca6e391334803ae13f72916ed98e3542a6ab3dae57fef799c6cd37"
+      }
+      provision "/us/usc/t42/s8502/1/C" subparagraph {
+        num "C" "(C)"
+        content "results, or is likely to result, from an interruption in the energy supplies of the United States, including supplies of imported petroleum products, or from sabotage or an act of God."
+        hash "b7e59bbdbd87e92cb074805dc63c2c749455d484b1cd7c2fe8d094ee5c0c4733"
+      }
+      hash "efc20ab5b8337d18f2992a7823d3396c4b1365ffe68b67c42e6faa195bf2b99e"
+    }
+    provision "/us/usc/t42/s8502/2" paragraph {
+      num "2" "(2)"
+      content "The term “international energy program” has the meaning given that term in " ["section 6202(7) of this title" -> "/us/usc/t42/s6202/7"] "."
+      hash "1970ec757b69d9f42ed03f698b11ec9c02eb67e01e285df39db24c359430aa25"
+    }
+    provision "/us/usc/t42/s8502/3" paragraph {
+      num "3" "(3)"
+      content "The term “motor fuel” means gasoline and diesel fuel."
+      hash "9fc1602b4dc03d72c5c8a003713e2c35fd34f96978c19c557830f33951df41b4"
+    }
+    provision "/us/usc/t42/s8502/4" paragraph {
+      num "4" "(4)"
+      content "The term “person” includes (A) any individual, (B) any corporation, company, association, firm, partnership, society, trust, joint venture, or joint stock company, and (C) the government or any agency of the United States or any State or political subdivision thereof."
+      hash "f119460ea463834a577d14f16a6cda093142a8f17d7dce9ea0d1ff0f22d51456"
+    }
+    provision "/us/usc/t42/s8502/5" paragraph {
+      num "5" "(5)"
+      content "The term “vehicle” means any vehicle propelled by motor fuel and manufactured primarily for use on public streets, roads, and highways."
+      hash "7e842b183ad93eed08699e7cb56b9f907ec6ef5c3b97374c13e67cfc81a21b1b"
+    }
+    provision "/us/usc/t42/s8502/6" paragraph {
+      num "6" "(6)"
+      content "The term “Secretary” means the Secretary of Energy."
+      hash "25bc6351e0e5b495b1461a38278bd8dcb9c9a1087ec2191f5ef00bb65c6296cb"
+    }
+    provision "/us/usc/t42/s8502/7" paragraph {
+      num "7" "(7)"
+      content "The term “Governor” means the chief executive officer of a State."
+      hash "7ef7674c42fa608a5b920069f88870cf9ef928b51892b1565f2f0da271625267"
+    }
+    provision "/us/usc/t42/s8502/8" paragraph {
+      num "8" "(8)"
+      content "The term “State” means a State, the District of Columbia, the Commonwealth of Puerto Rico, or any territory or possession of the United States."
+      hash "ac52ff932b56cd5a54b0d7ceed4b3a862f4c33cfbe80ed7e0822f4db2aa37439"
+    }
+    hash "9328312ff011c6675b8dd0001c0cb47f0d4b73a0e0e11a7ba8d183e52cb187be"
+  }
+  credit "(" ["Pub. L. 96–102, title II, § 202" -> "/us/pl/96/102/tII/s202"] ", Nov. 5, 1979, " ["93 Stat. 757" -> "/us/stat/93/757"] ".)"
+  definition "/us/usc/t42/s8502/1" {
+    term "severe energy supply interruption"
+    kind means
+    words "For purposes of this chapter"
+    condition "when used with respect to motor fuel or any other energy source"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  definition "/us/usc/t42/s8502/2" {
+    term "international energy program"
+    kind borrowed
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+    borrowed_from "/us/usc/t42/s6202/7"
+  }
+  definition "/us/usc/t42/s8502/3" {
+    term "motor fuel"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  definition "/us/usc/t42/s8502/4" {
+    term "person"
+    kind includes
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  definition "/us/usc/t42/s8502/5" {
+    term "vehicle"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  definition "/us/usc/t42/s8502/6" {
+    term "Secretary"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  definition "/us/usc/t42/s8502/7" {
+    term "Governor"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  definition "/us/usc/t42/s8502/8" {
+    term "State"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t42/ch93"
+    basis restated
+  }
+  layers {
+    operative "9328312ff011c6675b8dd0001c0cb47f0d4b73a0e0e11a7ba8d183e52cb187be"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2048cf4311d9d0bf5ff35befbdee7d7963ae0a26b9ab55bbe7c7dc7ecdf98021"
+  }
+}

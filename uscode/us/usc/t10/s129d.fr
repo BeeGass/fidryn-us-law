@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t10/s129d" {
+  within "/us/usc/t10/stA/ptI/ch3"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s129d" section {
+    num "129d" "§ 129d."
+    heading "Disclosure to litigation support contractors"
+    provision "/us/usc/t10/s129d/a" subsection {
+      num "a" "(a)"
+      heading "Disclosure Authority.—"
+      chapeau "An officer or employee of the Department of Defense may disclose sensitive information to a litigation support contractor if—"
+      provision "/us/usc/t10/s129d/a/1" paragraph {
+        num "1" "(1)"
+        content "the disclosure is for the sole purpose of providing litigation support to the Government in the form of administrative, technical, or professional services during or in anticipation of litigation; and"
+        hash "32c37c8ab7c35912fa0d06df9488547022f01ed823cab3b696d5997c7f76f88b"
+      }
+      provision "/us/usc/t10/s129d/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "under a contract with the Government, the litigation support contractor agrees to and acknowledges—"
+        provision "/us/usc/t10/s129d/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "that sensitive information furnished will be accessed and used only for the purposes stated in the relevant contract;"
+          hash "85553235d5ab8d3d248d9790915a89b99dc4bab47ffb5c68f7cdc6b4322c2c98"
+        }
+        provision "/us/usc/t10/s129d/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "that the contractor will take all precautions necessary to prevent disclosure of the sensitive information provided to the contractor;"
+          hash "ea635ac1a08d796dbbefcd52147ea883af300e99906c96260becafbad8238577"
+        }
+        provision "/us/usc/t10/s129d/a/2/C" subparagraph {
+          num "C" "(C)"
+          content "that such sensitive information provided to the contractor under the authority of this section shall not be used by the contractor to compete against a third party for Government or non-Government contracts; and"
+          hash "77981bf707849aeca56d42277da16b933a28753f86eef7d063e8ddef6df9657a"
+        }
+        provision "/us/usc/t10/s129d/a/2/D" subparagraph {
+          num "D" "(D)"
+          content "that the violation of subparagraph (A), (B), or (C) is a basis for the Government to terminate the litigation support contract of the contractor."
+          hash "5c558c5609de4909346e48b6ed93e1b4252bb799295303b82b116710cfd3591f"
+        }
+        hash "46b3ad32544efaa1951674adb850241a2ca973e806b4d4e7fb37b2e1b7dc6d2e"
+      }
+      hash "8df92a69c4620689fb3ac8344dfd24103671c2666f2b72a3fff9b93b219b2371"
+    }
+    provision "/us/usc/t10/s129d/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s129d/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “litigation support contractor” means a contractor (including an expert or technical consultant) under contract with the Department of Defense to provide litigation support."
+        hash "5e734cb336d3899bc6bb979d2b1805b9a5ee8ecc4006d1d6c757b02bc5b7d0eb"
+      }
+      provision "/us/usc/t10/s129d/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “sensitive information” means confidential commercial, financial, or proprietary information, technical data, or other privileged information."
+        hash "35a7984f32768ba4ce0830fe3942ae2c1f2b05f6ce95faaaa7c3d08a060e2827"
+      }
+      hash "d3782dc73a43e4cc5ecbe1b192d805084a3770217605e15a783d7d39662b23f1"
+    }
+    hash "3ae054afea637b4e2748eea24c00096ac5b19718c14248c301d5b7b7a5c0b640"
+  }
+  credit "(Added " ["Pub. L. 112–81, div. A, title VIII, § 802(a)(1)" -> "/us/pl/112/81/dA/tVIII/s802/a/1"] ", Dec. 31, 2011, " ["125 Stat. 1484" -> "/us/stat/125/1484"] ".)"
+  definition "/us/usc/t10/s129d/b/1" {
+    term "litigation support contractor"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s129d"
+    basis enacted
+  }
+  definition "/us/usc/t10/s129d/b/2" {
+    term "sensitive information"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s129d"
+    basis enacted
+  }
+  layers {
+    operative "3ae054afea637b4e2748eea24c00096ac5b19718c14248c301d5b7b7a5c0b640"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5f18d5223629ac29534a72d07ea6f81a686a53e3266014f80800c1184e023cf8"
+  }
+}

@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t50/s3314" {
+  within "/us/usc/t50/ch45/schI"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3314" section {
+    num "3314" "§ 3314."
+    heading "Report on national security systems"
+    provision "/us/usc/t50/s3314/a" subsection {
+      num "a" "(a)"
+      heading "Appropriate committees of Congress defined"
+      chapeau "In this section, the term “appropriate committees of Congress” means—"
+      provision "/us/usc/t50/s3314/a/1" paragraph {
+        num "1" "(1)"
+        content "the congressional intelligence committees;"
+        hash "a25101efd9cf33f785543ed94b5559bfd224723f1cdd385abec0e3d3c14b09f0"
+      }
+      provision "/us/usc/t50/s3314/a/2" paragraph {
+        num "2" "(2)"
+        content "the Committee on Appropriations and the Committee on Armed Services of the Senate; and"
+        hash "d4dad54835844c9a4f46d88691419eeab7ec0b441446f2b369d6533c45949e17"
+      }
+      provision "/us/usc/t50/s3314/a/3" paragraph {
+        num "3" "(3)"
+        content "the Committee on Appropriations and the Committee on Armed Services of the House of Representatives."
+        hash "6f755686ddd8aa4bce5604f5c50f35380f5fcf4de7bcf9c26304d292e8d2f91a"
+      }
+      hash "2c9a4989ad7380ecf9b11b224211aafda097f906aac5ba21025711c17f750d24"
+    }
+    provision "/us/usc/t50/s3314/b" subsection {
+      num "b" "(b)"
+      heading "Report"
+      content "Not later than 120 days after May 5, 2017, and annually thereafter, the Director of the National Security Agency, in coordination with the Secretary of Defense and the Chairman of the Joint Chiefs of Staff, shall submit to the appropriate committees of Congress a report on national security systems."
+      hash "c98139dd31db7a064cd8f0d65044b62db61bb075b3ddd1a78fbfb6852777b0e1"
+    }
+    provision "/us/usc/t50/s3314/c" subsection {
+      num "c" "(c)"
+      heading "Content"
+      chapeau "Each report submitted under subsection (b) shall include information related to—"
+      provision "/us/usc/t50/s3314/c/1" paragraph {
+        num "1" "(1)"
+        content "national security systems or components thereof that have been decertified and are still in operational use;"
+        hash "a861c9b1b45166489801acbb9e8d8f2c9dee74cb052175744aaf5352dec99648"
+      }
+      provision "/us/usc/t50/s3314/c/2" paragraph {
+        num "2" "(2)"
+        content "extension requests and the current status of any national security systems still in use or components thereof that have been decertified and are still in use;"
+        hash "30c01e1c9caff95f804b0394fdf2b1c05df985c435f5f9723dc988792b626645"
+      }
+      provision "/us/usc/t50/s3314/c/3" paragraph {
+        num "3" "(3)"
+        content "national security systems known to not be in compliance with the policies, principles, standards, and guidelines issued by the Committee on National Security Systems established pursuant to National Security Directive 42, signed by the President on July 5, 1990; and"
+        hash "45eab3414d8ed1de1baebf383843aea5f2ca339440bb2860fa0750b9d9fa628c"
+      }
+      provision "/us/usc/t50/s3314/c/4" paragraph {
+        num "4" "(4)"
+        content "organizations which have not provided access or information to the Director of the National Security Agency that is adequate to enable the Director to make a determination as to whether such organizations are in compliance with the policies, principles, standards, and guidelines issued by such Committee on National Security Systems."
+        hash "71d083f9548919af60a237d690717a3402a1f1b1e24af88e74686100a1959ad3"
+      }
+      hash "1c1ce937b8a47aab856330be51bca890d2ac3ae53cda51a72cbd9e62de822d12"
+    }
+    hash "be4fc3e60af4072d3bfeff740ab957fcec2991003bbae6d337c8906d02278ca3"
+  }
+  credit "(" ["Pub. L. 115–31, div. N, title VI, § 603" -> "/us/pl/115/31/dN/tVI/s603"] ", May 5, 2017, " ["131 Stat. 829" -> "/us/stat/131/829"] ".)"
+  note "/us/usc/t50/s3314/note/statutoryNotes/pl.115.31/definitions" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "For definition of “congressional intelligence committees”, referred to in text, see " ["section 2 of div. N of Pub. L. 115–31" -> "/us/pl/115/31/dN/s2"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
+    hash "22c20ac540cb1be21dc6d8826b866c60c49617869486ea4bec37766e2c875d51"
+  }
+  definition "/us/usc/t50/s3314/a" {
+    term "appropriate committees of Congress"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3314"
+    basis restated
+  }
+  layers {
+    operative "be4fc3e60af4072d3bfeff740ab957fcec2991003bbae6d337c8906d02278ca3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d70faa1777c26e93dc631f6dcbb6ef49fecdc771b8c23ee947fe28151eeab0dc"
+  }
+}

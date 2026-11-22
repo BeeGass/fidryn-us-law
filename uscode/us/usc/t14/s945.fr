@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t14/s945" {
+  within "/us/usc/t14/stI/ch9/schII"
+  source "usc14.xml"
+  positive_law true
+  provision "/us/usc/t14/s945" section {
+    num "945" "§ 945."
+    heading "Assistance to film producers"
+    provision "/us/usc/t14/s945/a" subsection {
+      num "a" "(a)"
+      content "Notwithstanding any other provision of law, when the Secretary determines that it is appropriate, and that it will not interfere with Coast Guard missions, the Secretary may conduct operations with Coast Guard vessels, aircraft, facilities, or personnel, in such a way as to give assistance to film producers. As used in this section, “film producers” includes commercial or noncommercial producers of material for cinema, television, or videotape."
+      hash "8889ec7101bd70ab75d369b7238bd33225b10fc2b334e85eb2b27c092112c681"
+    }
+    provision "/us/usc/t14/s945/b" subsection {
+      num "b" "(b)"
+      content "The Secretary shall keep account of costs incurred as a result of providing assistance to film producers, not including costs which would otherwise be incurred in Coast Guard operations or training, or shall estimate such costs in advance, and such costs shall be paid to the Secretary by the film producers who request such assistance, on terms determined by the Secretary. The Secretary may waive costs not exceeding $200 for one production, and may waive other costs related to noncommercial productions which the Secretary determines to be in the public interest. The Secretary shall reimburse the amounts collected under this section to the Coast Guard appropriation account under which the costs were incurred."
+      hash "e0eab8de22f5e2262b980c9ce44f0650114bb344a84fd9bc630ef6b715e3c850"
+    }
+    hash "bf4a0abd58a425732d9ce4b95aa55ba4c0f35898fc1b6718bc4f71c77ada66e2"
+  }
+  credit "(Added " ["Pub. L. 100–448, § 29(a)" -> "/us/pl/100/448/s29/a"] ", Sept. 28, 1988, " ["102 Stat. 1849" -> "/us/stat/102/1849"] ", § 659; renumbered § 945, " ["Pub. L. 115–282, title I, § 107(b)" -> "/us/pl/115/282/tI/s107/b"] ", Dec. 4, 2018, " ["132 Stat. 4205" -> "/us/stat/132/4205"] ".)"
+  note "/us/usc/t14/s945/note/editorialNotes/pl.115.282/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–282" -> "/us/pl/115/282"] " renumbered " ["section 659 of this title" -> "/us/usc/t14/s659"] " as this section."
+    hash "ae2b317c2e45ccf39ea48b2b0bb1cf17ec64d89dec944abca354cf933d37b8a9"
+  }
+  definition "/us/usc/t14/s945/a" {
+    term "film producers"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t14/s945"
+    basis enacted
+  }
+  layers {
+    operative "bf4a0abd58a425732d9ce4b95aa55ba4c0f35898fc1b6718bc4f71c77ada66e2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "be862ee9f10a6cd500b55563a8e706cfcc0a6651db2e2fdb4a56d5102dbececf"
+  }
+}

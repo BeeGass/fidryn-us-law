@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t42/s15112" {
+  within "/us/usc/t42/ch144/schIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s15112" section {
+    num "15112" "§ 15112."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t42/s15112/1" paragraph {
+      num "1" "(1)"
+      heading "Developmental disability"
+      content "The term “developmental disability” has the meaning given the term in " ["section 15002 of this title" -> "/us/usc/t42/s15002"] "."
+      hash "cb080e8c38eaea65bb6ee77abbfc4e357607ba9970c4dface9073ab47a018792"
+    }
+    provision "/us/usc/t42/s15112/2" paragraph {
+      num "2" "(2)"
+      heading "Institution of higher education"
+      content "The term “institution of higher education” has the meaning given the term in section 1141" mark "1" 1 " of title 20."
+      hash "e7115c37806c52169f5a908740a8226f84c7bfa4455b448d8f39b7699de11f04"
+    }
+    provision "/us/usc/t42/s15112/3" paragraph {
+      num "3" "(3)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Health and Human Services."
+      hash "6276d9070c6ec044b000fe5bdc8e7d5c5a508459a70b21decfc3d142c1c0664a"
+    }
+    hash "7e321b9c1941b92b7e60a82408d67f7d8f9838bd638251ee24c38800f429d665"
+  }
+  credit "(" ["Pub. L. 106–402, title III, § 302" -> "/us/pl/106/402/tIII/s302"] ", Oct. 30, 2000, " ["114 Stat. 1734" -> "/us/stat/114/1734"] ".)"
+  note "/us/usc/t42/s15112/note/editorialNotes/pl.105.244/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 1141 of title 20" -> "/us/usc/t20/s1141"] ", referred to in par. (2), was repealed by " ["Pub. L. 105–244, § 3" -> "/us/pl/105/244/s3"] ", title I, § 101(b), title VII, § 702, Oct. 7, 1998, " ["112 Stat. 1585" -> "/us/stat/112/1585"] ", 1616, 1803, effective Oct. 1, 1998. However, the term “institution of higher education” is defined in " ["section 1001 of Title 20" -> "/us/usc/t20/s1001"] ", Education."
+    hash "bbab0ad4324aca4f26402d7a7cd9f5e4b684823c434815a7f0e7aae2cb5ad8f9"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t42/s15112/1" {
+    term "developmental disability"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch144/schIII"
+    basis restated
+    borrowed_from "/us/usc/t42/s15002"
+  }
+  definition "/us/usc/t42/s15112/2" {
+    term "institution of higher education"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch144/schIII"
+    basis restated
+    borrowed_words "section 1141 of title 20"
+  }
+  definition "/us/usc/t42/s15112/3" {
+    term "Secretary"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch144/schIII"
+    basis restated
+  }
+  layers {
+    operative "7e321b9c1941b92b7e60a82408d67f7d8f9838bd638251ee24c38800f429d665"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7c2662232a06e585197c6cdda649c10a32fc212c58c944f355423ff15d4342be"
+  }
+}

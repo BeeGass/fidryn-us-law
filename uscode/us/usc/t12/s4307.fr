@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t12/s4307" {
+  within "/us/usc/t12/ch44"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4307" section {
+    num "4307" "§ 4307."
+    heading "Periodic statements"
+    chapeau "Each depository institution shall include on or with each periodic statement provided to each account holder at such institution a clear and conspicuous disclosure of the following information with respect to such account:"
+    provision "/us/usc/t12/s4307/1" paragraph {
+      num "1" "(1)"
+      content "The annual percentage yield earned."
+      hash "dc374c35e193bb5ead9b86a635b3938a8494284d37c7de1ad3b34d48333bed06"
+    }
+    provision "/us/usc/t12/s4307/2" paragraph {
+      num "2" "(2)"
+      content "The amount of interest earned."
+      hash "16da0628b11f323da02a72af44cca1f417f2bfecaafbda9fe51ad278d01c1d3a"
+    }
+    provision "/us/usc/t12/s4307/3" paragraph {
+      num "3" "(3)"
+      content "The amount of any fees or charges imposed."
+      hash "8a8add2d3cd55bf9208b95af1fa9b4dade826d20c5de9858b50056c4348e794e"
+    }
+    provision "/us/usc/t12/s4307/4" paragraph {
+      num "4" "(4)"
+      content "The number of days in the reporting period."
+      hash "f3d98baf1c5494eec0575c08a783fd011966e9cb45d39b4243b6b74eec8e7cdf"
+    }
+    hash "c072f7e1c7f704e5e57b3f40552cf5b18154e81ea6f1d94603f4387f22b0d6eb"
+  }
+  credit "(" ["Pub. L. 102–242, title II, § 268" -> "/us/pl/102/242/tII/s268"] ", Dec. 19, 1991, " ["105 Stat. 2338" -> "/us/stat/105/2338"] ".)"
+  layers {
+    operative "c072f7e1c7f704e5e57b3f40552cf5b18154e81ea6f1d94603f4387f22b0d6eb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d8e9ee5b039f70da9ef397bedc8eaff197314df9df147406111d3a894135b7b6"
+  }
+}

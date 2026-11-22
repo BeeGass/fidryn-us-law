@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t32/s905" {
+  within "/us/usc/t32/ch9"
+  source "usc32.xml"
+  positive_law true
+  provision "/us/usc/t32/s905" section {
+    num "905" "§ 905."
+    heading "Funding assistance"
+    chapeau "In the case of any homeland defense activity for which the Secretary of Defense determines under " ["section 902 of this title" -> "/us/usc/t32/s902"] " that participation of units or members of the National Guard of a State is necessary and appropriate, the Secretary may provide funds to that State in an amount that the Secretary determines is appropriate for the following costs of the participation in that activity from funds available to the Department for related purposes:"
+    provision "/us/usc/t32/s905/1" paragraph {
+      num "1" "(1)"
+      content "The pay, allowances, clothing, subsistence, gratuities, travel, and related expenses of personnel of the National Guard of that State."
+      hash "0e5a7d7b8f2430713e3c5c5798cb043910f68a5bfb7c7206c969478404673878"
+    }
+    provision "/us/usc/t32/s905/2" paragraph {
+      num "2" "(2)"
+      content "The operation and maintenance of the equipment and facilities of the National Guard of that State."
+      hash "5d67363b95b70537cb7b21a567454c1964eedde94f53e5404c490f99585fd1b9"
+    }
+    provision "/us/usc/t32/s905/3" paragraph {
+      num "3" "(3)"
+      content "The procurement of services and equipment, and the leasing of equipment, for the National Guard of that State."
+      hash "bae0970e1fa754a64ee9c5f5da634d7f7d92aa94873d87ce5b779b9a3942274e"
+    }
+    hash "323aefbc9a942f92eb18fcd60651367bb6a53deb8939b09afc2a760a10028f92"
+  }
+  credit "(Added " ["Pub. L. 108–375, div. A, title V, § 512(a)(1)" -> "/us/pl/108/375/dA/tV/s512/a/1"] ", Oct. 28, 2004, " ["118 Stat. 1879" -> "/us/stat/118/1879"] ".)"
+  layers {
+    operative "323aefbc9a942f92eb18fcd60651367bb6a53deb8939b09afc2a760a10028f92"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1a854a0d5562284304c43e2bedae5e00d322be2e22647c783246ce2fa61a8fb1"
+  }
+}

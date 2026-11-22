@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t16/s7003" {
+  within "/us/usc/t16/ch89"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7003" section {
+    num "7003" "§ 7003."
+    heading "United States representation on the scientific review group"
+    provision "/us/usc/t16/s7003/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Secretary, in consultation with the Secretary of State, shall appoint no more than 2 scientific experts to serve on the scientific review group. An individual shall not be eligible to serve on the scientific review group while serving on the joint technical committee."
+      hash "6d6d709b3b3ee71edc4a2a40b78872c957e2ee984971d95d2b6ae49d6d377dda"
+    }
+    provision "/us/usc/t16/s7003/b" subsection {
+      num "b" "(b)"
+      heading "Term"
+      content "An individual appointed under subsection (a) shall be appointed for a term of not to exceed 4 years, but shall be eligible for reappointment. An individual appointed to fill a vacancy occurring prior to the expiration of a term of office of that individual’s predecessor shall be appointed to serve for the remainder of that term."
+      hash "df1c5726b8724e7f955d04b81098d0dc0afa42e157f6bd342387acfb20c32104"
+    }
+    provision "/us/usc/t16/s7003/c" subsection {
+      num "c" "(c)"
+      heading "Joint appointments"
+      chapeau "In addition to individuals appointed under subsection (a), the Secretary, jointly with the Government of Canada, may appoint to the scientific review group, from a list of names provided by the advisory panel—"
+      provision "/us/usc/t16/s7003/c/1" paragraph {
+        num "1" "(1)"
+        content "up to 2 independent members of the scientific review group; and"
+        hash "6522296e42350a740646b0f13903d2c4cf65323df6ffc884161580a1a3e3dadd"
+      }
+      provision "/us/usc/t16/s7003/c/2" paragraph {
+        num "2" "(2)"
+        content "2 public advisors."
+        hash "bc0dc04d8c6b01946cc038e4eebb5d090bd95665b6cf94943f09ce7705f0726f"
+      }
+      hash "3c2c1904fc4832ac4c9f44db75700655bd292e4c01e66c5725f00a443d621d0f"
+    }
+    hash "ba2b9b0a3b11301f1525efbc30418823813cb307dbb48e90980622e749cf99fb"
+  }
+  credit "(" ["Pub. L. 109–479, title VI, § 604" -> "/us/pl/109/479/tVI/s604"] ", Jan. 12, 2007, " ["120 Stat. 3645" -> "/us/stat/120/3645"] ".)"
+  layers {
+    operative "ba2b9b0a3b11301f1525efbc30418823813cb307dbb48e90980622e749cf99fb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2bdf8aaa53a3d497137b1b1b60f15b3598404bfbea75ba6fcb012ae317842d8c"
+  }
+}

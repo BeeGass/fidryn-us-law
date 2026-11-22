@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s10601" {
+  within "/us/usc/t42/ch112"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s10601" section {
+    num "10601" "§ 10601."
+    heading "Transferred"
+    status transferred
+    hash "ffe726c27ca8f64d53f4b0b765b19eda6dfb7973ef956ba52433d093bd37dc04"
+  }
+  note "/us/usc/t42/s10601/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 10601 was editorially reclassified as " ["section 20101 of Title 34" -> "/us/usc/t34/s20101"] ", Crime Control and Law Enforcement."
+    hash "e69d728059d02c066f67e6df21ce4e782655ed9f659c8a09f37a0b3d80c279e1"
+  }
+  layers {
+    operative "ffe726c27ca8f64d53f4b0b765b19eda6dfb7973ef956ba52433d093bd37dc04"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ef5277a81a18f8f4519da68e1a766a7bd7c78de3e0f7d1e52b980c668de8926f"
+  }
+}

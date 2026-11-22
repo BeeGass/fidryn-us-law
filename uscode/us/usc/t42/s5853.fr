@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t42/s5853" {
+  within "/us/usc/t42/ch73/schII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5853" section {
+    num "5853" "§ 5853."
+    heading "Limitation on legal fee reimbursement"
+    chapeau "The Department of Energy shall not, except as required under a contract entered into before August 8, 2005, reimburse any contractor or subcontractor of the Department for any legal fees or expenses incurred with respect to a complaint subsequent to—"
+    provision "/us/usc/t42/s5853/1" paragraph {
+      num "1" "(1)"
+      content "an adverse determination on the merits with respect to such complaint against the contractor or subcontractor by the Director of the Department of Energy’s Office of Hearings and Appeals pursuant to part 708 of title 10, Code of Federal Regulations, or by a Department of Labor Administrative Law Judge pursuant to " ["section 5851 of this title" -> "/us/usc/t42/s5851"] "; or"
+      hash "416f9cb40fd31c8d278f9e49d6aaa0fc3a68e3300609d207164601b8b6feb3d7"
+    }
+    provision "/us/usc/t42/s5853/2" paragraph {
+      num "2" "(2)"
+      content "an adverse final judgment by any State or Federal court with respect to such complaint against the contractor or subcontractor for wrongful termination or retaliation due to the making of disclosures protected under chapter 12 of title 5, " ["section 5851 of this title" -> "/us/usc/t42/s5851"] ", or any comparable State law,"
+      hash "37d51105f495d4cad11eaf89321ed11af7358d65eb1118d1cae30f5ada923f3a"
+    }
+    continuation "unless the adverse determination or final judgment is reversed upon further administrative or judicial review."
+    hash "fe37d568a7466992e2cbde692475c444edd2647aa07bfaf95658597b39567256"
+  }
+  credit "(" ["Pub. L. 93–438, title II, § 212" -> "/us/pl/93/438/tII/s212"] ", as added " ["Pub. L. 109–58, title VI, § 627" -> "/us/pl/109/58/tVI/s627"] ", Aug. 8, 2005, " ["119 Stat. 784" -> "/us/stat/119/784"] ".)"
+  layers {
+    operative "fe37d568a7466992e2cbde692475c444edd2647aa07bfaf95658597b39567256"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a61d0b3be6dcef16daae76cc6ceea538683aa0ae7197ac9a1a0d12a52509691b"
+  }
+}

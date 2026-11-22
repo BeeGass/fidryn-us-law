@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t42/s16471" {
+  within "/us/usc/t42/ch149/schXII/ptE"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s16471" section {
+    num "16471" "§ 16471."
+    heading "Consumer privacy and unfair trade practices"
+    provision "/us/usc/t42/s16471/a" subsection {
+      num "a" "(a)"
+      heading "Privacy"
+      content "The Federal Trade Commission may issue rules protecting the privacy of electric consumers from the disclosure of consumer information obtained in connection with the sale or delivery of electric energy to electric consumers."
+      hash "f4e227e8811231ddc5bb4ca4c87fe148730f4686f2bb120cdb8e28b820eee8f7"
+    }
+    provision "/us/usc/t42/s16471/b" subsection {
+      num "b" "(b)"
+      heading "Slamming"
+      content "The Federal Trade Commission may issue rules prohibiting the change of selection of an electric utility except with the informed consent of the electric consumer or if approved by the appropriate State regulatory authority."
+      hash "df6fd8536d1f8f0866ea075df23f19da919051a0b248f286adb7b80d8f0a6587"
+    }
+    provision "/us/usc/t42/s16471/c" subsection {
+      num "c" "(c)"
+      heading "Cramming"
+      content "The Federal Trade Commission may issue rules prohibiting the sale of goods and services to an electric consumer unless expressly authorized by law or the electric consumer."
+      hash "f74a58729770f79a37402cebca32db1d0ddd5dd39874b12bb384b8789f436889"
+    }
+    provision "/us/usc/t42/s16471/d" subsection {
+      num "d" "(d)"
+      heading "Rulemaking"
+      content "The Federal Trade Commission shall proceed in accordance with " ["section 553 of title 5" -> "/us/usc/t5/s553"] " when prescribing a rule under this section."
+      hash "bbfb79caeec58a4375a3d84da203b25fc5f39c3b9fda419483ad36c2025023d5"
+    }
+    provision "/us/usc/t42/s16471/e" subsection {
+      num "e" "(e)"
+      heading "State authority"
+      content "If the Federal Trade Commission determines that a State’s regulations provide equivalent or greater protection than the provisions of this section, such State regulations shall apply in that State in lieu of the regulations issued by the Commission under this section."
+      hash "fb0df8aae0cca88ba529ca5df735d9ae0864885ac8f622c3d07d9ceb9070155c"
+    }
+    provision "/us/usc/t42/s16471/f" subsection {
+      num "f" "(f)"
+      heading "Definitions"
+      chapeau "For purposes of this section:"
+      provision "/us/usc/t42/s16471/f/1" paragraph {
+        num "1" "(1)"
+        heading "State regulatory authority"
+        content "The term “State regulatory authority” has the meaning given that term in " ["section 796(21) of title 16" -> "/us/usc/t16/s796/21"] "."
+        hash "ee4afa4d1fcc5b847c52c2db13dd0896797e5398f2e3714ed9ea3a91c3b876a1"
+      }
+      provision "/us/usc/t42/s16471/f/2" paragraph {
+        num "2" "(2)"
+        heading "Electric consumer and electric utility"
+        content "The terms “electric consumer” and “electric utility” have the meanings given those terms in " ["section 2602 of title 16" -> "/us/usc/t16/s2602"] "."
+        hash "1e445a1e6e2977ab0eb9cc1588a8a34ac3488ca8aaf4f466d2d26834f3eb27a7"
+      }
+      hash "c5230b7003ff67dc57af2182a0f6ccb02ef7df3a344eba220688150b7c739294"
+    }
+    hash "14a0a27e4cbc102bc245ecbb76cd751c2829faa6967dcbea726f570db1e12f9e"
+  }
+  credit "(" ["Pub. L. 109–58, title XII, § 1287" -> "/us/pl/109/58/tXII/s1287"] ", Aug. 8, 2005, " ["119 Stat. 981" -> "/us/stat/119/981"] ".)"
+  definition "/us/usc/t42/s16471/f/1" {
+    term "State regulatory authority"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t42/s16471"
+    basis restated
+    borrowed_from "/us/usc/t16/s796/21"
+  }
+  definition "/us/usc/t42/s16471/f/2" {
+    term "electric consumer"
+    term "electric utility"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t42/s16471"
+    basis restated
+    borrowed_from "/us/usc/t16/s2602"
+  }
+  layers {
+    operative "14a0a27e4cbc102bc245ecbb76cd751c2829faa6967dcbea726f570db1e12f9e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e8f1fbe2a541bf06a3c798b9695ade3b9a8a737dce79f65789150afc31f9e65e"
+  }
+}

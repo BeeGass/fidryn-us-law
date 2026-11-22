@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t2/s179t" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s179t" section {
+    num "179t" "§ 179t."
+    heading "Staff of Board; experts and consultants"
+    provision "/us/usc/t2/s179t/a" subsection {
+      num "a" "(a)"
+      heading "Staff"
+      content "The Librarian may appoint and fix the pay of such personnel as the Librarian considers appropriate to carry out sections 179l to 179w of this title."
+      hash "f23a47a6d1a072989900dae1146fb8cfb389107a74e85aafe514692b8ad15b67"
+    }
+    provision "/us/usc/t2/s179t/b" subsection {
+      num "b" "(b)"
+      heading "Experts and consultants"
+      content "The Librarian may, in carrying out sections 179l to 179w of this title, procure temporary and intermittent services under " ["section 3109(b) of title 5" -> "/us/usc/t5/s3109/b"] ", but at rates for individuals not to exceed the daily equivalent of the maximum rate of basic pay payable for GS–15 of the General Schedule. In no case may a member of the Board or an alternate be paid as an expert or consultant under this section."
+      hash "abb3f8c7c28d850d98a552bd7fe85c5309e7c2e54911df2bdfb3a49104e2f4fb"
+    }
+    hash "fd9c2b15c4eaf05a85d4bc81f26d9652d355ec64c7561034712f672a56272e72"
+  }
+  credit "(" ["Pub. L. 104–285, title I, § 110" -> "/us/pl/104/285/tI/s110"] ", Oct. 11, 1996, " ["110 Stat. 3381" -> "/us/stat/110/3381"] ".)"
+  note "/us/usc/t2/s179t/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The General Schedule, referred to in subsec. (b), is set out under " ["section 5332 of Title 5" -> "/us/usc/t5/s5332"] ", Government Organization and Employees."
+    hash "5299e2d36adb637faf10abe72f53839a7e4fbc00b538b638eb315dd3e37c94d9"
+  }
+  layers {
+    operative "fd9c2b15c4eaf05a85d4bc81f26d9652d355ec64c7561034712f672a56272e72"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "42a3f039ee72ca6282a1ab38b3bd6834d9d86b67ba281b668040815da9a112f6"
+  }
+}

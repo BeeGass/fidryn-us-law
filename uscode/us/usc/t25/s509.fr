@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s509" {
+  within "/us/usc/t25/ch14/schVIII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s509" section {
+    num "509" "§ 509."
+    heading "Transferred"
+    status transferred
+    hash "281e1c8abb05703dc9ff6efda15a38277ff278ed20e2a40cbc64711302e384c0"
+  }
+  note "/us/usc/t25/s509/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 509 was editorially reclassified as " ["section 5209 of this title" -> "/us/usc/t25/s5209"] "."
+    hash "021b3cbd2abfb815853697131226fc47af94f23ec455dad07ddcfa68d49299c3"
+  }
+  layers {
+    operative "281e1c8abb05703dc9ff6efda15a38277ff278ed20e2a40cbc64711302e384c0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "945a3ecfc6647aaf6ce97ac3ebc4290bc69e93ac53c432892b4168f9137ca297"
+  }
+}

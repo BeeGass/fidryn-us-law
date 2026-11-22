@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t10/s921a" {
+  within "/us/usc/t10/stA/ptII/ch47/schX"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s921a" section {
+    num "921a" "§ 921a."
+    heading "Art. 121a. Fraudulent use of credit cards, debit cards, and other access devices"
+    provision "/us/usc/t10/s921a/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      chapeau "Any person subject to this chapter who, knowingly and with intent to defraud, uses—"
+      provision "/us/usc/t10/s921a/a/1" paragraph {
+        num "1" "(1)"
+        content "a stolen credit card, debit card, or other access device;"
+        hash "a9151b5b2c0dd62fd2a3bc52dd7fdaaef9cdc74b2c934d83ff2f6956bf18c4b2"
+      }
+      provision "/us/usc/t10/s921a/a/2" paragraph {
+        num "2" "(2)"
+        content "a revoked, cancelled, or otherwise invalid credit card, debit card, or other access device; or"
+        hash "ec614b35cdc40ce324952dbda92e825193d909e0e3704502b9c6706c35b622c3"
+      }
+      provision "/us/usc/t10/s921a/a/3" paragraph {
+        num "3" "(3)"
+        content "a credit card, debit card, or other access device without the authorization of a person whose authorization is required for such use;"
+        hash "e01ee723276be15c28dbefcc9957d9605ccf5b2036f07afd97ee87ac3d65b8c1"
+      }
+      continuation "to obtain money, property, services, or anything else of value shall be punished as a court-martial may direct."
+      hash "9c776d5895c5298494511c3379c145fc7bcfed32a6edb30a5572a80ffdbf022a"
+    }
+    provision "/us/usc/t10/s921a/b" subsection {
+      num "b" "(b)"
+      heading "Access Device Defined.—"
+      content "In this section (article), the term “access device” has the meaning given that term in " ["section 1029 of title 18" -> "/us/usc/t18/s1029"] "."
+      hash "d3d0c8841242a3543ffc1afdb6f0695e7598f967c44e51651b939d1705743cc8"
+    }
+    hash "dc6a35fe58e0f461401415815dfbaa9fdbd29e9af94441f78eedaa67d2b5d2e7"
+  }
+  credit "(Added " ["Pub. L. 114–328, div. E, title LX, § 5432" -> "/us/pl/114/328/dE/tLX/s5432"] ", Dec. 23, 2016, " ["130 Stat. 2951" -> "/us/stat/130/2951"] ".)"
+  note "/us/usc/t10/s921a/note/statutoryNotes/pl.114.328/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see " ["section 5542 of Pub. L. 114–328" -> "/us/pl/114/328/s5542"] " and Ex. Ord. No. 13825, set out as notes under " ["section 801 of this title" -> "/us/usc/t10/s801"] "."
+    hash "2ef3e2d43dd570cb242f816b8ce290a193f146c1a4c6879c72f554d8f6f1805e"
+  }
+  definition "/us/usc/t10/s921a/b" {
+    term "access device"
+    kind borrowed
+    words "In this section (article)"
+    basis unresolved
+    borrowed_from "/us/usc/t18/s1029"
+  }
+  layers {
+    operative "dc6a35fe58e0f461401415815dfbaa9fdbd29e9af94441f78eedaa67d2b5d2e7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4d45d4df9a6afb823a1da73ed464e31693518e603ce4c75864b22ce913f4404b"
+  }
+}

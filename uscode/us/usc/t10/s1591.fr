@@ -1,0 +1,88 @@
+edition 2
+module "/us/usc/t10/s1591" {
+  within "/us/usc/t10/stA/ptII/ch81"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1591" section {
+    num "1591" "§ 1591."
+    heading "Reimbursement for travel and transportation expenses when accompanying Members of Congress"
+    provision "/us/usc/t10/s1591/a" subsection {
+      num "a" "(a)"
+      content "Subject to subsection (b), the Secretary concerned may authorize reimbursement to a civilian employee who is accompanying a Member of Congress or a congressional employee on official travel for actual travel and transportation expenses incurred for such travel."
+      hash "71665da9c2ddf473f77c5905d52878b6e8373b781e0e01e0563009d043ca1a45"
+    }
+    provision "/us/usc/t10/s1591/b" subsection {
+      num "b" "(b)"
+      chapeau "The allowance provided in subsection (a) may be paid—"
+      provision "/us/usc/t10/s1591/b/1" paragraph {
+        num "1" "(1)"
+        content "at a rate that does not exceed the rate approved for official congressional travel; and"
+        hash "d058448bf02a05fb5926eed003e5ccfcb8f0b141fbde58d5cd97b8f06bf3ad11"
+      }
+      provision "/us/usc/t10/s1591/b/2" paragraph {
+        num "2" "(2)"
+        content "only when the travel of the member is directed or approved by the Secretary concerned."
+        hash "73080b2b8445f9a2517b5141d552ed802dc0a7945e5475acdb39d5e2a60c2e0b"
+      }
+      hash "c5f4eb01e6b5a606a1ae849518b700ef9b0bcd3421c5309051e64336fea42aba"
+    }
+    provision "/us/usc/t10/s1591/c" subsection {
+      num "c" "(c)"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1591/c/1" paragraph {
+        num "1" "(1)"
+        content "The term “Member of Congress” means a member of the Senate or the House of Representatives, a Delegate to the House of Representatives, and the Resident Commissioner from Puerto Rico."
+        hash "ff84abcc0271417e9e2f59e498f0857bbdc641f249d4e3021528a03e2f8b773f"
+      }
+      provision "/us/usc/t10/s1591/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “congressional employee” means an employee of a Member of Congress or an employee of Congress."
+        hash "fdb03009ab1f34bd722d467d7e674505e95acbc3dfa14143e1d38c158d3b848e"
+      }
+      provision "/us/usc/t10/s1591/c/3" paragraph {
+        num "3" "(3)"
+        content "The term “Secretary concerned” includes the Secretary of Defense with respect to civilian employees of the Department of Defense other than a military department."
+        hash "0b89e382c71d756ce67c1429017599e900d724ab9c457332493ea3bac3a954bc"
+      }
+      hash "e7bb5e748fa28ade0473d611490c88ac205aa3ff4fadc6db1e16a9e29232d746"
+    }
+    hash "81893980fa83d9bde6707d09e146e6419c1907fa1274dafd176eafa7471f878a"
+  }
+  credit "(Added " ["Pub. L. 100–180, div. A, title VI, § 617(b)(1)" -> "/us/pl/100/180/dA/tVI/s617/b/1"] ", Dec. 4, 1987, " ["101 Stat. 1097" -> "/us/stat/101/1097"] ".)"
+  note "/us/usc/t10/s1591/note/statutoryNotes/pl.112.239/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–180, div. A, title VI, § 617(c)" -> "/us/pl/100/180/dA/tVI/s617/c"] ", Dec. 4, 1987, " ["101 Stat. 1097" -> "/us/stat/101/1097"] ", as amended by " ["Pub. L. 112–81, div. A, title VI, § 631(f)(4)(B)" -> "/us/pl/112/81/dA/tVI/s631/f/4/B"] ", Dec. 31, 2011, " ["125 Stat. 1465" -> "/us/stat/125/1465"] "; " ["Pub. L. 112–239, div. A, title X, § 1076(a)(9)" -> "/us/pl/112/239/dA/tX/s1076/a/9"] ", Jan. 2, 2013, " ["126 Stat. 1948" -> "/us/stat/126/1948"] ", provided that:"
+    quoted "/us/pl/112/239/dA/tX/s1076/a/9" {
+      p "“Subsection (h) of " ["section 474 of title 37" -> "/us/usc/t37/s474"] ", United States Code (as added by subsection (a)), and " ["section 1591 of title 10" -> "/us/usc/t10/s1591"] ", United States Code (as added by subsection (b)), shall apply with respect to travel performed after the date of the enactment of this Act [Dec. 4, 1987].”"
+    }
+    hash "a3b9ad86d435a6165d5a1078fe05473e83ae5e03ad8b99f3b826bb40afcb337d"
+  }
+  definition "/us/usc/t10/s1591/c/1" {
+    term "Member of Congress"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1591"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1591/c/2" {
+    term "congressional employee"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1591"
+    basis enacted
+  }
+  definition "/us/usc/t10/s1591/c/3" {
+    term "Secretary concerned"
+    kind includes
+    words "In this section"
+    region "/us/usc/t10/s1591"
+    basis enacted
+  }
+  layers {
+    operative "81893980fa83d9bde6707d09e146e6419c1907fa1274dafd176eafa7471f878a"
+    enacted "48a1980bc9dff1e364c297a90e860efa706d4850482fd5159e5c56e94740b480"
+    editorial "579bdebc430afa64c6b6b2aa03142e2c56e9b8c8792059b1e8d152550b039ad0"
+  }
+}

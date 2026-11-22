@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t26/s45T" {
+  within "/us/usc/t26/stA/ch1/schA/ptIV/sptD"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s45T" section {
+    num "45T" "§ 45T."
+    heading "Auto-enrollment option for retirement savings options provided by small employers"
+    provision "/us/usc/t26/s45T/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "For purposes of section 38, in the case of an eligible employer, the retirement auto-enrollment credit determined under this section for any taxable year is an amount equal to—"
+      provision "/us/usc/t26/s45T/a/1" paragraph {
+        num "1" "(1)"
+        content "$500 for any taxable year occurring during the credit period, and"
+        hash "d9098a97b5fcbc7a23164505fb7702468aeaa2596198feac6bfa49a22b0aa197"
+      }
+      provision "/us/usc/t26/s45T/a/2" paragraph {
+        num "2" "(2)"
+        content "zero for any other taxable year."
+        hash "24fd54a1cc2a36c2768098a4739e5c8a388002689a65c11a8cadf990e1aa8882"
+      }
+      hash "abd46886f7a529a1d877bbbfc4be0f1f6cc3a62a1defd06708d09cec3621870a"
+    }
+    provision "/us/usc/t26/s45T/b" subsection {
+      num "b" "(b)"
+      heading "Credit period"
+      chapeau "For purposes of subsection (a)—"
+      provision "/us/usc/t26/s45T/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The credit period with respect to any eligible employer is the 3-taxable-year period beginning with the first taxable year for which the employer includes an eligible automatic contribution arrangement (as defined in section 414(w)(3)) in a qualified employer plan (as defined in section 4972(d)) sponsored by the employer."
+        hash "5eaec87cf89f40402fa2df1f53268600a03a840597e5a27fb4974fd012def0ec"
+      }
+      provision "/us/usc/t26/s45T/b/2" paragraph {
+        num "2" "(2)"
+        heading "Maintenance of arrangement"
+        content "No taxable year with respect to an employer shall be treated as occurring within the credit period unless the arrangement described in paragraph (1) is included in the plan for such year."
+        hash "26f8c274d437e652d3e7f89d7c1eeae667352e9e570e0bffba043d71269cb730"
+      }
+      hash "725467d5a38712695214ebd9590ef1b390209789c3fc08a59988b8bc3e5a1f06"
+    }
+    provision "/us/usc/t26/s45T/c" subsection {
+      num "c" "(c)"
+      heading "Eligible employer"
+      content "For purposes of this section, the term “eligible employer” has the meaning given such term in section 408(p)(2)(C)(i)."
+      hash "7eb47900700e0351e70a9ba28acf83384c4087490de42c2f5b05b4c40b22fbf7"
+    }
+    hash "f29cf35fc2c25e805b62f57dd405f2f1bc11d057a1c84dcc361e82b0a4ca22ae"
+  }
+  credit "(Added " ["Pub. L. 116–94, div. O, title I, § 105(a)" -> "/us/pl/116/94/dO/tI/s105/a"] ", Dec. 20, 2019, " ["133 Stat. 3148" -> "/us/stat/133/3148"] ".)"
+  note "/us/usc/t26/s45T/note/statutoryNotes/pl.116.94/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to taxable years beginning after Dec. 31, 2019, see " ["section 105(d) of Pub. L. 116–94" -> "/us/pl/116/94/s105/d"] ", set out as an Effective Date of 2019 Amendment note under " ["section 38 of this title" -> "/us/usc/t26/s38"] "."
+    hash "6b11feb64dbae5313e3e12f56c783ce8e1667a7e8ac165eaf5f533819a327b3f"
+  }
+  definition "/us/usc/t26/s45T/c" {
+    term "eligible employer"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t26/s45T"
+    basis restated
+    borrowed_words "section 408(p)(2)(C)(i)"
+  }
+  layers {
+    operative "f29cf35fc2c25e805b62f57dd405f2f1bc11d057a1c84dcc361e82b0a4ca22ae"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5cd0b1eebb2589ba86bad4ec586b316a3de019bbc8569a350e5f51cec5738631"
+  }
+}

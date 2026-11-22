@@ -1,0 +1,555 @@
+edition 2
+module "/us/usc/t29/s1391" {
+  within "/us/usc/t29/ch18/schIII/stE/pt1"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s1391" section {
+    num "1391" "§ 1391."
+    heading "Methods for computing withdrawal liability"
+    provision "/us/usc/t29/s1391/a" subsection {
+      num "a" "(a)"
+      heading "Determination of amount of unfunded vested benefits allocable to employer withdrawn from plan"
+      content "The amount of the unfunded vested benefits allocable to an employer that withdraws from a plan shall be determined in accordance with subsection (b), (c), or (d) of this section."
+      hash "64e7a34fe0385481ec0a6849d38e05b69ea673f4681b619503ea205a56aea110"
+    }
+    provision "/us/usc/t29/s1391/b" subsection {
+      num "b" "(b)"
+      heading "Factors determining computation of amount of unfunded vested benefits allocable to employer withdrawn from plan"
+      provision "/us/usc/t29/s1391/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "Except as provided in subsections (c) and (d), the amount of unfunded vested benefits allocable to an employer that withdraws is the sum of—"
+        provision "/us/usc/t29/s1391/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "the employer’s proportional share of the unamortized amount of the change in the plan’s unfunded vested benefits for plan years ending after September 25, 1980, as determined under paragraph (2),"
+          hash "9d68c5dd5349fa318f04859033905030a037023574dcfa67f8520565676e849f"
+        }
+        provision "/us/usc/t29/s1391/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "the employer’s proportional share, if any, of the unamortized amount of the plan’s unfunded vested benefits at the end of the plan year ending before September 26, 1980, as determined under paragraph (3); and"
+          hash "ca57a6f3acbbd85647117b2a74e1dd563cfac4e3bcd907c49b02eb7c194e6b87"
+        }
+        provision "/us/usc/t29/s1391/b/1/C" subparagraph {
+          num "C" "(C)"
+          content "the employer’s proportional share of the unamortized amounts of the reallocated unfunded vested benefits (if any) as determined under paragraph (4)."
+          hash "a39c46984ea3f99667dab803bd100c5a3203c682f26c5f18ac15c75634896767"
+        }
+        continuation "If the sum of the amounts determined with respect to an employer under paragraphs (2), (3), and (4) is negative, the unfunded vested benefits allocable to the employer shall be zero."
+        hash "480cc9f53eb2892ea1c8252cb03795528e26003aeb8d3199c3762f61a7e5c0ba"
+      }
+      provision "/us/usc/t29/s1391/b/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t29/s1391/b/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "An employer’s proportional share of the unamortized amount of the change in the plan’s unfunded vested benefits for plan years ending after September 25, 1980, is the sum of the employer’s proportional shares of the unamortized amount of the change in unfunded vested benefits for each plan year in which the employer has an obligation to contribute under the plan ending—"
+          provision "/us/usc/t29/s1391/b/2/A/i" clause {
+            num "i" "(i)"
+            content "after such date, and"
+            hash "17db4d86db2d1524cbdfa9c4aa90e2017b352104d4b425a5a661f53a7918268d"
+          }
+          provision "/us/usc/t29/s1391/b/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "before the plan year in which the withdrawal of the employer occurs."
+            hash "d7c2e1837a4638c0d844ee4d2b2612b19d808650dd5c96968d84342034563a3d"
+          }
+          hash "a8844e4ab585f44128e784a47f070d1f0c8d4d7a408833d14729c775ce50b96c"
+        }
+        provision "/us/usc/t29/s1391/b/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "The change in a plan’s unfunded vested benefits for a plan year is the amount by which—"
+          provision "/us/usc/t29/s1391/b/2/B/i" clause {
+            num "i" "(i)"
+            content "the unfunded vested benefits at the end of the plan year; exceeds"
+            hash "d6ca7695476ee2e5e3adaa65f3f201fb6aa9d5d4039a615c993b68eadd0c51f3"
+          }
+          provision "/us/usc/t29/s1391/b/2/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "the sum of—"
+            provision "/us/usc/t29/s1391/b/2/B/ii/I" subclause {
+              num "I" "(I)"
+              content "the unamortized amount of the unfunded vested benefits for the last plan year ending before September 26, 1980, and"
+              hash "b368399db8fd72f87f909d4c45303128e74604bb35a4033b7f2710f0400d4795"
+            }
+            provision "/us/usc/t29/s1391/b/2/B/ii/II" subclause {
+              num "II" "(II)"
+              content "the sum of the unamortized amounts of the change in unfunded vested benefits for each plan year ending after September 25, 1980, and preceding the plan year for which the change is determined."
+              hash "0859596153d03f4907ed5ba1c69b8d7b969476cc1a8d12c30dda01f7499c6845"
+            }
+            hash "3b73bb643a64ab6dfb5ae95e9157a661411f7b6dea302d78dd4c981e8d6463b4"
+          }
+          hash "dbb693180574d2a9dfe4a7795bb27c88e4f6dde995fe8605902ae4738a0d9553"
+        }
+        provision "/us/usc/t29/s1391/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "The unamortized amount of the change in a plan’s unfunded vested benefits with respect to a plan year is the change in unfunded vested benefits for the plan year, reduced by 5 percent of such change for each succeeding plan year."
+          hash "1407cfa73e038cbe950522c1dd5e5e76f2cef8811d78393bba33cf5c9d9c534b"
+        }
+        provision "/us/usc/t29/s1391/b/2/D" subparagraph {
+          num "D" "(D)"
+          content "The unamortized amount of the unfunded vested benefits for the last plan year ending before September 26, 1980, is the amount of the unfunded vested benefits as of the end of that plan year reduced by 5 percent of such amount for each succeeding plan year."
+          hash "37f7ecf5450f5b800b8e3fb9449f2634dd58fa018710e3d27c8969450600b2c6"
+        }
+        provision "/us/usc/t29/s1391/b/2/E" subparagraph {
+          num "E" "(E)"
+          chapeau "An employer’s proportional share of the unamortized amount of a change in unfunded vested benefits is the product of—"
+          provision "/us/usc/t29/s1391/b/2/E/i" clause {
+            num "i" "(i)"
+            content "the unamortized amount of such change (as of the end of the plan year preceding the plan year in which the employer withdraws); multiplied by"
+            hash "6a8fac785f0f86f26898cfa815db294f6a54a4f3dff91ab090b8bb4f21117413"
+          }
+          provision "/us/usc/t29/s1391/b/2/E/ii" clause {
+            num "ii" "(ii)"
+            chapeau "a fraction—"
+            provision "/us/usc/t29/s1391/b/2/E/ii/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the sum of the contributions required to be made under the plan by the employer for the year in which such change arose and for the 4 preceding plan years, and"
+              hash "cdb752e7c9023d5ea8b3d1e5bfa2329ee95331f0a95a7371ef71a16fa39b5e4d"
+            }
+            provision "/us/usc/t29/s1391/b/2/E/ii/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the sum for the plan year in which such change arose and the 4 preceding plan years of all contributions made by employers who had an obligation to contribute under the plan for the plan year in which such change arose reduced by the contributions made in such years by employers who had withdrawn from the plan in the year in which the change arose."
+              hash "d7975e20d3462e96313333dd4326a0509eb5b316a7c3b9302071e827a698f3b6"
+            }
+            hash "54b5499495102017c7bfe37b83a3b9f986de84ec3eab6fff6e5e7dc8136bbe3f"
+          }
+          hash "497f426dc2730fc5e4763ea94c277f4170bda533b2252302ea69ee38cd455b07"
+        }
+        hash "d23effbe2cc2b0cb36af67b8b575d868522deb7736e3e5f8c774b73dd01cb7ea"
+      }
+      provision "/us/usc/t29/s1391/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "An employer’s proportional share of the unamortized amount of the plan’s unfunded vested benefits for the last plan year ending before September 26, 1980, is the product of—"
+        provision "/us/usc/t29/s1391/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "such unamortized amount; multiplied by—"
+          hash "7de1e8d1f95a3b7f8c31174d4b3f1c83f484f553548de25e43eb73138088f193"
+        }
+        provision "/us/usc/t29/s1391/b/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "a fraction—"
+          provision "/us/usc/t29/s1391/b/3/B/i" clause {
+            num "i" "(i)"
+            content "the numerator of which is the sum of all contributions required to be made by the employer under the plan for the most recent 5 plan years ending before September 26, 1980, and"
+            hash "7529f53da6c33ce6e7dd4c8fedd33c729a014a99abdb9c177b679a253a992682"
+          }
+          provision "/us/usc/t29/s1391/b/3/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "the denominator of which is the sum of all contributions made for the most recent 5 plan years ending before September 26, 1980, by all employers—"
+            provision "/us/usc/t29/s1391/b/3/B/ii/I" subclause {
+              num "I" "(I)"
+              content "who had an obligation to contribute under the plan for the first plan year ending on or after such date, and"
+              hash "39de6e5c687eff53262f697d4f055d68b8f00f61abdb63247b59193219f98e08"
+            }
+            provision "/us/usc/t29/s1391/b/3/B/ii/II" subclause {
+              num "II" "(II)"
+              content "who had not withdrawn from the plan before such date."
+              hash "bdc45a628aadb9bc5283b72999cb0f8e16670c359d767140d80f23e2c109c7aa"
+            }
+            hash "e5d7942e892cbe42993674efb06d81b4f35f2f4ef9caacb85bc6261f796e21a3"
+          }
+          hash "dd921b256dea824f6ec5b8bb59e4d3eb1f9508f2ff74bc8c1e603c071997a384"
+        }
+        hash "f0d1932710eec9a7fb66074e04dfc68f4762f94534098cb4988689d0c2c1d7a8"
+      }
+      provision "/us/usc/t29/s1391/b/4" paragraph {
+        num "4" "(4)"
+        provision "/us/usc/t29/s1391/b/4/A" subparagraph {
+          num "A" "(A)"
+          content "An employer’s proportional share of the unamortized amount of the reallocated unfunded vested benefits is the sum of the employer’s proportional share of the unamortized amount of the reallocated unfunded vested benefits for each plan year ending before the plan year in which the employer withdrew from the plan."
+          hash "6a8172a95ba5fce567136ed62c9087ab52d53ed84316199c939a292c3419c11f"
+        }
+        provision "/us/usc/t29/s1391/b/4/B" subparagraph {
+          num "B" "(B)"
+          chapeau "Except as otherwise provided in regulations prescribed by the corporation, the reallocated unfunded vested benefits for a plan year is the sum of—"
+          provision "/us/usc/t29/s1391/b/4/B/i" clause {
+            num "i" "(i)"
+            content "any amount which the plan sponsor determines in that plan year to be uncollectible for reasons arising out of cases or proceedings under title 11, or similar proceedings." mark "1" 1
+            hash "11d86768d1af537a7b03e0ced5446c43aab8c3f9f8c568cb566901efa552956b"
+          }
+          provision "/us/usc/t29/s1391/b/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "any amount which the plan sponsor determines in that plan year will not be assessed as a result of the operation of section 1389, 1399(c)(1)(B), or 1405 of this title against an employer to whom a notice described in " ["section 1399 of this title" -> "/us/usc/t29/s1399"] " has been sent, and"
+            hash "d33d9f8066a11c1a986fda6463ab7fd6d94c26e4720e09442bf3295cb32f1aff"
+          }
+          provision "/us/usc/t29/s1391/b/4/B/iii" clause {
+            num "iii" "(iii)"
+            content "any amount which the plan sponsor determines to be uncollectible or unassessable in that plan year for other reasons under standards not inconsistent with regulations prescribed by the corporation."
+            hash "31b171b4a6742e9e81104c4bb0d831b37ce1dd0d4e3258eb22f91660be076de4"
+          }
+          hash "ef25e55c457e9d41196ee17e18f027d9798445273840f9708bfb2112500e887c"
+        }
+        provision "/us/usc/t29/s1391/b/4/C" subparagraph {
+          num "C" "(C)"
+          content "The unamortized amount of the reallocated unfunded vested benefits with respect to a plan year is the reallocated unfunded vested benefits for the plan year, reduced by 5 percent of such reallocated unfunded vested benefits for each succeeding plan year."
+          hash "2c751be8584f61275f8d2e1e400fd7314865226ff7f7ca45cca83fef675ddade"
+        }
+        provision "/us/usc/t29/s1391/b/4/D" subparagraph {
+          num "D" "(D)"
+          chapeau "An employer’s proportional share of the unamortized amount of the reallocated unfunded vested benefits with respect to a plan year is the product of—"
+          provision "/us/usc/t29/s1391/b/4/D/i" clause {
+            num "i" "(i)"
+            content "the unamortized amount of the reallocated unfunded vested benefits (as of the end of the plan year preceding the plan year in which the employer withdraws); multiplied by"
+            hash "bc092e47a7d97d7ab0b787a98d34cff3535a75d5448a756c6c77eafb3e6a9c8b"
+          }
+          provision "/us/usc/t29/s1391/b/4/D/ii" clause {
+            num "ii" "(ii)"
+            content "the fraction defined in paragraph (2)(E)(ii)."
+            hash "991798fd7682c8a2322934f0475ed9599ccf305901b508567b0edd80e86b34b9"
+          }
+          hash "95523d21b6580366a27871f39d1e06b76e6a9a3ddbbeee13ba93868f6ebc549b"
+        }
+        hash "590e7e6b885de6776f0b8b4fb4eb9a31b583a7830b5d1a772ab16533a6a45a35"
+      }
+      hash "4b28110de2f398fd1364159f78d6f362b74340e2af05be87e7166d5624872e80"
+    }
+    provision "/us/usc/t29/s1391/c" subsection {
+      num "c" "(c)"
+      heading "Amendment of multiemployer plan for determination respecting amount of unfunded vested benefits allocable to employer withdrawn from plan; factors determining computation of amount"
+      provision "/us/usc/t29/s1391/c/1" paragraph {
+        num "1" "(1)"
+        content "A multiemployer plan, other than a plan which primarily covers employees in the building and construction industry, may be amended to provide that the amount of unfunded vested benefits allocable to an employer that withdraws from the plan is an amount determined under paragraph (2), (3), (4), or (5) of this subsection, rather than under subsection (b) or (d). A plan described in " ["section 1383(b)(1)(B)(i) of this title" -> "/us/usc/t29/s1383/b/1/B/i"] " (relating to the building and construction industry) may be amended, to the extent provided in regulations prescribed by the corporation, to provide that the amount of the unfunded vested benefits allocable to an employer not described in " ["section 1383(b)(1)(A) of this title" -> "/us/usc/t29/s1383/b/1/A"] " shall be determined in a manner different from that provided in subsection (b)."
+        hash "8601553c6da9af996e34ac824439905949bb326dd00a4c2f7cd472bcf148951b"
+      }
+      provision "/us/usc/t29/s1391/c/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t29/s1391/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "The amount of the unfunded vested benefits allocable to any employer under this paragraph is the sum of the amounts determined under subparagraphs (B) and (C)."
+          hash "83bc4bda65c0d9e8050796d6eb8a5d763b9590f3b4204fd6179912bf1117b269"
+        }
+        provision "/us/usc/t29/s1391/c/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "The amount determined under this subparagraph is the product of—"
+          provision "/us/usc/t29/s1391/c/2/B/i" clause {
+            num "i" "(i)"
+            content "the plan’s unfunded vested benefits as of the end of the last plan year ending before September 26, 1980, reduced as if those obligations were being fully amortized in level annual installments over 15 years beginning with the first plan year ending on or after such date; multiplied by"
+            hash "c9f0eaea55f7f23dc5415e3133e7a2fe08825894d364514fbe217f2c52205e2f"
+          }
+          provision "/us/usc/t29/s1391/c/2/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "a fraction—"
+            provision "/us/usc/t29/s1391/c/2/B/ii/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the sum of all contributions required to be made by the employer under the plan for the last 5 plan years ending before September 26, 1980, and"
+              hash "4bee2c15c23620783239ddd9a3566ac700c7b2b0036a25ec423b4fa889955ff3"
+            }
+            provision "/us/usc/t29/s1391/c/2/B/ii/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the sum of all contributions made for the last 5 plan years ending before September 26, 1980, by all employers who had an obligation to contribute under the plan for the first plan year ending after September 25, 1980, and who had not withdrawn from the plan before such date."
+              hash "313b0f49bb426ff7bfe629dbf07f6f741edfe718b8b9a276fe0542bc37a170e1"
+            }
+            hash "b9ffde3a314aa9f81eab3d531f100ea1a904dd5d4929eff3dd929e3592e56d46"
+          }
+          hash "7a6edf4471c6bb91bcc2649835a8b0032ff4068749b9210fa3b65e8698c06cb2"
+        }
+        provision "/us/usc/t29/s1391/c/2/C" subparagraph {
+          num "C" "(C)"
+          chapeau "The amount determined under this subparagraph is the product of—"
+          provision "/us/usc/t29/s1391/c/2/C/i" clause {
+            num "i" "(i)"
+            chapeau "an amount equal to—"
+            provision "/us/usc/t29/s1391/c/2/C/i/I" subclause {
+              num "I" "(I)"
+              content "the plan’s unfunded vested benefits as of the end of the plan year preceding the plan year in which the employer withdraws, less"
+              hash "4849244e5cbdc13f27034ebd6ccaa40a88196e87a0d92edfb0ff0a5913d13d2d"
+            }
+            provision "/us/usc/t29/s1391/c/2/C/i/II" subclause {
+              num "II" "(II)"
+              content "the sum of the value as of such date of all outstanding claims for withdrawal liability which can reasonably be expected to be collected, with respect to employers withdrawing before such plan year, and that portion of the amount determined under subparagraph (B)(i) which is allocable to employers who have an obligation to contribute under the plan in the plan year preceding the plan year in which the employer withdraws and who also had an obligation to contribute under the plan for the first plan year ending after September 25, 1980; multiplied by"
+              hash "337e73afbabd13b05f417d493870f475ff936e70ff1d314c9b2a141275954d40"
+            }
+            hash "dd68cbcc2ca22ff095893cb09fb7690db9b5af88b25b0816d273d365df8f8e49"
+          }
+          provision "/us/usc/t29/s1391/c/2/C/ii" clause {
+            num "ii" "(ii)"
+            chapeau "a fraction—"
+            provision "/us/usc/t29/s1391/c/2/C/ii/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the total amount required to be contributed under the plan by the employer for the last 5 plan years ending before the date on which the employer withdraws, and"
+              hash "a724ffd9db7c17da54f198183a13857f4afc783088bb183007e3e4e81fd2b1f1"
+            }
+            provision "/us/usc/t29/s1391/c/2/C/ii/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the total amount contributed under the plan by all employers for the last 5 plan years ending before the date on which the employer withdraws, increased by the amount of any employer contributions owed with respect to earlier periods which were collected in those plan years, and decreased by any amount contributed by an employer who withdrew from the plan under this part during those plan years."
+              hash "ac6d37a889bf38a32e19a4d5fa2f08f89be0ca0e100ec7c138e2b1bf0bb6a228"
+            }
+            hash "2af963766155c073efb648c649ebcb0e0ce3bd1e6fb189d11aae11cdc9a001d0"
+          }
+          hash "921fb9423d3fe2e69f8adbe38ba0a2499079ee9b8471b01381ee3c567c9688cf"
+        }
+        provision "/us/usc/t29/s1391/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "The corporation may by regulation permit adjustments in any denominator under this section, consistent with the purposes of this subchapter, where such adjustment would be appropriate to ease administrative burdens of plan sponsors in calculating such denominators."
+          hash "bd5c88b0a9dd88a0536a7b3fe43d232b746501878504d306a11726df82300ace"
+        }
+        hash "ed842f842246fa40005319429be5287859fe47c0163895152c32e5f31144806b"
+      }
+      provision "/us/usc/t29/s1391/c/3" paragraph {
+        num "3" "(3)"
+        chapeau "The amount of the unfunded vested benefits allocable to an employer under this paragraph is the product of—"
+        provision "/us/usc/t29/s1391/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "the plan’s unfunded vested benefits as of the end of the plan year preceding the plan year in which the employer withdraws, less the value as of the end of such year of all outstanding claims for withdrawal liability which can reasonably be expected to be collected from employers withdrawing before such year; multiplied by"
+          hash "54503f932faf5d8b08394ef12eec5099a57e61871b620214fe510bf2124a257a"
+        }
+        provision "/us/usc/t29/s1391/c/3/B" subparagraph {
+          num "B" "(B)"
+          chapeau "a fraction—"
+          provision "/us/usc/t29/s1391/c/3/B/i" clause {
+            num "i" "(i)"
+            content "the numerator of which is the total amount required to be contributed by the employer under the plan for the last 5 plan years ending before the withdrawal, and"
+            hash "3e354edb0a488f526afb14eefc26b7369a8dbf7e73448b1e2786382513784ac0"
+          }
+          provision "/us/usc/t29/s1391/c/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "the denominator of which is the total amount contributed under the plan by all employers for the last 5 plan years ending before the withdrawal, increased by any employer contributions owed with respect to earlier periods which were collected in those plan years, and decreased by any amount contributed to the plan during those plan years by employers who withdrew from the plan under this section during those plan years."
+            hash "ca14ecf990fc1c6dd511d82396407677e0c9e6295437211d8b7449d6307570b7"
+          }
+          hash "6d8e248b13e6f3e600cfd1792b6fdbbe172773ba1658692614ed0211fc76083b"
+        }
+        hash "f801cf391aff852a24dc86b36ad21693535cdeb1e597c8252d52faa5bf532e28"
+      }
+      provision "/us/usc/t29/s1391/c/4" paragraph {
+        num "4" "(4)"
+        provision "/us/usc/t29/s1391/c/4/A" subparagraph {
+          num "A" "(A)"
+          chapeau "The amount of the unfunded vested benefits allocable to an employer under this paragraph is equal to the sum of—"
+          provision "/us/usc/t29/s1391/c/4/A/i" clause {
+            num "i" "(i)"
+            content "the plan’s unfunded vested benefits which are attributable to participants’ service with the employer (determined as of the end of the plan year preceding the plan year in which the employer withdraws), and"
+            hash "1608262529716631aa0ca58998113d2c2b9986662f5ece268fb479d9de3bc0e5"
+          }
+          provision "/us/usc/t29/s1391/c/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "the employer’s proportional share of any unfunded vested benefits which are not attributable to service with the employer or other employers who are obligated to contribute under the plan in the plan year preceding the plan year in which the employer withdraws (determined as of the end of the plan year preceding the plan year in which the employer withdraws)."
+            hash "a60a7e75353b45b39f29b24013b48eeea68d932bdac7a43459997d676efc1d33"
+          }
+          hash "0121a78c36004d3faaa2f722adfbdefb29658da4ffdc60007b30e3fde2172397"
+        }
+        provision "/us/usc/t29/s1391/c/4/B" subparagraph {
+          num "B" "(B)"
+          content "The plan’s unfunded vested benefits which are attributable to participants’ service with the employer is the amount equal to the value of nonforfeitable benefits under the plan which are attributable to participants’ service with such employer (determined under plan rules not inconsistent with regulations of the corporation) decreased by the share of plan assets determined under subparagraph (C) which is allocated to the employer as provided under subparagraph (D)."
+          hash "4685c1bb8c83f126cfda0c5dab85a2460b602384f5bda43497799cdf9479d903"
+        }
+        provision "/us/usc/t29/s1391/c/4/C" subparagraph {
+          num "C" "(C)"
+          chapeau "The value of plan assets determined under this subparagraph is the value of plan assets allocated to nonforfeitable benefits which are attributable to service with the employers who have an obligation to contribute under the plan in the plan year preceding the plan year in which the employer withdraws, which is determined by multiplying—"
+          provision "/us/usc/t29/s1391/c/4/C/i" clause {
+            num "i" "(i)"
+            content "the value of the plan assets as of the end of the plan year preceding the plan year in which the employer withdraws, by"
+            hash "7e790083c6debb5cdad3d522bdc438fd4e48505188924c31dde0a19afa158625"
+          }
+          provision "/us/usc/t29/s1391/c/4/C/ii" clause {
+            num "ii" "(ii)"
+            chapeau "a fraction—"
+            provision "/us/usc/t29/s1391/c/4/C/ii/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the value of nonforfeitable benefits which are attributable to service with such employers, and"
+              hash "31303753d14154aa0d41675966a26abe854a4a450db7e33bd3d72e43e1b338fb"
+            }
+            provision "/us/usc/t29/s1391/c/4/C/ii/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the value of all nonforfeitable benefits under the plan"
+              hash "0aa2589b2e52cd0033b7cb3ae333f9dd4da29830a5ad712b3ee026a888c87144"
+            }
+            continuation "as of the end of the plan year."
+            hash "316ff73120dedd8f85fc29d7870ed56cf5f277ad33e90be72514b7ce954b3d52"
+          }
+          hash "39317357f0c4467e4270183be378c22c70f18dc3037c9df996c0984d410ef0bf"
+        }
+        provision "/us/usc/t29/s1391/c/4/D" subparagraph {
+          num "D" "(D)"
+          chapeau "The share of plan assets, determined under subparagraph (C), which is allocated to the employer shall be determined in accordance with one of the following methods which shall be adopted by the plan by amendment:"
+          provision "/us/usc/t29/s1391/c/4/D/i" clause {
+            num "i" "(i)"
+            chapeau "by multiplying the value of plan assets determined under subparagraph (C) by a fraction—"
+            provision "/us/usc/t29/s1391/c/4/D/i/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the value of the nonforfeitable benefits which are attributable to service with the employer, and"
+              hash "a2661acc5705f6ae2b7f603850e36f48322aefa740d87886749ca0913b45b05e"
+            }
+            provision "/us/usc/t29/s1391/c/4/D/i/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the value of the nonforfeitable benefits which are attributable to service with all employers who have an obligation to contribute under the plan in the plan year preceding the plan year in which the employer withdraws;"
+              hash "9e440678222cf16c2b8e6cb00272fee5842a22440caac579bf90b2f41d56ec9a"
+            }
+            hash "a36caf5bb483d566dd1c91fc80f04dea617220e19a790ff333dac2728bec6305"
+          }
+          provision "/us/usc/t29/s1391/c/4/D/ii" clause {
+            num "ii" "(ii)"
+            chapeau "by multiplying the value of plan assets determined under subparagraph (C) by a fraction—"
+            provision "/us/usc/t29/s1391/c/4/D/ii/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the sum of all contributions (accumulated with interest) which have been made to the plan by the employer for the plan year preceding the plan year in which the employer withdraws and all preceding plan years; and"
+              hash "82cf0f571321b00f82b522472d0cbd66e66418f6f4e5fa83ec569dc668a89b50"
+            }
+            provision "/us/usc/t29/s1391/c/4/D/ii/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the sum of all contributions (accumulated with interest) which have been made to the plan (for the plan year preceding the plan year in which the employer withdraws and all preceding plan years) by all employers who have an obligation to contribute to the plan for the plan year preceding the plan year in which the employer withdraws; or"
+              hash "b3c1cec0c7610ad1cb8c825f428bbdf59a85d6bd9b676deb1c6c7cb75d32298f"
+            }
+            hash "f5698413c616f3062bab32841c8419784a4461bf922ac845287a6bd8396a7bb8"
+          }
+          provision "/us/usc/t29/s1391/c/4/D/iii" clause {
+            num "iii" "(iii)"
+            chapeau "by multiplying the value of plan assets under subparagraph (C) by a fraction—"
+            provision "/us/usc/t29/s1391/c/4/D/iii/I" subclause {
+              num "I" "(I)"
+              content "the numerator of which is the amount determined under clause (ii)(I) of this subparagraph, less the sum of benefit payments (accumulated with interest) made to participants (and their beneficiaries) for the plan years described in such clause (ii)(I) which are attributable to service with the employer; and"
+              hash "fde735d5b2911444693f5680060cbe5e458c90220b1963fa3049e1c791b246db"
+            }
+            provision "/us/usc/t29/s1391/c/4/D/iii/II" subclause {
+              num "II" "(II)"
+              content "the denominator of which is the amount determined under clause (ii)(II) of this subparagraph, reduced by the sum of benefit payments (accumulated with interest) made to participants (and their beneficiaries) for the plan years described in such clause (ii)(II) which are attributable to service with respect to the employers described in such clause (ii)(II)."
+              hash "5010ae8030bd09306cacb8dc56ca56844d153e65c881d83e5e827239ba8f9cd4"
+            }
+            hash "e914eedc715a04bec6dfbd85cc04484790d4c860e5356da436a81bededbd14b0"
+          }
+          hash "680d479e2b8903e86bb55daf2c5f3212cb2cd14ad687b79b241de7e77c63e780"
+        }
+        provision "/us/usc/t29/s1391/c/4/E" subparagraph {
+          num "E" "(E)"
+          chapeau "The amount of the plan’s unfunded vested benefits for a plan year preceding the plan year in which an employer withdraws, which is not attributable to service with employers who have an obligation to contribute under the plan in the plan year preceding the plan year in which such employer withdraws, is equal to—"
+          provision "/us/usc/t29/s1391/c/4/E/i" clause {
+            num "i" "(i)"
+            chapeau "an amount equal to—"
+            provision "/us/usc/t29/s1391/c/4/E/i/I" subclause {
+              num "I" "(I)"
+              content "the value of all nonforfeitable benefits under the plan at the end of such plan year, reduced by"
+              hash "ddaaf9d19b778bff023cd24f025b675c5b2fef33d115587c8b96928b06ba52c7"
+            }
+            provision "/us/usc/t29/s1391/c/4/E/i/II" subclause {
+              num "II" "(II)"
+              content "the value of nonforfeitable benefits under the plan at the end of such plan year which are attributable to participants’ service with employers who have an obligation to contribute under the plan for such plan year; reduced by"
+              hash "1945bb07e1f319d41c2fe38df67c2e091dd695af060dd3704a882eb3fa1492ac"
+            }
+            hash "cce8e9972e6c97d7a9a8f4d840c02971c3bf95373bed6a4b3c6b658815bfd8ec"
+          }
+          provision "/us/usc/t29/s1391/c/4/E/ii" clause {
+            num "ii" "(ii)"
+            chapeau "an amount equal to—"
+            provision "/us/usc/t29/s1391/c/4/E/ii/I" subclause {
+              num "I" "(I)"
+              content "the value of the plan assets as of the end of such plan year, reduced by"
+              hash "79147481ffb83d6ff9bfe62c5b4977ee64c5af8d2a9588d33f0d5420c5520d67"
+            }
+            provision "/us/usc/t29/s1391/c/4/E/ii/II" subclause {
+              num "II" "(II)"
+              content "the value of plan assets as of the end of such plan year as determined under subparagraph (C); reduced by"
+              hash "0533be5184a1630e3e268aa8f1ba963d8e691215786730b41d25a2c6bd570406"
+            }
+            hash "42630595e6567807a7b03ecdd504437a9d9e4e6ba786611381a8a97fa3c2b600"
+          }
+          provision "/us/usc/t29/s1391/c/4/E/iii" clause {
+            num "iii" "(iii)"
+            content "the value of all outstanding claims for withdrawal liability which can reasonably be expected to be collected with respect to employers withdrawing before the year preceding the plan year in which the employer withdraws."
+            hash "379f339585ebec44c3bdc5360c5d28e3e49d7b2bd34f0e1292d86986386c80e2"
+          }
+          hash "9858f6d4e84adef03ad8752edd15dfc7f274fc90faf4dc7ce5f52113f7457d06"
+        }
+        provision "/us/usc/t29/s1391/c/4/F" subparagraph {
+          num "F" "(F)"
+          content "The employer’s proportional share described in subparagraph (A)(ii) for a plan year is the amount determined under subparagraph (E) for the employer, but not in excess of an amount which bears the same ratio to the sum of the amounts determined under subparagraph (E) for all employers under the plan as the amount determined under subparagraph (C) for the employer bears to the sum of the amounts determined under subparagraph (C) for all employers under the plan."
+          hash "49afdc70fb01f070e3d9e75874f79ff19ffbf523cf1231b79be428e83a8d2cba"
+        }
+        provision "/us/usc/t29/s1391/c/4/G" subparagraph {
+          num "G" "(G)"
+          content "The corporation may prescribe by regulation other methods which a plan may adopt for allocating assets to determine the amount of the unfunded vested benefits attributable to service with the employer and to determine the employer’s share of unfunded vested benefits not attributable to service with employers who have an obligation to contribute under the plan in the plan year in which the employer withdraws."
+          hash "4db6f2fd6fac914a2b2230035dd92ad475ba4fef0cac8fa09a299e954cd4e543"
+        }
+        hash "f5ab828570617bfd6cdc1ec359d48f22e260e64807b800e0f9ed4356c051e246"
+      }
+      provision "/us/usc/t29/s1391/c/5" paragraph {
+        num "5" "(5)"
+        provision "/us/usc/t29/s1391/c/5/A" subparagraph {
+          num "A" "(A)"
+          content "The corporation shall prescribe by regulation a procedure by which a plan may, by amendment, adopt any other alternative method for determining an employer’s allocable share of unfunded vested benefits under this section, subject to the approval of the corporation based on its determination that adoption of the method by the plan would not significantly increase the risk of loss to plan participants and beneficiaries or to the corporation."
+          hash "b03c746c23b471adb554a9bff6a0fa344bff0851c48f30be847de6854881800d"
+        }
+        provision "/us/usc/t29/s1391/c/5/B" subparagraph {
+          num "B" "(B)"
+          content "The corporation may prescribe by regulation standard approaches for alternative methods, other than those set forth in the preceding paragraphs of this subsection, which a plan may adopt under subparagraph (A), for which the corporation may waive or modify the approval requirements of subparagraph (A). Any alternative method shall provide for the allocation of substantially all of a plan’s unfunded vested benefits among employers who have an obligation to contribute under the plan."
+          hash "0c9cb4cb199930374e738d5afabf52e970636eabcf88d75479a2906d71e1fec7"
+        }
+        provision "/us/usc/t29/s1391/c/5/C" subparagraph {
+          num "C" "(C)"
+          content "Unless the corporation by regulation provides otherwise, a plan may be amended to provide that a period of more than 5 but not more than 10 plan years may be used for determining the numerator and denominator of any fraction which is used under any method authorized under this section for determining an employer’s allocable share of unfunded vested benefits under this section."
+          hash "d9bea51587ad9580b2511007fc46c677542de996cac2c09bf48f3b9bd40603e4"
+        }
+        provision "/us/usc/t29/s1391/c/5/D" subparagraph {
+          num "D" "(D)"
+          content "The corporation may by regulation permit adjustments in any denominator under this section, consistent with the purposes of this subchapter, where such adjustment would be appropriate to ease administrative burdens of plan sponsors in calculating such denominators."
+          hash "bd5c88b0a9dd88a0536a7b3fe43d232b746501878504d306a11726df82300ace"
+        }
+        provision "/us/usc/t29/s1391/c/5/E" subparagraph {
+          num "E" "(E)"
+          heading "Fresh start option.—"
+          content "Notwithstanding paragraph (1), a plan may be amended to provide that the withdrawal liability method described in subsection (b) shall be applied by substituting the plan year which is specified in the amendment and for which the plan has no unfunded vested benefits for the plan year ending before September 26, 1980."
+          hash "c5a2f89441b37021c64727b735c6a41460e256a423122d90cd535ef2b83536ed"
+        }
+        hash "6c011dcd36cf5052cc43ef4c10dc4837770d2dee0d9f3a18ede62fdbc32c5367"
+      }
+      hash "23abfa1b17eefa6e603977a4ffd88de5831fd1ae7d38fe9f5f98241ce4ed6362"
+    }
+    provision "/us/usc/t29/s1391/d" subsection {
+      num "d" "(d)"
+      heading "Method of calculating allocable share of employer of unfunded vested benefits set forth in subsection (c)(3); applicability of certain statutory provisions"
+      provision "/us/usc/t29/s1391/d/1" paragraph {
+        num "1" "(1)"
+        content "The method of calculating an employer’s allocable share of unfunded vested benefits set forth in subsection (c)(3) shall be the method for calculating an employer’s allocable share of unfunded vested benefits under a plan to which " ["section 404(c) of title 26" -> "/us/usc/t26/s404/c"] ", or a continuation of such a plan, applies, unless the plan is amended to adopt another method authorized under subsection (b) or (c)."
+        hash "61cad35773c4aa578e4d165836325d045cb36be6d9858422eb832702fbd1c743"
+      }
+      provision "/us/usc/t29/s1391/d/2" paragraph {
+        num "2" "(2)"
+        content "Sections 1384, 1389, 1399(c)(1)(B), and 1405 of this title shall not apply with respect to the withdrawal of an employer from a plan described in paragraph (1) unless the plan is amended to provide that any of such sections apply."
+        hash "f099da7b1591318e529121ee670bf1668f0322bb0784eec026859f951e8b3d0e"
+      }
+      hash "3ccf9a7495ade4001efc4b23098c8b570b734209691b0fedd7a2b4f18f943faa"
+    }
+    provision "/us/usc/t29/s1391/e" subsection {
+      num "e" "(e)"
+      heading "Reduction of liability of withdrawn employer in case of transfer of liabilities to another plan incident to withdrawal or partial withdrawal of employer"
+      content "In the case of a transfer of liabilities to another plan incident to an employer’s withdrawal or partial withdrawal, the withdrawn employer’s liability under this part shall be reduced in an amount equal to the value, as of the end of the last plan year ending on or before the date of the withdrawal, of the transferred unfunded vested benefits."
+      hash "b45a6e4271edf3fa959ee930b0eb43504e7cc59045d06f127c6d0362da4d0cf6"
+    }
+    provision "/us/usc/t29/s1391/f" subsection {
+      num "f" "(f)"
+      heading "Computations applicable in case of withdrawal following merger of multiemployer plans"
+      content "In the case of a withdrawal following a merger of multiemployer plans, subsection (b), (c), or (d) shall be applied in accordance with regulations prescribed by the corporation; except that, if a withdrawal occurs in the first plan year beginning after a merger of multiemployer plans, the determination under this section shall be made as if each of the multiemployer plans had remained separate plans."
+      hash "a15189d3bc66664af490304cf9bd452e5f5e291dcc61fba49a56f60825a61a64"
+    }
+    hash "b2749c93e0eb3f2bda6223144a1bca76412b2bf017740f01e6a0a33d4bd2f3c6"
+  }
+  credit "(" ["Pub. L. 93–406, title IV, § 4211" -> "/us/pl/93/406/tIV/s4211"] ", as added " ["Pub. L. 96–364, title I, § 104(2)" -> "/us/pl/96/364/tI/s104/2"] ", Sept. 26, 1980, " ["94 Stat. 1226" -> "/us/stat/94/1226"] "; amended " ["Pub. L. 98–369, div. A, title V, § 558(b)(1)(A)" -> "/us/pl/98/369/dA/tV/s558/b/1/A"] ", (B), July 18, 1984, " ["98 Stat. 899" -> "/us/stat/98/899"] "; " ["Pub. L. 101–239, title VII, § 7891(a)(1)" -> "/us/pl/101/239/tVII/s7891/a/1"] ", Dec. 19, 1989, " ["103 Stat. 2445" -> "/us/stat/103/2445"] "; " ["Pub. L. 109–280, title II, § 204(c)(2)" -> "/us/pl/109/280/tII/s204/c/2"] ", Aug. 17, 2006, " ["120 Stat. 887" -> "/us/stat/120/887"] ".)"
+  note "/us/usc/t29/s1391/note/editorialNotes/pl.109.280/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Subsec. (c)(5)(E). " ["Pub. L. 109–280" -> "/us/pl/109/280"] " added subpar. (E)."
+    p "1989—Subsec. (d)(1). " ["Pub. L. 101–239" -> "/us/pl/101/239"] " substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”, which for purposes of codification was translated as “title 26” thus requiring no change in text."
+    p "1984—Subsec. (b). " ["Pub. L. 98–369, § 558(b)(1)(A)" -> "/us/pl/98/369/s558/b/1/A"] ", (B), substituted “September 25, 1980” for “April 28, 1980” in pars. (1)(A) and (2)(A), (B)(ii)(II), and “September 26, 1980” for “April 29, 1980” in pars. (1)(B) and (2)(B)(ii)(I), (D), and in par. (3) in provisions preceding subpar. (A) and in subpar. (B)(i), (ii)."
+    p "Subsec. (c)(2). " ["Pub. L. 98–369, § 558(b)(1)(A)" -> "/us/pl/98/369/s558/b/1/A"] ", (B), substituted “September 25, 1980” for “April 28, 1980” in subpars. (B)(ii)(II) and (C)(i)(II) and “September 26, 1980” for “April 29, 1980” in subpar. (B)(i), (ii)(I), (II)."
+    hash "4821dead0a199d7d22a9437b52a61906945e8cf34607ac63dd27000cf3da2f4d"
+  }
+  note "/us/usc/t29/s1391/note/statutoryNotes/pl.109.280/effective-date-of-2006-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2006 Amendment"
+    p "Amendment by " ["Pub. L. 109–280" -> "/us/pl/109/280"] " applicable with respect to plan withdrawals occurring on or after Jan. 1, 2007, see " ["section 204(c)(3) of Pub. L. 109–280" -> "/us/pl/109/280/s204/c/3"] ", set out as a note under " ["section 1390 of this title" -> "/us/usc/t29/s1390"] "."
+    hash "449fc3b461b59327eaeaedc5adf3ceee21cc1397de75da11f9000c2c94568fd8"
+  }
+  note "/us/usc/t29/s1391/note/statutoryNotes/pl.101.239/effective-date-of-1989-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1989 Amendment"
+    p "Amendment by " ["Pub. L. 101–239" -> "/us/pl/101/239"] " effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, " ["Pub. L. 99–514" -> "/us/pl/99/514"] ", to which such amendment relates, see " ["section 7891(f) of Pub. L. 101–239" -> "/us/pl/101/239/s7891/f"] ", set out as a note under " ["section 1002 of this title" -> "/us/usc/t29/s1002"] "."
+    hash "3931cd50e5ec22075159c60cf976ab2a2e1c305640141b2c2732986d9c18aade"
+  }
+  footnote 1 "1" {
+    p "So in original. The period probably should be a comma."
+  }
+  layers {
+    operative "b2749c93e0eb3f2bda6223144a1bca76412b2bf017740f01e6a0a33d4bd2f3c6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a2671003388fd2eda035b8f19159127d7fc2fd0ecf0d138d7d370b545df844a0"
+  }
+}

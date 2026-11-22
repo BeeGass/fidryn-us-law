@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t31/s103" {
+  within "/us/usc/t31/stI/ch1"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s103" section {
+    num "103" "§ 103."
+    heading "United States"
+    content "In this title, “United States”, when used in a geographic sense, means the States of the United States and the District of Columbia."
+    hash "72ecd74b3e31c71c0137040d3a699ce62090f7da02039e0db319c1ce52cabaec"
+  }
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 877" -> "/us/stat/96/877"] ".)"
+  note "/us/usc/t31/s103/note/ungrouped/nolaw/h.0276b014fe35f6c8" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised Section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "103"
+        td "(no source)."
+        td ""
+      }
+    }
+    p "The section is included to avoid the necessity for defining “United States” each time it is used in the revised title."
+    hash "0276b014fe35f6c852717460e8952af730d1caceeb9ea2a48babfa933e502287"
+  }
+  definition "/us/usc/t31/s103" {
+    term "United States"
+    kind means
+    words "In this title"
+    condition "when used in a geographic sense"
+    region "/us/usc/t31"
+    basis enacted
+  }
+  layers {
+    operative "72ecd74b3e31c71c0137040d3a699ce62090f7da02039e0db319c1ce52cabaec"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4e9c1faf058714bdb4bde17d17ec73027513ab9733d7837ced4d6dc608a3d031"
+  }
+}

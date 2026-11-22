@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t37/ch11" {
+  within "/us/usc/t37"
+  source "usc37.xml"
+  positive_law true
+  container "/us/usc/t37/ch11" chapter {
+    num "11" "CHAPTER 11—"
+    heading "PAYMENTS TO MENTALLY INCOMPETENT PERSONS"
+    member "/us/usc/t37/s601"
+    member "/us/usc/t37/s602"
+    member "/us/usc/t37/s603"
+    member "/us/usc/t37/s604"
+    hash "2bd37c56d357624f7fd85b2ff25eaa5f47725143fd24128869d9e5b9c2a421b2"
+  }
+  note "/us/usc/t37/ch11/note/editorialNotes/pl.101.510/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1990—" ["Pub. L. 101–510, div. A, title XIV, § 1484(f)(1)" -> "/us/pl/101/510/dA/tXIV/s1484/f/1"] ", Nov. 5, 1990, " ["104 Stat. 1717" -> "/us/stat/104/1717"] ", revised chapter heading so as to appear in all capital letters."
+    hash "1e83a888cc73b7a8c638954a2cb0601ee2ba1f9ee76a53b65c5d15d47f8f522d"
+  }
+  layers {
+    operative "2bd37c56d357624f7fd85b2ff25eaa5f47725143fd24128869d9e5b9c2a421b2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7b91f12932dc5e536a5d9e0916900fe9ecbaf5e683fc2d1a89b4914899aa1d8e"
+  }
+}

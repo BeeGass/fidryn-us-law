@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t2/s931" {
+  within "/us/usc/t2/ch20A"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s931" section {
+    num "931" "§ 931."
+    heading "Purpose"
+    content "The purpose of this chapter is to reestablish a statutory procedure to enforce a rule of budget neutrality on new revenue and direct spending legislation."
+    hash "924a8e98aaa8b0bf7d5a677499d9852605f283ec3cae4bac9e86afcc0acfa405"
+  }
+  credit "(" ["Pub. L. 111–139, title I, § 2" -> "/us/pl/111/139/tI/s2"] ", Feb. 12, 2010, " ["124 Stat. 8" -> "/us/stat/124/8"] ".)"
+  note "/us/usc/t2/s931/note/editorialNotes/pl.111.139/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this title”, meaning title I of " ["Pub. L. 111–139" -> "/us/pl/111/139"] ", Feb. 12, 2010, " ["124 Stat. 8" -> "/us/stat/124/8"] ", which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out below and Tables."
+    hash "9c1105cfc96573eb3120261b9a8c02a9cbb7e61d53a6298e015ea56c8294dba2"
+  }
+  note "/us/usc/t2/s931/note/statutoryNotes/pl.111.139/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 111–139, title I, § 1" -> "/us/pl/111/139/tI/s1"] ", Feb. 12, 2010, " ["124 Stat. 8" -> "/us/stat/124/8"] ", provided that:"
+    quoted "/us/pl/111/139/tI/s1" {
+      p "“This title [enacting this chapter and amending sections 639, 900, 905, and 906 of this title] may be cited as the ‘Statutory Pay-As-You-Go Act of 2010’.”"
+    }
+    hash "bc25540a47cb9446b40456a2ad1a593e3cf437bcf2eb7fb781288abf05bc910c"
+  }
+  layers {
+    operative "924a8e98aaa8b0bf7d5a677499d9852605f283ec3cae4bac9e86afcc0acfa405"
+    enacted "67f7e1f5cd4b12dd8b3b83fb0dc8ee74fa28747db0daf844c4508bdc5c3da7c8"
+    editorial "826c213cad3a33b24458a96ca44bb97085497f13788e68529d2f8f2ec7cb7d7d"
+  }
+}

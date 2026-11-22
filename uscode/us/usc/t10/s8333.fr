@@ -1,0 +1,129 @@
+edition 2
+module "/us/usc/t10/s8333" {
+  within "/us/usc/t10/stC/ptII/ch841"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s8333" section {
+    num "8333" "§ 8333."
+    heading "Computation of retired and retainer pay"
+    provision "/us/usc/t10/s8333/a" subsection {
+      num "a" "(a)"
+      content {
+        p "The monthly retired pay or retainer pay of a member entitled to such pay under this chapter or under section 8470 or 8372 of this title is computed in accordance with the following table."
+        table {
+          head {
+            th "Formula"
+            th {
+              p "For"
+              p "sections"
+            }
+            th {
+              p "Column 1"
+              p "Take"
+            }
+            th {
+              p "Column 2"
+              p "Multiply by"
+            }
+          }
+          body {
+            td "A"
+            td {
+              p "8325(a)"
+              p "6326"
+            }
+            td "Retired pay base computed under section 1406(d) or 1407"
+            td "Retired pay multiplier prescribed under section 1409 for the years of service that may be credited to the member under section 1405."
+          }
+          body {
+            td "B"
+            td {
+              p "8323"
+              p "8325(b)"
+              p "8470"
+              p "8372"
+            }
+            td "Retired pay base computed under section 1406(d) or 1407"
+            td "Retired pay multiplier prescribed under section 1409 for the years of service that may be credited to him under section 1405."
+          }
+          body {
+            td "C"
+            td "8330"
+            td "Retainer pay base computed under section 1406(d) or 1407"
+            td "Retainer pay multiplier prescribed under section 1409 for the years of service that may be credited to him under section 1405."
+          }
+        }
+      }
+      hash "e32c18d4bc8ad404d3196014c1092b3555494280edb28b660c472d16be07eef2"
+    }
+    provision "/us/usc/t10/s8333/b" subsection {
+      num "b" "(b)"
+      provision "/us/usc/t10/s8333/b/1" paragraph {
+        num "1" "(1)"
+        content "Retired pay or retainer pay computed under this section, if not a multiple of $1, shall be rounded to the next lower multiple of $1."
+        hash "e6fb24ec66224871f1db33f0d55e0107e171a3ecbd7e756fa66fdd2aa2aaab3b"
+      }
+      provision "/us/usc/t10/s8333/b/2" paragraph {
+        num "2" "(2)"
+        content "References in the table in subsection (a) are to sections of this title."
+        hash "1ecc5763632cf5129d2670b46b8e421192e647a0ea8bd319c12a76fda8b81d84"
+      }
+      hash "5bdc194851ef6afaa66799418bd511a33481e8562c16fbe09b324e3e091f5da3"
+    }
+    provision "/us/usc/t10/s8333/c" subsection {
+      num "c" "(c)"
+      content "In the case of a Reserve enlisted member whose grade upon transfer to the Fleet Reserve or Fleet Marine Corps Reserve is determined under " ["section 8336 of this title" -> "/us/usc/t10/s8336"] " and who first became a member of a uniformed service before September 8, 1980, the retainer pay base of the member (notwithstanding " ["section 1406(a)(1) of this title" -> "/us/usc/t10/s1406/a/1"] ") is the amount of the monthly basic pay of the grade in which the member is so transferred (determined based upon the rates of basic pay applicable on the date of the member’s transfer), and that amount shall be used for the purposes of the table in subsection (a) rather than the amount computed under " ["section 1406(d) of this title" -> "/us/usc/t10/s1406/d"] "."
+      hash "339f73869ba34246690d25ce833fffc06c0c4738b729a909ef14e20d677fa921"
+    }
+    hash "1378eb63dc538d6dadf7fc605a1a845c7c26d488ea997e819c518e51aa492234"
+  }
+  credit "(Added " ["Pub. L. 98–94, title IX, § 922(a)(10)(A)" -> "/us/pl/98/94/tIX/s922/a/10/A"] ", Sept. 24, 1983, " ["97 Stat. 641" -> "/us/stat/97/641"] ", § 6333; amended " ["Pub. L. 99–348, title II, § 203(a)" -> "/us/pl/99/348/tII/s203/a"] ", July 1, 1986, " ["100 Stat. 695" -> "/us/stat/100/695"] "; " ["Pub. L. 103–337, div. A, title VI, § 635(b)" -> "/us/pl/103/337/dA/tVI/s635/b"] ", Oct. 5, 1994, " ["108 Stat. 2789" -> "/us/stat/108/2789"] "; " ["Pub. L. 104–106, div. A, title XV, § 1503(b)(3)" -> "/us/pl/104/106/dA/tXV/s1503/b/3"] ", Feb. 10, 1996, " ["110 Stat. 512" -> "/us/stat/110/512"] "; " ["Pub. L. 104–201, div. A, title V, § 532(d)(2)" -> "/us/pl/104/201/dA/tV/s532/d/2"] ", Sept. 23, 1996, " ["110 Stat. 2520" -> "/us/stat/110/2520"] "; " ["Pub. L. 109–163, div. A, title V, § 509(d)(2)" -> "/us/pl/109/163/dA/tV/s509/d/2"] ", Jan. 6, 2006, " ["119 Stat. 3231" -> "/us/stat/119/3231"] "; " ["Pub. L. 110–181, div. A, title VI, § 646(a)" -> "/us/pl/110/181/dA/tVI/s646/a"] ", Jan. 28, 2008, " ["122 Stat. 160" -> "/us/stat/122/160"] "; renumbered § 8333 and amended " ["Pub. L. 115–232, div. A, title VIII" -> "/us/pl/115/232/dA/tVIII"] ", §§ 807(b)(15), 809(a), Aug. 13, 2018, " ["132 Stat. 1836" -> "/us/stat/132/1836"] ", 1840.)"
+  note "/us/usc/t10/s8333/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232, § 807(b)(15)" -> "/us/pl/115/232/s807/b/15"] ", renumbered " ["section 6333 of this title" -> "/us/usc/t10/s6333"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 115–232, § 809(a)" -> "/us/pl/115/232/s809/a"] ", substituted “section 8470 or 8372” for “section 6970 or 6383” in introductory provisions and, under “For sections” column in table, substituted “8325(a)” for “6325(a)” and “8326” for “6326” in Formula A, “8323” for “6323”, “8325(b)” for “6325(b)”, “8470” for “6970”, and “8372” for “6383” in Formula B, and “8330” for “6330” in Formula C."
+    p "Subsec. (c). " ["Pub. L. 115–232, § 809(a)" -> "/us/pl/115/232/s809/a"] ", substituted “section 8336” for “section 6336”."
+    p "2008—Subsec. (a). " ["Pub. L. 110–181" -> "/us/pl/110/181"] " substituted “Retired pay multiplier prescribed under section 1409 for the years of service that may be credited to the member under section 1405.” for “75 percent.” in Formula A under Column 2 in table."
+    p "2006—Subsec. (a). " ["Pub. L. 109–163" -> "/us/pl/109/163"] " inserted “6970 or” after “section” in text and “6970” below “6325(b)” in Formula B under “For sections” column in table."
+    p "1996—Subsec. (a). " ["Pub. L. 104–106" -> "/us/pl/104/106"] " struck out first period after “section 1405” in Formula C under Column 2 in table."
+    p "Subsec. (c). " ["Pub. L. 104–201" -> "/us/pl/104/201"] " added subsec. (c)."
+    p "1994—Subsec. (a). " ["Pub. L. 103–337" -> "/us/pl/103/337"] " substituted “the years of service that may be credited to him under section 1405.” for “his years of active service in the armed forces” in Formula C under Column 2 in table."
+    p "1986—" ["Pub. L. 99–348" -> "/us/pl/99/348"] " amended section generally, designating existing provision as subsec. (b)(1), substituting “under this section” for “under this chapter”, and adding subsecs. (a) and (b)(2)."
+    hash "58e2a651c2347882b57b2e69321507650a0ad2866c0e184bd3b5f2a4c1528cce"
+  }
+  note "/us/usc/t10/s8333/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  note "/us/usc/t10/s8333/note/statutoryNotes/pl.110.181/effective-date-of-2008-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2008 Amendment"
+    p "Amendment by " ["Pub. L. 110–181" -> "/us/pl/110/181"] " effective as of Jan. 1, 2007, and applicable with respect to retired pay and retainer pay payable on or after that date, see " ["section 646(c) of Pub. L. 110–181" -> "/us/pl/110/181/s646/c"] ", set out as a note under " ["section 1402 of this title" -> "/us/usc/t10/s1402"] "."
+    hash "597bf14e9dea72cda31e584198657c836a18c3736e18c81db366d54b09990b57"
+  }
+  note "/us/usc/t10/s8333/note/statutoryNotes/pl.103.337/effective-date-of-1994-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1994 Amendment"
+    p "Amendment by " ["Pub. L. 103–337" -> "/us/pl/103/337"] " applicable to computation of retired pay of any enlisted member who retires on or after Oct. 5, 1994, to computation of retainer pay of any enlisted member who is transferred to Fleet Reserve or Fleet Marine Corps Reserve on or after Oct. 5, 1994, and to recomputation of retired pay of any enlisted member who is advanced on retired list on or after Oct. 5, 1994, see " ["section 635(e) of Pub. L. 103–337" -> "/us/pl/103/337/s635/e"] ", set out as a note under " ["section 1405 of this title" -> "/us/usc/t10/s1405"] "."
+    hash "e4ef764922d386d85753e330b5b110905e5e997e2e8591fab39818d1606cd097"
+  }
+  note "/us/usc/t10/s8333/note/statutoryNotes/pl.98.94/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1983, see " ["section 922(e) of Pub. L. 98–94" -> "/us/pl/98/94/s922/e"] ", set out as an Effective Date of 1983 Amendment note under " ["section 1401 of this title" -> "/us/usc/t10/s1401"] "."
+    hash "7a80d44ea0a24a6df97ddadece45b6409949ce5d2d12451baab0e402ad5d9bb0"
+  }
+  layers {
+    operative "1378eb63dc538d6dadf7fc605a1a845c7c26d488ea997e819c518e51aa492234"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8ea92077bdf2859351fe02648f22accf042764b673c051d0b9663be555ed1415"
+  }
+}

@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t38/s5506" {
+  within "/us/usc/t38/ptIV/ch55"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s5506" section {
+    num "5506" "§ 5506."
+    heading "Definition of “fiduciary”"
+    chapeau "For purposes of this chapter and chapter 61 of this title, the term “fiduciary” means—"
+    provision "/us/usc/t38/s5506/1" paragraph {
+      num "1" "(1)"
+      content "a person who is a guardian, curator, conservator, committee, or person legally vested with the responsibility or care of a claimant (or a claimant’s estate) or of a beneficiary (or a beneficiary’s estate); or"
+      hash "02c087995cded9b2e08bbcc92203a16a292893f6a4c18ee32468dccfa3969d0f"
+    }
+    provision "/us/usc/t38/s5506/2" paragraph {
+      num "2" "(2)"
+      content "any other person having been appointed in a representative capacity to receive money paid under any of the laws administered by the Secretary for the use and benefit of a minor, incompetent, or other beneficiary."
+      hash "e382a075354bd726af0b596aaae8f86300db095a8fbd1c96b0e6b0f7183ead9e"
+    }
+    hash "89a0213fca459f9e485c4541473ee165ddc659c7a8df69bd6fcbf8f30d33dcc6"
+  }
+  credit "(Added " ["Pub. L. 108–454, title V, § 501(a)(1)" -> "/us/pl/108/454/tV/s501/a/1"] ", Dec. 10, 2004, " ["118 Stat. 3617" -> "/us/stat/118/3617"] ".)"
+  note "/us/usc/t38/s5506/note/statutoryNotes/pl.108.454/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the first day of the seventh month beginning after Dec. 10, 2004, see " ["section 507(a) of Pub. L. 108–454" -> "/us/pl/108/454/s507/a"] ", set out as an Effective Date of 2004 Amendment note under " ["section 5312 of this title" -> "/us/usc/t38/s5312"] "."
+    hash "a255db82762c4da5ba2ec9a6f19e965c08abc96e6015b54018fe63a289ea2805"
+  }
+  definition "/us/usc/t38/s5506" {
+    term "fiduciary"
+    kind means
+    words "For purposes of this chapter and chapter 61 of this title"
+    basis unresolved
+  }
+  layers {
+    operative "89a0213fca459f9e485c4541473ee165ddc659c7a8df69bd6fcbf8f30d33dcc6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e417f119b63efd0696bf4c2eb79c48d0218031a37833e09fe3e359c13222ba80"
+  }
+}

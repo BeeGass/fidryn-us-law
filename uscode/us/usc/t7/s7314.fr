@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s7314" {
+  within "/us/usc/t7/ch100/schVII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7314" section {
+    num "7314" "§ 7314."
+    heading "Reports"
+    provision "/us/usc/t7/s7314/a" subsection {
+      num "a" "(a)"
+      heading "Report on initial review"
+      content "Not later than June 1, 1998, the Commission shall submit to the President, the Committee on Agriculture of the House of Representatives, and the Committee on Agriculture, Nutrition, and Forestry of the Senate a report containing the results of the initial review conducted under " ["section 7313(a) of this title" -> "/us/usc/t7/s7313/a"] "."
+      hash "d5ee6055cb4e9eaddf6d9bfae08f5b80c4f83341580228e048f6ad38a857ab72"
+    }
+    provision "/us/usc/t7/s7314/b" subsection {
+      num "b" "(b)"
+      heading "Report on subsequent review"
+      content "Not later than January 1, 2001, the Commission shall submit to the President and the congressional committees specified in subsection (a) a report containing the results of the subsequent review conducted under " ["section 7313(b) of this title" -> "/us/usc/t7/s7313/b"] "."
+      hash "6939f67784c38c032b9a8e3464c41adc79d92c890e5ad6bbc909175212efcaa1"
+    }
+    hash "d8c2e09c35d8a0de0c7e3e828037f34ad59e37dc4ec7f9a501c30e0713020b85"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 184" -> "/us/pl/104/127/tI/s184"] ", Apr. 4, 1996, " ["110 Stat. 940" -> "/us/stat/110/940"] ".)"
+  layers {
+    operative "d8c2e09c35d8a0de0c7e3e828037f34ad59e37dc4ec7f9a501c30e0713020b85"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "06c36412a705cd888abb404899aa76c2c6e9b45eb4b469a78dbf9197159c92dc"
+  }
+}

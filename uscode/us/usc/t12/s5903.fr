@@ -1,0 +1,1174 @@
+edition 2
+module "/us/usc/t12/s5903" {
+  within "/us/usc/t12/ch56"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5903" section {
+    num "5903" "§ 5903."
+    heading "Requirements for issuing payment stablecoins"
+    provision "/us/usc/t12/s5903/a" subsection {
+      num "a" "(a)"
+      heading "Standards for the issuance of payment stablecoins"
+      provision "/us/usc/t12/s5903/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "A permitted payment stablecoin issuer shall—"
+        provision "/us/usc/t12/s5903/a/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "maintain identifiable reserves backing the outstanding payment stablecoins of the permitted payment stablecoin issuer on an at least 1 to 1 basis, with reserves comprising—"
+          provision "/us/usc/t12/s5903/a/1/A/i" clause {
+            num "i" "(i)"
+            content "United States coins and currency (including Federal Reserve notes) or money standing to the credit of an account with a Federal Reserve Bank;"
+            hash "86cd3f4e71f677ffdcebe04001b569740ff62a43571821a6179aac6036046607"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "funds held as demand deposits (or other deposits that may be withdrawn upon request at any time) or insured shares at an insured depository institution (including any foreign branches or agents, including correspondent banks, of an insured depository institution), subject to limitations established by the Corporation and the National Credit Union Administration, as applicable, to address safety and soundness risks of such insured depository institution;"
+            hash "dd6f1f03e80455e1471fd8eeeb65d67c09abd976a40d9515459e18b41b39a8d0"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/iii" clause {
+            num "iii" "(iii)"
+            chapeau "Treasury bills, notes, or bonds—"
+            provision "/us/usc/t12/s5903/a/1/A/iii/I" subclause {
+              num "I" "(I)"
+              content "with a remaining maturity of 93 days or less; or"
+              hash "c05d8412d3a64a36a78e134e1233b8ee9cd95e3e4946fa40c4faaff02e6a570c"
+            }
+            provision "/us/usc/t12/s5903/a/1/A/iii/II" subclause {
+              num "II" "(II)"
+              content "issued with a maturity of 93 days or less;"
+              hash "572bbfe7213d282070e2f6ba4cdd4155fc840f6301136d4731908feed0b61d92"
+            }
+            hash "6bf0e86b7e42184611ef3ff324cd15e9def3bff4f90e585842c075fb4d2d0345"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/iv" clause {
+            num "iv" "(iv)"
+            content "money received under repurchase agreements, with the permitted payment stablecoin issuer acting as a seller of securities and with an overnight maturity, that are backed by Treasury bills with a maturity of 93 days or less;"
+            hash "c64f51b3e26dd78e2f6f48c14366b66075f45f4f5bb5f819ac83372c8d470b1b"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/v" clause {
+            num "v" "(v)"
+            chapeau "reverse repurchase agreements, with the permitted payment stablecoin issuer acting as a purchaser of securities and with an overnight maturity, that are collateralized by Treasury notes, bills, or bonds on an overnight basis, subject to overcollateralization in line with standard market terms, that are—"
+            provision "/us/usc/t12/s5903/a/1/A/v/I" subclause {
+              num "I" "(I)"
+              content "tri-party;"
+              hash "a6ad3e1addd4c4d2889bc977037f2b423178428178d7a19d35bc659c3e060b45"
+            }
+            provision "/us/usc/t12/s5903/a/1/A/v/II" subclause {
+              num "II" "(II)"
+              content "centrally cleared through a clearing agency registered with the Securities and Exchange Commission; or"
+              hash "9a3960d143da647f7a6acaff2c82f4dc81d242862f11feee5828832c45790dc8"
+            }
+            provision "/us/usc/t12/s5903/a/1/A/v/III" subclause {
+              num "III" "(III)"
+              content "bilateral with a counterparty that the issuer has determined to be adequately creditworthy even in the event of severe market stress;"
+              hash "dfa64f2732d4e34ddd7483396a1ba4d6893f8f1964430aabdb235ccb7a368187"
+            }
+            hash "14268b0b5dd8bcf4ce4434f80bbfb978a233e60b8c58c694c95eefd28ef2eaae"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/vi" clause {
+            num "vi" "(vi)"
+            content "securities issued by an investment company registered under " ["section 80a–8(a) of title 15" -> "/us/usc/t15/s80a–8/a"] ", or other registered Government money market fund, and that are invested solely in underlying assets described in clauses (i) through (v);"
+            hash "8856f2f1d45c252612840009a816554c107ef5e3032d9bffa21dbf362da641b0"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/vii" clause {
+            num "vii" "(vii)"
+            content "any other similarly liquid Federal Government-issued asset approved by the primary Federal payment stablecoin regulator, in consultation with the State payment stablecoin regulator, if applicable, of the permitted payment stablecoin issuer; or"
+            hash "4b64d1e9057fe2db16bb7c4a0a0082a0c8b808d87ed6ba32351e3f4714626f98"
+          }
+          provision "/us/usc/t12/s5903/a/1/A/viii" clause {
+            num "viii" "(viii)"
+            content "any reserve described in clause" mark "1" 1 " (i) through (iii) or clause" mark "1" 1 " (vi) through (vii) in tokenized form, provided that such reserves comply with all applicable laws and regulations;"
+            hash "bcc4b2f14438071fd884ca28dc472b0bef0f648c5f5beaa91aef9a641e92dd22"
+          }
+          hash "0002aa247e6ea1b752aa9ee48e9f81e9d10fc2766ff735cff3f33a437f04ca2f"
+        }
+        provision "/us/usc/t12/s5903/a/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "publicly disclose the issuer’s redemption policy, which shall—"
+          provision "/us/usc/t12/s5903/a/1/B/i" clause {
+            num "i" "(i)"
+            content "establish clear and conspicuous procedures for timely redemption of outstanding payment stablecoins, provided that any discretionary limitations on timely redemptions can only be imposed by a State qualified payment stablecoin regulator, the Corporation, the Comptroller, or the Board, consistent with " ["section 5906 of this title" -> "/us/usc/t12/s5906"] "; and"
+            hash "69190f88d05900408beba7887afacda86652ffdaa0031dada19246ca8de17ea2"
+          }
+          provision "/us/usc/t12/s5903/a/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "publicly, clearly, and conspicuously disclose in plain language all fees associated with purchasing or redeeming the payment stablecoins, provided that such fees can only be changed upon not less than 7 days’ prior notice to consumers; and"
+            hash "6441e39d1739b729e82b19b1527d0030b1a5a76dc364333a7dd1b47ab2112a78"
+          }
+          hash "6dd7aa84a48f0fb12b0a5719fb4e27a9e71b0d1065f55bbf24eff39803590f3e"
+        }
+        provision "/us/usc/t12/s5903/a/1/C" subparagraph {
+          num "C" "(C)"
+          chapeau "publish the monthly composition of the issuer’s reserves on the website of the issuer, containing—"
+          provision "/us/usc/t12/s5903/a/1/C/i" clause {
+            num "i" "(i)"
+            content "the total number of outstanding payment stablecoins issued by the issuer; and"
+            hash "af8f09b8c270e6c90d355ad26934a530ff46431ecaaab9cf6da835600cc6cf06"
+          }
+          provision "/us/usc/t12/s5903/a/1/C/ii" clause {
+            num "ii" "(ii)"
+            content "the amount and composition of the reserves described in subparagraph (A), including the average tenor and geographic location of custody of each category of reserve instruments."
+            hash "9e79c32ad8b568d194bd267431756b719978012503f26285af9179347d70ee97"
+          }
+          hash "c0b0b6b512c5887e8785e1346b59be6d78591eebb1b92410b4d65420404b2626"
+        }
+        hash "1e16986b21d5a3612050920bf9ca05a4113eda0d00bb76daea5b6d734e08cc1e"
+      }
+      provision "/us/usc/t12/s5903/a/2" paragraph {
+        num "2" "(2)"
+        heading "Prohibition on rehypothecation"
+        chapeau "Reserves required under paragraph (1)(A) may not be pledged, rehypothecated, or reused by the permitted payment stablecoin issuer, either directly or indirectly, except for the purpose of—"
+        provision "/us/usc/t12/s5903/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "satisfying margin obligations in connection with investments in permitted reserves under clauses (iv) and (v) of paragraph (1)(A);"
+          hash "86347c0332763d381eae8ad12cee4a2286d5b35f8788848f4adb38147f0757cc"
+        }
+        provision "/us/usc/t12/s5903/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "satisfying obligations associated with the use, receipt, or provision of standard custodial services; or"
+          hash "1753f07c567412508716b2df77ebbcf6f527c0fb4c3944cdc70dd0665fd6af4c"
+        }
+        provision "/us/usc/t12/s5903/a/2/C" subparagraph {
+          num "C" "(C)"
+          chapeau "creating liquidity to meet reasonable expectations of requests to redeem payment stablecoins, such that reserves in the form of Treasury bills may be sold as purchased securities for repurchase agreements with a maturity of 93 days or less, provided that either—"
+          provision "/us/usc/t12/s5903/a/2/C/i" clause {
+            num "i" "(i)"
+            content "the repurchase agreements are cleared by a clearing agency registered with the Securities and Exchange Commission; or"
+            hash "7f1af50b076133dc8be2ce43354b3cecfc30b5dc5d049b659184047082115aa6"
+          }
+          provision "/us/usc/t12/s5903/a/2/C/ii" clause {
+            num "ii" "(ii)"
+            content "the permitted payment stablecoin issuer receives the prior approval of its primary Federal payment stablecoin regulator or State payment stablecoin regulator, as applicable."
+            hash "5ab3d6e126deeb261bb371c0926e5d21aa22ce9a129af832758654d78d0e030c"
+          }
+          hash "da687b260091b3b8b06eb79e0e1b2c13dda2fce5bb5d3bcac529be8f1b235659"
+        }
+        hash "1a035d52ad98da530e647a6768e6e4ef6c3f3e4869881a2a783215a2bd9ec565"
+      }
+      provision "/us/usc/t12/s5903/a/3" paragraph {
+        num "3" "(3)"
+        heading "Monthly certification; examination of reports by registered public accounting firm"
+        provision "/us/usc/t12/s5903/a/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "A permitted payment stablecoin issuer shall, each month, have the information disclosed in the previous month-end report required under paragraph (1)(D)" mark "2" 2 " examined by a registered public accounting firm."
+          hash "94ae040b24dfcfd94cef4a9a458696bbcd0fe44f36fbe95888768815b27d628b"
+        }
+        provision "/us/usc/t12/s5903/a/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Certification"
+          chapeau "Each month, the Chief Executive Officer and Chief Financial Officer of a permitted payment stablecoin issuer shall submit a certification as to the accuracy of the monthly report to, as applicable—"
+          provision "/us/usc/t12/s5903/a/3/B/i" clause {
+            num "i" "(i)"
+            content "the primary Federal payment stablecoin regulator of the permitted payment stablecoin issuer; or"
+            hash "e56c8a7644d955f5c2db3537763379b904b12398c3279332d45227161877142e"
+          }
+          provision "/us/usc/t12/s5903/a/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "the State payment stablecoin regulator of the permitted payment stablecoin issuer."
+            hash "621c4b561c5ead349e01c3a4a3e37c64720a631c3e2a869bf072fee2c4ebe64f"
+          }
+          hash "4208d4ee75540ae34e694f18fd57d5a1093aca0865cb6bd17f18cfb8f0b892f6"
+        }
+        provision "/us/usc/t12/s5903/a/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Criminal penalty"
+          content "Any person who submits a certification required under subparagraph (B) knowing that such certification is false shall be subject to the same criminal penalties as those set forth under " ["section 1350(c) of title 18" -> "/us/usc/t18/s1350/c"] "."
+          hash "62dc5cb5979604e78b229205a0bc13bc7d862415130db8bdeecc959bf5514d35"
+        }
+        hash "169426b70692bab3f0a2be4634ddfdda3b81ae4f60d5bab7db4c4fb782500df2"
+      }
+      provision "/us/usc/t12/s5903/a/4" paragraph {
+        num "4" "(4)"
+        heading "Capital, liquidity, and risk management requirements"
+        provision "/us/usc/t12/s5903/a/4/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "The primary Federal payment stablecoin regulators shall, or in the case of a State qualified payment stablecoin issuer, the State payment stablecoin regulator shall, consistent with " ["section 5913 of this title" -> "/us/usc/t12/s5913"] ", issue regulations implementing—"
+          provision "/us/usc/t12/s5903/a/4/A/i" clause {
+            num "i" "(i)"
+            chapeau "capital requirements applicable to permitted payment stablecoin issuers that—"
+            provision "/us/usc/t12/s5903/a/4/A/i/I" subclause {
+              num "I" "(I)"
+              content "are tailored to the business model and risk profile of permitted payment stablecoin issuers;"
+              hash "87229a0079d37a91ed4fd72ded0b25674d26c9dbf3e8c30cf773421707f18acb"
+            }
+            provision "/us/usc/t12/s5903/a/4/A/i/II" subclause {
+              num "II" "(II)"
+              content "do not exceed requirements that are sufficient to ensure the ongoing operations of permitted payment stablecoin issuers; and"
+              hash "4fbb812c127357b94e15274c0c553ac5656794739adbbe2507d6f0036e117d7f"
+            }
+            provision "/us/usc/t12/s5903/a/4/A/i/III" subclause {
+              num "III" "(III)"
+              content "in the case of the primary Federal payment stablecoin regulators, if the primary Federal payment stablecoin regulators determine that a capital buffer is necessary to ensure the ongoing operations of permitted payment stablecoin issuers, may include capital buffers that are tailored to the business model and risk profile of permitted payment stablecoin issuers;"
+              hash "30faa0224efa011bf8c04c25562cf4a27355262886f2d514abe1ec874e61261d"
+            }
+            hash "38bf3c3fed91bbd014283d080267d8ebff16296dc159056854450b35dcd027b9"
+          }
+          provision "/us/usc/t12/s5903/a/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "the liquidity standard under paragraph (1)(A);"
+            hash "cc496d5d4e9cc1563dcd2299aeb17f5142ceef99b34fc486ec014e27dcac8f0e"
+          }
+          provision "/us/usc/t12/s5903/a/4/A/iii" clause {
+            num "iii" "(iii)"
+            chapeau "reserve asset diversification, including deposit concentration at banking institutions, and interest rate risk management standards applicable to permitted payment stablecoin issuers that—"
+            provision "/us/usc/t12/s5903/a/4/A/iii/I" subclause {
+              num "I" "(I)"
+              content "are tailored to the business model and risk profile of permitted payment stablecoin issuers; and"
+              hash "61e17b758aa6a4e85e352064f0668220987397813712b197f1ab6369e5adb0b7"
+            }
+            provision "/us/usc/t12/s5903/a/4/A/iii/II" subclause {
+              num "II" "(II)"
+              content "do not exceed standards that are sufficient to ensure the ongoing operations of permitted payment stablecoin issuers; and"
+              hash "e717dec85445c860a531ec0abf4769b8534bf563815129e56aea4ad73ffcf42f"
+            }
+            hash "b0e68f020a17efe7102fa2cc01efdece57b52180ac89ffbb8d97beb24626f163"
+          }
+          provision "/us/usc/t12/s5903/a/4/A/iv" clause {
+            num "iv" "(iv)"
+            chapeau "appropriate operational, compliance, and information technology risk management principles-based requirements and standards, including Bank Secrecy Act and sanctions compliance standards, that—"
+            provision "/us/usc/t12/s5903/a/4/A/iv/I" subclause {
+              num "I" "(I)"
+              content "are tailored to the business model and risk profile of permitted payment stablecoin issuers; and"
+              hash "61e17b758aa6a4e85e352064f0668220987397813712b197f1ab6369e5adb0b7"
+            }
+            provision "/us/usc/t12/s5903/a/4/A/iv/II" subclause {
+              num "II" "(II)"
+              content "are consistent with applicable law."
+              hash "3e132d6ee50ecf1398a9756634f4353f38324ab6f5f1ffa956956e98566d2ac1"
+            }
+            hash "cd7bfeb7077bbc4580f5a97cacb442e0e7a81d77436cf51d0658ced423991249"
+          }
+          hash "cb09d15426e7e1a7fa36f0cae57f829464af5bf77d6d5c4fe4bafe027e72027e"
+        }
+        provision "/us/usc/t12/s5903/a/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Rule of construction"
+          chapeau "Nothing in this paragraph shall be construed to limit—"
+          provision "/us/usc/t12/s5903/a/4/B/i" clause {
+            num "i" "(i)"
+            content "the authority of the primary Federal payment stablecoin regulators, in prescribing standards under this paragraph, to tailor or differentiate among issuers on an individual basis or by category, taking into consideration the capital structure, business model risk profile, complexity, financial activities (including financial activities of subsidiaries), size, and any other risk-related factors of permitted payment stablecoin issuers that a primary Federal payment stablecoin regulator determines appropriate, provided that such tailoring or differentiation occurs without respect to whether a permitted payment stablecoin issuer is regulated by a State payment stablecoin regulator; or"
+            hash "5b1a53bb913b72d3cda2f456f19572980acb28a8064dc7abc3ae3c1ae6081f02"
+          }
+          provision "/us/usc/t12/s5903/a/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "any supervisory, regulatory, or enforcement authority of a primary Federal payment stablecoin regulator to further the safe and sound operation of an institution for which the primary Federal payment stablecoin regulator is the appropriate regulator."
+            hash "0429aaea68650a79513745f0ed89b497268df24d71090c01198f779dc89bf826"
+          }
+          hash "03e820f8a244676ea591062fcdc1e1ff534cee756794f1261bad2e023b6bb8d9"
+        }
+        provision "/us/usc/t12/s5903/a/4/C" subparagraph {
+          num "C" "(C)"
+          heading "Applicability of existing capital standards"
+          provision "/us/usc/t12/s5903/a/4/C/i" clause {
+            num "i" "(i)"
+            heading "Definition"
+            content "In this subparagraph, the term “depository institution holding company” has the meaning given that term under " ["section 5371(a)(3) of this title" -> "/us/usc/t12/s5371/a/3"] "."
+            hash "b6b6434b47ce80de9419db210af7171c8779d6312121a50429a395511eca747b"
+          }
+          provision "/us/usc/t12/s5903/a/4/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Applicability of Financial Stability Act"
+            content "With respect to the promulgation of rules under subparagraph (A) and clauses (iii) and (iv) of this subparagraph, " ["section 5371 of this title" -> "/us/usc/t12/s5371"] " shall not apply."
+            hash "e17de84c02566fa554b149e3106c91806a8b1aaccb719ec7b56e984686bd3632"
+          }
+          provision "/us/usc/t12/s5903/a/4/C/iii" clause {
+            num "iii" "(iii)"
+            heading "Rules relating to leverage capital requirements or risk-based capital requirements"
+            content "Any rule issued by an appropriate Federal banking agency that imposes, on a consolidated basis, a leverage capital requirement or risk-based capital requirement with respect to an insured depository institution or depository institution holding company shall provide that, for purposes of such leverage capital requirement or risk-based capital requirement, any insured depository institution or depository institution holding company that includes, on a consolidated basis, a permitted payment stablecoin issuer, shall not be required to hold, with respect to such permitted payment stablecoin issuer and its assets and operations, any amount of regulatory capital in excess of the capital that such permitted payment stablecoin issuer must maintain under the capital requirements issued pursuant to subparagraph (A)(i)."
+            hash "50f0de23a4343077082e8883c27d95090cef7bcdcc862ed4683e72144eb0b8b3"
+          }
+          provision "/us/usc/t12/s5903/a/4/C/iv" clause {
+            num "iv" "(iv)"
+            heading "Modifications"
+            content "Not later than the earlier of the rulemaking deadline under " ["section 5913 of this title" -> "/us/usc/t12/s5913"] " or the date on which the Federal payment stablecoin regulators issue regulations to carry out this section, each appropriate Federal banking agency shall amend or otherwise modify any regulation of the appropriate Federal banking agency described in clause (iii) so that such regulation, as amended or otherwise modified, complies with clause (iii) of this subparagraph."
+            hash "f78b97a8ea194030a1fde5e01385181dca6b33b57cddf1e777b558a2b8abc888"
+          }
+          hash "dca0006d80e82ea255f62b32bff41d1b39bb09171e7a79180169074f206b6bab"
+        }
+        hash "f518cca24b9ec1ccd6024c04def57fbb64d927197007b3584549c77c2d28885c"
+      }
+      provision "/us/usc/t12/s5903/a/5" paragraph {
+        num "5" "(5)"
+        heading "Treatment under the Bank Secrecy Act and sanctions laws"
+        provision "/us/usc/t12/s5903/a/5/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "A permitted payment stablecoin issuer shall be treated as a financial institution for purposes of the Bank Secrecy Act, and as such, shall be subject to all Federal laws applicable to a financial institution located in the United States relating to economic sanctions, prevention of money laundering, customer identification, and due diligence, including—"
+          provision "/us/usc/t12/s5903/a/5/A/i" clause {
+            num "i" "(i)"
+            content "maintenance of an effective anti-money laundering program, which shall include appropriate risk assessments and designation of an officer to supervise the program;"
+            hash "218b96e50a1382411f5baa2722278dbb6d66ea155dfa490f36e040040426725a"
+          }
+          provision "/us/usc/t12/s5903/a/5/A/ii" clause {
+            num "ii" "(ii)"
+            content "retention of appropriate records;"
+            hash "43c07c568b715dfa7de4287b9f9b76daae96eaca701a4beca60b0b4d628ee90b"
+          }
+          provision "/us/usc/t12/s5903/a/5/A/iii" clause {
+            num "iii" "(iii)"
+            content "monitoring and reporting of any suspicious transaction relevant to a possible violation of law or regulation;"
+            hash "93312fce6b8c5bc47f0d3455a2cb84ee5ddbeea7c77877f0a2d98d1c97712366"
+          }
+          provision "/us/usc/t12/s5903/a/5/A/iv" clause {
+            num "iv" "(iv)"
+            content "technical capabilities, policies, and procedures to block, freeze, and reject specific or impermissible transactions that violate Federal or State laws, rules, or regulations;"
+            hash "95ba6dbda627ce417adb0800d40910bb68d59c6d258d49126919839905ac310e"
+          }
+          provision "/us/usc/t12/s5903/a/5/A/v" clause {
+            num "v" "(v)"
+            content "maintenance of an effective customer identification program, including identification and verification of account holders with the permitted payment stablecoin issuer, high-value transactions, and appropriate enhanced due diligence; and"
+            hash "bc6787bc5fbb3656c748f10d941d33a364eff919f6e35163f257af7f6f22b18d"
+          }
+          provision "/us/usc/t12/s5903/a/5/A/vi" clause {
+            num "vi" "(vi)"
+            content "maintenance of an effective economic sanctions compliance program, including verification of sanctions lists, consistent with Federal law."
+            hash "9b52da3a72559af90c8947d97c0a83afe920a32206986e593d9ae1f5d199f63c"
+          }
+          hash "d9c8b44f9ac1cccc5562e6bb95797dc4c1a0fdfd0e2de2b90e7ec91f1ea4a9a1"
+        }
+        provision "/us/usc/t12/s5903/a/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Rulemaking"
+          content "The Secretary of the Treasury shall adopt rules, tailored to the size and complexity of permitted payment stablecoin issuers, to implement subparagraph (A)."
+          hash "14e15109b5db89e949590e02f95df5a68a2be75281bc92b5ac23d04e5cab4054"
+        }
+        provision "/us/usc/t12/s5903/a/5/C" subparagraph {
+          num "C" "(C)"
+          heading "Reservation of authority"
+          content "Nothing in this chapter shall restrict the authority of the Secretary of the Treasury to implement, administer, and enforce the provisions of subchapter II of chapter 53 of title 31."
+          hash "9b7a916e86cdbf966f91bed4192b02b8a493a0a4d5f8d5a75fecd957c63ad8ee"
+        }
+        hash "9a39cdde100dc48b354c8fa9c5ac5d012f9b8eb8896bc3f244b24052575c5b8b"
+      }
+      provision "/us/usc/t12/s5903/a/6" paragraph {
+        num "6" "(6)"
+        heading "Coordination with permitted payment stablecoin issuers with respect to blocking of property and technological capabilities to comply with lawful orders"
+        provision "/us/usc/t12/s5903/a/6/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "The Secretary of the Treasury—"
+          provision "/us/usc/t12/s5903/a/6/A/i" clause {
+            num "i" "(i)"
+            content "shall, to the best of the Secretary’s ability, coordinate with a permitted payment stablecoin issuer before taking any action to block and prohibit transactions in property and interests in property of a foreign person to ensure that the permitted payment stablecoin issuer is able to effectively block a payment stablecoin of the foreign person upon issuance of the payment stablecoin; and"
+            hash "c18e37882f3e7b67f27eb82a3f8c010fff38486e5592714ee11906798c38c289"
+          }
+          provision "/us/usc/t12/s5903/a/6/A/ii" clause {
+            num "ii" "(ii)"
+            content "is not required to notify any permitted payment stablecoin issuer of any intended action described in clause (i) prior to taking such action."
+            hash "36efb654dbd57ce45251f490a76b61f14b77a29aeaef3206ef31d4e134117d8b"
+          }
+          hash "34fbf2fe3ca6bd7cc6eb03f7edb3b282d49519b5d2888737e6e9f7268725f1bb"
+        }
+        provision "/us/usc/t12/s5903/a/6/B" subparagraph {
+          num "B" "(B)"
+          heading "Compliance with lawful orders"
+          content "A permitted payment stablecoin issuer may issue payment stablecoins only if the issuer has the technological capability to comply, and will comply, with the terms of any lawful order."
+          hash "0c3678a1d69611593fa58fd0a77b711f4780f8565dd04e45738fefc61d382c30"
+        }
+        provision "/us/usc/t12/s5903/a/6/C" subparagraph {
+          num "C" "(C)"
+          heading "Report required"
+          content "Not later than 1 year after July 18, 2025, the Attorney General and the Secretary of the Treasury shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives a report, which may include a classified annex if applicable, on the coordination with permitted payment stablecoin issuers required under subparagraph (A)."
+          hash "b5b31aef2ce7164ee5425684fa6f7f60cbd7aa52b93f863e298207c3c4903992"
+        }
+        provision "/us/usc/t12/s5903/a/6/D" subparagraph {
+          num "D" "(D)"
+          heading "Rule of construction"
+          content "Nothing in this paragraph shall be construed to alter or affect the authority of State payment stablecoin regulators with respect to the offer of foreign-issued digital assets that are issued within a foreign jurisdiction."
+          hash "adbc0ff85da617ff307086f3a9b9d5520afc134d2786df40b4a4e8da3c5a2424"
+        }
+        hash "1fe3e9de61b6781a1da6f26987593b98c284ae0c922f81e50fbae91d8bb309e8"
+      }
+      provision "/us/usc/t12/s5903/a/7" paragraph {
+        num "7" "(7)"
+        heading "Limitation on payment stablecoin activities"
+        provision "/us/usc/t12/s5903/a/7/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "A permitted payment stablecoin issuer may only—"
+          provision "/us/usc/t12/s5903/a/7/A/i" clause {
+            num "i" "(i)"
+            content "issue payment stablecoins;"
+            hash "b47e9d092f42c3304e32212d3b93fa7be23568b75fdc9e75dc9ed158aa1410df"
+          }
+          provision "/us/usc/t12/s5903/a/7/A/ii" clause {
+            num "ii" "(ii)"
+            content "redeem payment stablecoins;"
+            hash "43785469e948d10c806e58c183f2dc884f90a72d8c9fb29a46ea2230bcfcbda2"
+          }
+          provision "/us/usc/t12/s5903/a/7/A/iii" clause {
+            num "iii" "(iii)"
+            content "manage related reserves, including purchasing, selling, and holding reserve assets or providing custodial services for reserve assets, consistent with State and Federal law;"
+            hash "6649e30692de7fb59ffcae7d155b91c09b0d3d3e935801c29bfd5cefd90f2dbc"
+          }
+          provision "/us/usc/t12/s5903/a/7/A/iv" clause {
+            num "iv" "(iv)"
+            content "provide custodial or safekeeping services for payment stablecoins, required reserves, or private keys of payment stablecoins, consistent with this chapter; and"
+            hash "d8db782c94f2a698c6e11fcf2a1dba20cb91467609aecfe00ef8f6535c7c9288"
+          }
+          provision "/us/usc/t12/s5903/a/7/A/v" clause {
+            num "v" "(v)"
+            content "undertake other activities that directly support any of the activities described in clauses (i) through (iv)."
+            hash "5ca8f94566c7637da7f697eadcf3ea1dcf18f45397da0c0affcd3f98364f3e0a"
+          }
+          hash "a3a878f22ca7902c774882765fabc531085ac0c41c455d68e3c319e3f0418d88"
+        }
+        provision "/us/usc/t12/s5903/a/7/B" subparagraph {
+          num "B" "(B)"
+          heading "Rule of construction"
+          content "Nothing in subparagraph (A) shall limit a permitted payment stablecoin issuer from engaging in payment stablecoin activities or digital asset service provider activities specified by this chapter, and activities incidental thereto, that are authorized by the primary Federal payment stablecoin regulator or the State payment stablecoin regulator, as applicable, consistent with all other Federal and State laws, provided that the claims of payment stablecoin holders rank senior to any potential claims of non-stablecoin creditors with respect to the reserve assets, consistent with section 11." mark "3" 3
+          hash "4c3ce8869f6130f52a86a0f835b543f7dcdf2aadab7e5c110604b4048c208f6b"
+        }
+        hash "a5cb3bb2a32a165c3a0586037d5ceac8bedde3c72468560f7f66d6b62ac40640"
+      }
+      provision "/us/usc/t12/s5903/a/8" paragraph {
+        num "8" "(8)"
+        heading "Prohibition on tying"
+        provision "/us/usc/t12/s5903/a/8/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "A permitted payment stablecoin issuer may not provide services to a customer on the condition that the customer obtain an additional paid product or service from the permitted payment stablecoin issuer, or any of its subsidiaries, or agree to not obtain an additional product or service from a competitor."
+          hash "3dcfe930d2e07279f7f796497da2cbe29ba171aa02fbfc5a5f5058a356fca20c"
+        }
+        provision "/us/usc/t12/s5903/a/8/B" subparagraph {
+          num "B" "(B)"
+          heading "Regulations"
+          content "The Board may issue such regulations as are necessary to carry out this paragraph, and, in consultation with other relevant primary Federal payment stablecoin regulators, may by regulation or order, permit such exceptions to subparagraph (A) as the Board considers will not be contrary to the purpose of this chapter."
+          hash "89439bc255aa0fabd65739b27b3e740da698fcf23a2b99e0fd6b70e1d591f844"
+        }
+        hash "49a6361c6acc3a1bb9b7f318c2890e45bc833fe149c9496e7f9da98bfc17aa00"
+      }
+      provision "/us/usc/t12/s5903/a/9" paragraph {
+        num "9" "(9)"
+        heading "Prohibition on the use of deceptive names"
+        provision "/us/usc/t12/s5903/a/9/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "A permitted payment stablecoin issuer may not—"
+          provision "/us/usc/t12/s5903/a/9/A/i" clause {
+            num "i" "(i)"
+            content "use any combination of terms relating to the United States Government, including “United States”, “United States Government”, and “USG” in the name of a payment stablecoin; or"
+            hash "29bb2846826d2d1d4145ec6f26f3e44115a2b722c80266f1945e70058de4af92"
+          }
+          provision "/us/usc/t12/s5903/a/9/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "market a payment stablecoin in such a way that a reasonable person would perceive the payment stablecoin to be—"
+            provision "/us/usc/t12/s5903/a/9/A/ii/I" subclause {
+              num "I" "(I)"
+              content "legal tender, as described in " ["section 5103 of title 31" -> "/us/usc/t31/s5103"] ";"
+              hash "35f6a7c4a21d21c1ada4adfd849ea1ba1524b4143584d64c326eb5c1333a6385"
+            }
+            provision "/us/usc/t12/s5903/a/9/A/ii/II" subclause {
+              num "II" "(II)"
+              content "issued by the United States; or"
+              hash "e21dbc08e880d310d3bb2a20762b487be09c6543ea7176dee96ffa8e5026fc22"
+            }
+            provision "/us/usc/t12/s5903/a/9/A/ii/III" subclause {
+              num "III" "(III)"
+              content "guaranteed or approved by the Government of the United States."
+              hash "ff83ef5193dbce57cfee04bfa42c21c6a320cfb8626aee72013e90a6d466c383"
+            }
+            hash "9ec22b661ec78c7fe337e13d6577a17477d7c5cd15f233baf8739448ddbf9931"
+          }
+          hash "e293957ad4a2c9c1f48b4aab2fd1b874c5ada12a1caba83743354c6bfc3d8559"
+        }
+        provision "/us/usc/t12/s5903/a/9/B" subparagraph {
+          num "B" "(B)"
+          heading "Pegged stablecoins"
+          content "Abbreviations directly relating to the currency to which a payment stablecoin is pegged, such as “USD”, are not subject to the prohibitions in subparagraph (A)."
+          hash "3ce4c5c382a6a4c02f347800488fce5d3079fcb43182acc37acc3a213483f786"
+        }
+        hash "575d96b10e5f3b1667ceec600584103bac65a3866156b729cc48b0b37659d5e5"
+      }
+      provision "/us/usc/t12/s5903/a/10" paragraph {
+        num "10" "(10)"
+        heading "Audits and reports"
+        provision "/us/usc/t12/s5903/a/10/A" subparagraph {
+          num "A" "(A)"
+          heading "Annual financial statement"
+          provision "/us/usc/t12/s5903/a/10/A/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            content "A permitted payment stablecoin issuer with more than $50,000,000,000 in consolidated total outstanding issuance, that is not subject to the reporting requirements under section 78m(a) or 78o(d) of title 15, shall prepare, in accordance with generally accepted accounting principles, an annual financial statement, which shall include the disclosure of any related party transactions, as defined by such generally accepted accounting principles."
+            hash "f5f7714fc87194db89f281cec150e0f5919ddec778142998cb4c00eabb6d995b"
+          }
+          provision "/us/usc/t12/s5903/a/10/A/ii" clause {
+            num "ii" "(ii)"
+            heading "Auditor"
+            content "A registered public accounting firm shall perform an audit of the annual financial statements described in clause (i)."
+            hash "1965882914f55c18275db5c2547b0735a1f5165ee6d76e576c8542e2e2cb2119"
+          }
+          provision "/us/usc/t12/s5903/a/10/A/iii" clause {
+            num "iii" "(iii)"
+            heading "Standards"
+            content "An audit described in clause (ii) shall be conducted in accordance with all applicable auditing standards established by the Public Company Accounting Oversight Board, including those relating to auditor independence, internal controls, and related party transactions."
+            hash "9b98aa5cc692391642233f4127955271618c6bd854e74acd66e3cee5b749f879"
+          }
+          provision "/us/usc/t12/s5903/a/10/A/iv" clause {
+            num "iv" "(iv)"
+            heading "Rule of construction"
+            content "Nothing in this subparagraph shall be construed to limit, alter, or expand the jurisdiction of the Public Company Accounting Oversight Board over permitted payment stablecoin issuers or registered public accounting firms."
+            hash "4c4bb30f3514392b46779c52b249db29fa0ef0d00c5699b837a0da47efb0b15a"
+          }
+          hash "642d22274e837154c32e33c35467944db5a5f8486f3533eed95873c9467b9fd9"
+        }
+        provision "/us/usc/t12/s5903/a/10/B" subparagraph {
+          num "B" "(B)"
+          heading "Public disclosure and submission to Federal regulators"
+          chapeau "Each permitted payment stablecoin issuer required to prepare an audited annual financial statement under subparagraph (A) shall—"
+          provision "/us/usc/t12/s5903/a/10/B/i" clause {
+            num "i" "(i)"
+            content "make such audited financial statements publicly available on the website of the permitted payment stablecoin issuer; and"
+            hash "066bf1f56b6deff4d7c33bc54c0f66999c501b5df04fb18c8a4613150e72ed27"
+          }
+          provision "/us/usc/t12/s5903/a/10/B/ii" clause {
+            num "ii" "(ii)"
+            content "submit such audited financial statements annually to their primary Federal payment stablecoin regulator."
+            hash "a193c2cb54384d864aa9a113abaf991621dfc2095931a209e40b365afcf242f2"
+          }
+          hash "7ad8c3d090fd398d25f01d03bce645b4dc02a1d1195a6cd2acc731e7e8696d3c"
+        }
+        provision "/us/usc/t12/s5903/a/10/C" subparagraph {
+          num "C" "(C)"
+          heading "Consultation"
+          content "The primary Federal payment stablecoin regulators may consult with the Public Company Accounting Oversight Board to determine best practices for determining audit oversight and to detect fraud, material misstatements, and other financial misrepresentations that could mislead permitted payment stablecoin holders."
+          hash "c93ed02f445abba693bed5bc6ba17097ce0fd1225e1a2f9577de2aef4ace144a"
+        }
+        hash "aa2c0849499501a318f5808c1b5c52403ff54c15eb803db80c67d71ed6190dfc"
+      }
+      provision "/us/usc/t12/s5903/a/11" paragraph {
+        num "11" "(11)"
+        heading "Prohibition on interest"
+        content "No permitted payment stablecoin issuer or foreign payment stablecoin issuer shall pay the holder of any payment stablecoin any form of interest or yield (whether in cash, tokens, or other consideration) solely in connection with the holding, use, or retention of such payment stablecoin."
+        hash "8af7813465536e786c9279b63faab31179ce62e9742463f3991ad1f91b91a1dc"
+      }
+      provision "/us/usc/t12/s5903/a/12" paragraph {
+        num "12" "(12)"
+        heading "Non-financial services public companies"
+        provision "/us/usc/t12/s5903/a/12/A" subparagraph {
+          num "A" "(A)"
+          heading "Definitions"
+          chapeau "In this paragraph:"
+          provision "/us/usc/t12/s5903/a/12/A/i" clause {
+            num "i" "(i)"
+            heading "Financial activities"
+            chapeau "The term “financial activities”—"
+            provision "/us/usc/t12/s5903/a/12/A/i/I" subclause {
+              num "I" "(I)"
+              content "has the meaning given that term in " ["section 1843(k) of this title" -> "/us/usc/t12/s1843/k"] "; and"
+              hash "83746e51b6b1c687cec6e77647ccfa4556c3c36c5796862303ca6c89ba83f816"
+            }
+            provision "/us/usc/t12/s5903/a/12/A/i/II" subclause {
+              num "II" "(II)"
+              content "for the avoidance of doubt, includes those activities described in subparagraphs (A) and (B) of " ["section 5901(7) of this title" -> "/us/usc/t12/s5901/7"] " and " ["section 5903(a)(7)(A) of this title" -> "/us/usc/t12/s5903/a/7/A"] "."
+              hash "2dbfe442690c3e527ce01f273829bc6e46697dcf380c88874b57ea3e77220b7b"
+            }
+            hash "6f54a40cb849020a81e6b72038b7fd3f474b77b082dcbfece45d07e00eddefb8"
+          }
+          provision "/us/usc/t12/s5903/a/12/A/ii" clause {
+            num "ii" "(ii)"
+            heading "Public company"
+            content "The term “public company” means an issuer that is required to file reports under section 78m(a) or 78o(d) of title 15."
+            hash "a9bc3aeb97d232e97d2a58f8bd373f89b7a32f375091afa92116e11c7b684479"
+          }
+          hash "c91a415a11f05b0188dd9e17ec27490f798d96cc769ac50d291c4a6c681566e6"
+        }
+        provision "/us/usc/t12/s5903/a/12/B" subparagraph {
+          num "B" "(B)"
+          heading "Prohibition"
+          provision "/us/usc/t12/s5903/a/12/B/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "A public company that is not predominantly engaged in 1 or more financial activities, and its wholly or majority owned subsidiaries or affiliates, may not issue a payment stablecoin unless the public company obtains a unanimous vote of the Stablecoin Certification Review Committee finding that—"
+            provision "/us/usc/t12/s5903/a/12/B/i/I" subclause {
+              num "I" "(I)"
+              content "it will not pose a material risk to the safety and soundness of the United States banking system, the financial stability of the United States, or the Deposit Insurance Fund;"
+              hash "2e88d1f32544839631a38e0ba62bbad97ec10d8145b66450a45a9303e4c45506"
+            }
+            provision "/us/usc/t12/s5903/a/12/B/i/II" subclause {
+              num "II" "(II)"
+              chapeau "the public company will comply with data use limitations providing that, unless the public company receives consent from the consumer, nonpublic personal information obtained from stablecoin transaction data may not be—"
+              provision "/us/usc/t12/s5903/a/12/B/i/II/aa" item {
+                num "aa" "(aa)"
+                content "used to target, personalize, or rank advertising or other content;"
+                hash "89b3a93c5340a33edd40f93d45b11866112a4f47d48e2e90fab882aee794882b"
+              }
+              provision "/us/usc/t12/s5903/a/12/B/i/II/bb" item {
+                num "bb" "(bb)"
+                content "sold to any third party; or"
+                hash "8f895f32bfc0c60584e26fe47822927e25873ebf5fe018407d570dbc95decc79"
+              }
+              provision "/us/usc/t12/s5903/a/12/B/i/II/cc" item {
+                num "cc" "(cc)"
+                content "shared with non-affiliates; and"
+                hash "af287b9fa6f8ee594b6a4194d61cf3b8777abdefdcfc2b8c99708cc703be64fb"
+              }
+              hash "d8258d1114b3e33e1e700afa635906881820ba760428fc46966f893c4de0ca8f"
+            }
+            provision "/us/usc/t12/s5903/a/12/B/i/III" subclause {
+              num "III" "(III)"
+              content "the public company and the affiliates of the public company will comply with the tying prohibitions under paragraph (8)."
+              hash "d9815ff268837a7d5a243093cb63cb2f008a36a84b8dbf868d664ddf7d03dd2c"
+            }
+            hash "0ae8e28a7d1dd853d4c3aecae53fb306b624370e6e19e2c59ff334de7f5b77fe"
+          }
+          provision "/us/usc/t12/s5903/a/12/B/ii" clause {
+            num "ii" "(ii)"
+            heading "Exception"
+            chapeau "The prohibition under clause (i) against the sharing of consumer information shall not apply to sharing of such information—"
+            provision "/us/usc/t12/s5903/a/12/B/ii/I" subclause {
+              num "I" "(I)"
+              content "to comply with Federal, State, or local laws, rules, and other applicable legal requirements;"
+              hash "4d3c3a14164783c186f14a590bbe420476f9e99b2a34dba41a5fd041ab624511"
+            }
+            provision "/us/usc/t12/s5903/a/12/B/ii/II" subclause {
+              num "II" "(II)"
+              content "to comply with a properly authorized civil, criminal, or regulatory investigation, subpoena, or summons by a Federal, State, or local authority; or"
+              hash "1bc01f57ef161c718d858881c09b1e38a668d9f7c36da4ceaa303e6974d96f70"
+            }
+            provision "/us/usc/t12/s5903/a/12/B/ii/III" subclause {
+              num "III" "(III)"
+              content "to respond to judicial process or a government regulatory authority having jurisdiction over the public company."
+              hash "bba92a4a18a949df5ca387630e716a2ac031071b6c611983748e911bb50c68bd"
+            }
+            hash "eab5729445cb2de3b75069480de9fd0020a15c6a871f7bc63f223f30a492a17b"
+          }
+          hash "8868af357d2c1d56d4152fb3f86971178ac1d233f235ea44746c103ea66e5d76"
+        }
+        provision "/us/usc/t12/s5903/a/12/C" subparagraph {
+          num "C" "(C)"
+          heading "Extension of prohibition"
+          provision "/us/usc/t12/s5903/a/12/C/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "Any company not domiciled in the United States or its Territories that is not predominantly engaged in 1 or more financial activities, may not issue a payment stablecoin unless the public company obtains a unanimous vote of the Stablecoin Certification Review Committee finding that—"
+            provision "/us/usc/t12/s5903/a/12/C/i/I" subclause {
+              num "I" "(I)"
+              content "it will not pose a material risk to the safety and soundness of the United States banking system, the financial stability of the United States, or the Deposit Insurance Fund;"
+              hash "2e88d1f32544839631a38e0ba62bbad97ec10d8145b66450a45a9303e4c45506"
+            }
+            provision "/us/usc/t12/s5903/a/12/C/i/II" subclause {
+              num "II" "(II)"
+              chapeau "the public company will comply with data use limitations providing that, unless the public company receives consent from the consumer, nonpublic personal information obtained from stablecoin transaction data may not be—"
+              provision "/us/usc/t12/s5903/a/12/C/i/II/aa" item {
+                num "aa" "(aa)"
+                content "used to target, personalize, or rank advertising or other content;"
+                hash "89b3a93c5340a33edd40f93d45b11866112a4f47d48e2e90fab882aee794882b"
+              }
+              provision "/us/usc/t12/s5903/a/12/C/i/II/bb" item {
+                num "bb" "(bb)"
+                content "sold to any third party; or"
+                hash "8f895f32bfc0c60584e26fe47822927e25873ebf5fe018407d570dbc95decc79"
+              }
+              provision "/us/usc/t12/s5903/a/12/C/i/II/cc" item {
+                num "cc" "(cc)"
+                content "shared with non-affiliates; except " sup "1"
+                hash "dba540415be2aecd7b83d9040b63119caf4a7ec38dee04aa2fc5a0ce7b2aad5f"
+              }
+              hash "63f2614b7ce847dfb6a17f583cca72f1adc0a42d85523d00cc97112925fd1d62"
+            }
+            provision "/us/usc/t12/s5903/a/12/C/i/III" subclause {
+              num "III" "(III)"
+              content "the public company and the affiliates of the public company will comply with the tying prohibitions under paragraph (8)."
+              hash "d9815ff268837a7d5a243093cb63cb2f008a36a84b8dbf868d664ddf7d03dd2c"
+            }
+            hash "c0bc4b261ef3ee750f4b4d63b279b99617e2ac5ffb65f1ce5f483cb0f8f41ad7"
+          }
+          provision "/us/usc/t12/s5903/a/12/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Exception"
+            chapeau "The prohibition under clause (i) against the sharing of consumer information shall not apply to sharing of such information—"
+            provision "/us/usc/t12/s5903/a/12/C/ii/I" subclause {
+              num "I" "(I)"
+              content "to comply with Federal, State, or local laws, rules, and other applicable legal requirements;"
+              hash "4d3c3a14164783c186f14a590bbe420476f9e99b2a34dba41a5fd041ab624511"
+            }
+            provision "/us/usc/t12/s5903/a/12/C/ii/II" subclause {
+              num "II" "(II)"
+              content "to comply with a properly authorized civil, criminal, or regulatory investigation, subpoena, or summons by a Federal, State, or local authority; or"
+              hash "1bc01f57ef161c718d858881c09b1e38a668d9f7c36da4ceaa303e6974d96f70"
+            }
+            provision "/us/usc/t12/s5903/a/12/C/ii/III" subclause {
+              num "III" "(III)"
+              content "to respond to judicial process or a government regulatory authority having jurisdiction over the public company."
+              hash "bba92a4a18a949df5ca387630e716a2ac031071b6c611983748e911bb50c68bd"
+            }
+            hash "eab5729445cb2de3b75069480de9fd0020a15c6a871f7bc63f223f30a492a17b"
+          }
+          hash "1167b2959734f5e1a0ae80802501845b299f4a64ff0ed47c6ec9bbc4914769c7"
+        }
+        provision "/us/usc/t12/s5903/a/12/D" subparagraph {
+          num "D" "(D)"
+          heading "Rulemaking"
+          content "Not later than 1 year after July 18, 2025, the Stablecoin Certification Review Committee shall issue an interpretive rule clarifying the application of this paragraph."
+          hash "eb07df07188cb9f0c19d865bfb7e783cb84932d36337c7049c1aa3461ac95c2b"
+        }
+        hash "33b397c544e0bf62de4836909d59abd4b95562087d46eff2f64bb9e4b8a832b6"
+      }
+      provision "/us/usc/t12/s5903/a/13" paragraph {
+        num "13" "(13)"
+        heading "Eligibility"
+        content "Nothing in this chapter shall be construed as expanding or contracting legal eligibility to receive services available from a Federal Reserve bank or to make deposits with a Federal Reserve bank, in each case pursuant to the Federal Reserve Act [" ["12 U.S.C. 221" -> "/us/usc/t12/s221"] " et seq.]."
+        hash "f6d4a3ab2fc1d3af1a27e8d3e3bd9af853beabb3ee8a1575ee00cf9666c796f5"
+      }
+      provision "/us/usc/t12/s5903/a/14" paragraph {
+        num "14" "(14)"
+        heading "Rule of construction"
+        content "Compliance with this section does not alter or affect any additional requirement of a State payment stablecoin regulator that may apply relating to the offering of payment stablecoins."
+        hash "6c955015410809ae854dc8cad06f20459f22661a5c2444a6328c00dba3decf79"
+      }
+      hash "a568b8a59fbb1e6f50398460fc6e8202a28a507650618a70448bda40953b4a01"
+    }
+    provision "/us/usc/t12/s5903/b" subsection {
+      num "b" "(b)"
+      heading "Regulation by the Comptroller"
+      provision "/us/usc/t12/s5903/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Notwithstanding " ["section 25b of this title" -> "/us/usc/t12/s25b"] ", section 6 of the Home Owners’ Loan Act (" ["12 U.S.C. 1465" -> "/us/usc/t12/s1465"] "), or any applicable State law relating to licensing and supervision, a Federal qualified payment stablecoin issuer approved by the Comptroller pursuant to " ["section 5904 of this title" -> "/us/usc/t12/s5904"] " shall be licensed, regulated, examined, and supervised exclusively by the Comptroller, which shall have authority, in coordination with other relevant primary Federal payment stablecoin regulators and State payment stablecoin regulators, to issue such regulations and orders as necessary to ensure financial stability and implement subsection (a)."
+        hash "e69e92b89ccce121d3e54746545e2a757c05aa6c83449835b12c1b42181b67df"
+      }
+      provision "/us/usc/t12/s5903/b/2" paragraph {
+        num "2" "(2)"
+        heading "Omitted"
+        hash "48d592dd5011306af4f8aad5b0ad5f94e6a0e522a73a602e45b6eb721dda2b48"
+      }
+      hash "bf0ef73c9f3ca9c4b70d0058c527ef8ef82354ac2fd514013f7b47e13b1a65ba"
+    }
+    provision "/us/usc/t12/s5903/c" subsection {
+      num "c" "(c)"
+      heading "State-level regulatory regimes"
+      provision "/us/usc/t12/s5903/c/1" paragraph {
+        num "1" "(1)"
+        heading "Option for State-level regulatory regime"
+        content "Notwithstanding the Federal regulatory framework established under this chapter, a State qualified payment stablecoin issuer with a consolidated total outstanding issuance of not more than $10,000,000,000 may opt for regulation under a State-level regulatory regime, provided that the State-level regulatory regime is substantially similar to the Federal regulatory framework under this chapter."
+        hash "3d5c5401448fdc39f3cfa3611efde770720b19c940ab329f0174c8e8c1fdfacc"
+      }
+      provision "/us/usc/t12/s5903/c/2" paragraph {
+        num "2" "(2)"
+        heading "Principles"
+        content "The Secretary of the Treasury shall, through notice and comment rulemaking, establish broad-based principles for determining whether a State-level regulatory regime is substantially similar to the Federal regulatory framework under this chapter."
+        hash "252f8282182954139c57035d471000cfae67bda0ea510f65cbd5356588b5eb12"
+      }
+      provision "/us/usc/t12/s5903/c/3" paragraph {
+        num "3" "(3)"
+        heading "Review"
+        content "State payment stablecoin regulators shall review State-level regulatory regimes according to the principles established by the Secretary of the Treasury under paragraph (2) and for the purposes of establishing any necessary cooperative agreements to implement " ["section 5906(f) of this title" -> "/us/usc/t12/s5906/f"] "."
+        hash "83cee7e6d53a0c8ca7c6091f9c11446882e849aa77e666fb2026f28ce0a1f6bb"
+      }
+      provision "/us/usc/t12/s5903/c/4" paragraph {
+        num "4" "(4)"
+        heading "Certification"
+        provision "/us/usc/t12/s5903/c/4/A" subparagraph {
+          num "A" "(A)"
+          heading "Initial certification"
+          content "Subject to subparagraph (B), not later than 1 year after the effective date of this chapter, a State payment stablecoin regulator shall submit to the Stablecoin Certification Review Committee an initial certification that the State-level regulatory regime meets the criteria for substantial similarity established pursuant to paragraph (2)."
+          hash "eeee2888a1e0e780679467d8b188d1e5ae9b520eafcc91ea9dec40cdc61cc7e4"
+        }
+        provision "/us/usc/t12/s5903/c/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Form of certification"
+          content "The initial certification required under subparagraph (A) shall contain, in a form prescribed by the Stablecoin Certification Review Committee, an attestation that the State-level regulatory regime meets the criteria for substantial similarity established pursuant to paragraph (2)."
+          hash "abb5f3db6f861265a43f4bb7dfc68c329d6790b3767313bc34b7d8a8a1bf71df"
+        }
+        provision "/us/usc/t12/s5903/c/4/C" subparagraph {
+          num "C" "(C)"
+          heading "Annual recertification"
+          content "Not later than a date to be determined by the Secretary of the Treasury each year, a State payment stablecoin regulator shall submit to the Stablecoin Certification Review Committee an additional certification that confirms the accuracy of the initial certification submitted under subparagraph (A)."
+          hash "1b0a3bfe582ec1523524b4784e3fd70f1ea77e042c67fc4ab9967d6824757ef8"
+        }
+        hash "71242d3308ce039f8e266ea78e5534501716870678c42f0737df3235d24c5868"
+      }
+      provision "/us/usc/t12/s5903/c/5" paragraph {
+        num "5" "(5)"
+        heading "Certification review"
+        provision "/us/usc/t12/s5903/c/5/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "Not later than 30 days after the date on which a State payment stablecoin regulator submits an initial certification or a recertification under paragraph (4), the Stablecoin Certification Review Committee shall—"
+          provision "/us/usc/t12/s5903/c/5/A/i" clause {
+            num "i" "(i)"
+            content "approve such certification if the Committee unanimously determines that the State-level regulatory regime meets or exceeds the standards and requirements described in subsection (a); or"
+            hash "2b5200e7edad278d490bf7dcbcbe7389c39a0616aebc664630484086698b5bf4"
+          }
+          provision "/us/usc/t12/s5903/c/5/A/ii" clause {
+            num "ii" "(ii)"
+            content "deny such certification and provide the State payment stablecoin regulator with a written explanation of the denial, describing the reasoned basis for the denial with sufficient detail to enable the State payment stablecoin regulator and State-level regulatory regime to make any changes necessary to meet or exceed the standards and requirements described in subsection (a)."
+            hash "8aaa7b12aad2cdacfd00a1110fb13629f6596e8cf5d61b97c5461441b536beb4"
+          }
+          hash "ed3cd95a35fb1edd4cbb8893777a1c3f3880f6875d9ad8eb30ce514a6e778e47"
+        }
+        provision "/us/usc/t12/s5903/c/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Recertifications"
+          chapeau "With respect to any recertification certification " sup "1" " submitted by a State payment stablecoin regulator under paragraph (4), the Stablecoin Certification Review Committee shall only deny the recertification if—"
+          provision "/us/usc/t12/s5903/c/5/B/i" clause {
+            num "i" "(i)"
+            content "the State-level regulatory regime has materially changed from the prior certification or there has been a significant change in circumstances; and"
+            hash "0fb6d6e544a13c7c6e321ea8d69ce2bef1844076954fa27bce55b04e21a6f73b"
+          }
+          provision "/us/usc/t12/s5903/c/5/B/ii" clause {
+            num "ii" "(ii)"
+            content "the material change in the regime or significant change in circumstances described in clause (i) is such that the State-level regulatory regime will not promote the safe and sound operation of State qualified payment stablecoin issuers under its supervision."
+            hash "02d103a92ae024fad6c3af206b7dabe0eb3d65ad402652b642b1aa9186d475e0"
+          }
+          hash "3beb05830250db30605327d956de0dc9bd1452dadc62f3a4dcde386505d35a10"
+        }
+        provision "/us/usc/t12/s5903/c/5/C" subparagraph {
+          num "C" "(C)"
+          heading "Opportunity to cure"
+          provision "/us/usc/t12/s5903/c/5/C/i" clause {
+            num "i" "(i)"
+            heading "In general"
+            chapeau "With respect to a denial described under subparagraph (A) or (B), the Stablecoin Certification Review Committee shall provide the State payment stablecoin regulator with not less than 180 days from the date on which the State payment stablecoin regulator is notified of such denial to—"
+            provision "/us/usc/t12/s5903/c/5/C/i/I" subclause {
+              num "I" "(I)"
+              content "make such changes as may be necessary to ensure the State-level regulatory regime meets or exceeds the standards described in subsection (a); and"
+              hash "0d1790a9636a06d156e05b3a1159d474193c41f1e654e99dcf97efb495b7ed01"
+            }
+            provision "/us/usc/t12/s5903/c/5/C/i/II" subclause {
+              num "II" "(II)"
+              content "resubmit the initial certification or recertification."
+              hash "203de501ee430852f2958fa457b00a19ac435fe45a241d6d07657d537f742e65"
+            }
+            hash "6ba2c0d67fcbc3dee566d52dd9df7034a40f578d5faf7f1ab39300a15f26abc2"
+          }
+          provision "/us/usc/t12/s5903/c/5/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Denial"
+            content "If, after a State payment stablecoin regulator resubmits an initial certification or recertification under clause (i), the Stablecoin Certification Review Committee again determines that the initial certification or recertification shall result in a denial, the Stablecoin Certification Review Committee shall, not later than 30 days after such determination, provide the State payment stablecoin regulator with a written explanation for the determination."
+            hash "fcd23b9faa308d26df307b0da4f518adc577ca2a0daa678986354df34e3ed27b"
+          }
+          hash "62b83bc4154bc797017927f0916fc340814423d64996a311ebccd567df6db9f9"
+        }
+        provision "/us/usc/t12/s5903/c/5/D" subparagraph {
+          num "D" "(D)"
+          heading "Appeal of denial"
+          content "A State payment stablecoin regulator in receipt of a denial under subparagraph (C)(ii) may appeal the denial to the United States Court of Appeals for the District of Columbia Circuit."
+          hash "0d8e618d357ba95c1c739e29c562453061c01c4cf281d8479eb748353dd53de7"
+        }
+        provision "/us/usc/t12/s5903/c/5/E" subparagraph {
+          num "E" "(E)"
+          heading "Right to resubmit"
+          content "A State payment stablecoin regulator in receipt of a denial under this paragraph shall not be prohibited from resubmitting a new certification under paragraph (4)."
+          hash "7021c5f48d61a6117c0769d07d6513b2feb725d3d038cbaeb7f590cde1901e4b"
+        }
+        hash "1866bab6193a701fe9993371bf72a41e4a298000069f124d92a2c31b13a495b5"
+      }
+      provision "/us/usc/t12/s5903/c/6" paragraph {
+        num "6" "(6)"
+        heading "List"
+        content "The Secretary of the Treasury shall publish and maintain in the Federal Register and on the website of the Department of the Treasury a list of States that have submitted initial certifications and recertifications under paragraph (4)."
+        hash "aff6f1b5f3f41e4c6cd2fbe0b8ec60d9950d7863334b87db8608d0fc8dcf6428"
+      }
+      provision "/us/usc/t12/s5903/c/7" paragraph {
+        num "7" "(7)"
+        heading "Expedited certifications of existing regulatory regimes"
+        content "The Stablecoin Certification Review Committee shall take all necessary steps to endeavor that, with respect to a State that, within 180 days of July 18, 2025, has in effect a prudential regulatory regime (including regulations and guidance) for the supervision of digital assets or payment stablecoins, the certification process under this paragraph with respect to that regime occurs on an expedited timeline after the effective date of this chapter."
+        hash "228a2c72b2bf520fbaa784a22f76a8431867091f6aefd05c043a183a680e5e83"
+      }
+      hash "76f506c2acf7c1067fe9079c220398bcb7feed737d50cdf1c13a6a100b5804b1"
+    }
+    provision "/us/usc/t12/s5903/d" subsection {
+      num "d" "(d)"
+      heading "Transition to Federal oversight"
+      provision "/us/usc/t12/s5903/d/1" paragraph {
+        num "1" "(1)"
+        heading "Depository institution"
+        chapeau "A State chartered depository institution that is a State qualified payment stablecoin issuer with a payment stablecoin with a consolidated total outstanding issuance of more than $10,000,000,000 shall—"
+        provision "/us/usc/t12/s5903/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "not later than 360 days after the payment stablecoin reaches such threshold, transition to the Federal regulatory framework of the primary Federal payment stablecoin regulator of the State chartered depository institution, which shall be administered by the State payment stablecoin regulator of the State chartered depository institution and the primary Federal payment stablecoin regulator acting jointly; or"
+          hash "814e3ea01711922818c23a970cacc75ad4b818d837a778cd80950db0267f9b8b"
+        }
+        provision "/us/usc/t12/s5903/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "beginning on the date the payment stablecoin reaches such threshold, cease issuing new payment stablecoins until the payment stablecoin is under the $10,000,000,000 consolidated total outstanding issuance threshold."
+          hash "5ffbba9c0418d935fe49122a5ee9225abaf852c64e609c05968a7eb80c1cc624"
+        }
+        hash "12d46778774a03c01f4ffc2ce1dc4da41376bfc2abf7610511b31638d6678677"
+      }
+      provision "/us/usc/t12/s5903/d/2" paragraph {
+        num "2" "(2)"
+        heading "Other institutions"
+        chapeau "A State qualified payment stablecoin issuer not described in paragraph (1) with a payment stablecoin with a consolidated total outstanding issuance of more than $10,000,000,000 shall—"
+        provision "/us/usc/t12/s5903/d/2/A" subparagraph {
+          num "A" "(A)"
+          content "not later than 360 days after the payment stablecoin reaches such threshold, transition to the Federal regulatory framework under subsection (a) administered by the relevant State payment stablecoin regulator and the Comptroller, acting in coordination; or"
+          hash "c0001c863708f21fcc1e0c7541b00a9da8a1ab77d6a672517b04ed48d6e84bca"
+        }
+        provision "/us/usc/t12/s5903/d/2/B" subparagraph {
+          num "B" "(B)"
+          content "beginning on the date the payment stablecoin reaches such threshold, cease issuing new payment stablecoins until the payment stablecoin is under the $10,000,000,000 consolidated total outstanding issuance threshold."
+          hash "5ffbba9c0418d935fe49122a5ee9225abaf852c64e609c05968a7eb80c1cc624"
+        }
+        hash "29f56502761b3b0811cdcb3a0acd0da8aa13992637598c5a1c92fa505bf9ac1e"
+      }
+      provision "/us/usc/t12/s5903/d/3" paragraph {
+        num "3" "(3)"
+        heading "Waiver"
+        provision "/us/usc/t12/s5903/d/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Notwithstanding paragraphs (1) and (2), the applicable primary Federal payment stablecoin regulator may permit a State qualified payment stablecoin issuer with a payment stablecoin with a consolidated total outstanding issuance of more than $10,000,000,000 to remain solely supervised by a State payment stablecoin regulator."
+          hash "f6bf93f5924b351af9ee5ba740c238f00a73d0098ae6cb8869ddd276c70c2736"
+        }
+        provision "/us/usc/t12/s5903/d/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Criteria for waiver"
+          chapeau "The primary Federal payment stablecoin regulator shall consider the following exclusive criteria in determining whether to issue a waiver under this paragraph:"
+          provision "/us/usc/t12/s5903/d/3/B/i" clause {
+            num "i" "(i)"
+            content "The capital maintained by the State qualified payment stablecoin issuer."
+            hash "1a6498efb6be59a3021b94e93df45c2712d80332b9191af8f497be1c01be097d"
+          }
+          provision "/us/usc/t12/s5903/d/3/B/ii" clause {
+            num "ii" "(ii)"
+            content "The past operations and examination history of the State qualified payment stablecoin issuer."
+            hash "a164078cccd82723ac1e5cbd73cc54ad39fe2b5a41c86fdd4e686e67468d96e4"
+          }
+          provision "/us/usc/t12/s5903/d/3/B/iii" clause {
+            num "iii" "(iii)"
+            content "The experience of the State payment stablecoin regulator in supervising payment stablecoin and digital asset activities."
+            hash "1a6aa845add3b37902bb501ed7172224c523a01819a5057a28821f41353be09b"
+          }
+          provision "/us/usc/t12/s5903/d/3/B/iv" clause {
+            num "iv" "(iv)"
+            content "The supervisory framework, including regulations and guidance, of the State qualified payment stablecoin issuer with respect to payment stablecoins and digital assets."
+            hash "cdd74da8ee23448b55d824c6062dde0f05a01bd557bfdab5e4e2bb36591bee81"
+          }
+          hash "c4d14b1d5731dc17a32e85e44a374285ba813ad476c4d51b4168fcc881a83f65"
+        }
+        provision "/us/usc/t12/s5903/d/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Rule of construction"
+          provision "/us/usc/t12/s5903/d/3/C/i" clause {
+            num "i" "(i)"
+            heading "Federal oversight"
+            content "A State qualified payment stablecoin issuer subject to Federal oversight under paragraph (1) or (2) of this subsection that does not receive a waiver under this paragraph shall continue to be supervised by the State payment stablecoin regulator of the State qualified payment stablecoin issuer jointly with the primary Federal payment stablecoin regulator. Nothing in this subsection shall require the State qualified payment stablecoin issuer to convert to a Federal charter."
+            hash "aed2562b09305fecf42f0e32187d45ce6e98841b3d139633c6dd1f6bd2bd5790"
+          }
+          provision "/us/usc/t12/s5903/d/3/C/ii" clause {
+            num "ii" "(ii)"
+            heading "State oversight"
+            content "A State qualified payment stablecoin issuer supervised by a State payment stablecoin regulator that has established a prudential regulatory regime (including regulations and guidance) for the supervision of digital assets or payment stablecoins before the 90-day period ending on July 18, 2025, that has been certified pursuant to subsection (c) and has approved 1 or more issuers to issue payment stablecoins under the supervision of such State payment stablecoin regulator, shall be presumptively approved for a waiver under this paragraph, unless the Federal payment stablecoin regulator finds, by clear and convincing evidence, that the requirements of subparagraph (B) are not substantially met with respect to that issuer or that the issuer poses significant safety and soundness risks to the financial system of the United States."
+            hash "b596788acc011514292aafe365a0af3ec522dfc28636bb8e36b5dfdc363df904"
+          }
+          hash "d835fbd119d2330ff8deb19b284555c881324baa98e3cbfcdabb4f69a00323e0"
+        }
+        hash "0c9ced0377ea34eeabde138eb48308f1869773b67b2779f561e48796397b58ee"
+      }
+      hash "517628c56101793e354976fa22ef51cdf52e57a9bfa50093817491b94df74724"
+    }
+    provision "/us/usc/t12/s5903/e" subsection {
+      num "e" "(e)"
+      heading "Misrepresentation of insured status"
+      provision "/us/usc/t12/s5903/e/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Payment stablecoins shall not be backed by the full faith and credit of the United States, guaranteed by the United States Government, subject to deposit insurance by the Federal Deposit Insurance Corporation, or subject to share insurance by the National Credit Union Administration."
+        hash "3bbd1c0a394acc760c40f61decdb959dc5c85a5a017ab7ee423d928aafa85469"
+      }
+      provision "/us/usc/t12/s5903/e/2" paragraph {
+        num "2" "(2)"
+        heading "Misrepresentation of insured status"
+        provision "/us/usc/t12/s5903/e/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "It shall be unlawful to represent that payment stablecoins are backed by the full faith and credit of the United States, guaranteed by the United States Government, or subject to Federal deposit insurance or Federal share insurance."
+          hash "4048745b2fc06edc4c3c3bfac2b2ea357e2be66424f239d15ef7bf053ae28510"
+        }
+        provision "/us/usc/t12/s5903/e/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Penalty"
+          content "A violation of subparagraph (A) shall be considered a violation of " ["section 1828(a)(4) of this title" -> "/us/usc/t12/s1828/a/4"] " or " ["section 709 of title 18" -> "/us/usc/t18/s709"] ", as applicable."
+          hash "062cbc01161a512e2a3b453995f806d8e30ee0781087013e0067a98ed994b270"
+        }
+        hash "d2aa0e29241680afff1eddc3d3b1dcd1bf4ba1a2ebc548efd25f758f135a2517"
+      }
+      provision "/us/usc/t12/s5903/e/3" paragraph {
+        num "3" "(3)"
+        heading "Marketing"
+        provision "/us/usc/t12/s5903/e/3/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "It shall be unlawful to market a product in the United States as a payment stablecoin unless the product is issued pursuant to this chapter."
+          hash "fc6c02fc9a872b98aa39c63b0f4f5f1c5ea85dc7e8a4b59d2a8da0cd4a9696d3"
+        }
+        provision "/us/usc/t12/s5903/e/3/B" subparagraph {
+          num "B" "(B)"
+          heading "Penalty"
+          content "Whoever knowingly and willfully participates in a violation of subparagraph (A) shall be fined by the Department of the Treasury not more than $500,000 for each such violation."
+          hash "1a2fc4299337dff2e43c0e8804000a2bbfd34e1e2eebe6b7860171796b8cc85b"
+        }
+        provision "/us/usc/t12/s5903/e/3/C" subparagraph {
+          num "C" "(C)"
+          heading "Determination of the number of violations"
+          chapeau "For purposes of determining the number of violations for which to impose penalties under subparagraph (B), separate acts of noncompliance are a single violation when the acts are the result of—"
+          provision "/us/usc/t12/s5903/e/3/C/i" clause {
+            num "i" "(i)"
+            content "a common or substantially overlapping originating cause; or"
+            hash "316ac134c3218194c01c69e1d1bc69ec108df460b0ed4c9b8a74db6f76b415df"
+          }
+          provision "/us/usc/t12/s5903/e/3/C/ii" clause {
+            num "ii" "(ii)"
+            content "the same statement or publication."
+            hash "5b022c959ae01506e480c8841f598ce58f27fb2d934b32ca43c75cdc526289b8"
+          }
+          hash "508635d3893cf0423c344fb782b57e2634deefe91daf95c1660a3b9d900cb23c"
+        }
+        provision "/us/usc/t12/s5903/e/3/D" subparagraph {
+          num "D" "(D)"
+          heading "Referral to Secretary of the Treasury"
+          content "If a Federal payment stablecoin regulator has reason to believe that any person has knowingly and willfully violated subparagraph (A), the Federal payment stablecoin regulator shall refer the matter to the Secretary of the Treasury."
+          hash "f74853dba68127a03bd21ceda5fccecbe9f61186fc896c98d62eaf652a4b8fc4"
+        }
+        hash "229029f7bb9bf8cec47f8d03e2640564ffb3dda436ddf5d06b469c22466bcb9a"
+      }
+      hash "bc82793ac9cf0ebdbd347e2a3bcde784913c6e49ab38c5098ebf86ade3128352"
+    }
+    provision "/us/usc/t12/s5903/f" subsection {
+      num "f" "(f)"
+      heading "Officers or directors convicted of certain felonies"
+      provision "/us/usc/t12/s5903/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "No individual who has been convicted of a felony offense involving insider trading, embezzlement, cybercrime, money laundering, financing of terrorism, or financial fraud may serve as—"
+        provision "/us/usc/t12/s5903/f/1/A" subparagraph {
+          num "A" "(A)"
+          content "an officer of a payment stablecoin issuer; or"
+          hash "2aaef0f36858c972696da3bf9788f58431a048751ef5e7b8789c40606e345579"
+        }
+        provision "/us/usc/t12/s5903/f/1/B" subparagraph {
+          num "B" "(B)"
+          content "a director of a payment stablecoin issuer."
+          hash "66af4f9ce05555df8880c8a8eae0b81e5975b2521ac1adb3cb478d16329a0581"
+        }
+        hash "8659f8ded50a2c23a57e96b1d25014ea0657e14b07c487b90781c87ba60616a4"
+      }
+      provision "/us/usc/t12/s5903/f/2" paragraph {
+        num "2" "(2)"
+        heading "Penalty"
+        provision "/us/usc/t12/s5903/f/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Whoever knowingly participates in a violation of paragraph (1) shall be fined not more than $1,000,000 for each such violation, imprisoned for not more than 5 years, or both."
+          hash "a50e47f52189d167ff70cad71201b1b39d0b961c615da902c0e2f8359fd57606"
+        }
+        provision "/us/usc/t12/s5903/f/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Referral to Attorney General"
+          content "If a Federal payment stablecoin regulator has reason to believe that any person has knowingly violated paragraph (1), the Federal payment stablecoin regulator shall refer the matter to the Attorney General."
+          hash "4f80931a093317fa04b00bae10972e7cbaece1b89fd5014fbf7cf6e30559461c"
+        }
+        hash "bf0c4b66539bc13466b1b33b919b785bb1a946959d535e8246cc397cd9144f61"
+      }
+      hash "4983a3d766e5a05dadb0435cb7ab47c531d5d6e6881f47485408379111bc6e36"
+    }
+    provision "/us/usc/t12/s5903/g" subsection {
+      num "g" "(g)"
+      heading "Clarification relating to Federal savings association reserves"
+      content "A Federal savings association established under the Home Owners’ Loan Act (" ["12 U.S.C. 1461" -> "/us/usc/t12/s1461"] " et seq.) that holds a reserve that satisfies the requirements of " ["section 5903(a)(1) of this title" -> "/us/usc/t12/s5903/a/1"] " shall not be required to satisfy the qualified thrift lender test under section 10(m) of the Home Owners’ Loan Act (" ["12 U.S.C. 1467a(m)" -> "/us/usc/t12/s1467a/m"] ") with respect to such reserve assets."
+      hash "538ebf557142652dba4ea389c838ba257f36641217c812e4c06b987bee0dd917"
+    }
+    provision "/us/usc/t12/s5903/h" subsection {
+      num "h" "(h)"
+      heading "Rulemaking"
+      provision "/us/usc/t12/s5903/h/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Consistent with " ["section 5913 of this title" -> "/us/usc/t12/s5913"] ", the primary Federal payment stablecoin regulators shall, and State payment stablecoin regulators may, issue such regulations relating to permitted payment stablecoin issuers as may be necessary to establish a payment stablecoin regulatory framework necessary to administer and carry out the requirements of this section, including to establish conditions, and to prevent evasion thereof."
+        hash "70c3cea9e50f29c7db20cd93dbee75d2d25b81b49a2715ca063a173ac9a31245"
+      }
+      provision "/us/usc/t12/s5903/h/2" paragraph {
+        num "2" "(2)"
+        heading "Coordinated issuance of regulations"
+        content "All regulations issued to carry out this section shall be issued in coordination by the primary Federal payment stablecoin regulators, if not issued by a State payment stablecoin regulator."
+        hash "ac69761f45f6083ed8ef8aa7635293ab9e7d2e2a8abff105d1a63788458d9c01"
+      }
+      hash "537f8680649335576713e6db1db9a8a29c893e040fdd066fbb463af2441913ce"
+    }
+    provision "/us/usc/t12/s5903/i" subsection {
+      num "i" "(i)"
+      heading "Rules of construction"
+      chapeau "Nothing in this chapter shall be construed—"
+      provision "/us/usc/t12/s5903/i/1" paragraph {
+        num "1" "(1)"
+        content "as expanding the authority of the Board with respect to the services the Board can make directly available to the public; or"
+        hash "fad6a4c25850ad64cf46c9ecc09a42b908e32c6ea10e481efff25c72b5aa686b"
+      }
+      provision "/us/usc/t12/s5903/i/2" paragraph {
+        num "2" "(2)"
+        content "to limit or prevent the continued application of applicable ethics statutes and regulations administered by the Office of Government Ethics, or the ethics rules of the Senate and the House of Representatives, including " ["section 208 of title 18" -> "/us/usc/t18/s208"] " and sections 2635.702 and 2635.802 of title 5, Code of Federal Regulations. For the avoidance of doubt, existing Office of Government Ethics laws and the ethics rules of the Senate and the House of Representatives prohibit any member of Congress or senior executive branch official from issuing a payment stablecoin during their time in public service. For the purposes of this paragraph, an employee described in " ["section 202 of title 18" -> "/us/usc/t18/s202"] " shall be deemed an executive branch employee for purposes of complying with section 208 of that title."
+        hash "a12f8d314940041a6c43b9e5f9b2460593ac35212eadfff08039bd5c4dd5acc7"
+      }
+      hash "de22c279d0a3c9cc791e42a85fc13e923011de1648fab8a3fb84516cac3ec42a"
+    }
+    hash "8771d58e1ff18417d1c7191f25f29093d78da76258e8691f42dc37c9b4a4e1cd"
+  }
+  credit "(" ["Pub. L. 119–27, § 4" -> "/us/pl/119/27/s4"] ", July 18, 2025, " ["139 Stat. 425" -> "/us/stat/139/425"] ".)"
+  note "/us/usc/t12/s5903/note/ungrouped/nolaw/delayed-effective-date-of-section" editorial {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Delayed Effective Date of Section"
+    p "For delayed effective date of section, see Effective Date note below."
+    hash "d9ba060525b23e74a165a9481dac6454b7bcae515e73d02ca95c33452d04007d"
+  }
+  note "/us/usc/t12/s5903/note/editorialNotes/pl.119.27/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 119–27" -> "/us/pl/119/27"] ", July 18, 2025, " ["139 Stat. 419" -> "/us/stat/139/419"] ", known as the Guiding and Establishing National Innovation for U.S. Stablecoins Act and also as the GENIUS Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5901 of this title" -> "/us/usc/t12/s5901"] " and Tables."
+    p "Section 11, referred to in subsec. (a)(7)(B), means " ["section 11 of Pub. L. 119–27" -> "/us/pl/119/27/s11"] ", which enacted sections 5910 and 5911 of this title and amended sections 101, 362, 507, 541, and 1109 of Title 11, Bankruptcy."
+    p "The Federal Reserve Act, referred to in subsec. (a)(13), is " ["act Dec. 23, 1913, ch. 6" -> "/us/act/1913-12-23/ch6"] ", " ["38 Stat. 251" -> "/us/stat/38/251"] ", which is classified principally to chapter 3 (§ 221 et seq.) of this title. For complete classification of this Act to the Code, see References in Text note set out under " ["section 226 of this title" -> "/us/usc/t12/s226"] " and Tables."
+    p "For the effective date of this chapter, referred to in subsec. (c)(4)(A), (7), see Effective Date note set out under " ["section 5901 of this title" -> "/us/usc/t12/s5901"] "."
+    p "The Home Owners’ Loan Act, referred to in subsec. (g), is " ["act June 13, 1933, ch. 64" -> "/us/act/1933-06-13/ch64"] ", " ["48 Stat. 128" -> "/us/stat/48/128"] ", which is classified generally to chapter 12 (§ 1461 et seq.) of this title. For complete classification of this Act to the Code, see Tables."
+    hash "ce463103d50655bbd07a11f97b79330678faf1031f04e6fdd11f8aafeb02a7ce"
+  }
+  note "/us/usc/t12/s5903/note/editorialNotes/pl.119.27/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of " ["section 4 of Pub. L. 119–27" -> "/us/pl/119/27/s4"] ". Subsec. (b)(2) of " ["section 4 of Pub. L. 119–27" -> "/us/pl/119/27/s4"] " amended " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "f31a0d765758d1f1a92aa75af6ed33d1641ce902b4a13b2f76e7b0b99a026b25"
+  }
+  note "/us/usc/t12/s5903/note/statutoryNotes/pl.119.27/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the earlier of the date that is 18 months after July 18, 2025, or the date that is 120 days after the date on which the primary Federal payment stablecoin regulators issue any final regulations implementing " ["Pub. L. 119–27" -> "/us/pl/119/27"] ", see " ["section 20 of Pub. L. 119–27" -> "/us/pl/119/27/s20"] ", set out as a note under " ["section 5901 of this title" -> "/us/usc/t12/s5901"] "."
+    hash "fb873d2be005f411e9d7d15a7aab4d829db50a1e9a25c9303f4939affb1e9a11"
+  }
+  footnote 1 "1" {
+    p "So in original."
+  }
+  footnote 2 "2" {
+    p "So in original. Probably should be “paragraph (1)(C)”."
+  }
+  footnote 3 "3" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t12/s5903/a/4/C/i" {
+    term "depository institution holding company"
+    kind borrowed
+    words "In this subparagraph"
+    region "/us/usc/t12/s5903/a/4/C"
+    basis restated
+    borrowed_from "/us/usc/t12/s5371/a/3"
+  }
+  definition "/us/usc/t12/s5903/a/12/A/ii" {
+    term "public company"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t12/s5903/a/12"
+    basis restated
+  }
+  layers {
+    operative "8771d58e1ff18417d1c7191f25f29093d78da76258e8691f42dc37c9b4a4e1cd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cd3c066533bcd1d77d93ade9032831b745e5a5f6f8ecd4a0b1d50fd95338b166"
+  }
+}

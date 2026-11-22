@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t18/s1460" {
+  within "/us/usc/t18/ptI/ch71"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1460" section {
+    num "1460" "§ 1460."
+    heading "Possession with intent to sell, and sale, of obscene matter on Federal property"
+    provision "/us/usc/t18/s1460/a" subsection {
+      num "a" "(a)"
+      chapeau "Whoever, either—"
+      provision "/us/usc/t18/s1460/a/1" paragraph {
+        num "1" "(1)"
+        content "in the special maritime and territorial jurisdiction of the United States, or on any land or building owned by, leased to, or otherwise used by or under the control of the Government of the United States; or"
+        hash "9cb1ae0fdecb60550b5659a28fbb65fd532a8ff1fed08eaa7187aa5c13d56f05"
+      }
+      provision "/us/usc/t18/s1460/a/2" paragraph {
+        num "2" "(2)"
+        content "in the Indian country as defined in " ["section 1151 of this title" -> "/us/usc/t18/s1151"] ","
+        hash "42b7efca877224250edbf6959233df07488dc60dcaa6f48e3c665a7bb0dffea2"
+      }
+      continuation "knowingly sells or possesses with intent to sell an obscene visual depiction shall be punished by a fine in accordance with the provisions of this title or imprisoned for not more than 2 years, or both."
+      hash "68977b7a7ec0c018a39480c47b7a2b9138276396ee7a281fc4abf78499682462"
+    }
+    provision "/us/usc/t18/s1460/b" subsection {
+      num "b" "(b)"
+      content "For the purposes of this section, the term “visual depiction” includes undeveloped film and videotape but does not include mere words."
+      hash "af5ec5568fa492049e419e97634028f3d2b38398bfeff241294df779461c24de"
+    }
+    hash "ffd3e3afe1953c188019a658333281e152226731140c09735a7dfc1bcee1c772"
+  }
+  credit "(Added " ["Pub. L. 100–690, title VII, § 7526(a)" -> "/us/pl/100/690/tVII/s7526/a"] ", Nov. 18, 1988, " ["102 Stat. 4503" -> "/us/stat/102/4503"] "; amended " ["Pub. L. 101–647, title III, § 323(c)" -> "/us/pl/101/647/tIII/s323/c"] ", Nov. 29, 1990, " ["104 Stat. 4819" -> "/us/stat/104/4819"] ".)"
+  note "/us/usc/t18/s1460/note/editorialNotes/pl.101.647/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1990—Subsec. (a). " ["Pub. L. 101–647, § 323(c)(1)" -> "/us/pl/101/647/s323/c/1"] ", struck out “or a visual depiction of a minor engaging in or assisting another person to engage in sexually explicit conduct,” after “visual depiction” in concluding provisions."
+    p "Subsec. (b). " ["Pub. L. 101–647, § 323(c)(2)" -> "/us/pl/101/647/s323/c/2"] ", amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “For the purposes of this section—"
+    p "“(1) the term ‘visual depiction’ includes undeveloped film and videotape but does not include mere words; and"
+    p "“(2) the terms ‘minor’ and ‘sexually explicit conduct’ have the meaning given those terms in chapter 110 of this title.”"
+    hash "641de8bfa8183c7ed69a39e7719535b49d141c20fc1ea690b17234be75b9ccac"
+  }
+  definition "/us/usc/t18/s1460/b" {
+    term "visual depiction"
+    kind includes
+    words "For the purposes of this section"
+    region "/us/usc/t18/s1460"
+    basis enacted
+  }
+  layers {
+    operative "ffd3e3afe1953c188019a658333281e152226731140c09735a7dfc1bcee1c772"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "26dfca101bbfd3e52692969c637243faa910aba97c6f8e22cced08173f8275bc"
+  }
+}

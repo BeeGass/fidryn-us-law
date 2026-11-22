@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t5/s2103" {
+  within "/us/usc/t5/ptIII/sptA/ch21"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s2103" section {
+    num "2103" "§ 2103."
+    heading "The excepted service"
+    provision "/us/usc/t5/s2103/a" subsection {
+      num "a" "(a)"
+      content "For the purpose of this title, the “excepted service” consists of those civil service positions which are not in the competitive service or the Senior Executive Service."
+      hash "3a48cdd5e48798afafacc2d6b28c79d0e421a744072fb768575a76a085dcea54"
+    }
+    provision "/us/usc/t5/s2103/b" subsection {
+      num "b" "(b)"
+      content "As used in other Acts of Congress, “unclassified civil service” or “unclassified service” means the “excepted service”."
+      hash "23ba334e2a6e5f9f961ce25b9f6e9f2402ab11e3e3793acc88d493ec40a9ac45"
+    }
+    hash "eafdcace9d417bd8ec04ad00baf9e6a5698fec8dcda772c980f3ad493cd159a3"
+  }
+  credit "(" ["Pub. L. 89–554" -> "/us/pl/89/554"] ", Sept. 6, 1966, " ["80 Stat. 408" -> "/us/stat/80/408"] "; " ["Pub. L. 95–454, title IV, § 401(c)" -> "/us/pl/95/454/tIV/s401/c"] ", Oct. 13, 1978, " ["92 Stat. 1154" -> "/us/stat/92/1154"] ".)"
+  note "/us/usc/t5/s2103/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "The section is supplied for convenience. The “excepted service” has come to mean all employees not in the competitive service, for whatever reason."
+    hash "b08cfa263d2f259e1dd853b87a645058cc725dd804f62b47660418ca614370d0"
+  }
+  note "/us/usc/t5/s2103/note/editorialNotes/pl.95.454/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1978—Subsec. (a). " ["Pub. L. 95–454" -> "/us/pl/95/454"] " inserted reference to Senior Executive Service."
+    hash "4a018ac4671d6d1651cab53315f631b12fb9cdd0b11ecbe1d17cbfbf6b5dea4c"
+  }
+  note "/us/usc/t5/s2103/note/statutoryNotes/pl.95.454/effective-date-of-1978-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1978 Amendment"
+    p "Amendment by " ["Pub. L. 95–454" -> "/us/pl/95/454"] " effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of " ["Pub. L. 95–454" -> "/us/pl/95/454"] ", see " ["section 415 of Pub. L. 95–454" -> "/us/pl/95/454/s415"] ", set out as an Effective Date note under " ["section 3131 of this title" -> "/us/usc/t5/s3131"] "."
+    hash "95dd1b0877406ee94544b16489d00c22f8322ee3648b7e6c911117c189e570bf"
+  }
+  definition "/us/usc/t5/s2103/b" {
+    term "unclassified civil service"
+    term "unclassified service"
+    kind means
+    words "As used in other Acts of Congress"
+    basis unresolved
+  }
+  layers {
+    operative "eafdcace9d417bd8ec04ad00baf9e6a5698fec8dcda772c980f3ad493cd159a3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f7b3510ed4b18e1aa7af0b88000b2665521a0652a6423f83d3566038f8e9d863"
+  }
+}

@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t18/s1035" {
+  within "/us/usc/t18/ptI/ch47"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1035" section {
+    num "1035" "§ 1035."
+    heading "False statements relating to health care matters"
+    provision "/us/usc/t18/s1035/a" subsection {
+      num "a" "(a)"
+      chapeau "Whoever, in any matter involving a health care benefit program, knowingly and willfully—"
+      provision "/us/usc/t18/s1035/a/1" paragraph {
+        num "1" "(1)"
+        content "falsifies, conceals, or covers up by any trick, scheme, or device a material fact; or"
+        hash "233ca42732762f1a97e07a89c5bb8fb83f95854dfed052d72084f238ff29223c"
+      }
+      provision "/us/usc/t18/s1035/a/2" paragraph {
+        num "2" "(2)"
+        content "makes any materially false, fictitious, or fraudulent statements or representations, or makes or uses any materially false writing or document knowing the same to contain any materially false, fictitious, or fraudulent statement or entry,"
+        hash "d9e092433c2dfe1da3e56e6c5eb16937880d57adeeccb72bb5ada3f9815cae18"
+      }
+      continuation "in connection with the delivery of or payment for health care benefits, items, or services, shall be fined under this title or imprisoned not more than 5 years, or both."
+      hash "9eebdbfefc2b5a004b01073134eca83d3579fd1422b54099882a11aa3ea5a161"
+    }
+    provision "/us/usc/t18/s1035/b" subsection {
+      num "b" "(b)"
+      content "As used in this section, the term “health care benefit program” has the meaning given such term in " ["section 24(b) of this title" -> "/us/usc/t18/s24/b"] "."
+      hash "b6597115cfb530540bc103687fd55dd987107d9d4b1edbb7f6fec2ef0cdc91c9"
+    }
+    hash "6515b4bef8ab4e9d3f9ced6ecdc22d0cbff14b684ce4a79c2e7fd93365b6f56e"
+  }
+  credit "(Added " ["Pub. L. 104–191, title II, § 244(a)" -> "/us/pl/104/191/tII/s244/a"] ", Aug. 21, 1996, " ["110 Stat. 2017" -> "/us/stat/110/2017"] ".)"
+  definition "/us/usc/t18/s1035/b" {
+    term "health care benefit program"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t18/s1035"
+    basis enacted
+    borrowed_from "/us/usc/t18/s24/b"
+  }
+  layers {
+    operative "6515b4bef8ab4e9d3f9ced6ecdc22d0cbff14b684ce4a79c2e7fd93365b6f56e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "16fd978771976fe2137b992d456073211d55599c5b4b9873c4cd893dae536953"
+  }
+}

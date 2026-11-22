@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s104c" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s104c" section {
+    num "104c" "§ 104c."
+    heading "Transferred"
+    status transferred
+    hash "a88bbae070ad5777cfdb5cbb41aeeaebac39083b479959b862820c583199ee83"
+  }
+  note "/us/usc/t2/s104c/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 104c was editorially reclassified as " ["section 5562 of this title" -> "/us/usc/t2/s5562"] "."
+    hash "40c7a00bbbc96720708e0fae502a1b45ebc166b650fc7951f0bb798e88c3848b"
+  }
+  layers {
+    operative "a88bbae070ad5777cfdb5cbb41aeeaebac39083b479959b862820c583199ee83"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6234d470e9f0d7d6fd769b8bb835c8ec6750c965e4f9bb0a96f448f562f2f08a"
+  }
+}

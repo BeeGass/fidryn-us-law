@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s74d" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s74d" section {
+    num "74d" "§ 74d."
+    heading "Transferred"
+    status transferred
+    hash "ee4349a72324de3334cc37d8e4dff4bd78a1e606542484d9e1af8c323d318b9c"
+  }
+  note "/us/usc/t2/s74d/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 74d was editorially reclassified as " ["section 5621 of this title" -> "/us/usc/t2/s5621"] "."
+    hash "997d46a5ea0f3b66e2ddb276adf060bd545a53b973e370167904be4b43120b2b"
+  }
+  note "/us/usc/t2/s74d/note/statutoryNotes/pl.108.83/transfer-of-positions-in-corrections-calendar-office" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Transfer of Positions in Corrections Calendar Office"
+    p ["Pub. L. 108–83, title I, § 106" -> "/us/pl/108/83/tI/s106"] ", Sept. 30, 2003, " ["117 Stat. 1018" -> "/us/stat/117/1018"] ", which related to the transfer of positions in the Corrections Calendar Office, was editorially reclassified as " ["section 5624 of this title" -> "/us/usc/t2/s5624"] "."
+    hash "1da610b4162080809c3219bb888b3c337dadc0e8dc74b62708dac33d5946628f"
+  }
+  layers {
+    operative "ee4349a72324de3334cc37d8e4dff4bd78a1e606542484d9e1af8c323d318b9c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e7e80782fa0cee695a73cd0ca75789e2c194000656a2bba44ebf2d85a486c7f4"
+  }
+}

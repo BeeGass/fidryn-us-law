@@ -1,0 +1,30 @@
+edition 2
+module "/us/usc/t13/ch9" {
+  within "/us/usc/t13"
+  source "usc13.xml"
+  positive_law true
+  container "/us/usc/t13/ch9" chapter {
+    num "9" "CHAPTER 9—"
+    heading "COLLECTION AND PUBLICATION OF FOREIGN COMMERCE AND TRADE STATISTICS"
+    member "/us/usc/t13/s301"
+    member "/us/usc/t13/s302"
+    member "/us/usc/t13/s303"
+    member "/us/usc/t13/s304"
+    member "/us/usc/t13/s305"
+    member "/us/usc/t13/s306"
+    member "/us/usc/t13/s307"
+    hash "3fd17e3d15f010fd5e58f4436b37d89905ab49098e826bc63f883b41797cfa9d"
+  }
+  note "/us/usc/t13/ch9/note/editorialNotes/pl.107.228/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2002—" ["Pub. L. 107–228, div. B, title XIV, § 1404(f)(2)" -> "/us/pl/107/228/dB/tXIV/s1404/f/2"] ", Sept. 30, 2002, " ["116 Stat. 1456" -> "/us/stat/116/1456"] ", added item 305 and struck out former item 305 “Violations, penalties”."
+    hash "63eaa840b150825be142c0171db6f0ba4b1204e7dcad768a5b800bc861980b69"
+  }
+  layers {
+    operative "3fd17e3d15f010fd5e58f4436b37d89905ab49098e826bc63f883b41797cfa9d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9fb4b2b391f83fc5f6c4decaef2f7ca5e702e4e9513f76adaf5e899a66682768"
+  }
+}

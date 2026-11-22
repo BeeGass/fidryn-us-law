@@ -1,0 +1,87 @@
+edition 2
+module "/us/usc/t5/s10101" {
+  within "/us/usc/t5/ptIII/sptI/ch101"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s10101" section {
+    num "10101" "§ 10101."
+    heading "Definitions"
+    chapeau "For purposes of this chapter—"
+    provision "/us/usc/t5/s10101/1" paragraph {
+      num "1" "(1)"
+      content "the term “Agency” means the Federal Emergency Management Agency;"
+      hash "bc6dc6ab6eaa45a6f724a9669590b43c44bf88614e9a48e5af7c8fbef43a103b"
+    }
+    provision "/us/usc/t5/s10101/2" paragraph {
+      num "2" "(2)"
+      content "the term “Administrator” means the Administrator of the Federal Emergency Management Agency;"
+      hash "9bf8921802823d8594bca667e80adb98b11d4c7121ec0cce4a51742532e5e90d"
+    }
+    provision "/us/usc/t5/s10101/3" paragraph {
+      num "3" "(3)"
+      content "the term “appropriate committees of Congress” has the meaning given the term in section 602 of the Post-Katrina Emergency Management Reform Act of 2006;"
+      hash "70e73d782c6f90b1c08675a19ba5beadc12a87dc52a4c64ff49ae27e4f07092e"
+    }
+    provision "/us/usc/t5/s10101/4" paragraph {
+      num "4" "(4)"
+      content "the term “Department” means the Department of Homeland Security; and"
+      hash "b140f02262a6fa68d3380cd071d22db459fea55f979f58c4f4caf7e03d0dbd76"
+    }
+    provision "/us/usc/t5/s10101/5" paragraph {
+      num "5" "(5)"
+      content "the term “Surge Capacity Force” refers to the Surge Capacity Force, described under section 624 of the Post-Katrina Emergency Management Reform Act of 2006."
+      hash "4d4c41fe5c169ed04b25f58b52215b1a59a7e8c7e53bfb8b30c2fda389c5c294"
+    }
+    hash "15a3e7cc115a5daa2460aa48999f62d2b3da55b9c8e9412c02312419acee5994"
+  }
+  credit "(Added " ["Pub. L. 109–295, title VI, § 621(a)" -> "/us/pl/109/295/tVI/s621/a"] ", Oct. 4, 2006, " ["120 Stat. 1411" -> "/us/stat/120/1411"] ".)"
+  note "/us/usc/t5/s10101/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 602 of the Post-Katrina Emergency Management Reform Act of 2006, referred to in par. (3), is classified to " ["section 701 of Title 6" -> "/us/usc/t6/s701"] ", Domestic Security."
+    p "Section 624 of the Post-Katrina Emergency Management Reform Act of 2006, referred to in par. (5), is classified to " ["section 711 of Title 6" -> "/us/usc/t6/s711"] ", Domestic Security."
+    hash "32a7f89a8ae88febd0b6d6a9e4e0531fd6d20c0ab0503a46d17e7b232442a16c"
+  }
+  note "/us/usc/t5/s10101/note/statutoryNotes/pl.109.295/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Any reference to the Administrator of the Federal Emergency Management Agency in title VI of " ["Pub. L. 109–295" -> "/us/pl/109/295"] " or an amendment by title VI to be considered to refer and apply to the Director of the Federal Emergency Management Agency until Mar. 31, 2007, see " ["section 612(f)(2) of Pub. L. 109–295" -> "/us/pl/109/295/s612/f/2"] ", set out as a note under " ["section 313 of Title 6" -> "/us/usc/t6/s313"] ", Domestic Security."
+    hash "cb3acda7f17c9f96520c169f6e70a6e32fdd83b140410df412f54396a7740195"
+  }
+  definition "/us/usc/t5/s10101/1" {
+    term "Agency"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch101"
+    basis enacted
+  }
+  definition "/us/usc/t5/s10101/2" {
+    term "Administrator"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch101"
+    basis enacted
+  }
+  definition "/us/usc/t5/s10101/3" {
+    term "appropriate committees of Congress"
+    kind borrowed
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch101"
+    basis enacted
+    borrowed_words "section 602 of the Post-Katrina Emergency Management Reform Act of 2006"
+  }
+  definition "/us/usc/t5/s10101/4" {
+    term "Department"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t5/ptIII/sptI/ch101"
+    basis enacted
+  }
+  layers {
+    operative "15a3e7cc115a5daa2460aa48999f62d2b3da55b9c8e9412c02312419acee5994"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "be520ab716bc49494d6a259d7a3c45c118c1edbed0f8948705b29cce7e875c14"
+  }
+}

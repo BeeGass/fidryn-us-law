@@ -1,0 +1,668 @@
+edition 2
+module "/us/usc/t44/s3601" {
+  within "/us/usc/t44/ch36"
+  source "usc44.xml"
+  positive_law true
+  provision "/us/usc/t44/s3601" section {
+    num "3601" "§ 3601."
+    heading "Definitions"
+    chapeau "In this chapter, the definitions under section 3502 shall apply, and the term—"
+    provision "/us/usc/t44/s3601/1" paragraph {
+      num "1" "(1)"
+      content "“Administrator” means the Administrator of the Office of Electronic Government established under section 3602;"
+      hash "150e907ec0738e1f268082c5c469aee3f0f471c194a833d79eac0d09a1b8ca28"
+    }
+    provision "/us/usc/t44/s3601/2" paragraph {
+      num "2" "(2)"
+      content "“Council” means the Chief Information Officers Council established under section 3603;"
+      hash "7e7eeb8bf56e5201d89452a2d04caca945af13affcacf52cf256cfdacdd70035"
+    }
+    provision "/us/usc/t44/s3601/3" paragraph {
+      num "3" "(3)"
+      chapeau "“electronic Government” means the use by the Government of web-based Internet applications and other information technologies, combined with processes that implement these technologies, to—"
+      provision "/us/usc/t44/s3601/3/A" subparagraph {
+        num "A" "(A)"
+        content "enhance the access to and delivery of Government information and services to the public, other agencies, and other Government entities; or"
+        hash "38a972490e6c97863eef586cb621f72963b332ab830852df41acfe8f1cd40e88"
+      }
+      provision "/us/usc/t44/s3601/3/B" subparagraph {
+        num "B" "(B)"
+        content "bring about improvements in Government operations that may include effectiveness, efficiency, service quality, or transformation;"
+        hash "42fea85c8d465ccc7d7338547a94a6948ad5d92a837b0820c0a2a19a297b40ba"
+      }
+      hash "5c8a5736a121a97bca9fc2c8122ff4905c47757d3a7a61f0f6f89de574d9a3d7"
+    }
+    provision "/us/usc/t44/s3601/4" paragraph {
+      num "4" "(4)"
+      chapeau "“enterprise architecture”—"
+      provision "/us/usc/t44/s3601/4/A" subparagraph {
+        num "A" "(A)"
+        chapeau "means—"
+        provision "/us/usc/t44/s3601/4/A/i" clause {
+          num "i" "(i)"
+          content "a strategic information asset base, which defines the mission;"
+          hash "d995230695237e52e68b6a4b59097a9a59929752f08db35994b3842cfceb1919"
+        }
+        provision "/us/usc/t44/s3601/4/A/ii" clause {
+          num "ii" "(ii)"
+          content "the information necessary to perform the mission;"
+          hash "fbd130c2157667d47385273cc7e3850f12eaadc69ab363c494dfb9805e2cd67a"
+        }
+        provision "/us/usc/t44/s3601/4/A/iii" clause {
+          num "iii" "(iii)"
+          content "the technologies necessary to perform the mission; and"
+          hash "7e36d0ca4c380f3035e5b9e0057e198f5c7709cb51b6b245dbc89913fa3cfcb0"
+        }
+        provision "/us/usc/t44/s3601/4/A/iv" clause {
+          num "iv" "(iv)"
+          content "the transitional processes for implementing new technologies in response to changing mission needs; and"
+          hash "1772fff3262c4dcac52bca41802c47ee3558c20b3491dbcb362ace6abe8fc6aa"
+        }
+        hash "096e6633ea3a3a3934c313cac1b553c9454c3eaf6a2ebb04b82f5916b07425eb"
+      }
+      provision "/us/usc/t44/s3601/4/B" subparagraph {
+        num "B" "(B)"
+        chapeau "includes—"
+        provision "/us/usc/t44/s3601/4/B/i" clause {
+          num "i" "(i)"
+          content "a baseline architecture;"
+          hash "6e4a90b75a87b3e435e36a681ac5eb03a18b46fb8db77ff053b77927017b787d"
+        }
+        provision "/us/usc/t44/s3601/4/B/ii" clause {
+          num "ii" "(ii)"
+          content "a target architecture; and"
+          hash "103de525acc1c2f47e50b40ca54a25fd7c1b7c925f5b19adcc149dbfc1c5cf6f"
+        }
+        provision "/us/usc/t44/s3601/4/B/iii" clause {
+          num "iii" "(iii)"
+          content "a sequencing plan;"
+          hash "f1ec37a77e7481b6cceee6f879eb128dba5fe9b55ea3faa804d7f1868435c13c"
+        }
+        hash "876f52bd74e0008edacf4bca8d38cda8e587529569d4a86abbb77cce82a25998"
+      }
+      hash "35d9f4faba3d948769ec2a66377fbf744b4a88bd17d36ea9a44864e13262f9cb"
+    }
+    provision "/us/usc/t44/s3601/5" paragraph {
+      num "5" "(5)"
+      content "“Fund” means the E-Government Fund established under section 3604;"
+      hash "c5b34e8a704e230e2c05e4ea4220cebfdb4bc74045ab1290c29cbd0d0186665f"
+    }
+    provision "/us/usc/t44/s3601/6" paragraph {
+      num "6" "(6)"
+      content "“interoperability” means the ability of different operating and software systems, applications, and services to communicate and exchange data in an accurate, effective, and consistent manner;"
+      hash "97a757f50219565ec337c432ce4c4074e27a7522f4be19120fd2e0cf7e187901"
+    }
+    provision "/us/usc/t44/s3601/7" paragraph {
+      num "7" "(7)"
+      content "“integrated service delivery” means the provision of Internet-based Federal Government information or services integrated according to function or topic rather than separated according to the boundaries of agency jurisdiction; and"
+      hash "1ca1a5a8f42fa472869778675afa8a59744d65dc908b11f912ed43107e2e7698"
+    }
+    provision "/us/usc/t44/s3601/8" paragraph {
+      num "8" "(8)"
+      chapeau "“tribal government” means—"
+      provision "/us/usc/t44/s3601/8/A" subparagraph {
+        num "A" "(A)"
+        content "the governing body of any Indian tribe, band, nation, or other organized group or community located in the continental United States (excluding the State of Alaska) that is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians, and"
+        hash "361f4d37e86835f3d6fc1bc9c6498c44f8897e4389b456a7f10b9e3ee8fe0563"
+      }
+      provision "/us/usc/t44/s3601/8/B" subparagraph {
+        num "B" "(B)"
+        content "any Alaska Native regional or village corporation established pursuant to the Alaska Native Claims Settlement Act (" ["43 U.S.C. 1601" -> "/us/usc/t43/s1601"] " et seq.)."
+        hash "334d0bf830eac0c16557041b563866db13595b4b9723cb211c7a114b06b481d2"
+      }
+      hash "026f484506be15081e221199f9dced3ed41e924690ed38d5d41a3a9cc47edcf7"
+    }
+    hash "aa98e820bca80a49312a483d9979602988fe282312e93af454a79f036defb456"
+  }
+  credit "(Added " ["Pub. L. 107–347, title I, § 101(a)" -> "/us/pl/107/347/tI/s101/a"] ", Dec. 17, 2002, " ["116 Stat. 2901" -> "/us/stat/116/2901"] ".)"
+  note "/us/usc/t44/s3601/note/editorialNotes/pl.92.203/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Alaska Native Claims Settlement Act, referred to in par. (8)(B), is " ["Pub. L. 92–203" -> "/us/pl/92/203"] ", Dec. 18, 1971, " ["85 Stat. 688" -> "/us/stat/85/688"] ", which is classified generally to chapter 33 (§ 1601 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under " ["section 1601 of Title 43" -> "/us/usc/t43/s1601"] " and Tables."
+    hash "c73947ae9dcd7725cbbe15a171d76b78c1516fdb28fbd63b0509a473893dbb67"
+  }
+  note "/us/usc/t44/s3601/note/statutoryNotes/pl.107.347/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 107–347, title IV, § 402(a)" -> "/us/pl/107/347/tIV/s402/a"] ", Dec. 17, 2002, " ["116 Stat. 2961" -> "/us/stat/116/2961"] ", provided that:"
+    quoted "/us/pl/107/347/tIV/s402/a" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "In general.—"
+        content "Except as provided under paragraph (2), titles I [enacting this chapter, " ["section 507 of Title 31" -> "/us/usc/t31/s507"] ", Money and Finance, and " ["section 305 of Title 40" -> "/us/usc/t40/s305"] ", Public Buildings, Property, and Works, and amending " ["section 503 of Title 31" -> "/us/usc/t31/s503"] "] and II [enacting chapter 37 of Title 5, Government Organization and Employees, " ["section 2332 of Title 10" -> "/us/usc/t10/s2332"] ", Armed Forces, and " ["section 266a of Title 41" -> "/us/usc/t41/s266a"] ", Public Contracts, amending sections 3111, 4108, and 7353 of Title 5, sections 207, 209, and 1905 of Title 18, Crimes and Criminal Procedure, sections 502, 11501 to 11505 of Title 40, and " ["section 423 of Title 41" -> "/us/usc/t41/s423"] ", repealing " ["section 11521 of Title 40" -> "/us/usc/t40/s11521"] ", directing the renumbering of " ["section 11522 of Title 40" -> "/us/usc/t40/s11522"] " as section 11521, enacting provisions set out as notes under " ["section 3501 of this title" -> "/us/usc/t44/s3501"] ", and amending provisions set out as notes under " ["section 8432 of Title 5" -> "/us/usc/t5/s8432"] " and " ["section 1913 of Title 28" -> "/us/usc/t28/s1913"] ", Judiciary and Judicial Procedure] and the amendments made by such titles shall take effect 120 days after the date of enactment of this Act [Dec. 17, 2002]."
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Immediate enactment.—"
+        content "Sections 207, 214, and 215 [set out in a note under " ["section 3501 of this title" -> "/us/usc/t44/s3501"] "] shall take effect on the date of enactment of this Act [Dec. 17, 2002].”"
+      }
+    }
+    hash "83206d68c3a9d76b16e7534cd750b1b6c1948a798211a394aa3d49091b4f68f5"
+  }
+  note "/us/usc/t44/s3601/note/statutoryNotes/pl.118.31/federal-data-center-consolidation-initiative" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Federal Data Center Consolidation Initiative"
+    p ["Pub. L. 118–31, div. E, title LIII, § 5302(a)" -> "/us/pl/118/31/dE/tLIII/s5302/a"] ", Dec. 22, 2023, " ["137 Stat. 940" -> "/us/stat/137/940"] ", provided that:"
+    quoted "/us/pl/118/31/dE/tLIII/s5302/a" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Findings.—"
+        chapeau "Congress finds the following:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The statutory authorization for the Federal Data Center Optimization Initiative under section 834 of the Carl Levin and Howard P. ‘Buck’ McKeon National Defense Authorization Act for Fiscal Year 2015 (" ["44 U.S.C. 3601" -> "/us/usc/t44/s3601"] " note; " ["Public Law 113–291" -> "/us/pl/113/291"] ") [set out below] expired at the end of fiscal year 2022."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The expiration of the authorization described in paragraph (1) presents Congress with an opportunity to review the objectives of the Federal Data Center Optimization Initiative to ensure that the initiative is meeting the current needs of the Federal Government."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          chapeau "The initial focus of the Federal Data Center Optimization Initiative, which was to consolidate data centers and create new efficiencies, has resulted in, since 2010—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "the consolidation of more than 6,000 Federal data centers; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "cost savings and avoidance of $5,800,000,000."
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "The need of the Federal Government for access to data and data processing systems has evolved since the date of enactment in 2014 of subtitle D of title VIII of the Carl Levin and Howard P. ‘Buck’ McKeon National Defense Authorization Act for Fiscal Year 2015 [" ["Pub. L. 113–291" -> "/us/pl/113/291"] ", approved Dec. 19, 2014]."
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "Federal agencies and employees involved in mission critical functions increasingly need reliable access to secure, reliable, and protected facilities to house mission critical data and data operations to meet the immediate needs of the people of the United States."
+        }
+        level paragraph {
+          num "6" "“(6)"
+          content "As of the date of enactment of this title [Dec. 22, 2023], there is a growing need for Federal agencies to use data centers and cloud applications that meet high standards for cybersecurity, resiliency, and availability.”"
+        }
+      }
+    }
+    p ["Pub. L. 118–31, div. E, title LIII, § 5302(d)" -> "/us/pl/118/31/dE/tLIII/s5302/d"] ", Dec. 22, 2023, " ["137 Stat. 943" -> "/us/stat/137/943"] ", provided that:"
+    quoted "/us/pl/118/31/dE/tLIII/s5302/d" {
+      p "“Not later than 1 year after the date of the enactment of this title [Dec. 22, 2023], and annually thereafter, the Comptroller General of the United States shall review, verify, and audit the compliance of covered agencies with the minimum requirements established pursuant to section 834(b)(1) of the Carl Levin and Howard P. ‘Buck’ McKeon National Defense Authorization Act for Fiscal Year 2015 (" ["44 U.S.C. 3601" -> "/us/usc/t44/s3601"] " note; " ["Public Law 113–291" -> "/us/pl/113/291"] ") [set out below] for new data centers and subsection (b)(3) of that section for existing data centers, as appropriate.”"
+    }
+    p ["Pub. L. 113–291, div. A, title VIII, § 834" -> "/us/pl/113/291/dA/tVIII/s834"] ", Dec. 19, 2014, " ["128 Stat. 3444" -> "/us/stat/128/3444"] ", as amended by " ["Pub. L. 115–88, § 4" -> "/us/pl/115/88/s4"] ", Nov. 21, 2017, " ["131 Stat. 1278" -> "/us/stat/131/1278"] "; " ["Pub. L. 115–91, div. A, § 819(c)" -> "/us/pl/115/91/dA/s819/c"] ", Dec. 12, 2017, " ["131 Stat. 1464" -> "/us/stat/131/1464"] "; " ["Pub. L. 116–92, div. A, title VIII, § 824" -> "/us/pl/116/92/dA/tVIII/s824"] ", Dec. 20, 2019, " ["133 Stat. 1491" -> "/us/stat/133/1491"] "; " ["Pub. L. 118–31, div. E, title LIII, § 5302(b)" -> "/us/pl/118/31/dE/tLIII/s5302/b"] ", (c), Dec. 22, 2023, " ["137 Stat. 941" -> "/us/stat/137/941"] ", 943, provided that:"
+    quoted "/us/pl/118/31/dE/tLIII/s5302/b" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Administrator.—"
+          content "The term ‘Administrator’ means the Administrator of the Office of Electronic Government established under " ["section 3602 of title 44" -> "/us/usc/t44/s3602"] ", United States Code (and also known as the Office of E-Government and Information Technology), within the Office of Management and Budget."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Covered agency.—"
+          chapeau "The term ‘covered agency’ means the following (including all associated components of the agency):"
+          level subparagraph {
+            num "A" "“(A)"
+            content "Department of Agriculture."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "Department of Commerce."
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "Department of Defense."
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "Department of Education."
+          }
+          level subparagraph {
+            num "E" "“(E)"
+            content "Department of Energy."
+          }
+          level subparagraph {
+            num "F" "“(F)"
+            content "Department of Health and Human Services."
+          }
+          level subparagraph {
+            num "G" "“(G)"
+            content "Department of Homeland Security."
+          }
+          level subparagraph {
+            num "H" "“(H)"
+            content "Department of Housing and Urban Development."
+          }
+          level subparagraph {
+            num "I" "“(I)"
+            content "Department of the Interior."
+          }
+          level subparagraph {
+            num "J" "“(J)"
+            content "Department of Justice."
+          }
+          level subparagraph {
+            num "K" "“(K)"
+            content "Department of Labor."
+          }
+          level subparagraph {
+            num "L" "“(L)"
+            content "Department of State."
+          }
+          level subparagraph {
+            num "M" "“(M)"
+            content "Department of Transportation."
+          }
+          level subparagraph {
+            num "N" "“(N)"
+            content "Department of Treasury."
+          }
+          level subparagraph {
+            num "O" "“(O)"
+            content "Department of Veterans Affairs."
+          }
+          level subparagraph {
+            num "P" "“(P)"
+            content "Environmental Protection Agency."
+          }
+          level subparagraph {
+            num "Q" "“(Q)"
+            content "General Services Administration."
+          }
+          level subparagraph {
+            num "R" "“(R)"
+            content "National Aeronautics and Space Administration."
+          }
+          level subparagraph {
+            num "S" "“(S)"
+            content "National Science Foundation."
+          }
+          level subparagraph {
+            num "T" "“(T)"
+            content "Nuclear Regulatory Commission."
+          }
+          level subparagraph {
+            num "U" "“(U)"
+            content "Office of Personnel Management."
+          }
+          level subparagraph {
+            num "V" "“(V)"
+            content "Small Business Administration."
+          }
+          level subparagraph {
+            num "W" "“(W)"
+            content "Social Security Administration."
+          }
+          level subparagraph {
+            num "X" "“(X)"
+            content "United States Agency for International Development."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "New data center.—"
+          chapeau "The term ‘new data center’ means—"
+          level subparagraph {
+            num "A" "“(A)"
+            level clause {
+              num "i" "(i)"
+              content "a data center or a portion thereof that is owned, operated, or maintained by a covered agency; or"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              chapeau "to the extent practicable, a data center or portion thereof—"
+              level subclause {
+                num "I" "“(I)"
+                content "that is owned, operated, or maintained by a contractor on behalf of a covered agency on the date on which the contract between the covered agency and the contractor expires; and"
+              }
+              level subclause {
+                num "II" "“(II)"
+                content "with respect to which the covered agency extends the contract, or enters into a new contract, with the contractor; and"
+              }
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            chapeau "on or after the date that is 180 days after the date of enactment of the Federal Data Center Enhancement Act of 2023 [title LIII of div. E of " ["Pub. L. 118–31" -> "/us/pl/118/31"] ", approved Dec. 22, 2023], a data center or portion thereof that is—"
+            level clause {
+              num "i" "“(i)"
+              content "established; or"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "substantially upgraded or expanded."
+            }
+          }
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Minimum Requirements for New Data Centers.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "Not later than 180 days after the date of enactment of the Federal Data Center Enhancement Act of 2023 [title LIII of div. E of " ["Pub. L. 118–31" -> "/us/pl/118/31"] ", approved Dec. 22, 2023], the Administrator shall establish minimum requirements for new data centers in consultation with the Administrator of General Services and the Federal Chief Information Officers Council."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Contents.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            chapeau "The minimum requirements established under paragraph (1) shall include requirements relating to—"
+            level clause {
+              num "i" "“(i)"
+              content "the availability of new data centers;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "the use of new data centers, including costs related to the facility, energy consumption, and related infrastructure;"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "uptime percentage;"
+            }
+            level clause {
+              num "iv" "“(iv)"
+              content "protections against power failures, including on-site energy generation and access to multiple transmission paths;"
+            }
+            level clause {
+              num "v" "“(v)"
+              content "protections against physical intrusions and natural disasters;"
+            }
+            level clause {
+              num "vi" "“(vi)"
+              content "information security protections required by subchapter II of chapter 35 of title 44, United States Code, and other applicable law and policy; and"
+            }
+            level clause {
+              num "vii" "“(vii)"
+              content "any other requirements the Administrator determines appropriate."
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Consultation.—"
+            content "In establishing the requirements described in subparagraph (A)(vi), the Administrator shall consult with the Director of the Cybersecurity and Infrastructure Security Agency and the National Cyber Director."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Incorporation of minimum requirements into current data centers.—"
+          content "As soon as practicable, and in any case not later than 90 days after the Administrator establishes the minimum requirements pursuant to paragraph (1), the Administrator shall issue guidance to ensure, as appropriate, that covered agencies incorporate the minimum requirements established under that paragraph into the operations of any data center of a covered agency existing as of the date of enactment of the Federal Data Center Enhancement Act of 2023."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          heading "Review of requirements.—"
+          content "The Administrator, in consultation with the Administrator of General Services and the Federal Chief Information Officers Council, shall review, update, and modify the minimum requirements established under paragraph (1), as necessary."
+        }
+        level paragraph {
+          num "5" "“(5)"
+          heading "Report on new data centers.—"
+          chapeau "During the development and planning lifecycle of a new data center, if the head of a covered agency determines that the covered agency is likely to make a management or financial decision relating to any data center, the head of the covered agency shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            chapeau "notify—"
+            level clause {
+              num "i" "“(i)"
+              content "the Administrator;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "[the] Committee on Homeland Security and Governmental Affairs of the Senate; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "[the] Committee on Oversight and Accountability of the House of Representatives; and"
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "describe in the notification with sufficient detail how the covered agency intends to comply with the minimum requirements established under paragraph (1)."
+          }
+        }
+        level paragraph {
+          num "6" "“(6)"
+          heading "Use of technology.—"
+          chapeau "In determining whether to establish or continue to operate an existing data center, the head of a covered agency shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "regularly assess the application portfolio of the covered agency and ensure that each at-risk legacy application is updated, replaced, or modernized, as appropriate, to take advantage of modern technologies; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "prioritize and, to the greatest extent possible, leverage commercial data center solutions, including hybrid cloud, multi-cloud, co-location, interconnection, or cloud computing (as defined in section 3607 of this Chapter [probably means chapter 36 of Title 44, United States Code]) rather than acquiring, overseeing, or managing custom data center infrastructure."
+          }
+        }
+        level paragraph {
+          num "7" "“(7)"
+          heading "Public website.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            content "The Administrator shall maintain a public-facing website that includes information, data, and explanatory statements relating to the compliance of covered agencies with the requirements of this section."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Processes and procedures.—"
+            chapeau "In maintaining the website described in subparagraph (A), the Administrator shall—"
+            level clause {
+              num "i" "“(i)"
+              content "ensure covered agencies regularly, and not less frequently than biannually, update the information, data, and explanatory statements posed on the website, pursuant to guidance issued by the Administrator, relating to any new data centers and, as appropriate, each existing data center of the covered agency; and"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "ensure that all information, data, and explanatory statements on the website are maintained as open Government data assets."
+            }
+          }
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Ensuring Cybersecurity Standards for Data Center Consolidation and Cloud Computing.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          chapeau "The head of a covered agency shall oversee and manage the data center portfolio and the information technology strategy of the covered agency in accordance with Federal cybersecurity guidelines and directives, including—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "information security standards and guidelines promulgated by the Director of the National Institute of Standards and Technology;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "applicable requirements and guidance issued by the Director of the Office of Management and Budget pursuant to " ["section 3614 of title 44" -> "/us/usc/t44/s3614"] ", United States Code; and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "directives issued by the Secretary of Homeland Security under " ["section 3553 of title 44" -> "/us/usc/t44/s3553"] ", United States Code."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Rule of construction.—"
+          content "Nothing in this section shall be construed to limit the ability of the Director of the Office of Management and Budget to update or modify the Federal guidelines on cloud computing security."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Waiver of Requirements.—"
+        content "The Director of National Intelligence and the Secretary of Defense, or their respective designee, may waive the applicability to any national security system, as defined in [former] " ["section 3542 of title 44" -> "/us/usc/t44/s3542"] ", United States Code, [see " ["44 U.S.C. 3552" -> "/us/usc/t44/s3552"] "] of any provision of this section if the Director of National Intelligence or the Secretary of Defense, or their respective designee, determines that such waiver is in the interest of national security. Not later than 30 days after making a waiver under this subsection, the Director of National Intelligence or the Secretary of Defense, or their respective designee, shall submit to the Committee on Homeland Security and Governmental Affairs and the Select Committee on Intelligence of the Senate and the Committee on Oversight and Government Reform [now Committee on Oversight and Accountability] and the Permanent Select Committee on Intelligence of the House of Representatives a statement describing the waiver and the reasons for the waiver."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Sunset.—"
+        content "This section is repealed effective on October 1, 2026.”"
+      }
+    }
+    p "[Amendment by " ["section 5302(c) of Pub. L. 118–31" -> "/us/pl/118/31/s5302/c"] ", which substituted “2026” for “2022” in the date of repeal in " ["section 834(e) of Pub. L. 113–291" -> "/us/pl/113/291/s834/e"] ", set out above, was executed as directed to reflect the probable intent of Congress, even though the amendment was enacted on Dec. 22, 2023, after the repeal had taken effect.]"
+    p "[" ["Pub. L. 115–88" -> "/us/pl/115/88"] " and " ["Pub. L. 115–91" -> "/us/pl/115/91"] " amended " ["section 834(e) of Pub. L. 113–291" -> "/us/pl/113/291/s834/e"] ", set out above, identically by striking “2018” and inserting “2020”.]"
+    hash "2d832729ece63a548298830623c6da770fc31005eb252f7b17bbbcb164773f1e"
+  }
+  note "/us/usc/t44/s3601/note/statutoryNotes/pl.110.161/e-government-initiatives-funding" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "E-Government Initiatives Funding"
+    p ["Pub. L. 110–161, div. D, title VII, § 737" -> "/us/pl/110/161/dD/tVII/s737"] ", Dec. 26, 2007, " ["121 Stat. 2028" -> "/us/stat/121/2028"] ", provided that:"
+    quoted "/us/pl/110/161/dD/tVII/s737" {
+      level subsection {
+        num "a" "“(a)"
+        content "For fiscal year 2008, no funds shall be available for transfers or reimbursements to the E-Government initiatives sponsored by the Office of Management and Budget prior to 15 days following submission of a report to the Committees on Appropriations by the Director of the Office of Management and Budget and receipt of approval to transfer funds by the House and Senate Committees on Appropriations."
+      }
+      level subsection {
+        num "b" "“(b)"
+        content "Hereafter, any funding request for a new or ongoing E-Government initiative by any agency or agencies managing the development of an initiative shall include in justification materials submitted to the House and Senate Committees on Appropriations the information in subsection (d)."
+      }
+      level subsection {
+        num "c" "“(c)"
+        chapeau "Hereafter, any funding request by any agency or agencies participating in the development of an E-Government initiative and contributing funding for the initiative shall include in justification materials submitted to the House and Senate Committees on Appropriations—"
+        level paragraph {
+          num "1" "“(1)"
+          content "the amount of funding contributed to each initiative by program office, bureau, or activity, as appropriate; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the relevance of that use to that department or agency and each bureau or office within, which is contributing funds."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        chapeau "The report in (a) and justification materials in (b) shall include at a minimum—"
+        level paragraph {
+          num "1" "“(1)"
+          content "a description of each initiative including but not limited to its objectives, benefits, development status, risks, cost effectiveness (including estimated net costs or savings to the government), and the estimated date of full operational capability;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the total development cost of each initiative by fiscal year including costs to date, the estimated costs to complete its development to full operational capability, and estimated annual operations and maintenance costs; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "the sources and distribution of funding by fiscal year and by agency and bureau for each initiative including agency contributions to date and estimated future contributions by agency."
+        }
+      }
+      level subsection {
+        num "e" "“(e)"
+        content "No funds shall be available for obligation or expenditure for new E-Government initiatives without the explicit approval of the House and Senate Committees on Appropriations.”"
+      }
+    }
+    p "[Provisions similar to subsecs. (a), (d), and (e) of " ["section 737 of Pub. L. 110–161" -> "/us/pl/110/161/s737"] ", set out above, were contained in sections of subsequent appropriations acts which are not set out in the Code.]"
+    hash "11abc42a6187975997b77cc098d4e45bd4f7c55088ad89c30fc963b4df8ef5c8"
+  }
+  note "/us/usc/t44/s3601/note/statutoryNotes/pl.107.347/findings-and-purposes" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Findings and Purposes"
+    p ["Pub. L. 107–347, § 2" -> "/us/pl/107/347/s2"] ", Dec. 17, 2002, " ["116 Stat. 2900" -> "/us/stat/116/2900"] ", provided that:"
+    quoted "/us/pl/107/347/s2" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Findings.—"
+        chapeau "Congress finds the following:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The use of computers and the Internet is rapidly transforming societal interactions and the relationships among citizens, private businesses, and the Government."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The Federal Government has had uneven success in applying advances in information technology to enhance governmental functions and services, achieve more efficient performance, increase access to Government information, and increase citizen participation in Government."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "Most Internet-based services of the Federal Government are developed and presented separately, according to the jurisdictional boundaries of an individual department or agency, rather than being integrated cooperatively according to function or topic."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "Internet-based Government services involving interagency cooperation are especially difficult to develop and promote, in part because of a lack of sufficient funding mechanisms to support such interagency cooperation."
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "Electronic Government has its impact through improved Government performance and outcomes within and across agencies."
+        }
+        level paragraph {
+          num "6" "“(6)"
+          content "Electronic Government is a critical element in the management of Government, to be implemented as part of a management framework that also addresses finance, procurement, human capital, and other challenges to improve the performance of Government."
+        }
+        level paragraph {
+          num "7" "“(7)"
+          content "To take full advantage of the improved Government performance that can be achieved through the use of Internet-based technology requires strong leadership, better organization, improved interagency collaboration, and more focused oversight of agency compliance with statutes related to information resource management."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Purposes.—"
+        chapeau "The purposes of this Act [see Tables for classification] are the following:"
+        level paragraph {
+          num "1" "“(1)"
+          content "To provide effective leadership of Federal Government efforts to develop and promote electronic Government services and processes by establishing an Administrator of a new Office of Electronic Government within the Office of Management and Budget."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "To promote use of the Internet and other information technologies to provide increased opportunities for citizen participation in Government."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "To promote interagency collaboration in providing electronic Government services, where this collaboration would improve the service to citizens by integrating related functions, and in the use of internal electronic Government processes, where this collaboration would improve the efficiency and effectiveness of the processes."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "To improve the ability of the Government to achieve agency missions and program performance goals."
+        }
+        level paragraph {
+          num "5" "“(5)"
+          content "To promote the use of the Internet and emerging technologies within and across Government agencies to provide citizen-centric Government information and services."
+        }
+        level paragraph {
+          num "6" "“(6)"
+          content "To reduce costs and burdens for businesses and other Government entities."
+        }
+        level paragraph {
+          num "7" "“(7)"
+          content "To promote better informed decisionmaking by policy makers."
+        }
+        level paragraph {
+          num "8" "“(8)"
+          content "To promote access to high quality Government information and services across multiple channels."
+        }
+        level paragraph {
+          num "9" "“(9)"
+          content "To make the Federal Government more transparent and accountable."
+        }
+        level paragraph {
+          num "10" "“(10)"
+          content "To transform agency operations by utilizing, where appropriate, best practices from public and private sector organizations."
+        }
+        level paragraph {
+          num "11" "“(11)"
+          content "To provide enhanced access to Government information and services in a manner consistent with laws regarding protection of personal privacy, national security, records retention, access for persons with disabilities, and other relevant laws.”"
+        }
+      }
+    }
+    hash "ace7e090e86bd437fa9260f74c322ddbe59baaebda9cd15bbb703c724a62c74c"
+  }
+  note "/us/usc/t44/s3601/note/execDoc/nolaw/building-a-21st-century-digital-government" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Building a 21st Century Digital Government"
+    p "Memorandum of President of the United States, May 23, 2012, 77 F.R. 32391, provided:"
+    p "Memorandum for the Heads of Executive Departments and Agencies"
+    p "The innovative use of technology is fundamentally transforming how the American people do business and live their daily lives. Exponential increases in computing power, the rise of high-speed networks, and the growing mobile revolution have put the Internet at our fingertips, encouraging innovations that are giving rise to new industries and reshaping existing ones."
+    p "Innovators in the private sector and the Federal Government have used these technological advances to fundamentally change how they serve their customers. However, it is time for the Federal Government to do more. For far too long, the American people have been forced to navigate a labyrinth of information across different Government programs in order to find the services they need. In addition, at a time when Americans increasingly pay bills and buy tickets on mobile devices, Government services often are not optimized for smartphones or tablets, assuming the services are even available online."
+    p "On April 27, 2011, I issued Executive Order 13571 (Streamlining Service Delivery and Improving Customer Service), requiring executive departments and agencies (agencies) to, among other things, identify ways to use innovative technologies to streamline their delivery of services to lower costs, decrease service delivery times, and improve the customer experience. As the next step toward modernizing the way Government works, I charged my Federal Chief Information Officer (CIO) with developing a comprehensive Government-wide strategy to build a 21st century digital Government that delivers better digital services to the American people."
+    p "Today, the CIO is releasing that strategy, entitled “Digital Government: Building a 21st Century Platform to Better Serve the American People” (Strategy), which provides agencies with a 12-month roadmap that focuses on several priority areas. The Strategy will enable more efficient and coordinated digital service delivery by requiring agencies to establish specific, measurable goals for delivering better digital services; encouraging agencies to deliver information in new ways that fully utilize the power and potential of mobile and web-based technologies; ensuring the safe and secure delivery and use of digital services to protect information and privacy; requiring agencies to establish central online resources for outside developers and to adopt new standards for making applicable Government information open and machine-readable by default; aggregating agencies’ online resource pages for developers in a centralized catalogue on www.Data.gov; and requiring agencies to use web performance analytics and customer satisfaction measurement tools on all “.gov” websites."
+    p "Ultimately, this Strategy will ensure that agencies use emerging technologies to serve the public as effectively as possible. As a Government, and as a trusted provider of services, we must never forget who our customers are—the American people."
+    p "In order to ensure that agencies make the best use of emerging technologies in serving the public, I hereby direct each agency to take the following actions:"
+    p "(1) implement the requirements of the Strategy within 12 months of the date of this memorandum and comply with the timeframes for specific actions specified therein; and"
+    p "(2) within 90 days of the date of this memorandum, create a page on its website, located at www.[agency].gov/digitalstrategy, to publicly report progress in meeting the requirements of the Strategy in a machine-readable format."
+    p "This memorandum shall be implemented consistent with applicable law and subject to the availability of appropriations, and with appropriate protections for privacy and civil liberties."
+    p "The Director of the Office of Management and Budget is authorized and directed to publish this memorandum in the Federal Register."
+    p "Barack Obama."
+    hash "104e9d95a4b1311ba8d478a1db3cedabe341f84cebb7c711aa4401c08b778438"
+  }
+  layers {
+    operative "aa98e820bca80a49312a483d9979602988fe282312e93af454a79f036defb456"
+    enacted "46d801f2be1e5ecbc178d30b5f19793844aad5af1fec69a359354d77f8397f19"
+    editorial "2b6aa49451811e74df9fb736c15bf5c3951b31088a4cb3e06096c36fa0200e21"
+  }
+}

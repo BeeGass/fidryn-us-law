@@ -1,0 +1,62 @@
+edition 2
+module "/us/usc/t18/s1118" {
+  within "/us/usc/t18/ptI/ch51"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1118" section {
+    num "1118" "§ 1118."
+    heading "Murder by a Federal prisoner"
+    provision "/us/usc/t18/s1118/a" subsection {
+      num "a" "(a)"
+      heading "Offense.—"
+      content "A person who, while confined in a Federal correctional institution under a sentence for a term of life imprisonment, commits the murder of another shall be punished by death or by life imprisonment."
+      hash "a0cff14bca4046d903ba6e3df2d188ee24a7f879e9be6f19c4e20ce9ec2bd1c9"
+    }
+    provision "/us/usc/t18/s1118/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      content {
+        p "In this section—"
+        p "“Federal correctional institution” means any Federal prison, Federal correctional facility, Federal community program center, or Federal halfway house."
+        p "“murder” means a first degree or second degree murder (as defined in section 1111)."
+        p "“term of life imprisonment” means a sentence for the term of natural life, a sentence commuted to natural life, an indeterminate term of a minimum of at least fifteen years and a maximum of life, or an unexecuted sentence of death."
+      }
+      hash "50770fd27740283ca51465f9f5efce59630babe4aed32f494b1e4b0e8dc6cf3c"
+    }
+    hash "d7a3348886b23297483599227a902abed273c345fbfdac6a7a2f7193612b9aa2"
+  }
+  credit "(Added " ["Pub. L. 103–322, title VI, § 60005(a)" -> "/us/pl/103/322/tVI/s60005/a"] ", Sept. 13, 1994, " ["108 Stat. 1970" -> "/us/stat/108/1970"] ".)"
+  note "/us/usc/t18/s1118/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Another section 1118 was renumbered " ["section 1122 of this title" -> "/us/usc/t18/s1122"] "."
+    hash "ab1639dedf6b20868262ebd15474adfacb6e6b5a953dd2e599265de45d965b69"
+  }
+  definition "/us/usc/t18/s1118/b" {
+    term "Federal correctional institution"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s1118"
+    basis enacted
+  }
+  definition "/us/usc/t18/s1118/b" {
+    term "murder"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s1118"
+    basis enacted
+  }
+  definition "/us/usc/t18/s1118/b" {
+    term "term of life imprisonment"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s1118"
+    basis enacted
+  }
+  layers {
+    operative "d7a3348886b23297483599227a902abed273c345fbfdac6a7a2f7193612b9aa2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a80f1c0edebb13894392179fed6cd189f232497be94e5791c6a709948db432db"
+  }
+}

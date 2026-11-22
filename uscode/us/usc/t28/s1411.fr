@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t28/s1411" {
+  within "/us/usc/t28/ptIV/ch87"
+  source "usc28.xml"
+  positive_law true
+  provision "/us/usc/t28/s1411" section {
+    num "1411" "§ 1411."
+    heading "Jury trials"
+    provision "/us/usc/t28/s1411/a" subsection {
+      num "a" "(a)"
+      content "Except as provided in subsection (b) of this section, this chapter and title 11 do not affect any right to trial by jury that an individual has under applicable nonbankruptcy law with regard to a personal injury or wrongful death tort claim."
+      hash "fc4e42b54ac76a1445fe288870e3f9ef32ae6682487f1074f5a9a8030e1fde7e"
+    }
+    provision "/us/usc/t28/s1411/b" subsection {
+      num "b" "(b)"
+      content "The district court may order the issues arising under " ["section 303 of title 11" -> "/us/usc/t11/s303"] " to be tried without a jury."
+      hash "b7684e0c9e7abe79929657d3b527f8d80c5763552bce43232f94e1dade00a7a2"
+    }
+    hash "e7b4611194eaea3fc5a4d8f007b706073a50d6594755c775ef49d0a77b36fb08"
+  }
+  credit "(Added " ["Pub. L. 98–353, title I, § 102(a)" -> "/us/pl/98/353/tI/s102/a"] ", July 10, 1984, " ["98 Stat. 335" -> "/us/stat/98/335"] ".)"
+  note "/us/usc/t28/s1411/note/statutoryNotes/pl.98.353/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective July 10, 1984, except that subsec. (a) not applicable with respect to cases under Title 11, Bankruptcy, that are pending on July 10, 1984, or to proceedings arising in or related to such cases, see section 122(a), (b) of " ["Pub. L. 98–353" -> "/us/pl/98/353"] ", set out as a note under " ["section 151 of this title" -> "/us/usc/t28/s151"] "."
+    hash "8a9942b7b0911a2a8bb7fea3cd0c7f52e86bf56a0647ec653f6a8f1db3815ff8"
+  }
+  layers {
+    operative "e7b4611194eaea3fc5a4d8f007b706073a50d6594755c775ef49d0a77b36fb08"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6f28de672882ebf5e067313c54fd498a0281a0661937a64efad2efb504c65b4c"
+  }
+}

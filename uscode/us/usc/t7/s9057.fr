@@ -1,0 +1,345 @@
+edition 2
+module "/us/usc/t7/s9057" {
+  within "/us/usc/t7/ch115/schIII/ptA"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s9057" section {
+    num "9057" "§ 9057."
+    heading "Premiums for dairy margin coverage"
+    provision "/us/usc/t7/s9057/a" subsection {
+      num "a" "(a)"
+      heading "Calculation of premiums"
+      chapeau "For purposes of participating in dairy margin coverage, a participating dairy operation shall pay an annual premium equal to the product obtained by multiplying—"
+      provision "/us/usc/t7/s9057/a/1" paragraph {
+        num "1" "(1)"
+        content "the coverage percentage elected by the participating dairy operation under " ["section 9056(a)(2) of this title" -> "/us/usc/t7/s9056/a/2"] ";"
+        hash "970e537b2663483e5e08e2cf5a00849ce8074d1786f2b63e12bb60859a8773b9"
+      }
+      provision "/us/usc/t7/s9057/a/2" paragraph {
+        num "2" "(2)"
+        content "the production history of the participating dairy operation; and"
+        hash "6e5f459178bcf2dc4fbbcb418d35bb0443d30739448ccb932ddb1fc51e36eb55"
+      }
+      provision "/us/usc/t7/s9057/a/3" paragraph {
+        num "3" "(3)"
+        content "the premium per hundredweight of milk imposed by this section for the coverage level selected."
+        hash "9a962a371aa6c089884e886fe2b1a02bb8461a3b544f3c57758693b6f3837946"
+      }
+      hash "df3df8597f070c6d34cd4c3f5389b59d5f052e03bf4d9ef5a3f82bcceaf15818"
+    }
+    provision "/us/usc/t7/s9057/b" subsection {
+      num "b" "(b)"
+      heading "Tier I: premium per hundredweight for first 6,000,000 pounds of production"
+      provision "/us/usc/t7/s9057/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "For the first 6,000,000 pounds of milk marketings included in the production history of a participating dairy operation, the premium per hundredweight for each coverage level is specified in the table contained in paragraph (2)."
+        hash "0d84db2da9462b94979e34eb2e7e5126cbeb8ff503a4990cc319b1fb761af48c"
+      }
+      provision "/us/usc/t7/s9057/b/2" paragraph {
+        num "2" "(2)"
+        heading "Producer premiums"
+        content {
+          p "Except as provided in subsection (g), the following annual premiums apply:"
+          table {
+            head {
+              th "Coverage Level"
+              th "Premium per Cwt."
+            }
+            body {
+              td "$4.00"
+              td "None"
+            }
+            body {
+              td "$4.50"
+              td "$0.0025"
+            }
+            body {
+              td "$5.00"
+              td "$0.005"
+            }
+            body {
+              td "$5.50"
+              td "$0.030"
+            }
+            body {
+              td "$6.00"
+              td "$0.050"
+            }
+            body {
+              td "$6.50"
+              td "$0.070"
+            }
+            body {
+              td "$7.00"
+              td "$0.080"
+            }
+            body {
+              td "$7.50"
+              td "$0.090"
+            }
+            body {
+              td "$8.00"
+              td "$0.100"
+            }
+            body {
+              td "$8.50"
+              td "$0.105"
+            }
+            body {
+              td "$9.00"
+              td "$0.110"
+            }
+            body {
+              td "$9.50"
+              td "$0.150"
+            }
+          }
+        }
+        hash "acf07cc05ff8f8e6e60984b9b228e00c8860ca473cff168d937095bf96fcd7a3"
+      }
+      hash "b5594d1e351d41c2f0547a96963fc0e9fbb680df6ddccf539256efb74d580da0"
+    }
+    provision "/us/usc/t7/s9057/c" subsection {
+      num "c" "(c)"
+      heading "Tier II: premium per hundredweight for production in excess of 6,000,000 pounds"
+      provision "/us/usc/t7/s9057/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "For milk marketings in excess of 6,000,000 pounds included in the production history of a participating dairy operation, the premium per hundredweight for each coverage level is specified in the table contained in paragraph (2)."
+        hash "710dda68f773fb09ee6ef31d38627da111a4c1d6830f9dadf0e4aea8959c7026"
+      }
+      provision "/us/usc/t7/s9057/c/2" paragraph {
+        num "2" "(2)"
+        heading "Producer premiums"
+        content {
+          p "Except as provided in subsection (g), the following annual premiums apply:"
+          table {
+            head {
+              th "Coverage Level"
+              th "Premium per Cwt."
+            }
+            body {
+              td "$4.00"
+              td "None"
+            }
+            body {
+              td "$4.50"
+              td "$0.0025"
+            }
+            body {
+              td "$5.00"
+              td "$0.005"
+            }
+            body {
+              td "$5.50"
+              td "$0.100"
+            }
+            body {
+              td "$6.00"
+              td "$0.310"
+            }
+            body {
+              td "$6.50"
+              td "$0.650"
+            }
+            body {
+              td "$7.00"
+              td "$1.107"
+            }
+            body {
+              td "$7.50"
+              td "$1.413"
+            }
+            body {
+              td "$8.00"
+              td "$1.813"
+            }
+          }
+        }
+        hash "0fdac0d2a90d4312e78711c007fceb9f535afc82f7beb517da9af5a0589ff718"
+      }
+      hash "77132ded1eadffb2c789055fa49d5d58559a39404d73b86322a644998dd540ea"
+    }
+    provision "/us/usc/t7/s9057/d" subsection {
+      num "d" "(d)"
+      heading "Time for payment of premium"
+      content "The Secretary shall provide more than 1 method by which a participating dairy operation may pay the premium required under this section in any manner that maximizes participating dairy operation payment flexibility and dairy margin coverage integrity."
+      hash "9d1ff0b5a71aad6e997b4d536c4b896b997d8cfb766493f5b1de1554a22b2a88"
+    }
+    provision "/us/usc/t7/s9057/e" subsection {
+      num "e" "(e)"
+      heading "Premium obligations"
+      provision "/us/usc/t7/s9057/e/1" paragraph {
+        num "1" "(1)"
+        heading "Pro-ration of premium for new participants"
+        content "In the case of a participating dairy operation that first registers to participate in dairy margin coverage for a calendar year after the start of the calendar year, the participating dairy operation shall pay a pro-rated premium for that calendar year based on the portion of the calendar year for which the participating dairy operation purchases the coverage."
+        hash "0ea15961afc614d2d5f07223ff6ac3c7650c8eb6269f937d72c57d75bb1e00e1"
+      }
+      provision "/us/usc/t7/s9057/e/2" paragraph {
+        num "2" "(2)"
+        heading "Legal obligation"
+        content "A participating dairy operation in dairy margin coverage for a calendar year shall be legally obligated to pay the applicable premium for that calendar year, except that the Secretary may waive that obligation, under terms and conditions determined by the Secretary, for any participating dairy operation in the case of death, retirement, permanent dissolution of a participating dairy operation, or other circumstances as the Secretary considers appropriate to ensure the integrity of dairy margin coverage."
+        hash "24d91ebd1ea35c858df7150884ce09f0077e5016261d1dec5ba629e3f5ca3607"
+      }
+      hash "5bed6e3b630b9543877bc103223a2ab4e397fdc3542b37b8c6c23657fe874edd"
+    }
+    provision "/us/usc/t7/s9057/f" subsection {
+      num "f" "(f)"
+      heading "Repayment of premiums"
+      provision "/us/usc/t7/s9057/f/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Each dairy operation described in paragraph (2) shall be eligible to receive a repayment from the Secretary in an amount equal to the difference between—"
+        provision "/us/usc/t7/s9057/f/1/A" subparagraph {
+          num "A" "(A)"
+          content "the total amount of premiums paid by the participating dairy operation under this section for each applicable calendar year; and"
+          hash "bc6986f98861aeff4c311ba748d3093392195dfba5c84cfc6393393ef97ee563"
+        }
+        provision "/us/usc/t7/s9057/f/1/B" subparagraph {
+          num "B" "(B)"
+          content "the total amount of payments made to the participating dairy operation under " ["section 9056 of this title" -> "/us/usc/t7/s9056"] " for that calendar year."
+          hash "c0c6607a17b4f47b7ccaa8804bf4ed98381d04cf32323a13a03629f5bce45862"
+        }
+        hash "63ba8dfd8d9b69f4378ce85d8a0f5006fa52b4e5ded1f0c137e7e5ae608aa6c5"
+      }
+      provision "/us/usc/t7/s9057/f/2" paragraph {
+        num "2" "(2)"
+        heading "Eligibility"
+        chapeau "A dairy operation that is eligible to receive a repayment under paragraph (1) is a dairy operation that—"
+        provision "/us/usc/t7/s9057/f/2/A" subparagraph {
+          num "A" "(A)"
+          content "participated in the margin protection program, as in effect for any of calendar years 2014 through 2017; and"
+          hash "4b3e68d48795db13013c7866314e5683645bdb1fb82de49bb11f07c5cbfcce1f"
+        }
+        provision "/us/usc/t7/s9057/f/2/B" subparagraph {
+          num "B" "(B)"
+          content "submits to the Secretary an application for the repayment at such time, in such manner, and containing such information as the Secretary may require."
+          hash "e447d165a3aba0b2df9d1b7b0226bf7e545a4562834c49f7df5e1a8e1cee81cb"
+        }
+        hash "9518474203aa49cbcb4a35df3cebeff8fc29070a20827088901c291cff7ae3e7"
+      }
+      provision "/us/usc/t7/s9057/f/3" paragraph {
+        num "3" "(3)"
+        heading "Method of repayment"
+        chapeau "A dairy operation that is eligible to receive a repayment under paragraph (1) shall elect to receive the repayment—"
+        provision "/us/usc/t7/s9057/f/3/A" subparagraph {
+          num "A" "(A)"
+          content "in an amount equal to 75 percent of the repayment calculated under that paragraph as credit that may be used by the dairy operation for dairy margin coverage premiums; or"
+          hash "58b2b9536d664bf0b874af6e32f6e348023e1964143e85231632213a31d3c1a5"
+        }
+        provision "/us/usc/t7/s9057/f/3/B" subparagraph {
+          num "B" "(B)"
+          content "in an amount equal to 50 percent of the repayment calculated under that paragraph as a direct cash repayment."
+          hash "e4e3096f9292bbaa93919b51867b967ff4c55385b92442ce0dfafcaeb8a43ff4"
+        }
+        hash "42499558ac01f7a299a2d4a028b9057881f0f62097aca1fac374e947ea2818b5"
+      }
+      provision "/us/usc/t7/s9057/f/4" paragraph {
+        num "4" "(4)"
+        heading "Applicability"
+        content "Paragraph (1) shall only apply to a calendar year during the period of calendar years 2014 through 2017 for which the amount described in subparagraph (A) of that paragraph is greater than the amount described in subparagraph (B) of that paragraph."
+        hash "7b12930250ddf0472b03350dbb957a1515a2bba007fe1bbaebf8b3acd61118a4"
+      }
+      hash "239c7088c6bc6b16acb7e0200f7b359f5798ebfc4a3b037b830dbe0cebae7243"
+    }
+    provision "/us/usc/t7/s9057/g" subsection {
+      num "g" "(g)"
+      heading "Premium discount"
+      chapeau "The premium per hundredweight specified in the tables contained in subsections (b) and (c) for each coverage level shall be reduced by 25 percent in accordance with the following:"
+      provision "/us/usc/t7/s9057/g/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "For each of calendar years 2026 through 2031, for a participating dairy operation that makes a 1-time election of coverage level in a tier and of a percentage of coverage under " ["section 9056(a) of this title" -> "/us/usc/t7/s9056/a"] " for the 5-year period beginning in January 2026."
+        hash "f1c4cc4ac02b99d265ee2452208d8aa03c7e65aad3a893b5b3d1dbc88f53b957"
+      }
+      provision "/us/usc/t7/s9057/g/2" paragraph {
+        num "2" "(2)"
+        heading "New dairy operations"
+        chapeau "For each applicable calendar year through 2031, for a participating dairy operation that—"
+        provision "/us/usc/t7/s9057/g/2/A" subparagraph {
+          num "A" "(A)"
+          content "establishes a production history pursuant to " ["section 9055(b) of this title" -> "/us/usc/t7/s9055/b"] "; and"
+          hash "353b4fc57b2d66044c24f63a2fca2e80e9e574cec1951ea4d482f7fc592ded16"
+        }
+        provision "/us/usc/t7/s9057/g/2/B" subparagraph {
+          num "B" "(B)"
+          content "makes a 1-time election of coverage level in a tier and of a percentage of coverage under " ["section 9056(a) of this title" -> "/us/usc/t7/s9056/a"] " for the period beginning with the first available calendar year and ending in December 2031."
+          hash "14d46cdcbc5130fd89ae18cf5816e47a6746dc26e6204bc20a08b008b508dfec"
+        }
+        hash "6a567349fcce4ca0691e5c4fbeb580a5290fd2078ac55626b585695d8e3ea8df"
+      }
+      provision "/us/usc/t7/s9057/g/3" paragraph {
+        num "3" "(3)"
+        heading "Full participation required"
+        chapeau "Notwithstanding the annual elections under " ["section 9056(a) of this title" -> "/us/usc/t7/s9056/a"] "—"
+        provision "/us/usc/t7/s9057/g/3/A" subparagraph {
+          num "A" "(A)"
+          content "a 1-time enrollment under this subsection shall remain in effect for the full duration applicable to a participating dairy operation in accordance with paragraph (1) or (2)(B), as applicable; and"
+          hash "46d72774c4726da00f57f4de5bfc3fd4eb38e4efe08195d2c5aa7bccec53b786"
+        }
+        provision "/us/usc/t7/s9057/g/3/B" subparagraph {
+          num "B" "(B)"
+          content "a participating dairy operation that makes a 1-time enrollment under this subsection and is noncompliant under " ["section 9058 of this title" -> "/us/usc/t7/s9058"] " shall be subject to that section."
+          hash "e156e028ee15271231147a3fa8ccdaeb7fe2ab8c07650dfb6f6f46b4989f7951"
+        }
+        hash "dd33619198e8e19d75179927af42555b86adb58a959490b1d3e391d1654282b9"
+      }
+      hash "8d03045033c83199b0fd6b3c924f56f4279fd73993e0e42395d9b00f090a5eff"
+    }
+    hash "b0106f5d27fb1157199f89c7498b95674c5d5f743bb30fb3ff4dd14d0d175f18"
+  }
+  credit "(" ["Pub. L. 113–79, title I, § 1407" -> "/us/pl/113/79/tI/s1407"] ", Feb. 7, 2014, " ["128 Stat. 691" -> "/us/stat/128/691"] "; " ["Pub. L. 115–123, div. F, § 60101(b)(4)" -> "/us/pl/115/123/dF/s60101/b/4"] ", Feb. 9, 2018, " ["132 Stat. 312" -> "/us/stat/132/312"] "; " ["Pub. L. 115–334, title I, § 1401(h)" -> "/us/pl/115/334/tI/s1401/h"] "–(j), (k)(8), Dec. 20, 2018, " ["132 Stat. 4514" -> "/us/stat/132/4514"] ", 4515, 4517; " ["Pub. L. 119–21, title I, § 10313(c)" -> "/us/pl/119/21/tI/s10313/c"] ", July 4, 2025, " ["139 Stat. 100" -> "/us/stat/139/100"] ".)"
+  note "/us/usc/t7/s9057/note/editorialNotes/pl.119.21/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2025—Subsec. (b). " ["Pub. L. 119–21, § 10313(c)(1)" -> "/us/pl/119/21/s10313/c/1"] ", substituted “6,000,000” for “5,000,000” in heading and par. (1)."
+    p "Subsec. (c). " ["Pub. L. 119–21, § 10313(c)(2)" -> "/us/pl/119/21/s10313/c/2"] ", substituted “6,000,000” for “5,000,000” in heading and par. (1)."
+    p "Subsec. (g)(1). " ["Pub. L. 119–21, § 10313(c)(3)(A)" -> "/us/pl/119/21/s10313/c/3/A"] ", substituted “2026 through 2031” for “2019 through 2023” and “January 2026” for “January 2019”."
+    p "Subsec. (g)(2). " ["Pub. L. 119–21, § 10313(c)(3)(B)" -> "/us/pl/119/21/s10313/c/3/B"] ", substituted “2031” for “2023” in two places."
+    p "2018—" ["Pub. L. 115–334, § 1401(k)(8)(A)" -> "/us/pl/115/334/s1401/k/8/A"] ", substituted “dairy margin coverage” for “margin protection program” in section catchline."
+    p "Subsec. (a). " ["Pub. L. 115–334, § 1401(k)(8)(B)" -> "/us/pl/115/334/s1401/k/8/B"] ", substituted “dairy margin coverage” for “the margin protection program” in introductory provisions."
+    p "Subsec. (b). " ["Pub. L. 115–123, § 60101(b)(4)(A)(i)" -> "/us/pl/115/123/s60101/b/4/A/i"] ", substituted “Tier I: premium per hundredweight for first 5,000,000 pounds of production” for “Premium per hundredweight for first 4 million pounds of production” in heading."
+    p "Subsec. (b)(1). " ["Pub. L. 115–123, § 60101(b)(4)(A)(ii)" -> "/us/pl/115/123/s60101/b/4/A/ii"] ", substituted “5,000,000” for “4,000,000”."
+    p "Subsec. (b)(2). " ["Pub. L. 115–334, § 1401(h)(1)" -> "/us/pl/115/334/s1401/h/1"] ", added par. (2) and struck out former par. (2) which set forth table of annual premiums, applicable except as provided in par. (3)."
+    p ["Pub. L. 115–123, § 60101(b)(4)(A)(iii)" -> "/us/pl/115/123/s60101/b/4/A/iii"] ", in Premium per Cwt. column of table, substituted “None” for “$0.010”, “None” for “$0.025”, “$0.009” for “$0.040”, “$0.016” for “$0.055”, “$0.040” for “$0.090”, “$0.063” for “$0.217”, “$0.087” for “$0.300”, and “$0.142” for “$0.475”."
+    p "Subsec. (b)(3). " ["Pub. L. 115–334, § 1401(h)(1)" -> "/us/pl/115/334/s1401/h/1"] ", struck out par. (3). Text read as follows: “The premium per hundredweight specified in the table contained in paragraph (2) for each coverage level (except the $8.00 coverage level) shall be reduced by 25 percent for each of calendar years 2014 and 2015.”"
+    p "Subsec. (c). " ["Pub. L. 115–123, § 60101(b)(4)(B)(i)" -> "/us/pl/115/123/s60101/b/4/B/i"] ", substituted “Tier II: premium per hundredweight for production in excess of 5,000,000 pounds” for “Premium per hundredweight for production in excess of 4 million pounds” in heading."
+    p "Subsec. (c)(1). " ["Pub. L. 115–123, § 60101(b)(4)(B)(ii)" -> "/us/pl/115/123/s60101/b/4/B/ii"] ", substituted “5,000,000” for “4,000,000”."
+    p "Subsec. (c)(2). " ["Pub. L. 115–334, § 1401(h)(2)" -> "/us/pl/115/334/s1401/h/2"] ", added par. (2) and struck out former par. (2) which set forth table of annual producer premiums."
+    p "Subsec. (d). " ["Pub. L. 115–334, § 1401(k)(8)(C)" -> "/us/pl/115/334/s1401/k/8/C"] ", substituted “dairy margin coverage integrity” for “program integrity”."
+    p "Subsec. (e). " ["Pub. L. 115–334, § 1401(k)(8)(D)(i)" -> "/us/pl/115/334/s1401/k/8/D/i"] ", substituted “in dairy margin coverage” for “in the margin protection program” in two places."
+    p "Subsec. (e)(2). " ["Pub. L. 115–334, § 1401(k)(8)(D)(ii)" -> "/us/pl/115/334/s1401/k/8/D/ii"] ", substituted “integrity of dairy margin coverage” for “integrity of the program”."
+    p "Subsec. (f). " ["Pub. L. 115–334, § 1401(i)" -> "/us/pl/115/334/s1401/i"] ", added subsec. (f)."
+    p "Subsec. (g). " ["Pub. L. 115–334, § 1401(j)" -> "/us/pl/115/334/s1401/j"] ", added subsec. (g)."
+    hash "d5556ba1974a55ed75bd56ea194fb3fce110cdb6c019d14e5aeaff468b29cee9"
+  }
+  note "/us/usc/t7/s9057/note/statutoryNotes/pl.115.334/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–334" -> "/us/pl/115/334"] " effective on Jan. 1, 2019, see " ["section 1401(m) of Pub. L. 115–334" -> "/us/pl/115/334/s1401/m"] ", set out as a note under " ["section 9051 of this title" -> "/us/usc/t7/s9051"] "."
+    p "Amendment by " ["Pub. L. 115–123" -> "/us/pl/115/123"] " applicable beginning with the 2018 calendar year, see " ["section 60101(b)(5) of Pub. L. 115–123" -> "/us/pl/115/123/s60101/b/5"] ", set out as a note under " ["section 9051 of this title" -> "/us/usc/t7/s9051"] "."
+    hash "9ef80ea4b0bb4b1524963ddb9c8f23e11ff8e45d6bef9af31b11a79452f6700d"
+  }
+  note "/us/usc/t7/s9057/note/statutoryNotes/pl.118.158/availability-of-premium-discount" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Availability of Premium Discount"
+    p ["Pub. L. 118–158, div. D, § 4101(c)(4)(A)(ii)" -> "/us/pl/118/158/dD/s4101/c/4/A/ii"] ", Dec. 21, 2024, " ["138 Stat. 1768" -> "/us/stat/138/1768"] ", provided that:"
+    quoted "/us/pl/118/158/dD/s4101/c/4/A/ii" {
+      p "“With respect to coverage for calendar year 2025, section 1407(g) of the Agricultural Act of 2014 (" ["7 U.S.C. 9057(g)" -> "/us/usc/t7/s9057/g"] ") shall only apply to a participating dairy operation with respect to which the premium was reduced in accordance with that section (as applied to such participating dairy operation pursuant to section 102(c)(2)(B)(ii) of division B of the Further Continuing Appropriations and Other Extensions Act, 2024 (" ["Public Law 118–22" -> "/us/pl/118/22"] ") [" ["137 Stat. 115" -> "/us/stat/137/115"] "]) for calendar year 2024.”"
+    }
+    p ["Pub. L. 118–22, div. B, title I, § 102(c)(2)(B)(ii)" -> "/us/pl/118/22/dB/tI/s102/c/2/B/ii"] ", Nov. 17, 2023, " ["137 Stat. 115" -> "/us/stat/137/115"] ", provided that:"
+    quoted "/us/pl/118/22/dB/tI/s102/c/2/B/ii" {
+      p "“With respect to coverage for calendar year 2024, section 1407(g) of the Agricultural Act of 2014 (" ["7 U.S.C. 9057(g)" -> "/us/usc/t7/s9057/g"] ") shall only apply to a participating dairy operation with respect to which the premium was reduced in accordance with that section for calendar year 2023.”"
+    }
+    hash "3cabda1c8f2cb12b5bdb0ae3f1371970ea3344b4fc722cc90a390ac2966739d0"
+  }
+  layers {
+    operative "b0106f5d27fb1157199f89c7498b95674c5d5f743bb30fb3ff4dd14d0d175f18"
+    enacted "86950ee46b606db46212543b70addadb0e453c5d039dede94f164fb94bb9ab1c"
+    editorial "4c37051eb1bfee0b46c470a2ad7ecf1d8ec0f6b0eb9c0767a6ada0e823aa4e8d"
+  }
+}

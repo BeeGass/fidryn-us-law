@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t26/s4953" {
+  within "/us/usc/t26/stD/ch42/schB"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s4953" section {
+    num "4953" "§ 4953."
+    heading "Tax on excess contributions to black lung benefit trusts"
+    provision "/us/usc/t26/s4953/a" subsection {
+      num "a" "(a)"
+      heading "Tax imposed"
+      content "There is hereby imposed for each taxable year a tax in an amount equal to 5 percent of the amount of the excess contributions made by a person to or under a trust or trusts described in section 501(c)(21). The tax imposed by this subsection shall be paid by the person making the excess contribution."
+      hash "ee5cb60708571ffcf1398393a46b0fdcb99db4d788a822300291c56a8466d42c"
+    }
+    provision "/us/usc/t26/s4953/b" subsection {
+      num "b" "(b)"
+      heading "Excess contribution"
+      chapeau "For purposes of this section, the term “excess contribution” means the sum of—"
+      provision "/us/usc/t26/s4953/b/1" paragraph {
+        num "1" "(1)"
+        content "the amount by which the amount contributed for the taxable year to a trust or trusts described in section 501(c)(21) exceeds the amount of the deduction allowable to such person for such contributions for the taxable year under section 192, and"
+        hash "6c9a95a80a0f6c819a254523920ca7670547521544b12845cc769098d8dfbf7e"
+      }
+      provision "/us/usc/t26/s4953/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "the amount determined under this subsection for the preceding taxable year, reduced by the sum of—"
+        provision "/us/usc/t26/s4953/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the excess of the maximum amount allowable as a deduction under section 192 for the taxable year over the amount contributed to the trust or trusts for the taxable year, and"
+          hash "a449128239447ffa3bcab6109cff6d3ad0f6a63da090b1e5048f604267ffa623"
+        }
+        provision "/us/usc/t26/s4953/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "amounts distributed from the trust to the contributor which were excess contributions for the preceding taxable year."
+          hash "a8752ca76df83fa05406fcbef2acef338decdeda994bc896f087a9cd1d3bf8a3"
+        }
+        hash "fb0aeb2047b6648fd044326fdf1a966f582d20aef768ac770d3b490184c36509"
+      }
+      hash "8976a66fd9e7327ce591b058a361c5f2adeefef072d10ebf177498042d3ec08d"
+    }
+    provision "/us/usc/t26/s4953/c" subsection {
+      num "c" "(c)"
+      heading "Treatment of withdrawal of excess contributions"
+      chapeau "Amounts distributed during the taxable year from a trust described in section 501(c)(21) to the contributor thereof the sum of which does not exceed the amount of the excess contribution made by the contributor shall not be treated as—"
+      provision "/us/usc/t26/s4953/c/1" paragraph {
+        num "1" "(1)"
+        content "an act of self-dealing (within the meaning of section 4951),"
+        hash "3d235c878baff38a011914c68fbef0c7b6564dde90a9ab100951d27bc0b9605e"
+      }
+      provision "/us/usc/t26/s4953/c/2" paragraph {
+        num "2" "(2)"
+        content "a taxable expenditure (within the meaning of section 4952), or"
+        hash "4bcae85658257715f7996072aabd311365fe40067d3b5f4b20f704b2ac2f82a6"
+      }
+      provision "/us/usc/t26/s4953/c/3" paragraph {
+        num "3" "(3)"
+        content "an act contrary to the purposes for which the trust is exempt from taxation under section 501(a)."
+        hash "cc26046b64e99822a1cae9fa7495237aeee9632ace54ccc721e00ae294cfff06"
+      }
+      hash "5e440df632f631655da6c2fd8874e82105731f90d16674339bd975c67b4163ef"
+    }
+    hash "5a669fe3f80ecc37280a649a37750c03fe762971761b121f5944c8cae774275c"
+  }
+  credit "(Added " ["Pub. L. 95–227, § 4(c)(1)" -> "/us/pl/95/227/s4/c/1"] ", Feb. 10, 1978, " ["92 Stat. 22" -> "/us/stat/92/22"] ".)"
+  definition "/us/usc/t26/s4953/b" {
+    term "excess contribution"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s4953"
+    basis restated
+  }
+  layers {
+    operative "5a669fe3f80ecc37280a649a37750c03fe762971761b121f5944c8cae774275c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e0880b12b4446704da81b025e7b3837ff65290e94c7b18050f57a4fce46ff548"
+  }
+}

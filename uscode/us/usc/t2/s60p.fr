@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s60p" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s60p" section {
+    num "60p" "§ 60p."
+    heading "Transferred"
+    status transferred
+    hash "e0f63ce3d802c7d6351cd126cde840cdd41ae4e15dbcfb1bb3071223d7635114"
+  }
+  note "/us/usc/t2/s60p/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 60p was editorially reclassified as " ["section 4595 of this title" -> "/us/usc/t2/s4595"] "."
+    hash "7c279507e79da01a0348344f192bea7e4df74d74dc98d5292798330d4cd2d17b"
+  }
+  layers {
+    operative "e0f63ce3d802c7d6351cd126cde840cdd41ae4e15dbcfb1bb3071223d7635114"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bcf8b4c65a539c30d96408a2fac5ff7f791a71a86d39861ea5a42bc2df2c76c3"
+  }
+}

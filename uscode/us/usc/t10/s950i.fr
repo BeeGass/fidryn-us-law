@@ -1,0 +1,82 @@
+edition 2
+module "/us/usc/t10/s950i" {
+  within "/us/usc/t10/stA/ptII/ch47A/schVII"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s950i" section {
+    num "950i" "§ 950i."
+    heading "Execution of sentence; suspension of sentence"
+    provision "/us/usc/t10/s950i/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary of Defense is authorized to carry out a sentence imposed by a military commission under this chapter in accordance with such procedures as the Secretary may prescribe."
+      hash "b874be1c66a5ccd190f63a5bf05f13a7498719e859232bdb3161c052fd872a7d"
+    }
+    provision "/us/usc/t10/s950i/b" subsection {
+      num "b" "(b)"
+      heading "Execution of Sentence of Death Only Upon Approval by the President.—"
+      content "If the sentence of a military commission under this chapter extends to death, that part of the sentence providing for death may not be executed until approved by the President. In such a case, the President may commute, remit, or suspend the sentence, or any part thereof, as he sees fit."
+      hash "ca397095481ad4b39065668783dc9d6f593bf621ed5a7942e3af398c427e8e37"
+    }
+    provision "/us/usc/t10/s950i/c" subsection {
+      num "c" "(c)"
+      heading "Execution of Sentence of Death Only Upon Final Judgment of Legality of Proceedings.—"
+      provision "/us/usc/t10/s950i/c/1" paragraph {
+        num "1" "(1)"
+        content "If the sentence of a military commission under this chapter extends to death, the sentence may not be executed until there is a final judgment as to the legality of the proceedings (and with respect to death, approval under subsection (b))."
+        hash "cc76ad4d657f15f0e3c036f079184d75bdfd564b68efaf88fec8edfd0d67850c"
+      }
+      provision "/us/usc/t10/s950i/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "A judgment as to legality of proceedings is final for purposes of paragraph (1) when review is completed in accordance with the judgment of the United States Court of Military Commission Review and—"
+        provision "/us/usc/t10/s950i/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "the time for the accused to file a petition for review by the United States Court of Appeals for the District of Columbia Circuit has expired, the accused has not filed a timely petition for such review, and the case is not otherwise under review by the Court of Appeals; or"
+          hash "e8b523846485bbe1df4c730cda262b293aeb8cd2cbddc3a547496e2d3ced13dd"
+        }
+        provision "/us/usc/t10/s950i/c/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "review is completed in accordance with the judgment of the United States Court of Appeals for the District of Columbia Circuit and—"
+          provision "/us/usc/t10/s950i/c/2/B/i" clause {
+            num "i" "(i)"
+            content "a petition for a writ of certiorari is not timely filed;"
+            hash "70e8eb86cf601abcfe11e649609d600167ffa30b0f2f1a03af9d0c1bf1efb2f1"
+          }
+          provision "/us/usc/t10/s950i/c/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "such a petition is denied by the Supreme Court; or"
+            hash "8b3d6f341b2d5a99a6efa684ff72d8dec161e55937c2701caea225888fdf5dca"
+          }
+          provision "/us/usc/t10/s950i/c/2/B/iii" clause {
+            num "iii" "(iii)"
+            content "review is otherwise completed in accordance with the judgment of the Supreme Court."
+            hash "e6856c67d9549e7aed246b7f3f885524db4b919cc2fd18c7c6969c668e3b54d5"
+          }
+          hash "070bbbff6fed01f61c401c84324c79d590a093fcc0bfc8f01bb50fb98a471cca"
+        }
+        hash "b3b7b523f3f22d81467116573399062a011525ec60c03320bd48d0f0d6b22984"
+      }
+      hash "9ba2d35cffd196e72900073f9e8693d35d48746aeb8ced7afc16db1a69685701"
+    }
+    provision "/us/usc/t10/s950i/d" subsection {
+      num "d" "(d)"
+      heading "Suspension of Sentence.—"
+      content "The Secretary of the Defense, or the convening authority acting on the case (if other than the Secretary), may suspend the execution of any sentence or part thereof in the case, except a sentence of death."
+      hash "337b54ca672a880e7d692dde5a2debce6470dbfb6539ec36379445f77a7b94f0"
+    }
+    hash "6bfae5f3692b0b602a4b35271aadefa84d8a4066eb740f78f226225342e6830c"
+  }
+  credit "(Added " ["Pub. L. 111–84, div. A, title XVIII, § 1802" -> "/us/pl/111/84/dA/tXVIII/s1802"] ", Oct. 28, 2009, " ["123 Stat. 2605" -> "/us/stat/123/2605"] ".)"
+  note "/us/usc/t10/s950i/note/editorialNotes/pl.109.366/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 950i, added " ["Pub. L. 109–366, § 3(a)(1)" -> "/us/pl/109/366/s3/a/1"] ", Oct. 17, 2006, " ["120 Stat. 2623" -> "/us/stat/120/2623"] ", related to execution of sentence, procedures for execution of sentence of death, and suspension of sentence prior to the general amendment of this chapter by " ["Pub. L. 111–84" -> "/us/pl/111/84"] "."
+    hash "2d3edd6a4ec83259ee07850bcfe34f7d3d4649627f868ecd51d3e1e5891812d2"
+  }
+  layers {
+    operative "6bfae5f3692b0b602a4b35271aadefa84d8a4066eb740f78f226225342e6830c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "73ebc32ba2106161e59901e60c7d3ffa264244f681fdd549060169e03c6f44f6"
+  }
+}

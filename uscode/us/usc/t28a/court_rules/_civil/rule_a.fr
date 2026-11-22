@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t28a/courtRules/Civil/ruleA" {
+  within "/us/usc/t28a/courtRules/Civil/~level.2"
+  source "usc28a.xml"
+  positive_law false
+  provision "/us/usc/t28a/courtRules/Civil/ruleA" courtRule {
+    num "A" "Rule A."
+    heading "Scope of Rules"
+    provision "/us/usc/t28a/courtRules/Civil/ruleA/1" paragraph {
+      num "1" "(1)"
+      chapeau "These Supplemental Rules apply to:"
+      provision "/us/usc/t28a/courtRules/Civil/ruleA/1/A" subparagraph {
+        num "A" "(A)"
+        chapeau "the procedure in admiralty and maritime claims within the meaning of Rule 9(h) with respect to the following remedies:"
+        provision "/us/usc/t28a/courtRules/Civil/ruleA/1/A/i" clause {
+          num "i" "(i)"
+          content "maritime attachment and garnishment,"
+          hash "a8d4a12caaf255c6f0980fa8a7932ec3c525a014099626296cd811d958a68271"
+        }
+        provision "/us/usc/t28a/courtRules/Civil/ruleA/1/A/ii" clause {
+          num "ii" "(ii)"
+          content "actions in rem,"
+          hash "782679565700969a4d44b715a4287d0da7973f3d4c2c84e50f1b9c7a63df2ad3"
+        }
+        provision "/us/usc/t28a/courtRules/Civil/ruleA/1/A/iii" clause {
+          num "iii" "(iii)"
+          content "possessory, petitory, and partition actions, and"
+          hash "64b91b23f9b57ad9e1d5199e67b663173209732f291468466e24fe19e9fb5b9a"
+        }
+        provision "/us/usc/t28a/courtRules/Civil/ruleA/1/A/iv" clause {
+          num "iv" "(iv)"
+          content "actions for exoneration from or limitation of liability;"
+          hash "6cf5ec18bd39fc2377db80204b53b9e8792b4a9d2d0ba1d2e60a7dbc73c5291a"
+        }
+        hash "e5142d5a125b96e7b6205f2818f7a7a6ad15ef63cf37f2ca8a96e70cdd366bfd"
+      }
+      provision "/us/usc/t28a/courtRules/Civil/ruleA/1/B" subparagraph {
+        num "B" "(B)"
+        content "forfeiture actions in rem arising from a federal statute; and"
+        hash "9c72b255714350189c97127fd9b3cfc20f6c6b313eb0fc08ba2f55a156f5ff19"
+      }
+      provision "/us/usc/t28a/courtRules/Civil/ruleA/1/C" subparagraph {
+        num "C" "(C)"
+        content "the procedure in statutory condemnation proceedings analogous to maritime actions in rem, whether within the admiralty and maritime jurisdiction or not. Except as otherwise provided, references in these Supplemental Rules to actions in rem include such analogous statutory condemnation proceedings."
+        hash "7371ba55778ab73f16b24144d5559e8b9041b160479477c399639b4b6f8256bd"
+      }
+      hash "a27fd994a8394eacc78990365a404dab1a676f34f9f45f73257e56aecf11e976"
+    }
+    provision "/us/usc/t28a/courtRules/Civil/ruleA/2" paragraph {
+      num "2" "(2)"
+      content "The Federal Rules of Civil Procedure also apply to the foregoing proceedings except to the extent that they are inconsistent with these Supplemental Rules."
+      hash "3020bf8d08aa7af4b90b6f0827991bab62ab93b6ac317ad3918e7b664332f6c1"
+    }
+    hash "f2ff80b45dce4908e9531a1719892973f6de1f6b8ba23998a01e47de2cd17bef"
+  }
+  credit "(As added Feb. 28, 1966, eff. July 1, 1966; amended Apr. 12, 2006, eff. Dec. 1, 2006.)"
+  note "/us/usc/t28a/courtRules/Civil/ruleA/note/ungrouped/nolaw/notes-of-advisory-committee-on-rules" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Notes of Advisory Committee on Rules"
+    p "Certain distinctively maritime remedies must be preserved in unified rules. The commencement of an action by attachment or garnishment has heretofore been practically unknown in federal jurisprudence except in admiralty, although the amendment of Rule 4(e) effective July 1, 1963, makes available that procedure in accordance with state law. The maritime proceeding in rem is unique, except as it has been emulated by statute, and is closely related to the substantive maritime law relating to liens. Arrest of the vessel or other maritime property is an historic remedy in controversies over title or right to possession, and in disputes among co-owners over the vessel’s employment. The statutory right to limit liability is limited to owners of vessels, and has its own complexities. While the unified federal rules are generally applicable to these distinctive proceedings, certain special rules dealing with them are needed."
+    p "Arrest of the person and imprisonment for debt are not included because these remedies are not peculiarly maritime. The practice is not uniform but conforms to state law. See 2 Benedict § 286; 28 U.S.C., § 2007; FRCP 64, 69. The relevant provisions of Admiralty Rules 2, 3, and 4 are unnecessary or obsolete."
+    p "No attempt is here made to compile a complete and self-contained code governing these distinctively maritime remedies. The more limited objective is to carry forward the relevant provisions of the former Rules of Practice for Admiralty and Maritime Cases, modernized and revised to some extent but still in the context of history and precedent. Accordingly, these Rules are not to be construed as limiting or impairing the traditional power of a district court, exercising the admiralty and maritime jurisdiction, to adapt its procedures and its remedies in the individual case, consistently with these rules, to secure the just, speedy, and inexpensive determination of every action. (See Swift & Co., Packers v. Compania Columbiana Del Caribe, S/A, 339 U.S. 684, (1950); Rule 1). In addition, of course, the district courts retain the power to make local rules not inconsistent with these rules. See Rule 83; cf. Admiralty Rule 44."
+    hash "6bf85aedfa4c154e3458d5b0d44ed545694db01f29cf354144546fbc5b2decac"
+  }
+  note "/us/usc/t28a/courtRules/Civil/ruleA/note/ungrouped/nolaw/committee-notes-on-rules-2006-amendment" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "Committee Notes on Rules—2006 Amendment"
+    p "Rule A is amended to reflect the adoption of Rule G to govern procedure in civil forfeiture actions. Rule G(1) contemplates application of other Supplemental Rules to the extent that Rule G does not address an issue. One example is the Rule E(4)(c) provision for arresting intangible property."
+    hash "0337c9be302fd211806c1670896649025a87160f522f44a5bb1d4fffc13d0fc4"
+  }
+  layers {
+    operative "f2ff80b45dce4908e9531a1719892973f6de1f6b8ba23998a01e47de2cd17bef"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3599f88c43b3a47eb5be806fd23d6fc45c73171b30fbdc9541e672c63088d08f"
+  }
+}

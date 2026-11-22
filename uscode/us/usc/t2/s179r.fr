@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t2/s179r" {
+  within "/us/usc/t2/ch5"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s179r" section {
+    num "179r" "§ 179r."
+    heading "Remedies"
+    provision "/us/usc/t2/s179r/a" subsection {
+      num "a" "(a)"
+      heading "Jurisdiction"
+      content "The several district courts of the United States shall have jurisdiction, for cause shown, to prevent and restrain violations of " ["section 179q(a) of this title" -> "/us/usc/t2/s179q/a"] "."
+      hash "ffd0432e38f4e1f8593f4b959b9d610fe7cee9909d04af9b89985afe697c14d0"
+    }
+    provision "/us/usc/t2/s179r/b" subsection {
+      num "b" "(b)"
+      heading "Relief"
+      provision "/us/usc/t2/s179r/b/1" paragraph {
+        num "1" "(1)"
+        heading "Removal of seal"
+        content "Except as provided in paragraph (2), relief for violation of " ["section 179q(a) of this title" -> "/us/usc/t2/s179q/a"] " shall be limited to the removal of the seal of the National Film Registry from the film involved in the violation."
+        hash "ca050b528b0893e2faa0bf46c19c5d823ddc7dad9742eda91c98ba9e4fc40c61"
+      }
+      provision "/us/usc/t2/s179r/b/2" paragraph {
+        num "2" "(2)"
+        heading "Fine and injunctive relief"
+        content "In the case of a pattern or practice of the willful violation of " ["section 179q(a) of this title" -> "/us/usc/t2/s179q/a"] ", the United States district courts may order a civil fine of not more than $10,000 and appropriate injunctive relief."
+        hash "3e14032d8bb614381009662ef00cb901264baeccf8935086860a4590ca3449fc"
+      }
+      hash "176c26aeabc06d174469d00db4c9f4829ae67a366b55dde29eb796ceb8a64534"
+    }
+    hash "07fd2e2b5e3224bcad6be67cf33a0ac9e895a285fd9cd3c521ea3d9fb2ad4983"
+  }
+  credit "(" ["Pub. L. 104–285, title I, § 108" -> "/us/pl/104/285/tI/s108"] ", Oct. 11, 1996, " ["110 Stat. 3381" -> "/us/stat/110/3381"] ".)"
+  layers {
+    operative "07fd2e2b5e3224bcad6be67cf33a0ac9e895a285fd9cd3c521ea3d9fb2ad4983"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ad3834ee3f2aa0b67233e207aaec4730e2928cf0b2dbc72ce777d63262516331"
+  }
+}

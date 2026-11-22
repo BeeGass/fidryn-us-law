@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t39/ptV" {
+  within "/us/usc/t39"
+  source "usc39.xml"
+  positive_law true
+  container "/us/usc/t39/ptV" part {
+    num "V" "PART V—"
+    heading "TRANSPORTATION OF MAIL"
+    member "/us/usc/t39/ptV/ch50"
+    member "/us/usc/t39/ptV/ch52"
+    member "/us/usc/t39/ptV/ch54"
+    member "/us/usc/t39/ptV/ch56"
+    hash "28d9514bc2c9ce581c120ab11e00761a1286d70acb98beb228b40035886b952d"
+  }
+  note "/us/usc/t39/ptV/note/editorialNotes/pl.109.435/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—" ["Pub. L. 109–435, title X, § 1002(c)" -> "/us/pl/109/435/tX/s1002/c"] ", Dec. 20, 2006, " ["120 Stat. 3255" -> "/us/stat/120/3255"] ", struck out item relating to chapter 52 “Transportation of Mail by Surface Carrier”."
+    hash "9920690be60cb4f562d793d40c825a5698ff767a49f84a68f312334bc321710b"
+  }
+  layers {
+    operative "28d9514bc2c9ce581c120ab11e00761a1286d70acb98beb228b40035886b952d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e077956b285104c9626688d8ebc4ad19b2cf83fd06f5d4a29bc7372e0d45a9a1"
+  }
+}

@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t10/s2113b" {
+  within "/us/usc/t10/stA/ptIII/ch104"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2113b" section {
+    num "2113b" "§ 2113b."
+    heading "Academic Health System"
+    provision "/us/usc/t10/s2113b/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "The Secretary of Defense may establish an Academic Health System to integrate the health care, health professions education, and health research activities of the military health system, including under this chapter, in the National Capital Region."
+      hash "0569390b35cf93d4a4d455732218615625ed48e5b61327c2ee67ec3609a73327"
+    }
+    provision "/us/usc/t10/s2113b/b" subsection {
+      num "b" "(b)"
+      heading "Leadership.—"
+      provision "/us/usc/t10/s2113b/b/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary may appoint employees of the Department of Defense to leadership positions in the Academic Health System established under subsection (a)."
+        hash "b2fa2a37930b148b41a4b136af449567ae42eee234da1fdb1dd7bc737190b0a6"
+      }
+      provision "/us/usc/t10/s2113b/b/2" paragraph {
+        num "2" "(2)"
+        content "Such positions may include responsibilities for management of the health care, health professions education, and health research activities described in subsection (a) and are in addition to similar leadership positions for members of the armed forces."
+        hash "e02bc74c1e530207010eecb540cdf3918df081519bc8b055b3967a5ede571bbc"
+      }
+      hash "45e30dbcb5e305fce3d26e40e228afee1457b5ffa66f5e59c2ea1b3625dc8e89"
+    }
+    provision "/us/usc/t10/s2113b/c" subsection {
+      num "c" "(c)"
+      heading "National Capital Region Defined.—"
+      content "In this section, the term “National Capital Region” means the area, or portion thereof, as determined by the Secretary, in the vicinity of the District of Columbia."
+      hash "da7fbe10a50cdf5ae2378097ff49cea24e5da737ea946797a2f7228660c24035"
+    }
+    hash "a0990f9526408cb9a0cfedc0ba442f0ac4bb4a154a5c0003a0632c9fc7b992b7"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title VII, § 734(a)" -> "/us/pl/116/92/dA/tVII/s734/a"] ", Dec. 20, 2019, " ["133 Stat. 1461" -> "/us/stat/133/1461"] ".)"
+  definition "/us/usc/t10/s2113b/c" {
+    term "National Capital Region"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s2113b"
+    basis enacted
+  }
+  layers {
+    operative "a0990f9526408cb9a0cfedc0ba442f0ac4bb4a154a5c0003a0632c9fc7b992b7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b955209a32b98b21b39be4f0c07e6a78aaf64b2543c553cf4a040d1e875c426e"
+  }
+}

@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t12/s5914" {
+  within "/us/usc/t12/ch56"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5914" section {
+    num "5914" "§ 5914."
+    heading "Reports"
+    provision "/us/usc/t12/s5914/a" subsection {
+      num "a" "(a)"
+      heading "Annual reporting requirement"
+      chapeau "Beginning on the date that is 1 year after July 18, 2025, and annually thereafter, the primary Federal payment stablecoin regulators, in consultation with State payment stablecoin regulators, as necessary, shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate, the Committee on Financial Services of the House of Representatives, and the Director of the Office of Financial Research a report, which may include a classified annex, if applicable, on the status of the payment stablecoin industry, including—"
+      provision "/us/usc/t12/s5914/a/1" paragraph {
+        num "1" "(1)"
+        content "a summary of trends in payment stablecoin activities;"
+        hash "efeacc8c694039bc3f9a5686b42d6404d39a7e3497e6ae9423f35b1f564453d5"
+      }
+      provision "/us/usc/t12/s5914/a/2" paragraph {
+        num "2" "(2)"
+        content "a summary of the number of applications for approval as a permitted payment stablecoin issuer under " ["section 5904 of this title" -> "/us/usc/t12/s5904"] ", including aggregate approvals and rejections of applications; and"
+        hash "7cc9878380ba5cf596683ff9fff3678a77ce7dcea822a7e187f5e872feda59b6"
+      }
+      provision "/us/usc/t12/s5914/a/3" paragraph {
+        num "3" "(3)"
+        content "a description of the potential financial stability risks posed to the safety and soundness of the broader financial system by payment stablecoin activities."
+        hash "c36046f3b3776200fede96844413ff1d7daa1f626939ac8e6671bd0449560174"
+      }
+      hash "b3928fa6c3af48b04d9e23ace071039f5c38cfa50811e97a2735d74150f5bad5"
+    }
+    provision "/us/usc/t12/s5914/b" subsection {
+      num "b" "(b)"
+      heading "FSOC report"
+      content "The Financial Stability Oversight Council shall incorporate the findings in the report under subsection (a) into the annual report of the Council required under " ["section 5322(a)(2)(N) of this title" -> "/us/usc/t12/s5322/a/2/N"] "."
+      hash "b2297c97009c04c7ee1e7b6caac49d2b7541beeb417ceab8f97534609ad4cb28"
+    }
+    hash "9288c69bc0e3ee141eca87d5b56d1dcf21881d1676187e441845531e883c744c"
+  }
+  credit "(" ["Pub. L. 119–27, § 15" -> "/us/pl/119/27/s15"] ", July 18, 2025, " ["139 Stat. 460" -> "/us/stat/139/460"] ".)"
+  note "/us/usc/t12/s5914/note/ungrouped/nolaw/delayed-effective-date-of-section" editorial {
+    group ungrouped
+    topic "prospectiveAmendment"
+    heading "Delayed Effective Date of Section"
+    p "For delayed effective date of section, see Effective Date note below."
+    hash "d9ba060525b23e74a165a9481dac6454b7bcae515e73d02ca95c33452d04007d"
+  }
+  note "/us/usc/t12/s5914/note/statutoryNotes/pl.119.27/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the earlier of the date that is 18 months after July 18, 2025, or the date that is 120 days after the date on which the primary Federal payment stablecoin regulators issue any final regulations implementing " ["Pub. L. 119–27" -> "/us/pl/119/27"] ", see " ["section 20 of Pub. L. 119–27" -> "/us/pl/119/27/s20"] ", set out as a note under " ["section 5901 of this title" -> "/us/usc/t12/s5901"] "."
+    hash "fb873d2be005f411e9d7d15a7aab4d829db50a1e9a25c9303f4939affb1e9a11"
+  }
+  layers {
+    operative "9288c69bc0e3ee141eca87d5b56d1dcf21881d1676187e441845531e883c744c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "68442dbd0ec04c64405ca84626c0ab5bb31ba3c789e603bf501986b4b37b8cf7"
+  }
+}

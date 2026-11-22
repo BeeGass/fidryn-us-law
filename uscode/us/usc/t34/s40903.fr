@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t34/s40903" {
+  within "/us/usc/t34/stIV/ch409"
+  source "usc34.xml"
+  positive_law false
+  provision "/us/usc/t34/s40903" section {
+    num "40903" "§ 40903."
+    heading "Definitions"
+    chapeau "As used in this chapter, the following definitions shall apply:"
+    provision "/us/usc/t34/s40903/1" paragraph {
+      num "1" "(1)"
+      heading "Court order"
+      content "The term “court order” includes a court order (as described in " ["section 922(g)(8) of title 18" -> "/us/usc/t18/s922/g/8"] ")."
+      hash "c4ceca5b881ebd99fd6c680865a3d80c015e4d5159231af982620c023193b2f9"
+    }
+    provision "/us/usc/t34/s40903/2" paragraph {
+      num "2" "(2)"
+      heading "Mental health terms"
+      content "The terms “adjudicated as a mental defective” and “committed to a mental institution” have the same meanings as in " ["section 922(g)(4) of title 18" -> "/us/usc/t18/s922/g/4"] "."
+      hash "5d7d7f8a026df2fb486af251af6213093db36390b365ed4e852b23943b56742f"
+    }
+    provision "/us/usc/t34/s40903/3" paragraph {
+      num "3" "(3)"
+      heading "Misdemeanor crime of domestic violence"
+      content "The term “misdemeanor crime of domestic violence” has the meaning given the term in " ["section 921(a)(33) of title 18" -> "/us/usc/t18/s921/a/33"] "."
+      hash "7524d62b28d1ca36f046b543b4548a49b483a4f247260ef9db23a47e538b0d71"
+    }
+    hash "4c8e203b63b2d25f7bc919a801d320c4cdb254c480a9fd360d8ecdfe9786fd07"
+  }
+  credit "(" ["Pub. L. 110–180, § 3" -> "/us/pl/110/180/s3"] ", Jan. 8, 2008, " ["121 Stat. 2560" -> "/us/stat/121/2560"] ".)"
+  note "/us/usc/t34/s40903/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified in a note under " ["section 922 of Title 18" -> "/us/usc/t18/s922"] ", Crimes and Criminal Procedure, prior to editorial reclassification and renumbering as this section."
+    hash "c0c908058e27164c942321c98859ff4cac02e64e6770921f9762eeb9dd23b358"
+  }
+  definition "/us/usc/t34/s40903/1" {
+    term "court order"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t34/stIV/ch409"
+    basis restated
+  }
+  definition "/us/usc/t34/s40903/2" {
+    term "adjudicated as a mental defective"
+    term "committed to a mental institution"
+    kind borrowed
+    words "As used in this chapter"
+    region "/us/usc/t34/stIV/ch409"
+    basis restated
+    borrowed_from "/us/usc/t18/s922/g/4"
+  }
+  definition "/us/usc/t34/s40903/3" {
+    term "misdemeanor crime of domestic violence"
+    kind borrowed
+    words "As used in this chapter"
+    region "/us/usc/t34/stIV/ch409"
+    basis restated
+    borrowed_from "/us/usc/t18/s921/a/33"
+  }
+  layers {
+    operative "4c8e203b63b2d25f7bc919a801d320c4cdb254c480a9fd360d8ecdfe9786fd07"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e4725b68d5e3a7c2410e6f71d30ba32920ab7439f6984f64d5243b8a0ba940f6"
+  }
+}

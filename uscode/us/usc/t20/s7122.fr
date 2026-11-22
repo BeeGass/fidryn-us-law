@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t20/s7122" {
+  within "/us/usc/t20/ch70/schIV/ptA/spt1"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s7122" section {
+    num "7122" "§ 7122."
+    heading "Authorization of appropriations"
+    provision "/us/usc/t20/s7122/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "There are authorized to be appropriated to carry out this subpart $1,650,000,000 for fiscal year 2017 and $1,600,000,000 for each of fiscal years 2018 through 2020."
+      hash "92db385754ecd436f336da55347f9f66960d1f4bfce1770680667c18d6f3dbb4"
+    }
+    provision "/us/usc/t20/s7122/b" subsection {
+      num "b" "(b)"
+      heading "Forward funding"
+      content ["Section 1223 of this title" -> "/us/usc/t20/s1223"] " shall apply to this subpart."
+      hash "23c62d023dd087cffe40cad5ea6be5e4d047e99414651434ffbb75674fb106d2"
+    }
+    hash "be1aad33c667d80a000a0eb0c77f41ee4ad503b97ac5a3d9814ede579b707b79"
+  }
+  credit "(" ["Pub. L. 89–10, title IV, § 4112" -> "/us/pl/89/10/tIV/s4112"] ", as added " ["Pub. L. 114–95, title IV, § 4101" -> "/us/pl/114/95/tIV/s4101"] ", Dec. 10, 2015, " ["129 Stat. 1982" -> "/us/stat/129/1982"] ".)"
+  note "/us/usc/t20/s7122/note/editorialNotes/pl.89.10/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 4112 of Pub. L. 89–10" -> "/us/pl/89/10/s4112"] " was classified to " ["section 7112 of this title" -> "/us/usc/t20/s7112"] ", prior to the general amendment of this subpart by " ["Pub. L. 114–95" -> "/us/pl/114/95"] "."
+    p "Another prior " ["section 4112 of Pub. L. 89–10" -> "/us/pl/89/10/s4112"] " was classified to " ["section 7112 of this title" -> "/us/usc/t20/s7112"] ", prior to the general amendment of this subchapter by " ["Pub. L. 107–110" -> "/us/pl/107/110"] "."
+    hash "961995292cd08936bdef58eab3c1d5767f5e5f688ea18aa2f6bd472489995abb"
+  }
+  note "/us/usc/t20/s7122/note/statutoryNotes/pl.114.95/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see " ["section 5 of Pub. L. 114–95" -> "/us/pl/114/95/s5"] ", set out as an Effective Date of 2015 Amendment note under " ["section 6301 of this title" -> "/us/usc/t20/s6301"] "."
+    hash "6f37a584fccf61bf8e7fbd64d8d24ace34925ef6c0eff6c4a0ba96fc8b4d659d"
+  }
+  layers {
+    operative "be1aad33c667d80a000a0eb0c77f41ee4ad503b97ac5a3d9814ede579b707b79"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e8129367d6b34fc81cada954ca747efc4bf3c3c43b87b7639513354edceb211d"
+  }
+}

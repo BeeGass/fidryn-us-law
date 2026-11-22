@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t50/s1864" {
+  within "/us/usc/t50/ch36/schIV"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s1864" section {
+    num "1864" "§ 1864."
+    heading "Notification of changes to retention of call detail record policies"
+    provision "/us/usc/t50/s1864/a" subsection {
+      num "a" "(a)"
+      heading "Requirement to retain"
+      provision "/us/usc/t50/s1864/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Not later than 15 days after learning that an electronic communication service provider that generates call detail records in the ordinary course of business has changed the policy of the provider on the retention of such call detail records to result in a retention period of less than 18 months, the Director of National Intelligence shall notify, in writing, the congressional intelligence committees of such change."
+        hash "160b7ac18d7a561d262e5116382ca5b25cef11c10cef1361158bcb9ece9ba2a9"
+      }
+      provision "/us/usc/t50/s1864/a/2" paragraph {
+        num "2" "(2)"
+        heading "Report"
+        content "Not later than 30 days after December 18, 2015, the Director shall submit to the congressional intelligence committees a report identifying each electronic communication service provider that has, as of the date of the report, a policy to retain call detail records for a period of 18 months or less."
+        hash "1248fb9add4c46a338c436d3c77bdfdff06a79c6832044a55831776ba5ec1cf6"
+      }
+      hash "bd83fdf85e2a4f152970b540cc6d2387c00f439d8723a5a0d4b7b73552974d06"
+    }
+    provision "/us/usc/t50/s1864/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t50/s1864/b/1" paragraph {
+        num "1" "(1)"
+        heading "Call detail record"
+        content "The term “call detail record” has the meaning given that term in section 1861(k)" mark "1" 1 " of this title."
+        hash "de3aca3ba5251ef32f210b4e30043a151b97c42376baa356f0ce43074cb2af3d"
+      }
+      provision "/us/usc/t50/s1864/b/2" paragraph {
+        num "2" "(2)"
+        heading "Electronic communication service provider"
+        content "The term “electronic communication service provider” has the meaning given that term in " ["section 1881(b)(4) of this title" -> "/us/usc/t50/s1881/b/4"] "."
+        hash "bfd513d66fd4b5f49b3a306d03926cd0119c92cfb44d2d9b81d5690694446266"
+      }
+      hash "6886f646cb84f287b1de18d0bd54b9ad89a6588b0467ce21aeaae15bfc8487e3"
+    }
+    hash "95049c8fa917b693fb431508fd7a0e530bf1c0e02a618054c9366a33d5ef6bb3"
+  }
+  credit "(" ["Pub. L. 114–113, div. M, title III, § 307" -> "/us/pl/114/113/dM/tIII/s307"] ", Dec. 18, 2015, " ["129 Stat. 2916" -> "/us/stat/129/2916"] ".)"
+  note "/us/usc/t50/s1864/note/editorialNotes/pl.109.177/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 1861(k) of this title" -> "/us/usc/t50/s1861/k"] ", referred to in subsec. (b)(1), means " ["section 1861(k) of this title" -> "/us/usc/t50/s1861/k"] " prior to the amendment of section 1861 by " ["Pub. L. 109–177, title I, § 102(b)" -> "/us/pl/109/177/tI/s102/b"] ", Mar. 9, 2006, " ["120 Stat. 195" -> "/us/stat/120/195"] ", set out as an Effective Date of 2006 Amendment note under " ["section 1805 of this title" -> "/us/usc/t50/s1805"] ", which amended " ["section 1861 of this title" -> "/us/usc/t50/s1861"] ", effective Mar. 15, 2020, so that such section read as it read on Oct. 25, 2001, with certain exceptions."
+    hash "fd88cdb8dea164ef834a7ea31955ab523f9138c08e3d5e1aef2494298474532b"
+  }
+  note "/us/usc/t50/s1864/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the Intelligence Authorization Act for Fiscal Year 2016, and also as part of the Consolidated Appropriations Act, 2016, and not as part of the Foreign Intelligence Surveillance Act of 1978 which comprises this chapter."
+    hash "522e84ce34b1b6f0b2d7ec6e1be447ccfb2bdae15487274b05faee6108acfe56"
+  }
+  note "/us/usc/t50/s1864/note/statutoryNotes/pl.114.113/definitions" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "For definition of “congressional intelligence committees” as used in this section, see " ["section 2 of div. M of Pub. L. 114–113" -> "/us/pl/114/113/dM/s2"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
+    hash "a9ab71ba66dbf9e016bdf4d849bab4138293e90cdebfd23e2153f1ce7477548e"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t50/s1864/b/1" {
+    term "call detail record"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t50/s1864"
+    basis restated
+    borrowed_words "section 1861(k) of this title"
+  }
+  definition "/us/usc/t50/s1864/b/2" {
+    term "electronic communication service provider"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t50/s1864"
+    basis restated
+    borrowed_from "/us/usc/t50/s1881/b/4"
+  }
+  layers {
+    operative "95049c8fa917b693fb431508fd7a0e530bf1c0e02a618054c9366a33d5ef6bb3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "31eff1063a8e5cdfa5426fa64fedc994dcc0b838764ec5d7fbd36f0343907987"
+  }
+}

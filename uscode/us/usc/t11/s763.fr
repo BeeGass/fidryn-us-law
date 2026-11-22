@@ -1,0 +1,59 @@
+edition 2
+module "/us/usc/t11/s763" {
+  within "/us/usc/t11/ch7/schIV"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s763" section {
+    num "763" "§ 763."
+    heading "Treatment of accounts"
+    provision "/us/usc/t11/s763/a" subsection {
+      num "a" "(a)"
+      content "Accounts held by the debtor for a particular customer in separate capacities shall be treated as accounts of separate customers."
+      hash "6d56e3ae33e5bb5f21a43fd096c1d559c606e20fe9ce9d52b631e862a1d3deb8"
+    }
+    provision "/us/usc/t11/s763/b" subsection {
+      num "b" "(b)"
+      content "A member of a clearing organization shall be deemed to hold such member’s proprietary account in a separate capacity from such member’s customers’ account."
+      hash "26e191ecdbbf5d171612953602d7d3f8da716049bf213cf24e166945cf1e45fa"
+    }
+    provision "/us/usc/t11/s763/c" subsection {
+      num "c" "(c)"
+      content "The net equity in a customer’s account may not be offset against the net equity in the account of any other customer."
+      hash "eff17f3883d9ee56d5d89de23cf64423754634006d460bd39fb0748062d5bf19"
+    }
+    hash "817f63068341158badc8dce87543e10f2e27d87581da02d845c83679fb99a23b"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2618" -> "/us/stat/92/2618"] "; " ["Pub. L. 98–353, title III, § 486" -> "/us/pl/98/353/tIII/s486"] ", July 10, 1984, " ["98 Stat. 383" -> "/us/stat/98/383"] ".)"
+  note "/us/usc/t11/s763/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s763/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Section 763 provides for separate treatment of accounts held in separate capacities. A deficit in one account held for a customer may not be offset against the net equity in another account held by the same customer in a separate capacity or held by another customer."
+    hash "f24680381ca05255bfe2a3a9fb8a2c7af33fd1d877d7f7a001420078f36e630e"
+  }
+  note "/us/usc/t11/s763/note/editorialNotes/pl.98.353/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1984—Subsec. (a). " ["Pub. L. 98–353" -> "/us/pl/98/353"] " substituted “by the debtor for” for “by” and “treated as” for “deemed to be”."
+    hash "631bb154ee43e80ceab1c16a82ad7b8bd79b24dd2c8661eee6e908c8d17f5b28"
+  }
+  note "/us/usc/t11/s763/note/statutoryNotes/pl.98.353/effective-date-of-1984-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p "Amendment by " ["Pub. L. 98–353" -> "/us/pl/98/353"] " effective with respect to cases filed 90 days after July 10, 1984, see " ["section 552(a) of Pub. L. 98–353" -> "/us/pl/98/353/s552/a"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "c7e0afaf264c15b87186aa69b5017b5f21e6795e672e7b4eba392c88dbaf6a06"
+  }
+  layers {
+    operative "817f63068341158badc8dce87543e10f2e27d87581da02d845c83679fb99a23b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8c75a6dca78438082a7d9d2a810a81349f8e8ecb5bbd042ed939d39dc593680b"
+  }
+}

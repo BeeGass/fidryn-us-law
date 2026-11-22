@@ -1,0 +1,34 @@
+edition 2
+module "/us/usc/t11/s511" {
+  within "/us/usc/t11/ch5/schI"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s511" section {
+    num "511" "§ 511."
+    heading "Rate of interest on tax claims"
+    provision "/us/usc/t11/s511/a" subsection {
+      num "a" "(a)"
+      content "If any provision of this title requires the payment of interest on a tax claim or on an administrative expense tax, or the payment of interest to enable a creditor to receive the present value of the allowed amount of a tax claim, the rate of interest shall be the rate determined under applicable nonbankruptcy law."
+      hash "2ecfa8ff4b7d608058cab2f9eaff16ae6645f904687490ebdf88bcd62fcb255d"
+    }
+    provision "/us/usc/t11/s511/b" subsection {
+      num "b" "(b)"
+      content "In the case of taxes paid under a confirmed plan under this title, the rate of interest shall be determined as of the calendar month in which the plan is confirmed."
+      hash "fcb6a5251a6bf65f7a55bc393aa080ec0e5424ef11486f40a079b4a2ee76a05c"
+    }
+    hash "d6c477d5644cbfe6810e52e3217548a633e21b6d2f1f93a39475c469eaf3417a"
+  }
+  credit "(Added " ["Pub. L. 109–8, title VII, § 704(a)" -> "/us/pl/109/8/tVII/s704/a"] ", Apr. 20, 2005, " ["119 Stat. 125" -> "/us/stat/119/125"] ".)"
+  note "/us/usc/t11/s511/note/statutoryNotes/pl.109.8/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see " ["section 1501 of Pub. L. 109–8" -> "/us/pl/109/8/s1501"] ", set out as an Effective Date of 2005 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "9a9487edc1490adead1fb932572d64d4c17130cda8ad78a207713a725a67e11d"
+  }
+  layers {
+    operative "d6c477d5644cbfe6810e52e3217548a633e21b6d2f1f93a39475c469eaf3417a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c3e8b3f7b9835ede00057a4ab06c490fe75ac9e1420f844a539d45193bb2e734"
+  }
+}

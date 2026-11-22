@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t26/s84" {
+  within "/us/usc/t26/stA/ch1/schB/ptII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s84" section {
+    num "84" "§ 84."
+    heading "Transfer of appreciated property to political organizations"
+    provision "/us/usc/t26/s84/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      chapeau "If—"
+      provision "/us/usc/t26/s84/a/1" paragraph {
+        num "1" "(1)"
+        content "any person transfers property to a political organization, and"
+        hash "c9ce4e0349086ea1d3ef00f8c9873545d3371ca80007a12e9a5d384d4be43364"
+      }
+      provision "/us/usc/t26/s84/a/2" paragraph {
+        num "2" "(2)"
+        content "the fair market value of such property exceeds its adjusted basis,"
+        hash "710b27276749cb4eb0b1818c180db5cbaf39041be8d25facdd49eabb111a0e8d"
+      }
+      continuation "then for purposes of this chapter the transferor shall be treated as having sold such property to the political organization on the date of the transfer, and the transferor shall be treated as having realized an amount equal to the fair market value of such property on such date."
+      hash "ed98d24b985eafc424a755eb29d787dfb0a178da897b5c417b11d233c984e85f"
+    }
+    provision "/us/usc/t26/s84/b" subsection {
+      num "b" "(b)"
+      heading "Basis of property"
+      content "In the case of a transfer of property to a political organization to which subsection (a) applies, the basis of such property in the hands of the political organization shall be the same as it would be in the hands of the transferor, increased by the amount of gain recognized to the transferor by reason of such transfer."
+      hash "e5d7b1d7641cc6f4efc832519780cef91dd6ca20d2e47ee9db8e929b6a4a1984"
+    }
+    provision "/us/usc/t26/s84/c" subsection {
+      num "c" "(c)"
+      heading "Political organization defined"
+      content "For purposes of this section, the term “political organization” has the meaning given to such term by section 527(e)(1)."
+      hash "c612166a773b9891847e660f0d4f9601c94c4c256a7492704441aa15c06ea819"
+    }
+    hash "a8751eccebafc55edba2bce416f26fe6b9022432ba90e9dfaea861cd31b1255b"
+  }
+  credit "(Added " ["Pub. L. 93–625, § 13(a)(1)" -> "/us/pl/93/625/s13/a/1"] ", Jan. 3, 1975, " ["88 Stat. 2120" -> "/us/stat/88/2120"] "; amended " ["Pub. L. 115–141, div. U, title IV, § 401(a)(35)" -> "/us/pl/115/141/dU/tIV/s401/a/35"] ", Mar. 23, 2018, " ["132 Stat. 1186" -> "/us/stat/132/1186"] ".)"
+  note "/us/usc/t26/s84/note/editorialNotes/pl.115.141/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–141" -> "/us/pl/115/141"] " substituted “political organizations” for “political organization” in section catchline."
+    hash "4a9a29a9044c55848abeb83d0f8896b8d2c7c1584859df0442415dd7ed4eae41"
+  }
+  note "/us/usc/t26/s84/note/statutoryNotes/pl.93.625/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 93–625, § 13(b)" -> "/us/pl/93/625/s13/b"] ", Jan. 3, 1975, " ["88 Stat. 2121" -> "/us/stat/88/2121"] ", provided that:"
+    quoted "/us/pl/93/625/s13/b" {
+      p "“The amendments made by subsection (a) [enacting this section] shall apply to transfers made after May 7, 1974, in taxable years ending after such date.”"
+    }
+    hash "3c99319d05c397d5e2da7b0fabd70f27e75491926dc37660d0495637ed5943c8"
+  }
+  note "/us/usc/t26/s84/note/statutoryNotes/pl.93.625/nonrecognition-of-gain-or-loss-where-organization-sold-contr" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Nonrecognition of Gain or Loss Where Organization Sold Contributed Property Before August 2, 1973"
+    p ["Pub. L. 93–625, § 13(c)" -> "/us/pl/93/625/s13/c"] ", Jan. 3, 1975, " ["88 Stat. 2121" -> "/us/stat/88/2121"] ", provided that in the case of the sale or exchange of property before Aug. 2, 1973, which was acquired by the exempt political organization by contribution, no gain or loss shall be recognized by such organization."
+    hash "a93c5370d71241d89b4504cff6b7850551b4ea02bb68145606a9827280b232d1"
+  }
+  definition "/us/usc/t26/s84/c" {
+    term "political organization"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t26/s84"
+    basis restated
+    borrowed_words "section 527(e)(1)"
+  }
+  layers {
+    operative "a8751eccebafc55edba2bce416f26fe6b9022432ba90e9dfaea861cd31b1255b"
+    enacted "8ea2e59edb772b3fb7f90221b33c46e0b3a32c87e025e4acc2bec930e15d12b5"
+    editorial "360052aec2e24cc4ab8edbd9f5ece4c9be6359e560f01b7c7a143df5a463c303"
+  }
+}

@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t18/s6" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s6" section {
+    num "6" "§ 6."
+    heading "Department and agency defined"
+    content {
+      p "As used in this title:"
+      p "The term “department” means one of the executive departments enumerated in " ["section 1 of Title 5" -> "/us/usc/t5/s1"] ", unless the context shows that such term was intended to describe the executive, legislative, or judicial branches of the government."
+      p "The term “agency” includes any department, independent establishment, commission, administration, authority, board or bureau of the United States or any corporation in which the United States has a proprietary interest, unless the context shows that such term was intended to be used in a more limited sense."
+    }
+    hash "75a40ad864f48b4f7c73c545ea2c5e2145ecbe694cb093f47259aa84bc271e31"
+  }
+  credit "(" ["June 25, 1948, ch. 645" -> "/us/act/1948-06-25/ch645"] ", " ["62 Stat. 685" -> "/us/stat/62/685"] ".)"
+  note "/us/usc/t18/s6/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "This section defines the terms “department” and “agency” of the United States. The word “department” appears 57 times in title 18, U.S.C., 1940 ed., and the word “agency” 14 times. It was considered necessary to define clearly these words in order to avoid possible litigation as to the scope or coverage of a given section containing such words. (See United States v. Germaine, 1878, 99 U.S. 508, 25 L. Ed. 482, for definition of words “department” or “head of department.”)"
+    p "The phrase “corporation in which the United States has a proprietary interest” is intended to include those governmental corporations in which stock is not actually issued, as well as those in which stock is owned by the United States. It excludes those corporations in which the interest of the Government is custodial or incidental."
+    hash "6f6fbdfb70e6b6a722e6b3d4e5ea98f94a74dc22b8f9bed3d2187ee0ea45abee"
+  }
+  note "/us/usc/t18/s6/note/editorialNotes/pl.89.554/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 1 of Title 5" -> "/us/usc/t5/s1"] ", referred to in text, was repealed by " ["Pub. L. 89–554, § 8" -> "/us/pl/89/554/s8"] ", Sept. 6, 1966, " ["80 Stat. 632" -> "/us/stat/80/632"] ", and reenacted by the first section thereof as " ["section 101 of Title 5" -> "/us/usc/t5/s101"] ", Government Organization and Employees."
+    hash "69daf72dd8e61da67ec82555840f03452cdccbc5bad59a2417e8a8ba41459f6a"
+  }
+  definition "/us/usc/t18/s6" {
+    term "agency"
+    kind includes
+    words "As used in this title"
+    region "/us/usc/t18"
+    basis enacted
+  }
+  definition "/us/usc/t18/s6" {
+    term "department"
+    kind means
+    words "As used in this title"
+    region "/us/usc/t18"
+    basis enacted
+  }
+  layers {
+    operative "75a40ad864f48b4f7c73c545ea2c5e2145ecbe694cb093f47259aa84bc271e31"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c880cf9b6541c206b9d789d81c9f068a23edf2aa9e76d0cc6500a1d6cac2fb7e"
+  }
+}

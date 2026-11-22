@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t38/s6102" {
+  within "/us/usc/t38/ptIV/ch61"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s6102" section {
+    num "6102" "§ 6102."
+    heading "Fraudulent acceptance of payments"
+    provision "/us/usc/t38/s6102/a" subsection {
+      num "a" "(a)"
+      content "Any person entitled to monetary benefits under any of the laws administered by the Secretary whose right to payment thereof ceases upon the happening of any contingency, who thereafter fraudulently accepts any such payment, shall be fined in accordance with title 18, or imprisoned not more than one year, or both."
+      hash "5251ed112fccc4bdd337e77cf82657676aa7df6fc38b0b9786059c46506b8c0e"
+    }
+    provision "/us/usc/t38/s6102/b" subsection {
+      num "b" "(b)"
+      content "Whoever obtains or receives any money or check under any of the laws administered by the Secretary without being entitled to it, and with intent to defraud the United States or any beneficiary of the United States, shall be fined in accordance with title 18, or imprisoned not more than one year, or both."
+      hash "e6d28b8758d4aca257dd3e77d891e210aa6013278e07dcf84045ea39a86cdd8c"
+    }
+    hash "46a158e224e8afb7bcb253ea6f11ce6c964330f830fa342c1bb7f71c32c44080"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1239" -> "/us/stat/72/1239"] ", § 3502; renumbered § 6102, " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] "; " ["Pub. L. 102–54, § 14(d)(7)" -> "/us/pl/102/54/s14/d/7"] ", June 13, 1991, " ["105 Stat. 286" -> "/us/stat/105/286"] "; " ["Pub. L. 102–83, § 4(a)(1)" -> "/us/pl/102/83/s4/a/1"] ", Aug. 6, 1991, " ["105 Stat. 403" -> "/us/stat/105/403"] ".)"
+  note "/us/usc/t38/s6102/note/editorialNotes/pl.102.40/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–40" -> "/us/pl/102/40"] " renumbered " ["section 3502 of this title" -> "/us/usc/t38/s3502"] " as this section."
+    p ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “administered by the Secretary” for “administered by the Veterans’ Administration” in subsecs. (a) and (b)."
+    p ["Pub. L. 102–54" -> "/us/pl/102/54"] " amended section as in effect immediately before the enactment of " ["Pub. L. 102–40" -> "/us/pl/102/40"] " by substituting “in accordance with title 18” for “not more than $2,000” in subsecs. (a) and (b)."
+    hash "e97fb977f297d761805b8c9d03e6a104ae35630a6ceaf89fcf4b1bee827084f7"
+  }
+  layers {
+    operative "46a158e224e8afb7bcb253ea6f11ce6c964330f830fa342c1bb7f71c32c44080"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b3f07712c2286def94aa94e5ab9572d00f42568f02473aa5f917af81c7ac5223"
+  }
+}

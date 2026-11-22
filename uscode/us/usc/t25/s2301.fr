@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t25/s2301" {
+  within "/us/usc/t25/ch25"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s2301" section {
+    num "2301" "§ 2301."
+    heading "Definitions"
+    chapeau "For purposes of this chapter, the term—"
+    provision "/us/usc/t25/s2301/1" paragraph {
+      num "1" "(1)"
+      content "“Secretary” means the Secretary of the Interior;"
+      hash "cdc5d478372c179db664ceb5404386085af8d686036e411ee2f6de396599d47f"
+    }
+    provision "/us/usc/t25/s2301/2" paragraph {
+      num "2" "(2)"
+      content "“unauthorized disbursement” means a disbursement made from the trust estate of a deceased Indian which was made by the Secretary to a State or a political subdivision of a State for the purpose of reimbursing the State or political subdivision for any old age assistance made to the deceased Indian before death in violation of Federal laws governing Indian trust property: Provided, That, except for purposes of " ["section 2303 of this title" -> "/us/usc/t25/s2303"] ", the term also includes the reimbursements for welfare payments identified in either the list published on April 17, 1985, at page 15290 of volume 50 of the Federal Register, as modified or amended on November 13, 1985, at page 46835 of volume 50 of the Federal Register, or the list published on March 31, 1983, at page 13698 of volume 48 of the Federal Register, as modified or amended on November 7, 1983, at page 51204 of volume 48 of the Federal Register; and"
+      hash "1ae77558e9a3f26a40f3b5d1d9d31ca7da32849623b76701c14fa3fd6650cfcc"
+    }
+    provision "/us/usc/t25/s2301/3" paragraph {
+      num "3" "(3)"
+      content "“trust estate” means that portion of the estate that consists of real or personal property, title to which is held by the United States for the benefit of the Indian or which may not be alienated without the consent of the Secretary."
+      hash "0d7f7fce5f5f1738cfba1dba0526d550e3e76ead8a7e469941e48b9b9957efc4"
+    }
+    hash "a1fc27d4712a3875431163d36c0eb84c2188d067bac952e11fc6dff20a8cde0b"
+  }
+  credit "(" ["Pub. L. 98–500, § 2" -> "/us/pl/98/500/s2"] ", Oct. 19, 1984, " ["98 Stat. 2317" -> "/us/stat/98/2317"] "; " ["Pub. L. 100–153, § 5" -> "/us/pl/100/153/s5"] ", Nov. 5, 1987, " ["101 Stat. 886" -> "/us/stat/101/886"] ".)"
+  note "/us/usc/t25/s2301/note/editorialNotes/pl.100.153/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1987—Par. (2). " ["Pub. L. 100–153" -> "/us/pl/100/153"] " inserted proviso that “unauthorized disbursement” includes specifically identified reimbursements for welfare payments."
+    hash "d4df8dfe284afc181b99fb7a85e4b40d42d777547fa3780175b432273efa4687"
+  }
+  note "/us/usc/t25/s2301/note/statutoryNotes/pl.98.500/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 98–500, § 1" -> "/us/pl/98/500/s1"] ", Oct. 19, 1984, " ["98 Stat. 2317" -> "/us/stat/98/2317"] ", provided:"
+    quoted "/us/pl/98/500/s1" {
+      p "“That this Act [enacting this chapter] may be cited as the ‘Old Age Assistance Claims Settlement Act’.”"
+    }
+    hash "9f81fcee8b2add6c2efddba6c7ec9f6b9949106ee34fde7c83bdda6b3cd8bfba"
+  }
+  definition "/us/usc/t25/s2301/1" {
+    term "Secretary"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t25/ch25"
+    basis restated
+  }
+  definition "/us/usc/t25/s2301/2" {
+    term "unauthorized disbursement"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t25/ch25"
+    basis restated
+  }
+  definition "/us/usc/t25/s2301/3" {
+    term "trust estate"
+    kind means
+    words "For purposes of this chapter"
+    region "/us/usc/t25/ch25"
+    basis restated
+  }
+  layers {
+    operative "a1fc27d4712a3875431163d36c0eb84c2188d067bac952e11fc6dff20a8cde0b"
+    enacted "473ab23baf2dbcd16517df8fe576573d52647c99cc51b8f2e9cec9f05a11fdba"
+    editorial "a324cf957d65e8c290415ba79f9863114cb496857d2d00dc6c79e83fe5cdfbe9"
+  }
+}

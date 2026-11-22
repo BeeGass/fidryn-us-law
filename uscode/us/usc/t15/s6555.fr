@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t15/s6555" {
+  within "/us/usc/t15/ch91A"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s6555" section {
+    num "6555" "§ 6555."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t15/s6555/1" paragraph {
+      num "1" "(1)"
+      heading "Commission"
+      content "The term “Commission” means the Federal Trade Commission."
+      hash "5e31f1049242798b1ea85a6b646e6115beee0f0ad9c9e5a4bfb79f062be82c9d"
+    }
+    provision "/us/usc/t15/s6555/2" paragraph {
+      num "2" "(2)"
+      heading "Internet"
+      content "The term “Internet” means collectively the myriad of computer and telecommunications facilities, including equipment and operating software, which comprise the interconnected world-wide network of networks that employ the Transmission Control Protocol/Internet Protocol, or any predecessor successor" mark "1" 1 " protocols to such protocol, to communicate information of all kinds by wire or radio."
+      hash "d35e9cb747b40b0cb0c22d97220d98a217d532a169b6c253c283b2868186c644"
+    }
+    hash "bc752d1665033b040dabb9e417456498314b3b543cc316dcc49170c54969a017"
+  }
+  credit "(" ["Pub. L. 110–385, title II, § 216" -> "/us/pl/110/385/tII/s216"] ", Oct. 10, 2008, " ["122 Stat. 4104" -> "/us/stat/122/4104"] ".)"
+  note "/us/usc/t15/s6555/note/editorialNotes/pl.110.385/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this title”, meaning title II of " ["Pub. L. 110–385" -> "/us/pl/110/385"] ", Oct. 10, 2008, " ["122 Stat. 4102" -> "/us/stat/122/4102"] ", which is classified principally to this chapter. For complete classification of title II to the Code, see Short Title note set out under " ["section 6551 of this title" -> "/us/usc/t15/s6551"] " and Tables."
+    hash "d76538d14aa14b70a613cba529d6782ae344b2426cf7e8a4fd5500fd023387a5"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be preceded by “or”."
+  }
+  definition "/us/usc/t15/s6555/1" {
+    term "Commission"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t15/ch91A"
+    basis restated
+    see_note "/us/usc/t15/s6555/note/editorialNotes/pl.110.385/references-in-text"
+  }
+  definition "/us/usc/t15/s6555/2" {
+    term "Internet"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t15/ch91A"
+    basis restated
+    see_note "/us/usc/t15/s6555/note/editorialNotes/pl.110.385/references-in-text"
+  }
+  layers {
+    operative "bc752d1665033b040dabb9e417456498314b3b543cc316dcc49170c54969a017"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "73df638a35ff8bde614e6ca8ecba9aaf3bfa344ae6119cbc6245d162bddfe022"
+  }
+}

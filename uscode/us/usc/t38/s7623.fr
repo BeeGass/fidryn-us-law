@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t38/s7623" {
+  within "/us/usc/t38/ptV/ch76/schIII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7623" section {
+    num "7623" "§ 7623."
+    heading "Obligated service"
+    provision "/us/usc/t38/s7623/a" subsection {
+      num "a" "(a)"
+      content "Each participant in the Tuition Reimbursement Program shall provide service in the full-time clinical practice of such participant’s profession as a full-time employee of the Department for the period of obligated service provided in the agreement of such participant entered into under " ["section 7603 of this title" -> "/us/usc/t38/s7603"] "."
+      hash "53abd08c2e832959dc35d83978f4c070222bffe63470ffe2d4d4fbb6bd7afd17"
+    }
+    provision "/us/usc/t38/s7623/b" subsection {
+      num "b" "(b)"
+      content "A participant who on such participant’s course completion date is a full-time employee in the Veterans Health Administration shall be considered to have begun serving such participant’s period of obligated service on the course completion date."
+      hash "71857966a1b982b90f497685c053c93948553fedaa5df47de7a136810100b5c5"
+    }
+    provision "/us/usc/t38/s7623/c" subsection {
+      num "c" "(c)"
+      content "Except in the case of a participant whose tuition was paid pursuant to " ["section 7622(e) of this title" -> "/us/usc/t38/s7622/e"] ", if a participant in the Tuition Reimbursement Program fails to successfully complete a course, no reimbursement will be provided and no period of obligated service will be incurred."
+      hash "d4dad168101c94cab7e9fca892027c5bb5bcd717a94f003d1d7a89ca1978e8d1"
+    }
+    provision "/us/usc/t38/s7623/d" subsection {
+      num "d" "(d)"
+      content "In the case of a participant whose tuition was paid pursuant to " ["section 7622(e) of this title" -> "/us/usc/t38/s7622/e"] " and who fails to complete the course involved, the period of obligation shall be of the same duration as it would have been if the participant had successfully completed the course and the course completion date shall be considered to be the date on which the participant’s failure becomes an established fact."
+      hash "81285679cc5a91f1f6fdb070c817a658784efe36abe9c1d069e33ee7a1374e23"
+    }
+    provision "/us/usc/t38/s7623/e" subsection {
+      num "e" "(e)"
+      content "For the purposes of this section, the term “course completion date” means the date on which a participant in the Tuition Reimbursement Program completes such participant’s course of training under the program."
+      hash "5401fd9639c99e5f7b36b38d55b30602a93a00515a7496522601a1542867ac3f"
+    }
+    hash "b1657b48b55fc20e6dcaf0e2db19615563b482036a580b5a5c30565008ed50e1"
+  }
+  credit "(Added " ["Pub. L. 100–322, title II, § 216(b)" -> "/us/pl/100/322/tII/s216/b"] ", May 20, 1988, " ["102 Stat. 526" -> "/us/stat/102/526"] ", § 4323; amended " ["Pub. L. 100–687, div. B, title XV, § 1503(a)(3)" -> "/us/pl/100/687/dB/tXV/s1503/a/3"] ", Nov. 18, 1988, " ["102 Stat. 4134" -> "/us/stat/102/4134"] "; renumbered § 7623 and amended " ["Pub. L. 102–40, title IV, § 402(b)(1)" -> "/us/pl/102/40/tIV/s402/b/1"] ", (d)(1), May 7, 1991, " ["105 Stat. 238" -> "/us/stat/105/238"] ", 239; " ["Pub. L. 102–83, § 4(a)(3)" -> "/us/pl/102/83/s4/a/3"] ", (4), Aug. 6, 1991, " ["105 Stat. 404" -> "/us/stat/105/404"] "; " ["Pub. L. 103–446, title XII, § 1201(b)(1)" -> "/us/pl/103/446/tXII/s1201/b/1"] ", Nov. 2, 1994, " ["108 Stat. 4682" -> "/us/stat/108/4682"] ".)"
+  note "/us/usc/t38/s7623/note/editorialNotes/pl.103.446/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1994—Subsec. (b). " ["Pub. L. 103–446" -> "/us/pl/103/446"] " substituted “Veterans Health Administration” for “Department of Medicine and Surgery”."
+    p "1991—" ["Pub. L. 102–40, § 402(b)(1)" -> "/us/pl/102/40/s402/b/1"] ", renumbered " ["section 4323 of this title" -> "/us/usc/t38/s4323"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 102–83" -> "/us/pl/102/83"] " substituted “Department” for “Veterans’ Administration”."
+    p ["Pub. L. 102–40, § 402(d)(1)" -> "/us/pl/102/40/s402/d/1"] ", substituted “7603” for “4303”."
+    p "Subsecs. (c), (d). " ["Pub. L. 102–40, § 402(d)(1)" -> "/us/pl/102/40/s402/d/1"] ", substituted “7622(e)” for “4322(e)”."
+    p "1988—Subsecs. (c), (d). " ["Pub. L. 100–687" -> "/us/pl/100/687"] " substituted “4322(e)” for “4322(f)”."
+    hash "8cc6f01bb7e413b0c0ce4566fb25b4aedfdfa1964c69144515dfd2e1ad5caab5"
+  }
+  definition "/us/usc/t38/s7623/e" {
+    term "course completion date"
+    kind means
+    words "For the purposes of this section"
+    region "/us/usc/t38/s7623"
+    basis enacted
+  }
+  layers {
+    operative "b1657b48b55fc20e6dcaf0e2db19615563b482036a580b5a5c30565008ed50e1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3496092715e030b626d51ee17877913fe1351d2aaacb9cc384c9bb6a796f91b9"
+  }
+}

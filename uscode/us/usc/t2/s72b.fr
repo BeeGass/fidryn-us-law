@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s72b" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s72b" section {
+    num "72b" "§ 72b."
+    heading "Transferred"
+    status transferred
+    hash "970ee74f7e51fcfcc4036abd29ad2113a7d65d9bf4711da8632af9a2522063a0"
+  }
+  note "/us/usc/t2/s72b/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 72b was editorially reclassified as " ["section 4312 of this title" -> "/us/usc/t2/s4312"] "."
+    hash "937dfb504e5c2da7ec41d3c600fab05a0fe1bd95088419ac6208d15a4472c804"
+  }
+  layers {
+    operative "970ee74f7e51fcfcc4036abd29ad2113a7d65d9bf4711da8632af9a2522063a0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aa76af6bc93ec77ae7e82131a3d9a942b716ffc66603f886d15308aebdc77953"
+  }
+}

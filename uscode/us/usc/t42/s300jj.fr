@@ -1,0 +1,428 @@
+edition 2
+module "/us/usc/t42/s300jj" {
+  within "/us/usc/t42/ch6A/schXXVIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s300jj" section {
+    num "300jj" "§ 300jj."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t42/s300jj/1" paragraph {
+      num "1" "(1)"
+      heading "Certified EHR technology"
+      content "The term “certified EHR technology” means a qualified electronic health record that is certified pursuant to " ["section 300jj–11(c)(5) of this title" -> "/us/usc/t42/s300jj–11/c/5"] " as meeting standards adopted under " ["section 300jj–14 of this title" -> "/us/usc/t42/s300jj–14"] " that are applicable to the type of record involved (as determined by the Secretary, such as an ambulatory electronic health record for office-based physicians or an inpatient hospital electronic health record for hospitals)."
+      hash "d7ccae4554cb923dc0ad9d801903933973ce2690d0b9307569d3a4b1f8efef2f"
+    }
+    provision "/us/usc/t42/s300jj/2" paragraph {
+      num "2" "(2)"
+      heading "Enterprise integration"
+      content "The term “enterprise integration” means the electronic linkage of health care providers, health plans, the government, and other interested parties, to enable the electronic exchange and use of health information among all the components in the health care infrastructure in accordance with applicable law, and such term includes related application protocols and other related standards."
+      hash "3091148a94f4937505a32f0a4e894f2e67473261f5189dcb1c167acdf99e046b"
+    }
+    provision "/us/usc/t42/s300jj/3" paragraph {
+      num "3" "(3)"
+      heading "Health care provider"
+      content "The term “health care provider” includes a hospital, skilled nursing facility, nursing facility, home health entity or other long term care facility, health care clinic, community mental health center (as defined in " ["section 300x–2(b)(1) of this title" -> "/us/usc/t42/s300x–2/b/1"] "), renal dialysis facility, blood center, ambulatory surgical center described in section 1395l(i) of this title," mark "1" 1 " emergency medical services provider, Federally qualified health center, group practice, a pharmacist, a pharmacy, a laboratory, a physician (as defined in " ["section 1395x(r) of this title" -> "/us/usc/t42/s1395x/r"] "), a practitioner (as described in " ["section 1395u(b)(18)(C) of this title" -> "/us/usc/t42/s1395u/b/18/C"] "), a provider operated by, or under contract with, the Indian Health Service or by an Indian tribe (as defined in the Indian Self-Determination and Education Assistance Act [" ["25 U.S.C. 5301" -> "/us/usc/t25/s5301"] " et seq.]), tribal organization, or urban Indian organization (as defined in " ["section 1603 of title 25" -> "/us/usc/t25/s1603"] "), a rural health clinic, a covered entity under " ["section 256b of this title" -> "/us/usc/t42/s256b"] ", an ambulatory surgical center described in section 1395l(i) of this title," mark "1" 1 " a therapist (as defined in " ["section 1395w–4(k)(3)(B)(iii) of this title" -> "/us/usc/t42/s1395w–4/k/3/B/iii"] "), and any other category of health care facility, entity, practitioner, or clinician determined appropriate by the Secretary."
+      hash "e36ccbca579b2caedefbded9950c533ffd4ec1de9a41613ebd45371cb1371736"
+    }
+    provision "/us/usc/t42/s300jj/4" paragraph {
+      num "4" "(4)"
+      heading "Health information"
+      content "The term “health information” has the meaning given such term in " ["section 1320d(4) of this title" -> "/us/usc/t42/s1320d/4"] "."
+      hash "6459676f88885fddeebd9353916d5354365701ceff160c5abcccf192a5aae740"
+    }
+    provision "/us/usc/t42/s300jj/5" paragraph {
+      num "5" "(5)"
+      heading "Health information technology"
+      content "The term “health information technology” means hardware, software, integrated technologies or related licenses, intellectual property, upgrades, or packaged solutions sold as services that are designed for or support the use by health care entities or patients for the electronic creation, maintenance, access, or exchange of health information" mark "2" 2
+      hash "8fb2169a59acc4bf6204c6e8b6b9177aecfe130567c5c9773532d71332e8ac1b"
+    }
+    provision "/us/usc/t42/s300jj/6" paragraph {
+      num "6" "(6)"
+      heading "Health plan"
+      content "The term “health plan” has the meaning given such term in " ["section 1320d(5) of this title" -> "/us/usc/t42/s1320d/5"] "."
+      hash "59ee4a5e9f6a84e48f9c8b5a64bfc14f7390caa964589cb6a4459ff6a1ffd6ba"
+    }
+    provision "/us/usc/t42/s300jj/7" paragraph {
+      num "7" "(7)"
+      heading "HIT Advisory Committee"
+      content "The term “HIT Advisory Committee” means such Committee established under " ["section 300jj–12(a) of this title" -> "/us/usc/t42/s300jj–12/a"] "."
+      hash "84b3266ed76c91313c3318b08c2580f388d44f15722575caf409ba923ec762e7"
+    }
+    provision "/us/usc/t42/s300jj/8" paragraph {
+      num "8" "(8)"
+      heading "Individually identifiable health information"
+      content "The term “individually identifiable health information” has the meaning given such term in " ["section 1320d(6) of this title" -> "/us/usc/t42/s1320d/6"] "."
+      hash "32b2bbb009e1c8634639dac875d5363455c0ecaf5ba0baae6543b8bd0137187a"
+    }
+    provision "/us/usc/t42/s300jj/9" paragraph {
+      num "9" "(9)"
+      heading "Interoperability"
+      chapeau "The term “interoperability”, with respect to health information technology, means such health information technology that—"
+      provision "/us/usc/t42/s300jj/9/A" subparagraph {
+        num "A" "(A)"
+        content "enables the secure exchange of electronic health information with, and use of electronic health information from, other health information technology without special effort on the part of the user;"
+        hash "e60fe81246af95314c1aa6e84af5b931ee7ac9b9485fec66eccf04e445c7db5d"
+      }
+      provision "/us/usc/t42/s300jj/9/B" subparagraph {
+        num "B" "(B)"
+        content "allows for complete access, exchange, and use of all electronically accessible health information for authorized use under applicable State or Federal law; and"
+        hash "c4c3e818b39455abe1fc70c3095a891e3df03c559cddb6a5180dbf3193e0ebd4"
+      }
+      provision "/us/usc/t42/s300jj/9/C" subparagraph {
+        num "C" "(C)"
+        content "does not constitute information blocking as defined in " ["section 300jj–52(a) of this title" -> "/us/usc/t42/s300jj–52/a"] "."
+        hash "c446a2ea1c6c14b2c7ef6d34212a3d50bb0f1ae6a47ac7d0139e0d64f243217e"
+      }
+      hash "5d17c3fb5d1244047c6fae8fc470c5b2d88b7bccca191a0db00b256994aadf37"
+    }
+    provision "/us/usc/t42/s300jj/10" paragraph {
+      num "10" "(10)"
+      heading "Laboratory"
+      content "The term “laboratory” has the meaning given such term in " ["section 263a(a) of this title" -> "/us/usc/t42/s263a/a"] "."
+      hash "00be0604f835c83d4e79f013c76264927d7917bb7ebd2048ab9bb1e39e1fcf48"
+    }
+    provision "/us/usc/t42/s300jj/11" paragraph {
+      num "11" "(11)"
+      heading "National Coordinator"
+      content "The term “National Coordinator” means the head of the Office of the National Coordinator for Health Information Technology established under " ["section 300jj–11(a) of this title" -> "/us/usc/t42/s300jj–11/a"] "."
+      hash "317e923c34bb5d49da9191d18ac89ab35aed1e7559b286a6a462b14b5b0af5d4"
+    }
+    provision "/us/usc/t42/s300jj/12" paragraph {
+      num "12" "(12)"
+      heading "Pharmacist"
+      content "The term “pharmacist” has the meaning given such term in section 384(2)" mark "3" 3 " of title 21."
+      hash "9f4740ab52149fa3aea5669e70c15d6ed149f9b0c45cdaf989271be33623c3ac"
+    }
+    provision "/us/usc/t42/s300jj/13" paragraph {
+      num "13" "(13)"
+      heading "Qualified electronic health record"
+      chapeau "The term “qualified electronic health record” means an electronic record of health-related information on an individual that—"
+      provision "/us/usc/t42/s300jj/13/A" subparagraph {
+        num "A" "(A)"
+        content "includes patient demographic and clinical health information, such as medical history and problem lists;"
+        hash "a1a10a39f68583fb3f735a370f9e9ff7f1b2fab186a93d009791123897e24afe"
+      }
+      provision "/us/usc/t42/s300jj/13/B" subparagraph {
+        num "B" "(B)"
+        chapeau "has the capacity—"
+        provision "/us/usc/t42/s300jj/13/B/i" clause {
+          num "i" "(i)"
+          content "to provide clinical decision support;"
+          hash "29c2d0c393de90f9b6d73dd0b50a7d5ca2bd46f7111729275f37af71c1d10449"
+        }
+        provision "/us/usc/t42/s300jj/13/B/ii" clause {
+          num "ii" "(ii)"
+          content "to support physician order entry;"
+          hash "9dfe5d8f291ea68ada25f74cdffec05fcd73e31251cb3e9740bb58898358ab81"
+        }
+        provision "/us/usc/t42/s300jj/13/B/iii" clause {
+          num "iii" "(iii)"
+          content "to capture and query information relevant to health care quality; and"
+          hash "495e52b72ce4188317371c2268e91b5c95e9dee71d9c02be1657414de11eba5a"
+        }
+        provision "/us/usc/t42/s300jj/13/B/iv" clause {
+          num "iv" "(iv)"
+          content "to exchange electronic health information with, and integrate such information from other sources; and"
+          hash "e46f29eb1e24bdd66b44ad4ee1ae04717ab0855b87159d787e2fb294a33ed188"
+        }
+        hash "e3fa994984b619e8df27616d6d5bfd3278e337e847050bc3e8a0178fda5789fa"
+      }
+      provision "/us/usc/t42/s300jj/13/C" subparagraph {
+        num "C" "(C)"
+        content "includes, or is capable of including, a real-time benefit tool that conveys patient-specific real-time cost and coverage information with respect to prescription drugs that, with respect to any health information technology certified for electronic prescribing, the technology shall be capable of incorporating the information described in clauses (i) through (iii) of paragraph (2)(B) of section 1395w–104(o) of this title at a time specified by the Secretary but not before the Secretary adopts a standard for such tools as described in paragraph (1) of such section."
+        hash "086fdf88cceecf35bce0793166706eae96caa9d751eab42132b552d87b1b72b5"
+      }
+      hash "9c8396de7a1a9a957287607c22340668bedffe1972074775c23718e1e282c21d"
+    }
+    provision "/us/usc/t42/s300jj/15" paragraph {
+      num "15" "(15)"
+      heading mark "4" 4 "State"
+      content "The term “State” means each of the several States, the District of Columbia, Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Northern Mariana Islands."
+      hash "e775fad5ca4baec47ab6c680084bdc3e30c08b8c88ae458211ce6dcd3a155894"
+    }
+    hash "04303883a3f97951f4a018d7b7dc9edaccb1490c3c6ac70a336476c1ec1cbc46"
+  }
+  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title XXX, § 3000, as added " ["Pub. L. 111–5, div. A, title XIII, § 13101" -> "/us/pl/111/5/dA/tXIII/s13101"] ", Feb. 17, 2009, " ["123 Stat. 228" -> "/us/stat/123/228"] "; amended " ["Pub. L. 114–255, div. A, title IV, § 4003(a)" -> "/us/pl/114/255/dA/tIV/s4003/a"] ", (e)(2)(B), Dec. 13, 2016, " ["130 Stat. 1165" -> "/us/stat/130/1165"] ", 1174; " ["Pub. L. 116–260, div. CC, title I, § 119(b)" -> "/us/pl/116/260/dCC/tI/s119/b"] ", Dec. 27, 2020, " ["134 Stat. 2952" -> "/us/stat/134/2952"] ".)"
+  note "/us/usc/t42/s300jj/note/editorialNotes/pl.93.638/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Indian Self-Determination and Education Assistance Act, referred to in par. (3), is " ["Pub. L. 93–638" -> "/us/pl/93/638"] ", Jan. 4, 1975, " ["88 Stat. 2203" -> "/us/stat/88/2203"] ", which is classified principally to chapter 46 (§ 5301 et seq.) of Title 25, Indians. For complete classification of this Act to the Code, see Short Title note set out under " ["section 5301 of Title 25" -> "/us/usc/t25/s5301"] " and Tables."
+    hash "229545d57f962edcee5390e57f6e8befb292bf236f32fb8260216c44d45efaf6"
+  }
+  note "/us/usc/t42/s300jj/note/editorialNotes/pl.116.260/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2020—Par. (13)(C). " ["Pub. L. 116–260" -> "/us/pl/116/260"] " added subpar. (C)."
+    p "2016—Par. (7). " ["Pub. L. 114–255, § 4003(e)(2)(B)" -> "/us/pl/114/255/s4003/e/2/B"] ", added par. (7) and struck out former par. (7). Prior to amendment, text read as follows: “The term ‘HIT Policy Committee’ means such Committee established under " ["section 300jj–12(a) of this title" -> "/us/usc/t42/s300jj–12/a"] ".”"
+    p "Par. (8). " ["Pub. L. 114–255, § 4003(e)(2)(B)(i)" -> "/us/pl/114/255/s4003/e/2/B/i"] ", redesignated par. (9) as (8) and struck out former par. (8). Prior to amendment, text of par. (8) read as follows: “The term ‘HIT Standards Committee’ means such Committee established under " ["section 300jj–13(a) of this title" -> "/us/usc/t42/s300jj–13/a"] ".”"
+    p "Par. (9). " ["Pub. L. 114–255, § 4003(e)(2)(B)(i)" -> "/us/pl/114/255/s4003/e/2/B/i"] ", redesignated par. (10) as (9). Former par. (9) redesignated (8)."
+    p "Par. (10). " ["Pub. L. 114–255, § 4003(e)(2)(B)(i)" -> "/us/pl/114/255/s4003/e/2/B/i"] ", redesignated par. (11) as (10). Former par. (10) redesignated (9)."
+    p ["Pub. L. 114–255, § 4003(a)(2)" -> "/us/pl/114/255/s4003/a/2"] ", added par. (10). Former par. (10) redesignated (11)."
+    p "Pars. (11) to (14). " ["Pub. L. 114–255, § 4003(e)(2)(B)(i)" -> "/us/pl/114/255/s4003/e/2/B/i"] ", redesignated pars. (12) to (14) as (11) to (13), respectively. Former par. (11) redesignated (10)."
+    p ["Pub. L. 114–255, § 4003(a)(1)" -> "/us/pl/114/255/s4003/a/1"] ", redesignated pars. (10) to (13) as (11) to (14), respectively. Former par. (14) redesignated (15)."
+    p "Par. (15). " ["Pub. L. 114–255, § 4003(a)(1)" -> "/us/pl/114/255/s4003/a/1"] ", redesignated par. (14) as (15)."
+    hash "a29508346d3d6a29ded37acf4c31c27b6f85cfe77334333d75394714196da132"
+  }
+  note "/us/usc/t42/s300jj/note/statutoryNotes/pl.114.255/assisting-doctors-and-hospitals-in-improving-quality-of-care" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Assisting Doctors and Hospitals in Improving Quality of Care for Patients"
+    p ["Pub. L. 111–5, div. A, title XIII, § 13103" -> "/us/pl/111/5/dA/tXIII/s13103"] ", as added by " ["Pub. L. 114–255, div. A, title IV, § 4001(a)(1)" -> "/us/pl/114/255/dA/tIV/s4001/a/1"] ", Dec. 13, 2016, " ["130 Stat. 1157" -> "/us/stat/130/1157"] ", provided that:"
+    quoted "/us/pl/114/255/dA/tIV/s4001/a/1" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Reduction in Burdens Goal.—"
+        chapeau "The Secretary of Health and Human Services (referred to in this section as the ‘Secretary’), in consultation with providers of health services, health care suppliers of services, health care payers, health professional societies, health information technology developers, health care quality organizations, health care accreditation organizations, public health entities, States, and other appropriate entities, shall, in accordance with subsection (b)—"
+        level paragraph {
+          num "1" "“(1)"
+          content "establish a goal with respect to the reduction of regulatory or administrative burdens (such as documentation requirements) relating to the use of electronic health records;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "develop a strategy for meeting the goal established under paragraph (1); and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "develop recommendations for meeting the goal established under paragraph (1)."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Strategy and Recommendations.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          content "To achieve the goal established under subsection (a)(1), the Secretary, in consultation with the entities described in such subsection, shall, not later than 1 year after the date of enactment of the 21st Century Cures Act [Dec. 13, 2016], develop a strategy and recommendations to meet the goal in accordance with this subsection."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Strategy.—"
+          chapeau "The strategy developed under paragraph (1) shall address the regulatory and administrative burdens (such as documentation requirements) relating to the use of electronic health records. Such strategy shall include broad public comment and shall prioritize—"
+          level subparagraph {
+            num "A" "“(A)"
+            level clause {
+              num "i" "(i)"
+              content "incentives for meaningful use of certified EHR technology for eligible professionals and hospitals under sections 1848(a)(7) and 1886(b)(3)(B)(ix), respectively, of the Social Security Act (" ["42 U.S.C. 1395w–4(a)(7)" -> "/us/usc/t42/s1395w–4/a/7"] ", 1395ww(b)(3)(B)(ix));"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "the program for making payments under section 1903(a)(3)(F) of the Social Security Act (" ["42 U.S.C. 1396b(a)(3)(F)" -> "/us/usc/t42/s1396b/a/3/F"] ") to encourage the adoption and use of certified EHR technology by Medicaid providers;"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "the Merit-based Incentive Payment System under section 1848(q) of the Social Security Act (" ["42 U.S.C. 1395w–4(q)" -> "/us/usc/t42/s1395w–4/q"] ");"
+            }
+            level clause {
+              num "iv" "“(iv)"
+              content "alternative payment models (as defined in section 1833(z)(3)(C) of the Social Security Act (" ["42 U.S.C. 1395" -> "/us/usc/t42/s1395"] "l(z)(3)(C));"
+            }
+            level clause {
+              num "v" "“(v)"
+              content "the Hospital Value-Based Purchasing Program under section 1886(o) of the Social Security Act (" ["42 U.S.C. 1395ww" -> "/us/usc/t42/s1395ww"] "(o)); and"
+            }
+            level clause {
+              num "vi" "“(vi)"
+              content "other value-based payment programs, as the Secretary determines appropriate;"
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "health information technology certification;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "standards and implementation specifications, as appropriate;"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "activities that provide individuals access to their electronic health information;"
+          }
+          level subparagraph {
+            num "E" "“(E)"
+            content "activities related to protecting the privacy of electronic health information;"
+          }
+          level subparagraph {
+            num "F" "“(F)"
+            content "activities related to protecting the security of electronic health information;"
+          }
+          level subparagraph {
+            num "G" "“(G)"
+            content "activities related to facilitating health and clinical research;"
+          }
+          level subparagraph {
+            num "H" "“(H)"
+            content "activities related to public health;"
+          }
+          level subparagraph {
+            num "I" "“(I)"
+            content "activities related to aligning and simplifying quality measures across Federal programs and other payers;"
+          }
+          level subparagraph {
+            num "J" "“(J)"
+            content "activities related to reporting clinical data for administrative purposes; and"
+          }
+          level subparagraph {
+            num "K" "“(K)"
+            content "other areas, as the Secretary determines appropriate."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Recommendations.—"
+          chapeau "The recommendations developed under paragraph (1) shall address—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "actions that improve the clinical documentation experience;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "actions that improve patient care;"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "actions to be taken by the Secretary and by other entities; and"
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "other areas, as the Secretary determines appropriate, to reduce the reporting burden required of health care providers."
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          heading "FACA.—"
+          content "The Federal Advisory Committee Act ([former] 5 U.S.C. App.) [see " ["5 U.S.C. 1001" -> "/us/usc/t5/s1001"] " et seq.] shall not apply to the development of the goal, strategies, or recommendations described in this section."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Application of Certain Regulatory Requirements.—"
+        content "A physician (as defined in section 1861(r)(1) of the Social Security Act [" ["42 U.S.C. 1395x(r)(1)" -> "/us/usc/t42/s1395x/r/1"] "]), to the extent consistent with applicable State law, may delegate electronic medical record documentation requirements specified in regulations promulgated by the Centers for Medicare & Medicaid Services to a person performing a scribe function who is not such physician if such physician has signed and verified the documentation.”"
+      }
+    }
+    hash "aaee3ccbde99d2d5852bd64d8bc20c704dccdad9b4b93dd375423b42658c2eae"
+  }
+  footnote 1 "1" {
+    p "So in original. The words “ambulatory surgical center described in section 1395l(i) of this title” appear in two places."
+  }
+  footnote 2 "2" {
+    p "So in original. Probably should be followed by a period."
+  }
+  footnote 3 "3" {
+    p "So in original. Probably should be “(a)(2)”."
+  }
+  footnote 4 "4" {
+    p "So in original. There is no par. (14)."
+  }
+  definition "/us/usc/t42/s300jj/1" {
+    term "certified EHR technology"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/2" {
+    term "enterprise integration"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/3" {
+    term "health care provider"
+    kind includes
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/4" {
+    term "health information"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+    borrowed_from "/us/usc/t42/s1320d/4"
+  }
+  definition "/us/usc/t42/s300jj/5" {
+    term "health information technology"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/6" {
+    term "health plan"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+    borrowed_from "/us/usc/t42/s1320d/5"
+  }
+  definition "/us/usc/t42/s300jj/7" {
+    term "HIT Advisory Committee"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/8" {
+    term "individually identifiable health information"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+    borrowed_from "/us/usc/t42/s1320d/6"
+  }
+  definition "/us/usc/t42/s300jj/9" {
+    term "interoperability"
+    kind means
+    words "In this subchapter"
+    condition "with respect to health information technology"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/10" {
+    term "laboratory"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+    borrowed_from "/us/usc/t42/s263a/a"
+  }
+  definition "/us/usc/t42/s300jj/11" {
+    term "National Coordinator"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/12" {
+    term "pharmacist"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+    borrowed_words "section 384(2) of title 21"
+  }
+  definition "/us/usc/t42/s300jj/13" {
+    term "qualified electronic health record"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  definition "/us/usc/t42/s300jj/15" {
+    term "State"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t42/ch6A/schXXVIII"
+    basis restated
+  }
+  layers {
+    operative "04303883a3f97951f4a018d7b7dc9edaccb1490c3c6ac70a336476c1ec1cbc46"
+    enacted "5b7b4c4998021b3d702eaaef19e559440103e40c2f3b15ea6a8b43d32a969201"
+    editorial "c865b2e170f6a12f797b9b91cc0907cd6b50b2a354ee8860f4aae3b44fdd653b"
+  }
+}

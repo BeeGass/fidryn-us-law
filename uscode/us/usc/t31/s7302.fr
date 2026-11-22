@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t31/s7302" {
+  within "/us/usc/t31/stV/ch73"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s7302" section {
+    num "7302" "§ 7302."
+    heading "Definitions"
+    chapeau "In this chapter—"
+    provision "/us/usc/t31/s7302/1" paragraph {
+      num "1" "(1)"
+      chapeau "“block grant amounts” means amounts received for a program that—"
+      provision "/us/usc/t31/s7302/1/A" subparagraph {
+        num "A" "(A)"
+        content "directly allocates amounts to States only, except for amounts allocated for use by the agency administering the program; and"
+        hash "41a9d67b0ce9e9affb3c68426bb2d4771072f6e45a6f75702f4d2e7c60dd3ec3"
+      }
+      provision "/us/usc/t31/s7302/1/B" subparagraph {
+        num "B" "(B)"
+        content "provides that the State may use any part of the amounts at its discretion to continue to support activities financed on August 12, 1981, under programs whose authorizations were discontinued by the Omnibus Budget Reconciliation Act of 1981 (" ["Public Law 97–35" -> "/us/pl/97/35"] ", " ["95 Stat. 357" -> "/us/stat/95/357"] ") and that were financed on August 12, 1981, by allocations by the United States Government to local governments or other eligible entities, or both local governments and other eligible entities."
+        hash "0ce4b521f8a40bda0a1d9ecae557926f9425299b1c98b32eb83f63f1bd64392e"
+      }
+      hash "79b0858e672ae78e28508e504a4e55f8bbe9bf590d1e53bb3a69d9dc4a832dce"
+    }
+    provision "/us/usc/t31/s7302/2" paragraph {
+      num "2" "(2)"
+      content "“State” includes the District of Columbia and territories and possessions of the United States."
+      hash "21ad55b35cec10bd05cb71625ce9336db1918478d6fa029f9d4bcf40cc770176"
+    }
+    hash "431f74edf19d76d6aca06c5adfc45decc9452d5cdc05104a0e185aa38914a3da"
+  }
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 1040" -> "/us/stat/96/1040"] ".)"
+  note "/us/usc/t31/s7302/note/ungrouped/nolaw/h.f497e80531fcf8f7" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised Section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "7302"
+        td "31:1243(note)."
+        td "Aug. 13, 1981, Pub. L. 97–35, § 1741(b), 95 Stat. 763."
+      }
+    }
+    p "In clause (1)(A), the word “Federal” is omitted as surplus because of section 101 of the revised title."
+    hash "f497e80531fcf8f7cec76bb724c0c4c7deebaeb8a06e9dbb79a3d96d655e6292"
+  }
+  note "/us/usc/t31/s7302/note/editorialNotes/pl.97.35/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Omnibus Budget Reconciliation Act of 1981, referred to in par. (1)(B), is " ["Pub. L. 97–35" -> "/us/pl/97/35"] ", Aug. 13, 1981, " ["95 Stat. 357" -> "/us/stat/95/357"] ". For complete classification of this Act to the Code, see Tables."
+    hash "b89803713ac0cfe87401800a34a29afc48155ac22d6a7bc603807173ccdba344"
+  }
+  definition "/us/usc/t31/s7302/1" {
+    term "block grant amounts"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t31/stV/ch73"
+    basis enacted
+  }
+  definition "/us/usc/t31/s7302/2" {
+    term "State"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t31/stV/ch73"
+    basis enacted
+  }
+  layers {
+    operative "431f74edf19d76d6aca06c5adfc45decc9452d5cdc05104a0e185aa38914a3da"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b28f14c833b7dd0d469a14bd3e721c674838fb23cc3925de71cf220c599406bb"
+  }
+}

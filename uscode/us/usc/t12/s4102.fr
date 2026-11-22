@@ -1,0 +1,55 @@
+edition 2
+module "/us/usc/t12/s4102" {
+  within "/us/usc/t12/ch42/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4102" section {
+    num "4102" "§ 4102."
+    heading "Notice of intent"
+    provision "/us/usc/t12/s4102/a" subsection {
+      num "a" "(a)"
+      heading "Filing with Secretary"
+      content "An owner of eligible low-income housing that intends to terminate the low-income affordability restrictions through prepayment or voluntary termination in accordance with " ["section 4108 of this title" -> "/us/usc/t12/s4108"] ", extend the low-income affordability restrictions of the housing in accordance with " ["section 4109 of this title" -> "/us/usc/t12/s4109"] ", or transfer the housing to a qualified purchaser in accordance with " ["section 4110 of this title" -> "/us/usc/t12/s4110"] ", shall file with the Secretary a notice indicating such intent in the form and manner as the Secretary shall prescribe."
+      hash "90c2a3ba45ba17cf41b8c1dbddd72cc10bbd8fcb31b2f8e33fc8a54a621b5a4e"
+    }
+    provision "/us/usc/t12/s4102/b" subsection {
+      num "b" "(b)"
+      heading "Filing with State or local government, tenants, and mortgagee"
+      content "The owner, upon filing a notice of intent under this section, shall simultaneously file the notice of intent with the chief executive officer of the appropriate State or local government for the jurisdiction within which the housing is located and with the mortgagee, and shall inform the tenants of the housing of the filing."
+      hash "6e6660666ff78c6ed96620b4d70171d83783b181350512ddd519624c5b20d13f"
+    }
+    provision "/us/usc/t12/s4102/c" subsection {
+      num "c" "(c)"
+      heading "Ineligibility for filing"
+      chapeau "An owner shall not be eligible to file a notice of intent under this section if the mortgage covering the housing—"
+      provision "/us/usc/t12/s4102/c/1" paragraph {
+        num "1" "(1)"
+        content "falls into default on or after November 28, 1990; or"
+        hash "da6cb800feb4521387ca221f7d9992ff8bcd8478d08842f8d4b1f7490543de9d"
+      }
+      provision "/us/usc/t12/s4102/c/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t12/s4102/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "fell into default before, but is current as of, November 28, 1990; and"
+          hash "a71962956c877aee6811f30fbb002c93d1adaf9a73a3de84ceea63559d84e19c"
+        }
+        provision "/us/usc/t12/s4102/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "the owner does not agree to recompense the appropriate Insurance Fund, in the amount the Secretary determines appropriate, for any losses sustained by the Fund as a result of any work-out or other arrangement agreed to by the Secretary and the owner with respect to the defaulted mortgage."
+          hash "7e8e67827e48b995bfc885daa44e76ec28cfb5cadef4e621e713769246fe966c"
+        }
+        hash "8157772de4e4becfaddf823d40c9dbe3e463c5fd238d511055bee975aa451e3f"
+      }
+      continuation "The Secretary shall carry out this subsection in a manner consistent with the provisions of " ["section 1701z–11 of this title" -> "/us/usc/t12/s1701z–11"] "."
+      hash "7c84b9272fe4ca419fbe17a71f84f1e8cff3140ee739396f31cbc5ad844fb182"
+    }
+    hash "5ab44cf0eb67377b0aa1c24e992df364720bf9deba67123b4c4fd0b192f57b96"
+  }
+  credit "(" ["Pub. L. 100–242, title II, § 212" -> "/us/pl/100/242/tII/s212"] ", as added " ["Pub. L. 101–625, title VI, § 601(a)" -> "/us/pl/101/625/tVI/s601/a"] ", Nov. 28, 1990, " ["104 Stat. 4249" -> "/us/stat/104/4249"] ".)"
+  layers {
+    operative "5ab44cf0eb67377b0aa1c24e992df364720bf9deba67123b4c4fd0b192f57b96"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c2e6a0aef16ef832a90f64872bf4287f5594733dff74c7b72bbd12dbcb9782d9"
+  }
+}

@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t10/stA/ptV/sptA" {
+  within "/us/usc/t10/stA/ptV"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptV/sptA" subpart {
+    num "A" "Subpart A—"
+    heading "General"
+    member "/us/usc/t10/stA/ptV/sptA/ch201"
+    member "/us/usc/t10/stA/ptV/sptA/ch203"
+    member "/us/usc/t10/stA/ptV/sptA/ch205"
+    member "/us/usc/t10/stA/ptV/sptA/ch207"
+    member "/us/usc/t10/stA/ptV/sptA/ch209"
+    hash "d2d75f828edc74c29859a74d0c67c9ed13c478a4eecf576df27aa1eafed4aef0"
+  }
+  note "/us/usc/t10/stA/ptV/sptA/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232, div. A, title VIII, § 801(a)" -> "/us/pl/115/232/dA/tVIII/s801/a"] ", Aug. 13, 2018, " ["132 Stat. 1826" -> "/us/stat/132/1826"] ", added subpart heading."
+    hash "4a6b9e5f453140347d538f032bb83632db932b0631af5ba95bdcf3c17ff858a5"
+  }
+  layers {
+    operative "d2d75f828edc74c29859a74d0c67c9ed13c478a4eecf576df27aa1eafed4aef0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d3c82372fdd50ebcf53d96e9eddfba0d448a468228bfe1fbc7043859f321d9c4"
+  }
+}

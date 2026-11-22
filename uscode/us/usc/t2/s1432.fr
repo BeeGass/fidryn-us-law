@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t2/s1432" {
+  within "/us/usc/t2/ch24/schV"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1432" section {
+    num "1432" "§ 1432."
+    heading "Political affiliation and place of residence"
+    provision "/us/usc/t2/s1432/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "It shall not be a violation of any provision of " ["section 1311 of this title" -> "/us/usc/t2/s1311"] " to consider the—"
+      provision "/us/usc/t2/s1432/a/1" paragraph {
+        num "1" "(1)"
+        content "party affiliation;"
+        hash "1edb687dcb6064658e06f70083e52f5ae7295be09dfcd70cf3b296ac4a4d5715"
+      }
+      provision "/us/usc/t2/s1432/a/2" paragraph {
+        num "2" "(2)"
+        content "domicile; or"
+        hash "4057afd545ab505c2fda3b422796e193780ca8b12abd5ccc0164845c6ccd8349"
+      }
+      provision "/us/usc/t2/s1432/a/3" paragraph {
+        num "3" "(3)"
+        content "political compatibility with the employing office;"
+        hash "f0d63cd1cda98d9ab78422ee0834966e242cb98401ec922a60ed31514270159c"
+      }
+      continuation "of an employee referred to in subsection (b) with respect to employment decisions."
+      hash "aefd8ed56806733f48bfcdb6f6a1b748f14fbc3cff7248fa4e9e5902dd384893"
+    }
+    provision "/us/usc/t2/s1432/b" subsection {
+      num "b" "(b)"
+      heading "“Employee” defined"
+      chapeau "For purposes of subsection (a), the term “employee” means—"
+      provision "/us/usc/t2/s1432/b/1" paragraph {
+        num "1" "(1)"
+        content "an employee on the staff of the leadership of the House of Representatives or the leadership of the Senate;"
+        hash "0af7d45aa9c3f5ae83284df9c74a547a19f9e0b3ee28795c3e3914bf7824791d"
+      }
+      provision "/us/usc/t2/s1432/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "an employee on the staff of a committee or subcommittee of—"
+        provision "/us/usc/t2/s1432/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the House of Representatives;"
+          hash "1134e3f706b39b30d0fff6c996dc9947c102c02fc87978d0a2dd10c2c8c85ab9"
+        }
+        provision "/us/usc/t2/s1432/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the Senate; or"
+          hash "49aa6aa81161fa5914723f3e4cfb46cb44b0d95c0382fca0d11dbc2da39f0e4a"
+        }
+        provision "/us/usc/t2/s1432/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "a joint committee of the Congress;"
+          hash "3ca005c4797bdad5c81c615989e81b67656dafc260fd903f98d20d102734d984"
+        }
+        hash "125b76c499c8a244494e346f1f531d8c8eff717aefb217340480b7a61e61e99d"
+      }
+      provision "/us/usc/t2/s1432/b/3" paragraph {
+        num "3" "(3)"
+        content "an employee on the staff of a Member of the House of Representatives or on the staff of a Senator;"
+        hash "7792c6a14059755562885c636404548b50686ef4c114f29d5ad1880ec766deed"
+      }
+      provision "/us/usc/t2/s1432/b/4" paragraph {
+        num "4" "(4)"
+        content "an officer of the House of Representatives or the Senate or a congressional employee who is elected by the House of Representatives or Senate or is appointed by a Member of the House of Representatives or by a Senator (in addition an employee described in paragraph (1), (2), or (3)); or"
+        hash "053c844173f0132ddf597ebcdcdc5e63c8b5d329668b39b049bbc57e3a2abf97"
+      }
+      provision "/us/usc/t2/s1432/b/5" paragraph {
+        num "5" "(5)"
+        content "an applicant for a position that is to be occupied by an individual described in any of paragraphs (1) through (4)."
+        hash "9f47d0aaf66f22f83be2bef0a8bb62dfacd1048089071554fd47dbfa20f55d43"
+      }
+      hash "8866271b8821db8eb1712e78fa193815c990dd5a624e04d1766b102715471b8e"
+    }
+    hash "d549e072edeedaf7ecc46a27780a2c47b91519870d25b80f82883bf6602f0ebe"
+  }
+  credit "(" ["Pub. L. 104–1, title V, § 502" -> "/us/pl/104/1/tV/s502"] ", Jan. 23, 1995, " ["109 Stat. 39" -> "/us/stat/109/39"] ".)"
+  definition "/us/usc/t2/s1432/b" {
+    term "employee"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "d549e072edeedaf7ecc46a27780a2c47b91519870d25b80f82883bf6602f0ebe"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5b2be54e985f450d5389f620e1ac79c6775d78d255cf1c9636aa1d0f4f311de8"
+  }
+}

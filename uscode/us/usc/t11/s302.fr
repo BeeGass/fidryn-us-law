@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t11/s302" {
+  within "/us/usc/t11/ch3/schI"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s302" section {
+    num "302" "§ 302."
+    heading "Joint cases"
+    provision "/us/usc/t11/s302/a" subsection {
+      num "a" "(a)"
+      content "A joint case under a chapter of this title is commenced by the filing with the bankruptcy court of a single petition under such chapter by an individual that may be a debtor under such chapter and such individual’s spouse. The commencement of a joint case under a chapter of this title constitutes an order for relief under such chapter."
+      hash "27fb9d603963b6807061865fe6d343f4282b5002bb6d4fac30db8f59a2a37697"
+    }
+    provision "/us/usc/t11/s302/b" subsection {
+      num "b" "(b)"
+      content "After the commencement of a joint case, the court shall determine the extent, if any, to which the debtors’ estates shall be consolidated."
+      hash "06dc33d89e0c2a06a2145f860496ecf0e9251000a8dd939cd49140e3a60b5271"
+    }
+    hash "32d1dbeda2a2848bcb8a0c00aac7f8448dcd02a665b6cc0fbf00b198f6eee747"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2558" -> "/us/stat/92/2558"] ".)"
+  note "/us/usc/t11/s302/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s302/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "A joint case is a voluntary bankruptcy case concerning a wife and husband. Under current law, there is no explicit provision for joint cases. Very often, however, in the consumer debtor context, a husband and wife are jointly liable on their debts, and jointly hold most of their property. A joint case will facilitate consolidation of their estates, to the benefit of both the debtors and their creditors, because the cost of administration will be reduced, and there will be only one filing fee."
+    p "Section 302 specifies that a joint case is commenced by the filing of a petition under an appropriate chapter by an individual and that individual’s spouse. Thus, one spouse cannot take the other into bankruptcy without the other’s knowledge or consent. The filing of the petition constitutes an order for relief under the chapter selected."
+    p "Subsection (b) requires the court to determine the extent, if any, to which the estates of the two debtors will be consolidated; that is, assets and liabilities combined in a single pool to pay creditors. Factors that will be relevant in the court’s determination include the extent of jointly held property and the amount of jointly-owned debts. The section, of course, is not license to consolidate in order to avoid other provisions of the title to the detriment of either the debtors or their creditors. It is designed mainly for ease of administration."
+    hash "f8cce05127e3a9e2e2398cb120ce50c211cf476fe73f8c30dc2aad74700eb280"
+  }
+  layers {
+    operative "32d1dbeda2a2848bcb8a0c00aac7f8448dcd02a665b6cc0fbf00b198f6eee747"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0dfc1668ea69fc8031e9b11d199c997c05b459d98b83c857e262b268e77f131b"
+  }
+}

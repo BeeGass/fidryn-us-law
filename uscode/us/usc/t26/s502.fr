@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t26/s502" {
+  within "/us/usc/t26/stA/ch1/schF/ptI"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s502" section {
+    num "502" "§ 502."
+    heading "Feeder organizations"
+    provision "/us/usc/t26/s502/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "An organization operated for the primary purpose of carrying on a trade or business for profit shall not be exempt from taxation under section 501 on the ground that all of its profits are payable to one or more organizations exempt from taxation under section 501."
+      hash "cb95352dde1dfda97c34c82d2be5cacd6acda77f3c74c26ce3bbf80ce9865e31"
+    }
+    provision "/us/usc/t26/s502/b" subsection {
+      num "b" "(b)"
+      heading "Special rule"
+      chapeau "For purposes of this section, the term “trade or business” shall not include—"
+      provision "/us/usc/t26/s502/b/1" paragraph {
+        num "1" "(1)"
+        content "the deriving of rents which would be excluded under section 512(b)(3), if section 512 applied to the organization,"
+        hash "caa95e6bc623a87d6775b1094ff61cbf285ad0eef2f591ace20a1ccadbf45e60"
+      }
+      provision "/us/usc/t26/s502/b/2" paragraph {
+        num "2" "(2)"
+        content "any trade or business in which substantially all the work in carrying on such trade or business is performed for the organization without compensation, or"
+        hash "8261127f141d767e61066a99118d3d5fdb473233a8ee03ccf891f114769544c4"
+      }
+      provision "/us/usc/t26/s502/b/3" paragraph {
+        num "3" "(3)"
+        content "any trade or business which is the selling of merchandise, substantially all of which has been received by the organization as gifts or contributions."
+        hash "25149357f26b075e638b94add7f2c338fd91b31166a311ffd40bd46e999ba513"
+      }
+      hash "6818feb05f8168717391d824ffbf7998dc83839267e8e35e3181e9b317dc18c0"
+    }
+    hash "4c2596e2247085bf67ec3a31136a7b38b7777eee009ca9cceb867732d984a818"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 166" -> "/us/stat/68A/166"] "; " ["Pub. L. 91–172, title I, § 121(b)(7)" -> "/us/pl/91/172/tI/s121/b/7"] ", Dec. 30, 1969, " ["83 Stat. 542" -> "/us/stat/83/542"] ".)"
+  note "/us/usc/t26/s502/note/editorialNotes/pl.91.172/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1969—" ["Pub. L. 91–172" -> "/us/pl/91/172"] " redesignated first sentence of existing provisions as subsec. (a), and substantial portion of second sentence as subsec. (b)(1), and, in subsec. (b)(1) as so redesignated, inserted reference to " ["section 512 of this title" -> "/us/usc/t26/s512"] ", and added pars. (2) and (3)."
+    hash "742c3cd662083ae9edd0ab5538e8efa2d4eb7d69012c58e7f62e9349466494bd"
+  }
+  note "/us/usc/t26/s502/note/statutoryNotes/pl.91.172/effective-date-of-1969-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1969 Amendment"
+    p "Amendment by " ["Pub. L. 91–172" -> "/us/pl/91/172"] " applicable to taxable years beginning after Dec. 31, 1969, see " ["section 121(g) of Pub. L. 91–172" -> "/us/pl/91/172/s121/g"] ", set out as a note under " ["section 511 of this title" -> "/us/usc/t26/s511"] "."
+    hash "21f954ed81a7427e52f0a5b27fe4e9f2bb7db158c3730cf8d94c1dbfa33a3977"
+  }
+  definition "/us/usc/t26/s502/b" {
+    term "trade or business"
+    kind does_not_include
+    words "For purposes of this section"
+    region "/us/usc/t26/s502"
+    basis restated
+  }
+  layers {
+    operative "4c2596e2247085bf67ec3a31136a7b38b7777eee009ca9cceb867732d984a818"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5b73a191a34e4c1fb2e69aa8381557ebf1b6d20cb9d08aedae39a8564e0aa898"
+  }
+}

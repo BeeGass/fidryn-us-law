@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t42/s7372" {
+  within "/us/usc/t42/ch84/schXII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s7372" section {
+    num "7372" "§ 7372."
+    heading "“Secretary” and “renewable energy resource” defined"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t42/s7372/1" paragraph {
+      num "1" "(1)"
+      content "the term “Secretary” means the Secretary of Energy; and"
+      hash "8cc330d04a867bd1e6bcc3d8cf7149d96772f23152b87964d86014bc0ad51d63"
+    }
+    provision "/us/usc/t42/s7372/2" paragraph {
+      num "2" "(2)"
+      content "the term “renewable energy resource” means any energy resource which has recently originated in the sun, including direct and indirect solar radiation and intermediate solar energy forms such as wind, ocean thermal gradients, ocean currents and waves, hydropower, photovoltaic energy, products of photosynthetic processes, organic wastes, and others."
+      hash "3332b9645fe5332bfd300ca985c9aab2270ad189ae888620b5e901e6b395ab09"
+    }
+    hash "d49dc05575805bf3231cee9d248f4379c82adacc936fa494d1a60137d780ce36"
+  }
+  credit "(" ["Pub. L. 96–294, title IV, § 403" -> "/us/pl/96/294/tIV/s403"] ", June 30, 1980, " ["94 Stat. 716" -> "/us/stat/94/716"] ".)"
+  note "/us/usc/t42/s7372/note/editorialNotes/pl.96.294/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this title”, meaning title IV of " ["Pub. L. 96–294" -> "/us/pl/96/294"] ", June 30, 1980, " ["94 Stat. 715" -> "/us/stat/94/715"] ", known as the Renewable Energy Resources Act of 1980, which enacted this subchapter, amended sections 8255, 8271, and 8274 to 8276 of this title and sections 2705 and 2708 of Title 16, Conservation, and enacted a provision set out as a note under " ["section 2701 of Title 16" -> "/us/usc/t16/s2701"] ". For complete classification of title IV to the Code, see Short Title note set out under " ["section 7371 of this title" -> "/us/usc/t42/s7371"] " and Tables."
+    hash "8e133a90dbfed18b465bfa355181a062fb128ffd7d56986741c2898b6a049567"
+  }
+  definition "/us/usc/t42/s7372/1" {
+    term "Secretary"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch84/schXII"
+    basis restated
+    see_note "/us/usc/t42/s7372/note/editorialNotes/pl.96.294/references-in-text"
+  }
+  definition "/us/usc/t42/s7372/2" {
+    term "renewable energy resource"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t42/ch84/schXII"
+    basis restated
+    see_note "/us/usc/t42/s7372/note/editorialNotes/pl.96.294/references-in-text"
+  }
+  layers {
+    operative "d49dc05575805bf3231cee9d248f4379c82adacc936fa494d1a60137d780ce36"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c658f8c172f2d63354680ae0cc37a1f002c4a37346ce2ca1732d3d012cec611a"
+  }
+}

@@ -1,0 +1,104 @@
+edition 2
+module "/us/usc/t10/s1066" {
+  within "/us/usc/t10/stA/ptII/ch54"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1066" section {
+    num "1066" "§ 1066."
+    heading "Use of commissary stores and MWR facilities: protective services civilian employees"
+    provision "/us/usc/t10/s1066/a" subsection {
+      num "a" "(a)"
+      heading "Eligibility of Protective Services Civilian Employees.—"
+      content "An individual employed as a protective services civilian employee at a military installation may be permitted to purchase food and hygiene items at a commissary store or MWR retail facility located on that military installation."
+      hash "dc2f6bce7d9242a96be249ca70f8c998ddbc273fa321dbad0de203f7bf4a6737"
+    }
+    provision "/us/usc/t10/s1066/b" subsection {
+      num "b" "(b)"
+      heading "User Fee Authority.—"
+      provision "/us/usc/t10/s1066/b/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of Defense shall prescribe regulations that impose a user fee on individuals who are eligible solely under this section to purchase merchandise at a commissary store or MWR retail facility."
+        hash "daaba76e503e1f6dd17957793ab77127b3b678f46a89534d90a658e6b2a7e0b4"
+      }
+      provision "/us/usc/t10/s1066/b/2" paragraph {
+        num "2" "(2)"
+        content "The Secretary shall set the user fee under this subsection at a rate that the Secretary determines will offset any increase in expenses arising from this section borne by the Department of the Treasury on behalf of commissary stores associated with the use of credit or debit cards for customer purchases, including expenses related to card network use and related transaction processing fees."
+        hash "497e492b1cec2dfd5b8bddc535a8e373f1a0207d7834a8f1f67ee35da2e68b7b"
+      }
+      provision "/us/usc/t10/s1066/b/3" paragraph {
+        num "3" "(3)"
+        content "The Secretary shall deposit funds collected pursuant to a user fee under this subsection in the General Fund of the Treasury."
+        hash "24252fa747e91835a541cd655b528d9d435023f4813e88d29274a6328308db63"
+      }
+      provision "/us/usc/t10/s1066/b/4" paragraph {
+        num "4" "(4)"
+        content "Any fee under this subsection is in addition to the uniform surcharge under " ["section 2484(d) of this title" -> "/us/usc/t10/s2484/d"] "."
+        hash "d3c823d57b7981fc32986f465ec3d224cce7ebcf2fe7f942fd06b2466b173fd5"
+      }
+      hash "3f634244f8e9ffabece0394d611b2aab3b8c439c7804291931d2ccd7bd435ed4"
+    }
+    provision "/us/usc/t10/s1066/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1066/c/1" paragraph {
+        num "1" "(1)"
+        content "The term “MWR retail facility” has the meaning given that term in " ["section 1063 of this title" -> "/us/usc/t10/s1063"] "."
+        hash "811c1e82c374d5931c4db1788b853f1013be2d862b270d7de2c6fe9fac5e70a8"
+      }
+      provision "/us/usc/t10/s1066/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "The term “protective services civilian employee” means a position in any of the following series (or successor classifications) of the General Schedule:"
+        provision "/us/usc/t10/s1066/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "Security Administration (GS–0080)."
+          hash "6b5aa662739a89b7ee563971fc65a2befcc0c298c891b259e1174adcb1782378"
+        }
+        provision "/us/usc/t10/s1066/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "Fire Protection and Prevention (GS–0081)."
+          hash "9cb8c0760ecbbc42c2c4623db8a45cadd5fbcea2b0e8723c392cf9933aa9eca9"
+        }
+        provision "/us/usc/t10/s1066/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "Police (GS–0083)."
+          hash "03b46c2d7572e99aeb695900d49acfe6290b2a1340a8da239e48b27c913251ad"
+        }
+        provision "/us/usc/t10/s1066/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "Security Guard (GS–0085)."
+          hash "83fced166631b0922ac241512e7ebffd3770e589e7437bf5d56e0acc5da0f91d"
+        }
+        provision "/us/usc/t10/s1066/c/2/E" subparagraph {
+          num "E" "(E)"
+          content "Emergency Management (GS–0089)."
+          hash "77fe31ff71b17fd1bd6b6fbbbe65cf2a7b7f51f8fe3c5ec928428a760361e0ae"
+        }
+        hash "e31dc3a755a4d74acb3fcfd781ab9a54ef09d720d32e1706ddf04ab8df23dfa6"
+      }
+      hash "5157211421f7445ad23e69a49621d7e0ec7a5a67af8bb74c9dbd78b221ae1e62"
+    }
+    hash "322184b687a856cf87930a0ae383b754b13959ede4181418580c8df7b6f6a50d"
+  }
+  credit "(Added " ["Pub. L. 116–283, div. A, title VI, § 631(a)" -> "/us/pl/116/283/dA/tVI/s631/a"] ", Jan. 1, 2021, " ["134 Stat. 3681" -> "/us/stat/134/3681"] ".)"
+  definition "/us/usc/t10/s1066/c/1" {
+    term "MWR retail facility"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1066"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1063"
+  }
+  definition "/us/usc/t10/s1066/c/2" {
+    term "protective services civilian employee"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1066"
+    basis enacted
+  }
+  layers {
+    operative "322184b687a856cf87930a0ae383b754b13959ede4181418580c8df7b6f6a50d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fc1da5b5e3fcb1a149773769aa388fecd4562dc453bd11f09bbce664ac5d45d8"
+  }
+}

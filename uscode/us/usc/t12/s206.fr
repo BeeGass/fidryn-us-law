@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t12/s206" {
+  within "/us/usc/t12/ch2/schXIV"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s206" section {
+    num "206" "§ 206."
+    heading "Conservator; powers and duties"
+    provision "/us/usc/t12/s206/a" subsection {
+      num "a" "(a)"
+      heading "General powers"
+      content "A conservator shall have all the powers of the shareholders, directors, and officers of the bank and may operate the bank in its own name unless the Comptroller" mark "1" 1 " in the order of appointment limits the conservator’s authority."
+      hash "7750aeb6f00334ab2730fff087da7e1464594f9d07af7eb2582b1305256fa206"
+    }
+    provision "/us/usc/t12/s206/b" subsection {
+      num "b" "(b)"
+      heading "Subject to rules of Comptroller"
+      content "The conservator shall be subject to such rules, regulations, and orders as the Comptroller from time to time deems appropriate; and, except as otherwise specifically provided in such rules, regulations, or orders or in " ["section 209 of this title" -> "/us/usc/t12/s209"] ", shall have the same rights and privileges and be subject to the same duties, restrictions, penalties, conditions, and limitations as apply to directors, officers, or employees of a national bank."
+      hash "40a0d8d950d882efd4e5287ab27bc8632a3fad975f8fa83042f73f35541b5033"
+    }
+    provision "/us/usc/t12/s206/c" subsection {
+      num "c" "(c)"
+      heading "Payment of depositors and creditors"
+      content "The Comptroller may require the conservator to set aside and make available for withdrawal by depositors and payment to other creditors such amounts as in the opinion of the Comptroller may safely be used for that purpose. All depositors and creditors who are similarly situated shall be treated in the same manner."
+      hash "5b6345e0328f1dd235ac43a1cf3dcb7ed3cf8c18fa4b2b41f17bb25723041489"
+    }
+    provision "/us/usc/t12/s206/d" subsection {
+      num "d" "(d)"
+      heading "Compensation of conservator and employees"
+      content "The conservator and professional employees appointed to represent or assist the conservator shall not be paid amounts greater than are payable to employees of the Federal Government for similar services, except that the Comptroller of the Currency may authorize payment at higher rates (but not in excess of rates prevailing in the private sector), if the Comptroller determines that paying such higher rates is necessary in order to recruit and retain competent personnel."
+      hash "a68a5a8b00379e5264809ba0e374f3a124ddf580597344828aafc03f2cc0a9d0"
+    }
+    provision "/us/usc/t12/s206/e" subsection {
+      num "e" "(e)"
+      heading "Expenses"
+      content "All expenses of any such conservatorship shall be paid by the bank and shall be a lien upon the bank which shall be prior to any other lien."
+      hash "0fe67c8f596ff3b6b5695db54fe39f0760cbbdf72af199757909dbdbc06a95dc"
+    }
+    hash "d84f6c71edc4ee87812883b976b265dc0e4cc089182b1de529e67f3de7132df8"
+  }
+  credit "(" ["Mar. 9, 1933, ch. 1" -> "/us/act/1933-03-09/ch1"] ", title II, § 206, " ["48 Stat. 3" -> "/us/stat/48/3"] "; " ["Pub. L. 101–73, title VIII, § 805" -> "/us/pl/101/73/tVIII/s805"] ", Aug. 9, 1989, " ["103 Stat. 445" -> "/us/stat/103/445"] ".)"
+  note "/us/usc/t12/s206/note/editorialNotes/pl.101.73/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1989—" ["Pub. L. 101–73" -> "/us/pl/101/73"] " amended section generally. Prior to amendment, section read as follows: “While such bank is in the hands of the conservator appointed by the Comptroller of the Currency, the Comptroller may require the conservator to set aside and make available for withdrawal by depositors and payment to other creditors, on a ratable basis, such amounts as in the opinion of the Comptroller may safely be used for this purpose; and the Comptroller may, in his discretion, permit the conservator to receive deposits, but deposits received while the bank is in the hands of the conservator shall not be subject to any limitation as to payment or withdrawal, and such deposits shall be segregated and shall not be used to liquidate any indebtedness of such bank existing at the time that a conservator was appointed for it, or any subsequent indebtedness incurred for the purpose of liquidating any indebtedness of such bank existing at the time such conservator was appointed. Such deposits received while the bank is in the hands of the conservator shall be kept on hand in cash, invested in the direct obligations of the United States, or deposited with a Federal reserve bank. The Federal reserve banks are authorized to open and maintain separate deposit accounts for such purpose, or for the purpose of receiving deposits from State officials in charge of State banks under similar circumstances.”"
+    hash "321d1e15ff866dea05528ac4c17ddb24082ace10e8adf4b3de3920edc14b8c71"
+  }
+  note "/us/usc/t12/s206/note/execDoc/nolaw/exception-as-to-transfer-of-functions" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “Comptroller of the Currency”."
+  }
+  layers {
+    operative "d84f6c71edc4ee87812883b976b265dc0e4cc089182b1de529e67f3de7132df8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f5b36a95a11af7ae028cc0a63d27de40afe203480910620b1fbe042775e0d52a"
+  }
+}

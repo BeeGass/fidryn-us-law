@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t38/s1838" {
+  within "/us/usc/t38/ptII/ch18/schIV"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1838" section {
+    num "1838" "§ 1838."
+    heading "Biennial report"
+    chapeau "Not less frequently than once every two years, the Secretary shall submit to Congress a report setting forth the following:"
+    provision "/us/usc/t38/s1838/1" paragraph {
+      num "1" "(1)"
+      content "The number of covered children receiving health care or benefits under this chapter as of the date on which the report is submitted."
+      hash "bb23b1d1ab03c7bd7b097d9f2ff697f715d965a34b07f69e9372f56ff08aea71"
+    }
+    provision "/us/usc/t38/s1838/2" paragraph {
+      num "2" "(2)"
+      content "The number of covered children for which the Department is paying for or providing a social worker as of such date."
+      hash "808ed01732eddbca9484129ab5aa8c7a79ed04c85343e77801dba778dc4814c8"
+    }
+    provision "/us/usc/t38/s1838/3" paragraph {
+      num "3" "(3)"
+      content "Metrics on outreach conducted under " ["section 1836(b) of this title" -> "/us/usc/t38/s1836/b"] "."
+      hash "abf3ec28ad5dfa1421fa13a98ff82abfa6611f3c8e1f14fd270a8c8205b681c3"
+    }
+    hash "e04d1e05242438c5a4144494eab07ac999e87405f8c99a0f15c230d8790cad37"
+  }
+  credit "(Added " ["Pub. L. 118–18, § 1(b)" -> "/us/pl/118/18/s1/b"] ", Oct. 6, 2023, " ["137 Stat. 104" -> "/us/stat/137/104"] ".)"
+  note "/us/usc/t38/s1838/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 1841 to 1851 were renumbered sections 3741 to 3751 of this title, respectively."
+    hash "c6086e7bf66e2b75c52a23cba31232989e535be081ce7d8d569c546092f7d3d7"
+  }
+  layers {
+    operative "e04d1e05242438c5a4144494eab07ac999e87405f8c99a0f15c230d8790cad37"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8895937add4b16a4be68f69d533af194dab2c8bf0ab721f924c19aa16d81c2e4"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s121e" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s121e" section {
+    num "121e" "§ 121e."
+    heading "Transferred"
+    status transferred
+    hash "03856e582102870210264460bbaf8cff308a3144a130799afcc958dd7c3a6279"
+  }
+  note "/us/usc/t2/s121e/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 121e was editorially reclassified as " ["section 6515 of this title" -> "/us/usc/t2/s6515"] "."
+    hash "50157f26f07761ff4d290ca6960752ad9b0c7c6d56e58377ebae902503bad268"
+  }
+  layers {
+    operative "03856e582102870210264460bbaf8cff308a3144a130799afcc958dd7c3a6279"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d06ac0496039749d19bdceebbcbd0d9ed2316006932def2ba13bf2853afb3cab"
+  }
+}

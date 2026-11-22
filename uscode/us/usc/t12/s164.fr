@@ -1,0 +1,111 @@
+edition 2
+module "/us/usc/t12/s164" {
+  within "/us/usc/t12/ch2/schX"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s164" section {
+    num "164" "§ 164."
+    heading "Penalty for failure to make reports"
+    provision "/us/usc/t12/s164/a" subsection {
+      num "a" "(a)"
+      heading "First tier"
+      chapeau "Any association which—"
+      provision "/us/usc/t12/s164/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "maintains procedures reasonably adapted to avoid any inadvertent error and, unintentionally and as a result of such an error—"
+        provision "/us/usc/t12/s164/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "fails to make, obtain, transmit, or publish any report or information required by the Comptroller of the Currency under " ["section 161 of this title" -> "/us/usc/t12/s161"] ", within the period of time specified by the Comptroller; or"
+          hash "5bf1d4b0123c176f2fb4815b0e0f2baac91319a46cd680a0c8d67c37d3caaa0e"
+        }
+        provision "/us/usc/t12/s164/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "submits or publishes any false or misleading report or information; or"
+          hash "9bd1aeeee53e6161931905b7b4a10bb2b4f52cc1595e7419eb2033c305a9ec7b"
+        }
+        hash "efc179b750811b1f8309ffd2c4a8c63ecb44c02ba2c274f3f984a732f528c5a5"
+      }
+      provision "/us/usc/t12/s164/a/2" paragraph {
+        num "2" "(2)"
+        content "inadvertently transmits or publishes any report which is minimally late,"
+        hash "01605d336d48ae2784ba99cca84fd5173e6ad668207de2dd407c53bd998d62d8"
+      }
+      continuation "shall be subject to a penalty of not more than $2,000 for each day during which such failure continues or such false or misleading information is not corrected. The association shall have the burden of proving that an error was inadvertent and that a report was inadvertently transmitted or published late."
+      hash "e5421161cddac251e6128132f2ce7c2122d249b6a5b1df7b18c8d08186221cdf"
+    }
+    provision "/us/usc/t12/s164/b" subsection {
+      num "b" "(b)"
+      heading "Second tier"
+      chapeau "Any association which—"
+      provision "/us/usc/t12/s164/b/1" paragraph {
+        num "1" "(1)"
+        content "fails to make, obtain, transmit, or publish any report or information required by the Comptroller of the Currency under " ["section 161 of this title" -> "/us/usc/t12/s161"] ", within the period of time specified by the Comptroller; or"
+        hash "b5079e6bcd0bc8adb76299288e65b14bc6412ca69a0d7ee92e05bc76a96eabf2"
+      }
+      provision "/us/usc/t12/s164/b/2" paragraph {
+        num "2" "(2)"
+        content "submits or publishes any false or misleading report or information,"
+        hash "c40c4fb0dabc3c08223a959aa3e23c3db2f667645bb81fe041db7156b2e840aa"
+      }
+      continuation "in a manner not described in subsection (a) shall be subject to a penalty of not more than $20,000 for each day during which such failure continues or such false or misleading information is not corrected."
+      hash "3d91e82c8cd2c9ae40c47c2217be12deeaf5ff18727a437be371490f6db44b26"
+    }
+    provision "/us/usc/t12/s164/c" subsection {
+      num "c" "(c)"
+      heading "Third tier"
+      content "Notwithstanding subsections (a) and (b), if any association knowingly or with reckless disregard for the accuracy of any information or report described in subsection (b) submits or publishes any false or misleading report or information, the Comptroller may assess a penalty of not more than $1,000,000 or 1 percent of total assets of the association, whichever is less, per day for each day during which such failure continues or such false or misleading information is not corrected."
+      hash "91eea261aa3b243d2e267f7c6b1799d5cea5bf9454f223af40cf86224e67f1d8"
+    }
+    provision "/us/usc/t12/s164/d" subsection {
+      num "d" "(d)"
+      heading "Assessment; etc."
+      content "Any penalty imposed under subsection (a), (b), or (c) shall be assessed and collected by the Comptroller of the Currency in the manner provided in subparagraphs (E), (F), (G), and (I) of " ["section 1818(i)(2) of this title" -> "/us/usc/t12/s1818/i/2"] " (for penalties imposed under such section) and any such assessment (including the determination of the amount of the penalty) shall be subject to the provisions of such section."
+      hash "bc8dcc699bc147e66a82d675c16ecb95a0b966001f55439c3d7a7167db020c5e"
+    }
+    provision "/us/usc/t12/s164/e" subsection {
+      num "e" "(e)"
+      heading "Hearing"
+      content "Any association against which any penalty is assessed under this subsection" mark "1" 1 " shall be afforded an agency hearing if such association submits a request for such hearing within 20 days after the issuance of the notice of assessment. " ["Section 1818(h) of this title" -> "/us/usc/t12/s1818/h"] " shall apply to any proceeding under this section."
+      hash "65d2545e189bf03c739cd69824927bb41088413a6cf0ebaad2ca580d02427a57"
+    }
+    hash "e0980e11febdc5f5dff0178962b71d3ae704d81b815d87a938ab38c38fb33e42"
+  }
+  credit "(R.S. § 5213; " ["Pub. L. 86–230, § 12" -> "/us/pl/86/230/s12"] ", Sept. 8, 1959, " ["73 Stat. 458" -> "/us/stat/73/458"] "; " ["Pub. L. 101–73, title IX, § 911(b)(2)" -> "/us/pl/101/73/tIX/s911/b/2"] ", Aug. 9, 1989, " ["103 Stat. 478" -> "/us/stat/103/478"] ".)"
+  note "/us/usc/t12/s164/note/editorialNotes/act.1869-03-03.ch130/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 5213 derived from " ["act Mar. 3, 1869, ch. 130" -> "/us/act/1869-03-03/ch130"] ", §§ 1, 2, " ["15 Stat. 326" -> "/us/stat/15/326"] ", 327."
+    hash "2bfd16db0cf72e37a5dd5c6690534405b126049fd21aeb18ff83ebcb09c06cec"
+  }
+  note "/us/usc/t12/s164/note/editorialNotes/pl.101.73/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1989—" ["Pub. L. 101–73" -> "/us/pl/101/73"] " amended section generally. Prior to amendment, section read as follows: “Every association which fails to make and transmit any report required under " ["section 161 of this title" -> "/us/usc/t12/s161"] " shall be subject to a penalty of $100 for each day after the periods, respectively, therein mentioned, that it delays to make and transmit its report. Whenever any association delays or refuses to pay the penalty herein imposed, after it has been assessed by the Comptroller of the Currency, the amount thereof may be retained by the Treasurer of the United States, upon the order of the Comptroller of the Currency, out of the interest, as it may become due to the association, on the bonds deposited with him to secure circulation. All sums of money collected for penalties under this section shall be paid into the Treasury of the United States.”"
+    p "1959—" ["Pub. L. 86–230" -> "/us/pl/86/230"] " substituted “" ["section 161 of this title" -> "/us/usc/t12/s161"] "” for “either section 161 or 163 of this title”."
+    hash "bdeb83c18d1303e38ea7a2c039c34bee636a995720c06d945bf33185ed78de5c"
+  }
+  note "/us/usc/t12/s164/note/statutoryNotes/pl.101.73/effective-date-of-1989-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1989 Amendment"
+    p "Amendment by " ["Pub. L. 101–73" -> "/us/pl/101/73"] " applicable with respect to reports filed or required to be filed after Aug. 9, 1989, see " ["section 911(i) of Pub. L. 101–73" -> "/us/pl/101/73/s911/i"] ", set out as a note under " ["section 161 of this title" -> "/us/usc/t12/s161"] "."
+    hash "8b4779c48425994db7db2e665a9bf2c1a4c872297891def797e21dfa762b53b8"
+  }
+  note "/us/usc/t12/s164/note/execDoc/nolaw/exception-as-to-transfer-of-functions" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “section”."
+  }
+  layers {
+    operative "e0980e11febdc5f5dff0178962b71d3ae704d81b815d87a938ab38c38fb33e42"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "40382921c983af5e67693afaa314d2ba74d69443d0c7a82476e84251916f8af6"
+  }
+}

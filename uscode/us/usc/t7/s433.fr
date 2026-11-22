@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t7/s433" {
+  within "/us/usc/t7/ch17"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s433" section {
+    num "433" "§ 433."
+    heading "Transferred"
+    status transferred
+    hash "be5cd53b28902aa83e9ddab0879d56681c93d1fbf903074cdddebb3e869f6d74"
+  }
+  note "/us/usc/t7/s433/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 433 was editorially reclassified as " ["section 399 of this title" -> "/us/usc/t7/s399"] "."
+    hash "53519080a3bdb01a5657678ac92f915dfb767454d290f90599810f826855b7aa"
+  }
+  layers {
+    operative "be5cd53b28902aa83e9ddab0879d56681c93d1fbf903074cdddebb3e869f6d74"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5434d0bd2bd2d060c7e6fe7d6ebacb4affb008b451480f6542a895ffa0420a66"
+  }
+}

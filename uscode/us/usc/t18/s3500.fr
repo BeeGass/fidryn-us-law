@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t18/s3500" {
+  within "/us/usc/t18/ptII/ch223"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s3500" section {
+    num "3500" "§ 3500."
+    heading "Demands for production of statements and reports of witnesses"
+    provision "/us/usc/t18/s3500/a" subsection {
+      num "a" "(a)"
+      content "In any criminal prosecution brought by the United States, no statement or report in the possession of the United States which was made by a Government witness or prospective Government witness (other than the defendant) shall be the subject of subpena, discovery, or inspection until said witness has testified on direct examination in the trial of the case."
+      hash "8f58ea2da31e470d92813ebcad7a7fbe8e6702081d727980e70ae71c59f7006f"
+    }
+    provision "/us/usc/t18/s3500/b" subsection {
+      num "b" "(b)"
+      content "After a witness called by the United States has testified on direct examination, the court shall, on motion of the defendant, order the United States to produce any statement (as hereinafter defined) of the witness in the possession of the United States which relates to the subject matter as to which the witness has testified. If the entire contents of any such statement relate to the subject matter of the testimony of the witness, the court shall order it to be delivered directly to the defendant for his examination and use."
+      hash "d9fd4e379cd15c1e7ec2d904ab2df3844ac16f8e91c35687e081250d30de4816"
+    }
+    provision "/us/usc/t18/s3500/c" subsection {
+      num "c" "(c)"
+      content "If the United States claims that any statement ordered to be produced under this section contains matter which does not relate to the subject matter of the testimony of the witness, the court shall order the United States to deliver such statement for the inspection of the court in camera. Upon such delivery the court shall excise the portions of such statement which do not relate to the subject matter of the testimony of the witness. With such material excised, the court shall then direct delivery of such statement to the defendant for his use. If, pursuant to such procedure, any portion of such statement is withheld from the defendant and the defendant objects to such withholding, and the trial is continued to an adjudication of the guilt of the defendant, the entire text of such statement shall be preserved by the United States and, in the event the defendant appeals, shall be made available to the appellate court for the purpose of determining the correctness of the ruling of the trial judge. Whenever any statement is delivered to a defendant pursuant to this section, the court in its discretion, upon application of said defendant, may recess proceedings in the trial for such time as it may determine to be reasonably required for the examination of such statement by said defendant and his preparation for its use in the trial."
+      hash "f977cdcfcb942cc3afcb9d175ac4332d513e873f0fbe115a0967806ffd8111ee"
+    }
+    provision "/us/usc/t18/s3500/d" subsection {
+      num "d" "(d)"
+      content "If the United States elects not to comply with an order of the court under subsection (b) or (c) hereof to deliver to the defendant any such statement, or such portion thereof as the court may direct, the court shall strike from the record the testimony of the witness, and the trial shall proceed unless the court in its discretion shall determine that the interests of justice require that a mistrial be declared."
+      hash "06105f082b140a83023b3ad879e650856c77b30cdfe15a93d79f9f1218c384db"
+    }
+    provision "/us/usc/t18/s3500/e" subsection {
+      num "e" "(e)"
+      chapeau "The term “statement”, as used in subsections (b), (c), and (d) of this section in relation to any witness called by the United States, means—"
+      provision "/us/usc/t18/s3500/e/1" paragraph {
+        num "1" "(1)"
+        content "a written statement made by said witness and signed or otherwise adopted or approved by him;"
+        hash "664ffb1b89c7391d781e1a8af9bf328c68d5bd400a2fd79a730cf7030f9d75b0"
+      }
+      provision "/us/usc/t18/s3500/e/2" paragraph {
+        num "2" "(2)"
+        content "a stenographic, mechanical, electrical, or other recording, or a transcription thereof, which is a substantially verbatim recital of an oral statement made by said witness and recorded contemporaneously with the making of such oral statement; or"
+        hash "cd17e86a7aff60ac59037faea1a9b53f90211fefe038080491e0c62c187995df"
+      }
+      provision "/us/usc/t18/s3500/e/3" paragraph {
+        num "3" "(3)"
+        content "a statement, however taken or recorded, or a transcription thereof, if any, made by said witness to a grand jury."
+        hash "8c67958063f09a607fff859f77990180f5f32df0e6dfb50cd2060be21f43d542"
+      }
+      hash "df33293c33fc4c06a68febf223b3b5a16265779d19c945efa068007baef8cb02"
+    }
+    hash "bdf243e7ea606d634110443038e128caa26d8a5ad146da6493338ab6ed7b047a"
+  }
+  credit "(Added " ["Pub. L. 85–269" -> "/us/pl/85/269"] ", Sept. 2, 1957, " ["71 Stat. 595" -> "/us/stat/71/595"] "; amended " ["Pub. L. 91–452, title I, § 102" -> "/us/pl/91/452/tI/s102"] ", Oct. 15, 1970, " ["84 Stat. 926" -> "/us/stat/84/926"] ".)"
+  note "/us/usc/t18/s3500/note/editorialNotes/pl.91.452/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1970—Subsec. (a). " ["Pub. L. 91–452, § 102(a)" -> "/us/pl/91/452/s102/a"] ", struck out “to an agent of the Government” after “(other than the defendant)”."
+    p "Subsec. (d). " ["Pub. L. 91–452, § 102(b)" -> "/us/pl/91/452/s102/b"] ", substituted “subsection” for “paragraph”."
+    p "Subsec. (e). " ["Pub. L. 91–452, § 102(c)" -> "/us/pl/91/452/s102/c"] ", (d), struck out “or” after “by him;” in par. (1), struck out “to an agent of the Government” after “said witness” in par. (2), and added par. (3)."
+    hash "83bb157817f17cbe7625c4ca237289a42555241a7604cb46f3d6357cd16b9833"
+  }
+  definition "/us/usc/t18/s3500/e" {
+    term "statement"
+    kind means
+    words "as used in subsections (b), (c), and (d) of this section in relation to any witness called by the United States"
+    basis unresolved
+  }
+  layers {
+    operative "bdf243e7ea606d634110443038e128caa26d8a5ad146da6493338ab6ed7b047a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0185fe563ae4c6e38cc8097b7d512b0c065ab91f7f1770b05ec3f2d1962706b6"
+  }
+}

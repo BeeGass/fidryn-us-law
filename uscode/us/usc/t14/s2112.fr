@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t14/s2112" {
+  within "/us/usc/t14/stII/ch21/schI"
+  source "usc14.xml"
+  positive_law true
+  provision "/us/usc/t14/s2112" section {
+    num "2112" "§ 2112."
+    heading "Promotion year; defined"
+    content "For the purposes of this chapter, “promotion year” means the period which commences on July 1 of each year and ends on June 30 of the following year."
+    hash "af3b8861a2ac3142e292e6c05c170eddd078a6510881e53d07e0d4504c23f5b9"
+  }
+  credit "(Added " ["Pub. L. 94–546, § 1(17)" -> "/us/pl/94/546/s1/17"] ", Oct. 18, 1976, " ["90 Stat. 2520" -> "/us/stat/90/2520"] ", § 256a; renumbered § 2112, " ["Pub. L. 115–282, title I, § 112(b)" -> "/us/pl/115/282/tI/s112/b"] ", Dec. 4, 2018, " ["132 Stat. 4216" -> "/us/stat/132/4216"] ".)"
+  note "/us/usc/t14/s2112/note/editorialNotes/pl.115.282/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–282" -> "/us/pl/115/282"] " renumbered " ["section 256a of this title" -> "/us/usc/t14/s256a"] " as this section."
+    hash "dc628afb6c809cd75556d552a386bb2fe71187d110b243e714237334a01f4e46"
+  }
+  definition "/us/usc/t14/s2112" {
+    term "promotion year"
+    kind means
+    words "For the purposes of this chapter"
+    region "/us/usc/t14/stII/ch21"
+    basis enacted
+  }
+  layers {
+    operative "af3b8861a2ac3142e292e6c05c170eddd078a6510881e53d07e0d4504c23f5b9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d9f8bfca90a9867b14dae65abb4e3c116d1114a34fcd5d469b8d1a8c2baa82c5"
+  }
+}

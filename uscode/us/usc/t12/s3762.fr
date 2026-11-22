@@ -1,0 +1,99 @@
+edition 2
+module "/us/usc/t12/s3762" {
+  within "/us/usc/t12/ch38A"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3762" section {
+    num "3762" "§ 3762."
+    heading "Disposition of sale proceeds"
+    provision "/us/usc/t12/s3762/a" subsection {
+      num "a" "(a)"
+      heading "Priority payments"
+      chapeau "Money realized from a foreclosure sale shall be made available for obligation and expenditure in the following order:"
+      provision "/us/usc/t12/s3762/a/1" paragraph {
+        num "1" "(1)"
+        heading "Costs of foreclosure"
+        content "To cover the costs of the foreclosure proceeding described in " ["section 3761 of this title" -> "/us/usc/t12/s3761"] "."
+        hash "4bdc92f8ea2d13d570f8e93c9d6842e9867bd97476976ec9e082810a25e980d1"
+      }
+      provision "/us/usc/t12/s3762/a/2" paragraph {
+        num "2" "(2)"
+        heading "Tax liens"
+        content "To pay valid tax liens or assessments if required by the notice of default and foreclosure sale."
+        hash "76e34017531a14c5301e161b718e1652d168003671d549ea209b335584bafc05"
+      }
+      provision "/us/usc/t12/s3762/a/3" paragraph {
+        num "3" "(3)"
+        heading "Prior liens"
+        content "To pay any liens recorded before the recording of the mortgage which are required to be paid in conformity with the terms of sale in the notice of default and foreclosure sale."
+        hash "5755f80cc972a72ce09025e49196e24569c82a317a1a4c603ee2f68cc249eb11"
+      }
+      provision "/us/usc/t12/s3762/a/4" paragraph {
+        num "4" "(4)"
+        heading "Service charges and advances"
+        content "To pay service charges and advances for taxes, assessments, and property insurance premiums."
+        hash "1d0c5f8a87a2386fe59cd75f43231955fa57444d3254286cc674b1aacfd236f1"
+      }
+      provision "/us/usc/t12/s3762/a/5" paragraph {
+        num "5" "(5)"
+        heading "Interest"
+        content "To pay any outstanding interest."
+        hash "2c67c43a6c08c5c4b9bc2baeef5d0194d18ba4f834a836923efe1b7fdfe24531"
+      }
+      provision "/us/usc/t12/s3762/a/6" paragraph {
+        num "6" "(6)"
+        heading "Principal"
+        content "To pay the principal outstanding balance secured by the mortgage (including expenditures for the necessary protection, preservation, and repair of the security property as authorized under the mortgage agreement and interest thereon if provided for in the mortgage agreement)."
+        hash "f6759fd80a5ddf4637d265f10f7e72ff642e459afff3c9188a89730733fbe564"
+      }
+      provision "/us/usc/t12/s3762/a/7" paragraph {
+        num "7" "(7)"
+        heading "Late charges or fees"
+        content "To pay any late charges or fees."
+        hash "6387ad481775b4aaaf8a4fa6cb69a7626d3758c6ec71052b7ac4513136fde958"
+      }
+      hash "8938afef11a677db55970788204a774ed6895f4818048046a313bae0829c31d6"
+    }
+    provision "/us/usc/t12/s3762/b" subsection {
+      num "b" "(b)"
+      heading "Other payments"
+      provision "/us/usc/t12/s3762/b/1" paragraph {
+        num "1" "(1)"
+        heading "Other lienholders and the mortgagor"
+        chapeau "Any surplus of proceeds from a foreclosure sale, after payment of the items described in subsection (a) shall be paid in the following order:"
+        provision "/us/usc/t12/s3762/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "First, to holders of liens recorded after the mortgage in the order of priority under Federal law or the law of the State in which the security property is located."
+          hash "6b29adb2264121b4d2d8a21f52dbfbb891f4bc5799be346edc0069c068690823"
+        }
+        provision "/us/usc/t12/s3762/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "Second, to the appropriate mortgagor."
+          hash "6d54ce3bf88cd99be0632e6de708a36e117e7231c1186f3fcc0951f789049007"
+        }
+        hash "38f5ab843a455c4230dcacc95e8d0e241f24d50e30e36bcbdc0c63a7f36b3744"
+      }
+      provision "/us/usc/t12/s3762/b/2" paragraph {
+        num "2" "(2)"
+        heading "Disputed claims"
+        content "If the person to whom such surplus is to be paid cannot be located, or if the surplus available is insufficient to pay all claimants and the claimants cannot agree on the allocation of the surplus, or if any person claiming an interest in the mortgage proceeds does not agree that some or all of the sale proceeds should be paid to a claimant as provided in this section, that part of the sale proceeds in question may be deposited by the foreclosure commissioner with an appropriate official or court authorized under law to receive disputed funds in such circumstances. If a procedure for the deposit of disputed funds is not available, and the foreclosure commissioner files a bill of interpleader or is sued as a stakeholder to determine entitlement to such funds, the foreclosure commissioner’s necessary costs incurred in taking or defending such action shall be deductible from the disputed funds."
+        hash "ec1ddaf7332e602357a8852ee9ba511c5c1fe2fc4294e2dd4614d64a273f58ab"
+      }
+      hash "1a64ff87a44e9499975bf945f95ad72376f34baf574df8f58861c951b03e1ade"
+    }
+    hash "88e71735f78439ac07c75d42de205a00d3aaeca3468462833051b9452b15e2e0"
+  }
+  credit "(" ["Pub. L. 103–327, title II" -> "/us/pl/103/327/tII"] ", Sept. 28, 1994, " ["108 Stat. 2316" -> "/us/stat/108/2316"] ".)"
+  note "/us/usc/t12/s3762/note/editorialNotes/pl.103.327/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is based on section 813 of title VIII of S. 2281, One Hundred Third Congress, as reported July 13, 1994, which was enacted into law by " ["Pub. L. 103–327" -> "/us/pl/103/327"] "."
+    hash "e40bbdb99635ac84d480d12dcf6f6b8fee3e5304504c92bc838d1f638eb0f4de"
+  }
+  layers {
+    operative "88e71735f78439ac07c75d42de205a00d3aaeca3468462833051b9452b15e2e0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "acaf022989cf6417b218111245c90841d58cc8fc0ccb294dc4f5664a18aed1dd"
+  }
+}

@@ -1,0 +1,98 @@
+edition 2
+module "/us/usc/t22/s10401" {
+  within "/us/usc/t22/ch111"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s10401" section {
+    num "10401" "§ 10401."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t22/s10401/1" paragraph {
+      num "1" "(1)"
+      heading "Appropriate congressional committees"
+      chapeau "Except as otherwise provided, the term “appropriate congressional committees” means—"
+      provision "/us/usc/t22/s10401/1/A" subparagraph {
+        num "A" "(A)"
+        content "the Committee on Foreign Relations and the Committee on Armed Services of the Senate; and"
+        hash "e1ffdf9feccb0cb1f03dc3457c57b4e529d610dc379e409a51d1e7d8926e73c6"
+      }
+      provision "/us/usc/t22/s10401/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Committee on Foreign Affairs and the Committee on Armed Services of the House of Representatives."
+        hash "54e93bdc87d256805c280623632e38f24d1e00af4503c938edbd1f60355043d9"
+      }
+      hash "9c066e19cdfdda18d44eb2f8aca1b6810c7866a5835f48dee51ed3a19a236440"
+    }
+    provision "/us/usc/t22/s10401/2" paragraph {
+      num "2" "(2)"
+      heading "AUKUS partnership"
+      provision "/us/usc/t22/s10401/2/A" subparagraph {
+        num "A" "(A)"
+        heading "In general"
+        content "The term “AUKUS partnership” means the enhanced trilateral security partnership between Australia, the United Kingdom, and the United States announced in September 2021."
+        hash "fcc148f99c39b2162cb72b8d1bf1b748764581d67203e6e0789dd976ddcfde87"
+      }
+      provision "/us/usc/t22/s10401/2/B" subparagraph {
+        num "B" "(B)"
+        heading "Pillars"
+        chapeau "The AUKUS partnership includes the following two pillars:"
+        provision "/us/usc/t22/s10401/2/B/i" clause {
+          num "i" "(i)"
+          content "Pillar One is focused on developing a pathway for Australia to acquire conventionally armed, nuclear-powered submarines."
+          hash "7de9626acca9034231600abf78427fe2a834c132c1f4d121f8a28444f76a6ba9"
+        }
+        provision "/us/usc/t22/s10401/2/B/ii" clause {
+          num "ii" "(ii)"
+          content "Pillar Two is focused on enhancing trilateral collaboration on advanced defense capabilities, including hypersonic and counter hypersonic capabilities, quantum technologies, undersea technologies, and artificial intelligence."
+          hash "a3d36a1c505ee3003c852c297d6fa76bc6f373420cb52e93173e3b3ac7350b00"
+        }
+        hash "e564f02214a3a051b85a902a419421466b41f0595b5873ae373250cbb982d85e"
+      }
+      hash "7c8f76d1582a8e4f743b9ee3319aee5ee038cb343a3d2a703ff5802f64318a5e"
+    }
+    provision "/us/usc/t22/s10401/3" paragraph {
+      num "3" "(3)"
+      heading "International Traffic in Arms Regulations"
+      content "The term “International Traffic in Arms Regulations” means subchapter M of chapter I of title 22, Code of Federal Regulations (or successor regulations)."
+      hash "504a9bc186039ac314bb75e4640c2a39861f2ca94f5450d96dbda8a0cb8896c4"
+    }
+    hash "37bf5f887c729f552b2bfae46ee3de79b204adc599f276b8cdf7a6d0ae642a95"
+  }
+  credit "(" ["Pub. L. 118–31, div. A, title XIII, § 1321" -> "/us/pl/118/31/dA/tXIII/s1321"] ", Dec. 22, 2023, " ["137 Stat. 501" -> "/us/stat/137/501"] ".)"
+  note "/us/usc/t22/s10401/note/statutoryNotes/pl.118.31/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 118–31, div. A, title XIII, § 1351" -> "/us/pl/118/31/dA/tXIII/s1351"] ", Dec. 22, 2023, " ["137 Stat. 514" -> "/us/stat/137/514"] ", provided that:"
+    quoted "/us/pl/118/31/dA/tXIII/s1351" {
+      p "“This part [part 3 (§§ 1351–1354) of subtitle B of title XIII of div. A of " ["Pub. L. 118–31" -> "/us/pl/118/31"] ", enacting subchapter III of this title and amending " ["section 8680 of Title 10" -> "/us/usc/t10/s8680"] ", Armed Forces] may be cited as the ‘AUKUS Submarine Transfer Authorization Act’.”"
+    }
+    hash "111f005310acd5ff61c75146dc9d7712ae4bca4693c3dbcfb42b176d9643e993"
+  }
+  definition "/us/usc/t22/s10401/1" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch111"
+    basis restated
+  }
+  definition "/us/usc/t22/s10401/2/A" {
+    term "AUKUS partnership"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch111"
+    basis restated
+  }
+  definition "/us/usc/t22/s10401/3" {
+    term "International Traffic in Arms Regulations"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t22/ch111"
+    basis restated
+  }
+  layers {
+    operative "37bf5f887c729f552b2bfae46ee3de79b204adc599f276b8cdf7a6d0ae642a95"
+    enacted "fae0c4d17668fabd280daa02bfe4449308bb160b1e7c018594d894d9c23ffbbf"
+    editorial "a9d0fb5f7fdf2bf4cdb71cbeb08d912ad3d12384452e85fae2dddca9599ffd24"
+  }
+}

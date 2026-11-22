@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s450e" {
+  within "/us/usc/t25/ch14/schII"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s450e" section {
+    num "450e" "§ 450e."
+    heading "Transferred"
+    status transferred
+    hash "fb0ed8cff5059b53c7165e4319379f9a37f7d1e5b8e7a0badce10b69e8faec44"
+  }
+  note "/us/usc/t25/s450e/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 450e was editorially reclassified as " ["section 5307 of this title" -> "/us/usc/t25/s5307"] "."
+    hash "f7ac4edd49cbd537358fe0759ed27c065628091e3b57ada5e159a58aff4c4fb4"
+  }
+  layers {
+    operative "fb0ed8cff5059b53c7165e4319379f9a37f7d1e5b8e7a0badce10b69e8faec44"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ab999b16155ea6bc236463aa9ffb28366f1e64071ce2030bd53d3fe9e8762235"
+  }
+}

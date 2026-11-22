@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t26/s4105" {
+  within "/us/usc/t26/stD/ch32/schA/ptIII/sptB"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s4105" section {
+    num "4105" "§ 4105."
+    heading "Two-party exchanges"
+    provision "/us/usc/t26/s4105/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "In a two-party exchange, the delivering person shall not be liable for the tax imposed under section 4081(a)(1)(A)(ii)."
+      hash "b44ad655d3a4b5f26871d70a3b0a2b295b49441ffc2541c56d40dad13bef6d30"
+    }
+    provision "/us/usc/t26/s4105/b" subsection {
+      num "b" "(b)"
+      heading "Two-party exchange"
+      chapeau "The term “two-party exchange” means a transaction, other than a sale, in which taxable fuel is transferred from a delivering person registered under section 4101 as a taxable fuel registrant to a receiving person who is so registered where all of the following occur:"
+      provision "/us/usc/t26/s4105/b/1" paragraph {
+        num "1" "(1)"
+        content "The transaction includes a transfer from the delivering person, who holds the inventory position for taxable fuel in the terminal as reflected in the records of the terminal operator."
+        hash "20a25ce61b438d6ad64c0e633dd1856ca8c1f8d61b5f3a57e23d29375d3f3481"
+      }
+      provision "/us/usc/t26/s4105/b/2" paragraph {
+        num "2" "(2)"
+        content "The exchange transaction occurs before or contemporaneous with completion of removal across the rack from the terminal by the receiving person."
+        hash "b6d0712ff8472b753530c8f72c184f148a591ae291ee3860ec041df3ff600026"
+      }
+      provision "/us/usc/t26/s4105/b/3" paragraph {
+        num "3" "(3)"
+        content "The terminal operator in its books and records treats the receiving person as the person that removes the product across the terminal rack for purposes of reporting the transaction to the Secretary."
+        hash "89a2d3f649da6055296fa4730fe23953643596da4aa75de879a6cc27cd61fe92"
+      }
+      provision "/us/usc/t26/s4105/b/4" paragraph {
+        num "4" "(4)"
+        content "The transaction is the subject of a written contract."
+        hash "1e04724b98ebbeeb64ecc3963a45b36565f9eeb8ba65ff73fac269e01d68cc4a"
+      }
+      hash "65af52a8b47d0b16eeb9925e9585772e3451991d80c56ef22fb5e3368e59f60d"
+    }
+    hash "17c53920ab5e0fbec1de8f6d9dd3f334ac5d2f7f9a4f188f83e14f71a0483b60"
+  }
+  credit "(Added " ["Pub. L. 108–357, title VIII, § 866(a)" -> "/us/pl/108/357/tVIII/s866/a"] ", Oct. 22, 2004, " ["118 Stat. 1621" -> "/us/stat/118/1621"] ".)"
+  note "/us/usc/t26/s4105/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Prior sections 4111 to 4113, 4121, and 4131 of this title constituted a former subchapter B of this chapter, see Prior Provisions note set out preceding " ["section 4121 of this title" -> "/us/usc/t26/s4121"] "."
+    hash "2699fae68f270038ba4cdbb12afc4cb86c8f714c2e11e1c03ea12b128f0539e2"
+  }
+  note "/us/usc/t26/s4105/note/statutoryNotes/pl.108.357/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 108–357, title VIII, § 866(c)" -> "/us/pl/108/357/tVIII/s866/c"] ", Oct. 22, 2004, " ["118 Stat. 1622" -> "/us/stat/118/1622"] ", provided that:"
+    quoted "/us/pl/108/357/tVIII/s866/c" {
+      p "“The amendment made by this section [enacting this section] shall take effect on the date of the enactment of this Act [Oct. 22, 2004].”"
+    }
+    hash "d2df73efd9ffab69124bf768ab7153e5569b8c438f61aab69d35e548607a0fa6"
+  }
+  definition "/us/usc/t26/s4105/b" {
+    term "two-party exchange"
+    kind means
+    words unstated
+    basis unresolved
+  }
+  layers {
+    operative "17c53920ab5e0fbec1de8f6d9dd3f334ac5d2f7f9a4f188f83e14f71a0483b60"
+    enacted "2781391816c9d76657fbeb763f71229cd6f6b6f1506f729cd4a4aa53afa5fb3e"
+    editorial "68c1ef54def6ddbba7e7c2cddf25ef191b104a3c2ae0e06b7e1d532a87f61eba"
+  }
+}

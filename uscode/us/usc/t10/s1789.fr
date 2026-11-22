@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t10/s1789" {
+  within "/us/usc/t10/stA/ptII/ch88/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1789" section {
+    num "1789" "§ 1789."
+    heading "Chaplain-led programs: authorized support"
+    provision "/us/usc/t10/s1789/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "The Secretary of a military department may provide support services described in subsection (b) to support a chaplain-led program to assist a covered individual in building and maintaining a strong family structure, or to support the resiliency, suicide prevention, or holistic wellness of such covered individual."
+      hash "235e90a826baf177ebf9f787c939f39fc59447151f5c84e246cf44daec4b341d"
+    }
+    provision "/us/usc/t10/s1789/b" subsection {
+      num "b" "(b)"
+      heading "Authorized Support Services.—"
+      content "The support services referred to in subsection (a) are costs of transportation, food, lodging, child care, supplies, fees, and training materials for a covered individual while participating in a program referred to in that subsection, including participation at a retreat or conference."
+      hash "1d35598dd5713e5df00b2a890818df0060e012f0b468468ef19061c94653f751"
+    }
+    provision "/us/usc/t10/s1789/c" subsection {
+      num "c" "(c)"
+      heading "Covered Individual Defined.—"
+      chapeau "In this section, the term “covered individual” means—"
+      provision "/us/usc/t10/s1789/c/1" paragraph {
+        num "1" "(1)"
+        content "a member of the armed forces on active duty;"
+        hash "fb0e029da8c830d1e789b14dc54f61eb8e8fc39d2b1dbb0f17bf3303cb21cdb9"
+      }
+      provision "/us/usc/t10/s1789/c/2" paragraph {
+        num "2" "(2)"
+        content "a member of the reserve components in an active status; or"
+        hash "3a1c048b089e47f3ed91752dd116969d168e416a4783a0c7b9fd0f86e223dcaf"
+      }
+      provision "/us/usc/t10/s1789/c/3" paragraph {
+        num "3" "(3)"
+        content "a dependent of an individual described in paragraph (1) or (2)."
+        hash "98691b0948aa7aa8f0a28809fd23467bcddd9e1c8e05a4e1e3eaac830a86c640"
+      }
+      hash "43c946f133411c121902d3d8f4f071936bbd97b37ea71d95a25cdb15dbaf9ef7"
+    }
+    hash "bb0dd93797f4353a935a5a4f7f2d48c4f43bac22f5eee466fed3bbf5de57bae0"
+  }
+  credit "(Added " ["Pub. L. 108–136, div. A, title V, § 582(a)(1)" -> "/us/pl/108/136/dA/tV/s582/a/1"] ", Nov. 24, 2003, " ["117 Stat. 1489" -> "/us/stat/117/1489"] "; amended " ["Pub. L. 117–263, div. A, title V, § 571(a)" -> "/us/pl/117/263/dA/tV/s571/a"] ", Dec. 23, 2022, " ["136 Stat. 2600" -> "/us/stat/136/2600"] "; " ["Pub. L. 118–31, div. A, title XVIII, § 1801(a)(17)" -> "/us/pl/118/31/dA/tXVIII/s1801/a/17"] ", Dec. 22, 2023, " ["137 Stat. 684" -> "/us/stat/137/684"] ".)"
+  note "/us/usc/t10/s1789/note/editorialNotes/pl.118.31/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2023—Subsec. (c)(3). " ["Pub. L. 118–31" -> "/us/pl/118/31"] " substituted “paragraph (1) or (2)” for “subparagraph (A) or (B)”."
+    p "2022—Subsec. (a). " ["Pub. L. 117–263, § 571(a)(1)" -> "/us/pl/117/263/s571/a/1"] ", substituted “a chaplain-led program to assist a covered individual” for “chaplain-led programs to assist members of the armed forces on active duty and their immediate family members, and members of reserve components in an active status and their immediate family members,” and inserted “, or to support the resiliency, suicide prevention, or holistic wellness of such covered individual” after “structure”."
+    p "Subsec. (b). " ["Pub. L. 117–263, § 571(a)(2)" -> "/us/pl/117/263/s571/a/2"] ", substituted “a covered individual” for “members of the armed forces and their family members”, “a program” for “programs”, and “a retreat or conference” for “retreats and conferences”."
+    p "Subsec. (c). " ["Pub. L. 117–263, § 571(a)(3)" -> "/us/pl/117/263/s571/a/3"] ", added subsec. (c) and struck out former subsec. (c) which defined “immediate family members”."
+    hash "4c913dc1f3ca51c884de702dae5784a0f54870216c63cb7908c4d4cfae023dcc"
+  }
+  note "/us/usc/t10/s1789/note/statutoryNotes/pl.108.136/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 108–136, div. A, title V, § 582(b)" -> "/us/pl/108/136/dA/tV/s582/b"] ", Nov. 24, 2003, " ["117 Stat. 1490" -> "/us/stat/117/1490"] ", provided that:"
+    quoted "/us/pl/108/136/dA/tV/s582/b" {
+      p "“" ["Section 1789 of title 10" -> "/us/usc/t10/s1789"] ", United States Code, as added by subsection (a), shall take effect on October 1, 2003.”"
+    }
+    hash "34e75c6236823fd120c704723dd16572166c94d92cd8854fa71a1b14bd61c5d0"
+  }
+  definition "/us/usc/t10/s1789/c" {
+    term "covered individual"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1789"
+    basis enacted
+  }
+  layers {
+    operative "bb0dd93797f4353a935a5a4f7f2d48c4f43bac22f5eee466fed3bbf5de57bae0"
+    enacted "17fa29ababa9efe92bcbfc3ebdff1fb36fc40c4a962a1568d383d33f74555e7f"
+    editorial "210548b48fc0910a324d1f28edc54c56e72c2a47a75735f4372fc4e33622d2c3"
+  }
+}

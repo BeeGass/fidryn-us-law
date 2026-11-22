@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t10/s7251" {
+  within "/us/usc/t10/stB/ptII/ch733"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s7251" section {
+    num "7251" "§ 7251."
+    heading "Presentation of United States flag upon retirement"
+    provision "/us/usc/t10/s7251/a" subsection {
+      num "a" "(a)"
+      heading "Presentation of Flag.—"
+      content "Upon the release of a member of the Army from active duty for retirement, the Secretary of the Army shall present a United States flag to the member."
+      hash "49284afe69c1d4bdfe8ba1e713330c5d17bf60389b72ec71510f1d25e74a6fd5"
+    }
+    provision "/us/usc/t10/s7251/b" subsection {
+      num "b" "(b)"
+      heading "Multiple Presentations Not Authorized.—"
+      content "A member is not eligible for a presentation of a flag under subsection (a) if the member has previously been presented a flag under this section or any other provision of law providing for the presentation of a United States flag incident to release from active service for retirement."
+      hash "4237b59193be4a43b323c1631147549fffe8f37c33004043b8cb521be87cc196"
+    }
+    provision "/us/usc/t10/s7251/c" subsection {
+      num "c" "(c)"
+      heading "No Cost to Recipient.—"
+      content "The presentation of a flag under this section shall be at no cost to the recipient."
+      hash "df61d53ecb90f62cff679ec4eed3a37fc2184d40600a11cbd35f363a8d67ce9c"
+    }
+    hash "83be939190254e4e41b4e0e7267320e6391eee8f06908281b0a3d3f93ad991bb"
+  }
+  credit "(Added " ["Pub. L. 105–261, div. A, title VI, § 644(a)(1)" -> "/us/pl/105/261/dA/tVI/s644/a/1"] ", Oct. 17, 1998, " ["112 Stat. 2048" -> "/us/stat/112/2048"] ", § 3681; amended " ["Pub. L. 106–65, div. A, title VI, § 652(e)" -> "/us/pl/106/65/dA/tVI/s652/e"] ", Oct. 5, 1999, " ["113 Stat. 666" -> "/us/stat/113/666"] "; renumbered § 7251, " ["Pub. L. 115–232, div. A, title VIII, § 808(b)(9)" -> "/us/pl/115/232/dA/tVIII/s808/b/9"] ", Aug. 13, 2018, " ["132 Stat. 1838" -> "/us/stat/132/1838"] ".)"
+  note "/us/usc/t10/s7251/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 3681 of this title" -> "/us/usc/t10/s3681"] " as this section."
+    p "1999—Subsec. (b). " ["Pub. L. 106–65" -> "/us/pl/106/65"] " substituted “under this section or any other provision of law providing for the presentation of a United States flag incident to release from active service for retirement.” for “under this section or section 6141 or 8681 of this title or " ["section 516 of title 14" -> "/us/usc/t14/s516"] ".”"
+    hash "f1d2d70292531e16e8a6a5db51a0a46edd6c8afdc1d4768a8879c146841a8526"
+  }
+  note "/us/usc/t10/s7251/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  note "/us/usc/t10/s7251/note/statutoryNotes/pl.105.261/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 105–261, div. A, title VI, § 644(e)" -> "/us/pl/105/261/dA/tVI/s644/e"] ", Oct. 17, 1998, " ["112 Stat. 2049" -> "/us/stat/112/2049"] ", provided that:"
+    quoted "/us/pl/105/261/dA/tVI/s644/e" {
+      p "“Sections 3681, 6141, and 8681 [now 7251, 8261, and 9251] of title 10, United States Code (as added by this section), and section 516 [now 2748] of title 14, United States Code (as added by subsection (d)), shall apply with respect to releases from active duty described in those sections on or after October 1, 1998.”"
+    }
+    hash "5daf804c292a9a81b27769498f11e75880c973536c58551314eace5936883b6c"
+  }
+  layers {
+    operative "83be939190254e4e41b4e0e7267320e6391eee8f06908281b0a3d3f93ad991bb"
+    enacted "72f6aa796c1d4e1689622c3c56065406e4fe4321a888a75c8712c8e018c36cdb"
+    editorial "a9ebec79dd2e4d2d8dd1351096f0e29f5dbdb3dd4b22f35308a735027628b247"
+  }
+}

@@ -1,0 +1,77 @@
+edition 2
+module "/us/usc/t38/s7112" {
+  within "/us/usc/t38/ptV/ch71"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7112" section {
+    num "7112" "§ 7112."
+    heading "Expedited treatment of certain claims"
+    provision "/us/usc/t38/s7112/a" subsection {
+      num "a" "(a)"
+      heading "Remanded Claims.—"
+      content "The Secretary shall take such actions as may be necessary to provide for the expeditious treatment by the Board of any claim that is remanded to the Secretary by the Court of Appeals for Veterans Claims."
+      hash "3ba4e1cc6048461d3198c0786cb70fd10a5d6c80c1db28f41b062a237623d564"
+    }
+    provision "/us/usc/t38/s7112/b" subsection {
+      num "b" "(b)"
+      heading "Claims Involving Military Sexual Trauma.—"
+      content "The Board shall promptly determine whether a notice of disagreement filed with the Board is a covered case."
+      hash "81598a64a2b7784ab2620481729dd4fd5bfa6346d10f3657497a97c7493fedc3"
+    }
+    provision "/us/usc/t38/s7112/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t38/s7112/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “covered case” means a case—"
+        provision "/us/usc/t38/s7112/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "that concerns a claim for compensation based on military sexual trauma; and"
+          hash "6fef1393dc7d743eec8dbda7d20e602b300ec8cdcca1fd56475e4385756a58de"
+        }
+        provision "/us/usc/t38/s7112/c/1/B" subparagraph {
+          num "B" "(B)"
+          content "for which the appellant has requested a hearing in the notice of disagreement filed with the Board pursuant to " ["section 7105 of this title" -> "/us/usc/t38/s7105"] "."
+          hash "90c7c42a8448a7fed1bc9b3817abe9bbe9e95713cef06ef6b215cf709b168c8b"
+        }
+        hash "342bdccce64a6805eb4d6e78cb534ad7267dba0d7419a0b48620f819c2349fbc"
+      }
+      provision "/us/usc/t38/s7112/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “military sexual trauma” has the meaning given that term in " ["section 1166 of this title" -> "/us/usc/t38/s1166"] "."
+        hash "de67195c4106d4e810977c0a75fddf7cd63562fd779fcd3885805aacf87326c8"
+      }
+      hash "b2a1c5c97ceaef97f3227defa3e91306f5785e58ce28cb4d80edbd539f0825cc"
+    }
+    hash "4be7e7a55fc113637cf630039d6e3ab2bdc6cb476cb380a6043c269b35d0ad26"
+  }
+  credit "(Added " ["Pub. L. 108–183, title VII, § 707(b)(1)" -> "/us/pl/108/183/tVII/s707/b/1"] ", Dec. 16, 2003, " ["117 Stat. 2673" -> "/us/stat/117/2673"] "; amended " ["Pub. L. 117–300, § 2(a)(1)" -> "/us/pl/117/300/s2/a/1"] ", (2)(A), Dec. 27, 2022, " ["136 Stat. 4379" -> "/us/stat/136/4379"] ", 4380.)"
+  note "/us/usc/t38/s7112/note/editorialNotes/pl.117.300/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—" ["Pub. L. 117–300" -> "/us/pl/117/300"] " substituted “certain” for “remanded” in section catchline, designated existing provisions as subsec. (a) and inserted heading, and added subsecs. (b) and (c)."
+    hash "2eccbf15c74d998216417eb95424890bd3693b655a0f11f9b697436235659a36"
+  }
+  definition "/us/usc/t38/s7112/c/1" {
+    term "covered case"
+    kind means
+    words "In this section"
+    region "/us/usc/t38/s7112"
+    basis enacted
+  }
+  definition "/us/usc/t38/s7112/c/2" {
+    term "military sexual trauma"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s7112"
+    basis enacted
+    borrowed_from "/us/usc/t38/s1166"
+  }
+  layers {
+    operative "4be7e7a55fc113637cf630039d6e3ab2bdc6cb476cb380a6043c269b35d0ad26"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aa3630b393f571c65ee72961542508a48b794f860789db906df9c900f3babe5e"
+  }
+}

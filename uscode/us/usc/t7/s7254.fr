@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t7/s7254" {
+  within "/us/usc/t7/ch100/schIV/ptA"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7254" section {
+    num "7254" "§ 7254."
+    heading "Effect on fluid milk standards in State of California"
+    chapeau "Nothing in this Act or any other provision of law shall be construed to preempt, prohibit, or otherwise limit the authority of the State of California, directly or indirectly, to establish or continue to effect any law, regulation, or requirement regarding—"
+    provision "/us/usc/t7/s7254/1" paragraph {
+      num "1" "(1)"
+      content "the percentage of milk solids or solids not fat in fluid milk products sold at retail or marketed in the State of California; or"
+      hash "b757f51855bc68d79621197b1658c593979773d782fce71867b9538ece26075e"
+    }
+    provision "/us/usc/t7/s7254/2" paragraph {
+      num "2" "(2)"
+      content "the labeling of such fluid milk products with regard to milk solids or solids not fat."
+      hash "9e01cc1f7382b0f49f4b76c5cc2f813ffa9e14170593594d087e73c0b7cd78c0"
+    }
+    hash "63abffdd21be3c3c62edbc4a9432120d5abe80fa5eb6bd0ad957b8812b53f8c0"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 144" -> "/us/pl/104/127/tI/s144"] ", Apr. 4, 1996, " ["110 Stat. 917" -> "/us/stat/110/917"] ".)"
+  layers {
+    operative "63abffdd21be3c3c62edbc4a9432120d5abe80fa5eb6bd0ad957b8812b53f8c0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f8d2834bb0c55a26105c24d62716051c83211d5953ef5cd78b54ddcb82c0fd5d"
+  }
+}

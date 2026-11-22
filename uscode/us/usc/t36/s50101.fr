@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t36/s50101" {
+  within "/us/usc/t36/stII/ptB/ch501"
+  source "usc36.xml"
+  positive_law true
+  provision "/us/usc/t36/s50101" section {
+    num "50101" "§ 50101."
+    heading "Definition"
+    content "For purposes of this chapter, “State” includes the District of Columbia and the territories and possessions of the United States."
+    hash "bd16f76b9ae1f9fa72dad0f81d6f703cbb05734bf7c136a95af3237fb009f1f9"
+  }
+  credit "(" ["Pub. L. 105–225" -> "/us/pl/105/225"] ", Aug. 12, 1998, " ["112 Stat. 1341" -> "/us/stat/112/1341"] ".)"
+  note "/us/usc/t36/s50101/note/ungrouped/nolaw/h.7f4b42e83ba3970f" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "50101"
+        td "36:3713."
+        td "Dec. 9, 1985, Pub. L. 99–172, § 14, 99 Stat. 1022."
+      }
+    }
+    p "The words “the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands” are omitted as included in “the territories and possessions of the United States”."
+    hash "7f4b42e83ba3970f092b358570cb7b99826c70aa2caa6e6fe3bc92b3e0bdb9aa"
+  }
+  definition "/us/usc/t36/s50101" {
+    term "State"
+    kind includes
+    words "For purposes of this chapter"
+    region "/us/usc/t36/stII/ptB/ch501"
+    basis enacted
+  }
+  layers {
+    operative "bd16f76b9ae1f9fa72dad0f81d6f703cbb05734bf7c136a95af3237fb009f1f9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2ba178412e2b8adccd74056b0d62ace212f4e329da4edc4abbdfc1dee53b1a76"
+  }
+}

@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t6/s472" {
+  within "/us/usc/t6/ch1/schVIII/ptH"
+  source "usc06.xml"
+  positive_law false
+  provision "/us/usc/t6/s472" section {
+    num "472" "§ 472."
+    heading "Annual weaponry report"
+    provision "/us/usc/t6/s472/a" subsection {
+      num "a" "(a)"
+      chapeau "The Secretary of Homeland Security shall submit to the Congress, not later than 180 days after March 4, 2015, and annually thereafter, beginning at the time the President’s budget proposal for fiscal year 2017 is submitted pursuant to " ["section 1105(a) of title 31" -> "/us/usc/t31/s1105/a"] ", a comprehensive report on the purchase and usage of weapons, subdivided by weapon type. The report shall include—"
+      provision "/us/usc/t6/s472/a/1" paragraph {
+        num "1" "(1)"
+        content "the quantity of weapons in inventory at the end of the preceding calendar year, and the amount of weapons, subdivided by weapon type, included in the budget request for each relevant component or agency in the Department of Homeland Security;"
+        hash "e95fa6394bad838a846833e4fe20cc5d5caa1fc27fd050e5ff9d35769231afe5"
+      }
+      provision "/us/usc/t6/s472/a/2" paragraph {
+        num "2" "(2)"
+        content "a description of how such quantity and purchase aligns to each component or agency’s mission requirements for certification, qualification, training, and operations; and"
+        hash "0e4110929cf6988d97ccca55cf1182bb31d21d9a3b84366b500b54c70f13eba2"
+      }
+      provision "/us/usc/t6/s472/a/3" paragraph {
+        num "3" "(3)"
+        content "details on all contracting practices applied by the Department of Homeland Security, including comparative details regarding other contracting options with respect to cost and availability."
+        hash "538574a83688c2348f940e080e33dea1f1dba5409a972be2fbd9a235ccdd8330"
+      }
+      hash "a45f9c52324745995bd370892470b89f016d8877824068db97c9ef565ad6cdec"
+    }
+    provision "/us/usc/t6/s472/b" subsection {
+      num "b" "(b)"
+      content "The reports required by subsection (a) shall be submitted in an appropriate format in order to ensure the safety of law enforcement personnel."
+      hash "f1eda0b46ffa41c48080472c17652276218d1132c3cd5c04d1bfd431696cc21f"
+    }
+    hash "77ec5eb31fdc4c81fc39966dfa3179ef48bf1eff58aa9bc302e8f07515067b16"
+  }
+  credit "(" ["Pub. L. 114–4, title V, § 562" -> "/us/pl/114/4/tV/s562"] ", Mar. 4, 2015, " ["129 Stat. 72" -> "/us/stat/129/72"] ".)"
+  note "/us/usc/t6/s472/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the appropriation act cited in the credit of this section, and not as part of the Homeland Security Act of 2002 which comprises this chapter."
+    hash "3af41e435a4bd684fd9e6c95a380ef82451b480a6675af192b375279f393629b"
+  }
+  layers {
+    operative "77ec5eb31fdc4c81fc39966dfa3179ef48bf1eff58aa9bc302e8f07515067b16"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3b13826865a83428e273421271316e98f186cbb7a3bdc625e19f4075f5ccf7eb"
+  }
+}

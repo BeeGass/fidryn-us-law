@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t11/s551" {
+  within "/us/usc/t11/ch5/schIII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s551" section {
+    num "551" "§ 551."
+    heading "Automatic preservation of avoided transfer"
+    content "Any transfer avoided under section 522, 544, 545, 547, 548, 549, or 724(a) of this title, or any lien void under " ["section 506(d) of this title" -> "/us/usc/t11/s506/d"] ", is preserved for the benefit of the estate but only with respect to property of the estate."
+    hash "ead46584275b067edb6d8b7b4f786c4662a2ff97785c7564033e551af7d98104"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2602" -> "/us/stat/92/2602"] ".)"
+  note "/us/usc/t11/s551/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s551/note/ungrouped/nolaw/legislative-statements" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "legislative statements"
+    p "Section 551 is adopted from the House bill and the alternative in the Senate amendment is rejected. The section is clarified to indicate that a transfer avoided or a lien that is void is preserved for the benefit of the estate, but only with respect to property of the estate. This prevents the trustee from asserting an avoided tax lien against after acquired property of the debtor."
+    hash "cdc72d0d76f3409f436deb6241fed447f31f2483ef566e9774aba0901c56cf2a"
+  }
+  note "/us/usc/t11/s551/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "This section is a change from present law. It specifies that any avoided transfer is automatically preserved for the benefit of the estate. Under current law, the court must determine whether or not the transfer should be preserved. The operation of the section is automatic, unlike current law, even though preservation may not benefit the estate in every instance. A preserved lien may be abandoned by the trustee under proposed " ["11 U.S.C. 554" -> "/us/usc/t11/s554"] " if the preservation does not benefit the estate. The section as a whole prevents junior lienors from improving their position at the expense of the estate when a senior lien is avoided."
+    hash "e3006e32b13a90744ce5548e24a3a83dc7addc9764bc5a30636d7baed36cbe3b"
+  }
+  layers {
+    operative "ead46584275b067edb6d8b7b4f786c4662a2ff97785c7564033e551af7d98104"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a3fcdba22ca462ba4497c61ba71e6457a0a70838f3342a99a7490276bbddb428"
+  }
+}

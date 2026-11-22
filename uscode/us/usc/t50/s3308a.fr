@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t50/s3308a" {
+  within "/us/usc/t50/ch45/schI"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3308a" section {
+    num "3308a" "§ 3308a."
+    heading "Provision of certain information to Government Accountability Office by National Reconnaissance Office"
+    provision "/us/usc/t50/s3308a/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "The Director of the National Reconnaissance Office shall provide to the Comptroller General of the United States, in a timely manner, access to the cost, schedule, and performance information the Comptroller General requires to conduct assessments, as required by any of the appropriate congressional committees, of programs of the National Reconnaissance Office."
+      hash "c38167761a0c1398dd7fc9ff52f61bc30549407c5ab837e667fc7a25fc8f78a9"
+    }
+    provision "/us/usc/t50/s3308a/b" subsection {
+      num "b" "(b)"
+      heading "Appropriate congressional committees defined"
+      chapeau "In this section, the term “appropriate congressional committees” means—"
+      provision "/us/usc/t50/s3308a/b/1" paragraph {
+        num "1" "(1)"
+        content "the congressional defense committees; and"
+        hash "fae56a076491894a1b63b2d46f80c9541b639ac850ded89dcb5647d57840b7c8"
+      }
+      provision "/us/usc/t50/s3308a/b/2" paragraph {
+        num "2" "(2)"
+        content "the Select Committee on Intelligence of the Senate and the Permanent Select Committee on Intelligence of the House of Representatives."
+        hash "ca75045e3ed65acedea28f5a7fd237bdc1038ec651753ab10859682d996079df"
+      }
+      hash "026e177c394111f56b99ebce44944fd53010ab05321136b612e370adf9bd078a"
+    }
+    hash "75e582e624c33bb66e510864b4ce3cd9439d7051ae9a311fb3fa47d9f11af153"
+  }
+  credit "(" ["Pub. L. 114–328, div. A, title XVI, § 1620" -> "/us/pl/114/328/dA/tXVI/s1620"] ", Dec. 23, 2016, " ["130 Stat. 2596" -> "/us/stat/130/2596"] ".)"
+  note "/us/usc/t50/s3308a/note/statutoryNotes/pl.114.328/congressional-defense-committees-defined" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "“Congressional Defense Committees” Defined"
+    p "Congressional defense committees means the Committees on Armed Services and Appropriations of the Senate and the House of Representatives, see " ["section 3 of Pub. L. 114–328" -> "/us/pl/114/328/s3"] ", " ["130 Stat. 2025" -> "/us/stat/130/2025"] ". See note under " ["section 101 of Title 10" -> "/us/usc/t10/s101"] ", Armed Forces."
+    hash "a7c6e5ea435ab063e588f3423e1cd5d47ce8ae440ce2f21d78b7b4987d5a1dff"
+  }
+  definition "/us/usc/t50/s3308a/b" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3308a"
+    basis restated
+  }
+  layers {
+    operative "75e582e624c33bb66e510864b4ce3cd9439d7051ae9a311fb3fa47d9f11af153"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "031de5938035cdbdee002c8a9699d247cd3c42da94a924959f227af1cd118a5c"
+  }
+}

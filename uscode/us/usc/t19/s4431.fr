@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t19/s4431" {
+  within "/us/usc/t19/ch28/schVII"
+  source "usc19.xml"
+  positive_law false
+  provision "/us/usc/t19/s4431" section {
+    num "4431" "§ 4431."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t19/s4431/1" paragraph {
+      num "1" "(1)"
+      heading "Appropriate congressional committees"
+      chapeau "The term “appropriate congressional committees” means—"
+      provision "/us/usc/t19/s4431/1/A" subparagraph {
+        num "A" "(A)"
+        content "the Committee on Homeland Security and Governmental Affairs, the Committee on Finance, the Committee on Commerce, Science, and Transportation, and the Committee on Appropriations of the Senate; and"
+        hash "9747df94a2941120e775582ee93ebc8d81d4424bd28c8f76a873f94ecec963a0"
+      }
+      provision "/us/usc/t19/s4431/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Committee on Homeland Security, the Committee on Ways and Means, and the Committee on Appropriations of the House of Representatives."
+        hash "73f91dbd673da13017e6af23eb3aa7311739efadd8275d16e83dfa69c2d34914"
+      }
+      hash "9d7364555726aeece5eae70e9d4a0971845631fe28de88ce21b4aab098b25bbd"
+    }
+    provision "/us/usc/t19/s4431/2" paragraph {
+      num "2" "(2)"
+      heading "Secretary"
+      content "The term “Secretary” means the Secretary of Homeland Security."
+      hash "dedaefa2786d6a5f606dfbbfefe7ca1268f3dee262a4c49d97802f1791e34b6b"
+    }
+    hash "97c43dedb7f040ead07eabbd26afc72d05fda186d382e84f18033793519266b3"
+  }
+  credit "(" ["Pub. L. 114–125, title VIII, § 812" -> "/us/pl/114/125/tVIII/s812"] ", Feb. 24, 2016, " ["130 Stat. 217" -> "/us/stat/130/217"] ".)"
+  note "/us/usc/t19/s4431/note/editorialNotes/pl.114.125/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle B (§§ 811–819) of title VIII of " ["Pub. L. 114–125" -> "/us/pl/114/125"] ", which is classified principally to this subchapter. For complete classification of subtitle B to the Code, see Short Title note set out under " ["section 4301 of this title" -> "/us/usc/t19/s4301"] " and Tables."
+    hash "2dad755b11ea1acbe6d36837f6ccbb526a89f76a9fa53e8e39119626c6b38ed3"
+  }
+  definition "/us/usc/t19/s4431/1" {
+    term "appropriate congressional committees"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t19/ch28/schVII"
+    basis restated
+    see_note "/us/usc/t19/s4431/note/editorialNotes/pl.114.125/references-in-text"
+  }
+  definition "/us/usc/t19/s4431/2" {
+    term "Secretary"
+    kind means
+    words "In this subchapter"
+    region "/us/usc/t19/ch28/schVII"
+    basis restated
+    see_note "/us/usc/t19/s4431/note/editorialNotes/pl.114.125/references-in-text"
+  }
+  layers {
+    operative "97c43dedb7f040ead07eabbd26afc72d05fda186d382e84f18033793519266b3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5280164447670a9fcb7b88758218ea3c419180117c4de55408158a3b8920d131"
+  }
+}

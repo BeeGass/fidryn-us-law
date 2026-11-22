@@ -1,0 +1,128 @@
+edition 2
+module "/us/usc/t15/s7603" {
+  within "/us/usc/t15/ch102"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7603" section {
+    num "7603" "§ 7603."
+    heading "Prescriber verification"
+    provision "/us/usc/t15/s7603/a" subsection {
+      num "a" "(a)"
+      heading "Prescription requirement"
+      chapeau "A seller may sell contact lenses only in accordance with a contact lens prescription for the patient that is—"
+      provision "/us/usc/t15/s7603/a/1" paragraph {
+        num "1" "(1)"
+        content "presented to the seller by the patient or prescriber directly or by facsimile; or"
+        hash "c19d03fa90e5cb09cb41df40afab49c11c7264bf16ea0aac26d7597292ecf920"
+      }
+      provision "/us/usc/t15/s7603/a/2" paragraph {
+        num "2" "(2)"
+        content "verified by direct communication."
+        hash "58a75067f677ae4580059028e3c4316bc1fecf870fb244673af5c4414fac9a54"
+      }
+      hash "3ec4f99a33ab67367b64a3aa8464616ea6ece34e0d5717cc7b53e5ff5df97305"
+    }
+    provision "/us/usc/t15/s7603/b" subsection {
+      num "b" "(b)"
+      heading "Record requirement"
+      content "A seller shall maintain a record of all direct communications referred to in subsection (a)."
+      hash "469dfbe344f1570c7c079d2370c729b348240fcc01ea9e39c28e880ef7601cfe"
+    }
+    provision "/us/usc/t15/s7603/c" subsection {
+      num "c" "(c)"
+      heading "Information"
+      chapeau "When seeking verification of a contact lens prescription, a seller shall provide the prescriber with the following information:"
+      provision "/us/usc/t15/s7603/c/1" paragraph {
+        num "1" "(1)"
+        content "Patient’s full name and address."
+        hash "ce37211d62e6f4da88549f868e24461919093dcc46c180b6644c85698a0323f6"
+      }
+      provision "/us/usc/t15/s7603/c/2" paragraph {
+        num "2" "(2)"
+        content "Contact lens power, manufacturer, base curve or appropriate designation, and diameter when appropriate."
+        hash "1c78bf928085243e074f5cce4feb10defba167f10e6d39634668772ce351f709"
+      }
+      provision "/us/usc/t15/s7603/c/3" paragraph {
+        num "3" "(3)"
+        content "Quantity of lenses ordered."
+        hash "2287763baedefc4ab405658ea80d5ddab2f952f3dfb68227d3fa6ad58b643122"
+      }
+      provision "/us/usc/t15/s7603/c/4" paragraph {
+        num "4" "(4)"
+        content "Date of patient request."
+        hash "726488aadb5af5aef5c4f6074b4b10249a6510d73fe2d285a6694997cd555e2b"
+      }
+      provision "/us/usc/t15/s7603/c/5" paragraph {
+        num "5" "(5)"
+        content "Date and time of verification request."
+        hash "559a30fe1b1160aaca0744e40ea4f081dfcbc6c653df1795ded2a239fe6ef3ee"
+      }
+      provision "/us/usc/t15/s7603/c/6" paragraph {
+        num "6" "(6)"
+        content "Name of contact person at seller’s company, including facsimile and telephone number."
+        hash "b8e97844da6bce2f5760b48014cd8035db3739d1e18bb5c287e5f3854c605797"
+      }
+      hash "769544c1488099d8887300fd5a6f5ae13dd4859fbfca8ecd9054731948a4aa75"
+    }
+    provision "/us/usc/t15/s7603/d" subsection {
+      num "d" "(d)"
+      heading "Verification events"
+      chapeau "A prescription is verified under this chapter only if one of the following occurs:"
+      provision "/us/usc/t15/s7603/d/1" paragraph {
+        num "1" "(1)"
+        content "The prescriber confirms the prescription is accurate by direct communication with the seller."
+        hash "7f11f9d8efcb9b791cc1d93e23a6cd1684f6273bc91403355739f05ab7eb3d3e"
+      }
+      provision "/us/usc/t15/s7603/d/2" paragraph {
+        num "2" "(2)"
+        content "The prescriber informs the seller that the prescription is inaccurate and provides the accurate prescription."
+        hash "79869ce3a81dced2119612e170c3a0fef2d322a42aa171770a7945792c340f1c"
+      }
+      provision "/us/usc/t15/s7603/d/3" paragraph {
+        num "3" "(3)"
+        content "The prescriber fails to communicate with the seller within 8 business hours, or a similar time as defined by the Federal Trade Commission, after receiving from the seller the information described in subsection (c)."
+        hash "09a61197d5613b2a0ea1e02ae27c35cb1f7420b80992835a1d250ef5781291cc"
+      }
+      hash "e9ef9638d322235af67c7ec534b4e0a2e5e353cfcd48e9174b0a1c1ff2cfc474"
+    }
+    provision "/us/usc/t15/s7603/e" subsection {
+      num "e" "(e)"
+      heading "Invalid prescription"
+      content "If a prescriber informs a seller before the deadline under subsection (d)(3) that the contact lens prescription is inaccurate, expired, or otherwise invalid, the seller shall not fill the prescription. The prescriber shall specify the basis for the inaccuracy or invalidity of the prescription. If the prescription communicated by the seller to the prescriber is inaccurate, the prescriber shall correct it."
+      hash "ea2cc9d44adab86030c6cd02277d32c1fdc646d93babc5b54f17466bc174a636"
+    }
+    provision "/us/usc/t15/s7603/f" subsection {
+      num "f" "(f)"
+      heading "No alteration"
+      content "A seller may not alter a contact lens prescription. Notwithstanding the preceding sentence, if the same contact lens is manufactured by the same company and sold under multiple labels to individual providers, the seller may fill the prescription with a contact lens manufactured by that company under another label."
+      hash "462d85b26a5321935225b6d85f9bbc32e99aa9ab3a5cb5ac7da137125c7ea38c"
+    }
+    provision "/us/usc/t15/s7603/g" subsection {
+      num "g" "(g)"
+      heading "Direct communication"
+      content "As used in this section, the term “direct communication” includes communication by telephone, facsimile, or electronic mail."
+      hash "0c3b1bff9b40521073302ffa60aa213d34a5bb434a19c84a1949df0cd2500b2b"
+    }
+    hash "afd5a6ce0797bc3caec752dc160f2b0f8791c1532a3c3d9ec941f75705562adb"
+  }
+  credit "(" ["Pub. L. 108–164, § 4" -> "/us/pl/108/164/s4"] ", Dec. 6, 2003, " ["117 Stat. 2024" -> "/us/stat/117/2024"] ".)"
+  note "/us/usc/t15/s7603/note/statutoryNotes/pl.108.164/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 60 days after Dec. 6, 2003, see " ["section 12 of Pub. L. 108–164" -> "/us/pl/108/164/s12"] ", set out as a note under " ["section 7601 of this title" -> "/us/usc/t15/s7601"] "."
+    hash "79717cb4f4db379efe8503c8061c787174d3aa961f6cd5c97fd1057dfeeca769"
+  }
+  definition "/us/usc/t15/s7603/g" {
+    term "direct communication"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t15/s7603"
+    basis restated
+  }
+  layers {
+    operative "afd5a6ce0797bc3caec752dc160f2b0f8791c1532a3c3d9ec941f75705562adb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e0603f04c3c5a622aa689b2fa4c40a23b152d4216d0a8af7780f8acb732b5d98"
+  }
+}

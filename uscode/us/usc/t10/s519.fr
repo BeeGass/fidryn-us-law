@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t10/s519" {
+  within "/us/usc/t10/stA/ptII/ch31"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s519" section {
+    num "519" "§ 519."
+    heading "Temporary enlistments: during war or emergency"
+    chapeau "Except as provided in " ["section 505 of this title" -> "/us/usc/t10/s505"] " and except for enlistments as Reserves of an armed force—"
+    provision "/us/usc/t10/s519/1" paragraph {
+      num "1" "(1)"
+      content "temporary enlistments in an armed force entered into in time of war or of emergency declared by Congress shall be for the duration of the war or emergency plus six months; and"
+      hash "f241ded0d7c90848a6bd9bb47f47141f3a7b1036cc3b501cebb4ba2a9871a949"
+    }
+    provision "/us/usc/t10/s519/2" paragraph {
+      num "2" "(2)"
+      content "only persons at least eighteen years of age and otherwise qualified under regulations to be prescribed by the Secretary concerned are eligible for such enlistments."
+      hash "93d212462fdf495fdea2eb76a23ed64aa7dcc31262fca4baaa62a727dcbf0794"
+    }
+    hash "63583bf1abec5befd511f5455652515d5e89432e5139074acc7e3d7196a45b59"
+  }
+  credit "(Added " ["Pub. L. 90–235, § 2(a)(1)(B)" -> "/us/pl/90/235/s2/a/1/B"] ", Jan. 2, 1968, " ["81 Stat. 755" -> "/us/stat/81/755"] ".)"
+  layers {
+    operative "63583bf1abec5befd511f5455652515d5e89432e5139074acc7e3d7196a45b59"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3b0ccf31e9ba70752cb2211ac35d3781c29b2ffde8d1be4df04345acca1215d0"
+  }
+}

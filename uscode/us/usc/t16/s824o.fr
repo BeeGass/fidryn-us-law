@@ -1,0 +1,394 @@
+edition 2
+module "/us/usc/t16/s824o" {
+  within "/us/usc/t16/ch12/schII"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s824o" section {
+    num "824o" "§ 824o."
+    heading "Electric reliability"
+    provision "/us/usc/t16/s824o/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "For purposes of this section:"
+      provision "/us/usc/t16/s824o/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “bulk-power system” means—"
+        provision "/us/usc/t16/s824o/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "facilities and control systems necessary for operating an interconnected electric energy transmission network (or any portion thereof); and"
+          hash "1d02a360c62bc3b05a0643328975b684f4054055dc7d1f5898f03609e738741f"
+        }
+        provision "/us/usc/t16/s824o/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "electric energy from generation facilities needed to maintain transmission system reliability."
+          hash "b86623f8408acbedf5365b343a151f043e3a6105560e4f07589a3420177b993f"
+        }
+        continuation "The term does not include facilities used in the local distribution of electric energy."
+        hash "7ea05a48a075ee1dbd11087fea0b1c8ea05ff70dd01bc12fbbaa3bbc05c1428b"
+      }
+      provision "/us/usc/t16/s824o/a/2" paragraph {
+        num "2" "(2)"
+        content "The terms “Electric Reliability Organization” and “ERO” mean the organization certified by the Commission under subsection (c) the purpose of which is to establish and enforce reliability standards for the bulk-power system, subject to Commission review."
+        hash "fdb28312df62cd2885cc8260aa47028c9a902fe3a925ee0d96c1b02d004d6d0c"
+      }
+      provision "/us/usc/t16/s824o/a/3" paragraph {
+        num "3" "(3)"
+        content "The term “reliability standard” means a requirement, approved by the Commission under this section, to provide for reliable operation of the bulk-power system. The term includes requirements for the operation of existing bulk-power system facilities, including cybersecurity protection, and the design of planned additions or modifications to such facilities to the extent necessary to provide for reliable operation of the bulk-power system, but the term does not include any requirement to enlarge such facilities or to construct new transmission capacity or generation capacity."
+        hash "ecfc9657e84aca45e156e1440f695db22e8f255946e329e732dcb16ee75dbbd7"
+      }
+      provision "/us/usc/t16/s824o/a/4" paragraph {
+        num "4" "(4)"
+        content "The term “reliable operation” means operating the elements of the bulk-power system within equipment and electric system thermal, voltage, and stability limits so that instability, uncontrolled separation, or cascading failures of such system will not occur as a result of a sudden disturbance, including a cybersecurity incident, or unanticipated failure of system elements."
+        hash "4565a1cd2a8d701a9f2ab050ad8aef3ff294a4e82ad8c82414f8a0d7973e0b4e"
+      }
+      provision "/us/usc/t16/s824o/a/5" paragraph {
+        num "5" "(5)"
+        content "The term “Interconnection” means a geographic area in which the operation of bulk-power system components is synchronized such that the failure of one or more of such components may adversely affect the ability of the operators of other components within the system to maintain reliable operation of the facilities within their control."
+        hash "0f08d07a0c39dcf79d4f57e7bd82746e5502d2f0d56cac93aa9802f1f1365315"
+      }
+      provision "/us/usc/t16/s824o/a/6" paragraph {
+        num "6" "(6)"
+        content "The term “transmission organization” means a Regional Transmission Organization, Independent System Operator, independent transmission provider, or other transmission organization finally approved by the Commission for the operation of transmission facilities."
+        hash "fa29f4f51d91cadcfc2b6ea1b236a7989b9122fa8f43ce5a42fbc48e362c5897"
+      }
+      provision "/us/usc/t16/s824o/a/7" paragraph {
+        num "7" "(7)"
+        content "The term “regional entity” means an entity having enforcement authority pursuant to subsection (e)(4)."
+        hash "ca852a0276c91fa51b6a3eb176c10e4b0f423d1c207499d23b6796d643869b8f"
+      }
+      provision "/us/usc/t16/s824o/a/8" paragraph {
+        num "8" "(8)"
+        content "The term “cybersecurity incident” means a malicious act or suspicious event that disrupts, or was an attempt to disrupt, the operation of those programmable electronic devices and communication networks including hardware, software and data that are essential to the reliable operation of the bulk power system."
+        hash "dcfaf42e29f4c7ccfd6afc73579a9234ce366cf21f61e13eaec29e1fe6d2a581"
+      }
+      hash "80be3e5502dcd3e5ac8a6e397d2307b14a982c3ae02d6ae5a04f47916c9b314a"
+    }
+    provision "/us/usc/t16/s824o/b" subsection {
+      num "b" "(b)"
+      heading "Jurisdiction and applicability"
+      provision "/us/usc/t16/s824o/b/1" paragraph {
+        num "1" "(1)"
+        content "The Commission shall have jurisdiction, within the United States, over the ERO certified by the Commission under subsection (c), any regional entities, and all users, owners and operators of the bulk-power system, including but not limited to the entities described in " ["section 824(f) of this title" -> "/us/usc/t16/s824/f"] ", for purposes of approving reliability standards established under this section and enforcing compliance with this section. All users, owners and operators of the bulk-power system shall comply with reliability standards that take effect under this section."
+        hash "f0670637ae5af2ee5ae2d74f597935500ce9780bbda2bab44b7f7061816dc3cc"
+      }
+      provision "/us/usc/t16/s824o/b/2" paragraph {
+        num "2" "(2)"
+        content "The Commission shall issue a final rule to implement the requirements of this section not later than 180 days after August 8, 2005."
+        hash "3cf2ab279ff424f384d78c190ddb64bf21317fffe80e2eee93f305c6c0079ef0"
+      }
+      hash "da373227dfeb1551724bf2b11965c683440988889468fd615b9d49e164ddbdde"
+    }
+    provision "/us/usc/t16/s824o/c" subsection {
+      num "c" "(c)"
+      heading "Certification"
+      chapeau "Following the issuance of a Commission rule under subsection (b)(2), any person may submit an application to the Commission for certification as the Electric Reliability Organization. The Commission may certify one such ERO if the Commission determines that such ERO—"
+      provision "/us/usc/t16/s824o/c/1" paragraph {
+        num "1" "(1)"
+        content "has the ability to develop and enforce, subject to subsection (e)(2), reliability standards that provide for an adequate level of reliability of the bulk-power system; and"
+        hash "de7fabec78018f27dca07767f945714e342946a711d983872abcc1fcd12c97da"
+      }
+      provision "/us/usc/t16/s824o/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "has established rules that—"
+        provision "/us/usc/t16/s824o/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "assure its independence of the users and owners and operators of the bulk-power system, while assuring fair stakeholder representation in the selection of its directors and balanced decisionmaking in any ERO committee or subordinate organizational structure;"
+          hash "58656747e374e9853605aa45b4237127a616fbc5430088a16ce2155130ba59b1"
+        }
+        provision "/us/usc/t16/s824o/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "allocate equitably reasonable dues, fees, and other charges among end users for all activities under this section;"
+          hash "1cc01fee8cf8af71e63030c85a2386554f8fd31160259ad6a4b156a306103b85"
+        }
+        provision "/us/usc/t16/s824o/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "provide fair and impartial procedures for enforcement of reliability standards through the imposition of penalties in accordance with subsection (e) (including limitations on activities, functions, or operations, or other appropriate sanctions);"
+          hash "377115491b55f510281ea83beb7c70dc9e6619b71d5627ed2c052df073beec14"
+        }
+        provision "/us/usc/t16/s824o/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "provide for reasonable notice and opportunity for public comment, due process, openness, and balance of interests in developing reliability standards and otherwise exercising its duties; and"
+          hash "bf78a19590f91c468938267997d87ba7816a6e45bdc7c1613e033125ea386106"
+        }
+        provision "/us/usc/t16/s824o/c/2/E" subparagraph {
+          num "E" "(E)"
+          content "provide for taking, after certification, appropriate steps to gain recognition in Canada and Mexico."
+          hash "c8e50dd06e516dd7b7b590c8747191a027f953527c7dccc066a677eddf82d7a5"
+        }
+        hash "23e373dae6e337ae8f41a6d4d67e016aa87b1508e64309b114e5399ea7bcd26c"
+      }
+      hash "8481e6459fdfa334fc248ead3b9e6cff85d2ddff7b039fe5bf3724c6d4c6ad0a"
+    }
+    provision "/us/usc/t16/s824o/d" subsection {
+      num "d" "(d)"
+      heading "Reliability standards"
+      provision "/us/usc/t16/s824o/d/1" paragraph {
+        num "1" "(1)"
+        content "The Electric Reliability Organization shall file each reliability standard or modification to a reliability standard that it proposes to be made effective under this section with the Commission."
+        hash "81dcd94805b16a01aa18d16a478fdd3011b5d3af3f9d23644005e2d6782e74c6"
+      }
+      provision "/us/usc/t16/s824o/d/2" paragraph {
+        num "2" "(2)"
+        content "The Commission may approve, by rule or order, a proposed reliability standard or modification to a reliability standard if it determines that the standard is just, reasonable, not unduly discriminatory or preferential, and in the public interest. The Commission shall give due weight to the technical expertise of the Electric Reliability Organization with respect to the content of a proposed standard or modification to a reliability standard and to the technical expertise of a regional entity organized on an Interconnection-wide basis with respect to a reliability standard to be applicable within that Interconnection, but shall not defer with respect to the effect of a standard on competition. A proposed standard or modification shall take effect upon approval by the Commission."
+        hash "134114d05d79a23653f038b83c3516baabfa813a5e83d5051a9e6f3e60cb2228"
+      }
+      provision "/us/usc/t16/s824o/d/3" paragraph {
+        num "3" "(3)"
+        content "The Electric Reliability Organization shall rebuttably presume that a proposal from a regional entity organized on an Interconnection-wide basis for a reliability standard or modification to a reliability standard to be applicable on an Interconnection-wide basis is just, reasonable, and not unduly discriminatory or preferential, and in the public interest."
+        hash "fa1e1f693b70519e2b591bd4ae3620084ff179e832e4a5ec4ed7a9653f7cdd8a"
+      }
+      provision "/us/usc/t16/s824o/d/4" paragraph {
+        num "4" "(4)"
+        content "The Commission shall remand to the Electric Reliability Organization for further consideration a proposed reliability standard or a modification to a reliability standard that the Commission disapproves in whole or in part."
+        hash "ee8d4ad7f63825909d28b580ccc01ba6372264659786f64e6b9921dd6b78a790"
+      }
+      provision "/us/usc/t16/s824o/d/5" paragraph {
+        num "5" "(5)"
+        content "The Commission, upon its own motion or upon complaint, may order the Electric Reliability Organization to submit to the Commission a proposed reliability standard or a modification to a reliability standard that addresses a specific matter if the Commission considers such a new or modified reliability standard appropriate to carry out this section."
+        hash "917eb79467987b6241d17e8fb013d5401dd1e33a8acd5dbf3c57f9ac25d70d61"
+      }
+      provision "/us/usc/t16/s824o/d/6" paragraph {
+        num "6" "(6)"
+        chapeau "The final rule adopted under subsection (b)(2) shall include fair processes for the identification and timely resolution of any conflict between a reliability standard and any function, rule, order, tariff, rate schedule, or agreement accepted, approved, or ordered by the Commission applicable to a transmission organization. Such transmission organization shall continue to comply with such function, rule, order, tariff, rate schedule or agreement accepted, approved, or ordered by the Commission until—"
+        provision "/us/usc/t16/s824o/d/6/A" subparagraph {
+          num "A" "(A)"
+          content "the Commission finds a conflict exists between a reliability standard and any such provision;"
+          hash "d3a68771c029f862823b31df3e8ef2fd0da86c0d093c84ef05b48cc00a734df1"
+        }
+        provision "/us/usc/t16/s824o/d/6/B" subparagraph {
+          num "B" "(B)"
+          content "the Commission orders a change to such provision pursuant to " ["section 824e of this title" -> "/us/usc/t16/s824e"] "; and"
+          hash "d7b073809a7e51fe5658dc12d89d8b5faa548114fd2828530163280966a78a52"
+        }
+        provision "/us/usc/t16/s824o/d/6/C" subparagraph {
+          num "C" "(C)"
+          content "the ordered change becomes effective under this subchapter."
+          hash "4d0da9549db62172edee6b6113c5021f128cd8efe4a0db9f1a18dabcfc79f9b8"
+        }
+        continuation "If the Commission determines that a reliability standard needs to be changed as a result of such a conflict, it shall order the ERO to develop and file with the Commission a modified reliability standard under paragraph (4) or (5) of this subsection."
+        hash "335b0164f9b76833a4ca9873d678e2804f95bd8f1ebfcc5f466cb6e667c4cd2e"
+      }
+      hash "300bb1610972e1584b88be3541416cb8e04824f075ce673928da0c7df9669eca"
+    }
+    provision "/us/usc/t16/s824o/e" subsection {
+      num "e" "(e)"
+      heading "Enforcement"
+      provision "/us/usc/t16/s824o/e/1" paragraph {
+        num "1" "(1)"
+        chapeau "The ERO may impose, subject to paragraph (2), a penalty on a user or owner or operator of the bulk-power system for a violation of a reliability standard approved by the Commission under subsection (d) if the ERO, after notice and an opportunity for a hearing—"
+        provision "/us/usc/t16/s824o/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "finds that the user or owner or operator has violated a reliability standard approved by the Commission under subsection (d); and"
+          hash "d4d83f9c8271196d7b7c375808e321b33591ca8c5299b71949fba5e70f356da9"
+        }
+        provision "/us/usc/t16/s824o/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "files notice and the record of the proceeding with the Commission."
+          hash "a45662e212163d47aa577ed409c6074f02d795f75c372d9026287a0f48d1dc9c"
+        }
+        hash "bbeaef371316721267da86feadf1039dbb41491eb0614e6586d45594422c6f86"
+      }
+      provision "/us/usc/t16/s824o/e/2" paragraph {
+        num "2" "(2)"
+        content "A penalty imposed under paragraph (1) may take effect not earlier than the 31st day after the ERO files with the Commission notice of the penalty and the record of proceedings. Such penalty shall be subject to review by the Commission, on its own motion or upon application by the user, owner or operator that is the subject of the penalty filed within 30 days after the date such notice is filed with the Commission. Application to the Commission for review, or the initiation of review by the Commission on its own motion, shall not operate as a stay of such penalty unless the Commission otherwise orders upon its own motion or upon application by the user, owner or operator that is the subject of such penalty. In any proceeding to review a penalty imposed under paragraph (1), the Commission, after notice and opportunity for hearing (which hearing may consist solely of the record before the ERO and opportunity for the presentation of supporting reasons to affirm, modify, or set aside the penalty), shall by order affirm, set aside, reinstate, or modify the penalty, and, if appropriate, remand to the ERO for further proceedings. The Commission shall implement expedited procedures for such hearings."
+        hash "ff1d6de7c9f3d9bc1759220bcb92a00e183c30f593eeae50ef52b7ea003d48fa"
+      }
+      provision "/us/usc/t16/s824o/e/3" paragraph {
+        num "3" "(3)"
+        content "On its own motion or upon complaint, the Commission may order compliance with a reliability standard and may impose a penalty against a user or owner or operator of the bulk-power system if the Commission finds, after notice and opportunity for a hearing, that the user or owner or operator of the bulk-power system has engaged or is about to engage in any acts or practices that constitute or will constitute a violation of a reliability standard."
+        hash "10cf66700fadb469ae5244ca7358d3f6f03a9a646c301595c164c653f73ad6c6"
+      }
+      provision "/us/usc/t16/s824o/e/4" paragraph {
+        num "4" "(4)"
+        chapeau "The Commission shall issue regulations authorizing the ERO to enter into an agreement to delegate authority to a regional entity for the purpose of proposing reliability standards to the ERO and enforcing reliability standards under paragraph (1) if—"
+        provision "/us/usc/t16/s824o/e/4/A" subparagraph {
+          num "A" "(A)"
+          chapeau "the regional entity is governed by—"
+          provision "/us/usc/t16/s824o/e/4/A/i" clause {
+            num "i" "(i)"
+            content "an independent board;"
+            hash "533841f4d208918966e32cead670d30f29aeec120dcb2ed62a64cde904e0a9a4"
+          }
+          provision "/us/usc/t16/s824o/e/4/A/ii" clause {
+            num "ii" "(ii)"
+            content "a balanced stakeholder board; or"
+            hash "9f2abd23315f4da6db5523647488653dc299f84f60a973925b02cecdbcfd5ed4"
+          }
+          provision "/us/usc/t16/s824o/e/4/A/iii" clause {
+            num "iii" "(iii)"
+            content "a combination independent and balanced stakeholder board."
+            hash "7e0e40d31f84b1830e63671bbab52a0ed6f97a352caf40f2e3aed56a7bb8e5f3"
+          }
+          hash "3fca2dde6b561e6bb779acdc335609dd94da5acdff5f4e5d32b1eb5b7913a2de"
+        }
+        provision "/us/usc/t16/s824o/e/4/B" subparagraph {
+          num "B" "(B)"
+          content "the regional entity otherwise satisfies the provisions of subsection (c)(1) and (2); and"
+          hash "b1695934f8f3286c355ecd2abf5b081baa64857d80448d234b314976ee50421d"
+        }
+        provision "/us/usc/t16/s824o/e/4/C" subparagraph {
+          num "C" "(C)"
+          content "the agreement promotes effective and efficient administration of bulk-power system reliability."
+          hash "e0429c809ef172acfcfc5a2096f95082baf83f55daaef5f24396ea80a84e2a8d"
+        }
+        continuation "The Commission may modify such delegation. The ERO and the Commission shall rebuttably presume that a proposal for delegation to a regional entity organized on an Interconnection-wide basis promotes effective and efficient administration of bulk-power system reliability and should be approved. Such regulation may provide that the Commission may assign the ERO’s authority to enforce reliability standards under paragraph (1) directly to a regional entity consistent with the requirements of this paragraph."
+        hash "40ef6ea50bd61e8b95e848c214c537509767038d3ac07abd5acae41677fc3611"
+      }
+      provision "/us/usc/t16/s824o/e/5" paragraph {
+        num "5" "(5)"
+        content "The Commission may take such action as is necessary or appropriate against the ERO or a regional entity to ensure compliance with a reliability standard or any Commission order affecting the ERO or a regional entity."
+        hash "377dd15bb79fadc32211ed9263c6c3d8f5e64ea7a70bee19f51f9216cc036f8a"
+      }
+      provision "/us/usc/t16/s824o/e/6" paragraph {
+        num "6" "(6)"
+        content "Any penalty imposed under this section shall bear a reasonable relation to the seriousness of the violation and shall take into consideration the efforts of such user, owner, or operator to remedy the violation in a timely manner."
+        hash "6829f10144632afe347caeca03ee77f790138c45dfb2404b8bfe7880e2b9f45c"
+      }
+      hash "552320a6d15ef216dc9d5d11e61a65d11966dc96559a4b9ab81ddb14740a1317"
+    }
+    provision "/us/usc/t16/s824o/f" subsection {
+      num "f" "(f)"
+      heading "Changes in Electric Reliability Organization rules"
+      content "The Electric Reliability Organization shall file with the Commission for approval any proposed rule or proposed rule change, accompanied by an explanation of its basis and purpose. The Commission, upon its own motion or complaint, may propose a change to the rules of the ERO. A proposed rule or proposed rule change shall take effect upon a finding by the Commission, after notice and opportunity for comment, that the change is just, reasonable, not unduly discriminatory or preferential, is in the public interest, and satisfies the requirements of subsection (c)."
+      hash "3027bb468fb08fcc04a0d608540f2a384cbc3cccb28e1f0962d64cf2a85559a2"
+    }
+    provision "/us/usc/t16/s824o/g" subsection {
+      num "g" "(g)"
+      heading "Reliability reports"
+      content "The ERO shall conduct periodic assessments of the reliability and adequacy of the bulk-power system in North America."
+      hash "17a7d19cd83c71bdb57bd54d7af145e5af2aa62734a4195a4494f08c3610dc80"
+    }
+    provision "/us/usc/t16/s824o/h" subsection {
+      num "h" "(h)"
+      heading "Coordination with Canada and Mexico"
+      content "The President is urged to negotiate international agreements with the governments of Canada and Mexico to provide for effective compliance with reliability standards and the effectiveness of the ERO in the United States and Canada or Mexico."
+      hash "6812f0a5034dce6bca3ee0b07d0ce3099e2f30e0871dbb392c44315f5c7c4cdb"
+    }
+    provision "/us/usc/t16/s824o/i" subsection {
+      num "i" "(i)"
+      heading "Savings provisions"
+      provision "/us/usc/t16/s824o/i/1" paragraph {
+        num "1" "(1)"
+        content "The ERO shall have authority to develop and enforce compliance with reliability standards for only the bulk-power system."
+        hash "4fa9a7522880c8cbc30ca13bfac58347f08bf3694ad97e09086bfb9ccba3cc20"
+      }
+      provision "/us/usc/t16/s824o/i/2" paragraph {
+        num "2" "(2)"
+        content "This section does not authorize the ERO or the Commission to order the construction of additional generation or transmission capacity or to set and enforce compliance with standards for adequacy or safety of electric facilities or services."
+        hash "d551835fac81df559bdb1a7612cf6857cee6dd620cef68044197c6d4eeba6ca0"
+      }
+      provision "/us/usc/t16/s824o/i/3" paragraph {
+        num "3" "(3)"
+        content "Nothing in this section shall be construed to preempt any authority of any State to take action to ensure the safety, adequacy, and reliability of electric service within that State, as long as such action is not inconsistent with any reliability standard, except that the State of New York may establish rules that result in greater reliability within that State, as long as such action does not result in lesser reliability outside the State than that provided by the reliability standards."
+        hash "aaaf5cb0fc1d5885bce1bcc03dbe40975bd97bda2939b509eff9716728af6383"
+      }
+      provision "/us/usc/t16/s824o/i/4" paragraph {
+        num "4" "(4)"
+        content "Within 90 days of the application of the Electric Reliability Organization or other affected party, and after notice and opportunity for comment, the Commission shall issue a final order determining whether a State action is inconsistent with a reliability standard, taking into consideration any recommendation of the ERO."
+        hash "0b4f57389ea8c94d0f2a7e3aa64c0f0efc5fb5615f65171aa1c8b1fbf69760ae"
+      }
+      provision "/us/usc/t16/s824o/i/5" paragraph {
+        num "5" "(5)"
+        content "The Commission, after consultation with the ERO and the State taking action, may stay the effectiveness of any State action, pending the Commission’s issuance of a final order."
+        hash "13e159d7e657bcdc207ff21c4984950cbcf0e45aae4cbc96344f8ee15244e1b8"
+      }
+      hash "2f4e21f897fce37989ec0108ca1fd2b282f7590fa661a0b95ac741bf47fa2e92"
+    }
+    provision "/us/usc/t16/s824o/j" subsection {
+      num "j" "(j)"
+      heading "Regional advisory bodies"
+      content "The Commission shall establish a regional advisory body on the petition of at least two-thirds of the States within a region that have more than one-half of their electric load served within the region. A regional advisory body shall be composed of one member from each participating State in the region, appointed by the Governor of each State, and may include representatives of agencies, States, and provinces outside the United States. A regional advisory body may provide advice to the Electric Reliability Organization, a regional entity, or the Commission regarding the governance of an existing or proposed regional entity within the same region, whether a standard proposed to apply within the region is just, reasonable, not unduly discriminatory or preferential, and in the public interest, whether fees proposed to be assessed within the region are just, reasonable, not unduly discriminatory or preferential, and in the public interest and any other responsibilities requested by the Commission. The Commission may give deference to the advice of any such regional advisory body if that body is organized on an Interconnection-wide basis."
+      hash "ae7db0b87347b4181d234c632864d43b3ed2451f7d6cad77fbdbb34e3f51253d"
+    }
+    provision "/us/usc/t16/s824o/k" subsection {
+      num "k" "(k)"
+      heading "Alaska and Hawaii"
+      content "The provisions of this section do not apply to Alaska or Hawaii."
+      hash "d968c543c55d1e644f07caceb1ef76bd67b81fe383f24e1c4485551f34be93f1"
+    }
+    hash "e732c93eb95d42c2f179ca7c117a6a8bd400dec2f57846eef40c779f58213fa2"
+  }
+  credit "(" ["June 10, 1920, ch. 285" -> "/us/act/1920-06-10/ch285"] ", pt. II, § 215, as added " ["Pub. L. 109–58, title XII, § 1211(a)" -> "/us/pl/109/58/tXII/s1211/a"] ", Aug. 8, 2005, " ["119 Stat. 941" -> "/us/stat/119/941"] ".)"
+  note "/us/usc/t16/s824o/note/statutoryNotes/pl.109.58/status-of-ero" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Status of ERO"
+    p ["Pub. L. 109–58, title XII, § 1211(b)" -> "/us/pl/109/58/tXII/s1211/b"] ", Aug. 8, 2005, " ["119 Stat. 946" -> "/us/stat/119/946"] ", provided that:"
+    quoted "/us/pl/109/58/tXII/s1211/b" {
+      p "“The Electric Reliability Organization certified by the Federal Energy Regulatory Commission under section 215(c) of the Federal Power Act [" ["16 U.S.C. 824" -> "/us/usc/t16/s824"] "o(c)] and any regional entity delegated enforcement authority pursuant to section 215(e)(4) of that Act [" ["16 U.S.C. 824" -> "/us/usc/t16/s824"] "o(e)(4)] are not departments, agencies, or instrumentalities of the United States Government.”"
+    }
+    hash "96c9dd1e48e8ad465a52066cb3b59a923d26e3dad783ba1951bffa68d3f5699b"
+  }
+  note "/us/usc/t16/s824o/note/statutoryNotes/pl.109.58/access-approvals-by-federal-agencies" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Access Approvals by Federal Agencies"
+    p ["Pub. L. 109–58, title XII, § 1211(c)" -> "/us/pl/109/58/tXII/s1211/c"] ", Aug. 8, 2005, " ["119 Stat. 946" -> "/us/stat/119/946"] ", provided that:"
+    quoted "/us/pl/109/58/tXII/s1211/c" {
+      p "“Federal agencies responsible for approving access to electric transmission or distribution facilities located on lands within the United States shall, in accordance with applicable law, expedite any Federal agency approvals that are necessary to allow the owners or operators of such facilities to comply with any reliability standard, approved by the [Federal Energy Regulatory] Commission under section 215 of the Federal Power Act [" ["16 U.S.C. 824" -> "/us/usc/t16/s824"] "o], that pertains to vegetation management, electric service restoration, or resolution of situations that imminently endanger the reliability or safety of the facilities.”"
+    }
+    hash "c69926e6d6db9931eaa5579551b18f5df44dc524489533827ec7d8bacd8f6a04"
+  }
+  definition "/us/usc/t16/s824o/a/1" {
+    term "bulk-power system"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/2" {
+    term "Electric Reliability Organization"
+    term "ERO"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/3" {
+    term "reliability standard"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/4" {
+    term "reliable operation"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/5" {
+    term "Interconnection"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/6" {
+    term "transmission organization"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/7" {
+    term "regional entity"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  definition "/us/usc/t16/s824o/a/8" {
+    term "cybersecurity incident"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t16/s824o"
+    basis restated
+  }
+  layers {
+    operative "e732c93eb95d42c2f179ca7c117a6a8bd400dec2f57846eef40c779f58213fa2"
+    enacted "85b662ec8c1853a06ae1bb60f6ee8ab42b747c1530084307b8f06d61ce3e6472"
+    editorial "d49457fec33cb8b036ff9665e5df1952759eccfd7c984ee910dc28789fa56021"
+  }
+}

@@ -1,0 +1,105 @@
+edition 2
+module "/us/usc/t22/s456" {
+  within "/us/usc/t22/ch9/schII"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s456" section {
+    num "456" "§ 456."
+    heading "Definitions"
+    chapeau "For the purposes of this subchapter—"
+    provision "/us/usc/t22/s456/a" subsection {
+      num "a" "(a)"
+      content "The term “United States”, when used in a geographical sense, includes the several States and Territories, the insular possessions of the United States, the Canal Zone, and the District of Columbia."
+      hash "48627e6791caa526b8844df7dc590a80ee6886a489fc5e4c85b1f41cc2a9cad0"
+    }
+    provision "/us/usc/t22/s456/b" subsection {
+      num "b" "(b)"
+      content "The term “person” includes a partnership, company, association, or corporation, as well as a natural person."
+      hash "1585557be90fc0a6220ac076e94f5fdba41ba6b02282612199f3d8514e1a2ea0"
+    }
+    provision "/us/usc/t22/s456/c" subsection {
+      num "c" "(c)"
+      content "The term “vessel” means every description of watercraft and aircraft capable of being used as a means of transportation on, under, or over water."
+      hash "8e8c4ddec52c38357f63ebb2b45196cffdc86c35d035dd384aa6cab8ffc69fea"
+    }
+    provision "/us/usc/t22/s456/d" subsection {
+      num "d" "(d)"
+      content "The term “American vessel” means any vessel documented, and any aircraft registered or licensed, under the laws of the United States."
+      hash "e944f9f39d6de143602274cd25e021617ae1b8b6fba8a810f8915f30df9ba6b4"
+    }
+    provision "/us/usc/t22/s456/e" subsection {
+      num "e" "(e)"
+      content "The term “state” shall include nation, government, and country."
+      hash "240d68ebc972ee6ef8051b92fff5d878c5edb5735fb599b9e80a35143e8e23ed"
+    }
+    provision "/us/usc/t22/s456/f" subsection {
+      num "f" "(f)"
+      content "The term “citizen” shall include any individual owing allegiance to the United States, a partnership, company, or association composed in whole or in part of citizens of the United States, and any corporation organized and existing under the laws of the United States as defined in subsection (a) of this section."
+      hash "3de4aa2c117c2959546e78d4e95979f63d9f5f133a5009347512f6b4d8848120"
+    }
+    hash "93fc46d9548faaf703bb65dd0201070a8c15e2e6ea1523a9b457567a5a05e602"
+  }
+  credit "(" ["Nov. 4, 1939, ch. 2, § 16" -> "/us/act/1939-11-04/ch2/s16"] ", " ["54 Stat. 12" -> "/us/stat/54/12"] "; Proc. No. 2695, July 4, 1946, 11 F.R. 7517, " ["60 Stat. 1352" -> "/us/stat/60/1352"] ".)"
+  note "/us/usc/t22/s456/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "For definition of Canal Zone, referred to in subsec. (a), see " ["section 3602(b) of this title" -> "/us/usc/t22/s3602/b"] "."
+    hash "08de838048f10095ddcc5a3af6d858bdf7de2d0f3c9c6284639a05357cbc31b2"
+  }
+  note "/us/usc/t22/s456/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Words “(including the Philippine Islands)” omitted from definition of “United States” in subsec. (a) pursuant to the authority of Proc. No. 2695, which granted independence to the Philippines under the provisions of " ["section 1394 of this title" -> "/us/usc/t22/s1394"] ", and which is set out as a note under section 1394."
+    hash "36e624011f19a2ebd3415703fdf20ed8c2b0ef7df3b13a421b2ce4613c9a76d4"
+  }
+  definition "/us/usc/t22/s456/a" {
+    term "United States"
+    kind includes
+    words "For the purposes of this subchapter"
+    condition "when used in a geographical sense"
+    region "/us/usc/t22/ch9/schII"
+    basis restated
+  }
+  definition "/us/usc/t22/s456/b" {
+    term "person"
+    kind includes
+    words "For the purposes of this subchapter"
+    region "/us/usc/t22/ch9/schII"
+    basis restated
+  }
+  definition "/us/usc/t22/s456/c" {
+    term "vessel"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t22/ch9/schII"
+    basis restated
+  }
+  definition "/us/usc/t22/s456/d" {
+    term "American vessel"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t22/ch9/schII"
+    basis restated
+  }
+  definition "/us/usc/t22/s456/e" {
+    term "state"
+    kind includes
+    words "For the purposes of this subchapter"
+    region "/us/usc/t22/ch9/schII"
+    basis restated
+  }
+  definition "/us/usc/t22/s456/f" {
+    term "citizen"
+    kind includes
+    words "For the purposes of this subchapter"
+    region "/us/usc/t22/ch9/schII"
+    basis restated
+  }
+  layers {
+    operative "93fc46d9548faaf703bb65dd0201070a8c15e2e6ea1523a9b457567a5a05e602"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d9f72bc8aa528c191f5af25414749c0ec8eb3d61d9630a49ff98c7e7e92eefbc"
+  }
+}

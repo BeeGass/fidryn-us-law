@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t50/s3620" {
+  within "/us/usc/t50/ch47"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3620" section {
+    num "3620" "§ 3620."
+    heading "Congressional notification of intelligence collection adjustments"
+    provision "/us/usc/t50/s3620/a" subsection {
+      num "a" "(a)"
+      heading "Notification"
+      content "Not later than 30 days after the date on which the Director of the National Security Agency determines the occurrence of an intelligence collection adjustment, the Director shall submit to the congressional intelligence committees, the Committee on Appropriations of the Senate, and the Committee on Appropriations of the House of Representatives a notification of the intelligence collection adjustment."
+      hash "d8e629ce20926642c9b7a71f2bf308fab100caa3d614c6f82a964d3db2da7c3b"
+    }
+    provision "/us/usc/t50/s3620/b" subsection {
+      num "b" "(b)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t50/s3620/b/1" paragraph {
+        num "1" "(1)"
+        heading "Congressional intelligence committees"
+        content "The term “congressional intelligence committees” has the meaning given that term in " ["section 3003 of this title" -> "/us/usc/t50/s3003"] "."
+        hash "f6d8d1770b2e1aa770574d8b562f33be3bc0e90ce533d4ea820ac63f99a4e3f5"
+      }
+      provision "/us/usc/t50/s3620/b/2" paragraph {
+        num "2" "(2)"
+        heading "Intelligence collection adjustment"
+        content "The term “intelligence collection adjustment” includes a change by the United States Government to a policy on intelligence collection or the prioritization thereof that results in a significant loss of intelligence."
+        hash "88ac8be55b7f80d7bed79b9e6a683da946424f12017b6b680537c115bcd36dfa"
+      }
+      hash "099f3a0dbac3c2567247b777f99d39b3cab694c6e4f30e224e95ef74691e7392"
+    }
+    hash "1a418f82856c9152bf7bb68f0fc8bde94df730c222a76ecc79134268f1307850"
+  }
+  credit "(" ["Pub. L. 86–36, § 22" -> "/us/pl/86/36/s22"] ", as added " ["Pub. L. 118–31, div. G, title III, § 7351" -> "/us/pl/118/31/dG/tIII/s7351"] ", Dec. 22, 2023, " ["137 Stat. 1064" -> "/us/stat/137/1064"] ".)"
+  definition "/us/usc/t50/s3620/b/1" {
+    term "congressional intelligence committees"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t50/s3620"
+    basis restated
+    borrowed_from "/us/usc/t50/s3003"
+  }
+  definition "/us/usc/t50/s3620/b/2" {
+    term "intelligence collection adjustment"
+    kind includes
+    words "In this section"
+    region "/us/usc/t50/s3620"
+    basis restated
+  }
+  layers {
+    operative "1a418f82856c9152bf7bb68f0fc8bde94df730c222a76ecc79134268f1307850"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c4a8f1175421719a96558916c9332e823427c05674ae3de783ce127a4a0aef17"
+  }
+}

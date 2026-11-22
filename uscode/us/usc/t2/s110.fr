@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s110" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s110" section {
+    num "110" "§ 110."
+    heading "Transferred"
+    status transferred
+    hash "d2a0de71bcf10f9afc617a5949bdc063c6717c3c095227595d8921e9bc09811b"
+  }
+  note "/us/usc/t2/s110/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 110 was editorially reclassified as " ["section 4105 of this title" -> "/us/usc/t2/s4105"] "."
+    hash "dbf3c273618b083c5b8ccd7dcc290937f0abc373edada70b1786dd96c73ccfff"
+  }
+  layers {
+    operative "d2a0de71bcf10f9afc617a5949bdc063c6717c3c095227595d8921e9bc09811b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "13b68ee74d6c7ac9ebd8798678d816bb259cb195635512bedda5d4b0bc7467b2"
+  }
+}

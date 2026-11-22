@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t12/s227" {
+  within "/us/usc/t12/ch3/schI"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s227" section {
+    num "227" "§ 227."
+    heading "“Banking Act of 1933”"
+    content "The short title of the " ["Act of June 16, 1933, ch. 89" -> "/us/act/1933-06-16/ch89"] ", " ["48 Stat. 162" -> "/us/stat/48/162"] ", shall be the “Banking Act of 1933.”"
+    hash "721694fdd1e41cf8671d0ba9b160b431f6630a7f1a0f6d69b8803fdb02442945"
+  }
+  credit "(" ["June 16, 1933, ch. 89, § 1" -> "/us/act/1933-06-16/ch89/s1"] ", " ["48 Stat. 162" -> "/us/stat/48/162"] ".)"
+  note "/us/usc/t12/s227/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Banking Act of 1933, also known as the Glass-Steagall Act, 1933, referred to in text, is classified to sections 24, 33, 34a, 36, 51, 52, 61, 64a, 71a, 77, 78, 84, 85, 161, 197a, 221a, 227, 242, 244, 248, 289, 301, 304, 321, 329, 333 to 338, 347, 348a, 371b, 371c, 371d, 374a, 375a, 377, 378, 481, and 632 of this title. For complete classification of this Act to the Code, see Tables."
+    hash "7af95732607bf4dd052600871eeb1409ba1361a4865f0a79a3527b26914c420f"
+  }
+  note "/us/usc/t12/s227/note/statutoryNotes/act.1933-06-16.ch89/right-to-amend-alter-or-repeal-separability" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Right To Amend, Alter or Repeal; Separability"
+    p ["Act June 16, 1933, ch. 89, § 34" -> "/us/act/1933-06-16/ch89/s34"] ", " ["48 Stat. 195" -> "/us/stat/48/195"] ", provided:"
+    quoted "/us/act/1933-06-16/ch89/s34" {
+      p "“The right to alter, amend, or repeal this Act is hereby expressly reserved. If any provision of this act, or the application thereof to any person or circumstances, is held invalid, the remainder of the act, and the application of such provision to other persons or circumstances, shall not be affected thereby”."
+    }
+    hash "c1cca84c5014e6da69a6f74e08dc09b6dc5c989e9360c356ec34ec436e6e7307"
+  }
+  layers {
+    operative "721694fdd1e41cf8671d0ba9b160b431f6630a7f1a0f6d69b8803fdb02442945"
+    enacted "8bd9345109a5cbc3301ca6a78483fa0fdbb36b58dbde61fe739b159dcac12777"
+    editorial "e4d1c051e6d7e1a428d57c12dec753689f876c05308866bfdc772feaf6ea5e77"
+  }
+}

@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t31/s102" {
+  within "/us/usc/t31/stI/ch1"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s102" section {
+    num "102" "§ 102."
+    heading "Executive agency"
+    content "In this title, “executive agency” means a department, agency, or instrumentality in the executive branch of the United States Government."
+    hash "7efc04a93e60f7f2d5e15d668f24109b1bf4fb7f84ee6eec39d8c62fe18ca2fc"
+  }
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 877" -> "/us/stat/96/877"] ".)"
+  note "/us/usc/t31/s102/note/ungrouped/nolaw/h.1236d57859b845b2" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised Section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "102"
+        td "(no source)."
+        td ""
+      }
+    }
+    p "The section is included to avoid the necessity for defining “executive agency” each time it is used in the revised title."
+    hash "1236d57859b845b25572a347fc8a976ca965bd8bc98d2eccf921a72b8d0347a3"
+  }
+  definition "/us/usc/t31/s102" {
+    term "executive agency"
+    kind means
+    words "In this title"
+    region "/us/usc/t31"
+    basis enacted
+  }
+  layers {
+    operative "7efc04a93e60f7f2d5e15d668f24109b1bf4fb7f84ee6eec39d8c62fe18ca2fc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "fcffa6dd4ba9787ca24916aeeb508a3aa1b63e859a96977ea0de9198b6572cc0"
+  }
+}

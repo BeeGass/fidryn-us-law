@@ -1,0 +1,90 @@
+edition 2
+module "/us/usc/t12/s3354" {
+  within "/us/usc/t12/ch34A"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3354" section {
+    num "3354" "§ 3354."
+    heading "Automated valuation models used to estimate collateral value for mortgage lending purposes"
+    provision "/us/usc/t12/s3354/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Automated valuation models shall adhere to quality control standards designed to—"
+      provision "/us/usc/t12/s3354/a/1" paragraph {
+        num "1" "(1)"
+        content "ensure a high level of confidence in the estimates produced by automated valuation models;"
+        hash "b415af338ea74090b6b07590b8dbad32921f096b8b56c537652dddf0fd75a7b4"
+      }
+      provision "/us/usc/t12/s3354/a/2" paragraph {
+        num "2" "(2)"
+        content "protect against the manipulation of data;"
+        hash "0ae3443da66df4062b01224edc3b592f4ab0447dba582237272d0feb7f5238f2"
+      }
+      provision "/us/usc/t12/s3354/a/3" paragraph {
+        num "3" "(3)"
+        content "seek to avoid conflicts of interest;"
+        hash "4ad40ba483dbf55da388d7ea62277f7b9b8ba87441dbfd54022273d3d5581f79"
+      }
+      provision "/us/usc/t12/s3354/a/4" paragraph {
+        num "4" "(4)"
+        content "require random sample testing and reviews; and"
+        hash "5d8e6bf52c57c81a56b99e7a6baf72f1614e3cc492883fbb6fd2d977ef579dbc"
+      }
+      provision "/us/usc/t12/s3354/a/5" paragraph {
+        num "5" "(5)"
+        content "account for any other such factor that the agencies listed in subsection (b) determine to be appropriate."
+        hash "52a4ce14f5f9e62b1792bcfbd91b72a6fe2b648cc5b9927c5e463b53307d9806"
+      }
+      hash "42ccbbb93a05aa8991851fd176f11a35008b7f31aecb4eccac7dc948c2094a28"
+    }
+    provision "/us/usc/t12/s3354/b" subsection {
+      num "b" "(b)"
+      heading "Adoption of regulations"
+      content "The Board, the Comptroller of the Currency, the Federal Deposit Insurance Corporation, the National Credit Union Administration Board, the Federal Housing Finance Agency, and the Bureau of Consumer Financial Protection, in consultation with the staff of the Appraisal Subcommittee and the Appraisal Standards Board of the Appraisal Foundation, shall promulgate regulations to implement the quality control standards required under this section."
+      hash "570550767a1af567751e9f138ec56c67e072c519f016074e778c28949ff794ae"
+    }
+    provision "/us/usc/t12/s3354/c" subsection {
+      num "c" "(c)"
+      heading "Enforcement"
+      chapeau "Compliance with regulations issued under this subsection shall be enforced by—"
+      provision "/us/usc/t12/s3354/c/1" paragraph {
+        num "1" "(1)"
+        content "with respect to a financial institution, or subsidiary owned and controlled by a financial institution and regulated by a Federal financial institution regulatory agency, the Federal financial institution regulatory agency that acts as the primary Federal supervisor of such financial institution or subsidiary; and"
+        hash "3ac6d243bf8004dc185631c60039c173d22903272099ce505a04f02367444297"
+      }
+      provision "/us/usc/t12/s3354/c/2" paragraph {
+        num "2" "(2)"
+        content "with respect to other participants in the market for appraisals of 1-to-4 unit single family residential real estate, the Federal Trade Commission, the Bureau of Consumer Financial Protection, and a State attorney general."
+        hash "b184f6bf7e17c4628ebb00e2c8265801efe4ebf0a122b71a16678b73005948e6"
+      }
+      hash "4ecc8215eff30a543e6f8d5b748cc00528d6e76d0e0aa9517224496175fe742d"
+    }
+    provision "/us/usc/t12/s3354/d" subsection {
+      num "d" "(d)"
+      heading "Automated valuation model defined"
+      content "For purposes of this section, the term “automated valuation model” means any computerized model used by mortgage originators and secondary market issuers to determine the collateral worth of a mortgage secured by a consumer’s principal dwelling."
+      hash "fffff045faada3337a1f5deb9e52aaf28bcff991c098513e375ef70e342cf712"
+    }
+    hash "bbe61bd5d43d890db6f46ff247d41e7569ae5cd0775014404f29ce91863a0641"
+  }
+  credit "(" ["Pub. L. 101–73, title XI, § 1125" -> "/us/pl/101/73/tXI/s1125"] ", as added " ["Pub. L. 111–203, title XIV, § 1473(q)" -> "/us/pl/111/203/tXIV/s1473/q"] ", July 21, 2010, " ["124 Stat. 2198" -> "/us/stat/124/2198"] ".)"
+  note "/us/usc/t12/s3354/note/statutoryNotes/pl.111.203/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the date on which final regulations implementing such section take effect, or on the date that is 18 months after the designated transfer date if such regulations have not been issued by that date, see " ["section 1400(c) of Pub. L. 111–203" -> "/us/pl/111/203/s1400/c"] ", set out as an Effective Date of 2010 Amendment note under " ["section 1601 of Title 15" -> "/us/usc/t15/s1601"] ", Commerce and Trade."
+    hash "83f6858ed1c75f2eccf5ba8ad391b6a3d6eace5a7553d751f633c2ca25bcc20f"
+  }
+  definition "/us/usc/t12/s3354/d" {
+    term "automated valuation model"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t12/s3354"
+    basis restated
+  }
+  layers {
+    operative "bbe61bd5d43d890db6f46ff247d41e7569ae5cd0775014404f29ce91863a0641"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "290b8a98600cbaaeac57ddb290768b71e9d3d84bf81cbc31eb04d073c2aba0ac"
+  }
+}

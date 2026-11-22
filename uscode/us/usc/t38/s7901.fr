@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t38/s7901" {
+  within "/us/usc/t38/ptV/ch79"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7901" section {
+    num "7901" "§ 7901."
+    heading "Programs; purpose"
+    provision "/us/usc/t38/s7901/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "To encourage the recruitment and retention of Department personnel who have the information security skills necessary to meet Department requirements, the Secretary may carry out programs in accordance with this chapter to provide financial support for education in computer science and electrical and computer engineering at accredited institutions of higher education."
+      hash "87095a598077074904fbcbf2dfeb81dc3be7da806f1f2e6cd82dd3858b739240"
+    }
+    provision "/us/usc/t38/s7901/b" subsection {
+      num "b" "(b)"
+      heading "Types of Programs.—"
+      chapeau "The programs authorized under this chapter are as follows:"
+      provision "/us/usc/t38/s7901/b/1" paragraph {
+        num "1" "(1)"
+        content "Scholarships for pursuit of doctoral degrees in computer science and electrical and computer engineering at accredited institutions of higher education."
+        hash "9d2f66055b9d5bd4e654fd7846cb98fc8ed6da75bcfc9b355a86282bf98fc0df"
+      }
+      provision "/us/usc/t38/s7901/b/2" paragraph {
+        num "2" "(2)"
+        content "Education debt reduction for Department personnel who hold doctoral degrees in computer science and electrical and computer engineering at accredited institutions of higher education."
+        hash "c751ad4edd006d94e0f1a57f096d4c1cd3f30c4ab929d44b46bc3e1ca0fbfa41"
+      }
+      hash "0d8d516c69f7837ade8a164688730868751d2a5e161d990ef1d901dc6c935b65"
+    }
+    hash "531b9b1e3d5e6e436212bb9cc366becd135a841b1e8071cc0632f10daea909b1"
+  }
+  credit "(Added " ["Pub. L. 109–461, title IX, § 903(a)(1)" -> "/us/pl/109/461/tIX/s903/a/1"] ", Dec. 22, 2006, " ["120 Stat. 3460" -> "/us/stat/120/3460"] ".)"
+  layers {
+    operative "531b9b1e3d5e6e436212bb9cc366becd135a841b1e8071cc0632f10daea909b1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "25a5e80d1fcb74e451e114e1a0eecbbd197c49c3b9be6230351ce4a4e29ac467"
+  }
+}

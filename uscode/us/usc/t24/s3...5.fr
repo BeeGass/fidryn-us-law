@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t24/s3...5" {
+  alias "/us/usc/t24/s3"
+  alias "/us/usc/t24/s4"
+  alias "/us/usc/t24/s5"
+  within "/us/usc/t24/ch1"
+  source "usc24.xml"
+  positive_law false
+  provision "/us/usc/t24/s3...5" section {
+    num "3 to 5" "§§ 3 to 5."
+    heading "Repealed. " ["June 15, 1943, ch. 125, § 3" -> "/us/act/1943-06-15/ch125/s3"] ", " ["57 Stat. 153" -> "/us/stat/57/153"] ", eff. July 1, 1943"
+    status repealed
+    hash "683f8c230c153d27eb3b89cba510b848b044839681161b760d38904f4188e39d"
+  }
+  note "/us/usc/t24/s3...5/note/ungrouped/nolaw/h.592a10f391539790" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section 3, R.S. §§ 1614, 4808, related to deduction from pay of seamen for Navy hospital fund."
+    hash "592a10f39153979069b86beac163484767b84ca354177950e7b54e7d86fe5c2d"
+  }
+  note "/us/usc/t24/s3...5/note/ungrouped/nolaw/h.12b6240b589a0a47" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section 4, R.S. § 4809, related to fines on seamen appropriated for Navy hospitals."
+    hash "12b6240b589a0a470f5ae3809f361f2d2c3cda76e2515d55038245d67d000105"
+  }
+  note "/us/usc/t24/s3...5/note/ungrouped/act.1900-06-07.ch859/noheading" editorial {
+    group ungrouped
+    topic "removalDescription"
+    p "Section 5, " ["act June 7, 1900, ch. 859" -> "/us/act/1900-06-07/ch859"] ", " ["31 Stat. 697" -> "/us/stat/31/697"] ", related to forfeitures from desertion for naval hospital fund."
+    hash "9b0fb0626f997b836539f81c1371eb2b0d11583020e4d8c88faf0055e0033aec"
+  }
+  layers {
+    operative "683f8c230c153d27eb3b89cba510b848b044839681161b760d38904f4188e39d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "90f6340925425015b7412af7d0af426999de3aa4144ba6cb0a9d8649748f403e"
+  }
+}

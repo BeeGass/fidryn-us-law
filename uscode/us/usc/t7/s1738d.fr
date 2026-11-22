@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t7/s1738d" {
+  within "/us/usc/t7/ch41/schVI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s1738d" section {
+    num "1738d" "§ 1738d."
+    heading "Repayment of principal"
+    provision "/us/usc/t7/s1738d/a" subsection {
+      num "a" "(a)"
+      heading "Currency of payment"
+      content "The principal amount owed under each new obligation issued under " ["section 1738c of this title" -> "/us/usc/t7/s1738c"] " shall be repaid in United States dollars."
+      hash "564415bdaa54476867b096edb5c65d7d369b6ebc386fff61844c65fb345e94d7"
+    }
+    provision "/us/usc/t7/s1738d/b" subsection {
+      num "b" "(b)"
+      heading "Deposit of payments"
+      content "Principal repayments on new obligations issued under " ["section 1738c of this title" -> "/us/usc/t7/s1738c"] " shall be deposited in Commodity Credit Corporation accounts."
+      hash "b0dd9b31785201c7e4bab495eb22fa601bdfd9ab593bab443dc77057218492df"
+    }
+    hash "0a3ca38795c0d712648591f6f4cd47402191d61774094d89d66aa6fe64a30be2"
+  }
+  credit "(" ["July 10, 1954, ch. 469" -> "/us/act/1954-07-10/ch469"] ", title VI, § 605, as added " ["Pub. L. 101–624, title XV, § 1512" -> "/us/pl/101/624/tXV/s1512"] ", Nov. 28, 1990, " ["104 Stat. 3659" -> "/us/stat/104/3659"] ".)"
+  layers {
+    operative "0a3ca38795c0d712648591f6f4cd47402191d61774094d89d66aa6fe64a30be2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "84191533a386130f3e4081424fdb65fd6b0f5887f01fe5ab60ac9dac58423b40"
+  }
+}

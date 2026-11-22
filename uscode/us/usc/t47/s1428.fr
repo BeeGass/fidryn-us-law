@@ -1,0 +1,86 @@
+edition 2
+module "/us/usc/t47/s1428" {
+  within "/us/usc/t47/ch13/schII"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s1428" section {
+    num "1428" "§ 1428."
+    heading "Permanent self-funding; duty to assess and collect fees for network use"
+    provision "/us/usc/t47/s1428/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Notwithstanding " ["section 337 of this title" -> "/us/usc/t47/s337"] ", the First Responder Network Authority is authorized to assess and collect the following fees:"
+      provision "/us/usc/t47/s1428/a/1" paragraph {
+        num "1" "(1)"
+        heading "Network user fee"
+        content "A user or subscription fee from each entity, including any public safety entity or secondary user, that seeks access to or use of the nationwide public safety broadband network."
+        hash "8ee1cb15403e3bfe575cb11387ed267f59a505c6d6e05b250db4931bbc175d50"
+      }
+      provision "/us/usc/t47/s1428/a/2" paragraph {
+        num "2" "(2)"
+        heading "Lease fees related to network capacity"
+        provision "/us/usc/t47/s1428/a/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "A fee from any entity that seeks to enter into a covered leasing agreement."
+          hash "e5f2871774ff1e214496aa08fb70ececff6c4d745f8c9666fe59c40244ac90a8"
+        }
+        provision "/us/usc/t47/s1428/a/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Covered leasing agreement"
+          chapeau "For purposes of subparagraph (A), a “covered leasing agreement” means a written agreement resulting from a public-private arrangement to construct, manage, and operate the nationwide public safety broadband network between the First Responder Network Authority and secondary user to permit—"
+          provision "/us/usc/t47/s1428/a/2/B/i" clause {
+            num "i" "(i)"
+            content "access to network capacity on a secondary basis for non-public safety services; and"
+            hash "c8b3c394669a245f9482d3e533adf9cc66a8abb61c6f41ad60ee059564b63fad"
+          }
+          provision "/us/usc/t47/s1428/a/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "the spectrum allocated to such entity to be used for commercial transmissions along the dark fiber of the long-haul network of such entity."
+            hash "7014ddfb2b482e12eda9d3f8801973594eeb1536400092698b2126ff05547cb0"
+          }
+          hash "a1b6c763e5fea77b5a6acfb2027c4ed02e862a717ad6b07154454f1a7ef95e0f"
+        }
+        hash "d6d64bbddaa97b940422e60bd0738ccdd73ee845bd7bcec92657c12cda6f9336"
+      }
+      provision "/us/usc/t47/s1428/a/3" paragraph {
+        num "3" "(3)"
+        heading "Lease fees related to network equipment and infrastructure"
+        content "A fee from any entity that seeks access to or use of any equipment or infrastructure, including antennas or towers, constructed or otherwise owned by the First Responder Network Authority resulting from a public-private arrangement to construct, manage, and operate the nationwide public safety broadband network."
+        hash "e68aa2cccb7925b83496bc2b4797696f3c2b0bde6c0f527d5c342a9b65f5f226"
+      }
+      hash "edad0e6212209628c6590b2bfb6867ca785f96423fb642279af69e27a21a665f"
+    }
+    provision "/us/usc/t47/s1428/b" subsection {
+      num "b" "(b)"
+      heading "Establishment of fee amounts; permanent self-funding"
+      content "The total amount of the fees assessed for each fiscal year pursuant to this section shall be sufficient, and shall not exceed the amount necessary, to recoup the total expenses of the First Responder Network Authority in carrying out its duties and responsibilities described under this subchapter for the fiscal year involved."
+      hash "25146fa96ffb7a3981b8afb00ae88dcce18e53363ffb637a5adb6b65965f82ef"
+    }
+    provision "/us/usc/t47/s1428/c" subsection {
+      num "c" "(c)"
+      heading "Annual approval"
+      content "The NTIA shall review the fees assessed under this section on an annual basis, and such fees may only be assessed if approved by the NTIA."
+      hash "db0bfdb5b3eef0da4afc3e3ac4d02006a059aa87c027ac98285da6669f476ec3"
+    }
+    provision "/us/usc/t47/s1428/d" subsection {
+      num "d" "(d)"
+      heading "Required reinvestment of funds"
+      content "The First Responder Network Authority shall reinvest amounts received from the assessment of fees under this section in the nationwide public safety interoperable broadband network by using such funds only for constructing, maintaining, operating, or improving the network."
+      hash "aecbab5e24599ea0baddf40643f145e4d32088dfcf7f6cee1024f5e2877bc2d3"
+    }
+    hash "d26783efb5eeff0a4932b30c5fc23e3132183b911fd52c46c1d7c73c7ae51c10"
+  }
+  credit "(" ["Pub. L. 112–96, title VI, § 6208" -> "/us/pl/112/96/tVI/s6208"] ", Feb. 22, 2012, " ["126 Stat. 215" -> "/us/stat/126/215"] ".)"
+  definition "/us/usc/t47/s1428/a/2/B" {
+    term "covered leasing agreement"
+    kind means
+    words "For purposes of subparagraph (A)"
+    basis unresolved
+  }
+  layers {
+    operative "d26783efb5eeff0a4932b30c5fc23e3132183b911fd52c46c1d7c73c7ae51c10"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1ae1daf87f73526da1f760c17a6e57134274dd095bf78a7772760957bacd08b1"
+  }
+}

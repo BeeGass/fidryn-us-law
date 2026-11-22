@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s77" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s77" section {
+    num "77" "§ 77."
+    heading "Transferred"
+    status transferred
+    hash "eaa9e4d55c014f6ba11b62813acba4539cbbf51cda4e8c8a654201adef48205f"
+  }
+  note "/us/usc/t2/s77/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 77 was editorially reclassified as " ["section 5601 of this title" -> "/us/usc/t2/s5601"] "."
+    hash "61b251dcdc0238081453df1a14623233602425b2d123061d066d30836ebd1971"
+  }
+  layers {
+    operative "eaa9e4d55c014f6ba11b62813acba4539cbbf51cda4e8c8a654201adef48205f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e05e4b8b0cc22035cae4054ea2f57ca9ccaac432df8059472c4c3795d5cc4668"
+  }
+}

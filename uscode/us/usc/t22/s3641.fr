@@ -1,0 +1,89 @@
+edition 2
+module "/us/usc/t22/s3641" {
+  within "/us/usc/t22/ch51/schI/pt2/spti"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s3641" section {
+    num "3641" "§ 3641."
+    heading "Definitions"
+    chapeau "As used in this part—"
+    provision "/us/usc/t22/s3641/1" paragraph {
+      num "1" "(1)"
+      content "“Executive agency” has the meaning given that term in " ["section 105 of title 5" -> "/us/usc/t5/s105"] ";"
+      hash "999b4edc4d262c833dc71ea255acdd0dc20e50736a0b4086889707c06ea1e7a7"
+    }
+    provision "/us/usc/t22/s3641/2" paragraph {
+      num "2" "(2)"
+      content "“uniformed services” has the meaning given that term in " ["section 2101(3) of title 5" -> "/us/usc/t5/s2101/3"] ";"
+      hash "39ee3b05d3795859346943d8aba49fbc72f42669181afe2d7b31d554e29f3728"
+    }
+    provision "/us/usc/t22/s3641/3" paragraph {
+      num "3" "(3)"
+      content "“competitive service” has the meaning given that term in " ["section 2102 of title 5" -> "/us/usc/t5/s2102"] "; and"
+      hash "9657c3f10dd0bd45b90274c5d3a2a2cc9e73e8f5128799754f5fe266c338fbcd"
+    }
+    provision "/us/usc/t22/s3641/4" paragraph {
+      num "4" "(4)"
+      content "“United States”, when used in a geographic sense, means each of the several States and the District of Columbia."
+      hash "6a86ebc863976a26e81e563004eaad6ad73fa11fe6d86196b59671aa0ce1764f"
+    }
+    hash "4ab43a69ccc9018510510f41c867cc5c2c3264b5c3781be607a6576c4c7ef5d3"
+  }
+  credit "(" ["Pub. L. 96–70, title I, § 1201" -> "/us/pl/96/70/tI/s1201"] ", Sept. 27, 1979, " ["93 Stat. 461" -> "/us/stat/93/461"] ".)"
+  note "/us/usc/t22/s3641/note/statutoryNotes/pl.117.286/employment-of-commission-employees-by-government-of-panama" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Employment of Commission Employees by Government of Panama"
+    p ["Pub. L. 103–160, div. C, title XXXV, § 3504" -> "/us/pl/103/160/dC/tXXXV/s3504"] ", Nov. 30, 1993, " ["107 Stat. 1965" -> "/us/stat/107/1965"] ", as amended by " ["Pub. L. 117–286, § 4(c)(32)" -> "/us/pl/117/286/s4/c/32"] ", Dec. 27, 2022, " ["136 Stat. 4358" -> "/us/stat/136/4358"] ", provided that:"
+    quoted "/us/pl/117/286/s4/c/32" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Consent of Congress.—"
+        content "Subject to subsection (b), the Congress consents to employees of the Panama Canal Commission who are not citizens of the United States accepting civil employment with agencies and organizations affiliated with the Government of Panama (and compensation for that employment) for which the consent of Congress is required by the 8th clause of section 9 of article I of the Constitution of the United States, relating to acceptance of emolument, office, or title from a foreign State."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Condition.—"
+        content "Employees described in subsection (a) may accept employment described in such subsection (and compensation for that employment) only if the employment is approved by the designated agency ethics official of the Panama Canal Commission designated pursuant to chapter 131 of title 5, United States Code, and by the Administrator of the Panama Canal Commission.”"
+      }
+    }
+    hash "22a808f5c7ba7f4077a4aa444acca90f1a40b1e3894f6fb1b92ded249511486c"
+  }
+  definition "/us/usc/t22/s3641/1" {
+    term "Executive agency"
+    kind borrowed
+    words "As used in this part"
+    region "/us/usc/t22/ch51/schI/pt2"
+    basis restated
+    borrowed_from "/us/usc/t5/s105"
+  }
+  definition "/us/usc/t22/s3641/2" {
+    term "uniformed services"
+    kind borrowed
+    words "As used in this part"
+    region "/us/usc/t22/ch51/schI/pt2"
+    basis restated
+    borrowed_from "/us/usc/t5/s2101/3"
+  }
+  definition "/us/usc/t22/s3641/3" {
+    term "competitive service"
+    kind borrowed
+    words "As used in this part"
+    region "/us/usc/t22/ch51/schI/pt2"
+    basis restated
+    borrowed_from "/us/usc/t5/s2102"
+  }
+  definition "/us/usc/t22/s3641/4" {
+    term "United States"
+    kind means
+    words "As used in this part"
+    condition "when used in a geographic sense"
+    region "/us/usc/t22/ch51/schI/pt2"
+    basis restated
+  }
+  layers {
+    operative "4ab43a69ccc9018510510f41c867cc5c2c3264b5c3781be607a6576c4c7ef5d3"
+    enacted "23169b08ee42319ffd974850aecacd0bcab0ba73135629cce94965b7aac32e0e"
+    editorial "5aa0127e13cf76c7097508fbfa058072cfa8e88202338063e9011cefbf27812c"
+  }
+}

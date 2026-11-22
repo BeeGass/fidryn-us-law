@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t43/s390ll" {
+  within "/us/usc/t43/ch12/schI–A"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s390ll" section {
+    num "390ll" "§ 390ll."
+    heading "Corps of Engineers projects"
+    provision "/us/usc/t43/s390ll/a" subsection {
+      num "a" "(a)"
+      heading "Applicability of Federal reclamation laws"
+      chapeau "Notwithstanding any other provision of law, neither the ownership or pricing limitation provisions nor the other provisions of Federal reclamation law, including this subchapter, shall be applicable to lands receiving benefits from Federal water resources projects constructed by the United States Army Corps of Engineers, unless—"
+      provision "/us/usc/t43/s390ll/a/1" paragraph {
+        num "1" "(1)"
+        content "the project has, by Federal statute, explicitly been designated, made a part of, or integrated with a Federal reclamation project; or"
+        hash "b4701074c27f2a794af0d10841aa348beb7b251e28666695c2020cca61684abc"
+      }
+      provision "/us/usc/t43/s390ll/a/2" paragraph {
+        num "2" "(2)"
+        content "the Secretary, pursuant to his authority under Federal reclamation law, has provided project works for the control or conveyance of an agricultural water supply for the lands involved."
+        hash "750087c8256c8a92464b1ffaba5e37922bda58c5fa4bc2becd86548d643b4f9e"
+      }
+      hash "8aa83981fde8940a018669ee04779e2616140133ee2301f592d2e99ac832d01a"
+    }
+    provision "/us/usc/t43/s390ll/b" subsection {
+      num "b" "(b)"
+      heading "Payment of construction, operation, maintenance and administrative costs allocated to conservation or irrigation storage"
+      content "Notwithstanding any other provision of this section to the contrary, obligations that require water users, pursuant to contracts with the Secretary, to repay the share of construction costs and to pay the share of the operation and maintenance and contract administrative costs of a Corps of Engineers project which are allocated to conservation storage or irrigation storage shall remain in effect."
+      hash "88ffa2535c7f77ae4f106d80f3f53b9bbdec8ded313a7e607c493c50dbeffa05"
+    }
+    hash "9abd438aea4a003d06c179ee8264e4693f3a227ea49864f0fb6e2515b911edfc"
+  }
+  credit "(" ["Pub. L. 97–293, title II, § 212" -> "/us/pl/97/293/tII/s212"] ", Oct. 12, 1982, " ["96 Stat. 1269" -> "/us/stat/96/1269"] ".)"
+  note "/us/usc/t43/s390ll/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Federal reclamation law, referred to in subsec. (a), is defined in " ["section 390aa of this title" -> "/us/usc/t43/s390aa"] "."
+    hash "d0226b8fa7c444844b5f67a0d8a8ddd4a7a68dd9c0e18da56629e154a8db3afe"
+  }
+  layers {
+    operative "9abd438aea4a003d06c179ee8264e4693f3a227ea49864f0fb6e2515b911edfc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "be5bbfe17839ab84c946df8b2f1056846a65b090545e14208c14b3247d2a71f2"
+  }
+}

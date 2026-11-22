@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t18/s2284" {
+  within "/us/usc/t18/ptI/ch111"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s2284" section {
+    num "2284" "§ 2284."
+    heading "Transportation of terrorists"
+    provision "/us/usc/t18/s2284/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Whoever knowingly and intentionally transports any terrorist aboard any vessel within the United States and on waters subject to the jurisdiction of the United States or any vessel outside the United States and on the high seas or having United States nationality, knowing that the transported person is a terrorist, shall be fined under this title or imprisoned for any term of years or for life, or both."
+      hash "aa54dbe6320744b01d1f5ac1a9d5cf3e3209bbbdf233e54a2dd9fa5193e08c9a"
+    }
+    provision "/us/usc/t18/s2284/b" subsection {
+      num "b" "(b)"
+      heading "Defined Term.—"
+      content "In this section, the term “terrorist” means any person who intends to commit, or is avoiding apprehension after having committed, an offense listed under section 2332b(g)(5)(B)."
+      hash "fa344a677f7fdc0b0a5c242fd8b9b8c676d3ecf204f4c76486038e9830222ce1"
+    }
+    hash "092998871ba1d7ea897c3be2eb338bb0f72c41baaffbcf78ad221626a1286ef2"
+  }
+  credit "(Added " ["Pub. L. 109–177, title III, § 305(a)" -> "/us/pl/109/177/tIII/s305/a"] ", Mar. 9, 2006, " ["120 Stat. 237" -> "/us/stat/120/237"] ".)"
+  definition "/us/usc/t18/s2284/b" {
+    term "terrorist"
+    kind means
+    words "In this section"
+    region "/us/usc/t18/s2284"
+    basis enacted
+  }
+  layers {
+    operative "092998871ba1d7ea897c3be2eb338bb0f72c41baaffbcf78ad221626a1286ef2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bade7d01eb59c5c16c98da6f2fa680549e3e9f95e575fd945fddf2b799f71031"
+  }
+}

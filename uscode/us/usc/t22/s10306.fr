@@ -1,0 +1,211 @@
+edition 2
+module "/us/usc/t22/s10306" {
+  within "/us/usc/t22/ch110"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s10306" section {
+    num "10306" "§ 10306."
+    heading "Vulnerability disclosure policy and bug bounty program report"
+    provision "/us/usc/t22/s10306/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t22/s10306/a/1" paragraph {
+        num "1" "(1)"
+        heading "Bug bounty program"
+        content "The term “bug bounty program” means a program under which an approved individual, organization, or company is temporarily authorized to identify and report vulnerabilities of internet-facing information technology of the Department in exchange for compensation."
+        hash "bc38a0eede263040eec3a0b712802d9d7e77adae0941698e38b5aef589925c2b"
+      }
+      provision "/us/usc/t22/s10306/a/2" paragraph {
+        num "2" "(2)"
+        heading "Information technology"
+        content "The term “information technology” has the meaning given such term in " ["section 11101 of title 40" -> "/us/usc/t40/s11101"] "."
+        hash "35081cfa4f97d154512215d6d718578b992e49e4447bb1589f5c887950dbde42"
+      }
+      hash "55bf3fbcee29bb7f2cc21aa1003bc05bb8f8665f5ab8e6d235f2adeb8b9ffd3e"
+    }
+    provision "/us/usc/t22/s10306/b" subsection {
+      num "b" "(b)"
+      heading "Vulnerability Disclosure Policy"
+      provision "/us/usc/t22/s10306/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Not later than 180 days after December 23, 2022, the Secretary shall design, establish, and make publicly known a Vulnerability Disclosure Policy (referred to in this section as the “VDP”) to improve Department cybersecurity by—"
+        provision "/us/usc/t22/s10306/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "creating Department policy and infrastructure to receive reports of and remediate discovered vulnerabilities in line with existing policies of the Office of Management and Budget and the Department of Homeland Security Binding Operational Directive 20–01 or any subsequent directive; and"
+          hash "1804a6e0059688c0536cb77b0791d43b84c41c8d6a97dd93ce9546eaaaf83daf"
+        }
+        provision "/us/usc/t22/s10306/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "providing a report on such policy and infrastructure to Congress."
+          hash "91f99a7b093cfab47e7d81b2f38b114363a809be317c7d6fc0a05447012d2a22"
+        }
+        hash "a47ef536acbc2ff811329a1cdb4d78afc0d852813a7be3c814d17477fca85c8b"
+      }
+      provision "/us/usc/t22/s10306/b/2" paragraph {
+        num "2" "(2)"
+        heading "Annual reports"
+        chapeau "Not later than 180 days after the establishment of the VDP pursuant to paragraph (1), and annually thereafter for the following 5 years, the Secretary shall submit a report on the VDP to the Committee on Foreign Relations of the Senate, the Committee on Homeland Security and Governmental Affairs of the Senate, the Select Committee on Intelligence of the Senate, the Committee on Foreign Affairs of the House of Representatives, the Committee on Homeland Security of the House of Representatives, and the Permanent Select Committee on Intelligence of the House of Representatives that includes information relating to—"
+        provision "/us/usc/t22/s10306/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the number and severity of all security vulnerabilities reported;"
+          hash "42bc60c468f3acfe3f8a4822049a8ea541c42302ad5c945044c6ea6302852526"
+        }
+        provision "/us/usc/t22/s10306/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the number of previously unidentified security vulnerabilities remediated as a result;"
+          hash "d039a7ec3679ae6c4ece8a1e052d6133468e2021a2abc4c4c212e93c1fb042ad"
+        }
+        provision "/us/usc/t22/s10306/b/2/C" subparagraph {
+          num "C" "(C)"
+          content "the current number of outstanding previously unidentified security vulnerabilities and Department of State remediation plans;"
+          hash "505a5ba507f91baa357e724f67c4dc2ec6d953329d5e82b0b306dffd4a979810"
+        }
+        provision "/us/usc/t22/s10306/b/2/D" subparagraph {
+          num "D" "(D)"
+          content "the average time between the reporting of security vulnerabilities and remediation of such vulnerabilities;"
+          hash "999e1ef1976660b90658e1b7790510889510e6d6ee7bf4b5549fc00adf293637"
+        }
+        provision "/us/usc/t22/s10306/b/2/E" subparagraph {
+          num "E" "(E)"
+          content "the resources, surge staffing, roles, and responsibilities within the Department used to implement the VDP and complete security vulnerability remediation;"
+          hash "d61e22810f18fc2fd82254cb05ffeb3eb165945e5fcd545127a401f8365bfabd"
+        }
+        provision "/us/usc/t22/s10306/b/2/F" subparagraph {
+          num "F" "(F)"
+          content "how the VDP identified vulnerabilities are incorporated into existing Department vulnerability prioritization and management processes;"
+          hash "74f44619ceaaae50368e4fd9eaa5e44c6a1a44d0cad89f2e4a25455203894e33"
+        }
+        provision "/us/usc/t22/s10306/b/2/G" subparagraph {
+          num "G" "(G)"
+          content "any challenges in implementing the VDP and plans for expansion or contraction in the scope of the VDP across Department information systems; and"
+          hash "f5b9825626e3665c48d23f23e9e88267ef9360b516b7b32e71bac880c6d55635"
+        }
+        provision "/us/usc/t22/s10306/b/2/H" subparagraph {
+          num "H" "(H)"
+          content "any other topic that the Secretary determines to be relevant."
+          hash "66d384d579c5652663ae18a5adb82e9b7ab9556b459dd0f525b249072e999a36"
+        }
+        hash "f765bb293bef2aa4ee56c3d2893435ab0dcbb62354b2e3b22f24b8073d1b520b"
+      }
+      hash "d0593e15d50d6446ee76e75767d66e9833f307ced54b517019bcd6c77fa5d58c"
+    }
+    provision "/us/usc/t22/s10306/c" subsection {
+      num "c" "(c)"
+      heading "Bug bounty program report"
+      provision "/us/usc/t22/s10306/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "Not later than 180 days after December 23, 2022, the Secretary shall submit a report to Congress that describes any ongoing efforts by the Department or a third-party vendor under contract with the Department to establish or carry out a bug bounty program that identifies security vulnerabilities of internet-facing information technology of the Department."
+        hash "8cc916761ddf44692ac35ba0fe1ae607ce5b6d0044f67275b35d5db2eeb5e4c4"
+      }
+      provision "/us/usc/t22/s10306/c/2" paragraph {
+        num "2" "(2)"
+        heading "Report"
+        chapeau "Not later than 180 days after the date on which any bug bounty program is established, the Secretary shall submit a report to the Committee on Foreign Relations of the Senate, the Committee on Homeland Security and Governmental Affairs of the Senate, the Committee on Foreign Affairs of the House of Representatives, and the Committee on Homeland Security of the House of Representatives regarding such program, including information relating to—"
+        provision "/us/usc/t22/s10306/c/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "the number of approved individuals, organizations, or companies involved in such program, disaggregated by the number of approved individuals, organizations, or companies that—"
+          provision "/us/usc/t22/s10306/c/2/A/i" clause {
+            num "i" "(i)"
+            content "registered;"
+            hash "90a222be048dc28708455afad57c065eac26104823966de8dbde678c87265f5c"
+          }
+          provision "/us/usc/t22/s10306/c/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "were approved;"
+            hash "065e1cc2c7804fec3f2d84a7611a4f4138dea42f1dc4a829ada40fcc1fa722c4"
+          }
+          provision "/us/usc/t22/s10306/c/2/A/iii" clause {
+            num "iii" "(iii)"
+            content "submitted security vulnerabilities; and"
+            hash "8d95d04c27999d7b27119369474c237333ecb06f4bd76603706fa5c450e13ce3"
+          }
+          provision "/us/usc/t22/s10306/c/2/A/iv" clause {
+            num "iv" "(iv)"
+            content "received compensation;"
+            hash "a43c54f6d26bea736fcb629197c86189bdccef87afdbdc9afd95361f3d1c0dd9"
+          }
+          hash "b16e7c3d7749b9e8dc45d0d296cfcd59a036bb501bfdc110403d2d1d43b7207d"
+        }
+        provision "/us/usc/t22/s10306/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "the number and severity of all security vulnerabilities reported as part of such program;"
+          hash "08d66be6fecd84675e49835f21e92f1dbcebd21f66621ae1ae06501f1db230e2"
+        }
+        provision "/us/usc/t22/s10306/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "the number of previously unidentified security vulnerabilities remediated as a result of such program;"
+          hash "4e1b3fc1efae83137c89325f61e7b4bba5312581ad66b9f178aafb3bcc66e6cf"
+        }
+        provision "/us/usc/t22/s10306/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "the current number of outstanding previously unidentified security vulnerabilities and Department remediation plans for such outstanding vulnerabilities;"
+          hash "5095c221029222fb65553f970f02a311d71be013752b10a390013032ced37ba9"
+        }
+        provision "/us/usc/t22/s10306/c/2/E" subparagraph {
+          num "E" "(E)"
+          content "the average length of time between the reporting of security vulnerabilities and remediation of such vulnerabilities;"
+          hash "2cc602350363bf0914d626b23832ecad87c78c15b0488f19b623a02d878b4983"
+        }
+        provision "/us/usc/t22/s10306/c/2/F" subparagraph {
+          num "F" "(F)"
+          content "the types of compensation provided under such program;"
+          hash "e4e7a9dadd310585e3174ffd964f84c97b453cc04190fdcdca06da72cb8454d1"
+        }
+        provision "/us/usc/t22/s10306/c/2/G" subparagraph {
+          num "G" "(G)"
+          content "the lessons learned from such program;"
+          hash "ba2b7ad2ea249480774da6ee5d88df9e070683e5cebd629a93fb01be1800caa8"
+        }
+        provision "/us/usc/t22/s10306/c/2/H" subparagraph {
+          num "H" "(H)"
+          content "the public accessibility of contact information for the Department regarding the bug bounty program;"
+          hash "72b71da739ef8a50a0c42bd09cfb4edbeb11c52711543c9e6c817270f0516cc3"
+        }
+        provision "/us/usc/t22/s10306/c/2/I" subparagraph {
+          num "I" "(I)"
+          content "the incorporation of bug bounty program identified vulnerabilities into existing Department vulnerability prioritization and management processes; and"
+          hash "011db69521e97b8f5c813eb2c522b9b9e7a5d4da3ed9db09a35a39fb0c1c59ae"
+        }
+        provision "/us/usc/t22/s10306/c/2/J" subparagraph {
+          num "J" "(J)"
+          content "any challenges in implementing the bug bounty program and plans for expansion or contraction in the scope of the bug bounty program across Department information systems."
+          hash "56470c26e2220e99a734f7b910534ed308dcc4ff171980da5f5403a7701bd58a"
+        }
+        hash "19925c300af1e9d144eeb8e2a3541f7f51d24fb7af26b729804755af8e12368c"
+      }
+      hash "f835bc2aac25dd9755ee440e9056fb7b5974915e39e423627f9b2b60ff68b7a8"
+    }
+    hash "d498ed7d749c1a33139db6a093aaf693ec29a5906c0592abc90c35a6a22cebd3"
+  }
+  credit "(" ["Pub. L. 117–263, div. I, title XCV, § 9509" -> "/us/pl/117/263/dI/tXCV/s9509"] ", Dec. 23, 2022, " ["136 Stat. 3907" -> "/us/stat/136/3907"] ".)"
+  note "/us/usc/t22/s10306/note/statutoryNotes/pl.117.263/definitions" editorial {
+    group statutoryNotes
+    topic "definitions"
+    heading "Definitions"
+    p "“Department” and “Secretary” as used in this section mean the Department and Secretary of State, unless otherwise specified, see " ["section 9002 of Pub. L. 117–263" -> "/us/pl/117/263/s9002"] ", set out as a note under " ["section 2651 of this title" -> "/us/usc/t22/s2651"] "."
+    hash "18912bfa9251bb6f7f2cdd177df8256ca7f6df5deb367ab78cb254d9bbd43db2"
+  }
+  definition "/us/usc/t22/s10306/a/1" {
+    term "bug bounty program"
+    kind means
+    words "In this section"
+    region "/us/usc/t22/s10306"
+    basis restated
+  }
+  definition "/us/usc/t22/s10306/a/2" {
+    term "information technology"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t22/s10306"
+    basis restated
+    borrowed_from "/us/usc/t40/s11101"
+  }
+  layers {
+    operative "d498ed7d749c1a33139db6a093aaf693ec29a5906c0592abc90c35a6a22cebd3"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f26c0b22cd85ad629735892dbc22634a855a093bdf61b0d86c43df1cdc976544"
+  }
+}

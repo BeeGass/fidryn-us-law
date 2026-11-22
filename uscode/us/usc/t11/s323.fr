@@ -1,0 +1,40 @@
+edition 2
+module "/us/usc/t11/s323" {
+  within "/us/usc/t11/ch3/schII"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s323" section {
+    num "323" "§ 323."
+    heading "Role and capacity of trustee"
+    provision "/us/usc/t11/s323/a" subsection {
+      num "a" "(a)"
+      content "The trustee in a case under this title is the representative of the estate."
+      hash "78310b5ae9085ca9ec97d1cd093e3b3498496216e32d0623716203c9bd31fc16"
+    }
+    provision "/us/usc/t11/s323/b" subsection {
+      num "b" "(b)"
+      content "The trustee in a case under this title has capacity to sue and be sued."
+      hash "0ae393744896ca40d41803c75bee256150acf8c32f0a84d681d27ef06e87bceb"
+    }
+    hash "6403a7a5830b8682ee762db88b2c7ff814818cdd8d6842b1260e596ca5587775"
+  }
+  credit "(" ["Pub. L. 95–598" -> "/us/pl/95/598"] ", Nov. 6, 1978, " ["92 Stat. 2562" -> "/us/stat/92/2562"] ".)"
+  note "/us/usc/t11/s323/note/ungrouped/nolaw/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    hash "8b11f17ce3fa14325bf8433a91199daf1e66a4c1d9ff563f5500c7490405a60c"
+  }
+  note "/us/usc/t11/s323/note/ungrouped/nolaw/senate-report-no-95-989" editorial {
+    group ungrouped
+    topic "miscellaneous"
+    heading "senate report no. 95–989"
+    p "Subsection (a) of this section makes the trustee the representative of the estate. Subsection (b) grants the trustee the capacity to sue and to be sued. If the debtor remains in possession in a chapter 11 case, section 1107 gives the debtor in possession these rights of the trustee: the debtor in possession becomes the representative of the estate, and may sue and be sued. The same applies in a chapter 13 case."
+    hash "3281ccf051caaa0c62da8bdc40b262a09c3c1aae071882cf17983c42d59d4515"
+  }
+  layers {
+    operative "6403a7a5830b8682ee762db88b2c7ff814818cdd8d6842b1260e596ca5587775"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aeb33ed06be1b1f3b8c9cc31e284715c77d44e50ac3f58f048f45fd9f5558bcb"
+  }
+}

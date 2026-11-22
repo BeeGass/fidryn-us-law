@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s10505" {
+  within "/us/usc/t42/ch111"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s10505" section {
+    num "10505" "§ 10505."
+    heading "Transferred"
+    status transferred
+    hash "ee7fb98f299ec26743e6b23b8ad2287ea8cbe5e44601b67eaacdecf0b6ebbde5"
+  }
+  note "/us/usc/t42/s10505/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 10505 was editorially reclassified as " ["section 50105 of Title 34" -> "/us/usc/t34/s50105"] ", Crime Control and Law Enforcement."
+    hash "c0c1ea7a6e9ce20f67c604110ddb484fc1b25f99bddb4dae2644cba600ef9700"
+  }
+  layers {
+    operative "ee7fb98f299ec26743e6b23b8ad2287ea8cbe5e44601b67eaacdecf0b6ebbde5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e9a9a116fe87c20a8eb138e793f6173d6837d32ecbc4adfc251ba046071335e1"
+  }
+}

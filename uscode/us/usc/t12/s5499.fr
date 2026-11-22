@@ -1,0 +1,45 @@
+edition 2
+module "/us/usc/t12/s5499" {
+  within "/us/usc/t12/ch53/schV/ptA"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5499" section {
+    num "5499" "§ 5499."
+    heading "Open data publication"
+    chapeau "All public data assets published by the Bureau shall be—"
+    provision "/us/usc/t12/s5499/1" paragraph {
+      num "1" "(1)"
+      content "made available as an open Government data asset (as defined in " ["section 3502 of title 44" -> "/us/usc/t44/s3502"] ");"
+      hash "cb3c6c290a062e2920fb600b15f046ce721fdb237b7ad0b8bca0e2c7bcb4daa4"
+    }
+    provision "/us/usc/t12/s5499/2" paragraph {
+      num "2" "(2)"
+      content "freely available for download;"
+      hash "391a41fa09248d047853ecc8d47634be0ae9204d5624e6c2c83d17a221f3b91c"
+    }
+    provision "/us/usc/t12/s5499/3" paragraph {
+      num "3" "(3)"
+      content "rendered in a human-readable format; and"
+      hash "c90e2fa0f01c11d7efe2f84b2e2c0d4b0d37db9933a149fdb330a9909daea14f"
+    }
+    provision "/us/usc/t12/s5499/4" paragraph {
+      num "4" "(4)"
+      content "accessible via application programming interface where appropriate."
+      hash "65a1be1abee1d7bcdff987c18ab7998c563938dc5522b89b27e96ecb77d02c3f"
+    }
+    hash "4c97685c34978721a4816680bf65672f8ac62e5cbf1ce1b8adb01a6ee5681541"
+  }
+  credit "(" ["Pub. L. 111–203, title X, § 1019" -> "/us/pl/111/203/tX/s1019"] ", as added " ["Pub. L. 117–263, div. E, title LVIII, § 5851(a)(2)" -> "/us/pl/117/263/dE/tLVIII/s5851/a/2"] ", Dec. 23, 2022, " ["136 Stat. 3433" -> "/us/stat/136/3433"] ".)"
+  note "/us/usc/t12/s5499/note/statutoryNotes/pl.117.263/rule-of-construction-regarding-no-new-disclosure-requirement" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Rule of Construction Regarding No New Disclosure Requirements"
+    p "Enactment of section not to be construed to require certain additional information to be collected or disclosed, see " ["section 5853 of Pub. L. 117–263" -> "/us/pl/117/263/s5853"] ", set out as a note under " ["section 5498 of this title" -> "/us/usc/t12/s5498"] "."
+    hash "bd341cd7604a4ea5775f03a4b98cadb32a9b6af50cf147bb81557173454ca09e"
+  }
+  layers {
+    operative "4c97685c34978721a4816680bf65672f8ac62e5cbf1ce1b8adb01a6ee5681541"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4baf75629499e30c06ed3438a67e78eee38fa4f1e38d22e80b85dbddeac52c7d"
+  }
+}

@@ -1,0 +1,64 @@
+edition 2
+module "/us/usc/t26/s591" {
+  within "/us/usc/t26/stA/ch1/schH/ptII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s591" section {
+    num "591" "§ 591."
+    heading "Deduction for dividends paid on deposits"
+    provision "/us/usc/t26/s591/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "In the case of mutual savings banks, cooperative banks, domestic building and loan associations, and other savings institutions chartered and supervised as savings and loan or similar associations under Federal or State law, there shall be allowed as deductions in computing taxable income amounts paid to, or credited to the accounts of, depositors or holders of accounts as dividends or interest on their deposits or withdrawable accounts, if such amounts paid or credited are withdrawable on demand subject only to customary notice of intention to withdraw."
+      hash "f16cc9f2a7e3078ced1a45147b883a2fd3097880d21939c654fa53e9c585923e"
+    }
+    provision "/us/usc/t26/s591/b" subsection {
+      num "b" "(b)"
+      heading "Mutual savings bank to include certain banks with capital stock"
+      chapeau "For purposes of this part, the term “mutual savings bank” includes any bank—"
+      provision "/us/usc/t26/s591/b/1" paragraph {
+        num "1" "(1)"
+        content "which has capital stock represented by shares, and"
+        hash "3d8e0d250f749f7a61f211f3a0314f755f97f8fcf834a388c185b41058311aac"
+      }
+      provision "/us/usc/t26/s591/b/2" paragraph {
+        num "2" "(2)"
+        content "which is subject to, and operates under, Federal or State laws relating to mutual savings bank."
+        hash "b2267f5609753d10b30194d05b6c8b3d7e2831bb3804af6112c08af07d30d1af"
+      }
+      hash "43e5b918d790d7bf2219e5936544edb8a7d286cde0a3038ca2c87b3175d9a136"
+    }
+    hash "2daf69275d83a9d834e332e7079f095d2f26f05d65da94abf87c82dd5c1d1edb"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 204" -> "/us/stat/68A/204"] "; " ["Pub. L. 87–834, § 6(f)" -> "/us/pl/87/834/s6/f"] ", Oct. 16, 1962, " ["76 Stat. 984" -> "/us/stat/76/984"] "; " ["Pub. L. 97–34, title II, § 245(a)" -> "/us/pl/97/34/tII/s245/a"] ", Aug. 13, 1981, " ["95 Stat. 255" -> "/us/stat/95/255"] ".)"
+  note "/us/usc/t26/s591/note/editorialNotes/pl.97.34/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1981—" ["Pub. L. 97–34" -> "/us/pl/97/34"] " designated existing provisions as subsec. (a), inserted heading “In general”, and added subsec. (b)."
+    p "1962—" ["Pub. L. 87–834" -> "/us/pl/87/834"] " included other savings institutions chartered and supervised as savings and loan or similar associations under Federal or State law, and authorized amounts paid as interest as a deduction."
+    hash "c5f7a9446b07e606182dd1ed2c1bc66f6597706c091151dc2c2db044b3da9dd9"
+  }
+  note "/us/usc/t26/s591/note/statutoryNotes/pl.97.34/effective-date-of-1981-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1981 Amendment"
+    p ["Pub. L. 97–34, title II, § 246(d)" -> "/us/pl/97/34/tII/s246/d"] ", Aug. 13, 1981, " ["95 Stat. 256" -> "/us/stat/95/256"] ", provided that:"
+    quoted "/us/pl/97/34/tII/s246/d" {
+      p "“The amendments made by section 245 [amending this section and " ["section 593 of this title" -> "/us/usc/t26/s593"] "] shall apply with respect to taxable years ending after the date of the enactment of this Act [Aug. 13, 1981].”"
+    }
+    hash "3f73a400b0fe9c1e7a6e3bcd6f2a285084d60c50de284cb47b062e8ffdc9d4cc"
+  }
+  definition "/us/usc/t26/s591/b" {
+    term "mutual savings bank"
+    kind includes
+    words "For purposes of this part"
+    region "/us/usc/t26/stA/ch1/schH/ptII"
+    basis restated
+  }
+  layers {
+    operative "2daf69275d83a9d834e332e7079f095d2f26f05d65da94abf87c82dd5c1d1edb"
+    enacted "abb3488c58036351868e1681ee1d6d80b97a9cec4b068d57072e19c70422916b"
+    editorial "e9cfd8edf232de19eba3466a1f9d75396b5f9964973e8e18c85261e952237f11"
+  }
+}

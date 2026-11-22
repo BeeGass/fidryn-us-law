@@ -1,0 +1,246 @@
+edition 2
+module "/us/usc/t7/s7911" {
+  within "/us/usc/t7/ch106/schI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7911" section {
+    num "7911" "§ 7911."
+    heading "Establishment of base acres and payment acres for a farm"
+    provision "/us/usc/t7/s7911/a" subsection {
+      num "a" "(a)"
+      heading "Election by owner of base acres calculation method"
+      provision "/us/usc/t7/s7911/a/1" paragraph {
+        num "1" "(1)"
+        heading "Alternative calculation methods"
+        chapeau "For the purpose of making direct payments and counter-cyclical payments with respect to a farm, the Secretary shall give an owner of the farm an opportunity to elect 1 of the following as the method by which the base acres of all covered commodities on the farm are to be determined:"
+        provision "/us/usc/t7/s7911/a/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "Subject to paragraphs (3) and (4), the 4-year average of the following:"
+          provision "/us/usc/t7/s7911/a/1/A/i" clause {
+            num "i" "(i)"
+            content "Acreage planted on the farm to covered commodities for harvest, grazing, haying, silage, or other similar purposes for the 1998 through 2001 crop years."
+            hash "95f95bae23c9c4b18837518249c50b61b7a65484e633600d30343a65d58828bf"
+          }
+          provision "/us/usc/t7/s7911/a/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "Any acreage on the farm that the producers were prevented from planting during the 1998 through 2001 crop years to covered commodities because of drought, flood, or other natural disaster, or other condition beyond the control of the producers, as determined by the Secretary."
+            hash "2fb0405e8359d03ac2a2d83c5afb0d6f6da54be53c788ce31086a252cdc558e8"
+          }
+          hash "40072689a0a0b7c05669bfeee3d5ec9c8b5ace57255537812dd03325a06e86d4"
+        }
+        provision "/us/usc/t7/s7911/a/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "Subject to paragraph (3), the sum of the following:"
+          provision "/us/usc/t7/s7911/a/1/B/i" clause {
+            num "i" "(i)"
+            content "The contract acreage (as defined in " ["section 7202 of this title" -> "/us/usc/t7/s7202"] ") used by the Secretary to calculate the fiscal year 2002 payment authorized under " ["section 7214 of this title" -> "/us/usc/t7/s7214"] " for the covered commodities on the farm."
+            hash "93c937b19420f878e1087c07d3fb65b841d3c375294f9042002523a7b1c9fd7a"
+          }
+          provision "/us/usc/t7/s7911/a/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "The 4-year average of eligible oilseed acreage on the farm for the 1998 through 2001 crop years, as determined by the Secretary under paragraph (2)."
+            hash "62a5b0851354031d87be350807d1725792a4ad28e9580927a04090528b3f144b"
+          }
+          hash "4ac1c70440c90e40f6d16e4856ba952091960db4ff718f4e1137971191d70db9"
+        }
+        hash "2c0de74d7f1984eb914cfb2186d85214bbe02d1d7c9a67f3e30a89425541bdde"
+      }
+      provision "/us/usc/t7/s7911/a/2" paragraph {
+        num "2" "(2)"
+        heading "Eligible oilseed acreage"
+        provision "/us/usc/t7/s7911/a/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Calculation"
+          chapeau "For purposes of paragraph (1)(B)(ii), the eligible acreage for each oilseed on a farm during each of the 1998 through 2001 crop years shall be determined in the manner provided in paragraph (1)(A), except that the total acreage for all oilseeds on the farm for a crop year may not exceed the difference between—"
+          provision "/us/usc/t7/s7911/a/2/A/i" clause {
+            num "i" "(i)"
+            content "the total acreage determined under paragraph (1)(A) for all covered commodities for that crop year; and"
+            hash "7f03ce020c50c1cbb360b97a624fff1be755c95301e0347a96270a8db6be8927"
+          }
+          provision "/us/usc/t7/s7911/a/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "the total contract acreage determined under paragraph (1)(B)(i)."
+            hash "5a84a1273c92427c6164b645eb7cd9550aa2eb665aebbae520c5dde2bd0aa92c"
+          }
+          hash "dde0677eef1fbb53db144da5b101ab30bec65ab6e8cc765ac64ff7936fe931bd"
+        }
+        provision "/us/usc/t7/s7911/a/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Effect of negative number"
+          content "If the subtraction performed under subparagraph (A) results in a negative number, the eligible oilseed acreage on the farm for that crop year shall be zero for purposes of determining the 4-year average."
+          hash "db1d2c9ac5b1b6e2f2b60b5821a795e66972ac0b4ab0191d688f56537062f99f"
+        }
+        provision "/us/usc/t7/s7911/a/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Offset of contract acreage"
+          content "The owner of a farm may increase the eligible acreage for an oilseed on the farm by reducing the contract acreage determined under paragraph (1)(B)(i) for 1 or more covered commodities on an acre-for-acre basis, except that the total base acreage for each oilseed on the farm may not exceed the 4-year average of each oilseed determined under paragraph (1)(B)(ii)."
+          hash "8d54ed2af8d968311e3eaf2c2418caf7a9785bb6dc45bc239e00740e2e5ae766"
+        }
+        hash "eb747ba0353af331fafe5b4a0af7ef00c433ffd8d3cfcb847af13a4e6d240adb"
+      }
+      provision "/us/usc/t7/s7911/a/3" paragraph {
+        num "3" "(3)"
+        heading "Inclusion of all 4 years in average"
+        content "For the purpose of determining a 4-year acreage average under this subsection for a farm, the Secretary shall not exclude any crop year in which a covered commodity was not planted."
+        hash "ea8548d31f7eaddfc3ec46881a4bb6ce419afc272a3bdc6307b9d8a5fb44d6b2"
+      }
+      provision "/us/usc/t7/s7911/a/4" paragraph {
+        num "4" "(4)"
+        heading "Treatment of multiple planting or prevented planting"
+        content "For the purpose of determining under paragraph (1)(A) the acreage on a farm that producers planted or were prevented from planting during the 1998 through 2001 crop years to covered commodities, if the acreage that was planted or prevented from being planted was devoted to another covered commodity in the same crop year (other than a covered commodity produced under an established practice of double cropping), the owner may elect the commodity to be used for that crop year in determining the 4-year average, but may not include both the initial commodity and the subsequent commodity."
+        hash "5162ac73b7d0d2c6e13af04972d67fe193916e1d68c1f9ec89fe69ecff744832"
+      }
+      hash "d60d5b16d70b57bb44963f336d3128765392fd1b5ad41ae58ad9919024d97f01"
+    }
+    provision "/us/usc/t7/s7911/b" subsection {
+      num "b" "(b)"
+      heading "Single election; time for election"
+      provision "/us/usc/t7/s7911/b/1" paragraph {
+        num "1" "(1)"
+        heading "Notice of election opportunity"
+        chapeau "As soon as practicable after May 13, 2002, the Secretary shall provide notice to owners of farms regarding their opportunity to make the election described in subsection (a). The notice shall include the following:"
+        provision "/us/usc/t7/s7911/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "Notice that the opportunity of an owner to make the election is being provided only once."
+          hash "949bda6f82db8888fdcc42a90dc07a2e50ccfc3597761e39036b83e6ec734bf3"
+        }
+        provision "/us/usc/t7/s7911/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "Information regarding the manner in which the election must be made and the time periods and manner in which notice of the election must be submitted to the Secretary."
+          hash "d517d34c713a967c8322d40e90a8afa8337e74eb5430b71ab9ab570022e027fe"
+        }
+        hash "563a0a67b753a0127442dff286a9f577188a1a412a1d219859c3b865468093f2"
+      }
+      provision "/us/usc/t7/s7911/b/2" paragraph {
+        num "2" "(2)"
+        heading "Election deadline"
+        content "Within the time period and in the manner prescribed pursuant to paragraph (1), the owner of a farm shall submit to the Secretary notice of the election made by the owner under subsection (a)."
+        hash "93c0fdcfc2ae057bcb9c8161cb5f9c8efd9acc45a18657e0671feec065787daa"
+      }
+      hash "b4d77275633440513f7f9977b94ab7e44927a1a64de58f17884b0a97b87976c8"
+    }
+    provision "/us/usc/t7/s7911/c" subsection {
+      num "c" "(c)"
+      heading "Effect of failure to make election"
+      content "If the owner of a farm fails to make the election under subsection (a) or fails to timely notify the Secretary of the election made, as required by subsection (b), the owner shall be deemed to have made the election described in subsection (a)(1)(B) to determine base acres for all covered commodities on the farm."
+      hash "a91db7f3f5c7145d788fbef8ed33eeba60028ba3713084a82d51145c34f01fe4"
+    }
+    provision "/us/usc/t7/s7911/d" subsection {
+      num "d" "(d)"
+      heading "Application of election to all covered commodities"
+      content "The election made under subparagraph (A) or (B) of subsection (a)(1), or deemed to be made under subsection (c), with respect to a farm shall apply to all of the covered commodities on the farm."
+      hash "e13ef3ca74197ada052295464480e96f36668ead577e0019be46890b31feef2e"
+    }
+    provision "/us/usc/t7/s7911/e" subsection {
+      num "e" "(e)"
+      heading "Treatment of conservation reserve contract acreage"
+      provision "/us/usc/t7/s7911/e/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "The Secretary shall provide for an adjustment, as appropriate, in the base acres for covered commodities for a farm whenever either of the following circumstances occurs:"
+        provision "/us/usc/t7/s7911/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "A conservation reserve contract entered into under section 1231 of the Food Security Act of 1985 (" ["16 U.S.C. 3831" -> "/us/usc/t16/s3831"] ") with respect to the farm expires or is voluntarily terminated."
+          hash "ebb8343b9dd8c69cbce8d571727d48448718ffac14c44dd1d52587202c65e7d4"
+        }
+        provision "/us/usc/t7/s7911/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "Cropland is released from coverage under a conservation reserve contract by the Secretary."
+          hash "6bc9f7b5e915c9a3c313ac906335f0a566dabd7dffe48aa0bf39f67a7b4610a0"
+        }
+        hash "4f6bcad821713d24c464c78f95ef1ddfb2c21053aecf4e7d2171ad53dc32e30c"
+      }
+      provision "/us/usc/t7/s7911/e/2" paragraph {
+        num "2" "(2)"
+        heading "Special payment rules"
+        content "For the crop year in which a base acres adjustment under paragraph (1) is first made, the owner of the farm shall elect to receive either direct payments and counter-cyclical payments with respect to the acreage added to the farm under this subsection or a prorated payment under the conservation reserve contract, but not both."
+        hash "0a07f8298c8b459f930d8b5613d0620485948742d1484af2471846a832cd18e0"
+      }
+      hash "28d88feb44224a5e99d4ed29ba799c82be1313b22b9bbe70d7a527699a9593de"
+    }
+    provision "/us/usc/t7/s7911/f" subsection {
+      num "f" "(f)"
+      heading "Payment acres"
+      content "The payment acres for a covered commodity on a farm shall be equal to 85 percent of the base acres for the covered commodity."
+      hash "4bf9cb1a8d9def76f883adc0e32a30059b08618f9a22d2f648dd5b22502ad6b5"
+    }
+    provision "/us/usc/t7/s7911/g" subsection {
+      num "g" "(g)"
+      heading "Prevention of excess base acres"
+      provision "/us/usc/t7/s7911/g/1" paragraph {
+        num "1" "(1)"
+        heading "Required reduction"
+        content "If the sum of the base acres for a farm, together with the acreage described in paragraph (2), exceeds the actual cropland acreage of the farm, the Secretary shall reduce the base acres for 1 or more covered commodities for the farm or the base acres for peanuts for the farm under subchapter III so that the sum of the base acres and acreage described in paragraph (2) does not exceed the actual cropland acreage of the farm."
+        hash "306ff167926a38a91e6c81d6033796c6e571f4b3cdbe6215d1c7cfff344f97cd"
+      }
+      provision "/us/usc/t7/s7911/g/2" paragraph {
+        num "2" "(2)"
+        heading "Other acreage"
+        chapeau "For purposes of paragraph (1), the Secretary shall include the following:"
+        provision "/us/usc/t7/s7911/g/2/A" subparagraph {
+          num "A" "(A)"
+          content "Any base acres for peanuts for the farm under subchapter III."
+          hash "145d759620e3990736368f7b7013785ff32d243c4674e22eccd937551923fbfc"
+        }
+        provision "/us/usc/t7/s7911/g/2/B" subparagraph {
+          num "B" "(B)"
+          content "Any acreage on the farm enrolled in the conservation reserve program or wetlands reserve program under chapter 1 of subtitle D of title XII of the Food Security Act of 1985 (" ["16 U.S.C. 3830" -> "/us/usc/t16/s3830"] " et seq.)."
+          hash "76862d7d4e84c38e45997091e0abf2df93788f77b734a5f4b69ef9a635a36c5b"
+        }
+        provision "/us/usc/t7/s7911/g/2/C" subparagraph {
+          num "C" "(C)"
+          content "Any other acreage on the farm enrolled in a conservation program for which payments are made in exchange for not producing an agricultural commodity on the acreage."
+          hash "e41a879cefa8420ca71eb7a048bbb751cd217adb13454e30612e0b8c4c567fdc"
+        }
+        hash "6d49d54cf5b3691c42bc05ef87086736a74905735e26ef5c3b172252615057d2"
+      }
+      provision "/us/usc/t7/s7911/g/3" paragraph {
+        num "3" "(3)"
+        heading "Selection of acres"
+        content "The Secretary shall give the owner of the farm the opportunity to select the base acres or the base acres for peanuts for the farm under subchapter III against which the reduction required by paragraph (1) will be made."
+        hash "68d8eedf2368cc3dcd713370a06d0f0ba2b840242fcb77b9ef49362ce731cbca"
+      }
+      provision "/us/usc/t7/s7911/g/4" paragraph {
+        num "4" "(4)"
+        heading "Exception for double-cropped acreage"
+        content "In applying paragraph (1), the Secretary shall make an exception in the case of double cropping, as determined by the Secretary."
+        hash "2b400109e53055fdcbf2cf78b4b892a54f0e9a7da2695228f3846bfaf9ee0c94"
+      }
+      provision "/us/usc/t7/s7911/g/5" paragraph {
+        num "5" "(5)"
+        heading "Coordinated application of requirements"
+        content "The Secretary shall take into account " ["section 7952(f) of this title" -> "/us/usc/t7/s7952/f"] " when applying the requirements of this subsection."
+        hash "4dc119077ed1429cbe22c2753bd8c0b2d726e8edb64b0b7a7ebd42487974d91e"
+      }
+      hash "b0466e0d568aa97a31939c00551e8ecc34962c86ba136c67bf4f9d834ba4d1b4"
+    }
+    provision "/us/usc/t7/s7911/h" subsection {
+      num "h" "(h)"
+      heading "Permanent reduction in base acres"
+      content "The owner of a farm may reduce, at any time, the base acres for any covered commodity for the farm. The reduction shall be permanent and made in the manner prescribed by the Secretary."
+      hash "d5d331af17132f0bda08e6372765aba8da90a7ec1261e594ed4fda3741dff1d4"
+    }
+    hash "f9640eba743b7972ca4eb5648febf87be53d440c06ea8e25721cc470baaeaca9"
+  }
+  credit "(" ["Pub. L. 107–171, title I, § 1101" -> "/us/pl/107/171/tI/s1101"] ", May 13, 2002, " ["116 Stat. 144" -> "/us/stat/116/144"] ".)"
+  note "/us/usc/t7/s7911/note/editorialNotes/pl.107.171/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Subchapter III, referred to in subsec. (g)(1), (2)(A), (3), was in the original “subtitle C”, meaning subtitle C (§§ 1301–1310) of title I of " ["Pub. L. 107–171" -> "/us/pl/107/171"] ", May 13, 2002, " ["116 Stat. 166" -> "/us/stat/116/166"] ", which is classified principally to subchapter III of this chapter. For complete classification of subtitle C to the Code, see References in Text note set out under " ["section 7951 of this title" -> "/us/usc/t7/s7951"] " and Tables."
+    p "The Food Security Act of 1985, referred to in subsec. (g)(2)(B), is " ["Pub. L. 99–198" -> "/us/pl/99/198"] ", Dec. 23, 1985, " ["99 Stat. 1354" -> "/us/stat/99/1354"] ". Chapter 1 of subtitle D of title XII of the Act is classified generally to part I (§ 3830 et seq.) of subchapter IV of chapter 58 of Title 16, Conservation. For complete classification of this Act to the Code, see Short Title of 1985 Amendment note set out under " ["section 1281 of this title" -> "/us/usc/t7/s1281"] " and Tables."
+    hash "44d925ab9ad0dd4d54562187b6320ebb1a325c211bf6931f6d4e7d82623e8820"
+  }
+  note "/us/usc/t7/s7911/note/statutoryNotes/pl.108.7/popcorn-acreage" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Popcorn Acreage"
+    p ["Pub. L. 108–7, div. A, title VII, § 767" -> "/us/pl/108/7/dA/tVII/s767"] ", Feb. 20, 2003, " ["117 Stat. 48" -> "/us/stat/117/48"] ", formerly set out as a note under this section, was transferred and is set out as a note under " ["section 9011 of this title" -> "/us/usc/t7/s9011"] "."
+    hash "bb21a95980f607380b2eb125ea32297317433639182c0cd6035d088f85ce3d44"
+  }
+  layers {
+    operative "f9640eba743b7972ca4eb5648febf87be53d440c06ea8e25721cc470baaeaca9"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2dc8dd34eebbb0429da21a63a638b6514e13569396635fccbc13bdcb70844825"
+  }
+}

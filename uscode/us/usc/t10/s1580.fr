@@ -1,0 +1,90 @@
+edition 2
+module "/us/usc/t10/s1580" {
+  within "/us/usc/t10/stA/ptII/ch81"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1580" section {
+    num "1580" "§ 1580."
+    heading "Emergency essential employees: designation"
+    provision "/us/usc/t10/s1580/a" subsection {
+      num "a" "(a)"
+      heading "Criteria for Designation.—"
+      chapeau "The Secretary of Defense or the Secretary of the military department concerned may designate as an emergency essential employee any employee of the Department of Defense, whether permanent or temporary, the duties of whose position meet all of the following criteria:"
+      provision "/us/usc/t10/s1580/a/1" paragraph {
+        num "1" "(1)"
+        content "It is the duty of the employee to provide immediate and continuing support for combat operations or to support maintenance and repair of combat essential systems of the armed forces."
+        hash "d65db0687fbf2f1ef97510bb2baaf23731d43f34cc42a8446b52b8f17b80c71f"
+      }
+      provision "/us/usc/t10/s1580/a/2" paragraph {
+        num "2" "(2)"
+        content "It is necessary for the employee to perform that duty in a combat zone after the evacuation of nonessential personnel, including any dependents of members of the armed forces, from the zone in connection with a war, a national emergency declared by Congress or the President, or the commencement of combat operations of the armed forces in the zone."
+        hash "06d00b1137917dfdd8ffe35808c085ab73904bb4fdb8774d43f98c1044b0ef3b"
+      }
+      provision "/us/usc/t10/s1580/a/3" paragraph {
+        num "3" "(3)"
+        content "It is impracticable to convert the employee’s position to a position authorized to be filled by a member of the armed forces because of a necessity for that duty to be performed without interruption."
+        hash "82a53e931cafbb66ef9f67bc637ea7badaa6ff3419dcf15fee9fe0fdcd9a589f"
+      }
+      hash "f8177573790a561156a4dba0982a57ae6e8ebc05195e81aa99a84955bbb263fc"
+    }
+    provision "/us/usc/t10/s1580/b" subsection {
+      num "b" "(b)"
+      heading "Eligibility of Employees of Nonappropriated Fund Instrumentalities.—"
+      content "A nonappropriated fund instrumentality employee is eligible for designation as an emergency essential employee under subsection (a)."
+      hash "b0337de189df0f9048ccdf25e9b63cd520ca75dcbe0eefeefe7c7682bb41d781"
+    }
+    provision "/us/usc/t10/s1580/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s1580/c/1" paragraph {
+        num "1" "(1)"
+        content "The term “combat zone” has the meaning given that term in section 112(c)(2) of the Internal Revenue Code of 1986."
+        hash "2af1a1e3909c06d6657fcf4599bcddc1068b09651ea4ce9ff3f1098604a6497d"
+      }
+      provision "/us/usc/t10/s1580/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “nonappropriated fund instrumentality employee” has the meaning given that term in " ["section 1587(a)(1) of this title" -> "/us/usc/t10/s1587/a/1"] "."
+        hash "5cdcd29a8018e04b4c1f4b8134f612514b6a43b9c71b5696e84d8776cbf86ee1"
+      }
+      hash "18fa30e55e97d8bdfa5985748fe41bc9688d680cc19ebc1ac7a3806070dd47fd"
+    }
+    hash "a6ea4ca8fbad91bcba48c12623727cbbf40c3f0067361f579f56f6373622505c"
+  }
+  credit "(Added " ["Pub. L. 106–65, div. A, title XI, § 1103(b)(1)" -> "/us/pl/106/65/dA/tXI/s1103/b/1"] ", Oct. 5, 1999, " ["113 Stat. 776" -> "/us/stat/113/776"] ".)"
+  note "/us/usc/t10/s1580/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 112(c)(2) of the Internal Revenue Code of 1986, referred to in subsec. (c)(1), is classified to " ["section 112(c)(2) of Title 26" -> "/us/usc/t26/s112/c/2"] ", Internal Revenue Code."
+    hash "5eb0f846b15b8eae00129ae886ead25f35c8d1ab92db540e5c8033718883aa05"
+  }
+  note "/us/usc/t10/s1580/note/editorialNotes/pl.87.651/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 1580, added " ["Pub. L. 87–651, title II, § 206(a)" -> "/us/pl/87/651/tII/s206/a"] ", Sept. 7, 1962, " ["76 Stat. 519" -> "/us/stat/76/519"] ", related to appointment of civilian employees by the Secretary of Defense, prior to repeal by " ["Pub. L. 89–554, § 8(a)" -> "/us/pl/89/554/s8/a"] ", Sept. 6, 1966, " ["80 Stat. 663" -> "/us/stat/80/663"] "."
+    hash "7228e75342913a34fc598a40c92bb42a334c6510e805fcba0ae8ee484eab47cb"
+  }
+  definition "/us/usc/t10/s1580/c/1" {
+    term "combat zone"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1580"
+    basis enacted
+    borrowed_words "section 112(c)(2) of the Internal Revenue Code of 1986"
+  }
+  definition "/us/usc/t10/s1580/c/2" {
+    term "nonappropriated fund instrumentality employee"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1580"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1587/a/1"
+  }
+  layers {
+    operative "a6ea4ca8fbad91bcba48c12623727cbbf40c3f0067361f579f56f6373622505c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "45dffb2f994cfdb23c64a88e0aa7a96b48c5bdb7772f7604c2f9230452a1e0f4"
+  }
+}

@@ -1,0 +1,71 @@
+edition 2
+module "/us/usc/t31/s6201" {
+  within "/us/usc/t31/stV/ch62"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s6201" section {
+    num "6201" "§ 6201."
+    heading "Definitions"
+    chapeau "As used in this chapter, the term—"
+    provision "/us/usc/t31/s6201/1" paragraph {
+      num "1" "(1)"
+      content "“Director” means the Director of the Office of Management and Budget;"
+      hash "e1bddfc400981b6bf75e3608b762f372fb26f98954796d12cb7225d0a476f98a"
+    }
+    provision "/us/usc/t31/s6201/2" paragraph {
+      num "2" "(2)"
+      content "“State” means any State, the Commonwealth of Puerto Rico, the District of Columbia, Guam, American Samoa, the Virgin Islands, the Government of the Northern Mariana Islands, and the Trust Territory of the Pacific Islands; and"
+      hash "9b2b4125a1595abdc8a37e4accfa1218ece67f47c1271f40a3b105296299f00f"
+    }
+    provision "/us/usc/t31/s6201/3" paragraph {
+      num "3" "(3)"
+      content "“municipality” means any subcounty unit of general local government that received Federal assistance in the fiscal year that is the subject of the report."
+      hash "d46a469557b5f6fbe68f18897cd264f9ef4bf4c4ddd71f3992336735b24869cb"
+    }
+    hash "22099947483f21c629258283a2bc2d3948b2a0a98739d18a2be341869034c327"
+  }
+  credit "(Added " ["Pub. L. 99–547, § 2(a)" -> "/us/pl/99/547/s2/a"] ", Oct. 27, 1986, " ["100 Stat. 3057" -> "/us/stat/100/3057"] ".)"
+  note "/us/usc/t31/s6201/note/statutoryNotes/pl.99.547/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 99–547, § 1" -> "/us/pl/99/547/s1"] ", Oct. 27, 1986, " ["100 Stat. 3057" -> "/us/stat/100/3057"] ", provided that:"
+    quoted "/us/pl/99/547/s1" {
+      p "“This Act [enacting this chapter, amending sections 6101 and 6102a of this title, enacting provisions set out as a note under " ["section 6102 of this title" -> "/us/usc/t31/s6102"] ", and repealing provisions set out as a note under " ["section 6102 of this title" -> "/us/usc/t31/s6102"] "] may be cited as the ‘Consolidated Federal Funds Report Amendments of 1985’.”"
+    }
+    hash "b56fc7fb7b70ffb4bef6dc0fa9a975a303b483d0ce6cd13d81705c3613869f6b"
+  }
+  note "/us/usc/t31/s6201/note/execDoc/nolaw/termination-of-trust-territory-of-the-pacific-islands" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Termination of Trust Territory of the Pacific Islands"
+    p "For termination of Trust Territory of the Pacific Islands, see note set out preceding " ["section 1681 of Title 48" -> "/us/usc/t48/s1681"] ", Territories and Insular Possessions."
+    hash "13c26c34cc723970871fea0d8283f19aab4574150b901e328016103b83c6ed6b"
+  }
+  definition "/us/usc/t31/s6201/1" {
+    term "Director"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t31/stV/ch62"
+    basis enacted
+  }
+  definition "/us/usc/t31/s6201/2" {
+    term "State"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t31/stV/ch62"
+    basis enacted
+  }
+  definition "/us/usc/t31/s6201/3" {
+    term "municipality"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t31/stV/ch62"
+    basis enacted
+  }
+  layers {
+    operative "22099947483f21c629258283a2bc2d3948b2a0a98739d18a2be341869034c327"
+    enacted "72a30516219d465ae67c56c8a91d5f3a5a04847005c91131c385d6fbde851e7d"
+    editorial "f9e0f57cc1c3fa1677393c2610049e6f016fea57d0173fb9cb9cf16058041b17"
+  }
+}

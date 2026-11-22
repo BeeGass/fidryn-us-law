@@ -1,0 +1,30 @@
+edition 2
+module "/us/usc/t10/stD/ptIII" {
+  within "/us/usc/t10/stD"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stD/ptIII" part {
+    num "III" "PART III—"
+    heading "TRAINING"
+    member "/us/usc/t10/stD/ptIII/ch951"
+    member "/us/usc/t10/stD/ptIII/ch953"
+    member "/us/usc/t10/stD/ptIII/ch957"
+    member "/us/usc/t10/stD/ptIII/ch959"
+    hash "b8dd66330ab2ec45e6fb5be244298de0d4fcb9a9bfa0d871bd6158c130de54e7"
+  }
+  note "/us/usc/t10/stD/ptIII/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232, div. A, title VIII, § 806(e)(2)" -> "/us/pl/115/232/dA/tVIII/s806/e/2"] ", Aug. 13, 2018, " ["132 Stat. 1834" -> "/us/stat/132/1834"] ", redesignated items for chapters 901 to 909 as 951 to 959 and redesignated section numbers 9301 to 9441 as 9401 to 9491."
+    p "2016—" ["Pub. L. 114–328, div. A, title XII, § 1241" -> "/us/pl/114/328/dA/tXII/s1241"] "(o)(8), Dec. 23, 2016, " ["130 Stat. 2512" -> "/us/stat/130/2512"] ", struck out item for chapter 905 “Aviation Leadership Program”."
+    p "1993—" ["Pub. L. 103–160, div. A, title XI, § 1178(c)" -> "/us/pl/103/160/dA/tXI/s1178/c"] ", Nov. 30, 1993, " ["107 Stat. 1769" -> "/us/stat/107/1769"] ", added item for chapter 905."
+    p "1964—" ["Pub. L. 88–647, title III, § 301(27)" -> "/us/pl/88/647/tIII/s301/27"] ", Oct. 13, 1964, " ["78 Stat. 1073" -> "/us/stat/78/1073"] ", struck out item for chapter 905."
+    hash "04fbc030c35ef7dde749145a3932e23404efaae6794055947bc0731def0ab020"
+  }
+  layers {
+    operative "b8dd66330ab2ec45e6fb5be244298de0d4fcb9a9bfa0d871bd6158c130de54e7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dabfce3fbc63ba8db9c8c42142f6292b767a96b78ef850b8ec1da8fa2a37da44"
+  }
+}

@@ -1,0 +1,54 @@
+edition 2
+module "/us/usc/t10/s7083" {
+  within "/us/usc/t10/stB/ptI/ch707"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s7083" section {
+    num "7083" "§ 7083."
+    heading "Public Affairs Specialty"
+    chapeau "There is a career field in the Army known as the Public Affairs Specialty. Members of the Army with the Public Affairs Specialty are—"
+    provision "/us/usc/t10/s7083/1" paragraph {
+      num "1" "(1)"
+      content "the Chief of Public Affairs;"
+      hash "69168e147cb8644063dc037512241f65916e02f8a29cc495ee037b0f03ef8fc8"
+    }
+    provision "/us/usc/t10/s7083/2" paragraph {
+      num "2" "(2)"
+      content "commissioned officers of the Army in the grade of major or above who are selected and specifically educated, trained, and experienced to perform as professional public affairs officers for the remainder of their careers; and"
+      hash "73ce3d80790eb6b3026ccd497e285146dc2be8b7e7ca8cd14d1acbc6e6ac34ff"
+    }
+    provision "/us/usc/t10/s7083/3" paragraph {
+      num "3" "(3)"
+      content "other members of the Army assigned to public affairs positions by the Secretary of the Army."
+      hash "f23ea4b3fd99703aa9470626e8c491fe5a93b524aae2c2e87c6ea54433f32214"
+    }
+    hash "55bf6292c5d77f488d12cf0efed9635a7f3189ddab71cd930d306b0d5860daf5"
+  }
+  credit "(Added " ["Pub. L. 105–85, div. A, title V, § 596(a)" -> "/us/pl/105/85/dA/tV/s596/a"] ", Nov. 18, 1997, " ["111 Stat. 1765" -> "/us/stat/111/1765"] ", § 3083; renumbered § 7083, " ["Pub. L. 115–232, div. A, title VIII, § 808(a)" -> "/us/pl/115/232/dA/tVIII/s808/a"] ", Aug. 13, 2018, " ["132 Stat. 1838" -> "/us/stat/132/1838"] ".)"
+  note "/us/usc/t10/s7083/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 7083 was renumbered " ["section 8583 of this title" -> "/us/usc/t10/s8583"] "."
+    hash "a611ea23af60ba9a3540f03bfe167c84d6e0e04a966ab72e519d87b1b2f87ad6"
+  }
+  note "/us/usc/t10/s7083/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 3083 of this title" -> "/us/usc/t10/s3083"] " as this section."
+    hash "9b077a862f78634838ae3d1dfce04111bb459a2243d5a92274debf806b340596"
+  }
+  note "/us/usc/t10/s7083/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  layers {
+    operative "55bf6292c5d77f488d12cf0efed9635a7f3189ddab71cd930d306b0d5860daf5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b00fae6711dbe6e32fde9f4e16695c52ad49a3752bbe22c21e3202dd9f31e55d"
+  }
+}

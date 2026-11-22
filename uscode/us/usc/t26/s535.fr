@@ -1,0 +1,453 @@
+edition 2
+module "/us/usc/t26/s535" {
+  within "/us/usc/t26/stA/ch1/schG/ptI"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s535" section {
+    num "535" "§ 535."
+    heading "Accumulated taxable income"
+    provision "/us/usc/t26/s535/a" subsection {
+      num "a" "(a)"
+      heading "Definition"
+      content "For purposes of this subtitle, the term “accumulated taxable income” means the taxable income, adjusted in the manner provided in subsection (b), minus the sum of the dividends paid deduction (as defined in section 561) and the accumulated earnings credit (as defined in subsection (c))."
+      hash "989813f23bf3934f39e312e874cc5b306d842309a6e44c1d1bdf64c47de78ad9"
+    }
+    provision "/us/usc/t26/s535/b" subsection {
+      num "b" "(b)"
+      heading "Adjustments to taxable income"
+      chapeau "For purposes of subsection (a), taxable income shall be adjusted as follows:"
+      provision "/us/usc/t26/s535/b/1" paragraph {
+        num "1" "(1)"
+        heading "Taxes"
+        content "There shall be allowed as a deduction Federal income and excess profits taxes and income, war profits, and excess profits taxes of foreign countries and possessions of the United States (to the extent not allowable as a deduction under section 275(a)(4)), accrued during the taxable year or deemed to be paid by a domestic corporation under section 960 for the taxable year, but not including the accumulated earnings tax imposed by section 531 or the personal holding company tax imposed by section 541."
+        hash "5a47c9ad38cf6cd229a46ce93e79a7ec3a18bc992e0d0e6a18619c186f9f955a"
+      }
+      provision "/us/usc/t26/s535/b/2" paragraph {
+        num "2" "(2)"
+        heading "Charitable contributions"
+        content "The deduction for charitable contributions provided under section 170 shall be allowed without regard to section 170(b)(2)."
+        hash "6dd3cb6cc1412dcff4a4c87a197dfb6dd1f4521d2a79d00247416ee9d7ccb9ef"
+      }
+      provision "/us/usc/t26/s535/b/3" paragraph {
+        num "3" "(3)"
+        heading "Special deductions disallowed"
+        content "The special deductions for corporations provided in part VIII (except section 248) of subchapter B (section 241 and following, relating to the deduction for dividends received by corporations, etc.) shall not be allowed."
+        hash "752c915078349c6cef0e67d32596e88068eccccdc7aeefbcbadeb01924017ff2"
+      }
+      provision "/us/usc/t26/s535/b/4" paragraph {
+        num "4" "(4)"
+        heading "Net operating loss"
+        content "The net operating loss deduction provided in section 172 shall not be allowed."
+        hash "620344e48b1bf8ec6732d1752ee51cb247fe48d2b1725fb7e8fef9e733a9ae22"
+      }
+      provision "/us/usc/t26/s535/b/5" paragraph {
+        num "5" "(5)"
+        heading "Capital losses"
+        provision "/us/usc/t26/s535/b/5/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "Except as provided in subparagraph (B), there shall be allowed as a deduction an amount equal to the net capital loss for the taxable year (determined without regard to paragraph (7)(A))."
+          hash "4bc7a4311ab835f634b6f5173791eb8d21d6712042385f4610f4c5ea8ca5452a"
+        }
+        provision "/us/usc/t26/s535/b/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Recapture of previous deductions for capital gains"
+          chapeau "The aggregate amount allowable as a deduction under subparagraph (A) for any taxable year shall be reduced by the lesser of—"
+          provision "/us/usc/t26/s535/b/5/B/i" clause {
+            num "i" "(i)"
+            content "the nonrecaptured capital gains deductions, or"
+            hash "0a4194739a44a09cba9b1f45be2eeaa2bc79abfcb42012a2659217bac517c682"
+          }
+          provision "/us/usc/t26/s535/b/5/B/ii" clause {
+            num "ii" "(ii)"
+            content "the amount of the accumulated earnings and profits of the corporation as of the close of the preceding taxable year."
+            hash "da2e420e6cb6e9106f0235e411c6468f166130a07a07160bb18acd0a4af36b96"
+          }
+          hash "3f793cbbf5fe3cff48acd71d89722b02c69b8b6e4454ff678b787efb04c98e4a"
+        }
+        provision "/us/usc/t26/s535/b/5/C" subparagraph {
+          num "C" "(C)"
+          heading "Nonrecaptured capital gains deductions"
+          chapeau "For purposes of subparagraph (B), the term “nonrecaptured capital gains deductions” means the excess of—"
+          provision "/us/usc/t26/s535/b/5/C/i" clause {
+            num "i" "(i)"
+            content "the aggregate amount allowable as a deduction under paragraph (6) for preceding taxable years beginning after July 18, 1984, over"
+            hash "508736160d4b87087e726a64d508f002f0f039a06fc639e2d197b91955a9b484"
+          }
+          provision "/us/usc/t26/s535/b/5/C/ii" clause {
+            num "ii" "(ii)"
+            content "the aggregate of the reductions under subparagraph (B) for preceding taxable years."
+            hash "eec994cb5c637de36884b22a41d0c1f0521c88a3a6ead9bb751ce6ab64810c37"
+          }
+          hash "e51ec640bea32aa9bad3704b08f223963efb9f5fec49b38ba07ee3a195ebd04b"
+        }
+        hash "c9978467fa54a2a1f8a98f65ec3db8e63ccb368b3ca0f62ce5a2d9948260cfc9"
+      }
+      provision "/us/usc/t26/s535/b/6" paragraph {
+        num "6" "(6)"
+        heading "Net capital gains"
+        provision "/us/usc/t26/s535/b/6/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          chapeau "There shall be allowed as a deduction—"
+          provision "/us/usc/t26/s535/b/6/A/i" clause {
+            num "i" "(i)"
+            content "the net capital gain for the taxable year (determined with the application of paragraph (7)), reduced by"
+            hash "eff8afd4ed5190a83da681cba05885134f638c407e89422a719dbc13ed24c1c2"
+          }
+          provision "/us/usc/t26/s535/b/6/A/ii" clause {
+            num "ii" "(ii)"
+            content "the taxes attributable to such net capital gain."
+            hash "55014ba1e069885e546f7b41001e9a93d4ae2f7476011b4d37a8861ae68131bf"
+          }
+          hash "409369a195f850ada205293e743562dd7a18398fdd8578347a53f2382eb52502"
+        }
+        provision "/us/usc/t26/s535/b/6/B" subparagraph {
+          num "B" "(B)"
+          heading "Attributable taxes"
+          chapeau "For purposes of subparagraph (A), the taxes attributable to the net capital gain shall be an amount equal to the difference between—"
+          provision "/us/usc/t26/s535/b/6/B/i" clause {
+            num "i" "(i)"
+            content "the taxes imposed by this subtitle (except the tax imposed by this part) for the taxable year, and"
+            hash "e7a5793d5fe607cc6cd5a58385c420cecfaa02e4a150b2e83b8e8e2d916e129e"
+          }
+          provision "/us/usc/t26/s535/b/6/B/ii" clause {
+            num "ii" "(ii)"
+            content "such taxes computed for such year without including in taxable income the net capital gain for the taxable year (determined without the application of paragraph (7))."
+            hash "a1520c7c921da8ceca5e604942409c604091b5ed8a54985aaa77136358ccdf8e"
+          }
+          hash "b747fb116676c1341f0a71dc7eeb861afae12b0f2ac3eeaf22a0a3966941a568"
+        }
+        hash "02d328006ac5190c7c3c1a86840ec1d0df880f19fbd66f587809ac0b4b766090"
+      }
+      provision "/us/usc/t26/s535/b/7" paragraph {
+        num "7" "(7)"
+        heading "Capital loss carryovers"
+        provision "/us/usc/t26/s535/b/7/A" subparagraph {
+          num "A" "(A)"
+          heading "Unlimited carryforward"
+          content "The net capital loss for any taxable year shall be treated as a short-term capital loss in the next taxable year."
+          hash "d64c8a4dd8742f7d0f6c88e595f33323ed8571c5fce7f94aa74438285e58ce68"
+        }
+        provision "/us/usc/t26/s535/b/7/B" subparagraph {
+          num "B" "(B)"
+          heading "Section 1212 inapplicable"
+          content "No allowance shall be made for the capital loss carryback or carryforward provided in section 1212."
+          hash "1b8449003f20f98bdd0441900d12fe25cdb054d6734f02f7a0cc60af91f27f0b"
+        }
+        hash "3b813ae5f9c9648e4db173e123a3a383247b191cd17e268c8e4794f6f1df65d9"
+      }
+      provision "/us/usc/t26/s535/b/8" paragraph {
+        num "8" "(8)"
+        heading "Special rules for mere holding or investment companies"
+        chapeau "In the case of a mere holding or investment company—"
+        provision "/us/usc/t26/s535/b/8/A" subparagraph {
+          num "A" "(A)"
+          heading "Capital loss deduction, etc., not allowed"
+          content "Paragraphs (5) and (7)(A) shall not apply."
+          hash "a932dbf279197a94d6514516cae326ace42aff05e7625b6bc920db8107b1f209"
+        }
+        provision "/us/usc/t26/s535/b/8/B" subparagraph {
+          num "B" "(B)"
+          heading "Deduction for certain offsets"
+          content "There shall be allowed as a deduction the net short-term capital gain for the taxable year to the extent such gain does not exceed the amount of any capital loss carryover to such taxable year under section 1212 (determined without regard to paragraph (7)(B))."
+          hash "e3ca7183a3ca3c1ba92124d8800ddf5d0ec5b8c217c03cf93b38287467d28edb"
+        }
+        provision "/us/usc/t26/s535/b/8/C" subparagraph {
+          num "C" "(C)"
+          heading "Earnings and profits"
+          content "For purposes of subchapter C, the accumulated earnings and profits at any time shall not be less than they would be if this subsection had applied to the computation of earnings and profits for all taxable years beginning after July 18, 1984."
+          hash "98f7028d3a3d463d767c83102b1a1775d58cb9a1c929011f9bd2d0b9e142880f"
+        }
+        hash "6c069df617146795ab6ce3d76fc0dad4a854311dc043d007ccdb0c124c4bc59c"
+      }
+      provision "/us/usc/t26/s535/b/9" paragraph {
+        num "9" "(9)"
+        heading "Special rule for capital gains and losses of foreign corporations"
+        content "In the case of a foreign corporation, paragraph (6) shall be applied by taking into account only gains and losses which are effectively connected with the conduct of a trade or business within the United States and are not exempt from tax under treaty."
+        hash "884312570f2cf211c4e037ae64b2025ac7aa078913cca65b0ee725585302a6ca"
+      }
+      provision "/us/usc/t26/s535/b/10" paragraph {
+        num "10" "(10)"
+        heading "Controlled foreign corporations"
+        content "There shall be allowed as a deduction the amount of the corporation’s income for the taxable year which is included in the gross income of a United States shareholder under section 951(a). In the case of any corporation the accumulated taxable income of which would (but for this sentence) be determined without allowance of any deductions, the deduction under this paragraph shall be allowed and shall be appropriately adjusted to take into account any deductions which reduced such inclusion."
+        hash "414c7659e3cdb464f880a1f729db3a389ff10d87be1077aa10d8e042708b4a27"
+      }
+      hash "e436acd02fb78ea8004005676b5118e40b81e9942c8a7bedcf4682bc8ed120a7"
+    }
+    provision "/us/usc/t26/s535/c" subsection {
+      num "c" "(c)"
+      heading "Accumulated earnings credit"
+      provision "/us/usc/t26/s535/c/1" paragraph {
+        num "1" "(1)"
+        heading "General rule"
+        content "For purposes of subsection (a), in the case of a corporation other than a mere holding or investment company the accumulated earnings credit is (A) an amount equal to such part of the earnings and profits for the taxable year as are retained for the reasonable needs of the business, minus (B) the deduction allowed by subsection (b)(6). For purposes of this paragraph, the amount of the earnings and profits for the taxable year which are retained is the amount by which the earnings and profits for the taxable year exceed the dividends paid deduction (as defined in section 561) for such year."
+        hash "380e0fae7073d1555895a9afa31f6f80c49baaa785d95f5c0a6f16743e07c815"
+      }
+      provision "/us/usc/t26/s535/c/2" paragraph {
+        num "2" "(2)"
+        heading "Minimum credit"
+        provision "/us/usc/t26/s535/c/2/A" subparagraph {
+          num "A" "(A)"
+          heading "In general"
+          content "The credit allowable under paragraph (1) shall in no case be less than the amount by which $250,000 exceeds the accumulated earnings and profits of the corporation at the close of the preceding taxable year."
+          hash "9436ac2ba0ef6e38ea5f65d4fccb7cde237597e350fc51afddb765a299815492"
+        }
+        provision "/us/usc/t26/s535/c/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Certain service corporations"
+          content "In the case of a corporation the principal function of which is the performance of services in the field of health, law, engineering, architecture, accounting, actuarial science, performing arts, or consulting, subparagraph (A) shall be applied by substituting “$150,000” for “$250,000”."
+          hash "3d929abf54499cf1791e40a9edd12431d5f8a4bca5089b7273608e4006a75188"
+        }
+        hash "9d986c671828b021d7dff0abd09b98e7548207ff90993e69c8dfa2d3b25f619c"
+      }
+      provision "/us/usc/t26/s535/c/3" paragraph {
+        num "3" "(3)"
+        heading "Holding and investment companies"
+        content "In the case of a corporation which is a mere holding or investment company, the accumulated earnings credit is the amount (if any) by which $250,000 exceeds the accumulated earnings and profits of the corporation at the close of the preceding taxable year."
+        hash "48d435c4f95bf839bf3f7e384c92dead19dda4eb47641172c47bf1f71bd7fa4b"
+      }
+      provision "/us/usc/t26/s535/c/4" paragraph {
+        num "4" "(4)"
+        heading "Accumulated earnings and profits"
+        content "For purposes of paragraphs (2) and (3), the accumulated earnings and profits at the close of the preceding taxable year shall be reduced by the dividends which under section 563(a) (relating to dividends paid after the close of the taxable year) are considered as paid during such taxable year."
+        hash "1f953b8bd8f41e2bb1f5a82928219054c275981496c005a5b6f118e0e8aa809d"
+      }
+      provision "/us/usc/t26/s535/c/5" paragraph {
+        num "5" "(5)"
+        heading "Cross reference"
+        content "For limitation on credit provided in paragraph (2) or (3) in the case of certain controlled corporations, see section 1561."
+        hash "593e6597853aa2d341ec92ebf56ff6473c333535bdefa5f8c9a647960a7196fa"
+      }
+      hash "5af05bf2a415a745f463b365f977f25f9cd2dbfd495532896eca87964fafb8a8"
+    }
+    provision "/us/usc/t26/s535/d" subsection {
+      num "d" "(d)"
+      heading "Income distributed to United States-owned foreign corporation retains United States connection"
+      provision "/us/usc/t26/s535/d/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "For purposes of this part, if 10 percent or more of the earnings and profits of any foreign corporation for any taxable year—"
+        provision "/us/usc/t26/s535/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "is derived from sources within the United States, or"
+          hash "a27ba7065258c7d971a7925603e68bf515b10a0f6c87094c9c625224a0b0e386"
+        }
+        provision "/us/usc/t26/s535/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "is effectively connected with the conduct of a trade or business within the United States,"
+          hash "43d45415e5b1b9030c002e7163e655e675d2628ecd4a9e2c7cba01c4855f6bd5"
+        }
+        continuation "any distribution out of such earnings and profits (and any interest payment) received (directly or through 1 or more other entities) by a United States-owned foreign corporation shall be treated as derived by such corporation from sources within the United States."
+        hash "1b2bcdfcc861bfef232c0ded9872ab1f3711b03b3a1b966adc59f1957be89838"
+      }
+      provision "/us/usc/t26/s535/d/2" paragraph {
+        num "2" "(2)"
+        heading "United States-owned foreign corporation"
+        content "The term “United States-owned foreign corporation” has the meaning given to such term by section 904(h)(6)."
+        hash "6bc66aa38ea6d2c0afeb392b368ab14524ec152eb6b1ca0c9ab18adc7a54119b"
+      }
+      hash "791ad76dae51f01f9c0ae09223fbf825da01d882efd4d19f20565ecd43103f0b"
+    }
+    hash "eca8205b3456305ef09466f2f263d4827702e38c610b4e7743ee26f66d1e5d70"
+  }
+  credit "(" ["Aug. 16, 1954, ch. 736" -> "/us/act/1954-08-16/ch736"] ", " ["68A Stat. 180" -> "/us/stat/68A/180"] "; " ["Pub. L. 85–866, title I, § 31" -> "/us/pl/85/866/tI/s31"] ", title II, § 205(a), Sept. 2, 1958, " ["72 Stat. 1631" -> "/us/stat/72/1631"] ", 1680; " ["Pub. L. 87–403, § 3(b)" -> "/us/pl/87/403/s3/b"] ", Feb. 2, 1962, " ["76 Stat. 6" -> "/us/stat/76/6"] "; " ["Pub. L. 87–834, § 9(d)(2)" -> "/us/pl/87/834/s9/d/2"] ", Oct. 16, 1962, " ["76 Stat. 1001" -> "/us/stat/76/1001"] "; " ["Pub. L. 88–272, title II, § 207(b)(4)" -> "/us/pl/88/272/tII/s207/b/4"] ", Feb. 26, 1964, " ["78 Stat. 42" -> "/us/stat/78/42"] "; " ["Pub. L. 91–172, title IV, § 401(b)(2)(C)" -> "/us/pl/91/172/tIV/s401/b/2/C"] ", title V, § 512(f)(5), (6), Dec. 30, 1969, " ["83 Stat. 602" -> "/us/stat/83/602"] ", 641; " ["Pub. L. 94–12, title III, § 304(a)" -> "/us/pl/94/12/tIII/s304/a"] ", Mar. 29, 1975, " ["89 Stat. 45" -> "/us/stat/89/45"] "; " ["Pub. L. 94–455, title X, § 1033(b)(3)" -> "/us/pl/94/455/tX/s1033/b/3"] ", title XIX, §§ 1901(a)(74), (b)(20)(A), (32)(C), (33)(D), 1906(b)(13)(A), Oct. 4, 1976, " ["90 Stat. 1628" -> "/us/stat/90/1628"] ", 1777, 1797, 1800, 1801, 1834; " ["Pub. L. 97–34, title II, § 232(a)" -> "/us/pl/97/34/tII/s232/a"] ", (b)(1), Aug. 13, 1981, " ["95 Stat. 250" -> "/us/stat/95/250"] "; " ["Pub. L. 98–369, div. A, title I" -> "/us/pl/98/369/dA/tI"] ", §§ 58(b), 125(a), July 18, 1984, " ["98 Stat. 575" -> "/us/stat/98/575"] ", 647; " ["Pub. L. 99–514, title XII, § 1225(a)" -> "/us/pl/99/514/tXII/s1225/a"] ", title XVIII, § 1899A(17), Oct. 22, 1986, " ["100 Stat. 2558" -> "/us/stat/100/2558"] ", 2959; " ["Pub. L. 101–508, title XI, § 11801(c)(18)" -> "/us/pl/101/508/tXI/s11801/c/18"] ", Nov. 5, 1990, " ["104 Stat. 1388–528" -> "/us/stat/104/1388-528"] "; " ["Pub. L. 108–357, title IV, § 402(b)(1)" -> "/us/pl/108/357/tIV/s402/b/1"] ", Oct. 22, 2004, " ["118 Stat. 1492" -> "/us/stat/118/1492"] "; " ["Pub. L. 109–135, title IV, § 403(n)(2)" -> "/us/pl/109/135/tIV/s403/n/2"] ", Dec. 21, 2005, " ["119 Stat. 2626" -> "/us/stat/119/2626"] "; " ["Pub. L. 113–295, div. A, title II, § 221(a)(64)" -> "/us/pl/113/295/dA/tII/s221/a/64"] ", Dec. 19, 2014, " ["128 Stat. 4048" -> "/us/stat/128/4048"] "; " ["Pub. L. 115–97, title I" -> "/us/pl/115/97/tI"] ", §§ 13001(b)(5)(B), 14301(c)(4), Dec. 22, 2017, " ["131 Stat. 2098" -> "/us/stat/131/2098"] ", 2222.)"
+  note "/us/usc/t26/s535/note/editorialNotes/pl.115.97/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Subsec. (b)(1). " ["Pub. L. 115–97, § 14301(c)(4)" -> "/us/pl/115/97/s14301/c/4"] ", substituted “section 960” for “section 902(a) or 960(a)(1)”."
+    p "Subsec. (c)(5). " ["Pub. L. 115–97, § 13001(b)(5)(B)" -> "/us/pl/115/97/s13001/b/5/B"] ", amended par. (5) generally. Prior to amendment, text read as follows: “For denial of credit provided in paragraph (2) or (3) where multiple corporations are formed to avoid tax, see section 1551, and for limitation on such credit in the case of certain controlled corporations, see section 1561.”"
+    p "2014—Subsec. (b)(1). " ["Pub. L. 113–295" -> "/us/pl/113/295"] " substituted “section 531 or the personal holding company tax imposed by section 541.” for “section 531, the personal holding company tax imposed by section 541, or the taxes imposed by corresponding sections of a prior income tax law.”"
+    p "2005—Subsec. (b)(10). " ["Pub. L. 109–135" -> "/us/pl/109/135"] " added par. (10)."
+    p "2004—Subsec. (d)(2). " ["Pub. L. 108–357" -> "/us/pl/108/357"] " substituted “section 904(h)(6)” for “section 904(g)(6)”."
+    p "1990—Subsec. (c)(5). " ["Pub. L. 101–508" -> "/us/pl/101/508"] " substituted “section 1561” for “sections 1561 and 1564”."
+    p "1986—Subsec. (b)(5)(C)(i), (8)(C). " ["Pub. L. 99–514, § 1899A(17)" -> "/us/pl/99/514/s1899A/17"] ", substituted “July 18, 1984” for “the date of the enactment of the Tax Reform Act of 1984”."
+    p "Subsec. (b)(9). " ["Pub. L. 99–514, § 1225(a)" -> "/us/pl/99/514/s1225/a"] ", added par. (9)."
+    p "1984—Subsec. (b)(5). " ["Pub. L. 98–369, § 58(b)" -> "/us/pl/98/369/s58/b"] ", designated existing provisions as subpar. (A), substituted “Except as provided in subparagraph (B), there shall be allowed as a deduction an amount equal to the net capital loss for the taxable year (determined without regard to paragraph (7)(A)” for “There shall be allowed as deductions losses from sales or exchanges of capital assets during the taxable year which are disallowed as deductions under section 1211(a)” in subpar. (A) as so redesignated, and added subpars. (B) and (C)."
+    p "Subsec. (b)(6). " ["Pub. L. 98–369, § 58(b)" -> "/us/pl/98/369/s58/b"] ", divided existing par. (6) into subpars. (A) and (B) and substituted references to the application of paragraph (7) for references to capital loss carryback and carryover provided in section 1212."
+    p "Subsec. (b)(7). " ["Pub. L. 98–369, § 58(b)" -> "/us/pl/98/369/s58/b"] ", substituted “Capital loss carryovers” for “Capital loss” in heading, redesignated existing provisions as subpar. (B), and added subpar. (A)."
+    p "Subsec. (b)(8). " ["Pub. L. 98–369, § 58(b)" -> "/us/pl/98/369/s58/b"] ", added par. (8)."
+    p "Subsec. (d). " ["Pub. L. 98–369, § 125(a)" -> "/us/pl/98/369/s125/a"] ", added subsec. (d)."
+    p "1981—Subsec. (c)(2). " ["Pub. L. 97–34, § 232(a)" -> "/us/pl/97/34/s232/a"] ", designated existing provisions as subpar. (A), substituted “$250,000” for “$150,000”, and added subpar. (B)."
+    p "Subsec. (c)(3). " ["Pub. L. 97–34, § 232(b)(1)" -> "/us/pl/97/34/s232/b/1"] ", substituted “$250,000” for “$150,000”."
+    p "1976—Subsec. (b)(1). " ["Pub. L. 94–455" -> "/us/pl/94/455"] ", §§ 1033(b)(3), 1901(a)(74), struck out “(other than the excess profits tax imposed by subchapter E of chapter 2 of the Internal Revenue Code of 1939 for taxable years beginning after December 31, 1940)” after “income and excess profits taxes”, and substituted “section 902(a) or 960(a)(1)” for “section 902(a)(1) or 960(a)(1)(C)” after “domestic corporation under”."
+    p "Subsec. (b)(6). " ["Pub. L. 94–455, § 1901(b)(33)(D)" -> "/us/pl/94/455/s1901/b/33/D"] ", substituted “Net” for “Long-term” after “(6)”."
+    p "Subsec. (b)(8). " ["Pub. L. 94–455, § 1901(b)(20)(A)" -> "/us/pl/94/455/s1901/b/20/A"] ", struck out par. (8) relating to allowance of deduction by bank affiliates."
+    p "Subsec. (b)(9), (10). " ["Pub. L. 94–455, § 1901(b)(32)(C)" -> "/us/pl/94/455/s1901/b/32/C"] ", struck out par. (9) relating to allowance of deduction for distributions of divested stock, and struck out par. (10) relating to special adjustment on disposition of antitrust stock received as a dividend."
+    p "1975—Subsec. (c)(2), (3). " ["Pub. L. 94–12" -> "/us/pl/94/12"] " substituted “$150,000” for “$100,000”."
+    p "1969—Subsec. (b)(6). " ["Pub. L. 91–172, § 512(f)(5)" -> "/us/pl/91/172/s512/f/5"] ", substituted “capital loss carryback or carryover” for “capital loss carryover” and “capital loss carryback and carryover” for “capital loss carryover” in subpar. (B)."
+    p "Subsec. (b)(7). " ["Pub. L. 91–172, § 512(f)(6)" -> "/us/pl/91/172/s512/f/6"] ", substituted “Capital loss” for “Capital loss carryover” in heading and “capital loss carryback or carryover” for “capital loss carryover” in text."
+    p "Subsec. (c)(5). " ["Pub. L. 91–172, § 401(b)(2)(C)" -> "/us/pl/91/172/s401/b/2/C"] ", substituted “section 1551, and for limitation on such credit in the case of certain controlled corporations, see sections 1561 and 1564” for “section 1551”."
+    p "1964—Subsec. (b)(1). " ["Pub. L. 88–272" -> "/us/pl/88/272"] " substituted “section 275(a)(4)” for “section 164(b)(6)”."
+    p "1962—Subsec. (b)(1). " ["Pub. L. 87–834" -> "/us/pl/87/834"] " substituted “accrued during the taxable year or deemed to be paid by a domestic corporation under section 902(a)(1) or 960(a)(1)(C) for the taxable year” for “accrued during the taxable year”."
+    p "Subsec. (b)(9), (10). " ["Pub. L. 87–403" -> "/us/pl/87/403"] " added pars. (9) and (10)."
+    p "1958—Subsec. (b)(2). " ["Pub. L. 85–866, § 31(a)" -> "/us/pl/85/866/s31/a"] ", struck out “the limitation in” after “without regard to”."
+    p "Subsec. (b)(6)(B). " ["Pub. L. 85–866, § 31(a)" -> "/us/pl/85/866/s31/a"] ", substituted “in taxable income the excess of the net long-term capital gain for the taxable year over the net short-term capital loss for such year (determined without regard to the capital loss carryover provided in section 1212)” for “such excess in taxable income”."
+    p "Subsec. (c)(2), (3). " ["Pub. L. 85–866, § 205(a)" -> "/us/pl/85/866/s205/a"] ", substituted “$100,000” for “$60,000”."
+    hash "28b31a12c46dc7468969de8f923632bebd2c5099edea91d66378fe87808e5acd"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.115.97/effective-date-of-2017-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2017 Amendment"
+    p "Amendment by " ["section 13001(b)(5)(B) of Pub. L. 115–97" -> "/us/pl/115/97/s13001/b/5/B"] " applicable to taxable years beginning after Dec. 31, 2017, see " ["section 13001(c)(1) of Pub. L. 115–97" -> "/us/pl/115/97/s13001/c/1"] ", set out as a note under " ["section 11 of this title" -> "/us/usc/t26/s11"] "."
+    p "Amendment by " ["section 14301(c)(4) of Pub. L. 115–97" -> "/us/pl/115/97/s14301/c/4"] " applicable to taxable years of foreign corporations beginning after Dec. 31, 2017, and to taxable years of United States shareholders in which or with which such taxable years of foreign corporations end, see " ["section 14301(d) of Pub. L. 115–97" -> "/us/pl/115/97/s14301/d"] ", set out as a note under " ["section 78 of this title" -> "/us/usc/t26/s78"] "."
+    hash "f3c8610a95a9fbaebab758f0ea43590c3cfc0a6d01d2a8692d1364ff4ea367c1"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.113.295/effective-date-of-2014-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2014 Amendment"
+    p "Amendment by " ["Pub. L. 113–295" -> "/us/pl/113/295"] " effective Dec. 19, 2014, subject to a savings provision, see " ["section 221(b) of Pub. L. 113–295" -> "/us/pl/113/295/s221/b"] ", set out as a note under " ["section 1 of this title" -> "/us/usc/t26/s1"] "."
+    hash "e6d4e912fee5b45ed8db1047dd3d0df3288011bf664fb593548376ee977f78bf"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.109.135/effective-date-of-2005-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2005 Amendment"
+    p "Amendment by " ["Pub. L. 109–135" -> "/us/pl/109/135"] " effective as if included in the provision of the American Jobs Creation Act of 2004, " ["Pub. L. 108–357" -> "/us/pl/108/357"] ", to which such amendment relates, see " ["section 403(nn) of Pub. L. 109–135" -> "/us/pl/109/135/s403/nn"] ", set out as a note under " ["section 26 of this title" -> "/us/usc/t26/s26"] "."
+    hash "4e94afce9c1d9c3a9a0e846ca7e301fed31fda78bac235f152a09f9aa1006459"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.108.357/effective-date-of-2004-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2004 Amendment"
+    p ["Pub. L. 108–357, title IV, § 402(c)" -> "/us/pl/108/357/tIV/s402/c"] ", Oct. 22, 2004, " ["118 Stat. 1492" -> "/us/stat/118/1492"] ", provided that:"
+    quoted "/us/pl/108/357/tIV/s402/c" {
+      p "“The amendments made by this section [amending this section and sections 904 and 936 of this title] shall apply to losses for taxable years beginning after December 31, 2006.”"
+    }
+    hash "14fdcc1d04b0f2dba4f817b6288195d5c576d454dd5027a03f3c7808beb170f7"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.100.647/effective-date-of-1986-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1986 Amendment"
+    p ["Pub. L. 99–514, title XII, § 1225(c)" -> "/us/pl/99/514/tXII/s1225/c"] ", Oct. 22, 1986, " ["100 Stat. 2559" -> "/us/stat/100/2559"] ", as amended by " ["Pub. L. 100–647, title I, § 1012(k)" -> "/us/pl/100/647/tI/s1012/k"] ", Nov. 10, 1988, " ["102 Stat. 3513" -> "/us/stat/102/3513"] ", provided that:"
+    quoted "/us/pl/100/647/tI/s1012/k" {
+      p "“The amendments made by this section [amending this section and " ["section 545 of this title" -> "/us/usc/t26/s545"] "] shall apply to gains and losses realized on or after January 1, 1986.”"
+    }
+    hash "4ffb6638f21b705c99443f443b76c7b1701f4de911285e660c6953ccb1591eb8"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.99.514/effective-date-of-1984-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1984 Amendment"
+    p "Amendment by " ["section 58(b) of Pub. L. 98–369" -> "/us/pl/98/369/s58/b"] " applicable to taxable years beginning after July 18, 1984, see " ["section 58(c) of Pub. L. 98–369" -> "/us/pl/98/369/s58/c"] ", set out as a note under " ["section 532 of this title" -> "/us/usc/t26/s532"] "."
+    p ["Pub. L. 98–369, div. A, title I, § 125(b)" -> "/us/pl/98/369/dA/tI/s125/b"] ", July 18, 1984, " ["98 Stat. 647" -> "/us/stat/98/647"] ", as amended by " ["Pub. L. 99–514, § 2" -> "/us/pl/99/514/s2"] ", Oct. 22, 1986, " ["100 Stat. 2095" -> "/us/stat/100/2095"] ", provided that:"
+    quoted "/us/pl/99/514/s2" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "In general.—"
+        content "Except as provided in paragraph (2), the amendment made by subsection (a) [amending this section] shall apply to distributions and interest payments received by a United States-owned foreign corporation (within the meaning of section 535(d) of the Internal Revenue Code of 1986 [formerly I.R.C. 1954]) on or after May 23, 1983, in taxable years ending on or after such date."
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Corporations in existence on may 23, 1983.—"
+        content "In the case of a United States-owned foreign corporation (as so defined) in existence on May 23, 1983, the amendment made by subsection (a) shall apply to taxable years beginning after December 31, 1984.”"
+      }
+    }
+    hash "45d063ce322d037e131caed02c956da44ce26ffbb394fca31e8df3f6791239ef"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.97.34/effective-date-of-1981-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1981 Amendment"
+    p ["Pub. L. 97–34, title II, § 232(c)" -> "/us/pl/97/34/tII/s232/c"] ", Aug. 13, 1981, " ["95 Stat. 250" -> "/us/stat/95/250"] ", provided that:"
+    quoted "/us/pl/97/34/tII/s232/c" {
+      p "“The amendments made by this section [amending this section and sections 243, 1551, and 1561 of this title] shall apply to taxable years beginning after December 31, 1981.”"
+    }
+    hash "f743b92c64cbd4d95151c1e5f14ad3425e41e6244e87dfa9e38bbeb9a7b78b2b"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.94.455/effective-date-of-1976-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1976 Amendment"
+    p "For effective date of amendment by " ["section 1033(b)(3) of Pub. L. 94–455" -> "/us/pl/94/455/s1033/b/3"] ", see " ["section 1033(c) of Pub. L. 94–455" -> "/us/pl/94/455/s1033/c"] ", set out as a note under " ["section 960 of this title" -> "/us/usc/t26/s960"] "."
+    p "Amendment by section 1901(a)(74), (b)(20)(A), (32)(C), (33)(D) of " ["Pub. L. 94–455" -> "/us/pl/94/455"] " applicable with respect to taxable years beginning after Dec. 31, 1976, see " ["section 1901(d) of Pub. L. 94–455" -> "/us/pl/94/455/s1901/d"] ", set out as a note under " ["section 2 of this title" -> "/us/usc/t26/s2"] "."
+    hash "554bc2638c7f7410c95e9b3db8dda65865b31da7a0ad6edcdce12f0969d5bec9"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.94.12/effective-date-of-1975-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1975 Amendment"
+    p ["Pub. L. 94–12, title III, § 305(c)" -> "/us/pl/94/12/tIII/s305/c"] ", Mar. 29, 1975, " ["89 Stat. 45" -> "/us/stat/89/45"] ", provided that:"
+    quoted "/us/pl/94/12/tIII/s305/c" {
+      p "“The amendments made by section 304 [amending this section and sections 243, 1551, and 1561 of this title] apply to taxable years beginning after December 31, 1974.”"
+    }
+    hash "02178cc615c69dffa023522131ca4126e7a73a57ff67566550cd3cc8aa993a06"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.91.172/effective-date-of-1969-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1969 Amendment"
+    p "Amendment by " ["section 401(b)(2)(C) of Pub. L. 91–172" -> "/us/pl/91/172/s401/b/2/C"] " applicable with respect to taxable years beginning after Dec. 31, 1969, see " ["section 401(h)(2) of Pub. L. 91–172" -> "/us/pl/91/172/s401/h/2"] ", set out as a note under " ["section 1561 of this title" -> "/us/usc/t26/s1561"] "."
+    p "Amendment by section 512(f)(5), (6) of " ["Pub. L. 91–172" -> "/us/pl/91/172"] " applicable with respect to net capital losses sustained in taxable years beginning after Dec. 31, 1969, see " ["section 512(g) of Pub. L. 91–172" -> "/us/pl/91/172/s512/g"] ", set out as a note under " ["section 1212 of this title" -> "/us/usc/t26/s1212"] "."
+    hash "436c1a8deb459f29eadf5640d5efe06de3c63bb2b533173abfe6f756e6e15057"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.88.272/effective-date-of-1964-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1964 Amendment"
+    p "Amendment by " ["Pub. L. 88–272" -> "/us/pl/88/272"] " applicable to taxable years beginning after Dec. 31, 1963, see " ["section 207(c) of Pub. L. 88–272" -> "/us/pl/88/272/s207/c"] ", set out as a note under " ["section 164 of this title" -> "/us/usc/t26/s164"] "."
+    hash "ff60b0bc907129cc6f4b05e3454ff7a227ba5e90821191c64be81b6cf6f0b524"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.87.834/effective-date-of-1962-amendments" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1962 Amendments"
+    p "Amendment by " ["Pub. L. 87–834" -> "/us/pl/87/834"] " applicable in respect of any distribution received by a domestic corporation after Dec. 31, 1964, and in respect of any distribution received by a domestic corporation before Jan. 1, 1965, in a taxable year of such corporation beginning after Dec. 31, 1962, but only to the extent that such distribution is made out of the accumulated profits of a foreign corporation for a taxable year (of such foreign corporation) beginning after Dec. 31, 1962, see " ["section 9(e) of Pub. L. 87–834" -> "/us/pl/87/834/s9/e"] ", set out as an Effective Date note under " ["section 78 of this title" -> "/us/usc/t26/s78"] "."
+    p "Amendment by " ["Pub. L. 87–403" -> "/us/pl/87/403"] " applicable only with respect to distributions made after Feb. 2, 1962, see " ["section 3(g) of Pub. L. 87–403" -> "/us/pl/87/403/s3/g"] ", set out as a note under " ["section 312 of this title" -> "/us/usc/t26/s312"] "."
+    hash "525644270372f2b0bdf646bd4802de4eb255b4ca098a8b72f2f974dfa8fe7408"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.85.866/effective-date-of-1958-amendment" enacted {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1958 Amendment"
+    p "Amendment by " ["section 31 of Pub. L. 85–866" -> "/us/pl/85/866/s31"] " applicable to taxable years beginning after Dec. 31, 1953, and ending after Aug. 16, 1954, see " ["section 1(c)(1) of Pub. L. 85–866" -> "/us/pl/85/866/s1/c/1"] ", set out as a note under " ["section 165 of this title" -> "/us/usc/t26/s165"] "."
+    p ["Pub. L. 85–866, title II, § 205(b)" -> "/us/pl/85/866/tII/s205/b"] ", Sept. 2, 1958, " ["72 Stat. 1680" -> "/us/stat/72/1680"] ", provided that:"
+    quoted "/us/pl/85/866/tII/s205/b" {
+      p "“The amendments made by subsection (a) [amending this section and " ["section 1551 of this title" -> "/us/usc/t26/s1551"] "] shall apply with respect to taxable years beginning after December 31, 1957.”"
+    }
+    hash "8e72ea96aebc02f965a969239b4b179fb265f3abe2b541e587666fba115fdd6c"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.101.508/savings-provision" editorial {
+    group statutoryNotes
+    topic "savings"
+    heading "Savings Provision"
+    p "For provisions that nothing in amendment by " ["Pub. L. 101–508" -> "/us/pl/101/508"] " be construed to affect treatment of certain transactions occurring, property acquired, or items of income, loss, deduction, or credit taken into account prior to Nov. 5, 1990, for purposes of determining liability for tax for periods ending after Nov. 5, 1990, see " ["section 11821(b) of Pub. L. 101–508" -> "/us/pl/101/508/s11821/b"] ", set out as a note under " ["section 45K of this title" -> "/us/usc/t26/s45K"] "."
+    hash "55d6b01b5b6c33d78c4cb5eba6f770ad369609afc69674232c1251e450c27701"
+  }
+  note "/us/usc/t26/s535/note/statutoryNotes/pl.99.514/plan-amendments-not-required-until-january-1-1989" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Plan Amendments Not Required Until January 1, 1989"
+    p "For provisions directing that if any amendments made by subtitle A or subtitle C of title XI [§§ 1101–1147 and 1171–1177] or title XVIII [§§ 1800–1899A] of " ["Pub. L. 99–514" -> "/us/pl/99/514"] " require an amendment to any plan, such plan amendment shall not be required to be made before the first plan year beginning on or after Jan. 1, 1989, see " ["section 1140 of Pub. L. 99–514" -> "/us/pl/99/514/s1140"] ", as amended, set out as a note under " ["section 401 of this title" -> "/us/usc/t26/s401"] "."
+    hash "24271d6211ca9ede0c3599384c8a89693a10d2e9ce5890886a62d3b1c587dba0"
+  }
+  definition "/us/usc/t26/s535/a" {
+    term "accumulated taxable income"
+    kind means
+    words "For purposes of this subtitle"
+    region "/us/usc/t26/stA"
+    basis restated
+  }
+  definition "/us/usc/t26/s535/b/5/C" {
+    term "nonrecaptured capital gains deductions"
+    kind means
+    words "For purposes of subparagraph (B)"
+    basis unresolved
+  }
+  definition "/us/usc/t26/s535/d/2" {
+    term "United States-owned foreign corporation"
+    kind borrowed
+    words unstated
+    basis unresolved
+    borrowed_words "section 904(h)(6)"
+  }
+  layers {
+    operative "eca8205b3456305ef09466f2f263d4827702e38c610b4e7743ee26f66d1e5d70"
+    enacted "bebb29e43819a9ccc92cacebbcb90777c15b570fb2f53b026f8adf369465cd9b"
+    editorial "ae6f9503db34c8177b003e45df24c9d99f364b1963143e2752a5ecf5a737da56"
+  }
+}

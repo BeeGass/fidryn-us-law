@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t10/s1062" {
+  within "/us/usc/t10/stA/ptII/ch54"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1062" section {
+    num "1062" "§ 1062."
+    heading "Certain former spouses and surviving spouses"
+    provision "/us/usc/t10/s1062/a" subsection {
+      num "a" "(a)"
+      heading "Certain Unremarried Former Spouses.—"
+      content "The Secretary of Defense shall prescribe such regulations as may be necessary to provide that an unremarried former spouse described in subparagraph (F)(i) of " ["section 1072(2) of this title" -> "/us/usc/t10/s1072/2"] " is entitled to use commissary stores and MWR retail facilities to the same extent and on the same basis as the surviving spouse of a retired member of the uniformed services."
+      hash "2204371cb18311450f9240a57e5e8594ccc4e0e323f3a88a74b009e15f5b3375"
+    }
+    provision "/us/usc/t10/s1062/b" subsection {
+      num "b" "(b)"
+      heading "Certain Remarried Surviving Spouses.—"
+      content "The Secretary of Defense shall prescribe such regulations as may be necessary to provide that a surviving spouse of a deceased member of the armed forces, regardless of the marital status of the surviving spouse, is entitled to use commissary stores and MWR retail facilities to the same extent and on the same basis as an unremarried surviving spouse of a member of the uniformed services."
+      hash "5435942879f200e38d872d84e2c56918ae684a04b253d2317015834d87a84fe3"
+    }
+    provision "/us/usc/t10/s1062/c" subsection {
+      num "c" "(c)"
+      heading "MWR Retail Facilities Defined.—"
+      content "In this section, the term “MWR retail facilities” has the meaning given that term in " ["section 1063 of this title" -> "/us/usc/t10/s1063"] "."
+      hash "261630d1b106149c87a7f9d5dc6cbffc84ec9c94e86161041301655a11930728"
+    }
+    hash "823112f3375b91dd30b33d82af9d8d1b78e5da177de0c2aa7e3c3b734379b65a"
+  }
+  credit "(Added " ["Pub. L. 100–370, § 1(c)(1)" -> "/us/pl/100/370/s1/c/1"] ", July 19, 1988, " ["102 Stat. 841" -> "/us/stat/102/841"] "; amended " ["Pub. L. 118–31, div. A, title VI, § 633(a)" -> "/us/pl/118/31/dA/tVI/s633/a"] ", (c), Dec. 22, 2023, " ["137 Stat. 297" -> "/us/stat/137/297"] ".)"
+  note "/us/usc/t10/s1062/note/ungrouped/pl.97.252/historical-and-revision-notes" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    heading "Historical and Revision Notes"
+    p "Section is based on " ["Pub. L. 97–252, title X, § 1005" -> "/us/pl/97/252/tX/s1005"] ", Sept. 8, 1982, " ["96 Stat. 737" -> "/us/stat/96/737"] "."
+    hash "e4b5525c55febd9c70c78d7689bcfc2f09809adae6a99c1bfe0e704ab5ba960f"
+  }
+  note "/us/usc/t10/s1062/note/editorialNotes/pl.118.31/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2023—" ["Pub. L. 118–31" -> "/us/pl/118/31"] " inserted “and surviving spouses” at end of section catchline, designated existing provisions as subsec. (a), inserted heading, substituted “use commissary stores and MWR retail facilities” for “commissary and exchange privileges”, and added subsecs. (b) and (c)."
+    hash "c5ab14d899c9fc10a319f8d8149a1018390643eeda6fc1f235297eb9a908aa10"
+  }
+  note "/us/usc/t10/s1062/note/statutoryNotes/pl.118.31/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 118–31, div. A, title VI, § 633(b)" -> "/us/pl/118/31/dA/tVI/s633/b"] ", Dec. 22, 2023, " ["137 Stat. 297" -> "/us/stat/137/297"] ", provided that:"
+    quoted "/us/pl/118/31/dA/tVI/s633/b" {
+      p "“The Secretary of Defense shall prescribe regulations under " ["section 1062(b) of title 10" -> "/us/usc/t10/s1062/b"] ", United States Code, as added by subsection (a)(3), not later than October 1, 2025.”"
+    }
+    hash "9a040adea342f101fce9147707752c0e647851130ca547eb5cd6f826a29c1b8d"
+  }
+  definition "/us/usc/t10/s1062/c" {
+    term "MWR retail facilities"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1062"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1063"
+  }
+  layers {
+    operative "823112f3375b91dd30b33d82af9d8d1b78e5da177de0c2aa7e3c3b734379b65a"
+    enacted "cc41763b72276cb888a45dd35afc82866339ffc1a7fb3f7d960bc14d4cd69ba4"
+    editorial "a5d6ecca06278b2c736a9bce772e33b57f1a090a193ef3b2a801b67730f18a2c"
+  }
+}

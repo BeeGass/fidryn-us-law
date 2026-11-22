@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t42/s5701" {
+  within "/us/usc/t42/ch72/schIII"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5701" section {
+    num "5701" "§ 5701."
+    heading "Transferred"
+    status transferred
+    hash "f1ace81719c76b32d5774c8875ce32a3585ce629dd262cc09d260f57f4698eba"
+  }
+  note "/us/usc/t42/s5701/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5701 was editorially reclassified as " ["section 11201 of Title 34" -> "/us/usc/t34/s11201"] ", Crime Control and Law Enforcement."
+    hash "af2a77cd630b66ab75130ca9b2362afff038644209f904d1f7d6e574915e6d17"
+  }
+  note "/us/usc/t42/s5701/note/statutoryNotes/pl.108.96/report-on-promising-strategies-to-end-youth-homelessness" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Report on Promising Strategies to End Youth Homelessness"
+    p ["Pub. L. 108–96, title I, § 118" -> "/us/pl/108/96/tI/s118"] ", Oct. 10, 2003, " ["117 Stat. 1170" -> "/us/stat/117/1170"] ", provided that, not later than 2 years after Oct. 10, 2003, the Secretary of Health and Human Services, in consultation with the United States Interagency Council on Homelessness, was to submit to the Congress a report on promising strategies to end youth homelessness."
+    hash "054c1119b772a3d71f1c79910ac5e0f061015775530aa56683c745bb6d58115c"
+  }
+  layers {
+    operative "f1ace81719c76b32d5774c8875ce32a3585ce629dd262cc09d260f57f4698eba"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d8b85053527e9549459864ee8e9faa822dad7cef5e01af5ecf26331aa7833e95"
+  }
+}

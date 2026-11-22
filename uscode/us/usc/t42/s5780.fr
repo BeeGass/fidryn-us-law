@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s5780" {
+  within "/us/usc/t42/ch72/schIV"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5780" section {
+    num "5780" "§ 5780."
+    heading "Transferred"
+    status transferred
+    hash "2c7195ce5092e75cf73f091b93d852f664060ccbd48b3e5549b99e2eba46c56a"
+  }
+  note "/us/usc/t42/s5780/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5780 was editorially reclassified as " ["section 41308 of Title 34" -> "/us/usc/t34/s41308"] ", Crime Control and Law Enforcement."
+    hash "641ce36317bbc60b7795e0349876872af1d6a30ab2cbeafe64d3ea59bc59a77b"
+  }
+  layers {
+    operative "2c7195ce5092e75cf73f091b93d852f664060ccbd48b3e5549b99e2eba46c56a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "90c89f2cde7c2cb109e02f01f45941fae3219633b47764a29003526e3e714a90"
+  }
+}

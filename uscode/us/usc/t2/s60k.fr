@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s60k" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s60k" section {
+    num "60k" "§ 60k."
+    heading "Transferred"
+    status transferred
+    hash "53ead50aae9d0f93245db63b0e768222b9863ef933e001e51947f4da83f077bf"
+  }
+  note "/us/usc/t2/s60k/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 60k was editorially reclassified as a note under " ["section 1313 of this title" -> "/us/usc/t2/s1313"] "."
+    hash "48d5784ceecfcc2299f155e1c10c0e5358c9b2e5e3f9f55110d23a923db5872a"
+  }
+  layers {
+    operative "53ead50aae9d0f93245db63b0e768222b9863ef933e001e51947f4da83f077bf"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4bd3c24937376def3aea285b464843f55cf102f862a51bed374dd5318e96dd18"
+  }
+}

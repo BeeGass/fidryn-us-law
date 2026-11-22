@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t38/s5321" {
+  within "/us/usc/t38/ptIV/ch53"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s5321" section {
+    num "5321" "§ 5321."
+    heading "Benefits helpline"
+    provision "/us/usc/t38/s5321/a" subsection {
+      num "a" "(a)"
+      heading "Establishment.—"
+      chapeau "The Secretary shall maintain a toll-free telephone helpline that a covered individual may call in order to—"
+      provision "/us/usc/t38/s5321/a/1" paragraph {
+        num "1" "(1)"
+        content "obtain information about any service or benefit provided under the laws administered by the Secretary; or"
+        hash "707cb10bce19b98433a05159d28615e74fab017811167f9ff55c5f801c3af7bf"
+      }
+      provision "/us/usc/t38/s5321/a/2" paragraph {
+        num "2" "(2)"
+        content "be directed to an appropriate office of the Department regarding such a service or benefit."
+        hash "6fd848bdecda57627b72290edc128fcc06ff7902721f5fff151bdb14e7d0e703"
+      }
+      hash "c534d1f01594da7b3bd3d56d5ceb8a70de054fbd70a892de7b9230e7df07d9da"
+    }
+    provision "/us/usc/t38/s5321/b" subsection {
+      num "b" "(b)"
+      heading "Contract for Direction of Calls Authorized.—"
+      content "The Secretary may enter into a contract with a third party to direct calls made to the helpline to an appropriate office under subsection (a)(2)."
+      hash "2838b47394337b41deb85f7131c596ac6759df5c75734a398ab4f8a0267bd80d"
+    }
+    provision "/us/usc/t38/s5321/c" subsection {
+      num "c" "(c)"
+      heading "Live Individual Required.—"
+      content "The Secretary shall ensure that a covered individual who calls the helpline has the option to speak with a live individual."
+      hash "6c17b016a1269333c2d5ed7b8fb8b545d67bd0894922402bc164f2293af046b0"
+    }
+    provision "/us/usc/t38/s5321/d" subsection {
+      num "d" "(d)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t38/s5321/d/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “covered individual” means—"
+        provision "/us/usc/t38/s5321/d/1/A" subparagraph {
+          num "A" "(A)"
+          content "a veteran;"
+          hash "0d9fa9f6ff8d34da7de6855a082e3cf5655cf0936f0a08f37964c34477e2ea97"
+        }
+        provision "/us/usc/t38/s5321/d/1/B" subparagraph {
+          num "B" "(B)"
+          content "an individual acting on behalf of a veteran; or"
+          hash "83ff6cf29edf12926acbca89527ed5c4f6dc2e3d3a0ff6168f4b3f8da3e47395"
+        }
+        provision "/us/usc/t38/s5321/d/1/C" subparagraph {
+          num "C" "(C)"
+          content "an individual other than a veteran who is eligible to receive a benefit or service under a law administered by the Secretary."
+          hash "4ebe545f61a6703e6240806a067a664fec7e2623c84845774776367287b91551"
+        }
+        hash "452b35e2569186f29114aca21034d76ec1497ae8938b1fd5155f7d133db1cc38"
+      }
+      provision "/us/usc/t38/s5321/d/2" paragraph {
+        num "2" "(2)"
+        content "The term “veteran” has the meaning given such term in " ["section 2002(b) of this title" -> "/us/usc/t38/s2002/b"] "."
+        hash "c1825aba246fa0bba0b02f310c704a149e83335e689c162bab397d0b22d61859"
+      }
+      hash "667c2c1559e01771ab216527b8abc874bad3e42193f9bc09804c0f309382b95a"
+    }
+    hash "00107fc40f81c48b2520bfc16b7518c73dfa2503e7bdbee4b48e1844a70601f5"
+  }
+  credit "(Added " ["Pub. L. 118–159, div. E, title L, § 5002(a)" -> "/us/pl/118/159/dE/tL/s5002/a"] ", Dec. 23, 2024, " ["138 Stat. 2408" -> "/us/stat/138/2408"] ".)"
+  definition "/us/usc/t38/s5321/d/1" {
+    term "covered individual"
+    kind means
+    words "In this section"
+    region "/us/usc/t38/s5321"
+    basis enacted
+  }
+  definition "/us/usc/t38/s5321/d/2" {
+    term "veteran"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t38/s5321"
+    basis enacted
+    borrowed_from "/us/usc/t38/s2002/b"
+  }
+  layers {
+    operative "00107fc40f81c48b2520bfc16b7518c73dfa2503e7bdbee4b48e1844a70601f5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "da2a1e9c0144280f37e9e17afabecd3910f0e1fd51ff73815801957179926ff5"
+  }
+}

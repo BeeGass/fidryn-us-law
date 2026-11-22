@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t10/s4975" {
+  within "/us/usc/t10/stA/ptV/sptI/ch389/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s4975" section {
+    num "4975" "§ 4975."
+    heading "Definitions"
+    chapeau "In this subchapter:"
+    provision "/us/usc/t10/s4975/1" paragraph {
+      num "1" "(1)"
+      content "The terms “defense article”, “defense services”, and “design and construction services” have the meanings given those terms in section 47 of the Arms Export Control Act (" ["22 U.S.C. 2794" -> "/us/usc/t22/s2794"] ")."
+      hash "6e8276d3945002626205f74a3f4cb0d5c7e3a4f040b3acedb1d90a8f1b15e722"
+    }
+    provision "/us/usc/t10/s4975/2" paragraph {
+      num "2" "(2)"
+      content "The term “cost”, with respect to a loan guarantee, has the meaning given that term in section 502 of the Congressional Budget and Impoundment Control Act of 1974 (" ["2 U.S.C. 661a" -> "/us/usc/t2/s661a"] ")."
+      hash "2392f4397d8e46a95a4f6d99b8cbddd4b08e88568ebcc95054d1a747f46c759b"
+    }
+    hash "c4deb1e2dbaa24de043cca6e737df436262e53fc21a6d068909d770406d61f40"
+  }
+  credit "(Added " ["Pub. L. 104–106, div. A, title XIII, § 1321(a)(1)" -> "/us/pl/104/106/dA/tXIII/s1321/a/1"] ", Feb. 10, 1996, " ["110 Stat. 477" -> "/us/stat/110/477"] ", § 2540d; renumbered § 4975, " ["Pub. L. 116–283, div. A, title XVIII, § 1873(b)" -> "/us/pl/116/283/dA/tXVIII/s1873/b"] ", (c)(1), Jan. 1, 2021, " ["134 Stat. 4290" -> "/us/stat/134/4290"] ".)"
+  note "/us/usc/t10/s4975/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—" ["Pub. L. 116–283" -> "/us/pl/116/283"] " renumbered " ["section 2540d of this title" -> "/us/usc/t10/s2540d"] " as this section."
+    hash "8866b9f6266aa92f763fe74bf95938f2e783ccbdab158fe17866840029baa83c"
+  }
+  note "/us/usc/t10/s4975/note/statutoryNotes/pl.116.283/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by " ["Pub. L. 116–283" -> "/us/pl/116/283"] " effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see " ["section 1801(d) of Pub. L. 116–283" -> "/us/pl/116/283/s1801/d"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "1202e850cf6d15b05735f8774cf8b28fdcc0288df742123cfe66652f8a8f44bb"
+  }
+  definition "/us/usc/t10/s4975/1" {
+    term "defense article"
+    term "defense services"
+    term "design and construction services"
+    kind borrowed
+    words "In this subchapter"
+    region "/us/usc/t10/stA/ptV/sptI/ch389/schI"
+    basis enacted
+    borrowed_from "/us/usc/t22/s2794"
+  }
+  definition "/us/usc/t10/s4975/2" {
+    term "cost"
+    kind borrowed
+    words "In this subchapter"
+    condition "with respect to a loan guarantee"
+    region "/us/usc/t10/stA/ptV/sptI/ch389/schI"
+    basis enacted
+    borrowed_from "/us/usc/t2/s661a"
+  }
+  layers {
+    operative "c4deb1e2dbaa24de043cca6e737df436262e53fc21a6d068909d770406d61f40"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "275090b5dbd2616984668e37dbd7063408a344e57336dda52de658b86d15afc5"
+  }
+}

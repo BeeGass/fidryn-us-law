@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t5/s7541" {
+  within "/us/usc/t5/ptIII/sptF/ch75/schV"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s7541" section {
+    num "7541" "§ 7541."
+    heading "Definitions"
+    chapeau "For the purpose of this subchapter—"
+    provision "/us/usc/t5/s7541/1" paragraph {
+      num "1" "(1)"
+      chapeau "“employee” means a career appointee in the Senior Executive Service who—"
+      provision "/us/usc/t5/s7541/1/A" subparagraph {
+        num "A" "(A)"
+        content "has completed the probationary period prescribed under " ["section 3393(d) of this title" -> "/us/usc/t5/s3393/d"] "; or"
+        hash "32891489418260749dc3ed501f4846605d54225fe3582332cdbfc62720e4aeda"
+      }
+      provision "/us/usc/t5/s7541/1/B" subparagraph {
+        num "B" "(B)"
+        content "was covered by the provisions of subchapter II of this chapter immediately before appointment to the Senior Executive Service; and"
+        hash "86708a343c8ed22962d56d670a3c1f38cdc3630bd5ed9850845aadfd388b92a4"
+      }
+      hash "adee611a933cdee47c9e4b6581677b9d66858d0bd8414250eaaa605018e086dd"
+    }
+    provision "/us/usc/t5/s7541/2" paragraph {
+      num "2" "(2)"
+      content "“suspension” has the meaning set forth in " ["section 7501(2) of this title" -> "/us/usc/t5/s7501/2"] "."
+      hash "247c06a96274a34a29d0b4d05412ec395c0e8602aeac90cbfd5a94e85a8877c3"
+    }
+    hash "2f0cf9b99e431cee845086851c7bf276f6febe1b08f360a33c0e33a5b7dedc78"
+  }
+  credit "(Added " ["Pub. L. 95–454, title IV, § 411(2)" -> "/us/pl/95/454/tIV/s411/2"] ", Oct. 13, 1978, " ["92 Stat. 1174" -> "/us/stat/92/1174"] "; amended " ["Pub. L. 114–92, div. A, title XI, § 1105(c)(5)" -> "/us/pl/114/92/dA/tXI/s1105/c/5"] ", Nov. 25, 2015, " ["129 Stat. 1024" -> "/us/stat/129/1024"] "; " ["Pub. L. 117–81, div. A, title XI, § 1106(b)(2)(E)" -> "/us/pl/117/81/dA/tXI/s1106/b/2/E"] ", Dec. 27, 2021, " ["135 Stat. 1950" -> "/us/stat/135/1950"] ".)"
+  note "/us/usc/t5/s7541/note/editorialNotes/pl.117.81/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Par. (1)(A). " ["Pub. L. 117–81" -> "/us/pl/117/81"] " struck out “or " ["section 1599e of title 10" -> "/us/usc/t10/s1599e"] "” after “" ["section 3393(d) of this title" -> "/us/usc/t5/s3393/d"] "”."
+    p "2015—Par. (1)(A). " ["Pub. L. 114–92" -> "/us/pl/114/92"] " inserted “or " ["section 1599e of title 10" -> "/us/usc/t10/s1599e"] "” after “this title”."
+    hash "0815108ad92b9d5a5b2b099782e1a5748b998fcd63adfe5876aa12db1bb5bdc6"
+  }
+  note "/us/usc/t5/s7541/note/statutoryNotes/pl.117.81/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by " ["Pub. L. 117–81" -> "/us/pl/117/81"] " applied as if effective Dec. 31, 2022, to correspond to the effective date of the repeal of " ["section 1599e of Title 10" -> "/us/usc/t10/s1599e"] ", Armed Forces, to reflect the probable intent of Congress. See Effective Date of Repeal note under " ["section 1599e of Title 10" -> "/us/usc/t10/s1599e"] "."
+    hash "f442a3ad8794fc81d2756f2bcb4728259b77c23cb0d111684603cfa0773dcd7b"
+  }
+  note "/us/usc/t5/s7541/note/statutoryNotes/pl.95.454/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of " ["Pub. L. 95–454" -> "/us/pl/95/454"] ", see " ["section 415 of Pub. L. 95–454" -> "/us/pl/95/454/s415"] ", set out as a note under " ["section 3131 of this title" -> "/us/usc/t5/s3131"] "."
+    hash "87d6319679fa1f01907e0b13f441d134a5635f2fb90d59f2a942130fc94dde78"
+  }
+  definition "/us/usc/t5/s7541/1" {
+    term "employee"
+    kind means
+    words "For the purpose of this subchapter"
+    region "/us/usc/t5/ptIII/sptF/ch75/schV"
+    basis enacted
+  }
+  definition "/us/usc/t5/s7541/2" {
+    term "suspension"
+    kind borrowed
+    words "For the purpose of this subchapter"
+    region "/us/usc/t5/ptIII/sptF/ch75/schV"
+    basis enacted
+    borrowed_from "/us/usc/t5/s7501/2"
+  }
+  layers {
+    operative "2f0cf9b99e431cee845086851c7bf276f6febe1b08f360a33c0e33a5b7dedc78"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e080324c9caebc6afc5f32dde131fd228faac25278a7b204090d66c5b6f98d27"
+  }
+}

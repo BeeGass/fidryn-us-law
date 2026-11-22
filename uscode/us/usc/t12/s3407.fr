@@ -1,0 +1,56 @@
+edition 2
+module "/us/usc/t12/s3407" {
+  within "/us/usc/t12/ch35"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3407" section {
+    num "3407" "§ 3407."
+    heading "Judicial subpena"
+    chapeau "A Government authority may obtain financial records under " ["section 3402(4) of this title" -> "/us/usc/t12/s3402/4"] " pursuant to judicial subpena only if—"
+    provision "/us/usc/t12/s3407/1" paragraph {
+      num "1" "(1)"
+      content "such subpena is authorized by law and there is reason to believe that the records sought are relevant to a legitimate law enforcement inquiry;"
+      hash "1e1f9e75b82a56a1b86636b11de4e978d32f49fdb5880bf4fc9d6ee9e883ecf8"
+    }
+    provision "/us/usc/t12/s3407/2" paragraph {
+      num "2" "(2)"
+      content {
+        p "a copy of the subpena has been served upon the customer or mailed to his last known address on or before the date on which the subpena was served on the financial institution together with the following notice which shall state with reasonable specificity the nature of the law enforcement inquiry:"
+        p "“Records or information concerning your transactions which are held by the financial institution named in the attached subpena are being sought by this (agency or department or authority) in accordance with the Right to Financial Privacy Act of 1978 [" ["12 U.S.C. 3401" -> "/us/usc/t12/s3401"] " et seq.] for the following purpose: If you desire that such records or information not be made available, you must:"
+        p "“1. Fill out the accompanying motion paper and sworn statement or write one of your own, stating that you are the customer whose records are being requested by the Government and either giving the reasons you believe that the records are not relevant to the legitimate law enforcement inquiry stated in this notice or any other legal basis for objecting to the release of the rec­ords."
+        p "“2. File the motion and statement by mailing or delivering them to the clerk of the Court."
+        p "“3. Serve the Government authority requesting the records by mailing or delivering a copy of your motion and statement to ."
+        p "“4. Be prepared to come to court and pre­sent your position in further detail."
+        p "“5. You do not need to have a lawyer, although you may wish to employ one to represent you and protect your rights."
+      }
+      continuation "If you do not follow the above procedures, upon the expiration of ten days from the date of service or fourteen days from the date of mailing of this notice, the records or information requested therein will be made available. These records may be transferred to other government authorities for legitimate law enforcement inquiries, in which event you will be notified after the transfer;” and"
+      hash "2199ce548c5acdc845ec54970000384390154367ad21cd37225b8f48c05e5cff"
+    }
+    provision "/us/usc/t12/s3407/3" paragraph {
+      num "3" "(3)"
+      content "ten days have expired from the date of service or fourteen days from the date of mailing of the notice to the customer and within such time period the customer has not filed a sworn statement and motion to quash in an appropriate court, or the customer challenge provisions of " ["section 3410 of this title" -> "/us/usc/t12/s3410"] " have been complied with."
+      hash "5d7647a414603c70f75ba5f0e9b2469bc35f03f7e3140a7d5c66db21d66efa72"
+    }
+    hash "ce781ce31e3cb491cad4c9b106e38798e28fb6df2bf630829b2a20c5b336cf1e"
+  }
+  credit "(" ["Pub. L. 95–630, title XI, § 1107" -> "/us/pl/95/630/tXI/s1107"] ", Nov. 10, 1978, " ["92 Stat. 3700" -> "/us/stat/92/3700"] ".)"
+  note "/us/usc/t12/s3407/note/editorialNotes/pl.95.630/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The Right to Financial Privacy Act of 1978, referred to in par. (2), is title XI of " ["Pub. L. 95–630" -> "/us/pl/95/630"] ", Nov. 10, 1978, " ["92 Stat. 3697" -> "/us/stat/92/3697"] ", which is classified generally to this chapter (§ 3401 et seq.). For complete classification of this Act to the Code, see Short Title note set out under " ["section 3401 of this title" -> "/us/usc/t12/s3401"] " and Tables."
+    hash "892dcec0de9c1b06cbedb33d8090b8bfbcffe753604096a6a14e3b38a7b75d55"
+  }
+  note "/us/usc/t12/s3407/note/statutoryNotes/pl.95.630/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective upon the expiration of 120 days after Nov. 10, 1978, see " ["section 2101 of Pub. L. 95–630" -> "/us/pl/95/630/s2101"] ", set out as a note under " ["section 375b of this title" -> "/us/usc/t12/s375b"] "."
+    hash "895df4b9841ac0d84c9bde6adfa645e186bf879be73e518200091b2e2d5ee266"
+  }
+  layers {
+    operative "ce781ce31e3cb491cad4c9b106e38798e28fb6df2bf630829b2a20c5b336cf1e"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "db2b2c46bb7892438c552cb67aa7c5fe8d37ef41db0cf39d16ba72648178b9d2"
+  }
+}

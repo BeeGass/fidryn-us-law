@@ -1,0 +1,65 @@
+edition 2
+module "/us/usc/t10/s239b" {
+  within "/us/usc/t10/stA/ptI/ch9"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s239b" section {
+    num "239b" "§ 239b."
+    heading "Certain intelligence-related programs: budget justification materials"
+    provision "/us/usc/t10/s239b/a" subsection {
+      num "a" "(a)"
+      heading "Prohibition on Use of Program Elements.—"
+      content "In the budget justification materials submitted to Congress in support of the Department of Defense budget for fiscal year 2021 and each fiscal year thereafter (as submitted with the budget of the President under " ["section 1105(a) of title 31" -> "/us/usc/t31/s1105/a"] "), the Secretary of Defense may not include in any single program element both funds made available under the Military Intelligence Program and funds made available outside of the Military Intelligence Program."
+      hash "e5b6d790c809eb7fc0e40ade3964a1c6a9a98b2b8e63fce94908be9e7249a07c"
+    }
+    provision "/us/usc/t10/s239b/b" subsection {
+      num "b" "(b)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s239b/b/1" paragraph {
+        num "1" "(1)"
+        content "The term “budget” has the meaning given that term in section 231(f)" mark "1" 1 " of this title."
+        hash "4307e2f843d9ff900860319038972f036f6d209be3514733b6638c05980da806"
+      }
+      provision "/us/usc/t10/s239b/b/2" paragraph {
+        num "2" "(2)"
+        content "The term “defense budget materials” has the meaning given that term in section 231(f) " sup "1" " of this title."
+        hash "4f312dc66735edebb1b2ba68ca03a839ca2b8d9f3eb458bfed55aba2ece5bb02"
+      }
+      hash "755efb85bdca7797ca6cb2f899c3069f2e9301d0811cac2c05b7320696d191c3"
+    }
+    hash "a2b1996522529136ff54dc76f3ca05b37c46d44bf832b4253b2d391cb02ead46"
+  }
+  credit "(Added " ["Pub. L. 115–232, div. A, title XVI, § 1624(b)(1)" -> "/us/pl/115/232/dA/tXVI/s1624/b/1"] ", Aug. 13, 2018, " ["132 Stat. 2120" -> "/us/stat/132/2120"] ".)"
+  note "/us/usc/t10/s239b/note/editorialNotes/pl.117.263/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 231(f) of this title" -> "/us/usc/t10/s231/f"] ", referred to in subsec. (b), was redesignated as " ["section 231(g) of this title" -> "/us/usc/t10/s231/g"] " by " ["Pub. L. 117–263, div. A, title III, § 352(a)(2)" -> "/us/pl/117/263/dA/tIII/s352/a/2"] ", Dec. 23, 2022, " ["136 Stat. 2533" -> "/us/stat/136/2533"] ", and subsequently was redesignated as " ["section 231(h) of this title" -> "/us/usc/t10/s231/h"] " by " ["Pub. L. 118–159, div. A, title X, § 1021(1)" -> "/us/pl/118/159/dA/tX/s1021/1"] ", Dec. 23, 2024, " ["138 Stat. 2052" -> "/us/stat/138/2052"] "."
+    hash "549187f6a6c38ff29e42fcd0ebabc25538bf8ffcea50fd75b1efeeb3cdeb7f29"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t10/s239b/b/1" {
+    term "budget"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s239b"
+    basis enacted
+    borrowed_words "section 231(f) of this title"
+  }
+  definition "/us/usc/t10/s239b/b/2" {
+    term "defense budget materials"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s239b"
+    basis enacted
+    borrowed_words "section 231(f) of this title"
+  }
+  layers {
+    operative "a2b1996522529136ff54dc76f3ca05b37c46d44bf832b4253b2d391cb02ead46"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7353073666ec486b6901994d0c56bd6f752761c55564001137df5133935eabc0"
+  }
+}

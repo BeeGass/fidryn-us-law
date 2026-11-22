@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t5/s9803" {
+  within "/us/usc/t5/ptIII/sptI/ch98"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s9803" section {
+    num "9803" "§ 9803."
+    heading "Restrictions"
+    provision "/us/usc/t5/s9803/a" subsection {
+      num "a" "(a)"
+      content "None of the workforce authorities made available under this chapter may be exercised with respect to any officer who is appointed by the President, by and with the advice and consent of the Senate."
+      hash "ba3a755322389312de4cfc1735cc0bc339d1fd51d20de1ad017ead2f118fa7d4"
+    }
+    provision "/us/usc/t5/s9803/b" subsection {
+      num "b" "(b)"
+      content "Unless specifically stated otherwise, all workforce authorities made available under this chapter shall be subject to section 5307."
+      hash "469bbc58947672356dca13d4cabad386f059543ed500eee3a0179b03a7e4f5eb"
+    }
+    provision "/us/usc/t5/s9803/c" subsection {
+      num "c" "(c)"
+      provision "/us/usc/t5/s9803/c/1" paragraph {
+        num "1" "(1)"
+        content "None of the workforce authorities made available under section 9804, 9805, 9806, 9807, 9809, 9812, 9813, 9814, or 9815 may be exercised with respect to a political appointee."
+        hash "a9436650e1485c0666d71c1009869ddac7be031bf2073d43567e93fd5ac5c8f3"
+      }
+      provision "/us/usc/t5/s9803/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "For purposes of this subsection, the term “political appointee” means an employee who holds—"
+        provision "/us/usc/t5/s9803/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "a position which has been excepted from the competitive service by reason of its confidential, policy-determining, policy-making, or policy-advocating character; or"
+          hash "1fd00e39855184097f7f4e01964eea67bc9acbaee61269ac3ae1bbe65ec53e06"
+        }
+        provision "/us/usc/t5/s9803/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "a position in the Senior Executive Service as a noncareer appointee (as such term is defined in section 3132(a))."
+          hash "e5d73b482526775abfd68a96080653a86feab22e687b263b81bf9b25e729ebc6"
+        }
+        hash "cab9ed87d365fcf5d530ecaef35979f92052d00899cbab9c86c3bc79b87e0a8e"
+      }
+      hash "ae50e69c2e237a2b73d5022deb140c2beee6d0ca0686674cd46585ba5f141529"
+    }
+    hash "290a7f375a23ef09a6bc113b68844a00e9ab4e7d9dccde27462252ebfb730085"
+  }
+  credit "(Added " ["Pub. L. 108–201, § 3(a)" -> "/us/pl/108/201/s3/a"] ", Feb. 24, 2004, " ["118 Stat. 464" -> "/us/stat/118/464"] ".)"
+  definition "/us/usc/t5/s9803/c/2" {
+    term "political appointee"
+    kind means
+    words "For purposes of this subsection"
+    region "/us/usc/t5/s9803/c"
+    basis enacted
+  }
+  layers {
+    operative "290a7f375a23ef09a6bc113b68844a00e9ab4e7d9dccde27462252ebfb730085"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "58798c22cbbc8d5e086ee7ad3e6b0de56e32c2059655b1b776c853561453c697"
+  }
+}

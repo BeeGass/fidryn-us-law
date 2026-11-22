@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t38/s2053" {
+  within "/us/usc/t38/ptII/ch20/schVI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s2053" section {
+    num "2053" "§ 2053."
+    heading "Default"
+    provision "/us/usc/t38/s2053/a" subsection {
+      num "a" "(a)"
+      content "The Secretary shall take such steps as may be necessary to obtain repayment on any loan that is in default and that is guaranteed under this subchapter."
+      hash "afc844aa6b76950737601259cab00db85b4940202757e9eff3a38d4e7a2a7099"
+    }
+    provision "/us/usc/t38/s2053/b" subsection {
+      num "b" "(b)"
+      chapeau "Upon default of a loan guaranteed under this subchapter and terminated pursuant to State law, a lender may file a claim under the guarantee for an amount not to exceed the lesser of—"
+      provision "/us/usc/t38/s2053/b/1" paragraph {
+        num "1" "(1)"
+        content "the maximum guarantee; or"
+        hash "87ba15458a2a2d4e442da03d7f66296e6437eaba0443d11472003af9c9ed332f"
+      }
+      provision "/us/usc/t38/s2053/b/2" paragraph {
+        num "2" "(2)"
+        chapeau "the difference between—"
+        provision "/us/usc/t38/s2053/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the total outstanding obligation on the loan, including principal, interest, and expenses authorized by the loan documents, through the date of the public sale (as authorized under such documents and State law); and"
+          hash "c605905e2303e6e253c448a1cb8458661f2bcf8f903d6885c6d170f55c065aab"
+        }
+        provision "/us/usc/t38/s2053/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the amount realized at such sale."
+          hash "66be4115f5c923ea16c8d927649afadc4f893c389146d7ed5dc9b29b63951892"
+        }
+        hash "dd55191d1793c2e661c8c4a20f50024c99d99580cdefc74fd7c0466a99676d04"
+      }
+      hash "75ec69fcf4d052a54286f8fbccdf3f617a7a6e1273dcb04ba3fa1b6c5431b200"
+    }
+    hash "ce1cba0aa11cc601e3356f04652fc3ac289fe78d8362523a8a1249fd100de4cc"
+  }
+  credit "(Added " ["Pub. L. 105–368, title VI, § 601(a)" -> "/us/pl/105/368/tVI/s601/a"] ", Nov. 11, 1998, " ["112 Stat. 3344" -> "/us/stat/112/3344"] ", § 3774; renumbered § 2053, " ["Pub. L. 107–95, § 5(d)(1)" -> "/us/pl/107/95/s5/d/1"] ", Dec. 21, 2001, " ["115 Stat. 918" -> "/us/stat/115/918"] ".)"
+  note "/us/usc/t38/s2053/note/editorialNotes/pl.107.95/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2001—" ["Pub. L. 107–95" -> "/us/pl/107/95"] " renumbered " ["section 3774 of this title" -> "/us/usc/t38/s3774"] " as this section."
+    hash "e8b856d8f91dfcb76fd96c10588f5332f01f7f402a875622af4c2e42048768bc"
+  }
+  note "/us/usc/t38/s2053/note/statutoryNotes/pl.105.368/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Oct. 1, 1998, see " ["section 602(f) of Pub. L. 105–368" -> "/us/pl/105/368/s602/f"] ", set out as an Effective Date of 1998 Amendment note under " ["section 2106 of this title" -> "/us/usc/t38/s2106"] "."
+    hash "49ba653ff31f7f7ef890963babd5dd7d65fef1f85f9784f0fe9a9dbbb3775014"
+  }
+  layers {
+    operative "ce1cba0aa11cc601e3356f04652fc3ac289fe78d8362523a8a1249fd100de4cc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8b0227974f02df3ead113967ce1470bd806247ec1b70226603a428c82fc0b3fd"
+  }
+}

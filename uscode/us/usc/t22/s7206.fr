@@ -1,0 +1,47 @@
+edition 2
+module "/us/usc/t22/s7206" {
+  within "/us/usc/t22/ch79"
+  source "usc22.xml"
+  positive_law false
+  provision "/us/usc/t22/s7206" section {
+    num "7206" "§ 7206."
+    heading "Congressional procedures"
+    provision "/us/usc/t22/s7206/a" subsection {
+      num "a" "(a)"
+      heading "Referral of report"
+      content "A report described in section 7202(a)(1) or 7204(1) of this title shall be referred to the appropriate committee or committees of the House of Representatives and to the appropriate committee or committees of the Senate."
+      hash "8953fb4b6f2f87d95c1a6144adf132771946a6fa8533093a91dfba7e75989696"
+    }
+    provision "/us/usc/t22/s7206/b" subsection {
+      num "b" "(b)"
+      heading "Referral of joint resolution"
+      provision "/us/usc/t22/s7206/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "A joint resolution introduced in the Senate shall be referred to the Committee on Foreign Relations, and a joint resolution introduced in the House of Representatives shall be referred to the Committee on International Relations."
+        hash "aa608ee5e42ae7024fb03fd6c117783ae1663b65133d33f397c3e8ce5d63a3a6"
+      }
+      provision "/us/usc/t22/s7206/b/2" paragraph {
+        num "2" "(2)"
+        heading "Reporting date"
+        content "A joint resolution referred to in paragraph (1) may not be reported before the eighth session day of Congress after the introduction of the joint resolution."
+        hash "a203df08745f603614bae7d8eb50cdbc1d257e29dcc009d75bc4b8fa6cd556ad"
+      }
+      hash "afb70cd9aa0fd4ebc45006d835be74c0757bb561235815cd10714579795d2dc4"
+    }
+    hash "4ec1dde26815e0b8beffb6e68d968117f79bf4e40478438466a37affcb348820"
+  }
+  credit "(" ["Pub. L. 106–387, § 1(a) [title IX, § 907]" -> "/us/pl/106/387/s1/a/tIX/s907"] ", Oct. 28, 2000, " ["114 Stat. 1549" -> "/us/stat/114/1549"] ", 1549A–70.)"
+  note "/us/usc/t22/s7206/note/statutoryNotes/nolaw/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on International Relations of House of Representatives changed to Committee on Foreign Affairs of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007."
+    hash "f1ad0fc62272a02004702f8c97ca3f5a4f502e002fc95401e68d107923c4b03e"
+  }
+  layers {
+    operative "4ec1dde26815e0b8beffb6e68d968117f79bf4e40478438466a37affcb348820"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "059512e623733aa8cfad9bc90423823213404e6f58a07f11e0536a98f36866a2"
+  }
+}

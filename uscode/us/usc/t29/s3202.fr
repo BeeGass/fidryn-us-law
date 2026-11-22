@@ -1,0 +1,97 @@
+edition 2
+module "/us/usc/t29/s3202" {
+  within "/us/usc/t29/ch32/schI/ptC"
+  source "usc29.xml"
+  positive_law false
+  provision "/us/usc/t29/s3202" section {
+    num "3202" "§ 3202."
+    heading "Standards of conduct"
+    provision "/us/usc/t29/s3202/a" subsection {
+      num "a" "(a)"
+      heading "Provision and enforcement"
+      content "The Secretary shall provide, and directors of Job Corps centers shall stringently enforce, standards of conduct within the centers. Such standards of conduct shall include provisions forbidding the actions described in subsection (b)(2)(A)."
+      hash "9518bf37959181fce8cd90ad7820a31251be0a553f3ba6a12fc27fd2f05812fc"
+    }
+    provision "/us/usc/t29/s3202/b" subsection {
+      num "b" "(b)"
+      heading "Disciplinary measures"
+      provision "/us/usc/t29/s3202/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "To promote the proper behavioral standards in the Job Corps, the directors of Job Corps centers shall have the authority to take appropriate disciplinary measures against enrollees if such a director determines that an enrollee has committed a violation of the standards of conduct. The director shall dismiss the enrollee from the Job Corps if the director determines that the retention of the enrollee in the Job Corps will jeopardize the enforcement of such standards, threaten the safety of staff, students, or the local community, or diminish the opportunities of other enrollees."
+        hash "8cd64fcd3667f4bd93f59d9a878e25fb9ce879e736e7a86798f03f938f420ba7"
+      }
+      provision "/us/usc/t29/s3202/b/2" paragraph {
+        num "2" "(2)"
+        heading "Zero tolerance policy and drug testing"
+        provision "/us/usc/t29/s3202/b/2/A" subparagraph {
+          num "A" "(A)"
+          heading "Guidelines"
+          content "The Secretary shall adopt guidelines establishing a zero tolerance policy for an act of violence, for use, sale, or possession of a controlled substance, for abuse of alcohol, or for other illegal or disruptive activity."
+          hash "a25f0835a985b2bc3aabb8525492469d56275f4c137c4fe6850799906763bc32"
+        }
+        provision "/us/usc/t29/s3202/b/2/B" subparagraph {
+          num "B" "(B)"
+          heading "Drug testing"
+          content "The Secretary shall require drug testing of all enrollees for controlled substances in accordance with procedures prescribed by the Secretary under " ["section 3195(a) of this title" -> "/us/usc/t29/s3195/a"] "."
+          hash "8e440f822ba7b100caec865ff0c10f3ed6a64a5b454c4b81c6f35231bf0bf8b3"
+        }
+        provision "/us/usc/t29/s3202/b/2/C" subparagraph {
+          num "C" "(C)"
+          heading "Definitions"
+          chapeau "In this paragraph:"
+          provision "/us/usc/t29/s3202/b/2/C/i" clause {
+            num "i" "(i)"
+            heading "Controlled substance"
+            content "The term “controlled substance” has the meaning given the term in " ["section 802 of title 21" -> "/us/usc/t21/s802"] "."
+            hash "9fa8a331b49358f87117163875583f3d658bbb54d23d3692486483a10949ff24"
+          }
+          provision "/us/usc/t29/s3202/b/2/C/ii" clause {
+            num "ii" "(ii)"
+            heading "Zero tolerance policy"
+            content "The term “zero tolerance policy” means a policy under which an enrollee shall be automatically dismissed from the Job Corps after a determination by the director that the enrollee has carried out an action described in subparagraph (A)."
+            hash "ca17014283bec47adeac599c53a1eb23a62768388cd80c0e9df29dec94927596"
+          }
+          hash "cc3d55a923de124e6fe7d7f66e872900caa5ca0a1b0b4c19a467bc605e0bc5f4"
+        }
+        hash "91edd8f4eeaad17d9f8dec9e102b3508b3ac4d13606d7ae028daab99ad168622"
+      }
+      hash "465b105174d6750bd94c796f072b6e60619c6dca30f22d1463c0ab62830cba58"
+    }
+    provision "/us/usc/t29/s3202/c" subsection {
+      num "c" "(c)"
+      heading "Appeal"
+      content "A disciplinary measure taken by a director under this section shall be subject to expeditious appeal in accordance with procedures established by the Secretary."
+      hash "531e1794dde543065f97b3d0a5ad7d9f776ac426c3564bbee36fbcecb93ac4c0"
+    }
+    hash "eb904fa36ec2689a63dd828f9cd20990a085987a3e7b6da0720820c65662cb37"
+  }
+  credit "(" ["Pub. L. 113–128, title I, § 152" -> "/us/pl/113/128/tI/s152"] ", July 22, 2014, " ["128 Stat. 1549" -> "/us/stat/128/1549"] ".)"
+  note "/us/usc/t29/s3202/note/statutoryNotes/pl.113.128/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see " ["section 506 of Pub. L. 113–128" -> "/us/pl/113/128/s506"] ", set out as a note under " ["section 3101 of this title" -> "/us/usc/t29/s3101"] "."
+    hash "8f414e823ce45b8cde60bf09c613eb5cf0c9f625fe1a2a66f50db32b263cc7cd"
+  }
+  definition "/us/usc/t29/s3202/b/2/C/i" {
+    term "controlled substance"
+    kind borrowed
+    words "In this paragraph"
+    region "/us/usc/t29/s3202/b/2"
+    basis restated
+    borrowed_from "/us/usc/t21/s802"
+  }
+  definition "/us/usc/t29/s3202/b/2/C/ii" {
+    term "zero tolerance policy"
+    kind means
+    words "In this paragraph"
+    region "/us/usc/t29/s3202/b/2"
+    basis restated
+  }
+  layers {
+    operative "eb904fa36ec2689a63dd828f9cd20990a085987a3e7b6da0720820c65662cb37"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c43441066f837bc35ab876ecbaabe9ceee09c2ec2e898a22594142332a1031b3"
+  }
+}

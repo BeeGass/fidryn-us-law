@@ -1,0 +1,119 @@
+edition 2
+module "/us/usc/t15/s7610" {
+  within "/us/usc/t15/ch102"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7610" section {
+    num "7610" "§ 7610."
+    heading "Definitions"
+    chapeau "As used in this chapter:"
+    provision "/us/usc/t15/s7610/1" paragraph {
+      num "1" "(1)"
+      heading "Contact lens fitting"
+      chapeau "The term “contact lens fitting” means the process that begins after the initial eye examination and ends when a successful fit has been achieved or, in the case of a renewal prescription, ends when the prescriber determines that no change in prescription is required, and such term may include—"
+      provision "/us/usc/t15/s7610/1/A" subparagraph {
+        num "A" "(A)"
+        content "an examination to determine lens specifications;"
+        hash "9389c23c0297980dd7fb0471dc2a8ebbe03250818bcb15b892da9a1e9c7df1cc"
+      }
+      provision "/us/usc/t15/s7610/1/B" subparagraph {
+        num "B" "(B)"
+        content "except in the case of a renewal of a prescription, an initial evaluation of the fit of the lens on the eye; and"
+        hash "c2ffc83e5dcb915ee4ad7078fdc5f93d2071ff4e5095bea6581569b9811bcdf9"
+      }
+      provision "/us/usc/t15/s7610/1/C" subparagraph {
+        num "C" "(C)"
+        content "medically necessary follow up examinations."
+        hash "2f48d3c216a2587423420dd72f571f4430e7c3664b36676bd9ec878f276e5824"
+      }
+      hash "b6e4e175b28b5f6c668cabda7fae806868038359dfe945af2f0bf6c01fb87eb5"
+    }
+    provision "/us/usc/t15/s7610/2" paragraph {
+      num "2" "(2)"
+      heading "Prescriber"
+      content "The term “prescriber” means, with respect to contact lens prescriptions, an ophthalmologist, optometrist, or other person permitted under State law to issue prescriptions for contact lenses in compliance with any applicable requirements established by the Food and Drug Administration."
+      hash "7540a2041c709376d7672965be122799d2f558bc13634c94dd4fa442239c9a0c"
+    }
+    provision "/us/usc/t15/s7610/3" paragraph {
+      num "3" "(3)"
+      heading "Contact lens prescription"
+      chapeau "The term “contact lens prescription” means a prescription, issued in accordance with State and Federal law, that contains sufficient information for the complete and accurate filling of a prescription, including the following:"
+      provision "/us/usc/t15/s7610/3/A" subparagraph {
+        num "A" "(A)"
+        content "Name of the patient."
+        hash "4f5ebe1073f1e8d43cdac84dcc22bb4666bb5c5085a2c9bdd86bc34bbd0891f6"
+      }
+      provision "/us/usc/t15/s7610/3/B" subparagraph {
+        num "B" "(B)"
+        content "Date of examination."
+        hash "6f3b38a20fffc94b35bd9bdf0f2c41c30bcec86e88ad008dc3e38a9551d9b88e"
+      }
+      provision "/us/usc/t15/s7610/3/C" subparagraph {
+        num "C" "(C)"
+        content "Issue date and expiration date of prescription."
+        hash "015e8867b779f5de7ec464892dd29694f1eced50e8437d3c833da6633f65c7b0"
+      }
+      provision "/us/usc/t15/s7610/3/D" subparagraph {
+        num "D" "(D)"
+        content "Name, postal address, telephone number, and facsimile telephone number of prescriber."
+        hash "784399f4d8ac6d3782e12cec407df50c20fa01f508ee8f3563cef48448e13514"
+      }
+      provision "/us/usc/t15/s7610/3/E" subparagraph {
+        num "E" "(E)"
+        content "Power, material or manufacturer or both."
+        hash "3f5e5f15aed79718d3bd8e7c9c36326946bc0c04000f6e282bc344f62526a216"
+      }
+      provision "/us/usc/t15/s7610/3/F" subparagraph {
+        num "F" "(F)"
+        content "Base curve or appropriate designation."
+        hash "1db5b4d3faefc8563b4f0770cf33fd12bc00ebd62ccee653b091fbeb1eea38a4"
+      }
+      provision "/us/usc/t15/s7610/3/G" subparagraph {
+        num "G" "(G)"
+        content "Diameter, when appropriate."
+        hash "2b51c99f68a17982f65f5977960b21de62494b1ea6279bfb732ffcf01cf7ebe8"
+      }
+      provision "/us/usc/t15/s7610/3/H" subparagraph {
+        num "H" "(H)"
+        content "In the case of a private label contact lens, name of manufacturer, trade name of private label brand, and, if applicable, trade name of equivalent brand name."
+        hash "958e01ed5899f0d98f69b09a5d4c436540022ec1bd149b6eb118a502b24e4e97"
+      }
+      hash "62e54b27173e949653384b87b7e18bf8a4c73682c884ce4f43d410961470f8a7"
+    }
+    hash "92c88d5252474f5583dd06619bd13f8523dd203d3db9230e8d584863291749ff"
+  }
+  credit "(" ["Pub. L. 108–164, § 11" -> "/us/pl/108/164/s11"] ", Dec. 6, 2003, " ["117 Stat. 2027" -> "/us/stat/117/2027"] ".)"
+  note "/us/usc/t15/s7610/note/statutoryNotes/pl.108.164/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 60 days after Dec. 6, 2003, see " ["section 12 of Pub. L. 108–164" -> "/us/pl/108/164/s12"] ", set out as a note under " ["section 7601 of this title" -> "/us/usc/t15/s7601"] "."
+    hash "79717cb4f4db379efe8503c8061c787174d3aa961f6cd5c97fd1057dfeeca769"
+  }
+  definition "/us/usc/t15/s7610/1" {
+    term "contact lens fitting"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t15/ch102"
+    basis restated
+  }
+  definition "/us/usc/t15/s7610/2" {
+    term "prescriber"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t15/ch102"
+    basis restated
+  }
+  definition "/us/usc/t15/s7610/3" {
+    term "contact lens prescription"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t15/ch102"
+    basis restated
+  }
+  layers {
+    operative "92c88d5252474f5583dd06619bd13f8523dd203d3db9230e8d584863291749ff"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d9b31b3206fad7abfffaa7b3912461a46fd147b2faac10af707bb327a99cdee2"
+  }
+}

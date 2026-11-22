@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t5/s7313" {
+  within "/us/usc/t5/ptIII/sptF/ch73/schII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s7313" section {
+    num "7313" "§ 7313."
+    heading "Riots and civil disorders"
+    provision "/us/usc/t5/s7313/a" subsection {
+      num "a" "(a)"
+      chapeau "An individual convicted by any Federal, State, or local court of competent jurisdiction of—"
+      provision "/us/usc/t5/s7313/a/1" paragraph {
+        num "1" "(1)"
+        content "inciting a riot or civil disorder;"
+        hash "d0705e6ed47d818f008f8bf28eea9611ac4ea916462f10e7fe573b042141e666"
+      }
+      provision "/us/usc/t5/s7313/a/2" paragraph {
+        num "2" "(2)"
+        content "organizing, promoting, encouraging, or participating in a riot or civil disorder;"
+        hash "bb11e5049f2bcedc18c6ff2bf149ff6d197e8097670a8e605e7949cb06ec6292"
+      }
+      provision "/us/usc/t5/s7313/a/3" paragraph {
+        num "3" "(3)"
+        content "aiding or abetting any person in committing any offense specified in clause (1) or (2); or"
+        hash "fd7bba3e86c0566e5ecdeabe6be74a51c4f45dc98d0dfebff443418274d56825"
+      }
+      provision "/us/usc/t5/s7313/a/4" paragraph {
+        num "4" "(4)"
+        content "any offense determined by the head of the employing agency to have been committed in furtherance of, or while participating in, a riot or civil disorder;"
+        hash "7970e3d18b711a6e45005986e5e813b6e9dc918c66dda65a2f390e70917dfd4f"
+      }
+      continuation "shall, if the offense for which he is convicted is a felony, be ineligible to accept or hold any position in the Government of the United States or in the government of the District of Columbia for the five years immediately following the date upon which his conviction becomes final. Any such individual holding a position in the Government of the United States or the government of the District of Columbia on the date his conviction becomes final shall be removed from such position."
+      hash "a2b912b94033f3acdc1217dc90df9f6495613c642143096065fcee54511f301a"
+    }
+    provision "/us/usc/t5/s7313/b" subsection {
+      num "b" "(b)"
+      content "For the purposes of this section, “felony” means any offense for which imprisonment is authorized for a term exceeding one year."
+      hash "0072f6a14db3496bb00188f5cb83c475a58cbcad3f1bfa1acd60a6d1a34763f5"
+    }
+    hash "c67e021f633c0f550c5e8bf67972b698299dc3f2e886332e78ae5e9287c52240"
+  }
+  credit "(Added " ["Pub. L. 90–351, title V, § 1001(a)" -> "/us/pl/90/351/tV/s1001/a"] ", June 19, 1968, " ["82 Stat. 235" -> "/us/stat/82/235"] ".)"
+  note "/us/usc/t5/s7313/note/statutoryNotes/pl.90.351/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 90–351, title V, § 1002" -> "/us/pl/90/351/tV/s1002"] ", June 19, 1968, " ["82 Stat. 235" -> "/us/stat/82/235"] ", provided that:"
+    quoted "/us/pl/90/351/tV/s1002" {
+      p "“The provisions of " ["section 1001(a) of this title" -> "/us/usc/t5/s1001/a"] " [enacting this section] shall apply only with respect to acts referred to in section 7313(a)(1)–(4) of title 5, United States Code, as added by " ["section 1001 of this title" -> "/us/usc/t5/s1001"] ", which are committed after the date of enactment of this title [June 19, 1968].”"
+    }
+    hash "1100ee14bf4e3bc789fbf22d2165ffb5bf01381d29808ffb83cc85c270537192"
+  }
+  note "/us/usc/t5/s7313/note/statutoryNotes/pl.90.448/receipt-of-benefits-under-laws-providing-relief-for-disaster" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Receipt of Benefits Under Laws Providing Relief for Disaster Victims"
+    p ["Pub. L. 90–448, title XI, § 1106(e)" -> "/us/pl/90/448/tXI/s1106/e"] ", Aug. 1, 1968, " ["82 Stat. 567" -> "/us/stat/82/567"] ", provided that:"
+    quoted "/us/pl/90/448/tXI/s1106/e" {
+      p "“No person who has been convicted of committing a felony during and in connection with a riot or civil disorder shall be permitted, for a period of one year after the date of his conviction, to receive any benefit under any law of the United States providing relief for disaster victims.”"
+    }
+    hash "28dafcf459311980c628f445d078c9bd4a703661a7900999baea884f5c7d65ae"
+  }
+  definition "/us/usc/t5/s7313/b" {
+    term "felony"
+    kind means
+    words "For the purposes of this section"
+    region "/us/usc/t5/s7313"
+    basis enacted
+  }
+  layers {
+    operative "c67e021f633c0f550c5e8bf67972b698299dc3f2e886332e78ae5e9287c52240"
+    enacted "c1d3fa3aa57634d1405d5186f5e783fcf59018c7e8b5cc97f225eb9bba473fe8"
+    editorial "b91e62770572e8a37c93a1d750ea99c8875a76a0678298ade30961e3e40622f0"
+  }
+}

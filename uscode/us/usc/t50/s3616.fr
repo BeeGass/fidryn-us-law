@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t50/s3616" {
+  within "/us/usc/t50/ch47"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3616" section {
+    num "3616" "§ 3616."
+    heading "Transportation of remains of certain employees"
+    provision "/us/usc/t50/s3616/a" subsection {
+      num "a" "(a)"
+      content "The Secretary of Defense may pay the expenses referred to in " ["section 5742(b) of title 5" -> "/us/usc/t5/s5742/b"] " in the case of any employee of the National Security Agency who dies while on a rotational tour of duty within the United States or while in transit to or from such tour of duty."
+      hash "cb26150977d93616ad594ef8baef8170e21c1073988aa2996c3554f2834f66cd"
+    }
+    provision "/us/usc/t50/s3616/b" subsection {
+      num "b" "(b)"
+      content "For the purposes of this section, the term “rotational tour of duty”, with respect to an employee, means a permanent change of station involving the transfer of the employee from the National Security Agency headquarters to another post of duty for a fixed period established by regulation to be followed at the end of such period by a permanent change of station involving a transfer of the employee back to such headquarters."
+      hash "edd2c286ad3b5b98410aab1b1933892cb427ef83a6c0a4fdfec182f733ce806e"
+    }
+    hash "328297a45cc776eded49aa28113c29027f30e009adfef9ef9f9b40b64e48ce54"
+  }
+  credit "(" ["Pub. L. 86–36, § 18" -> "/us/pl/86/36/s18"] ", formerly § 17, as added " ["Pub. L. 102–183, title IV, § 405" -> "/us/pl/102/183/tIV/s405"] ", Dec. 4, 1991, " ["105 Stat. 1267" -> "/us/stat/105/1267"] "; renumbered § 18, " ["Pub. L. 102–496, title III, § 304(a)" -> "/us/pl/102/496/tIII/s304/a"] ", Oct. 24, 1992, " ["106 Stat. 3183" -> "/us/stat/106/3183"] ".)"
+  note "/us/usc/t50/s3616/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified in a note under " ["section 402 of this title" -> "/us/usc/t50/s402"] " prior to editorial reclassification as this section."
+    hash "25c5ff135d522691009f92ead4ad2015b700891c1c1f7f5ce901350ed4cdf42a"
+  }
+  definition "/us/usc/t50/s3616/b" {
+    term "rotational tour of duty"
+    kind means
+    words "For the purposes of this section"
+    condition "with respect to an employee"
+    region "/us/usc/t50/s3616"
+    basis restated
+  }
+  layers {
+    operative "328297a45cc776eded49aa28113c29027f30e009adfef9ef9f9b40b64e48ce54"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "877a0b9db502089cb8fab01aee0284d6aff8ce2ad0979ff25cb1775ba6ccbf12"
+  }
+}

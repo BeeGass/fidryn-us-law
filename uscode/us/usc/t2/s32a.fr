@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s32a" {
+  within "/us/usc/t2/ch3"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s32a" section {
+    num "32a" "§ 32a."
+    heading "Transferred"
+    status transferred
+    hash "d7b22fd1381cec5768a40cb019fdcc1eb675ee05b183ad6aa17367b7927f1664"
+  }
+  note "/us/usc/t2/s32a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 32a was editorially reclassified as " ["section 6112 of this title" -> "/us/usc/t2/s6112"] "."
+    hash "a9c109fb7f0d2b8e5ed4dcce31911fbc8386900ccec0103684eb1919252be46e"
+  }
+  layers {
+    operative "d7b22fd1381cec5768a40cb019fdcc1eb675ee05b183ad6aa17367b7927f1664"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5374b4ed5457e4fdee30089b7a4d345caf2e16b5734f2ac6199516be93251c4e"
+  }
+}

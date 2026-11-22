@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t10/s1097d" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1097d" section {
+    num "1097d" "§ 1097d."
+    heading "TRICARE program: notice of change to benefits"
+    provision "/us/usc/t10/s1097d/a" subsection {
+      num "a" "(a)"
+      heading "Provision of Notice.—"
+      provision "/us/usc/t10/s1097d/a/1" paragraph {
+        num "1" "(1)"
+        content "If the Secretary makes a significant change to any benefits provided by the TRICARE program to covered beneficiaries, the Secretary shall provide individuals described in paragraph (2) with notice explaining such changes."
+        hash "baf2f54bed7d404ab71866797e3ee1c3fbff0b419ba44471e3bcf2c713f9517e"
+      }
+      provision "/us/usc/t10/s1097d/a/2" paragraph {
+        num "2" "(2)"
+        content "The individuals described by this paragraph are covered beneficiaries participating in the TRICARE program who may be affected by a significant change covered by a notification under paragraph (1)."
+        hash "9c7cbe7659207c7b11691c1ba6aee0f36de3aedd2b10cee1bf69064ab9989e48"
+      }
+      provision "/us/usc/t10/s1097d/a/3" paragraph {
+        num "3" "(3)"
+        content "The Secretary shall provide notice under paragraph (1) through electronic means."
+        hash "e7e789b30e6ec2cbdd0b78bc5640f35c8140c2c90dc7051c6f6f830f0117be42"
+      }
+      hash "bd589cd1820367d82f6a55325026a4d0ded48bedc7eb000cfec909eb7c7c47bd"
+    }
+    provision "/us/usc/t10/s1097d/b" subsection {
+      num "b" "(b)"
+      heading "Timing of Notice.—"
+      chapeau "The Secretary shall provide notice under paragraph (1) of subsection (a) by the earlier of the following dates:"
+      provision "/us/usc/t10/s1097d/b/1" paragraph {
+        num "1" "(1)"
+        content "The date that the Secretary determines would afford individuals described in paragraph (2) of such subsection adequate time to understand the change covered by the notification."
+        hash "6a5832397ec1956f43ed958d32204aa71d91cf09dbe94717cb4e4ddbe2a64cca"
+      }
+      provision "/us/usc/t10/s1097d/b/2" paragraph {
+        num "2" "(2)"
+        content "The date that is 90 days before the date on which the change covered by the notification becomes effective."
+        hash "6978cc8869a336db3f9dba8e8644f8e0ca7a0596f7dcc3a1029d4119d99d3164"
+      }
+      provision "/us/usc/t10/s1097d/b/3" paragraph {
+        num "3" "(3)"
+        content "The effective date of a significant change that is required by law."
+        hash "25781885aeb3503c41c73cd1550749c25ea443b4dc9ba21789aefc3f985cfa42"
+      }
+      hash "75de493a6480543f92a803be456a78e9737366fd55070eb83941c640d22c43d1"
+    }
+    provision "/us/usc/t10/s1097d/c" subsection {
+      num "c" "(c)"
+      heading "Significant Change Defined.—"
+      chapeau "In this section, the term “significant change” means a systemwide change—"
+      provision "/us/usc/t10/s1097d/c/1" paragraph {
+        num "1" "(1)"
+        content "in the structure of the TRICARE program or the benefits provided under the TRICARE program (not including the addition of new services or benefits); or"
+        hash "3868ca24e96629c01f745716f5cb8f2445ebe109c91f80968df767196a674a0c"
+      }
+      provision "/us/usc/t10/s1097d/c/2" paragraph {
+        num "2" "(2)"
+        content "in beneficiary cost-share rates of more than 20 percent."
+        hash "0daadb991753ed9ecc90d48070d6c2f1a62a86f20559efa943d59fb9fd6e8060"
+      }
+      hash "028d4784ad2ceb6805a8f83da7550ea502c268825d139b97617e60b9eb4d670c"
+    }
+    hash "dcb8da85e4bd14acb955e3318fbbf0a1dfb35556daf825c41b6c093f71865cce"
+  }
+  credit "(Added " ["Pub. L. 113–291, div. A, title VII, § 711(a)" -> "/us/pl/113/291/dA/tVII/s711/a"] ", Dec. 19, 2014, " ["128 Stat. 3413" -> "/us/stat/128/3413"] ".)"
+  definition "/us/usc/t10/s1097d/c" {
+    term "significant change"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s1097d"
+    basis enacted
+  }
+  layers {
+    operative "dcb8da85e4bd14acb955e3318fbbf0a1dfb35556daf825c41b6c093f71865cce"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4619656ef785fcc90cbeba115dbfc1392585fea44ecbb223d301a929af86bbe4"
+  }
+}

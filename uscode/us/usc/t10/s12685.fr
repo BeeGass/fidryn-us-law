@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t10/s12685" {
+  within "/us/usc/t10/stE/ptII/ch1221"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12685" section {
+    num "12685" "§ 12685."
+    heading "Reserves separated for cause: character of discharge"
+    chapeau "A member of a reserve component who is separated for cause, except under " ["section 12684 of this title" -> "/us/usc/t10/s12684"] ", is entitled to a discharge under honorable conditions unless—"
+    provision "/us/usc/t10/s12685/1" paragraph {
+      num "1" "(1)"
+      content "the member is discharged under conditions other than honorable under an approved sentence of a court-martial or under the approved findings of a board of officers convened by an authority designated by the Secretary concerned; or"
+      hash "d3e2cf00f0a4765856237095b46753368561ed5419e0bf8f2ff43f90d490633e"
+    }
+    provision "/us/usc/t10/s12685/2" paragraph {
+      num "2" "(2)"
+      content "the member consents to a discharge under conditions other than honorable with a waiver of proceedings of a court-martial or a board."
+      hash "e94515720c0bc06141215f99c68817cc00db9fa13bde7d3ecbd0454f5223a618"
+    }
+    hash "daf6b4238ffb8d1516a2253a9f1d6d0ac025f7d9c922c0c0f8b4f2d4595f88a2"
+  }
+  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1662(i)(1)" -> "/us/pl/103/337/dA/tXVI/s1662/i/1"] ", Oct. 5, 1994, " ["108 Stat. 2998" -> "/us/stat/108/2998"] ".)"
+  note "/us/usc/t10/s12685/note/editorialNotes/pl.103.337/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in " ["section 1163(c) of this title" -> "/us/usc/t10/s1163/c"] ", prior to repeal by " ["Pub. L. 103–337, § 1662(i)(2)" -> "/us/pl/103/337/s1662/i/2"] "."
+    hash "50a5f664a10c435979aa9369b4b2ce7f8565fd9ce0b9b0517c408febc3b56e60"
+  }
+  note "/us/usc/t10/s12685/note/statutoryNotes/pl.103.337/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Dec. 1, 1994, except as otherwise provided, see " ["section 1691 of Pub. L. 103–337" -> "/us/pl/103/337/s1691"] ", set out as a note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "759be3f6557d4312ec8a7631c7928e106dbc2c966ad612a7ce42addf1068dfb4"
+  }
+  layers {
+    operative "daf6b4238ffb8d1516a2253a9f1d6d0ac025f7d9c922c0c0f8b4f2d4595f88a2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "48a02a36094f625540f7cc3fbba50ab93c3826e41db4bb88f88d1a4fc11a60f1"
+  }
+}

@@ -1,0 +1,43 @@
+edition 2
+module "/us/usc/t9/s11" {
+  within "/us/usc/t9/ch1"
+  source "usc09.xml"
+  positive_law true
+  provision "/us/usc/t9/s11" section {
+    num "11" "§ 11."
+    heading "Same; modification or correction; grounds; order"
+    chapeau "In either of the following cases the United States court in and for the district wherein the award was made may make an order modifying or correcting the award upon the application of any party to the arbitration—"
+    provision "/us/usc/t9/s11/a" subsection {
+      num "a" "(a)"
+      content "Where there was an evident material miscalculation of figures or an evident material mistake in the description of any person, thing, or property referred to in the award."
+      hash "b512977a0920b877845c409a84bdb6ab86187d36db7971fb3be2604737436f48"
+    }
+    provision "/us/usc/t9/s11/b" subsection {
+      num "b" "(b)"
+      content "Where the arbitrators have awarded upon a matter not submitted to them, unless it is a matter not affecting the merits of the decision upon the matter submitted."
+      hash "c4dae23c4c3b9d8d15b5bafe22865fb22e596845f9250b49171015c18dfedeaa"
+    }
+    provision "/us/usc/t9/s11/c" subsection {
+      num "c" "(c)"
+      content {
+        p "Where the award is imperfect in matter of form not affecting the merits of the controversy."
+        p "The order may modify and correct the award, so as to effect the intent thereof and promote justice between the parties."
+      }
+      hash "dffcae0fe6f5b3bc6be931c89cdd51f650d61d5e2e8cbd12477b87aa8a73de57"
+    }
+    hash "999e39422b1a4721b46cc1c4942a96009c215c38e0fc958d1c93b51a481c2beb"
+  }
+  credit "(" ["July 30, 1947, ch. 392" -> "/us/act/1947-07-30/ch392"] ", " ["61 Stat. 673" -> "/us/stat/61/673"] ".)"
+  note "/us/usc/t9/s11/note/ungrouped/act.1925-02-12.ch213/derivation" editorial {
+    group ungrouped
+    topic "derivation"
+    heading "Derivation"
+    p ["Act Feb. 12, 1925, ch. 213, § 11" -> "/us/act/1925-02-12/ch213/s11"] ", " ["43 Stat. 885" -> "/us/stat/43/885"] "."
+    hash "37187482e29f004c9c751ede701399122abce32fcb2baf8454f568367c944a95"
+  }
+  layers {
+    operative "999e39422b1a4721b46cc1c4942a96009c215c38e0fc958d1c93b51a481c2beb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "396c4d6dd0fc7831fcae166e19bc82fad76660b9e3f06b4c44180fc0f20c0d0a"
+  }
+}

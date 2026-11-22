@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t12/s4222" {
+  within "/us/usc/t12/ch43/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4222" section {
+    num "4222" "§ 4222."
+    heading "Contents of declarations"
+    chapeau "A declaration filed pursuant to " ["section 4221 of this title" -> "/us/usc/t12/s4221"] " shall—"
+    provision "/us/usc/t12/s4222/1" paragraph {
+      num "1" "(1)"
+      content "set forth the name and address of the declarant and the basis for the declarant’s knowledge of the facts alleged;"
+      hash "b89f18b35e6dedc5b301833c692e85ac3b845fed931203d4d02f6f3c1c2d3615"
+    }
+    provision "/us/usc/t12/s4222/2" paragraph {
+      num "2" "(2)"
+      content "allege under oath or affirmation specific facts indicating the nature, location, and approximate dollar value of the asset or assets and the names of all persons known to the declarant to have possession, custody, or control of the asset or assets; and"
+      hash "53c332dc25ff4cd515a843f7183304ac71f6d0e9314d105616543e41589f8333"
+    }
+    provision "/us/usc/t12/s4222/3" paragraph {
+      num "3" "(3)"
+      content "allege under oath or affirmation specific facts that establish a prima facie case showing that the asset is legally subject to attachment, garnishment, sequestration, or other proceeding in satisfaction of the judgment referred to in " ["section 4221 of this title" -> "/us/usc/t12/s4221"] "."
+      hash "7bde276517641d4e2506c8c5cc4ff89c18a445374ba25be75b6a42283e98558e"
+    }
+    hash "6d8739ec3bed9d52d85ba188dc327a46c5f367118dadab896d5666fa233af7d5"
+  }
+  credit "(" ["Pub. L. 101–647, title XXV, § 2577" -> "/us/pl/101/647/tXXV/s2577"] ", Nov. 29, 1990, " ["104 Stat. 4900" -> "/us/stat/104/4900"] ".)"
+  layers {
+    operative "6d8739ec3bed9d52d85ba188dc327a46c5f367118dadab896d5666fa233af7d5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "7644b2f648f7e5b431a25a66f807c3354d6adcab6d3c4faa2db5c8013e89d263"
+  }
+}

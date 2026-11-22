@@ -1,0 +1,73 @@
+edition 2
+module "/us/usc/t10/s711a" {
+  within "/us/usc/t10/stA/ptII/ch41"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s711a" section {
+    num "711a" "§ 711a."
+    heading "American National Red Cross: detail of commissioned officers"
+    chapeau "Commissioned officers of the Army, Navy, and Air Force may be detailed for duty with the American National Red Cross, by the Secretary of the military department concerned, as follows:"
+    provision "/us/usc/t10/s711a/1" paragraph {
+      num "1" "(1)"
+      chapeau "for duty with the Service to the Armed Forces Division—"
+      provision "/us/usc/t10/s711a/1/A" subparagraph {
+        num "A" "(A)"
+        content "one or more officers of the Army Medical Department;"
+        hash "10e4745f1f3f2c21b1ce521a434039e85669c3bd30ad581dbea4d32aa6591e93"
+      }
+      provision "/us/usc/t10/s711a/1/B" subparagraph {
+        num "B" "(B)"
+        content "one or more officers of the Medical Department of the Navy; and"
+        hash "5f52f19f6876cb11108a6f60bacfa1634076229c2b1d344fb85b0c7701a75571"
+      }
+      provision "/us/usc/t10/s711a/1/C" subparagraph {
+        num "C" "(C)"
+        content "one or more officers selected from among medical officers, dental officers, veterinary officers, medical service officers, nurses, and medical specialists of the Air Force; and"
+        hash "07bc19af702340bbe604257a9c786c1b00181e92a4151457d642bf4939a2150b"
+      }
+      hash "ecbbd9c65751adbd8dc7a071bc6861c336eb457f514faf44f714887729d15041"
+    }
+    provision "/us/usc/t10/s711a/2" paragraph {
+      num "2" "(2)"
+      chapeau "to be in charge of the first-aid department—"
+      provision "/us/usc/t10/s711a/2/A" subparagraph {
+        num "A" "(A)"
+        content "an officer of the Medical Corps of the Army;"
+        hash "756a6850b5d8d29860b738098436dcc95de5c6cfc1334e56adeba343d883ad6c"
+      }
+      provision "/us/usc/t10/s711a/2/B" subparagraph {
+        num "B" "(B)"
+        content "an officer of the Medical Corps of the Navy; or"
+        hash "a29470795d077602335cf6e8b719a1c4a2582c0a35c590fe07e63db9d1fb1ced"
+      }
+      provision "/us/usc/t10/s711a/2/C" subparagraph {
+        num "C" "(C)"
+        content "a medical officer of the Air Force."
+        hash "4e231eec798b8a574da1b699f93269adbd267f377ce65335221f9afc2846d0ec"
+      }
+      hash "c6302573fff3a4966577d1a2d3e0b1484a341330874194bb1f8114e8f3ed9823"
+    }
+    hash "3e7a67a2b79133cc4c39d988489bd415eabfd3be14aec4dd50a9aee24fe51680"
+  }
+  credit "(Added " ["Pub. L. 90–235, § 4(a)(1)(A)" -> "/us/pl/90/235/s4/a/1/A"] ", Jan. 2, 1968, " ["81 Stat. 759" -> "/us/stat/81/759"] "; amended " ["Pub. L. 90–329" -> "/us/pl/90/329"] ", June 4, 1968, " ["82 Stat. 170" -> "/us/stat/82/170"] "; " ["Pub. L. 96–513, title V, § 511(21)" -> "/us/pl/96/513/tV/s511/21"] ", Dec. 12, 1980, " ["94 Stat. 2921" -> "/us/stat/94/2921"] ".)"
+  note "/us/usc/t10/s711a/note/editorialNotes/pl.96.513/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1980—" ["Pub. L. 96–513" -> "/us/pl/96/513"] " struck out “(a)” before “Commissioned”."
+    p "1968—Subsec. (a)(1)(A). " ["Pub. L. 90–329" -> "/us/pl/90/329"] " substituted “Army Medical Department” for “Army Medical Service”."
+    hash "ca97f8bd7b9bceef95a470a597649e81a83b3f8582edf2ac54039e522bf722df"
+  }
+  note "/us/usc/t10/s711a/note/statutoryNotes/pl.96.513/effective-date-of-1980-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1980 Amendment"
+    p "Amendment by " ["Pub. L. 96–513" -> "/us/pl/96/513"] " effective Dec. 12, 1980, see " ["section 701(b)(3) of Pub. L. 96–513" -> "/us/pl/96/513/s701/b/3"] ", set out as a note under " ["section 101 of this title" -> "/us/usc/t10/s101"] "."
+    hash "9c389dbefe9e83ffe4e8787b0228bf5be1806983c4b94070367df5f334ab5115"
+  }
+  layers {
+    operative "3e7a67a2b79133cc4c39d988489bd415eabfd3be14aec4dd50a9aee24fe51680"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cb747f2d5f01f6ec2e318b7bf8adacd1f1ac5f63572cf1c71226ba15ac78a525"
+  }
+}

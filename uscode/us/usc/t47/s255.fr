@@ -1,0 +1,91 @@
+edition 2
+module "/us/usc/t47/s255" {
+  within "/us/usc/t47/ch5/schII/ptII"
+  source "usc47.xml"
+  positive_law false
+  provision "/us/usc/t47/s255" section {
+    num "255" "§ 255."
+    heading "Access by persons with disabilities"
+    provision "/us/usc/t47/s255/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "As used in this section—"
+      provision "/us/usc/t47/s255/a/1" paragraph {
+        num "1" "(1)"
+        heading "Disability"
+        content "The term “disability” has the meaning given to it by section 12102(2)(A)" mark "1" 1 " of title 42."
+        hash "dae92d990c14623685fee1706d3f79cfa6f91d32aa269611e447f4269d993944"
+      }
+      provision "/us/usc/t47/s255/a/2" paragraph {
+        num "2" "(2)"
+        heading "Readily achievable"
+        content "The term “readily achievable” has the meaning given to it by " ["section 12181(9) of title 42" -> "/us/usc/t42/s12181/9"] "."
+        hash "110986a007b9bd4b5890775b41898ab69cebe22207d50bf880313df0e1280ea1"
+      }
+      hash "a5b66a5eea459176175c42a696d1ff65b35b7eb376a8e5410424fb43b1ccc19d"
+    }
+    provision "/us/usc/t47/s255/b" subsection {
+      num "b" "(b)"
+      heading "Manufacturing"
+      content "A manufacturer of telecommunications equipment or customer premises equipment shall ensure that the equipment is designed, developed, and fabricated to be accessible to and usable by individuals with disabilities, if readily achievable."
+      hash "365b83f3a155f99e9928dbb482d86acd4a1afb1136ced01ac8e59a3dd2c2c258"
+    }
+    provision "/us/usc/t47/s255/c" subsection {
+      num "c" "(c)"
+      heading "Telecommunications services"
+      content "A provider of telecommunications service shall ensure that the service is accessible to and usable by individuals with disabilities, if readily achievable."
+      hash "96184b2d54c3512be5d0f85f012d7f10c45d343eacd3680c9ca6e9ca82feeaae"
+    }
+    provision "/us/usc/t47/s255/d" subsection {
+      num "d" "(d)"
+      heading "Compatibility"
+      content "Whenever the requirements of subsections (b) and (c) are not readily achievable, such a manufacturer or provider shall ensure that the equipment or service is compatible with existing peripheral devices or specialized customer premises equipment commonly used by individuals with disabilities to achieve access, if readily achievable."
+      hash "415a3237276b866d81f28c98dd4aa1e37b22eabc1af04931a4d9e8682bddd1b7"
+    }
+    provision "/us/usc/t47/s255/e" subsection {
+      num "e" "(e)"
+      heading "Guidelines"
+      content "Within 18 months after February 8, 1996, the Architectural and Transportation Barriers Compliance Board shall develop guidelines for accessibility of telecommunications equipment and customer premises equipment in conjunction with the Commission. The Board shall review and update the guidelines periodically."
+      hash "1ef2fe561c1caf6324f2c5ad1c323729be42d968f3f3cc8b7b610e089722f986"
+    }
+    provision "/us/usc/t47/s255/f" subsection {
+      num "f" "(f)"
+      heading "No additional private rights authorized"
+      content "Nothing in this section shall be construed to authorize any private right of action to enforce any requirement of this section or any regulation thereunder. The Commission shall have exclusive jurisdiction with respect to any complaint under this section."
+      hash "d12b8b4d7df56d1f060cb1ad63be8fc37aed3a9e3ffc8bdc718114daab3589f0"
+    }
+    hash "d6898c8b313be9d6c090f29393c3ce52eba23e9241898232a0432ffcf6cc060d"
+  }
+  credit "(" ["June 19, 1934, ch. 652" -> "/us/act/1934-06-19/ch652"] ", title II, § 255, as added " ["Pub. L. 104–104, title I, § 101(a)" -> "/us/pl/104/104/tI/s101/a"] ", Feb. 8, 1996, " ["110 Stat. 75" -> "/us/stat/110/75"] ".)"
+  note "/us/usc/t47/s255/note/editorialNotes/pl.110.325/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 12102 of title 42" -> "/us/usc/t42/s12102"] ", referred to in subsec. (a)(1), was amended generally by " ["Pub. L. 110–325, § 4(a)" -> "/us/pl/110/325/s4/a"] ", Sept. 25, 2008, " ["122 Stat. 3555" -> "/us/stat/122/3555"] ", and, as so amended, provisions formerly appearing in par. (2)(A) are now contained in par. (1)(A)."
+    hash "2dfee217aeddf3e0c8fae3d8726776f2bd4869e782b16c6184a70985f92875e7"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t47/s255/a/1" {
+    term "disability"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t47/s255"
+    basis restated
+    borrowed_words "section 12102(2)(A) of title 42"
+  }
+  definition "/us/usc/t47/s255/a/2" {
+    term "readily achievable"
+    kind borrowed
+    words "As used in this section"
+    region "/us/usc/t47/s255"
+    basis restated
+    borrowed_from "/us/usc/t42/s12181/9"
+  }
+  layers {
+    operative "d6898c8b313be9d6c090f29393c3ce52eba23e9241898232a0432ffcf6cc060d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9cbc4a68c742208599e82f3be1795c98579624e54d9a95601447a16a7535b126"
+  }
+}

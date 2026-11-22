@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t26/s4999" {
+  within "/us/usc/t26/stD/ch46"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s4999" section {
+    num "4999" "§ 4999."
+    heading "Golden parachute payments"
+    provision "/us/usc/t26/s4999/a" subsection {
+      num "a" "(a)"
+      heading "Imposition of tax"
+      content "There is hereby imposed on any person who receives an excess parachute payment a tax equal to 20 percent of the amount of such payment."
+      hash "564e89a1f29ab36cba43d7164c821e12af9b47b4c248ad0d39e235b7d5999d18"
+    }
+    provision "/us/usc/t26/s4999/b" subsection {
+      num "b" "(b)"
+      heading "Excess parachute payment defined"
+      content "For purposes of this section, the term “excess parachute payment” has the meaning given to such term by section 280G(b)."
+      hash "5bedaf38d90f989be2febeb7a5cf56643b841882e8bc8020b738c2e51e9c2b65"
+    }
+    provision "/us/usc/t26/s4999/c" subsection {
+      num "c" "(c)"
+      heading "Administrative provisions"
+      provision "/us/usc/t26/s4999/c/1" paragraph {
+        num "1" "(1)"
+        heading "Withholding"
+        content "In the case of any excess parachute payment which is wages (within the meaning of section 3401) the amount deducted and withheld under section 3402 shall be increased by the amount of the tax imposed by this section on such payment."
+        hash "e28aa4cc363313ea08583bf4bf5842994ec804d65643f378d3a7ecf711d9202a"
+      }
+      provision "/us/usc/t26/s4999/c/2" paragraph {
+        num "2" "(2)"
+        heading "Other administrative provisions"
+        content "For purposes of subtitle F, any tax imposed by this section shall be treated as a tax imposed by subtitle A."
+        hash "9a2dd3f8731b0cc9208f1c96bdc3387b171e8a8025325a145050ef86283c93e7"
+      }
+      hash "6bfb566b4024fe92e6a81fa2902d29d4348fef7c3f7cba5aad6daa660975309c"
+    }
+    hash "37257f19cdae3229790076270169d444183ebd1e7f188b4f06e8d996b7ec8cdc"
+  }
+  credit "(Added " ["Pub. L. 98–369, div. A, title I, § 67(b)(1)" -> "/us/pl/98/369/dA/tI/s67/b/1"] ", July 18, 1984, " ["98 Stat. 587" -> "/us/stat/98/587"] ".)"
+  note "/us/usc/t26/s4999/note/statutoryNotes/pl.98.369/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section applicable to payments under agreements entered into or renewed after June 14, 1984, in taxable years ending after such date, with contracts entered into before June 15, 1984, which are amended after June 14, 1984, in any significant relevant aspect to be treated as a contract entered into after June 14, 1984, see " ["section 67(e) of Pub. L. 98–369" -> "/us/pl/98/369/s67/e"] ", set out as a note under " ["section 280G of this title" -> "/us/usc/t26/s280G"] "."
+    hash "6dd13231bdb2e6c1659200c7520956cb634fcbc24f102d4458ee6a141bee9e06"
+  }
+  definition "/us/usc/t26/s4999/b" {
+    term "excess parachute payment"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t26/s4999"
+    basis restated
+    borrowed_words "section 280G(b)"
+  }
+  layers {
+    operative "37257f19cdae3229790076270169d444183ebd1e7f188b4f06e8d996b7ec8cdc"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4fbe6ad629c6e5e0634626d83e846d6333f9d7c56fa48bdbf2d24336a3a84d44"
+  }
+}

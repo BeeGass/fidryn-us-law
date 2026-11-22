@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t10/s1095b" {
+  within "/us/usc/t10/stA/ptII/ch55"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1095b" section {
+    num "1095b" "§ 1095b."
+    heading "TRICARE program: contractor payment of certain claims"
+    provision "/us/usc/t10/s1095b/a" subsection {
+      num "a" "(a)"
+      heading "Payment of Claims.—"
+      provision "/us/usc/t10/s1095b/a/1" paragraph {
+        num "1" "(1)"
+        content "The Secretary of Defense may authorize a contractor under the TRICARE program to pay a claim described in paragraph (2) before seeking to recover from a third-party payer the costs incurred by the contractor to provide health care services that are the basis of the claim to a beneficiary under such program."
+        hash "9ce63b8ec87c72c062227ab3eaf895419d02be82f0fda454fd64d64c96c0b592"
+      }
+      provision "/us/usc/t10/s1095b/a/2" paragraph {
+        num "2" "(2)"
+        chapeau "A claim under this paragraph is a claim—"
+        provision "/us/usc/t10/s1095b/a/2/A" subparagraph {
+          num "A" "(A)"
+          content "that is submitted to the contractor by a provider under the TRICARE program for payment for services for health care provided to a covered beneficiary; and"
+          hash "a5c9f8d9f8f9f33b77ea3dd4ad785795940fab7e4d5105e59be2db4a4e435472"
+        }
+        provision "/us/usc/t10/s1095b/a/2/B" subparagraph {
+          num "B" "(B)"
+          content "that is identified by the contractor as a claim for which a third-party payer may be liable."
+          hash "b5a08c6499b0c5003b4fd43887fd13eb337537fe602a76bfcf1df1c077338d5b"
+        }
+        hash "7dc1779e935e3c56d8e6c1d52a9890bca9f70a4cf03a6195a71dd23855eeff1f"
+      }
+      hash "463bbfbcbe84cec6da3793a238582d97d51a065dcacd287322b3a8f898db143c"
+    }
+    provision "/us/usc/t10/s1095b/b" subsection {
+      num "b" "(b)"
+      heading "Recovery From Third-Party Payers.—"
+      content "The United States shall have the same right to collect charges related to claims described in subsection (a) as charges for claims under " ["section 1095 of this title" -> "/us/usc/t10/s1095"] "."
+      hash "6c0243a38681c10a022309a218bbc5145aa978ab390e8550fd953cb0219afe44"
+    }
+    provision "/us/usc/t10/s1095b/c" subsection {
+      num "c" "(c)"
+      heading "Definition of Third-Party Payer.—"
+      content "In this section, the term “third-party payer” has the meaning given that term in " ["section 1095(h) of this title" -> "/us/usc/t10/s1095/h"] ", except that such term excludes primary medical insurers."
+      hash "3b9ce64cd02bcc9938fee0f89e3cc4b6d7fa68ae0ebe5bee84885e004e17b8fc"
+    }
+    hash "c05cb01850c03af0a4e5f887d674e298bf3ca149b810803af86c197466098af0"
+  }
+  credit "(Added " ["Pub. L. 105–261, div. A, title VII, § 711(a)(1)" -> "/us/pl/105/261/dA/tVII/s711/a/1"] ", Oct. 17, 1998, " ["112 Stat. 2058" -> "/us/stat/112/2058"] "; amended " ["Pub. L. 106–65, div. A, title VII, § 716(c)(2)" -> "/us/pl/106/65/dA/tVII/s716/c/2"] ", Oct. 5, 1999, " ["113 Stat. 692" -> "/us/stat/113/692"] ".)"
+  note "/us/usc/t10/s1095b/note/editorialNotes/pl.106.65/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1999—Subsec. (b). " ["Pub. L. 106–65" -> "/us/pl/106/65"] " substituted “The United States shall have the same right to collect charges related to claims described in subsection (a) as charges for claims under " ["section 1095 of this title" -> "/us/usc/t10/s1095"] ".” for “A contractor for the provision of health care services under the TRICARE program that pays a claim described in subsection (a)(2) shall have the right to collect from the third-party payer the costs incurred by such contractor on behalf of the covered beneficiary. The contractor shall have the same right to collect such costs under this subsection as the right of the United States to collect costs under " ["section 1095 of this title" -> "/us/usc/t10/s1095"] ".”"
+    hash "db0bb9b8f011667b3551ab83f60b2b1f3324e24233f669d719e391c97e64553c"
+  }
+  definition "/us/usc/t10/s1095b/c" {
+    term "third-party payer"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s1095b"
+    basis enacted
+    borrowed_from "/us/usc/t10/s1095/h"
+  }
+  layers {
+    operative "c05cb01850c03af0a4e5f887d674e298bf3ca149b810803af86c197466098af0"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6e14b21cab93147a20a3396b80458bb805cdfba7c2d64d8490cfa34f39d0ba06"
+  }
+}

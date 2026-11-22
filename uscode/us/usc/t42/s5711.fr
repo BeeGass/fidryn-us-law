@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t42/s5711" {
+  within "/us/usc/t42/ch72/schIII/ptA"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s5711" section {
+    num "5711" "§ 5711."
+    heading "Transferred"
+    status transferred
+    hash "6ec9ce933460749b4e73b4f5fde8827a44fd31ebb6bda306088ec493f7693738"
+  }
+  note "/us/usc/t42/s5711/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 5711 was editorially reclassified as " ["section 11211 of Title 34" -> "/us/usc/t34/s11211"] ", Crime Control and Law Enforcement."
+    hash "63bdac39115af2c88dd256e55aa8064f0a7164136ba677b1cf8fe197ae8cfb71"
+  }
+  layers {
+    operative "6ec9ce933460749b4e73b4f5fde8827a44fd31ebb6bda306088ec493f7693738"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "1e86d61d50bc1dc29edc0ab55dd1db8f8945a536d8f86c5df3ea6712d5bdef40"
+  }
+}

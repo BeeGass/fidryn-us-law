@@ -1,0 +1,52 @@
+edition 2
+module "/us/usc/t10/s1112" {
+  within "/us/usc/t10/stA/ptII/ch56"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s1112" section {
+    num "1112" "§ 1112."
+    heading "Assets of Fund"
+    chapeau "There shall be deposited into the Fund the following, which shall constitute the assets of the Fund:"
+    provision "/us/usc/t10/s1112/1" paragraph {
+      num "1" "(1)"
+      content "Amounts paid into the Fund under " ["section 1116 of this title" -> "/us/usc/t10/s1116"] "."
+      hash "c9527a1d1d2b385bb8a48691b8bacdd5ab068b9fa3375622d3dcbfa94d0341b2"
+    }
+    provision "/us/usc/t10/s1112/2" paragraph {
+      num "2" "(2)"
+      content "Any amount appropriated to the Fund."
+      hash "f4887890119ea0e1e6fdcc3d425aaf79d968e225c7d6d50d40d972ded4b3257f"
+    }
+    provision "/us/usc/t10/s1112/3" paragraph {
+      num "3" "(3)"
+      content "Any return on investment of the assets of the Fund."
+      hash "242900aad33436ff621486f8c37a0ec7cd2439817de59881ce2043919d544cee"
+    }
+    provision "/us/usc/t10/s1112/4" paragraph {
+      num "4" "(4)"
+      content "Amounts paid into the Fund pursuant to " ["section 1111(c) of this title" -> "/us/usc/t10/s1111/c"] "."
+      hash "eb5ead3ca9e3fb9b97adcbe0a45a07a49ab77781bb8f2e9456f70753639fdb47"
+    }
+    hash "342837cbbec5b6c78db682ca908de1f251586c68f7befdc7da04aef96088fbd7"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title VII, § 713(a)(1)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–180; amended " ["Pub. L. 107–107, div. A, title VII, § 711(b)(2)" -> "/us/pl/107/107/dA/tVII/s711/b/2"] ", Dec. 28, 2001, " ["115 Stat. 1165" -> "/us/stat/115/1165"] ".)"
+  note "/us/usc/t10/s1112/note/editorialNotes/pl.107.107/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2001—Par. (4). " ["Pub. L. 107–107" -> "/us/pl/107/107"] " added par. (4)."
+    hash "b3f5945ccdfd7acf9d1b9f0b7d600d52b600bdfca0525d891187a38e2a4fd1c9"
+  }
+  note "/us/usc/t10/s1112/note/statutoryNotes/pl.107.107/effective-date-of-2001-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2001 Amendment"
+    p "Amendment by " ["Pub. L. 107–107" -> "/us/pl/107/107"] " effective as if included in the enactment of this chapter by " ["Pub. L. 106–398" -> "/us/pl/106/398"] ", see " ["section 711(f) of Pub. L. 107–107" -> "/us/pl/107/107/s711/f"] ", set out as a note under " ["section 1111 of this title" -> "/us/usc/t10/s1111"] "."
+    hash "2d9994a58f69d00a648c0f323f090a31109d1cc3e0defcfa3718497035efdf54"
+  }
+  layers {
+    operative "342837cbbec5b6c78db682ca908de1f251586c68f7befdc7da04aef96088fbd7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "0a75157f237f4a1bbd59050b1b6f4756c85984c04ca0fbc91a734ef19ee46f93"
+  }
+}

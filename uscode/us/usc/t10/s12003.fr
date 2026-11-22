@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t10/s12003" {
+  within "/us/usc/t10/stE/ptII/ch1201"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s12003" section {
+    num "12003" "§ 12003."
+    heading "Authorized strengths: commissioned officers in an active status"
+    provision "/us/usc/t10/s12003/a" subsection {
+      num "a" "(a)"
+      content {
+        p "The authorized strengths of the Army, Navy, Air Force, and Marine Corps in reserve commissioned officers, other than commissioned warrant officers and officers on an active-duty list, in an active status are as follows:"
+        table {
+          head {
+            th ""
+            th ""
+          }
+          body {
+            td "Army"
+            td "275,000"
+          }
+          body {
+            td "Air Force"
+            td "200,000"
+          }
+          body {
+            td "Navy"
+            td "150,000"
+          }
+          body {
+            td "Marine Corps"
+            td "24,500."
+          }
+        }
+      }
+      hash "3e00ec7c48e223e2b2af983d3f5fa2adb9658cbfbe77a4d8735616f5d1965f2e"
+    }
+    provision "/us/usc/t10/s12003/b" subsection {
+      num "b" "(b)"
+      chapeau "The authorized strengths prescribed by subsection (a) may not be exceeded unless—"
+      provision "/us/usc/t10/s12003/b/1" paragraph {
+        num "1" "(1)"
+        content "the Secretary concerned determines that a greater number is necessary for planned mobilization requirements; or"
+        hash "f32f606f198e0f6d240f80fef6b68208746ba75f7ccfc1762d7dc83ea8f0e5e8"
+      }
+      provision "/us/usc/t10/s12003/b/2" paragraph {
+        num "2" "(2)"
+        content "the excess results directly from the operation of a nondiscretionary provision of law."
+        hash "1b5c80fdada44d90bc131b147027ff54cdacdba6ac27461e8a9e293e1eb18f92"
+      }
+      hash "7d17cbbffef5d3346433b25d0a06ed11b356b5822b34795dcb7e47ecc6e64aca"
+    }
+    hash "c1020cb79f8ff2a9b964c87e60352a900e67292b31e934639e9aed804bd2f769"
+  }
+  credit "(Added " ["Pub. L. 103–337, div. A, title XVI, § 1662(a)(1)" -> "/us/pl/103/337/dA/tXVI/s1662/a/1"] ", Oct. 5, 1994, " ["108 Stat. 2984" -> "/us/stat/108/2984"] ".)"
+  note "/us/usc/t10/s12003/note/editorialNotes/pl.103.337/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "Provisions similar to those in this section were contained in sections 3217, 5414, and 8217 of this title, prior to repeal by " ["Pub. L. 103–337, § 1662(a)(3)" -> "/us/pl/103/337/s1662/a/3"] "."
+    hash "1466870169ae4c7a563f61cf802eb334d92365fac29cc8cd2e54f5728714a539"
+  }
+  note "/us/usc/t10/s12003/note/statutoryNotes/pl.103.337/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Dec. 1, 1994, except as otherwise provided, see " ["section 1691 of Pub. L. 103–337" -> "/us/pl/103/337/s1691"] ", set out as a note under " ["section 10001 of this title" -> "/us/usc/t10/s10001"] "."
+    hash "759be3f6557d4312ec8a7631c7928e106dbc2c966ad612a7ce42addf1068dfb4"
+  }
+  layers {
+    operative "c1020cb79f8ff2a9b964c87e60352a900e67292b31e934639e9aed804bd2f769"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2df8ff59a525d19ab066019284e7c0f00ed0ed62a277d20c0695158d1a6c334d"
+  }
+}

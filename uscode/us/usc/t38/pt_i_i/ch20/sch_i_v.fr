@@ -1,0 +1,27 @@
+edition 2
+module "/us/usc/t38/ptII/ch20/schIV" {
+  within "/us/usc/t38/ptII/ch20"
+  source "usc38.xml"
+  positive_law true
+  container "/us/usc/t38/ptII/ch20/schIV" subchapter {
+    num "IV" "SUBCHAPTER IV—"
+    heading "TREATMENT AND REHABILITATION FOR SERIOUSLY MENTALLY ILL AND HOMELESS VETERANS"
+    member "/us/usc/t38/s2031"
+    member "/us/usc/t38/s2032"
+    member "/us/usc/t38/s2033"
+    member "/us/usc/t38/s2034"
+    hash "e00e8ee5ec60ccd59cecaf183d88ace7799bfbe39b1f1d83e82df2bd2f548f10"
+  }
+  note "/us/usc/t38/ptII/ch20/schIV/note/editorialNotes/pl.107.95/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2001—" ["Pub. L. 107–95, § 5(b)(1)" -> "/us/pl/107/95/s5/b/1"] ", Dec. 21, 2001, " ["115 Stat. 918" -> "/us/stat/115/918"] ", redesignated subchapter VII of chapter 17 of this title as this subchapter."
+    hash "7c275642f0f14fb4696bab176c8ccdef26805710e501b75d56c648bf5a5018aa"
+  }
+  layers {
+    operative "e00e8ee5ec60ccd59cecaf183d88ace7799bfbe39b1f1d83e82df2bd2f548f10"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b8544807232bc3176f79c5fa3eef4dae6c09b374251691d3b6dca51602195b36"
+  }
+}

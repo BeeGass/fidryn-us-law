@@ -1,0 +1,81 @@
+edition 2
+module "/us/usc/t26/s7435" {
+  within "/us/usc/t26/stF/ch76/schB"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s7435" section {
+    num "7435" "§ 7435."
+    heading "Civil damages for unauthorized enticement of information disclosure"
+    provision "/us/usc/t26/s7435/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "If any officer or employee of the United States intentionally compromises the determination or collection of any tax due from an attorney, certified public accountant, or enrolled agent representing a taxpayer in exchange for information conveyed by the taxpayer to the attorney, certified public accountant, or enrolled agent for purposes of obtaining advice concerning the taxpayer’s tax liability, such taxpayer may bring a civil action for damages against the United States in a district court of the United States. Such civil action shall be the exclusive remedy for recovering damages resulting from such actions."
+      hash "7798ad096d56d41a04c05bef54e588b88abd768f1f27fc7ed8e706b18b2e5855"
+    }
+    provision "/us/usc/t26/s7435/b" subsection {
+      num "b" "(b)"
+      heading "Damages"
+      chapeau "In any action brought under subsection (a), upon a finding of liability on the part of the defendant, the defendant shall be liable to the plaintiff in an amount equal to the lesser of $500,000 or the sum of—"
+      provision "/us/usc/t26/s7435/b/1" paragraph {
+        num "1" "(1)"
+        content "actual, direct economic damages sustained by the plaintiff as a proximate result of the information disclosure, and"
+        hash "49676134195bb74dada91d0a3918da68e0da757b0c3689b4e87a12feabbfcf32"
+      }
+      provision "/us/usc/t26/s7435/b/2" paragraph {
+        num "2" "(2)"
+        content "the costs of the action."
+        hash "1f75c6e767f95ce2348810320aa2a78eb99a0fa78a2e055aec546e64d30faee7"
+      }
+      continuation "Damages shall not include the taxpayer’s liability for any civil or criminal penalties, or other losses attributable to incarceration or the imposition of other criminal sanctions."
+      hash "a7720809f7027a0a61f02611b078a2a03e744518406969b1662523a69e7213d0"
+    }
+    provision "/us/usc/t26/s7435/c" subsection {
+      num "c" "(c)"
+      heading "Payment authority"
+      content "Claims pursuant to this section shall be payable out of funds appropriated under " ["section 1304 of title 31" -> "/us/usc/t31/s1304"] ", United States Code."
+      hash "fd02ba8275bd7f6debeb27b7cd11bb4226ef33c439a9477937dbb011a77de356"
+    }
+    provision "/us/usc/t26/s7435/d" subsection {
+      num "d" "(d)"
+      heading "Period for bringing action"
+      content "Notwithstanding any other provision of law, an action to enforce liability created under this section may be brought without regard to the amount in controversy and may be brought only within 2 years after the date the actions creating such liability would have been discovered by exercise of reasonable care."
+      hash "49545382a3900cf742308c49c102385265818e9fd1d039891f819144750ab448"
+    }
+    provision "/us/usc/t26/s7435/e" subsection {
+      num "e" "(e)"
+      heading "Mandatory stay"
+      content "Upon a certification by the Commissioner or the Commissioner’s delegate that there is an ongoing investigation or prosecution of the taxpayer, the district court before which an action under this section is pending shall stay all proceedings with respect to such action pending the conclusion of the investigation or prosecution."
+      hash "f969518050cb56feb98bd9fe097336c5922b60d250b8d88c12d792dc7ab8c8e5"
+    }
+    provision "/us/usc/t26/s7435/f" subsection {
+      num "f" "(f)"
+      heading "Crime-fraud exception"
+      content "Subsection (a) shall not apply to information conveyed to an attorney, certified public accountant, or enrolled agent for the purpose of perpetrating a fraud or crime."
+      hash "cc38fcd2cd0a2f90247eec18cf9689379349fd06418dad3670ae05b9e1abec99"
+    }
+    hash "ecf2755e480a0029f51c9c7b6eef9bf5155a70b919ce582ce0d6f3c44c986164"
+  }
+  credit "(Added " ["Pub. L. 104–168, title XII, § 1203(a)" -> "/us/pl/104/168/tXII/s1203/a"] ", July 30, 1996, " ["110 Stat. 1470" -> "/us/stat/110/1470"] ".)"
+  note "/us/usc/t26/s7435/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior section 7435 was renumbered 7437 of this title."
+    hash "043d77727eabeff26d04daef760634d271b084bddaf59e98a404304e6f66a39e"
+  }
+  note "/us/usc/t26/s7435/note/statutoryNotes/pl.104.168/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 104–168, title XII, § 1203(c)" -> "/us/pl/104/168/tXII/s1203/c"] ", July 30, 1996, " ["110 Stat. 1471" -> "/us/stat/110/1471"] ", provided that:"
+    quoted "/us/pl/104/168/tXII/s1203/c" {
+      p "“The amendments made by this section [enacting this section and renumbering former section 7435 as 7436 of this title] shall apply to actions after the date of the enactment of this Act [July 30, 1996].”"
+    }
+    hash "4928d1f21b6682362b947132496c533c58f97162cc4ab7aea43fad7fe45b3752"
+  }
+  layers {
+    operative "ecf2755e480a0029f51c9c7b6eef9bf5155a70b919ce582ce0d6f3c44c986164"
+    enacted "853002d0381de8fe7415b000781b3457e2b1f122ce236137e07c83eae1f57d8e"
+    editorial "da0f22cfb33b69a0f0c29e8931e7f8678e4e9880c895a0edd737229cf77d2d20"
+  }
+}

@@ -1,0 +1,51 @@
+edition 2
+module "/us/usc/t42/s300cc–51" {
+  within "/us/usc/t42/ch6A/schXXI/ptE"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s300cc–51" section {
+    num "300cc–51" "§ 300cc–51."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter:"
+    provision "/us/usc/t42/s300cc–51/1" paragraph {
+      num "1" "(1)"
+      content "The term “infection”, with respect to the etiologic agent for acquired immune deficiency syndrome, includes opportunistic cancers and infectious diseases and any other conditions arising from infection with such etiologic agent."
+      hash "bc0b8293bdc0b0482807c9896162c847af1301208303236818b69973d10f35eb"
+    }
+    provision "/us/usc/t42/s300cc–51/2" paragraph {
+      num "2" "(2)"
+      content "The term “treatment”, with respect to the etiologic agent for acquired immune deficiency syndrome, includes primary and secondary prophylaxis."
+      hash "d9eea61128d4304a8d3d14e3eb22147005e15e2373b7bc8b5e7269a2b05477f9"
+    }
+    hash "cf66feb1b8441cab589c6dcadfeb6e643eee858920038ea538b8d5a7c65b4cf5"
+  }
+  credit "(" ["July 1, 1944, ch. 373" -> "/us/act/1944-07-01/ch373"] ", title XXIII, § 2361, as added " ["Pub. L. 100–607, title II, § 201(4)" -> "/us/pl/100/607/tII/s201/4"] ", Nov. 4, 1988, " ["102 Stat. 3078" -> "/us/stat/102/3078"] "; amended " ["Pub. L. 103–43, title XVIII, § 1811(8)" -> "/us/pl/103/43/tXVIII/s1811/8"] ", June 10, 1993, " ["107 Stat. 200" -> "/us/stat/107/200"] ".)"
+  note "/us/usc/t42/s300cc–51/note/editorialNotes/pl.103.43/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1993—" ["Pub. L. 103–43" -> "/us/pl/103/43"] " substituted provisions defining “infection” and “treatment” for former provisions which read as follows: “For purposes of this subchapter, the term ‘infection with the etiologic agent for acquired immune deficiency syndrome’ includes any condition arising from infection with such etiologic agent”."
+    hash "0c3e93f90c2a0a1ef3c0d75282136dc533145a788cbe8e94154dcc6e624dd37e"
+  }
+  definition "/us/usc/t42/s300cc–51/1" {
+    term "infection"
+    kind includes
+    words "For purposes of this subchapter"
+    condition "with respect to the etiologic agent for acquired immune deficiency syndrome"
+    region "/us/usc/t42/ch6A/schXXI"
+    basis restated
+  }
+  definition "/us/usc/t42/s300cc–51/2" {
+    term "treatment"
+    kind includes
+    words "For purposes of this subchapter"
+    condition "with respect to the etiologic agent for acquired immune deficiency syndrome"
+    region "/us/usc/t42/ch6A/schXXI"
+    basis restated
+  }
+  layers {
+    operative "cf66feb1b8441cab589c6dcadfeb6e643eee858920038ea538b8d5a7c65b4cf5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "78a036de3436d8b5cff058fbda4d84b187fd1d92672a93abb57807789854ede1"
+  }
+}

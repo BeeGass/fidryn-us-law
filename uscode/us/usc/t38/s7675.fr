@@ -1,0 +1,130 @@
+edition 2
+module "/us/usc/t38/s7675" {
+  within "/us/usc/t38/ptV/ch76/schVI"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s7675" section {
+    num "7675" "§ 7675."
+    heading "Breach of agreement: liability"
+    provision "/us/usc/t38/s7675/a" subsection {
+      num "a" "(a)"
+      heading "Liquidated Damages.—"
+      content "A participant in the Program (other than a participant described in subsection (b)) who fails to accept payment, or instructs the educational institution in which the participant is enrolled not to accept payment, in whole or in part, of a scholarship under the agreement entered into under " ["section 7603 of this title" -> "/us/usc/t38/s7603"] " shall be liable to the United States for liquidated damages in the amount of $1,500. Such liability is in addition to any period of obligated service or other obligation or liability under the agreement."
+      hash "4d940c937650a2d63411568230a641a648c096cf10dfb57d53f512da1b0d550f"
+    }
+    provision "/us/usc/t38/s7675/b" subsection {
+      num "b" "(b)"
+      heading "Liability During Course of Education or Training.—"
+      provision "/us/usc/t38/s7675/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "Except as provided in subsection (d), a participant in the Program shall be liable to the United States for the amount which has been paid to or on behalf of the participant under the agreement if any of the following occurs:"
+        provision "/us/usc/t38/s7675/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "The participant fails to maintain an acceptable level of academic standing in the educational institution in which the participant is enrolled (as determined by the educational institution under regulations prescribed by the Secretary)."
+          hash "cf6201db4c4f62f7b542509020e0c4cf9951b29151f2b2ea1ea91127c3cbecd1"
+        }
+        provision "/us/usc/t38/s7675/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "The participant is dismissed from such educational institution for disciplinary reasons."
+          hash "6d57fce98972c85170e3020ac343f294cba0e04b24255fc6f8aa82b7343e99b9"
+        }
+        provision "/us/usc/t38/s7675/b/1/C" subparagraph {
+          num "C" "(C)"
+          content "The participant voluntarily terminates the course of education or training in such educational institution before the completion of such course of education or training."
+          hash "2ce14567dce04b8613732ebea41d014681a211d777c3474b03fef95e592466a1"
+        }
+        provision "/us/usc/t38/s7675/b/1/D" subparagraph {
+          num "D" "(D)"
+          content "The participant fails to become licensed to practice medicine, osteopathy, dentistry, podiatry, or optometry in a State, fails to become licensed as a registered nurse in a State, or fails to meet any applicable licensure requirement in the case of any other health-care personnel who provide either direct patient-care services or services incident to direct patient-care services, during a period of time determined under regulations prescribed by the Secretary."
+          hash "8dfd58fd54867ceb1db86aea8051f8f9a0b156740b6d4bdcedcfb3ae62d09687"
+        }
+        provision "/us/usc/t38/s7675/b/1/E" subparagraph {
+          num "E" "(E)"
+          content "The participant fails to maintain employment, while enrolled in the course of training being pursued by the participant, as a Department employee."
+          hash "326b6775c57fedd359b6cc753d327f5d746a59a975cdf2366a6cbb75090163c4"
+        }
+        hash "8de8e488f1a0974ce6814fdf28ee96b0da9c3c64f3952f74f6d815e1fc14e5f7"
+      }
+      provision "/us/usc/t38/s7675/b/2" paragraph {
+        num "2" "(2)"
+        content "Liability under this subsection is in lieu of any service obligation arising under a participant’s agreement."
+        hash "64611bf4a335cb4318809d7b2c08992f45bf33dedbf0c2d9a88a92f1a40e82f0"
+      }
+      hash "7711741869ac538f4a68d2e1402dbd60f3faf5d39271cc40a5c97ccd0f8bb7d4"
+    }
+    provision "/us/usc/t38/s7675/c" subsection {
+      num "c" "(c)"
+      heading "Liability During Period of Obligated Service.—"
+      provision "/us/usc/t38/s7675/c/1" paragraph {
+        num "1" "(1)"
+        content "Except as provided in subsection (d), if a participant in the Program breaches the agreement by failing for any reason to complete such participant’s period of obligated service, the United States shall be entitled to recover from the participant an amount determined in accordance with the following formula:"
+        hash "d580a5ba4367d3498ba9f615cd075b98ff0726ba31360ec4ba265639efd02849"
+      }
+      continuation "t−s"
+      continuation "A=3Φ ( —— )"
+      continuation "t"
+      provision "/us/usc/t38/s7675/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "In such formula:"
+        provision "/us/usc/t38/s7675/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "“A” is the amount the United States is entitled to recover."
+          hash "0fec2500f4c38435ed665019d140e2adcd1a09bc1342c295d2d733f6423c2a8d"
+        }
+        provision "/us/usc/t38/s7675/c/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "“Φ” is the sum of—"
+          provision "/us/usc/t38/s7675/c/2/B/i" clause {
+            num "i" "(i)"
+            content "the amounts paid under this subchapter to or on behalf of the participant; and"
+            hash "0eb8e42a0b17627af56d384ad7f58be5faf2492036ad5a52d9846f71c14bdbc6"
+          }
+          provision "/us/usc/t38/s7675/c/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "the interest on such amounts which would be payable if at the time the amounts were paid they were loans bearing interest at the maximum legal prevailing rate, as determined by the Treasurer of the United States."
+            hash "d88b9b56c49728f0dd2ac689922e6e4e866859482188ce23907b374c0586d890"
+          }
+          hash "1a8697c3c0596da8d360404f9f6a41f43000e49b7d9f152ffecedc3d9d5f4bad"
+        }
+        provision "/us/usc/t38/s7675/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "“t” is the total number of months in the participant’s period of obligated service, including any additional period of obligated service in accordance with " ["section 7673(c)(2) of this title" -> "/us/usc/t38/s7673/c/2"] "."
+          hash "9f5be01d1ad0481f95e56cdbf0679e078974f9322e6614fb9b5b13ce7a1d8437"
+        }
+        provision "/us/usc/t38/s7675/c/2/D" subparagraph {
+          num "D" "(D)"
+          content "“s” is the number of months of such period served by the participant in accordance with " ["section 7673 of this title" -> "/us/usc/t38/s7673"] "."
+          hash "b5eaa154307399e4ac113a10937a4b0e93fbea9ff7eb6edb6a0fe09bb9701644"
+        }
+        hash "52e704cc05b04a1449ed45637f50e36fdf20e82c4ff8f68efeab4573e9c06410"
+      }
+      hash "5755b59d9c0bfc370ce43789ea16381074b64a34404920bb3f8e0546e322a7a1"
+    }
+    provision "/us/usc/t38/s7675/d" subsection {
+      num "d" "(d)"
+      heading "Limitation on Liability for Reductions-in-Force.—"
+      content "Liability shall not arise under subsection (b)(1)(E) or (c) in the case of a participant otherwise covered by the subsection concerned if the participant fails to maintain employment as a Department employee due to a staffing adjustment."
+      hash "4b475aeda3115674e99361fa70c297804ed1fe7c1bed34e92837a4adc9c85abc"
+    }
+    provision "/us/usc/t38/s7675/e" subsection {
+      num "e" "(e)"
+      heading "Period for Payment of Damages.—"
+      content "Any amount of damages which the United States is entitled to recover under this section shall be paid to the United States within the 1-year period beginning on the date of the breach of the agreement."
+      hash "928fac3daf6c6acf90bdb98fdc80d114ebbf0f39244dd29278b075ebaa78414c"
+    }
+    hash "4e2d31b93fa70f514d7528ba80201c492a09c3cf19491a7fe2a79877e10d8453"
+  }
+  credit "(Added " ["Pub. L. 105–368, title VIII, § 802(a)" -> "/us/pl/105/368/tVIII/s802/a"] ", Nov. 11, 1998, " ["112 Stat. 3355" -> "/us/stat/112/3355"] "; amended " ["Pub. L. 114–315, title VI, § 616" -> "/us/pl/114/315/tVI/s616"] ", Dec. 16, 2016, " ["130 Stat. 1577" -> "/us/stat/130/1577"] ".)"
+  note "/us/usc/t38/s7675/note/editorialNotes/pl.114.315/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2016—Subsec. (b)(1)(E). " ["Pub. L. 114–315" -> "/us/pl/114/315"] " substituted “The” for “In the case of a participant who is a part-time student, the”."
+    hash "61211a604977fe04545add50abe89829df40da300e78dcdd68c557b544b03003"
+  }
+  layers {
+    operative "4e2d31b93fa70f514d7528ba80201c492a09c3cf19491a7fe2a79877e10d8453"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cc71868f3134657468062431a5033e11efc58533a199b17f62664fc8392bef3d"
+  }
+}

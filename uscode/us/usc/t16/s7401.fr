@@ -1,0 +1,28 @@
+edition 2
+module "/us/usc/t16/s7401" {
+  within "/us/usc/t16/ch93"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7401" section {
+    num "7401" "§ 7401."
+    heading "Purpose"
+    content "The purpose of this chapter is to implement the Agreement on Port State Measures to Prevent, Deter and Eliminate Illegal, Unreported and Unregulated Fishing."
+    hash "abf945b34c4f3c7bb63d372da5c56cf5c19ce3594f68417cf1d9790543d59b88"
+  }
+  credit "(" ["Pub. L. 114–81, title III, § 302" -> "/us/pl/114/81/tIII/s302"] ", Nov. 5, 2015, " ["129 Stat. 664" -> "/us/stat/129/664"] ".)"
+  note "/us/usc/t16/s7401/note/statutoryNotes/pl.114.81/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 114–81, title III, § 301" -> "/us/pl/114/81/tIII/s301"] ", Nov. 5, 2015, " ["129 Stat. 664" -> "/us/stat/129/664"] ", provided that:"
+    quoted "/us/pl/114/81/tIII/s301" {
+      p "“This title [enacting this chapter] may be cited as the ‘Port State Measures Agreement Act of 2015’.”"
+    }
+    hash "93b1383aa2d7d02cda7ef5afa5d26049275b865f0bb59a637483fc12984777d2"
+  }
+  layers {
+    operative "abf945b34c4f3c7bb63d372da5c56cf5c19ce3594f68417cf1d9790543d59b88"
+    enacted "25648a11040803921e69c663f38127762184a6678f622f5277bb6e61b9238d34"
+    editorial "5ba0d3fa1f0c6a3ccb54858420953ae34b6a1077ae30483eff7ae04c779f1720"
+  }
+}

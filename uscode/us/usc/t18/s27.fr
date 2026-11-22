@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t18/s27" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s27" section {
+    num "27" "§ 27."
+    heading "Mortgage lending business defined"
+    content "In this title, the term “mortgage lending business” means an organization which finances or refinances any debt secured by an interest in real estate, including private mortgage companies and any subsidiaries of such organizations, and whose activities affect interstate or foreign commerce."
+    hash "b60dfbbd0f71bcbb2d76897cf1db14e8181b65d05667fa67cb30598bb2f49b44"
+  }
+  credit "(Added " ["Pub. L. 111–21, § 2(b)(1)" -> "/us/pl/111/21/s2/b/1"] ", May 20, 2009, " ["123 Stat. 1617" -> "/us/stat/123/1617"] ".)"
+  definition "/us/usc/t18/s27" {
+    term "mortgage lending business"
+    kind means
+    words "In this title"
+    region "/us/usc/t18"
+    basis enacted
+  }
+  layers {
+    operative "b60dfbbd0f71bcbb2d76897cf1db14e8181b65d05667fa67cb30598bb2f49b44"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "59503e7c3baa821e9c86a082a9c64d39ad7e7a0bb1838a6160f95e6e6e927b3a"
+  }
+}

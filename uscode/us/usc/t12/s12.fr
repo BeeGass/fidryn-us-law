@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t12/s12" {
+  within "/us/usc/t12/ch1"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s12" section {
+    num "12" "§ 12."
+    heading "Seal of Comptroller"
+    content "The seal devised by the Comptroller of the Currency for his office, and approved by the Secretary of the Treasury, shall continue to be the seal of office of the comptroller, and may be renewed when necessary. A description of the seal, with an impression thereof, and a certificate of approval by the Secretary of the Treasury, shall be filed in the office of the Secretary of State."
+    hash "01fb60c26b6901bde063e1c8f120205f293d61548dd867fe4bdd669124a9c5de"
+  }
+  credit "(R.S. § 330; " ["Feb. 18, 1875, ch. 80, § 1" -> "/us/act/1875-02-18/ch80/s1"] ", " ["18 Stat. 317" -> "/us/stat/18/317"] ".)"
+  note "/us/usc/t12/s12/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 330 derived from " ["act June 3, 1864, ch. 106, § 2" -> "/us/act/1864-06-03/ch106/s2"] ", " ["13 Stat. 100" -> "/us/stat/13/100"] ", which was the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "c02ac83df0550aa0c76ab30ad81b9da1a56a04a7b1c4f8b2f388c4b495c416f3"
+  }
+  note "/us/usc/t12/s12/note/execDoc/nolaw/exception-as-to-transfer-of-functions" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  layers {
+    operative "01fb60c26b6901bde063e1c8f120205f293d61548dd867fe4bdd669124a9c5de"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8f789c498c1b351146b923c156926fa4c52a8bc9287c107c551b287cd88716f9"
+  }
+}

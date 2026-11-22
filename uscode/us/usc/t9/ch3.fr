@@ -1,0 +1,30 @@
+edition 2
+module "/us/usc/t9/ch3" {
+  within "/us/usc/t9"
+  source "usc09.xml"
+  positive_law true
+  container "/us/usc/t9/ch3" chapter {
+    num "3" "CHAPTER 3—"
+    heading "INTER-AMERICAN CONVENTION ON INTERNATIONAL COMMERCIAL ARBITRATION"
+    member "/us/usc/t9/s301"
+    member "/us/usc/t9/s302"
+    member "/us/usc/t9/s303"
+    member "/us/usc/t9/s304"
+    member "/us/usc/t9/s305"
+    member "/us/usc/t9/s306"
+    member "/us/usc/t9/s307"
+    hash "4a6c3efa35fe1b317c796dd17c4a118a3c24b131ac6d69fda635257c8a5cde73"
+  }
+  note "/us/usc/t9/ch3/note/editorialNotes/pl.117.90/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—" ["Pub. L. 117–90, § 2(b)(2)(B)" -> "/us/pl/117/90/s2/b/2/B"] ", Mar. 3, 2022, " ["136 Stat. 27" -> "/us/stat/136/27"] ", substituted “Application” for “Chapter 1; residual application” in item 307."
+    hash "d9ca9ff462fb6a1d52a4af772a615d4bb4fd045bb2c200e4f117fd3e1ac5eb4b"
+  }
+  layers {
+    operative "4a6c3efa35fe1b317c796dd17c4a118a3c24b131ac6d69fda635257c8a5cde73"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d64aaf4e4cb1c9d70261d83b857f96283bdc254d1213e1932de30defe44c6b50"
+  }
+}

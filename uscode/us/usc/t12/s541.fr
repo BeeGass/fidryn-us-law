@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t12/s541" {
+  within "/us/usc/t12/ch4/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s541" section {
+    num "541" "§ 541."
+    heading "Tax on circulating notes generally"
+    content "In lieu of all existing taxes, every association shall pay to the Treasurer of the United States, in the months of January and July, a duty of one-half of 1 per centum each half year upon the average amount of its notes in circulation."
+    hash "ed4ba388785f4036d0d0356fec06e0ca4bdf5fd6042619809a2edbc42cca9f45"
+  }
+  credit "(R.S. § 5214; " ["Mar. 3, 1883, ch. 121, § 1" -> "/us/act/1883-03-03/ch121/s1"] ", " ["22 Stat. 488" -> "/us/stat/22/488"] ".)"
+  note "/us/usc/t12/s541/note/editorialNotes/act.1864-06-03.ch106/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "R.S. § 5214 derived from " ["act June 3, 1864, ch. 106, § 41" -> "/us/act/1864-06-03/ch106/s41"] ", " ["13 Stat. 111" -> "/us/stat/13/111"] ", which was part of the National Bank Act. See " ["section 38 of this title" -> "/us/usc/t12/s38"] "."
+    hash "fa199806333c6684372f17466a88e2c8117ad6bec8d2903e97c769070e946d15"
+  }
+  layers {
+    operative "ed4ba388785f4036d0d0356fec06e0ca4bdf5fd6042619809a2edbc42cca9f45"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "aad43dcf2c31eaee7ecae0b02771eb502646a0a3ae6c8f0b683a2bb0e9f14b29"
+  }
+}

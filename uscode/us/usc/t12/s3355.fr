@@ -1,0 +1,53 @@
+edition 2
+module "/us/usc/t12/s3355" {
+  within "/us/usc/t12/ch34A"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3355" section {
+    num "3355" "§ 3355."
+    heading "Broker price opinions"
+    provision "/us/usc/t12/s3355/a" subsection {
+      num "a" "(a)"
+      heading "General prohibition"
+      content "In conjunction with the purchase of a consumer’s principal dwelling, broker price opinions may not be used as the primary basis to determine the value of a piece of property for the purpose of a loan origination of a residential mortgage loan secured by such piece of property."
+      hash "a4fe7fa0003a593ce4522c02bdb634ecc54d8097c62253fe81b28732103e96b4"
+    }
+    provision "/us/usc/t12/s3355/b" subsection {
+      num "b" "(b)"
+      heading "Broker price opinion defined"
+      content "For purposes of this section, the term “broker price opinion” means an estimate prepared by a real estate broker, agent, or sales person that details the probable selling price of a particular piece of real estate property and provides a varying level of detail about the property’s condition, market, and neighborhood, and information on comparable sales, but does not include an automated valuation model, as defined in section 3354(c)" mark "1" 1 " of this title."
+      hash "f2580786fbc7f659458e3367afb97000c80127d52e2c1209e200faa2610b6da2"
+    }
+    hash "2846b9e41b62cad70675c5be8f4e0d8617705a119f8fbbf40da1cfbd44372fe2"
+  }
+  credit "(" ["Pub. L. 101–73, title XI, § 1126" -> "/us/pl/101/73/tXI/s1126"] ", as added " ["Pub. L. 111–203, title XIV, § 1473(r)" -> "/us/pl/111/203/tXIV/s1473/r"] ", July 21, 2010, " ["124 Stat. 2198" -> "/us/stat/124/2198"] ".)"
+  note "/us/usc/t12/s3355/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 3354(c) of this title" -> "/us/usc/t12/s3354/c"] ", referred to in subsec. (b), probably means " ["section 3354(d) of this title" -> "/us/usc/t12/s3354/d"] ", which defines “automated valuation model”."
+    hash "d874bbc26982d887e734b954455e680bbfaffe3410de0ed66027d5c3a7872e48"
+  }
+  note "/us/usc/t12/s3355/note/statutoryNotes/pl.111.203/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective on the date on which final regulations implementing such section take effect, or on the date that is 18 months after the designated transfer date if such regulations have not been issued by that date, see " ["section 1400(c) of Pub. L. 111–203" -> "/us/pl/111/203/s1400/c"] ", set out as an Effective Date of 2010 Amendment note under " ["section 1601 of Title 15" -> "/us/usc/t15/s1601"] ", Commerce and Trade."
+    hash "83f6858ed1c75f2eccf5ba8ad391b6a3d6eace5a7553d751f633c2ca25bcc20f"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t12/s3355/b" {
+    term "broker price opinion"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t12/s3355"
+    basis restated
+  }
+  layers {
+    operative "2846b9e41b62cad70675c5be8f4e0d8617705a119f8fbbf40da1cfbd44372fe2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "dd3f223809e0aa205490d6dda877c97cd1f6bea22af51ab97831191773d5740d"
+  }
+}

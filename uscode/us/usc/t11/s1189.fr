@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t11/s1189" {
+  within "/us/usc/t11/ch11/schV"
+  source "usc11.xml"
+  positive_law true
+  provision "/us/usc/t11/s1189" section {
+    num "1189" "§ 1189."
+    heading "Filing of the plan"
+    provision "/us/usc/t11/s1189/a" subsection {
+      num "a" "(a)"
+      heading "Who May File a Plan.—"
+      content "Only the debtor may file a plan under this subchapter."
+      hash "01b8f9cba124a4c8aad7aefc854a5d971bd1a03c267f6b78252e5bbdad70b19e"
+    }
+    provision "/us/usc/t11/s1189/b" subsection {
+      num "b" "(b)"
+      heading "Deadline.—"
+      content "The debtor shall file a plan not later than 90 days after the order for relief under this chapter, except that the court may extend the period if the need for the extension is attributable to circumstances for which the debtor should not justly be held accountable."
+      hash "11b4399cfba4cf4754dbc87a28be098c277ed6005b1bb06c43d10fbe2769065c"
+    }
+    hash "ca1144f03726a733af8cd08c5e35e4e1701e4f42b0713e595899f723215acea4"
+  }
+  credit "(Added " ["Pub. L. 116–54, § 2(a)" -> "/us/pl/116/54/s2/a"] ", Aug. 23, 2019, " ["133 Stat. 1081" -> "/us/stat/133/1081"] ".)"
+  note "/us/usc/t11/s1189/note/statutoryNotes/pl.116.54/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 180 days after Aug. 23, 2019, see " ["section 5 of Pub. L. 116–54" -> "/us/pl/116/54/s5"] ", set out as an Effective Date of 2019 Amendment note under " ["section 101 of this title" -> "/us/usc/t11/s101"] "."
+    hash "b4d742545caf3cd94031d25e46b143f5acea4322397439828d1b840847d20a32"
+  }
+  layers {
+    operative "ca1144f03726a733af8cd08c5e35e4e1701e4f42b0713e595899f723215acea4"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "32bbab7291291ef65cb5ca4d35bf1671dba00b8c469a4de7a5a4c62edf9ddd51"
+  }
+}

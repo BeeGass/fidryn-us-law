@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t20/s80p" {
+  within "/us/usc/t20/ch3/schXII"
+  source "usc20.xml"
+  positive_law false
+  provision "/us/usc/t20/s80p" section {
+    num "80p" "§ 80p."
+    heading "Funding"
+    provision "/us/usc/t20/s80p/a" subsection {
+      num "a" "(a)"
+      heading "Federal funds for Museum"
+      content "The faith of the United States is pledged that upon the completion of the acquisition in " ["section 80k of this title" -> "/us/usc/t20/s80k"] ", the United States will provide such funds as may be necessary for the upkeep of the Museum and the administrative expenses and costs of operation thereof, including the protection and care of works of art acquired by the Board, so the Museum shall at all times be properly maintained and works of art contained therein shall be exhibited regularly to the general public free of charge."
+      hash "c3062f25f85c6ef2ab4fd1724f60f3ad0a90cdc17953d7628efb5f6bf75a04e4"
+    }
+    provision "/us/usc/t20/s80p/b" subsection {
+      num "b" "(b)"
+      heading "Authorization of appropriations"
+      content "There is authorized to be appropriated for the first fiscal year under this subchapter, the sum of $1,000,000 and such amounts as may be necessary for the succeeding fiscal years in order to carry out the provisions of this subchapter."
+      hash "9d429423c6df4d6b64324ca8f001130632d2533ad9c2a7ba344bb8b3f541ccf7"
+    }
+    hash "80c75d8a41bdfe4bb47a7d4d91f5f5972fe4793163a773b1b4e0536099a8ab67"
+  }
+  credit "(" ["Pub. L. 95–414, § 6" -> "/us/pl/95/414/s6"] ", Oct. 5, 1978, " ["92 Stat. 912" -> "/us/stat/92/912"] ".)"
+  note "/us/usc/t20/s80p/note/statutoryNotes/pl.95.414/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective, except for the provisions in subsec. (b) of this section, on the date of transfer of a deed or other instrument under the provisions of " ["section 80k of this title" -> "/us/usc/t20/s80k"] ", see " ["section 7 of Pub. L. 95–414" -> "/us/pl/95/414/s7"] ", set out as a note under " ["section 80k of this title" -> "/us/usc/t20/s80k"] "."
+    hash "9f8073b511303174c51872371e136b43d82269cb194574624269483b8d9c290c"
+  }
+  layers {
+    operative "80c75d8a41bdfe4bb47a7d4d91f5f5972fe4793163a773b1b4e0536099a8ab67"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a1996f7df65d7cf89ac691517a14fdf4472d7e35bc171fd059c180610f7bce1d"
+  }
+}

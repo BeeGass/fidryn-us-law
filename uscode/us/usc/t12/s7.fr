@@ -1,0 +1,39 @@
+edition 2
+module "/us/usc/t12/s7" {
+  within "/us/usc/t12/ch1"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s7" section {
+    num "7" "§ 7."
+    heading "Chief of examining division"
+    content "The Comptroller of the Currency may designate a national bank examiner to act as chief of the examining division in his office."
+    hash "69237b1fd7a59879622a2b3f3a565f1e1f44f6e3f31bc4845eb7f12197d3f941"
+  }
+  credit "(" ["Jan. 3, 1923, ch. 22" -> "/us/act/1923-01-03/ch22"] ", " ["42 Stat. 1096" -> "/us/stat/42/1096"] ".)"
+  note "/us/usc/t12/s7/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is based on Treasury Department Appropriation Act, 1924, act Jan. 3, 1923."
+    hash "8ddb8707ec254cfba00a2d8927ef8f424cbdc7caef294085176141f74e6ec7de"
+  }
+  note "/us/usc/t12/s7/note/statutoryNotes/act.1922-02-17.ch55/similar-provisions" editorial {
+    group statutoryNotes
+    topic "similarProvisions"
+    heading "Similar Provisions"
+    p "Similar provisions were contained in " ["act Feb. 17, 1922, ch. 55" -> "/us/act/1922-02-17/ch55"] ", " ["42 Stat. 375" -> "/us/stat/42/375"] ", and in earlier appropriation acts."
+    hash "c475df35972775455fa28101d4119c43c2311b1e41cb6549e519e60532adc993"
+  }
+  note "/us/usc/t12/s7/note/execDoc/nolaw/exception-as-to-transfer-of-functions" editorial {
+    group execDoc
+    topic "miscellaneous"
+    heading "Exception as to Transfer of Functions"
+    p "Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under " ["section 1 of this title" -> "/us/usc/t12/s1"] "."
+    hash "fc0f9a2dc4ea4e2ac53c8b43bc79c50ae97f150f5fd12f9ad7e468af619ac0ec"
+  }
+  layers {
+    operative "69237b1fd7a59879622a2b3f3a565f1e1f44f6e3f31bc4845eb7f12197d3f941"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2ed191e2be83d9dc8497e40e4ad5ed298d77bf2420808ac113346b498f0ea2b3"
+  }
+}

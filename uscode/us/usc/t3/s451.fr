@@ -1,0 +1,38 @@
+edition 2
+module "/us/usc/t3/s451" {
+  within "/us/usc/t3/ch5/schIII"
+  source "usc03.xml"
+  positive_law true
+  provision "/us/usc/t3/s451" section {
+    num "451" "§ 451."
+    heading "Procedure for consideration of alleged violations"
+    chapeau "The procedure for consideration of alleged violations of part A of subchapter II consists of—"
+    provision "/us/usc/t3/s451/1" paragraph {
+      num "1" "(1)"
+      content "counseling and mediation as provided in section 452; and"
+      hash "2191cb0a0a5566053e013d9619dc722458d47f006fc62b902c006c08815312ef"
+    }
+    provision "/us/usc/t3/s451/2" paragraph {
+      num "2" "(2)"
+      chapeau "election, as provided in section 453, of either—"
+      provision "/us/usc/t3/s451/2/A" subparagraph {
+        num "A" "(A)"
+        content "an administrative proceeding as provided in section 453(1) and judicial review as provided in " ["section 1296 of title 28" -> "/us/usc/t28/s1296"] "; or"
+        hash "1fe6a9f6c37c585827b6a6262a84f54b4ac755e5e2acf70d51b9ac424428f063"
+      }
+      provision "/us/usc/t3/s451/2/B" subparagraph {
+        num "B" "(B)"
+        content "a civil action in a district court of the United States as provided in " ["section 1346(g) of title 28" -> "/us/usc/t28/s1346/g"] "."
+        hash "fadb824c3946d387274ef4eac1e3b82854631501dde494cbf79b24fe9c9ae3c8"
+      }
+      hash "d9ce453d81ad4c9ad7325546ada974a8cd2e0d75183291d54f6496fab043dd59"
+    }
+    hash "5ecab769c9afb28fb2091345645e5cf0f7ee7dfab324ec4d734ba61ef59b3cbd"
+  }
+  credit "(Added " ["Pub. L. 104–331, § 2(a)" -> "/us/pl/104/331/s2/a"] ", Oct. 26, 1996, " ["110 Stat. 4067" -> "/us/stat/110/4067"] ".)"
+  layers {
+    operative "5ecab769c9afb28fb2091345645e5cf0f7ee7dfab324ec4d734ba61ef59b3cbd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "de5e3aa5537ab3510808a1b9125423502bf6f3f77b93f7feb5b3513e6e40d75a"
+  }
+}

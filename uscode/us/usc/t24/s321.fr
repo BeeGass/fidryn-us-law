@@ -1,0 +1,100 @@
+edition 2
+module "/us/usc/t24/s321" {
+  within "/us/usc/t24/ch9"
+  source "usc24.xml"
+  positive_law false
+  provision "/us/usc/t24/s321" section {
+    num "321" "§ 321."
+    heading "Definitions"
+    chapeau "For the purposes of this chapter except as the context may otherwise require—"
+    provision "/us/usc/t24/s321/a" subsection {
+      num "a" "(a)"
+      content "The term “Department” means the Department of Health and Human Services."
+      hash "da15eccfc1395af8aad6575f84dcdf8dd7e63e1501cff429d8fd746826ba49c1"
+    }
+    provision "/us/usc/t24/s321/b" subsection {
+      num "b" "(b)"
+      content "The term “Secretary” means the Secretary of Health and Human Services."
+      hash "2d521a57bbdb85deae8a12f1c881658383ee5c204201207e596863ece0ae3e60"
+    }
+    provision "/us/usc/t24/s321/c" subsection {
+      num "c" "(c)"
+      content "The term “State” means a State or Territory of the United States, the Commonwealth of Puerto Rico, or the District of Columbia."
+      hash "c0a87bdaffd1293ea461dfc955645a11c427a874d3b277380afd0a97381656cb"
+    }
+    provision "/us/usc/t24/s321/d" subsection {
+      num "d" "(d)"
+      chapeau "The term “eligible person” means an individual with respect to whom the following certificates are furnished to the Secretary:"
+      provision "/us/usc/t24/s321/d/1" paragraph {
+        num "1" "(1)"
+        content "A certificate of the Secretary of State that such individual is a national of the United States; and"
+        hash "184908d922af56bfde10139ed086cc39140105fe119da18339e15f1140aa9787"
+      }
+      provision "/us/usc/t24/s321/d/2" paragraph {
+        num "2" "(2)"
+        content "Either (A) a certificate obtained or transmitted by the Secretary of State that such individual has been legally adjudged insane in a named foreign country, or (B) a certificate of an appropriate authority or person (as determined in accordance with regulations prescribed by the Secretary of Health and Human Services) stating that at the time of such certification such individual was in a named foreign country and was in need of care and treatment in a mental hospital."
+        hash "d8b6c1fb3c7883d4f179018d25753cb321037ef2050f09b9f4363e8fc92e8664"
+      }
+      hash "865f7cfb5fdefae72ee3792463a87abad5a55e0fd87292016ff9cbbe465e7845"
+    }
+    provision "/us/usc/t24/s321/e" subsection {
+      num "e" "(e)"
+      content "The term “residence” means residence as determined under the applicable law or regulations of a State or political subdivision for the purpose of determining the eligibility of an individual for hospitalization in a public mental hospital."
+      hash "bdb682f6fd8d956ffd6b434c04dc5550ba0eaa1506345374d123ea4f09f6c36d"
+    }
+    hash "f0f8d7dde48a5ff6f14edc37f3171d24e34b681025b8fbdec3121e544b874076"
+  }
+  credit "(" ["Pub. L. 86–571, § 1" -> "/us/pl/86/571/s1"] ", July 5, 1960, " ["74 Stat. 308" -> "/us/stat/74/308"] "; " ["Pub. L. 96–88, title V, § 509(b)" -> "/us/pl/96/88/tV/s509/b"] ", Oct. 17, 1979, " ["93 Stat. 695" -> "/us/stat/93/695"] ".)"
+  note "/us/usc/t24/s321/note/statutoryNotes/pl.96.88/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "“Department of Health and Human Services” substituted for “Department of Health, Education, and Welfare” in subsec. (a) and “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” in subsecs. (b) and (d)(2), pursuant to " ["section 509(b) of Pub. L. 96–88" -> "/us/pl/96/88/s509/b"] " which is classified to " ["section 3508(b) of Title 20" -> "/us/usc/t20/s3508/b"] ", Education."
+    hash "766153bce64c03bbad3495c233c9224a7802d79587932e14aca69bb83228ada2"
+  }
+  note "/us/usc/t24/s321/note/statutoryNotes/pl.86.571/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 86–571, § 11" -> "/us/pl/86/571/s11"] ", July 5, 1960, " ["74 Stat. 310" -> "/us/stat/74/310"] ", provided that:"
+    quoted "/us/pl/86/571/s11" {
+      p "“This Act [enacting this chapter and repealing sections 191a and 196a of this title] shall, except as otherwise specified, take effect on the date of its enactment [July 5, 1960].”"
+    }
+    hash "cec8c7aa34b37147d85ee0dae8ae2276755563705c5c50b74f70bd7d8717ce2e"
+  }
+  definition "/us/usc/t24/s321/a" {
+    term "Department"
+    kind means
+    words "For the purposes of this chapter except as the context may otherwise require"
+    basis unresolved
+  }
+  definition "/us/usc/t24/s321/b" {
+    term "Secretary"
+    kind means
+    words "For the purposes of this chapter except as the context may otherwise require"
+    basis unresolved
+  }
+  definition "/us/usc/t24/s321/c" {
+    term "State"
+    kind means
+    words "For the purposes of this chapter except as the context may otherwise require"
+    basis unresolved
+  }
+  definition "/us/usc/t24/s321/d" {
+    term "eligible person"
+    kind means
+    words "For the purposes of this chapter except as the context may otherwise require"
+    basis unresolved
+  }
+  definition "/us/usc/t24/s321/e" {
+    term "residence"
+    kind means
+    words "For the purposes of this chapter except as the context may otherwise require"
+    basis unresolved
+  }
+  layers {
+    operative "f0f8d7dde48a5ff6f14edc37f3171d24e34b681025b8fbdec3121e544b874076"
+    enacted "038db9d4e9f4d46a28e301015e87dcedccf8c308ede18feffef68740db75484d"
+    editorial "98cef3acee967c63887313cd33760718b838f3ec0b49dcec402169d345dd1f91"
+  }
+}

@@ -1,0 +1,72 @@
+edition 2
+module "/us/usc/t8/s1808" {
+  within "/us/usc/t8/ch16"
+  source "usc08.xml"
+  positive_law false
+  provision "/us/usc/t8/s1808" section {
+    num "1808" "§ 1808."
+    heading "Annual asylum fee"
+    provision "/us/usc/t8/s1808/a" subsection {
+      num "a" "(a)"
+      heading "Fee authorized"
+      content "In addition to any other fee authorized by law, for each calendar year that an alien’s application for asylum remains pending, the Secretary of Homeland Security or the Attorney General, as applicable, shall require the payment of a fee, equal to the amount specified in subsection (b), by such alien."
+      hash "4d649e4babef09451aff3ee4f28df471e1cff06d06a6c53740baa868bd19e3ac"
+    }
+    provision "/us/usc/t8/s1808/b" subsection {
+      num "b" "(b)"
+      heading "Amount specified"
+      provision "/us/usc/t8/s1808/b/1" paragraph {
+        num "1" "(1)"
+        heading "Initial amount"
+        chapeau "For fiscal year 2025, the amount specified in this section shall be the greater of—"
+        provision "/us/usc/t8/s1808/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "$100; or"
+          hash "4d6d4b0577cf6ac25e25b9c399f0532ef485fa4a742892645574b072236e07ba"
+        }
+        provision "/us/usc/t8/s1808/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "such amount as the Secretary of Homeland Security may establish, by rule."
+          hash "1ceadfc480be3ac1765ca0d61115e7ed2ff5af5c11cce9dace3e9292e713aff8"
+        }
+        hash "bd8ca8f0f581fbce98ac76a79230f3e6c6297662ba8c1770312af6f831c3ce4d"
+      }
+      provision "/us/usc/t8/s1808/b/2" paragraph {
+        num "2" "(2)"
+        heading "Annual adjustments for inflation"
+        chapeau "During fiscal year 2026, and during each subsequent fiscal year, the amount specified in this section shall be equal to the sum of—"
+        provision "/us/usc/t8/s1808/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "the amount of the fee required under this subsection for the most recently concluded fiscal year; and"
+          hash "b714beeedc8bb7d7feed41a37201caef75a99fc74f7f98684081b259c815bfd4"
+        }
+        provision "/us/usc/t8/s1808/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "the product resulting from the multiplication of the amount referred to in subparagraph (A) by the percentage (if any) by which the Consumer Price Index for All Urban Consumers for the month of July preceding the date on which such adjustment takes effect exceeds the Consumer Price Index for All Urban Consumers for the same month of the preceding calendar year, rounded down to the nearest dollar."
+          hash "1823273be88c5af16875ac41844d1adb1461ea19c438f90d84ffdfea7a9c60eb"
+        }
+        hash "e41ee6d60287e05fb94c96fafcde5def0a7ee724b666fee5c83e039c7da8796e"
+      }
+      hash "65d5efa0abe247b4ce06d840611bef6a59d9f1f3297ff910438e1950228f4b0a"
+    }
+    provision "/us/usc/t8/s1808/c" subsection {
+      num "c" "(c)"
+      heading "Disposition of annual asylum fees"
+      content "All of the fees collected pursuant to this section shall be deposited into the general fund of the Treasury."
+      hash "63dfb4c24707243b4a1084935ce29792ada43374418464ffac671bef20e6a433"
+    }
+    provision "/us/usc/t8/s1808/d" subsection {
+      num "d" "(d)"
+      heading "No fee waiver"
+      content "Fees required to be paid under this section shall not be waived or reduced."
+      hash "d1cf8ffd6a7d248e5683e01028183e4304daebb0f842bd9eac55536f98575160"
+    }
+    hash "65399c82519ffcf02528caadd00aeffe0d78744fbf3560f85589fb88ffe730e7"
+  }
+  credit "(" ["Pub. L. 119–21, title X, § 100009" -> "/us/pl/119/21/tX/s100009"] ", July 4, 2025, " ["139 Stat. 371" -> "/us/stat/139/371"] ".)"
+  layers {
+    operative "65399c82519ffcf02528caadd00aeffe0d78744fbf3560f85589fb88ffe730e7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "080bac0090cd10ae23b7d6ad499d4e3680016b877fa3ea15bfdbe2d16942fdd3"
+  }
+}

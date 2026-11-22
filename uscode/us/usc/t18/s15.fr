@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t18/s15" {
+  within "/us/usc/t18/ptI/ch1"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s15" section {
+    num "15" "§ 15."
+    heading "Obligation or other security of foreign government defined"
+    content "The term “obligation or other security of any foreign government” includes, but is not limited to, uncanceled stamps, whether or not demonetized."
+    hash "7cad0d67c40beffb73c21fdee731913e0618245f807b82b1d33c7c014b8d2bdd"
+  }
+  credit "(Added " ["Pub. L. 85–921, § 3" -> "/us/pl/85/921/s3"] ", Sept. 2, 1958, " ["72 Stat. 1771" -> "/us/stat/72/1771"] ".)"
+  definition "/us/usc/t18/s15" {
+    term "obligation or other security of any foreign government"
+    kind includes
+    words unstated
+    basis unresolved
+  }
+  layers {
+    operative "7cad0d67c40beffb73c21fdee731913e0618245f807b82b1d33c7c014b8d2bdd"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "f38a9366558deac7fa7c294c122e9d44e1e15fa950baedc4da07b724e33e5a31"
+  }
+}

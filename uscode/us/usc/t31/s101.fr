@@ -1,0 +1,46 @@
+edition 2
+module "/us/usc/t31/s101" {
+  within "/us/usc/t31/stI/ch1"
+  source "usc31.xml"
+  positive_law true
+  provision "/us/usc/t31/s101" section {
+    num "101" "§ 101."
+    heading "Agency"
+    content "In this title, “agency” means a department, agency, or instrumentality of the United States Government."
+    hash "29766f5754dd1533af7bf4e8bab49eab1fc76a0ba0025d6671ddc5b319e2515c"
+  }
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 877" -> "/us/stat/96/877"] ".)"
+  note "/us/usc/t31/s101/note/ungrouped/nolaw/h.f7962b4c7e8aa1d9" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised Section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "101"
+        td "(no source)."
+        td ""
+      }
+    }
+    p "The section is included to avoid the necessity for defining “agency” each time it is used in the revised title."
+    hash "f7962b4c7e8aa1d9d1ca4dca16e4c816d61316b3b958f6d9ca50ec39cce436c6"
+  }
+  definition "/us/usc/t31/s101" {
+    term "agency"
+    kind means
+    words "In this title"
+    region "/us/usc/t31"
+    basis enacted
+  }
+  layers {
+    operative "29766f5754dd1533af7bf4e8bab49eab1fc76a0ba0025d6671ddc5b319e2515c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "6c51a6d8a473e4ccfedce776d732db90cab4009f03294b5ba0d0f9fce20755aa"
+  }
+}

@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t2/s125a" {
+  within "/us/usc/t2/ch4"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s125a" section {
+    num "125a" "§ 125a."
+    heading "Transferred"
+    status transferred
+    hash "3754bc732e8147a3442468942046f66ca89ef99a8b516123955e4e2616fb1e30"
+  }
+  note "/us/usc/t2/s125a/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 125a was editorially reclassified as " ["section 4506 of this title" -> "/us/usc/t2/s4506"] ". " ["Section 38b of this title" -> "/us/usc/t2/s38b"] ", which was identical to this section, was omitted from the Code."
+    hash "c2050866f32c765af7ede00ba14095349123981af025cf2382ba8b3008801fa5"
+  }
+  layers {
+    operative "3754bc732e8147a3442468942046f66ca89ef99a8b516123955e4e2616fb1e30"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8cca5e8eb2e84ffa18aecc98d33a5aed51a1cc926e82de8ba4115b67bd1aba84"
+  }
+}

@@ -1,0 +1,90 @@
+edition 2
+module "/us/usc/t18/s1960" {
+  within "/us/usc/t18/ptI/ch95"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s1960" section {
+    num "1960" "§ 1960."
+    heading "Prohibition of unlicensed money transmitting businesses"
+    provision "/us/usc/t18/s1960/a" subsection {
+      num "a" "(a)"
+      content "Whoever knowingly conducts, controls, manages, supervises, directs, or owns all or part of an unlicensed money transmitting business, shall be fined in accordance with this title or imprisoned not more than 5 years, or both."
+      hash "2a291dafafb54f8463450ec7e22942ad77fa3656cd8dfa42f3286c2d1228c942"
+    }
+    provision "/us/usc/t18/s1960/b" subsection {
+      num "b" "(b)"
+      chapeau "As used in this section—"
+      provision "/us/usc/t18/s1960/b/1" paragraph {
+        num "1" "(1)"
+        chapeau "the term “unlicensed money transmitting business” means a money transmitting business which affects interstate or foreign commerce in any manner or degree and—"
+        provision "/us/usc/t18/s1960/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "is operated without an appropriate money transmitting license in a State where such operation is punishable as a misdemeanor or a felony under State law, whether or not the defendant knew that the operation was required to be licensed or that the operation was so punishable;"
+          hash "9b190379d5c15587303e26398969b2f4b1d5b3aad8778a93c73c3bb211ae1d6e"
+        }
+        provision "/us/usc/t18/s1960/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "fails to comply with the money transmitting business registration requirements under " ["section 5330 of title 31" -> "/us/usc/t31/s5330"] ", United States Code, or regulations prescribed under such section; or"
+          hash "4612e3e17641a21888bccfb564c974d831ae88ae1957e946f7dc58c432abc5d3"
+        }
+        provision "/us/usc/t18/s1960/b/1/C" subparagraph {
+          num "C" "(C)"
+          content "otherwise involves the transportation or transmission of funds that are known to the defendant to have been derived from a criminal offense or are intended to be used to promote or support unlawful activity;"
+          hash "1dfaf4738d6cd4c6ef28a70130b7bcecf617e95e11d0f4f8c5275a6987512c70"
+        }
+        hash "c119a20029beb643c9828e2834a0e37bd9a05b708a6e587b420d19e579239fe9"
+      }
+      provision "/us/usc/t18/s1960/b/2" paragraph {
+        num "2" "(2)"
+        content "the term “money transmitting” includes transferring funds on behalf of the public by any and all means including but not limited to transfers within this country or to locations abroad by wire, check, draft, facsimile, or courier; and"
+        hash "05c8048f35a920536df7c4f53001901c56fc5e5f5164f725f269e16bc21f91f7"
+      }
+      provision "/us/usc/t18/s1960/b/3" paragraph {
+        num "3" "(3)"
+        content "the term “State” means any State of the United States, the District of Columbia, the Northern Mariana Islands, and any commonwealth, territory, or possession of the United States."
+        hash "5f1e53b2baf9ba9db2d3643018a4708a238e91bb36402ba09837b05f89ed41d9"
+      }
+      hash "7ba694f25daaa02d15b3dcfc2454b485570476edbf15ad0f27a995ced548ccf1"
+    }
+    hash "2c9e0dbc8aa509197510500e899ec50d24effc9c9e6d008e34b6fc045cdb2237"
+  }
+  credit "(Added " ["Pub. L. 102–550, title XV, § 1512(a)" -> "/us/pl/102/550/tXV/s1512/a"] ", Oct. 28, 1992, " ["106 Stat. 4057" -> "/us/stat/106/4057"] "; amended " ["Pub. L. 103–325, title IV, § 408(c)" -> "/us/pl/103/325/tIV/s408/c"] ", Sept. 23, 1994, " ["108 Stat. 2252" -> "/us/stat/108/2252"] "; " ["Pub. L. 107–56, title III, § 373(a)" -> "/us/pl/107/56/tIII/s373/a"] ", Oct. 26, 2001, " ["115 Stat. 339" -> "/us/stat/115/339"] "; " ["Pub. L. 109–162, title XI, § 1171(a)(2)" -> "/us/pl/109/162/tXI/s1171/a/2"] ", Jan. 5, 2006, " ["119 Stat. 3123" -> "/us/stat/119/3123"] ".)"
+  note "/us/usc/t18/s1960/note/editorialNotes/pl.109.162/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Subsec. (b)(1)(C). " ["Pub. L. 109–162" -> "/us/pl/109/162"] " substituted “to be used” for “to be used to be used”."
+    p "2001—" ["Pub. L. 107–56" -> "/us/pl/107/56"] " amended section catchline and text generally, substituting provisions relating to prohibition of unlicensed money transmitting businesses for similar provisions relating to prohibition of illegal money transmitting businesses."
+    p "1994—Subsec. (b)(1). " ["Pub. L. 103–325" -> "/us/pl/103/325"] " amended par. (1) generally. Prior to amendment, par. (1) read as follows:"
+    p "“(1) the term ‘illegal money transmitting business’ means a money transmitting business that affects interstate or foreign commerce in any manner or degree and which is knowingly operated in a State—"
+    p "“(A) without the appropriate money transmitting State license; and"
+    p "“(B) where such operation is punishable as a misdemeanor or a felony under State law;”."
+    hash "dfd8d05fe3e89d28b94c451843ec4413e2c6a83a98444eb26409948aa1e569b2"
+  }
+  definition "/us/usc/t18/s1960/b/1" {
+    term "unlicensed money transmitting business"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t18/s1960"
+    basis enacted
+  }
+  definition "/us/usc/t18/s1960/b/2" {
+    term "money transmitting"
+    kind includes
+    words "As used in this section"
+    region "/us/usc/t18/s1960"
+    basis enacted
+  }
+  definition "/us/usc/t18/s1960/b/3" {
+    term "State"
+    kind means
+    words "As used in this section"
+    region "/us/usc/t18/s1960"
+    basis enacted
+  }
+  layers {
+    operative "2c9e0dbc8aa509197510500e899ec50d24effc9c9e6d008e34b6fc045cdb2237"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b0b7eba001e70279bef303512de2922cd984278c94f055a8744e27ab2225d357"
+  }
+}

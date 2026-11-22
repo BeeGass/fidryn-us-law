@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t10/s8900" {
+  within "/us/usc/t10/stC/ptIV/ch885"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s8900" section {
+    num "8900" "§ 8900."
+    heading "Evidence admissible when witness is not available"
+    chapeau "Whenever the court is satisfied by appropriate evidence or by agreement of counsel that the United States or the claimant is unable after reasonable efforts to secure the testimony of a witness and—"
+    provision "/us/usc/t10/s8900/1" paragraph {
+      num "1" "(1)"
+      content "the United States or the claimant has been prevented by a stay under this chapter from examining the witness; or"
+      hash "6238ca117660d03d340f85bbdd3123d09f966d7952d71480e112fd416547ff44"
+    }
+    provision "/us/usc/t10/s8900/2" paragraph {
+      num "2" "(2)"
+      content "the United States establishes that it has refrained from bringing a suit or from taking the testimony of the witness in a pending suit to avoid endangering the security of naval operations or interfering with such operations;"
+      hash "c14d045293ae45887a2a4a3bb89c85653ebe657a3c50b3b14970a6ff46b808e4"
+    }
+    continuation "the court shall receive in evidence in place of the testimony of the witness—"
+    provision "/us/usc/t10/s8900/1~2" paragraph {
+      num "1" "(1)"
+      content "the affidavit of the witness duly sworn to before a notary public or other authorized officer; or"
+      hash "8d95db0e701f71507706239a2b856f316ab386fba57e0993a16c799306aa6683"
+    }
+    provision "/us/usc/t10/s8900/2~2" paragraph {
+      num "2" "(2)"
+      content "the statement or testimony of the witness before a court-martial, a court of inquiry, or an investigation; but the use of such statement or testimony does not, in any litigation, make the remainder of the record admissible or compel the United States to produce the remainder of the record."
+      hash "2102c4345097da5715106753be068eae1af3ee7524b4b7460519c5a825359741"
+    }
+    continuation "The court shall give such weight to the affidavit, statement, or testimony as it considers proper under the circumstances."
+    hash "c6bd507a078642ea9ec153428e7b6688a89626cc1c53db358c18b380f3fe9dbf"
+  }
+  credit "(" ["Aug. 10, 1956, ch. 1041" -> "/us/act/1956-08-10/ch1041"] ", " ["70A Stat. 485" -> "/us/stat/70A/485"] ", § 7730; renumbered § 8900, " ["Pub. L. 115–232, div. A, title VIII, § 807(d)(10)" -> "/us/pl/115/232/dA/tVIII/s807/d/10"] ", Aug. 13, 2018, " ["132 Stat. 1837" -> "/us/stat/132/1837"] ".)"
+  note "/us/usc/t10/s8900/note/ungrouped/nolaw/h.972b33debfa1fea7" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th "Revised section"
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "7730"
+        td "46 U.S.C. 795."
+        td "July 3, 1944, ch. 399, § 5, 58 Stat. 725."
+      }
+    }
+    p "The words “naval”, “board of investigation”, and “Coast Guard investigation” are omitted as surplusage."
+    hash "972b33debfa1fea74c7fe5c5d4579d979a3d9d0ed502c8b28060f8e5af81a7bb"
+  }
+  note "/us/usc/t10/s8900/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232" -> "/us/pl/115/232"] " renumbered " ["section 7730 of this title" -> "/us/usc/t10/s7730"] " as this section."
+    hash "a4d0625ac7554cd3bece3d8229f361b474770f55249ef73658086ce1c9d88eb4"
+  }
+  note "/us/usc/t10/s8900/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  layers {
+    operative "c6bd507a078642ea9ec153428e7b6688a89626cc1c53db358c18b380f3fe9dbf"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cae917487327fc4a361817cbe832768c6d1da932a6e4a1430a8db30062077d11"
+  }
+}

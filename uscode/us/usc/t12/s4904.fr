@@ -1,0 +1,87 @@
+edition 2
+module "/us/usc/t12/s4904" {
+  within "/us/usc/t12/ch49"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4904" section {
+    num "4904" "§ 4904."
+    heading "Notification upon cancellation or termination"
+    provision "/us/usc/t12/s4904/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      chapeau "Not later than 30 days after the date of cancellation or termination of a private mortgage insurance requirement in accordance with this chapter, the servicer shall notify the mortgagor in writing—"
+      provision "/us/usc/t12/s4904/a/1" paragraph {
+        num "1" "(1)"
+        content "that the private mortgage insurance has terminated and that the mortgagor no longer has private mortgage insurance; and"
+        hash "09060cf63da147ef952cfad53ad54cf200972f7f9d93ec17eb388667873fd167"
+      }
+      provision "/us/usc/t12/s4904/a/2" paragraph {
+        num "2" "(2)"
+        content "that no further premiums, payments, or other fees shall be due or payable by the mortgagor in connection with the private mortgage insurance."
+        hash "bd2d92fe036d447a2edfc3a93b0296a43621f7beef0a00e8feb8a6b18ce1761e"
+      }
+      hash "3d16114e9a87713856a0bc8d3480f4f41144579dd9cb0529569196c1df85fdac"
+    }
+    provision "/us/usc/t12/s4904/b" subsection {
+      num "b" "(b)"
+      heading "Notice of grounds"
+      provision "/us/usc/t12/s4904/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "If a servicer determines that a mortgage did not meet the requirements for termination or cancellation of private mortgage insurance under subsection (a) or (b) of " ["section 4902 of this title" -> "/us/usc/t12/s4902"] ", the servicer shall provide written notice to the mortgagor of the grounds relied on to make the determination (including the results of any appraisal used to make the determination)."
+        hash "644c35f7cd848e6ae154f077f80e5098596ce63822b5bf2a5d653307a5f7c856"
+      }
+      provision "/us/usc/t12/s4904/b/2" paragraph {
+        num "2" "(2)"
+        heading "Timing"
+        chapeau "Notice required by paragraph (1) shall be provided—"
+        provision "/us/usc/t12/s4904/b/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "with respect to cancellation of private mortgage insurance under " ["section 4902(a) of this title" -> "/us/usc/t12/s4902/a"] ", not later than 30 days after the later of—"
+          provision "/us/usc/t12/s4904/b/2/A/i" clause {
+            num "i" "(i)"
+            content "the date on which a request is received under " ["section 4902(a)(1) of this title" -> "/us/usc/t12/s4902/a/1"] "; or"
+            hash "37cd4bb5fc21a945e08ab8edb85c9cd56d9c1c04c48844cab029ea44a3f8754e"
+          }
+          provision "/us/usc/t12/s4904/b/2/A/ii" clause {
+            num "ii" "(ii)"
+            content "the date on which the mortgagor satisfies any evidence and certification requirements under section 4902(a)(3)" mark "1" 1 " of this title; and"
+            hash "80936370a35dc57ffef3e92efd185aac736b148612a44e69b40c70bd69a35482"
+          }
+          hash "4e45ff4ff02661cfb12c2b9ae294a09693d1261a277e6c5c85a23718db18586b"
+        }
+        provision "/us/usc/t12/s4904/b/2/B" subparagraph {
+          num "B" "(B)"
+          content "with respect to termination of private mortgage insurance under " ["section 4902(b) of this title" -> "/us/usc/t12/s4902/b"] ", not later than 30 days after the scheduled termination date."
+          hash "f47f295b40a5a977cb6cb0a27438f7d8c7af5ca1fc79e449963bc9a01fa803f5"
+        }
+        hash "6099d6589fba2a7a4e595ee8ebfdfeeae3f2f0994d85b8f39acbd68ea9dac3fc"
+      }
+      hash "4e136febd8431b2e54945ae237e7226ff8ec4a95f79c25e6db030ad6460d96a3"
+    }
+    hash "848c959966c3390e5a84b242970027b5a6ff060b69b3beedd1957e636fc22195"
+  }
+  credit "(" ["Pub. L. 105–216, § 5" -> "/us/pl/105/216/s5"] ", July 29, 1998, " ["112 Stat. 903" -> "/us/stat/112/903"] ".)"
+  note "/us/usc/t12/s4904/note/editorialNotes/pl.106.569/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p ["Section 4902(a)(3) of this title" -> "/us/usc/t12/s4902/a/3"] ", referred to in subsec. (b)(2)(A)(ii), was redesignated " ["section 4902(a)(4) of this title" -> "/us/usc/t12/s4902/a/4"] " by " ["Pub. L. 106–569, title IV, § 404(1)(C)" -> "/us/pl/106/569/tIV/s404/1/C"] ", Dec. 27, 2000, " ["114 Stat. 2958" -> "/us/stat/114/2958"] "."
+    hash "630aa4d7244b9096a3f133b4b6086b771e007034e69913858c6a85746ac384ae"
+  }
+  note "/us/usc/t12/s4904/note/statutoryNotes/pl.105.216/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective 1 year after July 29, 1998, see " ["section 13 of Pub. L. 105–216" -> "/us/pl/105/216/s13"] ", set out as a note under " ["section 4901 of this title" -> "/us/usc/t12/s4901"] "."
+    hash "b2fed06544aa984fba4822a466c61335d72bf9bce962fca8bb188e80179f67c3"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  layers {
+    operative "848c959966c3390e5a84b242970027b5a6ff060b69b3beedd1957e636fc22195"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "18fb0053bc6dfb2ad15769ef05e97cda9150c4efa9daf848127cc9caaf78c50f"
+  }
+}

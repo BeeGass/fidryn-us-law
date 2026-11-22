@@ -1,0 +1,88 @@
+edition 2
+module "/us/usc/t30/s866" {
+  within "/us/usc/t30/ch22/schIII"
+  source "usc30.xml"
+  positive_law false
+  provision "/us/usc/t30/s866" section {
+    num "866" "§ 866."
+    heading "Trailing cables"
+    provision "/us/usc/t30/s866/a" subsection {
+      num "a" "(a)"
+      heading "Requirements established for flame resistant cables"
+      content "Trailing cables used in coal mines shall meet the requirements established by the Secretary for flame-resistant cables."
+      hash "aafbbd364bb27154de373551a1bbd11312099086e5250a55dafb94c49878bb76"
+    }
+    provision "/us/usc/t30/s866/b" subsection {
+      num "b" "(b)"
+      heading "Circuit breakers; markings and visual observation of position of disconnection devices"
+      content "Short-circuit protection for trailing cables shall be provided by an automatic circuit breaker or other no less effective device approved by the Secretary of adequate current-interrupting capacity in each ungrounded conductor. Disconnecting devices used to disconnect power from trailing cables shall be plainly marked and identified and such devices shall be equipped or designed in such a manner that it can be determined by visual observation that the power is disconnected."
+      hash "6e623c1dc946b89c5d93f421641e21f0258982f4f2857844701e5b0f029d95e0"
+    }
+    provision "/us/usc/t30/s866/c" subsection {
+      num "c" "(c)"
+      heading "Distribution center junctions; safety connections"
+      content "When two or more trailing cables junction to the same distribution center, means shall be provided to assure against connecting a trailing cable to the wrong size circuit breaker."
+      hash "ccc831a05d47cecfedc330a22fb08f86e305e97844e80515871eda48374e5ef1"
+    }
+    provision "/us/usc/t30/s866/d" subsection {
+      num "d" "(d)"
+      heading "Temporary splices; usable period; exceptions; quality"
+      content "One temporary splice may be made in any trailing cable. Such trailing cable may only be used for the next twenty-four hour period. No temporary splice shall be made in a trailing cable within twenty-five feet of the machine, except cable reel equipment. Temporary splices in trailing cables shall be made in a workmanlike manner and shall be mechanically strong and well insulated. Trailing cables or hand cables which have exposed wires or which have splices that heat or spark under load shall not be used. As used in this subsection, the term “splice” means the mechanical joining of one or more conductors that have been severed."
+      hash "701fd2a1f1888fbf2f766dc75ee7f1a47df0a737fa3e31ab8c5dd2de3c849f48"
+    }
+    provision "/us/usc/t30/s866/e" subsection {
+      num "e" "(e)"
+      heading "Permanent splices; quality"
+      chapeau "When permanent splices in trailing cables are made, they shall be—"
+      provision "/us/usc/t30/s866/e/1" paragraph {
+        num "1" "(1)"
+        content "mechanically strong with adequate electrical conductivity and flexibility;"
+        hash "275e78c687699d222c85682697e71c2c0fdf54ff7838221525f29e8cc8747e38"
+      }
+      provision "/us/usc/t30/s866/e/2" paragraph {
+        num "2" "(2)"
+        content "effectively insulated and sealed so as to exclude moisture; and"
+        hash "bf53b88769f97ebd547115a9fbdb005054ed56ff02b8029fcf63ae515039c9a6"
+      }
+      provision "/us/usc/t30/s866/e/3" paragraph {
+        num "3" "(3)"
+        content "vulcanized or otherwise treated with suitable materials to provide flame-resistant qualities and good bonding to the outer jacket."
+        hash "be8810922ef527911ba62717eb63f821ecf361bd33dbcc628d3cb18d71d528b3"
+      }
+      hash "205cadd921697699950bc06bb7fcae29af86ebbb22f49ad94665dbcebea0df35"
+    }
+    provision "/us/usc/t30/s866/f" subsection {
+      num "f" "(f)"
+      heading "Clamping of cables"
+      content "Trailing cables shall be clamped to machines in a manner to protect the cables from damage and to prevent strain on the electrical connections. Trailing cables shall be adequately protected to prevent damage by mobile equipment."
+      hash "d293b7f7c33399fe66f821ab1408af15b6e654353416f894da35e5fdd0593727"
+    }
+    provision "/us/usc/t30/s866/g" subsection {
+      num "g" "(g)"
+      heading "Making and breaking of connections to junction boxes"
+      content "Trailing cable and power cable connections to junction boxes shall not be made or broken under load."
+      hash "98338644d4b59a250e98304dd9f6e402eb24892edf86460eae057bb45f7b3940"
+    }
+    hash "f365c5cee8a3fdcd014b47cfae2e843229b20430e54c8811c45ae933c9156cc2"
+  }
+  credit "(" ["Pub. L. 91–173, title III, § 306" -> "/us/pl/91/173/tIII/s306"] ", Dec. 30, 1969, " ["83 Stat. 779" -> "/us/stat/83/779"] ".)"
+  note "/us/usc/t30/s866/note/statutoryNotes/pl.91.173/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section operative 90 days after Dec. 30, 1969, except to the extent an earlier date is specifically provided for in " ["Pub. L. 91–173" -> "/us/pl/91/173"] ", see " ["section 509 of Pub. L. 91–173" -> "/us/pl/91/173/s509"] ", set out as a note under " ["section 801 of this title" -> "/us/usc/t30/s801"] "."
+    hash "adc97f8efe1fbce33833494f7857f43d5dd250a63fba2b7a4d749fffe3ced65c"
+  }
+  definition "/us/usc/t30/s866/d" {
+    term "splice"
+    kind means
+    words "As used in this subsection"
+    region "/us/usc/t30/s866/d"
+    basis restated
+  }
+  layers {
+    operative "f365c5cee8a3fdcd014b47cfae2e843229b20430e54c8811c45ae933c9156cc2"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "c5a59efdd821b64b5747cd552daf7549da058236234bd2fe174f70dd5e6c2d19"
+  }
+}

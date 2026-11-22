@@ -1,0 +1,42 @@
+edition 2
+module "/us/usc/t2/s1953" {
+  within "/us/usc/t2/ch29/schI/ptD"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s1953" section {
+    num "1953" "§ 1953."
+    heading "Tax treatment of Fund"
+    provision "/us/usc/t2/s1953/a" subsection {
+      num "a" "(a)"
+      heading "Contributions to Fund"
+      content "For purposes of title 26, any contribution or gift to or for the use of the Fund shall be treated as a contribution or gift for exclusively public purposes to or for the use of an organization described in " ["section 170(c)(1) of title 26" -> "/us/usc/t26/s170/c/1"] "."
+      hash "b26def5ddd459b9371914881e1a409313386094140adec69f92f23b14484198b"
+    }
+    provision "/us/usc/t2/s1953/b" subsection {
+      num "b" "(b)"
+      heading "Treatment of payments from Fund"
+      content "Any payment from the Fund shall not be subject to any Federal, State, or local income or gift tax."
+      hash "64d1503f6d03d53dd3917de9f74a9a50f5f1cc15fd75f46b684c6188e90c9a1d"
+    }
+    provision "/us/usc/t2/s1953/c" subsection {
+      num "c" "(c)"
+      heading "Exemption"
+      content "For purposes of title 26, notwithstanding " ["section 501(c)(1)(A) of title 26" -> "/us/usc/t26/s501/c/1/A"] ", the Fund shall be treated as described in " ["section 501(c)(1) of title 26" -> "/us/usc/t26/s501/c/1"] " and exempt from tax under " ["section 501(a) of title 26" -> "/us/usc/t26/s501/a"] "."
+      hash "031c01799d7d87b26c7fa4bc05dd00ffbc546ed55b4e376a86f60f196762f7b9"
+    }
+    hash "c279818b2be6742e21b199db44a9036fc6e7e39443dfd81b184871f159c6dab8"
+  }
+  credit "(" ["Pub. L. 105–223, § 3" -> "/us/pl/105/223/s3"] ", Aug. 7, 1998, " ["112 Stat. 1250" -> "/us/stat/112/1250"] ".)"
+  note "/us/usc/t2/s1953/note/editorialNotes/pl.107.217/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was classified to section 207c–2 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by " ["Pub. L. 107–217, § 1" -> "/us/pl/107/217/s1"] ", Aug. 21, 2002, " ["116 Stat. 1062" -> "/us/stat/116/1062"] "."
+    hash "ebb66d36e20c4fa39dec4b854d16ff9c4ef65b88575ac64ac5e876ccf2bd7cf0"
+  }
+  layers {
+    operative "c279818b2be6742e21b199db44a9036fc6e7e39443dfd81b184871f159c6dab8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "98eea16f309822de1191b6eb4428e678a95635d0fbba57582384f6cc12f5754e"
+  }
+}

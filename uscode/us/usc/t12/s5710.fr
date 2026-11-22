@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t12/s5710" {
+  within "/us/usc/t12/ch54"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s5710" section {
+    num "5710" "§ 5710."
+    heading "Oversight and audits"
+    provision "/us/usc/t12/s5710/a" subsection {
+      num "a" "(a)"
+      heading "Inspector General oversight"
+      content "The Inspector General of the Department of the Treasury shall conduct, supervise, and coordinate audits and investigations of the use of funds made available under the Program."
+      hash "c7c02956e5741da54566277377a2b480becfc83ae099cd0e3c77a5a50e7e9fb0"
+    }
+    provision "/us/usc/t12/s5710/b" subsection {
+      num "b" "(b)"
+      heading "Required certification"
+      provision "/us/usc/t12/s5710/b/1" paragraph {
+        num "1" "(1)"
+        heading "Financial institutions certification"
+        content "With respect to funds received by a participating State under the Program, any financial institution that receives a loan, a loan guarantee, or other financial assistance using such funds after March 11, 2021, shall certify that such institution is in compliance with the requirements of section 103.121 of title 31, Code of Federal Regulations, a regulation that, at a minimum, requires financial institutions, as that term is defined in section 5312(a)(2) and (c)(1)(A) of title 31, to implement reasonable procedures to verify the identity of any person seeking to open an account, to the extent reasonable and practicable, maintain records of the information used to verify the person’s identity, and determine whether the person appears on any lists of known or suspected terrorists or terrorist organizations provided to the financial institution by any government agency."
+        hash "70ccec6e76ffd53cde06e83e51b93b7a24e3edc5f78e2aa8d0521062297d16b7"
+      }
+      provision "/us/usc/t12/s5710/b/2" paragraph {
+        num "2" "(2)"
+        heading "Sex offense certification"
+        content "With respect to funds received by a participating State under the Program, any private entity that receives a loan, a loan guarantee, or other financial assistance using such funds after March 11, 2021, shall certify to the participating State that the principals of such entity have not been convicted of a sex offense against a minor (as such terms are defined in " ["section 20911 of title 34" -> "/us/usc/t34/s20911"] ")."
+        hash "aeb3499f6f7d0ca7c67ae00e6cf197edb215a5fb0ccbd0e0db7e356eb55ae2aa"
+      }
+      hash "2c3f1a6688db6cf9ef19f282e46848d737a41335b07509c3baf250b8ddb3e694"
+    }
+    provision "/us/usc/t12/s5710/c" subsection {
+      num "c" "(c)"
+      heading "Prohibition on pornography"
+      content "None of the funds made available under this chapter may be used to pay the salary of any individual engaged in activities related to the Program who has been officially disciplined for violations of subpart G of the Standards of Ethical Conduct for Employees of the Executive Branch for viewing, downloading, or exchanging pornography, including child pornography, on a Federal Government computer or while performing official Federal Government duties."
+      hash "0c6daaf863753a49f41ece54569872da78048eb615837d5be647bb8dbdebd2c9"
+    }
+    hash "c53735d24fc50308fd1dee59a8450f010bbf8a501b634ca9154fbba74edc0d18"
+  }
+  credit "(" ["Pub. L. 111–240, title III, § 3011" -> "/us/pl/111/240/tIII/s3011"] ", Sept. 27, 2010, " ["124 Stat. 2581" -> "/us/stat/124/2581"] "; " ["Pub. L. 113–188, title IX, § 901(d)" -> "/us/pl/113/188/tIX/s901/d"] ", Nov. 26, 2014, " ["128 Stat. 2020" -> "/us/stat/128/2020"] "; " ["Pub. L. 117–2, title III, § 3301(a)(1)(G)" -> "/us/pl/117/2/tIII/s3301/a/1/G"] ", Mar. 11, 2021, " ["135 Stat. 69" -> "/us/stat/135/69"] ".)"
+  note "/us/usc/t12/s5710/note/editorialNotes/pl.117.2/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Subsec. (b). " ["Pub. L. 117–2" -> "/us/pl/117/2"] " substituted “March 11, 2021” for “September 27, 2010” in pars. (1) and (2)."
+    p "2014—Subsecs. (b) to (d). " ["Pub. L. 113–188" -> "/us/pl/113/188"] " redesignated subsecs. (c) and (d) as (b) and (c), respectively, and struck out former subsec. (b). Prior to amendment, text of subsec. (b) read as follows: “The Comptroller General of the United States shall perform an annual audit of the Program and issue a report to the appropriate committees of Congress containing the results of such audit.”"
+    hash "674035a1cb2af46564d59ad9ec07d7023541d33853a7897eff6760087284fe1d"
+  }
+  note "/us/usc/t12/s5710/note/statutoryNotes/pl.117.2/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by " ["Pub. L. 117–2" -> "/us/pl/117/2"] " applicable with respect to funds appropriated under " ["section 3301 of Pub. L. 117–2" -> "/us/pl/117/2/s3301"] " and funds appropriated on and after Mar. 11, 2021, see " ["section 3301(g) of Pub. L. 117–2" -> "/us/pl/117/2/s3301/g"] ", set out as a note under " ["section 5701 of this title" -> "/us/usc/t12/s5701"] "."
+    hash "2b8502a8b1f8201869ddea234f7b4b05f5ab0dc60b713612b84683eb95095775"
+  }
+  layers {
+    operative "c53735d24fc50308fd1dee59a8450f010bbf8a501b634ca9154fbba74edc0d18"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a778f20e560fe7ab197e5b54270529ecb38c301f03eea2151aa467216cdcd1c9"
+  }
+}

@@ -1,0 +1,37 @@
+edition 2
+module "/us/usc/t4/s107" {
+  within "/us/usc/t4/ch4"
+  source "usc04.xml"
+  positive_law true
+  provision "/us/usc/t4/s107" section {
+    num "107" "§ 107."
+    heading "Same; exception of United States, its instrumentalities, and authorized purchases" mark "1" 1 " therefrom"
+    provision "/us/usc/t4/s107/a" subsection {
+      num "a" "(a)"
+      content "The provisions of sections 105 and 106 of this title shall not be deemed to authorize the levy or collection of any tax on or from the United States or any instrumentality thereof, or the levy or collection of any tax with respect to sale, purchase, storage, or use of tangible personal property sold by the United States or any instrumentality thereof to any authorized purchaser."
+      hash "8601a644475a643c9dc173e5dc3bd69f43dbd1bfa53f4a9877d7a5cad950edb4"
+    }
+    provision "/us/usc/t4/s107/b" subsection {
+      num "b" "(b)"
+      content "A person shall be deemed to be an authorized purchaser under this section only with respect to purchases which he is permitted to make from commissaries, ship’s stores, or voluntary unincorporated organizations of personnel of any branch of the Armed Forces of the United States, under regulations promulgated by the departmental Secretary having jurisdiction over such branch."
+      hash "7509be3afa0dfce87a3384343adfccd9fdcbdcbb22b6f3de06cae006a2aa7efe"
+    }
+    hash "b93c3f0627e1cc772dea3e1b4fad4e1df4708a4e76b349426a7b56e0d64d2d19"
+  }
+  credit "(" ["July 30, 1947, ch. 389" -> "/us/act/1947-07-30/ch389"] ", " ["61 Stat. 645" -> "/us/stat/61/645"] "; " ["Sept. 3, 1954, ch. 1263, § 4" -> "/us/act/1954-09-03/ch1263/s4"] ", " ["68 Stat. 1227" -> "/us/stat/68/1227"] ".)"
+  note "/us/usc/t4/s107/note/editorialNotes/nolaw/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1954—Subsec. (b). Act Sept. 3, 1954, substituted “personnel of any branch of the Armed Forces of the United States” for “Army or Navy personnel”."
+    hash "f858929201d2c439a14f9d522132f00c4f56cdaf49ddc2c24b2406d83339f495"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “purchasers”."
+  }
+  layers {
+    operative "b93c3f0627e1cc772dea3e1b4fad4e1df4708a4e76b349426a7b56e0d64d2d19"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "61fc9384c6688096b54ce159f7041b8f5973d71bd1e6c52278381dc17fe88e8e"
+  }
+}

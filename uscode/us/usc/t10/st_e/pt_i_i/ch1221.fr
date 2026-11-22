@@ -1,0 +1,30 @@
+edition 2
+module "/us/usc/t10/stE/ptII/ch1221" {
+  within "/us/usc/t10/stE/ptII"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stE/ptII/ch1221" chapter {
+    num "1221" "CHAPTER 1221—"
+    heading "SEPARATION"
+    member "/us/usc/t10/s12681"
+    member "/us/usc/t10/s12682"
+    member "/us/usc/t10/s12683"
+    member "/us/usc/t10/s12684"
+    member "/us/usc/t10/s12685"
+    member "/us/usc/t10/s12686"
+    member "/us/usc/t10/s12687"
+    hash "ef82472dd0f3e449a0613a47565ef07029cc6d5707c7dd9c67e84a2ac80c18b6"
+  }
+  note "/us/usc/t10/stE/ptII/ch1221/note/editorialNotes/pl.104.106/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1996—" ["Pub. L. 104–106, div. A, title V, § 563(a)(2)(B)" -> "/us/pl/104/106/dA/tV/s563/a/2/B"] ", Feb. 10, 1996, " ["110 Stat. 325" -> "/us/stat/110/325"] ", added item 12687."
+    hash "beec0a7825a9636526ae7cbf934b97ea78bc45725b9d2e7d08cbeb447eee6bae"
+  }
+  layers {
+    operative "ef82472dd0f3e449a0613a47565ef07029cc6d5707c7dd9c67e84a2ac80c18b6"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "abd50662a111640a17afe2d75bd89e46b0c8005de8080e71419918dbb914d530"
+  }
+}

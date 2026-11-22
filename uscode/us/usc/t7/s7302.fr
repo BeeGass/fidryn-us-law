@@ -1,0 +1,36 @@
+edition 2
+module "/us/usc/t7/s7302" {
+  within "/us/usc/t7/ch100/schVI"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s7302" section {
+    num "7302" "§ 7302."
+    heading "Effect of chapter"
+    provision "/us/usc/t7/s7302/a" subsection {
+      num "a" "(a)"
+      heading "Effect on prior crops"
+      content "Except as otherwise specifically provided in this chapter and notwithstanding any other provision of law, this chapter and the amendments made by this chapter shall not affect the authority of the Secretary to carry out a price support or production adjustment program for any of the 1991 through 1995 crops of an agricultural commodity established under a provision of law in effect immediately before April 4, 1996."
+      hash "1458ae3dc2a95a8ba16ce8f570dcfddb4715a0baf2fc3c3f5f61ec5cfc421d50"
+    }
+    provision "/us/usc/t7/s7302/b" subsection {
+      num "b" "(b)"
+      heading "Liability"
+      content "A provision of this chapter or an amendment made by this chapter shall not affect the liability of any person under any provision of law as in effect before April 4, 1996."
+      hash "b94525c00a1b36b30a1b47043e578b971fc0ded838139cdaefdab57996576b59"
+    }
+    hash "44e2e72f551f49613e182a7a50eaf96e373c0c469fdbafddd0f612d0bf7ae24a"
+  }
+  credit "(" ["Pub. L. 104–127, title I, § 172" -> "/us/pl/104/127/tI/s172"] ", Apr. 4, 1996, " ["110 Stat. 938" -> "/us/stat/110/938"] ".)"
+  note "/us/usc/t7/s7302/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "For definition of “this chapter”, referred to in text, see note set out under " ["section 7201 of this title" -> "/us/usc/t7/s7201"] "."
+    hash "e018f58bed3e15aabbce5f95579c4caeb8d4b02cec14f410816cab3a9eb3f394"
+  }
+  layers {
+    operative "44e2e72f551f49613e182a7a50eaf96e373c0c469fdbafddd0f612d0bf7ae24a"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5332637c82a620aebb94a15543bef51dfcc4da5c1322ce9e7df8ad6873516846"
+  }
+}

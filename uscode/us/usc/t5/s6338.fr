@@ -1,0 +1,33 @@
+edition 2
+module "/us/usc/t5/s6338" {
+  within "/us/usc/t5/ptIII/sptE/ch63/schIII"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s6338" section {
+    num "6338" "§ 6338."
+    heading "Prohibition of coercion"
+    provision "/us/usc/t5/s6338/a" subsection {
+      num "a" "(a)"
+      content "An employee may not directly or indirectly intimidate, threaten, or coerce, or attempt to intimidate, threaten, or coerce, any other employee for the purpose of interfering with any right which such employee may have with respect to contributing, receiving, or using annual leave under this subchapter."
+      hash "a688f00953bc931a83070bac61e592e21709a42e5c41299cead7740b1be190bd"
+    }
+    provision "/us/usc/t5/s6338/b" subsection {
+      num "b" "(b)"
+      content "For the purpose of subsection (a), the term “intimidate, threaten, or coerce” includes promising to confer or conferring any benefit (such as an appointment, promotion, or compensation), or effecting or threatening to effect any reprisal (such as deprivation of appointment, promotion, or compensation)."
+      hash "3f505ff12ab39ebda3457e5c1f2428f96569e1342a3ec9a4ce4b32aa03744568"
+    }
+    hash "bb9dfefa1b340fdb98132ae4e3267642e4f77274be65b74757509a2bdc3b6c87"
+  }
+  credit "(Added " ["Pub. L. 100–566, § 2(a)" -> "/us/pl/100/566/s2/a"] ", Oct. 31, 1988, " ["102 Stat. 2837" -> "/us/stat/102/2837"] ".)"
+  definition "/us/usc/t5/s6338/b" {
+    term "intimidate, threaten, or coerce"
+    kind includes
+    words "For the purpose of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "bb9dfefa1b340fdb98132ae4e3267642e4f77274be65b74757509a2bdc3b6c87"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "22bfc95ba59dbb3614648a829718668701d739016fece194a4e7bd0e023c8d59"
+  }
+}

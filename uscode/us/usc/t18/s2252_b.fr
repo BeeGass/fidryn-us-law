@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t18/s2252B" {
+  within "/us/usc/t18/ptI/ch110"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s2252B" section {
+    num "2252B" "§ 2252B."
+    heading "Misleading domain names on the Internet"
+    provision "/us/usc/t18/s2252B/a" subsection {
+      num "a" "(a)"
+      content "Whoever knowingly uses a misleading domain name on the Internet with the intent to deceive a person into viewing material constituting obscenity shall be fined under this title or imprisoned not more than 2 years, or both."
+      hash "c90771a082c7ead6f5031eebb549037a3f8b594b44658808b7f371aa67377915"
+    }
+    provision "/us/usc/t18/s2252B/b" subsection {
+      num "b" "(b)"
+      content "Whoever knowingly uses a misleading domain name on the Internet with the intent to deceive a minor into viewing material that is harmful to minors on the Internet shall be fined under this title or imprisoned not more than 10 years, or both."
+      hash "a051e1034bc77ee9d00a0a170bd6758b0334d122ef367ee9d4f76b9a038a1f82"
+    }
+    provision "/us/usc/t18/s2252B/c" subsection {
+      num "c" "(c)"
+      content "For the purposes of this section, a domain name that includes a word or words to indicate the sexual content of the site, such as “sex” or “porn”, is not misleading."
+      hash "30f48b7a25a26b3b16eec55862434a161fed6c2994d6b7ffb1487f4702887231"
+    }
+    provision "/us/usc/t18/s2252B/d" subsection {
+      num "d" "(d)"
+      chapeau "For the purposes of this section, the term “material that is harmful to minors” means any communication, consisting of nudity, sex, or excretion, that, taken as a whole and with reference to its context—"
+      provision "/us/usc/t18/s2252B/d/1" paragraph {
+        num "1" "(1)"
+        content "predominantly appeals to a prurient interest of minors;"
+        hash "b55f5db4c07acebe9bca3d541442ac3074ec871dd322de959b2f91e2b5678e5f"
+      }
+      provision "/us/usc/t18/s2252B/d/2" paragraph {
+        num "2" "(2)"
+        content "is patently offensive to prevailing standards in the adult community as a whole with respect to what is suitable material for minors; and"
+        hash "3ce1568bcd02438d77351f068292a83caf2e49b445ca4b27f27acf2e413e78b6"
+      }
+      provision "/us/usc/t18/s2252B/d/3" paragraph {
+        num "3" "(3)"
+        content "lacks serious literary, artistic, political, or scientific value for minors."
+        hash "1cd01b76b5876750a8bdfa036f0c99b4239bda8ad41835611bfd04e40bd768ab"
+      }
+      hash "fb28034173f42aab3b9425a3e4ff865bc208bc2d84dfc47c9642d796f78465dd"
+    }
+    provision "/us/usc/t18/s2252B/e" subsection {
+      num "e" "(e)"
+      content "For the purposes of subsection (d), the term “sex” means acts of masturbation, sexual intercourse, or physcial" mark "1" 1 " contact with a person’s genitals, or the condition of human male or female genitals when in a state of sexual stimulation or arousal."
+      hash "c7cb5ce152131a748db64d4d465793c64b4fedc78562f8e73c20aa78fefc13e4"
+    }
+    hash "4b74c5efc4e300b78ad27f85f8d71a63dd090637e41bb14feb5df8452aee8bc1"
+  }
+  credit "(Added " ["Pub. L. 108–21, title V, § 521(a)" -> "/us/pl/108/21/tV/s521/a"] ", Apr. 30, 2003, " ["117 Stat. 686" -> "/us/stat/117/686"] "; amended " ["Pub. L. 109–248, title II, § 206(b)(4)" -> "/us/pl/109/248/tII/s206/b/4"] ", July 27, 2006, " ["120 Stat. 614" -> "/us/stat/120/614"] ".)"
+  note "/us/usc/t18/s2252B/note/editorialNotes/pl.109.248/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Subsec. (b). " ["Pub. L. 109–248" -> "/us/pl/109/248"] " substituted “10 years” for “4 years”."
+    hash "92da9561f13e33895a30319d543842f7e210df8bc3aab7fd687a87513baf668d"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be “physical”."
+  }
+  definition "/us/usc/t18/s2252B/d" {
+    term "material that is harmful to minors"
+    kind means
+    words "For the purposes of this section"
+    region "/us/usc/t18/s2252B"
+    basis enacted
+  }
+  definition "/us/usc/t18/s2252B/e" {
+    term "sex"
+    kind means
+    words "For the purposes of subsection (d)"
+    basis unresolved
+  }
+  layers {
+    operative "4b74c5efc4e300b78ad27f85f8d71a63dd090637e41bb14feb5df8452aee8bc1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3b283de7533d2dd2f4e845cbc0862a7568bcf071ba84ff39772406d693b65247"
+  }
+}

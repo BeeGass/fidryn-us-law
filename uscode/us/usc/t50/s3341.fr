@@ -1,0 +1,842 @@
+edition 2
+module "/us/usc/t50/s3341" {
+  within "/us/usc/t50/ch45/schIII"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3341" section {
+    num "3341" "§ 3341."
+    heading "Security clearances"
+    provision "/us/usc/t50/s3341/a" subsection {
+      num "a" "(a)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t50/s3341/a/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “agency” means—"
+        provision "/us/usc/t50/s3341/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "an executive agency (as that term is defined in " ["section 105 of title 5" -> "/us/usc/t5/s105"] ");"
+          hash "957bdeea468828bb773143b70e910b03e2f00a9c2ff0c672811c9ef5dd6bcb2b"
+        }
+        provision "/us/usc/t50/s3341/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "a military department (as that term is defined in " ["section 102 of title 5" -> "/us/usc/t5/s102"] "); or"
+          hash "e8488e2d35cce273dd09189c1c4291cff782b8cb7f8b18c6009bceb5a6c58db1"
+        }
+        provision "/us/usc/t50/s3341/a/1/C" subparagraph {
+          num "C" "(C)"
+          content "an element of the intelligence community."
+          hash "6124e337dd5a154e21d9a1a20e91add418fef5dee01cd8c4cd010f72f3c517cf"
+        }
+        hash "9935829af7846e95659a6945b83baa2eb864c3a16c033e19d0493e5cf03725e5"
+      }
+      provision "/us/usc/t50/s3341/a/2" paragraph {
+        num "2" "(2)"
+        content "The term “authorized investigative agency” means an agency designated by the head of the agency selected pursuant to subsection (b) to conduct a counterintelligence investigation or investigation of persons who are proposed for access to classified information to ascertain whether such persons satisfy the criteria for obtaining and retaining access to such information."
+        hash "01bd4d6d67560c79756f2e938e71d9c6979e0aadce238fb1aecef0735e09ec4e"
+      }
+      provision "/us/usc/t50/s3341/a/3" paragraph {
+        num "3" "(3)"
+        content "The term “authorized adjudicative agency” means an agency authorized by law, regulation, or direction of the Director of National Intelligence to determine eligibility for access to classified information in accordance with Executive Order 12968."
+        hash "22ec31f0e805d95c3fd851201512608f8bfc036b3ab3d9ca5159323a105c3357"
+      }
+      provision "/us/usc/t50/s3341/a/4" paragraph {
+        num "4" "(4)"
+        chapeau "The term “highly sensitive program” means—"
+        provision "/us/usc/t50/s3341/a/4/A" subparagraph {
+          num "A" "(A)"
+          content "a government program designated as a Special Access Program (as that term is defined in section 4.1(h) of Executive Order 12958 or any successor Executive order); or"
+          hash "f0121ed11b7ca7caa94eb8ec051d1c7d18341d7dab80573e57f8c693b6a38cac"
+        }
+        provision "/us/usc/t50/s3341/a/4/B" subparagraph {
+          num "B" "(B)"
+          chapeau "a government program that applies restrictions required for—"
+          provision "/us/usc/t50/s3341/a/4/B/i" clause {
+            num "i" "(i)"
+            content "restricted data (as that term is defined in " ["section 2014(y) of title 42" -> "/us/usc/t42/s2014/y"] "); or"
+            hash "dac7b06b527376c668603fb91f2b4dfb5f078f4fa304de4352a15958c41f00fb"
+          }
+          provision "/us/usc/t50/s3341/a/4/B/ii" clause {
+            num "ii" "(ii)"
+            content "other information commonly referred to as “sensitive compartmented information”."
+            hash "46e6c9877aa738e49f82de187d33d4a2636d9532d36c3b9bfbfad3d1fed810c2"
+          }
+          hash "f5b66268cdfcebde211cc8cfb26e53849501300e9f5dcf09f40b560969fa4810"
+        }
+        hash "597df95ce20a9bd69e41d9bf05da55c40a1bea1c3233f2da528711b007855329"
+      }
+      provision "/us/usc/t50/s3341/a/5" paragraph {
+        num "5" "(5)"
+        chapeau "The term “current investigation file” means, with respect to a security clearance, a file on an investigation or adjudication that has been conducted during—"
+        provision "/us/usc/t50/s3341/a/5/A" subparagraph {
+          num "A" "(A)"
+          content "the 5-year period beginning on the date the security clearance was granted, in the case of a Top Secret Clearance, or the date access was granted to a highly sensitive program;"
+          hash "19192e3997c0c20c23d197e567c075cd7ded6ea5dc2d0951c541c6f501220eef"
+        }
+        provision "/us/usc/t50/s3341/a/5/B" subparagraph {
+          num "B" "(B)"
+          content "the 10-year period beginning on the date the security clearance was granted in the case of a Secret Clearance; and"
+          hash "349052e134688f6c7520c261cbbf38c5ce6e8f8cd26ae14a84a8d4cf67b4ede8"
+        }
+        provision "/us/usc/t50/s3341/a/5/C" subparagraph {
+          num "C" "(C)"
+          content "the 15-year period beginning on the date the security clearance was granted in the case of a Confidential Clearance."
+          hash "c833989173d98594675354b0c884f026239e6a48b93fb3fd118dcb7c7852ab3e"
+        }
+        hash "1d0c35204a2ecdfbec3633636d3ab2aa8b46184436ea89749adf115b8f8f8420"
+      }
+      provision "/us/usc/t50/s3341/a/6" paragraph {
+        num "6" "(6)"
+        content "The term “personnel security investigation” means any investigation required for the purpose of determining the eligibility of any military, civilian, or government contractor personnel to access classified information."
+        hash "b32001f5eb3eee4de3df68c3ed56020ba83c5ad282e4adf052aaa219181becc8"
+      }
+      provision "/us/usc/t50/s3341/a/7" paragraph {
+        num "7" "(7)"
+        chapeau "The term “periodic reinvestigations” means investigations conducted for the purpose of updating a previously completed background investigation—"
+        provision "/us/usc/t50/s3341/a/7/A" subparagraph {
+          num "A" "(A)"
+          content "every 5 years in the case of a top secret clearance or access to a highly sensitive program;"
+          hash "97ac238a55a131710ac1e05eb036e0522985001d19718c6c12f0296e525bd95c"
+        }
+        provision "/us/usc/t50/s3341/a/7/B" subparagraph {
+          num "B" "(B)"
+          content "every 10 years in the case of a secret clearance; or"
+          hash "3e6702aaddb922d98dcd55dd70a86dbfe31eab41d13a0e45481ed1cdeb8aa7ce"
+        }
+        provision "/us/usc/t50/s3341/a/7/C" subparagraph {
+          num "C" "(C)"
+          content "every 15 years in the case of a Confidential Clearance."
+          hash "5833ed0c346baeeef23d8ebdf299c51b9ef6d00008e4230e1db592aa1cfd0ee0"
+        }
+        hash "3c2682b56f5f9b7ac0381b046b760a1aca02e18db91b656f3117e5aac2261bd5"
+      }
+      provision "/us/usc/t50/s3341/a/8" paragraph {
+        num "8" "(8)"
+        chapeau "The term “appropriate committees of Congress” means—"
+        provision "/us/usc/t50/s3341/a/8/A" subparagraph {
+          num "A" "(A)"
+          content "the Permanent Select Committee on Intelligence and the Committees on Armed Services, Homeland Security, Government Reform, and the Judiciary of the House of Representatives; and"
+          hash "15190d4417835b9fbe378e217f6c1362a6ca1d49fe49092a1e556028640236b6"
+        }
+        provision "/us/usc/t50/s3341/a/8/B" subparagraph {
+          num "B" "(B)"
+          content "the Select Committee on Intelligence and the Committees on Armed Services, Homeland Security and Governmental Affairs, and the Judiciary of the Senate."
+          hash "fd56c068f1afc3335edcfa5bb0d7683382257bed46f3af0a18341ed8a34298eb"
+        }
+        hash "aaea543eded895f7e3dd17108e9ce67b8dab9bb6c24de8e28d53e9cb167f705c"
+      }
+      provision "/us/usc/t50/s3341/a/9" paragraph {
+        num "9" "(9)"
+        heading "Access determination.—"
+        chapeau "The term “access determination” means the determination regarding whether an employee—"
+        provision "/us/usc/t50/s3341/a/9/A" subparagraph {
+          num "A" "(A)"
+          content "is eligible for access to classified information in accordance with Executive Order 12968 (60 Fed. Reg. 40245; relating to access to classified information), or any successor thereto, and Executive Order 10865 (25 Fed. Reg. 1583; relating to safeguarding classified information within industry), or any successor thereto; and"
+          hash "60c8724b358253cde59d70e016efe5436db65f1b489e68caeadfd1c5f2fadea5"
+        }
+        provision "/us/usc/t50/s3341/a/9/B" subparagraph {
+          num "B" "(B)"
+          content "possesses a need to know under such an Order."
+          hash "351cb31d7a6880bbced1a76b17382268c1ffe6c10fecd41afd3b84b72e2afe78"
+        }
+        hash "ee592130ee10c6dcdb476481c5c616b62d0d0250b8b1f3f7eb8e422c5b954713"
+      }
+      hash "1796da8847618ca2a61bf42793913824396a4f9289a66123d7b29c033d6ce8d7"
+    }
+    provision "/us/usc/t50/s3341/b" subsection {
+      num "b" "(b)"
+      heading "Selection of entity"
+      chapeau "Except as otherwise provided, not later than 90 days after December 17, 2004, the President shall select a single department, agency, or element of the executive branch to be responsible for—"
+      provision "/us/usc/t50/s3341/b/1" paragraph {
+        num "1" "(1)"
+        content "directing day-to-day oversight of investigations and adjudications for personnel security clearances, including for highly sensitive programs, throughout the United States Government;"
+        hash "07e365f8277db19129ff743e89f0a1724b7d258a105d12259c4b196b7abb1d2d"
+      }
+      provision "/us/usc/t50/s3341/b/2" paragraph {
+        num "2" "(2)"
+        content "developing and implementing uniform and consistent policies and procedures to ensure the effective, efficient, and timely completion of security clearances and determinations for access to highly sensitive programs, including the standardization of security questionnaires, financial disclosure requirements for security clearance applicants, and polygraph policies and procedures;"
+        hash "2314dd88bf36b6d30a957dff2dc811aa1c98d42c8d30822cf30c358590ea7da5"
+      }
+      provision "/us/usc/t50/s3341/b/3" paragraph {
+        num "3" "(3)"
+        content "serving as the final authority to designate an authorized investigative agency or authorized adjudicative agency;"
+        hash "f29c4bee52639206b2fd4e22d274bb49c8f789db6a5b7b07a3378c8e7ed632ff"
+      }
+      provision "/us/usc/t50/s3341/b/4" paragraph {
+        num "4" "(4)"
+        content "ensuring reciprocal recognition of access to classified information among the agencies of the United States Government, including acting as the final authority to arbitrate and resolve disputes involving the reciprocity of security clearances and access to highly sensitive programs pursuant to subsection (d);"
+        hash "ebbaa0305420a46a98fbee20f1ebb0a5ba75536500ccbe054750ca1bc993f980"
+      }
+      provision "/us/usc/t50/s3341/b/5" paragraph {
+        num "5" "(5)"
+        content "ensuring, to the maximum extent practicable, that sufficient resources are available in each agency to achieve clearance and investigative program goals;"
+        hash "c8bbdb35e0c437271b8a186102c5710ff341e4f127976969bb985f4933c8ce1e"
+      }
+      provision "/us/usc/t50/s3341/b/6" paragraph {
+        num "6" "(6)"
+        content "reviewing and coordinating the development of tools and techniques for enhancing the conduct of investigations and granting of clearances; and"
+        hash "ef7a077aa6ea6ef0ab5318f1ec43888dd3664e24dec1930b7fee92ddacb3c916"
+      }
+      provision "/us/usc/t50/s3341/b/7" paragraph {
+        num "7" "(7)"
+        chapeau "not later than 180 days after July 7, 2014, and consistent with subsection (j)—"
+        provision "/us/usc/t50/s3341/b/7/A" subparagraph {
+          num "A" "(A)"
+          content "developing policies and procedures that permit, to the extent practicable, individuals alleging reprisal for having made a protected disclosure (provided the individual does not disclose classified information or other information contrary to law) to appeal any action affecting an employee’s access to classified information and to retain their government employment status while such challenge is pending; and"
+          hash "c8b5cdaacdadaa55e36656c1812c2ffc05e59c5d3ec0a8fcd3a375bd4662ecce"
+        }
+        provision "/us/usc/t50/s3341/b/7/B" subparagraph {
+          num "B" "(B)"
+          content "developing and implementing uniform and consistent policies and procedures to ensure proper protections during the process for denying, suspending, or revoking a security clearance or access to classified information following a protected disclosure, including the ability to appeal such a denial, suspension, or revocation, except that there shall be no appeal of an agency’s suspension of a security clearance or access determination for purposes of conducting an investigation, if that suspension lasts no longer than 1 year or the head of the agency or a designee of the head of the agency certifies that a longer suspension is needed before a final decision on denial or revocation to prevent imminent harm to the national security."
+          hash "c32b5ade99c2edd5a73d58bd3a6774f2d05cf914effcc27739a001fad6442b0a"
+        }
+        hash "b0a5b99c5a3e3960c7ae769939718a33667b4c7653193d3e9da14044a236f1d6"
+      }
+      hash "1098915eadd0ceb251838750e53ae40f4e09906a6ca15047d13f3cab35d87c06"
+    }
+    provision "/us/usc/t50/s3341/c" subsection {
+      num "c" "(c)"
+      heading "Performance of security clearance investigations"
+      provision "/us/usc/t50/s3341/c/1" paragraph {
+        num "1" "(1)"
+        content "Notwithstanding any other provision of law, not later than 180 days after December 17, 2004, the President shall, in consultation with the head of the entity selected pursuant to subsection (b), select a single agency of the executive branch to conduct, to the maximum extent practicable, security clearance investigations of employees and contractor personnel of the United States Government who require access to classified information and to provide and maintain all security clearances of such employees and contractor personnel. The head of the entity selected pursuant to subsection (b) may designate other agencies to conduct such investigations if the head of the entity selected pursuant to subsection (b) considers it appropriate for national security and efficiency purposes."
+        hash "4cf195dbe00bdd3b5225bf4aa502fcd14ba80e3a478381c3d9ec16e4fb5375ea"
+      }
+      provision "/us/usc/t50/s3341/c/2" paragraph {
+        num "2" "(2)"
+        chapeau "The agency selected under paragraph (1) shall—"
+        provision "/us/usc/t50/s3341/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "take all necessary actions to carry out the requirements of this section, including entering into a memorandum of understanding with any agency carrying out responsibilities relating to security clearances or security clearance investigations before December 17, 2004;"
+          hash "eae93fb0f91f117af8641da7cc88658de5c4612ffc912c32399806df98f6fe31"
+        }
+        provision "/us/usc/t50/s3341/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "as soon as practicable, integrate reporting of security clearance applications, security clearance investigations, and determinations of eligibility for security clearances, with the database required by subsection (e); and"
+          hash "d5b1f8f246c5bc254707b6c92d2490f7d17076676fcdea924fe686885fe74bdb"
+        }
+        provision "/us/usc/t50/s3341/c/2/C" subparagraph {
+          num "C" "(C)"
+          content "ensure that security clearance investigations are conducted in accordance with uniform standards and requirements established under subsection (b), including uniform security questionnaires and financial disclosure requirements."
+          hash "e78196db69a4280fb1435031d6b0e5f6fe4a68e26e9c7a4e94c651a3a7ef97fa"
+        }
+        hash "cdef03a11281bd64d0555c2e503c660cf0ddf170d8b4b61e1a3cb4dabd129961"
+      }
+      hash "dc875c2c2db8daa3b3a858f9115ebcebbbea6c1b76e1430acf4e661331b8b541"
+    }
+    provision "/us/usc/t50/s3341/d" subsection {
+      num "d" "(d)"
+      heading "Reciprocity of security clearance and access determinations"
+      provision "/us/usc/t50/s3341/d/1" paragraph {
+        num "1" "(1)"
+        content "All security clearance background investigations and determinations completed by an authorized investigative agency or authorized adjudicative agency shall be accepted by all agencies."
+        hash "78360f2efafde5897aee2a8b62efa7dcdfa5c61097acbaa9659d9b94f0a8a9dd"
+      }
+      provision "/us/usc/t50/s3341/d/2" paragraph {
+        num "2" "(2)"
+        content "All security clearance background investigations initiated by an authorized investigative agency shall be transferable to any other authorized investigative agency."
+        hash "81c339651e7d941f3b318c46b15037919391811cba7ec71790d2c3fa5bb70d68"
+      }
+      provision "/us/usc/t50/s3341/d/3" paragraph {
+        num "3" "(3)"
+        provision "/us/usc/t50/s3341/d/3/A" subparagraph {
+          num "A" "(A)"
+          content "An authorized investigative agency or authorized adjudicative agency may not establish additional investigative or adjudicative requirements (other than requirements for the conduct of a polygraph examination) that exceed requirements specified in Executive Orders establishing security requirements for access to classified information without the approval of the head of the entity selected pursuant to subsection (b)."
+          hash "3e630e3f081d4388c4c097677b686f6ff55e6795186a4b3d8d53ba327d47250b"
+        }
+        provision "/us/usc/t50/s3341/d/3/B" subparagraph {
+          num "B" "(B)"
+          content "Notwithstanding subparagraph (A), the head of the entity selected pursuant to subsection (b) may establish such additional requirements as the head of such entity considers necessary for national security purposes."
+          hash "a041ae118d259f5ef1f45f7c9f5387df5abe136d733fe006c35ee2610436365b"
+        }
+        hash "b4d96969e7a33db7ad132db8d7228e49ff5c903ff0bd894a9c556a0c0ed3449b"
+      }
+      provision "/us/usc/t50/s3341/d/4" paragraph {
+        num "4" "(4)"
+        content "An authorized investigative agency or authorized adjudicative agency may not conduct an investigation for purposes of determining whether to grant a security clearance to an individual where a current investigation or clearance of equal level already exists or has been granted by another authorized adjudicative agency."
+        hash "2c1c4008600641e12dfb7d60535c951e955197961c4c1eecc695a5b1bbd75d8b"
+      }
+      provision "/us/usc/t50/s3341/d/5" paragraph {
+        num "5" "(5)"
+        content "The head of the entity selected pursuant to subsection (b) may disallow the reciprocal recognition of an individual security clearance by an agency under this section on a case-by-case basis if the head of the entity selected pursuant to subsection (b) determines that such action is necessary for national security purposes."
+        hash "7aeaf8d0439c55ad1c83e9b7879408b816c7275861da39eff4e330c24789a1fc"
+      }
+      provision "/us/usc/t50/s3341/d/6" paragraph {
+        num "6" "(6)"
+        content "The head of the entity selected pursuant to subsection (b) shall establish a review procedure by which agencies can seek review of actions required under this section."
+        hash "8d9aeb582699c80cc7c116f4d25fb7e1aa1418ac59f11ef0c95d03509fa02f28"
+      }
+      hash "189fb1d62025f8b6953a39043ca7bfc99a7c8913e3b111b11771817144398ce1"
+    }
+    provision "/us/usc/t50/s3341/e" subsection {
+      num "e" "(e)"
+      heading "Database on security clearances"
+      provision "/us/usc/t50/s3341/e/1" paragraph {
+        num "1" "(1)"
+        content "Not later than 12 months after December 17, 2004, the Director of the Office of Personnel Management shall, in cooperation with the heads of the entities selected pursuant to subsections (b) and (c), establish and commence operating and maintaining an integrated, secure, database into which appropriate data relevant to the granting, denial, or revocation of a security clearance or access pertaining to military, civilian, or government contractor personnel shall be entered from all authorized investigative and adjudicative agencies."
+        hash "295da4d82565b3301211a0b2d2e476622e35f4813bf1e030e509dcefdd34f60a"
+      }
+      provision "/us/usc/t50/s3341/e/2" paragraph {
+        num "2" "(2)"
+        content "The database under this subsection shall function to integrate information from existing Federal clearance tracking systems from other authorized investigative and adjudicative agencies into a single consolidated database."
+        hash "05cd76f7e92eac03fb1fd17ddb977e5cd86a46ce95c766fdb60bb4d13dfd5b24"
+      }
+      provision "/us/usc/t50/s3341/e/3" paragraph {
+        num "3" "(3)"
+        content "Each authorized investigative or adjudicative agency shall check the database under this subsection to determine whether an individual the agency has identified as requiring a security clearance has already been granted or denied a security clearance, or has had a security clearance revoked, by any other authorized investigative or adjudicative agency."
+        hash "0d9b2f8c7307e2728c4d67013ea931fa9d0bf491c0b8f0fbca38eda553784fdb"
+      }
+      provision "/us/usc/t50/s3341/e/4" paragraph {
+        num "4" "(4)"
+        content "The head of the entity selected pursuant to subsection (b) shall evaluate the extent to which an agency is submitting information to, and requesting information from, the database under this subsection as part of a determination of whether to certify the agency as an authorized investigative agency or authorized adjudicative agency."
+        hash "69839d653cabf9a1db229a86ebe7c2f1d7be6f3a16d1164f55761769d0cbe83b"
+      }
+      provision "/us/usc/t50/s3341/e/5" paragraph {
+        num "5" "(5)"
+        content "The head of the entity selected pursuant to subsection (b) may authorize an agency to withhold information about certain individuals from the database under this subsection if the head of the entity considers it necessary for national security purposes."
+        hash "a8fde80ec02d68902bf1387980fb9ff9032bac488abc0ceb8708a334ea7a2192"
+      }
+      hash "8319423af3f34af7eb935d73152001c8da143c1a42f266ad8eb88378e41abdf4"
+    }
+    provision "/us/usc/t50/s3341/f" subsection {
+      num "f" "(f)"
+      heading "Evaluation of use of available technology in clearance investigations and adjudications"
+      provision "/us/usc/t50/s3341/f/1" paragraph {
+        num "1" "(1)"
+        content "The head of the entity selected pursuant to subsection (b) shall evaluate the use of available information technology and databases to expedite investigative and adjudicative processes for all and to verify standard information submitted as part of an application for a security clearance."
+        hash "7786bd2ef1603cdf1e0f164e27e75ea1a3336d9c29a63d27fc78bfdbafef598a"
+      }
+      provision "/us/usc/t50/s3341/f/2" paragraph {
+        num "2" "(2)"
+        chapeau "The evaluation shall assess the application of the technologies described in paragraph (1) for—"
+        provision "/us/usc/t50/s3341/f/2/A" subparagraph {
+          num "A" "(A)"
+          content "granting interim clearances to applicants at the secret, top secret, and special access program levels before the completion of the appropriate full investigation;"
+          hash "ff854028d2457a1eca53a1e13d914f8e70e952c3d286845f03ae151293c7eead"
+        }
+        provision "/us/usc/t50/s3341/f/2/B" subparagraph {
+          num "B" "(B)"
+          content "expediting investigations and adjudications of security clearances, including verification of information submitted by the applicant;"
+          hash "5717d9e6a1b8ff2b404568815fe89fa35899e9527cd24eb404ab45de24954de7"
+        }
+        provision "/us/usc/t50/s3341/f/2/C" subparagraph {
+          num "C" "(C)"
+          content "ongoing verification of suitability of personnel with security clearances in effect for continued access to classified information;"
+          hash "c026c747d665ae7bc05a6b01a1d2636c80738660dcd6e8654c2dfbc7636296ec"
+        }
+        provision "/us/usc/t50/s3341/f/2/D" subparagraph {
+          num "D" "(D)"
+          content "use of such technologies to augment periodic reinvestigations;"
+          hash "53caa9054c5978ba54545bb556612bc8006da078e3f6fcae46f0b539c3515f3c"
+        }
+        provision "/us/usc/t50/s3341/f/2/E" subparagraph {
+          num "E" "(E)"
+          content "assessing the impact of the use of such technologies on the rights of applicants to verify, correct, or challenge information obtained through such technologies; and"
+          hash "6dc662e028edea6f466f78436467eb8770704ec38b12f9254f1eecd636b83fcd"
+        }
+        provision "/us/usc/t50/s3341/f/2/F" subparagraph {
+          num "F" "(F)"
+          content "such other purposes as the head of the entity selected pursuant to subsection (b) considers appropriate."
+          hash "1e14310b2475209c48331a71f8023ebd37cff7a595abb4630fe80c34ffd5a6a1"
+        }
+        hash "3730b82e222c1e629dcd81fa429227943717c7c0e2212559566ad87986bb872b"
+      }
+      provision "/us/usc/t50/s3341/f/3" paragraph {
+        num "3" "(3)"
+        content "An individual subject to verification utilizing the technology described in paragraph (1) shall be notified of such verification, shall provide consent to such use, and shall have access to data being verified in order to correct errors or challenge information the individual believes is incorrect."
+        hash "d14e9124e237c2f5f7098e0e16d22edc646dc1facbbf04ccac12444a59fafcbf"
+      }
+      provision "/us/usc/t50/s3341/f/4" paragraph {
+        num "4" "(4)"
+        content "Not later than one year after December 17, 2004, the head of the entity selected pursuant to subsection (b) shall submit to the President and the appropriate committees of Congress a report on the results of the evaluation, including recommendations on the use of technologies described in paragraph (1)."
+        hash "74d2bb70b0fd9e6886b90f0281b6a2d95f4a23b4dcb8b0d0854562ef490e3de9"
+      }
+      hash "a5de6560c2ff1a0256c42a282a545c185d90099f0db3bc7b70ee177e58f9cbba"
+    }
+    provision "/us/usc/t50/s3341/g" subsection {
+      num "g" "(g)"
+      heading ", (h). Repealed. " ["Pub. L. 118–31, div. G, title VII" -> "/us/pl/118/31/dG/tVII"] ", §§ 7702(a)(3), 7703(c), Dec. 22, 2023, " ["137 Stat. 1101" -> "/us/stat/137/1101"] ", 1102"
+      hash "3bbca4738f7ce90434c5ce97c5ad168ba1afabcfb2dc077feb4bb51d8319aecc"
+    }
+    provision "/us/usc/t50/s3341/i" subsection {
+      num "i" "(i)"
+      heading "Authorization of appropriations"
+      content "There is authorized to be appropriated such sums as may be necessary for fiscal year 2005 and each fiscal year thereafter for the implementation, maintenance, and operation of the database required by subsection (e)."
+      hash "9cda52ead55fd97d368f6229d89fa921a2b3d2ba1536a0a316084eb94943cb69"
+    }
+    provision "/us/usc/t50/s3341/j" subsection {
+      num "j" "(j)"
+      heading "Retaliatory revocation of security clearances and access determinations"
+      provision "/us/usc/t50/s3341/j/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "Agency personnel with authority to take, direct others to take, recommend, or approve personnel security clearance or access determinations shall not take or fail to take, or threaten to take or fail to take, any action with respect to any employee’s security clearance or access determination in retaliation for—"
+        provision "/us/usc/t50/s3341/j/1/A" subparagraph {
+          num "A" "(A)"
+          chapeau "any lawful disclosure of information to the Director of National Intelligence (or an employee designated by the Director of National Intelligence for such purpose) or a supervisor in the employee’s direct chain of command, or a supervisor of the employing agency with responsibility for the subject matter of the disclosure, up to and including the head of the employing agency (or employee designated by the head of that agency for such purpose) by an employee that the employee reasonably believes evidences—"
+          provision "/us/usc/t50/s3341/j/1/A/i" clause {
+            num "i" "(i)"
+            content "a violation of any Federal law, rule, or regulation; or"
+            hash "8624b79afe0e9607f2a064d262235138d55d9c123422575e02dbfe46a17d9641"
+          }
+          provision "/us/usc/t50/s3341/j/1/A/ii" clause {
+            num "ii" "(ii)"
+            content "mismanagement, a gross waste of funds, an abuse of authority, or a substantial and specific danger to public health or safety;"
+            hash "4030c0d5d291621d25aa309314ced57d85a14a50a8f1652cf6d01e4a21a3b9d5"
+          }
+          hash "e9caccc01e2f3c89179fa9749c19ad0b0ce739ab431b81410be7fa5768670e31"
+        }
+        provision "/us/usc/t50/s3341/j/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "any lawful disclosure to the Inspector General of an agency or another employee designated by the head of the agency to receive such disclosures, of information which the employee reasonably believes evidences—"
+          provision "/us/usc/t50/s3341/j/1/B/i" clause {
+            num "i" "(i)"
+            content "a violation of any Federal law, rule, or regulation; or"
+            hash "8624b79afe0e9607f2a064d262235138d55d9c123422575e02dbfe46a17d9641"
+          }
+          provision "/us/usc/t50/s3341/j/1/B/ii" clause {
+            num "ii" "(ii)"
+            content "mismanagement, a gross waste of funds, an abuse of authority, or a substantial and specific danger to public health or safety;"
+            hash "4030c0d5d291621d25aa309314ced57d85a14a50a8f1652cf6d01e4a21a3b9d5"
+          }
+          hash "382772e1acc4d4c1aaa93694cfee55a8d693a30f4f4e5ff32dad14e333b635f8"
+        }
+        provision "/us/usc/t50/s3341/j/1/C" subparagraph {
+          num "C" "(C)"
+          chapeau "any lawful disclosure that complies with—"
+          provision "/us/usc/t50/s3341/j/1/C/i" clause {
+            num "i" "(i)"
+            content "subsections (a)(1), (d), and (h) of section 8H of the Inspector General Act of 1978 (5 U.S.C. App.);" mark "1" 1
+            hash "77c79d37c3bb669bee6365e4880561e59afc338f8b643ada1d43a5c33e1d5f86"
+          }
+          provision "/us/usc/t50/s3341/j/1/C/ii" clause {
+            num "ii" "(ii)"
+            content "subparagraphs (A), (D), and (H) of " ["section 3517(d)(5) of this title" -> "/us/usc/t50/s3517/d/5"] "; or"
+            hash "8fa120a4ce0c238e8919315760bc715a9b5c38b22bd7e567496022c2e2556e64"
+          }
+          provision "/us/usc/t50/s3341/j/1/C/iii" clause {
+            num "iii" "(iii)"
+            content "subparagraphs (A), (D), and (I) of " ["section 3033(k)(5) of this title" -> "/us/usc/t50/s3033/k/5"] "; and"
+            hash "080e0f15966899c83d8417744deda9e99e552dab10dd62f0c49a4f2ce8f404ff"
+          }
+          hash "3aea2402783b9b6495c2985bda387982f30e3e4fd2ca48592315eba306c35c32"
+        }
+        provision "/us/usc/t50/s3341/j/1/D" subparagraph {
+          num "D" "(D)"
+          chapeau "if the actions do not result in the employee or applicant unlawfully disclosing information specifically required by Executive order to be kept classified in the interest of national defense or the conduct of foreign affairs, any lawful disclosure in conjunction with—"
+          provision "/us/usc/t50/s3341/j/1/D/i" clause {
+            num "i" "(i)"
+            content "the exercise of any appeal, complaint, or grievance right granted by any law, rule, or regulation;"
+            hash "131bebca8780c581a8d13fd9392673a6d6d6c59b701169629f636dcc18e35327"
+          }
+          provision "/us/usc/t50/s3341/j/1/D/ii" clause {
+            num "ii" "(ii)"
+            content "testimony for or otherwise lawfully assisting any individual in the exercise of any right referred to in clause (i); or"
+            hash "5efa2352da9bc69d40801ef0fb91cdc24e70e116dbb2eacf5df95b7bef97023d"
+          }
+          provision "/us/usc/t50/s3341/j/1/D/iii" clause {
+            num "iii" "(iii)"
+            content "cooperation with or disclosing information to the Inspector General of an agency, in accordance with applicable provisions of law in connection with an audit, inspection, or investigation conducted by the Inspector General."
+            hash "1bec09126984d05ef727a7c2b3f60a8be2f7dbe8162c0b6273fc47369be3cff1"
+          }
+          hash "44bc41b35e5af132d3f27e50ae9c1d12aa572ece21ede7fd4085daaf09fc53a0"
+        }
+        hash "64978753db2996ddb4e3e8e916cac2a9b3dd022b6512cfd2ea7d5e395ad2233b"
+      }
+      provision "/us/usc/t50/s3341/j/2" paragraph {
+        num "2" "(2)"
+        heading "Rule of construction"
+        content "Consistent with the protection of sources and methods, nothing in paragraph (1) shall be construed to authorize the withholding of information from Congress or the taking of any personnel action or clearance action against an employee who lawfully discloses information to Congress."
+        hash "56d4c5c8e4b79ccf3d7c193d1e1fb9386c96805eae04ca9f8d22489b72e4b20b"
+      }
+      provision "/us/usc/t50/s3341/j/3" paragraph {
+        num "3" "(3)"
+        heading "Disclosures"
+        chapeau "A disclosure shall not be excluded from paragraph (1) because—"
+        provision "/us/usc/t50/s3341/j/3/A" subparagraph {
+          num "A" "(A)"
+          content "the disclosure was made to a person, including a supervisor, who participated in an activity that the employee reasonably believed to be covered by paragraph (1)(A)(ii);"
+          hash "543bd9447f774f93b1a8dc9789a461465876f6bf51bd3cb677548db201471578"
+        }
+        provision "/us/usc/t50/s3341/j/3/B" subparagraph {
+          num "B" "(B)"
+          content "the disclosure revealed information that had been previously disclosed;"
+          hash "02d9a29755c255ef872a56f04d31d8ced11b8180082dba9da13bf2fa09b3f514"
+        }
+        provision "/us/usc/t50/s3341/j/3/C" subparagraph {
+          num "C" "(C)"
+          content "the disclosure was not made in writing;"
+          hash "e87f9cd88ffa22ef4d17763a0a7a800a80ceac2517335bd01677c6cdbe3f64e3"
+        }
+        provision "/us/usc/t50/s3341/j/3/D" subparagraph {
+          num "D" "(D)"
+          content "the disclosure was made while the employee was off duty;"
+          hash "8d96c6f35f7d6969bf830304087dd9be7bef03fa2c61c3c6fecc4bbd8250ed92"
+        }
+        provision "/us/usc/t50/s3341/j/3/E" subparagraph {
+          num "E" "(E)"
+          content "of the amount of time which has passed since the occurrence of the events described in the disclosure; or"
+          hash "f1e109bd609937aae86b53b91700a1d09378431ed4319c34f68f4abb77d0966b"
+        }
+        provision "/us/usc/t50/s3341/j/3/F" subparagraph {
+          num "F" "(F)"
+          content "the disclosure was made during the normal course of duties of an employee."
+          hash "aa49dbb6f3578437bda1e48985ccbc94df663bd26a1a000cffe23907a85f909c"
+        }
+        hash "f782ede53c8ef838961db1d5037bc55b8056e2c1b6806248c6e8db26d11695d7"
+      }
+      provision "/us/usc/t50/s3341/j/4" paragraph {
+        num "4" "(4)"
+        heading "Agency adjudication"
+        provision "/us/usc/t50/s3341/j/4/A" subparagraph {
+          num "A" "(A)"
+          heading "Remedial procedure"
+          content "An employee or former employee who believes that he or she has been subjected to a reprisal prohibited by paragraph (1) may, within 90 days (except as provided by subparagraph (D)) after the issuance of notice of such decision, appeal that decision within the agency of that employee or former employee through proceedings authorized by subsection (b)(7), except that there shall be no appeal of an agency’s suspension of a security clearance or access determination for purposes of conducting an investigation, if that suspension lasts not longer than 1 year (or a longer period in accordance with a certification made under subsection (b)(7))."
+          hash "d38a2a3d8f0463bf95412605f5e27da62b9c0f5850f85961de8c1beacdbe2916"
+        }
+        provision "/us/usc/t50/s3341/j/4/B" subparagraph {
+          num "B" "(B)"
+          heading "Corrective action"
+          content "If, in the course of proceedings authorized under subparagraph (A), it is determined that the adverse security clearance or access determination violated paragraph (1), the agency shall take specific corrective action to return the employee or former employee, as nearly as practicable and reasonable, to the position such employee or former employee would have held had the violation not occurred. Such corrective action may include back pay and related benefits, travel expenses, and compensatory damages not to exceed $300,000."
+          hash "7dc41091b28831430fe3e89d7db5fddf4a3773c2699f97bf3274179cb5b8273f"
+        }
+        provision "/us/usc/t50/s3341/j/4/C" subparagraph {
+          num "C" "(C)"
+          heading "Contributing factor"
+          content "In determining whether the adverse security clearance or access determination violated paragraph (1), the agency shall find that paragraph (1) was violated if a disclosure described in paragraph (1) was a contributing factor in the adverse security clearance or access determination taken against the individual, unless the agency demonstrates by a preponderance of the evidence that it would have taken the same action in the absence of such disclosure, giving the utmost deference to the agency’s assessment of the particular threat to the national security interests of the United States in the instant matter."
+          hash "0fe548e5623efef3af333552aa62f44da4a9e73f73f86cce4132070b1f493363"
+        }
+        provision "/us/usc/t50/s3341/j/4/D" subparagraph {
+          num "D" "(D)"
+          heading "Tolling"
+          chapeau "The time requirement established by subparagraph (A) for an employee or former employee to appeal the decision of an agency may be tolled if the employee or former employee presents substantial credible evidence showing why the employee or former employee did not timely initiate the appeal and why the enforcement of the time requirement would be unfair, such as evidence showing that the employee or former employee—"
+          provision "/us/usc/t50/s3341/j/4/D/i" clause {
+            num "i" "(i)"
+            content "did not receive notice of the decision; or"
+            hash "1be67716681e1358c04e1007ccd20debc3f89defd1dc974bde20693d37502e69"
+          }
+          provision "/us/usc/t50/s3341/j/4/D/ii" clause {
+            num "ii" "(ii)"
+            content "could not timely initiate the appeal because of factors beyond the control of the employee or former employee."
+            hash "752bce6c56fdc752f2b11a3801e266061528dc205e4cd5b4eeaaaee5260344a7"
+          }
+          hash "11ac3bda57cdc7a1cdda7e3ac32119fefc3af7077ccf68d24dcb46c7c77909c9"
+        }
+        hash "adabb1f2aab7d37f5237618d483a8ebcc9ca63b63e5d606cb2876d55cc53eef8"
+      }
+      provision "/us/usc/t50/s3341/j/5" paragraph {
+        num "5" "(5)"
+        heading "Appellate review of security clearance access determinations by Director of National Intelligence"
+        provision "/us/usc/t50/s3341/j/5/A" subparagraph {
+          num "A" "(A)"
+          heading "Appeal"
+          content "Within 60 days after receiving notice of an adverse final agency determination under a proceeding under paragraph (4), an employee or former employee may appeal that determination in accordance with the procedures established under subparagraph (B)."
+          hash "759775887fe6d8b073b3b2c41742289dcaa1197f9a9ba9811cd78cce7d6d83eb"
+        }
+        provision "/us/usc/t50/s3341/j/5/B" subparagraph {
+          num "B" "(B)"
+          heading "Policies and procedures"
+          content "The Director of National Intelligence, in consultation with the Attorney General and the Secretary of Defense, shall develop and implement policies and procedures for adjudicating the appeals authorized by subparagraph (A)."
+          hash "c6e260019cdaf4ac6d02edaa4dafa95ed001e83e108652fe9c19958901ecb688"
+        }
+        provision "/us/usc/t50/s3341/j/5/C" subparagraph {
+          num "C" "(C)"
+          heading "Congressional notification"
+          content "Consistent with the protection of sources and methods, at the time the Director of National Intelligence issues an order regarding an appeal pursuant to the policies and procedures established by this paragraph, the Director of National Intelligence shall notify the congressional intelligence committees."
+          hash "439afd0077935973bda613dac345a87d13b53682e5ac0604fb8c04545f638f0f"
+        }
+        hash "a36c18aaf08c513d31f482e6d6f5ff502a356fb22666699cfcf03ad53fe5da19"
+      }
+      provision "/us/usc/t50/s3341/j/6" paragraph {
+        num "6" "(6)"
+        heading "Judicial review"
+        chapeau "Nothing in this section shall be construed to permit or require judicial review of any—"
+        provision "/us/usc/t50/s3341/j/6/A" subparagraph {
+          num "A" "(A)"
+          content "agency action under this section; or"
+          hash "a4a827135f46e07fb85b21c9528ad42f27b17b5b2a32f673cec72f9018a58c7b"
+        }
+        provision "/us/usc/t50/s3341/j/6/B" subparagraph {
+          num "B" "(B)"
+          content "action of the appellate review procedures established under paragraph (5)."
+          hash "7f3de0bc267dbc58c56cd99e5ab1140b6d4216fa3e481ddd6f8cb8356c564a83"
+        }
+        hash "956ef6cbd9e610e17aebb9685f9a4e601908587f8e39779536acd9fcea6f0aef"
+      }
+      provision "/us/usc/t50/s3341/j/7" paragraph {
+        num "7" "(7)"
+        heading "Private cause of action"
+        content "Nothing in this section shall be construed to permit, authorize, or require a private cause of action to challenge the merits of a security clearance determination."
+        hash "cb66bf842ad67febd5adebac1d2ad344604b1f545e7d740d7f8a7618ef5e40a8"
+      }
+      provision "/us/usc/t50/s3341/j/8" paragraph {
+        num "8" "(8)"
+        heading "Enforcement"
+        content "Except as otherwise provided in this subsection, the President shall provide for the enforcement of this section consistent, to the fullest extent possible, with the policies and procedures used to adjudicate alleged violations of " ["section 2302(b)(8) of title 5" -> "/us/usc/t5/s2302/b/8"] "."
+        hash "4948ed35206959b032994d969308ec8abb15ea5c711c9af399cce675364cb155"
+      }
+      provision "/us/usc/t50/s3341/j/9" paragraph {
+        num "9" "(9)"
+        heading "Inclusion of contractor employees"
+        content "In this subsection, the term “employee” includes an employee of a contractor, subcontractor, grantee, subgrantee, or personal services contractor, of an agency. With respect to such employees, the term “employing agency” shall be deemed to be the contracting agency."
+        hash "94d411ad3e3376acf8d7bd222fa9e305d575745becccc3eae1779ca7eb628b89"
+      }
+      hash "fc0ad1b06235bded406f1714199e9ae9fc1dc992f7ed054ef13899c94e43909f"
+    }
+    hash "a4ee3e73b544ef1b4138cbad82aa293cabc4bf0b440e83e412fdf0ce0a109c48"
+  }
+  credit "(" ["Pub. L. 108–458, title III, § 3001" -> "/us/pl/108/458/tIII/s3001"] ", Dec. 17, 2004, " ["118 Stat. 3705" -> "/us/stat/118/3705"] "; " ["Pub. L. 113–126, title VI, § 602(a)(1)" -> "/us/pl/113/126/tVI/s602/a/1"] ", (b), (c), July 7, 2014, " ["128 Stat. 1416" -> "/us/stat/128/1416"] ", 1417, 1419; " ["Pub. L. 113–293, title III, § 310" -> "/us/pl/113/293/tIII/s310"] ", Dec. 19, 2014, " ["128 Stat. 3999" -> "/us/stat/128/3999"] "; " ["Pub. L. 115–118, title I, § 110(c)" -> "/us/pl/115/118/tI/s110/c"] ", Jan. 19, 2018, " ["132 Stat. 17" -> "/us/stat/132/17"] "; " ["Pub. L. 117–103, div. X, title V, § 501(b)" -> "/us/pl/117/103/dX/tV/s501/b"] "–(d)(1), (e)(2), (h)–(k), Mar. 15, 2022, " ["136 Stat. 981–985" -> "/us/stat/136/981-985"] "; " ["Pub. L. 117–286, § 4(b)(101)" -> "/us/pl/117/286/s4/b/101"] ", Dec. 27, 2022, " ["136 Stat. 4353" -> "/us/stat/136/4353"] "; " ["Pub. L. 118–31, div. G, title VII" -> "/us/pl/118/31/dG/tVII"] ", §§ 7702(a)(3), 7703(c), title IX, § 7901(e), Dec. 22, 2023, " ["137 Stat. 1101" -> "/us/stat/137/1101"] ", 1102, 1107.)"
+  note "/us/usc/t50/s3341/note/editorialNotes/pl.95.452/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Executive Order 12968, referred to in subsec. (a)(3), (9)(A), is set out as a note under " ["section 3161 of this title" -> "/us/usc/t50/s3161"] "."
+    p "Executive Order 12958, referred to in subsec. (a)(4)(A), which was formerly set out as a note under section 435 (now section 3161) of this title, was revoked by Ex. Ord. No. 13526, § 6.2(g), Dec. 29, 2009, 75 F.R. 731."
+    p "Executive Order 10865, referred to in subsec. (a)(9)(A), is set out as a note under " ["section 3161 of this title" -> "/us/usc/t50/s3161"] "."
+    p "Section 8H of the Inspector General Act of 1978, referred to in subsec. (j)(1)(C)(i), is " ["section 8H of Pub. L. 95–452" -> "/us/pl/95/452/s8H"] ", which was formerly set out in the Appendix to Title 5, Government Organization and Employees, and was repealed and restated as " ["section 416 of Title 5" -> "/us/usc/t5/s416"] " by " ["Pub. L. 117–286, § 3(b)" -> "/us/pl/117/286/s3/b"] ", Dec. 27, 2022, " ["136 Stat. 4242" -> "/us/stat/136/4242"] ". Subsecs. (a)(1) and (d) of section 8H were enacted as subsecs. (b)(1) and (e), respectively, of " ["section 416 of Title 5" -> "/us/usc/t5/s416"] ". Subsec. (h) of section 8H, which defined terms for the section, was enacted as subsec. (a) of " ["section 416 of Title 5" -> "/us/usc/t5/s416"] ", while subsec. (g) of section 8H, which related to notifying the congressional intelligence committees regarding the submission of a complaint or information, was enacted as subsec. (h) of " ["section 416 of Title 5" -> "/us/usc/t5/s416"] "."
+    hash "abcb3e04b7796b95f13fd8cd431bc358717c67e7d5807ea1d753c63b84fa7065"
+  }
+  note "/us/usc/t50/s3341/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified to " ["section 435b of this title" -> "/us/usc/t50/s435b"] " prior to editorial reclassification and renumbering as this section."
+    hash "5a2562cc4e332d64f2ff547b7bbcfb6d35488e78e79be11fbb7340df4e91f680"
+  }
+  note "/us/usc/t50/s3341/note/editorialNotes/pl.118.31/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2023—Subsec. (a)(4)(B)(i). " ["Pub. L. 118–31, § 7901(e)(1)(A)" -> "/us/pl/118/31/s7901/e/1/A"] ", substituted “);” for semicolon at end."
+    p "Subsec. (a)(9)(A). " ["Pub. L. 118–31, § 7901(e)(1)(B)" -> "/us/pl/118/31/s7901/e/1/B"] ", substituted “within industry” for “with industry”."
+    p "Subsec. (g). " ["Pub. L. 118–31, § 7702(a)(3)" -> "/us/pl/118/31/s7702/a/3"] ", struck out subsec. (g) which related to reduction in length of personnel security clearance process."
+    p "Subsec. (h). " ["Pub. L. 118–31, § 7703(c)" -> "/us/pl/118/31/s7703/c"] ", struck out subsec. (h) which related to annual reports."
+    p "Subsec. (j)(1)(C)(i). " ["Pub. L. 118–31, § 7901(e)(2)" -> "/us/pl/118/31/s7901/e/2"] ", substituted “(d), and (h) of section 8H” for “(d), and (g) of section 8H”."
+    p "2022—Subsec. (a)(1)(B). " ["Pub. L. 117–103, § 501(c)" -> "/us/pl/117/103/s501/c"] ", substituted “or” for “and”."
+    p "Subsec. (j)(1). " ["Pub. L. 117–103, § 501(j)" -> "/us/pl/117/103/s501/j"] ", substituted “to take, direct others to take, recommend, or approve” for “over” in introductory provisions."
+    p "Subsec. (j)(1)(A). " ["Pub. L. 117–103, § 501(e)(2)" -> "/us/pl/117/103/s501/e/2"] ", inserted “a supervisor in the employee’s direct chain of command, or a supervisor of the employing agency with responsibility for the subject matter of the disclosure, up to and including” before “the head of the employing agency” in introductory provisions."
+    p "Subsec. (j)(1)(A)(ii), (B)(ii). " ["Pub. L. 117–103, § 501(d)(1)" -> "/us/pl/117/103/s501/d/1"] ", substituted “mismanagement” for “gross mismanagement”."
+    p "Subsec. (j)(1)(C)(i). " ["Pub. L. 117–286" -> "/us/pl/117/286"] ", which directed substitution of “subsections (b)(1), (e), and (i) of " ["section 416 of title 5" -> "/us/usc/t5/s416"] ";” for “subsections (a)(1), (d), and (h) of section 8H of the Inspector General Act of 1978 (5 U.S.C. App.);”, could not be executed because “(h)” did not appear in text after the intervening amendment by " ["Pub. L. 117–103, § 501(k)" -> "/us/pl/117/103/s501/k"] ". See below."
+    p ["Pub. L. 117–103, § 501(k)" -> "/us/pl/117/103/s501/k"] ", substituted “(g)” for “(h)”."
+    p "Subsec. (j)(2). " ["Pub. L. 117–103, § 501(i)" -> "/us/pl/117/103/s501/i"] ", inserted “or clearance action” after “personnel action”."
+    p "Subsec. (j)(3). " ["Pub. L. 117–103, § 501(h)" -> "/us/pl/117/103/s501/h"] ", reenacted heading of par. (3), designated introductory provisions of subpar. (A) as introductory provisions of par. (3), redesignated cls. (i) to (v) of former subpar. (A) as subpars. (A) to (E), respectively, of par. (3), realigned margins, added subpar. (F), and struck out former subpar. (A) heading and former subpar. (B). Text of former subpar. (B) read as follows: “If a disclosure is made during the normal course of duties of an employee, the disclosure shall not be excluded from paragraph (1) if any employee who has authority to take, direct others to take, recommend, or approve any personnel action with respect to the employee making the disclosure, took, failed to take, or threatened to take or fail to take a personnel action with respect to that employee in reprisal for the disclosure.”"
+    p "Subsec. (j)(4)(A). " ["Pub. L. 117–103, § 501(b)(2)(A)" -> "/us/pl/117/103/s501/b/2/A"] ", inserted “(except as provided by subparagraph (D))” after “within 90 days”."
+    p "Subsec. (j)(4)(D). " ["Pub. L. 117–103, § 501(b)(2)(B)" -> "/us/pl/117/103/s501/b/2/B"] ", added subpar. (D)."
+    p "Subsec. (j)(8), (9). " ["Pub. L. 117–103, § 501(b)(1)" -> "/us/pl/117/103/s501/b/1"] ", added par. (8) and redesignated former par. (8) as (9)."
+    p "2018—Subsec. (j)(8). " ["Pub. L. 115–118" -> "/us/pl/115/118"] " added par. (8)."
+    p "2014—Subsec. (a)(9). " ["Pub. L. 113–126, § 602(c)" -> "/us/pl/113/126/s602/c"] ", added par. (9)."
+    p "Subsec. (b). " ["Pub. L. 113–126, § 602(a)(1)(A)" -> "/us/pl/113/126/s602/a/1/A"] ", substituted “Except as otherwise provided, not” for “Not” in introductory provisions."
+    p "Subsec. (b)(7). " ["Pub. L. 113–293, § 310(1)" -> "/us/pl/113/293/s310/1"] ", inserted “, and consistent with subsection (j)” after “2014” in introductory provisions."
+    p ["Pub. L. 113–126, § 602(a)(1)(B)" -> "/us/pl/113/126/s602/a/1/B"] "–(D), added par. (7)."
+    p "Subsec. (b)(7)(A). " ["Pub. L. 113–293, § 310(2)" -> "/us/pl/113/293/s310/2"] ", substituted “alleging reprisal for having made a protected disclosure (provided the individual does not disclose classified information or other information contrary to law) to appeal any action affecting an employee’s access to classified information” for “to appeal a determination to suspend or revoke a security clearance or access to classified information”."
+    p "Subsec. (b)(7)(B). " ["Pub. L. 113–293, § 310(3)" -> "/us/pl/113/293/s310/3"] ", substituted “information following a protected disclosure,” for “information,”."
+    p "Subsec. (j). " ["Pub. L. 113–126, § 602(b)" -> "/us/pl/113/126/s602/b"] ", added subsec. (j)."
+    hash "f3b24635afde4c355b2d291be579846c2a27375d687e119d264edc2ba84a4bbf"
+  }
+  note "/us/usc/t50/s3341/note/statutoryNotes/nolaw/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023."
+    hash "b09045e5eec680be8d171376d83c8ce9eaa3489ea173b712c0c6c0c012e66306"
+  }
+  note "/us/usc/t50/s3341/note/statutoryNotes/pl.113.126/construction" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Construction"
+    p ["Pub. L. 113–126, title VI, § 602(e)" -> "/us/pl/113/126/tVI/s602/e"] ", July 7, 2014, " ["128 Stat. 1419" -> "/us/stat/128/1419"] ", provided that:"
+    quoted "/us/pl/113/126/tVI/s602/e" {
+      p "“Nothing in section 3001 of the Intelligence Reform and Terrorism Prevention Act of 2004 (" ["50 U.S.C. 3341" -> "/us/usc/t50/s3341"] "), as amended by this title, shall be construed to require the repeal or replacement of agency appeal procedures implementing Executive Order 12968 (60 Fed. Reg. 40245; relating to access to classified information) [" ["50 U.S.C. 3161" -> "/us/usc/t50/s3161"] " note], or any successor thereto, and Executive Order 10865 (25 Fed. Reg. 1583; relating to safeguarding classified information with[in] industry) [" ["50 U.S.C. 3161" -> "/us/usc/t50/s3161"] " note], or any successor thereto, that meet the requirements of paragraph (7) of section 3001(b) of such Act [" ["50 U.S.C. 3341(b)(7)" -> "/us/usc/t50/s3341/b/7"] "], as added by this section.”"
+    }
+    hash "9acdd4775808f172ccb0b7756f8384f40e7eb99594660fd6aec54dfcde35942b"
+  }
+  note "/us/usc/t50/s3341/note/statutoryNotes/pl.117.103/performance-measures-regarding-timeliness-for-personnel-mobi" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Performance Measures Regarding Timeliness for Personnel Mobility"
+    p ["Pub. L. 117–103, div. X, title III, § 311" -> "/us/pl/117/103/dX/tIII/s311"] ", Mar. 15, 2022, " ["136 Stat. 972" -> "/us/stat/136/972"] ", provided that:"
+    quoted "/us/pl/117/103/dX/tIII/s311" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Policy Required.—"
+        content "Not later than 180 days after the date of the enactment of this Act [Mar. 15, 2022], the Director of National Intelligence shall issue a policy for measuring the total time it takes to transfer personnel with security clearances and eligibility for access to information commonly referred to as ‘sensitive compartmented information’ from one element of the intelligence community to another, or from one contract to another in the case of a contractor."
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Requirements.—"
+        chapeau "The policy issued under subsection (a) shall—"
+        level paragraph {
+          num "1" "“(1)"
+          content "to the degree practicable, cover all personnel who are moving to positions that require a security clearance and access to sensitive compartmented information;"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "cover the period from the first time an element of the intelligence community or company submits a request to an element of the intelligence community for the transfer of the employment of an individual with a clearance access or eligibility determination to another element of the intelligence community, to the time the individual is authorized by that receiving element to start to work in the new position; and"
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "include analysis of all appropriate phases of the process, including polygraph, suitability determination, fitness determination, human resources review, transfer of the sensitive compartmented information access, and contract actions."
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Updated Policies.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Modifications.—"
+          content "Not later than 1 year after the date on which the Director issues the policy under subsection (a), the Director shall issue modifications to such policies as the Director determines were issued before the issuance of the policy under such subsection and are relevant to such updated policy, as the Director considers appropriate."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Recommendations.—"
+          content "Not later than 1 year after the date on which the Director issues the policy under subsection (a), the Director shall submit to the appropriate congressional committees recommendations for legislative action to update metrics specified elsewhere in statute to measure parts of the process that support transfers described in subsection (a)."
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "Annual Reports.—"
+        content "Not later than 180 days after issuing the policy required by subsection (a) and not less frequently than once each year thereafter until the date that is 3 years after the date of such issuance, the Director shall submit to the appropriate congressional committees a report on the implementation of such policy. Such report shall address performance by department or agency and by clearance type in meeting such policy."
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Appropriate Congressional Committees Defined.—"
+        chapeau "In this section, the term ‘appropriate congressional committees’ means—"
+        level paragraph {
+          num "1" "“(1)"
+          content "the congressional intelligence committees; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "the Subcommittees on Commerce, Justice, Science, and Related Agencies of the Committees on Appropriations of the House of Representatives and the Senate.”"
+        }
+      }
+    }
+    p "[For definitions of “congressional intelligence committees” and “intelligence community” as used in " ["section 311 of div. X of Pub. L. 117–103" -> "/us/pl/117/103/dX/s311"] ", set out above, see " ["section 2 of div. X of Pub. L. 117–103" -> "/us/pl/117/103/dX/s2"] ", set out as a note under " ["section 3003 of this title" -> "/us/usc/t50/s3003"] ".]"
+    hash "029faf2d5b1a6e92ca0bd592110f4021e5e5b856990cdcb4aa6fe2cca264309d"
+  }
+  note "/us/usc/t50/s3341/note/statutoryNotes/pl.113.126/required-elements-of-policies-and-procedures" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Required Elements of Policies and Procedures"
+    p ["Pub. L. 113–126, title VI, § 602(a)(2)" -> "/us/pl/113/126/tVI/s602/a/2"] ", July 7, 2014, " ["128 Stat. 1416" -> "/us/stat/128/1416"] ", provided that:"
+    quoted "/us/pl/113/126/tVI/s602/a/2" {
+      p "“The policies and procedures for appeal developed under paragraph (7) of section 3001(b) of the Intelligence Reform and Terrorism Prevention Act of 2004 [" ["50 U.S.C. 3341(b)(7)" -> "/us/usc/t50/s3341/b/7"] "], as added by subsection (a), shall provide for the Inspector General of the Intelligence Community, or the inspector general of the employing agency, to conduct fact-finding and report to the agency head or the designee of the agency head within 180 days unless the employee and the agency agree to an extension or the investigating inspector general determines in writing that a greater period of time is required. To the fullest extent possible, such fact-finding shall include an opportunity for the employee to present relevant evidence such as witness testimony.”"
+    }
+    hash "8ed1a70ac0dca0580432681fbd3f0fa20698ed9e679418e61893f8e12053925f"
+  }
+  note "/us/usc/t50/s3341/note/statutoryNotes/pl.113.126/existing-rights-preserved" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Existing Rights Preserved"
+    p ["Pub. L. 113–126, title VI, § 602(d)" -> "/us/pl/113/126/tVI/s602/d"] ", July 7, 2014, " ["128 Stat. 1419" -> "/us/stat/128/1419"] ", provided that:"
+    quoted "/us/pl/113/126/tVI/s602/d" {
+      p "“Nothing in this section [amending this section and enacting provisions set out as notes under this section] or the amendments made by this section shall be construed to preempt, preclude, or otherwise prevent an individual from exercising rights, remedies, or avenues of redress currently provided under any other law, regulation, or rule.”"
+    }
+    hash "2e5a699863e8ce4bf2d08115a0b725a2d285dba8e7c46197bbc26e64ffa54f89"
+  }
+  note "/us/usc/t50/s3341/note/statutoryNotes/pl.112.277/strategy-for-security-clearance-reciprocity" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Strategy for Security Clearance Reciprocity"
+    p ["Pub. L. 112–277, title III, § 306" -> "/us/pl/112/277/tIII/s306"] ", Jan. 14, 2013, " ["126 Stat. 2472" -> "/us/stat/126/2472"] ", provided that:"
+    quoted "/us/pl/112/277/tIII/s306" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Strategy.—"
+        chapeau "The President shall develop a strategy and a schedule for carrying out the requirements of section 3001(d) of the Intelligence Reform and Terrorism Prevention Act of 2004 (" ["50 U.S.C. 435b(d)" -> "/us/usc/t50/s435b/d"] ") [now " ["50 U.S.C. 3341(d)" -> "/us/usc/t50/s3341/d"] "]. Such strategy and schedule shall include—"
+        level paragraph {
+          num "1" "“(1)"
+          content "a process for accomplishing the reciprocity required under such section for a security clearance issued by a department or agency of the Federal Government, including reciprocity for security clearances that are issued to both persons who are and who are not employees of the Federal Government; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "a description of the specific circumstances under which a department or agency of the Federal Government may not recognize a security clearance issued by another department or agency of the Federal Government."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Congressional Notification.—"
+        content "Not later than 180 days after the date of the enactment of this Act [Jan. 14, 2013], the President shall inform Congress of the strategy and schedule developed under subsection (a).”"
+      }
+    }
+    hash "5df175daab1b9e472d9302f2926ce4e56f393d366c2ec32f0d9f5a88f6ea8fb6"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t50/s3341/a/1" {
+    term "agency"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/2" {
+    term "authorized investigative agency"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/3" {
+    term "authorized adjudicative agency"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/4" {
+    term "highly sensitive program"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/5" {
+    term "current investigation file"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/6" {
+    term "personnel security investigation"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/7" {
+    term "periodic reinvestigations"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/8" {
+    term "appropriate committees of Congress"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/a/9" {
+    term "access determination"
+    kind means
+    words "In this section"
+    region "/us/usc/t50/s3341"
+    basis restated
+  }
+  definition "/us/usc/t50/s3341/j/9" {
+    term "employee"
+    kind includes
+    words "In this subsection"
+    region "/us/usc/t50/s3341/j"
+    basis restated
+  }
+  layers {
+    operative "a4ee3e73b544ef1b4138cbad82aa293cabc4bf0b440e83e412fdf0ce0a109c48"
+    enacted "990b532514efd843093bf8e101c286fdf84aebc2655a3ba41abd99431878e0f6"
+    editorial "a7f5d6c0444484140982af3bc7105db8c6397a4ca923d02ba48ab8b2a0557641"
+  }
+}

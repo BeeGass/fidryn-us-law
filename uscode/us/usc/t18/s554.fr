@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t18/s554" {
+  within "/us/usc/t18/ptI/ch27"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s554" section {
+    num "554" "§ 554."
+    heading "Smuggling goods from the United States"
+    provision "/us/usc/t18/s554/a" subsection {
+      num "a" "(a)"
+      heading "In General.—"
+      content "Whoever fraudulently or knowingly exports or sends from the United States, or attempts to export or send from the United States, any merchandise, article, or object contrary to any law or regulation of the United States, or receives, conceals, buys, sells, or in any manner facilitates the transportation, concealment, or sale of such merchandise, article or object, prior to exportation, knowing the same to be intended for exportation contrary to any law or regulation of the United States, shall be fined under this title, imprisoned not more than 10 years, or both."
+      hash "a8c979ae90d3e266eded671aa9aae1b7d8f8195a2eee6f2aab66a60971e9f25d"
+    }
+    provision "/us/usc/t18/s554/b" subsection {
+      num "b" "(b)"
+      heading "Definition.—"
+      content "In this section, the term “United States” has the meaning given that term in section 545."
+      hash "40c3dc784301be8ef0c3cb1f2a1c15207a1438be105160cb0f854000554fbc9b"
+    }
+    hash "7a7c64697d8a26b2a31d97404af7661f774394972153bf8c076bf2500508d399"
+  }
+  credit "(Added " ["Pub. L. 109–177, title III, § 311(a)" -> "/us/pl/109/177/tIII/s311/a"] ", Mar. 9, 2006, " ["120 Stat. 242" -> "/us/stat/120/242"] ".)"
+  note "/us/usc/t18/s554/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Another section 554 was renumbered " ["section 555 of this title" -> "/us/usc/t18/s555"] "."
+    hash "d3ed6982e8e2aa10a18d60658b369976d832ce47820ec4be297a5ab594b62edd"
+  }
+  definition "/us/usc/t18/s554/b" {
+    term "United States"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t18/s554"
+    basis enacted
+    borrowed_words "section 545"
+  }
+  layers {
+    operative "7a7c64697d8a26b2a31d97404af7661f774394972153bf8c076bf2500508d399"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "27a266324655fb5a349224d487d1342d2b2bf2ef186d9a7bda8da2e577c9b29a"
+  }
+}

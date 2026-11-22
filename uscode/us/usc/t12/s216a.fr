@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t12/s216a" {
+  within "/us/usc/t12/ch2/schXVII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s216a" section {
+    num "216a" "§ 216a."
+    heading "Definitions"
+    chapeau "For purposes of this subchapter—"
+    provision "/us/usc/t12/s216a/1" paragraph {
+      num "1" "(1)"
+      content "the term “Comptroller” means the Comptroller of the Currency;"
+      hash "6596052cfaa427f45b470c430307bcbb09bb3a1c1be0253c287f482bb3238564"
+    }
+    provision "/us/usc/t12/s216a/2" paragraph {
+      num "2" "(2)"
+      content "the term “unclaimed property” means any articles, items, assets, other property, or the proceeds thereof from safe deposit boxes or other safekeeping arrangements with closed national banks, which are in the possession, custody, or control of the Comptroller in its capacity as successor to receivers of those banks; and"
+      hash "0477360f5a960c9413bc48e09982f8f10cc4f2c3ac8eae8aaf010122b825b003"
+    }
+    provision "/us/usc/t12/s216a/3" paragraph {
+      num "3" "(3)"
+      content "the term “claimant” means any person or entity, including a State under applicable statutory law, asserting a demonstrable legal interest in title to, or custody or possession of, unclaimed property."
+      hash "7ec17a0b84371f080ae18b04bee240c3caf2fa4a6763640567e2d21a90049d00"
+    }
+    hash "b553595a1cf2d86a56351f9806c6a235aacc24e092855108ba38012011f13101"
+  }
+  credit "(" ["Pub. L. 96–221, title VII, § 732" -> "/us/pl/96/221/tVII/s732"] ", as added " ["Pub. L. 97–320, title IV, § 408" -> "/us/pl/97/320/tIV/s408"] ", Oct. 15, 1982, " ["96 Stat. 1513" -> "/us/stat/96/1513"] "; amended " ["Pub. L. 109–351, title VII, § 725(c)(2)" -> "/us/pl/109/351/tVII/s725/c/2"] ", Oct. 13, 2006, " ["120 Stat. 2001" -> "/us/stat/120/2001"] "; " ["Pub. L. 109–356, title I, § 123(c)(2)" -> "/us/pl/109/356/tI/s123/c/2"] ", Oct. 16, 2006, " ["120 Stat. 2029" -> "/us/stat/120/2029"] ".)"
+  note "/us/usc/t12/s216a/note/editorialNotes/pl.109.351/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Par. (2). " ["Pub. L. 109–351" -> "/us/pl/109/351"] " and 109–356 amended par. (2) identically, striking out “or closed banks in the District of Columbia” after “closed national banks”."
+    hash "8eb0a8b2bf413c5d62cef3a32b157a000f33c2362641e1b26055d369ad4623e4"
+  }
+  definition "/us/usc/t12/s216a/1" {
+    term "Comptroller"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch2/schXVII"
+    basis restated
+  }
+  definition "/us/usc/t12/s216a/2" {
+    term "unclaimed property"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch2/schXVII"
+    basis restated
+  }
+  definition "/us/usc/t12/s216a/3" {
+    term "claimant"
+    kind means
+    words "For purposes of this subchapter"
+    region "/us/usc/t12/ch2/schXVII"
+    basis restated
+  }
+  layers {
+    operative "b553595a1cf2d86a56351f9806c6a235aacc24e092855108ba38012011f13101"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9b06fc01d98c689042e8e8e2a7a36061017ca91e0a116629d243aa6dd46a6b86"
+  }
+}

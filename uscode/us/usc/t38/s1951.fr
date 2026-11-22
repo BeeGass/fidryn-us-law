@@ -1,0 +1,25 @@
+edition 2
+module "/us/usc/t38/s1951" {
+  within "/us/usc/t38/ptII/ch19/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1951" section {
+    num "1951" "§ 1951."
+    heading "Payment of insurance"
+    content "United States Government life insurance, except as provided in this subchapter, shall be payable in two hundred and forty equal monthly installments. When the amount of an individual monthly payment is less than $5, such amount may in the discretion of the Secretary be allowed to accumulate without interest and be disbursed annually."
+    hash "8aa592921d61b47a5592328f7ed7ae9d5d49c44e28f8ecea18c9c87fa8c3759d"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1161" -> "/us/stat/72/1161"] ", § 751; renumbered § 1951 and amended " ["Pub. L. 102–83" -> "/us/pl/102/83"] ", §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, " ["105 Stat. 404–406" -> "/us/stat/105/404-406"] ".)"
+  note "/us/usc/t38/s1951/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 751 of this title" -> "/us/usc/t38/s751"] " as this section and substituted “Secretary” for “Administrator”."
+    hash "0603879dbe7cb3359f5caeb234732ab9b43c1267e18f94f3a15e71fc6e52d3b6"
+  }
+  layers {
+    operative "8aa592921d61b47a5592328f7ed7ae9d5d49c44e28f8ecea18c9c87fa8c3759d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "ca09562a59c57e26eec9005776f527dc33939ff4f943d09376c5383bd2cd0e0a"
+  }
+}

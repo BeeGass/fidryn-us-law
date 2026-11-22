@@ -1,0 +1,44 @@
+edition 2
+module "/us/usc/t18/s225" {
+  within "/us/usc/t18/ptI/ch11"
+  source "usc18.xml"
+  positive_law true
+  provision "/us/usc/t18/s225" section {
+    num "225" "§ 225."
+    heading "Continuing financial crimes enterprise"
+    provision "/us/usc/t18/s225/a" subsection {
+      num "a" "(a)"
+      chapeau "Whoever—"
+      provision "/us/usc/t18/s225/a/1" paragraph {
+        num "1" "(1)"
+        content "organizes, manages, or supervises a continuing financial crimes enterprise; and"
+        hash "be232ae16e5c15de31372f5393df66fb2530b9e0059ccca4cb41c4f99bf41541"
+      }
+      provision "/us/usc/t18/s225/a/2" paragraph {
+        num "2" "(2)"
+        content "receives $5,000,000 or more in gross receipts from such enterprise during any 24-month period,"
+        hash "106d6fca65d0617d5b3e4fcda7cfb4d568da5053aad90e7c0a2f23b7126883be"
+      }
+      continuation "shall be fined not more than $10,000,000 if an individual, or $20,000,000 if an organization, and imprisoned for a term of not less than 10 years and which may be life."
+      hash "9bec7d6a9e2554cf61f67a7f00577784e39885df85050cafb5ba4fa22ec82570"
+    }
+    provision "/us/usc/t18/s225/b" subsection {
+      num "b" "(b)"
+      content "For purposes of subsection (a), the term “continuing financial crimes enterprise” means a series of violations under section 215, 656, 657, 1005, 1006, 1007, 1014, 1032, or 1344 of this title, or section 1341 or 1343 affecting a financial institution, committed by at least 4 persons acting in concert."
+      hash "4bb39ee6f5cccc9a85f9ed4977710587615b8b097ffdacb3b01fee8846787f6c"
+    }
+    hash "3331db3e4064fb8217f2939bc88b6cbe2fac97ea8a6be9a80e2a550e92f2e4f7"
+  }
+  credit "(Added " ["Pub. L. 101–647, title XXV, § 2510(a)" -> "/us/pl/101/647/tXXV/s2510/a"] ", Nov. 29, 1990, " ["104 Stat. 4863" -> "/us/stat/104/4863"] ".)"
+  definition "/us/usc/t18/s225/b" {
+    term "continuing financial crimes enterprise"
+    kind means
+    words "For purposes of subsection (a)"
+    basis unresolved
+  }
+  layers {
+    operative "3331db3e4064fb8217f2939bc88b6cbe2fac97ea8a6be9a80e2a550e92f2e4f7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2b1c77798955d0d05217798da44d6a2add11b57bd79694417e2be434407ea260"
+  }
+}

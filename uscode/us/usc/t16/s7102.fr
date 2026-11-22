@@ -1,0 +1,475 @@
+edition 2
+module "/us/usc/t16/s7102" {
+  within "/us/usc/t16/ch90"
+  source "usc16.xml"
+  positive_law false
+  provision "/us/usc/t16/s7102" section {
+    num "7102" "§ 7102."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t16/s7102/1" paragraph {
+      num "1" "(1)"
+      heading "Adjusted share"
+      chapeau "The term “adjusted share” means the number equal to the quotient obtained by dividing—"
+      provision "/us/usc/t16/s7102/1/A" subparagraph {
+        num "A" "(A)"
+        chapeau "the number equal to the quotient obtained by dividing—"
+        provision "/us/usc/t16/s7102/1/A/i" clause {
+          num "i" "(i)"
+          content "the base share for the eligible county; by"
+          hash "99d0be8b03cbbda456bd170aa08b274d22fc050ae6195d2de6e8f3dd40f6fbcd"
+        }
+        provision "/us/usc/t16/s7102/1/A/ii" clause {
+          num "ii" "(ii)"
+          content "the income adjustment for the eligible county; by"
+          hash "47d2cb10bbee8e28d6a1d2d1b9f002e4ed90fdcedc24d3fc198a354b86e4576a"
+        }
+        hash "4c5bf2554c448acdd7aa2aa6b53b76de966d72372bada6445e82c0f158e8c1f5"
+      }
+      provision "/us/usc/t16/s7102/1/B" subparagraph {
+        num "B" "(B)"
+        content "the number equal to the sum of the quotients obtained under subparagraph (A) and paragraph (8)(A) for all eligible counties."
+        hash "12e7f8e1b5e51315527b9d4e06347325654c1ab57cc15f40e98d1c21c9257397"
+      }
+      hash "6d6507c58f8fdf06d3b664e065b4f5b96a01c90782506ba33bd28b6305a37235"
+    }
+    provision "/us/usc/t16/s7102/2" paragraph {
+      num "2" "(2)"
+      heading "Base share"
+      chapeau "The term “base share” means the number equal to the average of—"
+      provision "/us/usc/t16/s7102/2/A" subparagraph {
+        num "A" "(A)"
+        chapeau "the quotient obtained by dividing—"
+        provision "/us/usc/t16/s7102/2/A/i" clause {
+          num "i" "(i)"
+          content "the number of acres of Federal land described in paragraph (7)(A) in each eligible county; by"
+          hash "3a1c52a4c3cdca426ab968ed563940de9f7c4afd56f42eae1a59eb0cbf3b0056"
+        }
+        provision "/us/usc/t16/s7102/2/A/ii" clause {
+          num "ii" "(ii)"
+          content "the total number acres" mark "1" 1 " of Federal land in all eligible counties in all eligible States; and"
+          hash "38fdeb43aa6941c1b90dffc5863cb8bd4098d43b80a1af2ed747a21b12e2f4f4"
+        }
+        hash "0fe7dbca7914510d6868a0afe836447bc2411a52e0c7d2bce746b37d4882b671"
+      }
+      provision "/us/usc/t16/s7102/2/B" subparagraph {
+        num "B" "(B)"
+        chapeau "the quotient obtained by dividing—"
+        provision "/us/usc/t16/s7102/2/B/i" clause {
+          num "i" "(i)"
+          content "the amount equal to the average of the 3 highest 25-percent payments and safety net payments made to each eligible State for each eligible county during the eligibility period; by"
+          hash "fb27ecf5eda3460205aa424070bc2d46372cfa10011ec88ffccb42ce6734a00a"
+        }
+        provision "/us/usc/t16/s7102/2/B/ii" clause {
+          num "ii" "(ii)"
+          content "the amount equal to the sum of the amounts calculated under clause (i) and paragraph (9)(B)(i) for all eligible counties in all eligible States during the eligibility period."
+          hash "c9aef211a2041b6c4e8e3930810095026d6f83c267ce4190a142b166611e60ff"
+        }
+        hash "07244d2c8d85206dd5803e1eadde048dc26bc6da74c93ddb87422732cce965c1"
+      }
+      hash "32c0f0a66bb2a951ff199fafe979d0446d20d181cdf8d2b5d68355eb72c34819"
+    }
+    provision "/us/usc/t16/s7102/3" paragraph {
+      num "3" "(3)"
+      heading "County payment"
+      content "The term “county payment” means the payment for an eligible county calculated under " ["section 7111(b) of this title" -> "/us/usc/t16/s7111/b"] "."
+      hash "33c09ff7afb9c790baa52f8cab667c6139c7039752e577532fea956c31125f32"
+    }
+    provision "/us/usc/t16/s7102/4" paragraph {
+      num "4" "(4)"
+      heading "Eligible county"
+      chapeau "The term “eligible county” means any county that—"
+      provision "/us/usc/t16/s7102/4/A" subparagraph {
+        num "A" "(A)"
+        content "contains Federal land (as defined in paragraph (7)); and"
+        hash "79b955c207a7a03c6b64f6195e536cc83bebc884c4b95d5a78b1eb40e225b9a8"
+      }
+      provision "/us/usc/t16/s7102/4/B" subparagraph {
+        num "B" "(B)"
+        content "elects to receive a share of the State payment or the county payment under " ["section 7112(b) of this title" -> "/us/usc/t16/s7112/b"] "."
+        hash "b90fee51fc56fb523a68c3b769d2fad6bcf05942c21502cd62ec1b394c564c15"
+      }
+      hash "2c94543dd32e90076984d7ba6c10b84fc7995411f027e93a8104b53dc282b8fb"
+    }
+    provision "/us/usc/t16/s7102/5" paragraph {
+      num "5" "(5)"
+      heading "Eligibility period"
+      content "The term “eligibility period” means fiscal year 1986 through fiscal year 1999."
+      hash "4a19c5d996f1f400ba91fa08d014c6240bfaec70baa4d3e60fc1f1237dd0cdf2"
+    }
+    provision "/us/usc/t16/s7102/6" paragraph {
+      num "6" "(6)"
+      heading "Eligible State"
+      content "The term “eligible State” means a State or territory of the United States that received a 25-percent payment for 1 or more fiscal years of the eligibility period."
+      hash "0c064f1c90185afe6c66e34d5b54f3d7fe63e3ea28d55fb81be805e339c2860e"
+    }
+    provision "/us/usc/t16/s7102/7" paragraph {
+      num "7" "(7)"
+      heading "Federal land"
+      chapeau "The term “Federal land” means—"
+      provision "/us/usc/t16/s7102/7/A" subparagraph {
+        num "A" "(A)"
+        content "land within the National Forest System, as defined in " ["section 1609(a) of this title" -> "/us/usc/t16/s1609/a"] " exclusive of the National Grasslands and land utilization projects designated as National Grasslands administered pursuant to the Act of July 22, 1937 (" ["7 U.S.C. 1010–101" -> "/us/usc/t7/s1010–101"] "2); and"
+        hash "26bfebd4ce6b09396a1ee8aaa4b625ca9c60582d66735ca7768aa12cc180c5b2"
+      }
+      provision "/us/usc/t16/s7102/7/B" subparagraph {
+        num "B" "(B)"
+        content "such portions of the revested Oregon and California Railroad and reconveyed Coos Bay Wagon Road grant land as are or may hereafter come under the jurisdiction of the Department of the Interior, which have heretofore or may hereafter be classified as timberlands, and power-site land valuable for timber, that shall be managed, except as provided in the former " ["section 3 of the Act of August 28, 1937" -> "/us/act/1937-08-28/s3"] " (" ["50 Stat. 875" -> "/us/stat/50/875"] "; " ["43 U.S.C. 1181c" -> "/us/usc/t43/s1181c"] "), for permanent forest production."
+        hash "9dc0c3a32fb5607dbc3776016fd8b404f2ea0763d425d2b771bdfb4259723894"
+      }
+      hash "c1bfce93182e751206a2f8e23bd45314122162dfb460c56d6d268f92e69e5778"
+    }
+    provision "/us/usc/t16/s7102/8" paragraph {
+      num "8" "(8)"
+      heading "50-percent adjusted share"
+      chapeau "The term “50-percent adjusted share” means the number equal to the quotient obtained by dividing—"
+      provision "/us/usc/t16/s7102/8/A" subparagraph {
+        num "A" "(A)"
+        chapeau "the number equal to the quotient obtained by dividing—"
+        provision "/us/usc/t16/s7102/8/A/i" clause {
+          num "i" "(i)"
+          content "the 50-percent base share for the eligible county; by"
+          hash "ca4ca6284dafc4bd586ec839eb4c23e51ba236be7b71e6d42239b7b0bd251871"
+        }
+        provision "/us/usc/t16/s7102/8/A/ii" clause {
+          num "ii" "(ii)"
+          content "the income adjustment for the eligible county; by"
+          hash "47d2cb10bbee8e28d6a1d2d1b9f002e4ed90fdcedc24d3fc198a354b86e4576a"
+        }
+        hash "38766f63d8e54a2507c261ad452e6485b70215d3c615b11315d25eb963bf697e"
+      }
+      provision "/us/usc/t16/s7102/8/B" subparagraph {
+        num "B" "(B)"
+        content "the number equal to the sum of the quotients obtained under subparagraph (A) and paragraph (1)(A) for all eligible counties."
+        hash "cee1dd8a817148d1bf41eae6836a3be00d08fc648013d25000d53321b883c332"
+      }
+      hash "9015db10215e837325639a43664f30080a7d53e3bc28c1bf1ba93fccc9f43f54"
+    }
+    provision "/us/usc/t16/s7102/9" paragraph {
+      num "9" "(9)"
+      heading "50-percent base share"
+      chapeau "The term “50-percent base share” means the number equal to the average of—"
+      provision "/us/usc/t16/s7102/9/A" subparagraph {
+        num "A" "(A)"
+        chapeau "the quotient obtained by dividing—"
+        provision "/us/usc/t16/s7102/9/A/i" clause {
+          num "i" "(i)"
+          content "the number of acres of Federal land described in paragraph (7)(B) in each eligible county; by"
+          hash "f6f17b5459f78cabcd4afe1667ca9f2e783728ba8b581a1864eaa83b7e8d5953"
+        }
+        provision "/us/usc/t16/s7102/9/A/ii" clause {
+          num "ii" "(ii)"
+          content "the total number acres " sup "1" " of Federal land in all eligible counties in all eligible States; and"
+          hash "9252f96cab1fe88f74fa9c825a05ece506a20b9e6b64323cbec9ec6955f7d4ea"
+        }
+        hash "dc16bd27e5fce2b91d32d6628fa142c3471f36ce82e7a5b364281b24c7ff22c7"
+      }
+      provision "/us/usc/t16/s7102/9/B" subparagraph {
+        num "B" "(B)"
+        chapeau "the quotient obtained by dividing—"
+        provision "/us/usc/t16/s7102/9/B/i" clause {
+          num "i" "(i)"
+          content "the amount equal to the average of the 3 highest 50-percent payments made to each eligible county during the eligibility period; by"
+          hash "4f41252aadb590ddf016bdade504204007e34f8e593f69ee046dc5c047b2b949"
+        }
+        provision "/us/usc/t16/s7102/9/B/ii" clause {
+          num "ii" "(ii)"
+          content "the amount equal to the sum of the amounts calculated under clause (i) and paragraph (2)(B)(i) for all eligible counties in all eligible States during the eligibility period."
+          hash "8f1b36273b0d3113b1fc5b5d0cc5b550bdbb6050b77d5159f2216670f1a4dba1"
+        }
+        hash "66ed6ffde53c623d6a51096e8da8a8c764ed2a39140fb413264faff469edc4c0"
+      }
+      hash "f872a048b20c530c24578373cc4f098682584a91a29da3cecd15d7053853755b"
+    }
+    provision "/us/usc/t16/s7102/10" paragraph {
+      num "10" "(10)"
+      heading "50-percent payment"
+      content "The term “50-percent payment” means the payment that is the sum of the 50-percent share otherwise paid to a county pursuant to title II of the Act of August 28, 1937 (chapter 876; " ["50 Stat. 875" -> "/us/stat/50/875"] "; " ["43 U.S.C. 1181f" -> "/us/usc/t43/s1181f"] ")," mark "2" 2 " and the payment made to a county pursuant to the Act of May 24, 1939 (chapter 144; " ["53 Stat. 753" -> "/us/stat/53/753"] "; " ["43 U.S.C. 1181f–1" -> "/us/usc/t43/s1181f–1"] " et seq.)" mark "2" 2 " ."
+      hash "7182efd46387be4cf1b33a9df9c3a0658df2d354b3df15dc59c29eefa12b6cf8"
+    }
+    provision "/us/usc/t16/s7102/11" paragraph {
+      num "11" "(11)"
+      heading "Full funding amount"
+      chapeau "The term “full funding amount” means—"
+      provision "/us/usc/t16/s7102/11/A" subparagraph {
+        num "A" "(A)"
+        content "$500,000,000 for fiscal year 2008;"
+        hash "c6e0197e612279bd0c00989c6d0fe37ff35a9eeed9368818b91ff7a5975f11dd"
+      }
+      provision "/us/usc/t16/s7102/11/B" subparagraph {
+        num "B" "(B)"
+        content "for each of fiscal years 2009 through 2011, the amount that is equal to 90 percent of the full funding amount for the preceding fiscal year;"
+        hash "aface377a7c24d1b7b371f2709fe4a76e740b2b65d0dd06e1135cf8c5c013fd9"
+      }
+      provision "/us/usc/t16/s7102/11/C" subparagraph {
+        num "C" "(C)"
+        content "for fiscal year 2012 through fiscal year 2015, the amount that is equal to 95 percent of the full funding amount for the preceding fiscal year;"
+        hash "426199ade7540b85f26b68e86f370cd1537d3a450298c044bc90141f332bf2da"
+      }
+      provision "/us/usc/t16/s7102/11/D" subparagraph {
+        num "D" "(D)"
+        content "for fiscal year 2017, the amount that is equal to 95 percent of the full funding amount for fiscal year 2015;"
+        hash "98be07340232790d1f77ed28bf109768adb2823973a3a676645f0508063ef5c3"
+      }
+      provision "/us/usc/t16/s7102/11/E" subparagraph {
+        num "E" "(E)"
+        content "for each of fiscal years 2018 through 2020, the amount that is equal to 95 percent of the full funding amount for the preceding fiscal year; and"
+        hash "e0996550704cb4005453b793f1d32389def9798716858024d2c7bfffbce6f527"
+      }
+      provision "/us/usc/t16/s7102/11/F" subparagraph {
+        num "F" "(F)"
+        content "for fiscal year 2021 and each fiscal year thereafter, the amount that is equal to the full funding amount for fiscal year 2017."
+        hash "4dce8a59a0e970eb80dcd93394fbaf18c7d42a0abd7a6327979d09f8ed141b94"
+      }
+      hash "d421155c31d44bf7e2e9f96568618b7c6639cd92b43765090bb5f70bfd6823fc"
+    }
+    provision "/us/usc/t16/s7102/12" paragraph {
+      num "12" "(12)"
+      heading "Income adjustment"
+      chapeau "The term “income adjustment” means the square of the quotient obtained by dividing—"
+      provision "/us/usc/t16/s7102/12/A" subparagraph {
+        num "A" "(A)"
+        content "the per capita personal income for each eligible county; by"
+        hash "bcf996502deb93fa84dff01aa1f9a2c775fabfcccd1af19a0e93179abf48e7b8"
+      }
+      provision "/us/usc/t16/s7102/12/B" subparagraph {
+        num "B" "(B)"
+        content "the median per capita personal income of all eligible counties."
+        hash "a9e1d021a77767b7516d2269d9a39a7010134a15efd810af7077e893fc1af9f4"
+      }
+      hash "bc931dca653f768c45960ade4c55b36e31fe8c50bfd4c8b2dd9dec516b3c3ac7"
+    }
+    provision "/us/usc/t16/s7102/13" paragraph {
+      num "13" "(13)"
+      heading "Per capita personal income"
+      content "The term “per capita personal income” means the most recent per capita personal income data, as determined by the Bureau of Economic Analysis."
+      hash "49f289379b2bdc82c22d6641173d8d2bbbff550b5c3f9dbe90960cf1a61a86b2"
+    }
+    provision "/us/usc/t16/s7102/14" paragraph {
+      num "14" "(14)"
+      heading "Safety net payments"
+      content "The term “safety net payments” means the special payment amounts paid to States and counties required by section 13982 or 13983 " sup "2" " of the Omnibus Budget Reconciliation Act of 1993 (" ["Public Law 103–66" -> "/us/pl/103/66"] "; " ["16 U.S.C. 500" -> "/us/usc/t16/s500"] " note; " ["43 U.S.C. 1181f" -> "/us/usc/t43/s1181f"] " note)."
+      hash "ce8a02d94e0a236d2a4e38a81cbb1eb98bc478acce99bf4b56979267bda5df46"
+    }
+    provision "/us/usc/t16/s7102/15" paragraph {
+      num "15" "(15)"
+      heading "Secretary concerned"
+      chapeau "The term “Secretary concerned” means—"
+      provision "/us/usc/t16/s7102/15/A" subparagraph {
+        num "A" "(A)"
+        content "the Secretary of Agriculture or the designee of the Secretary of Agriculture with respect to the Federal land described in paragraph (7)(A); and"
+        hash "b764a4f681230f4d8fd05f805d1acd58b110261456f0769cbab2b4c48c51616e"
+      }
+      provision "/us/usc/t16/s7102/15/B" subparagraph {
+        num "B" "(B)"
+        content "the Secretary of the Interior or the designee of the Secretary of the Interior with respect to the Federal land described in paragraph (7)(B)."
+        hash "3242251572bad77915936b0f6763276dc939e8129e35c5a618058bdefdf6c8e2"
+      }
+      hash "4cbb5db2d7c584605b5a8272022936779e9d64abf3dde89109ffef0bde9003e8"
+    }
+    provision "/us/usc/t16/s7102/16" paragraph {
+      num "16" "(16)"
+      heading "State payment"
+      content "The term “State payment” means the payment for an eligible State calculated under " ["section 7111(a) of this title" -> "/us/usc/t16/s7111/a"] "."
+      hash "dfdefdcadca307c8d235e395b633e5f24e870962d300f5bcb704d27ecbf3cf6c"
+    }
+    provision "/us/usc/t16/s7102/17" paragraph {
+      num "17" "(17)"
+      heading "25-percent payment"
+      content "The term “25-percent payment” means the payment to States required by the sixth paragraph under the heading of “FOREST SERVICE” in the Act of May 23, 1908 (" ["35 Stat. 260" -> "/us/stat/35/260"] "; " ["16 U.S.C. 500" -> "/us/usc/t16/s500"] "), and " ["section 13 of the Act of March 1, 1911" -> "/us/act/1911-03-01/s13"] " (" ["36 Stat. 963" -> "/us/stat/36/963"] "; " ["16 U.S.C. 500" -> "/us/usc/t16/s500"] ")."
+      hash "fe81e739ef17ecaa5afe9ecbf47c5d50b24f96f8591a9f43690fb9cff6f7dd6a"
+    }
+    hash "5cc124386b5fd808f0a58967cfcea3b1c4c1e00b67737237a9cd5bf7f1b7867c"
+  }
+  credit "(" ["Pub. L. 106–393, § 3" -> "/us/pl/106/393/s3"] ", as added " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3894" -> "/us/stat/122/3894"] "; amended " ["Pub. L. 112–141, div. F, title I, § 100101(a)(1)" -> "/us/pl/112/141/dF/tI/s100101/a/1"] ", July 6, 2012, " ["126 Stat. 905" -> "/us/stat/126/905"] "; " ["Pub. L. 115–141, div. O, title IV, § 401(a)(1)" -> "/us/pl/115/141/dO/tIV/s401/a/1"] ", Mar. 23, 2018, " ["132 Stat. 1076" -> "/us/stat/132/1076"] "; " ["Pub. L. 115–334, title VIII, § 8704(a)(1)(B)" -> "/us/pl/115/334/tVIII/s8704/a/1/B"] ", Dec. 20, 2018, " ["132 Stat. 4877" -> "/us/stat/132/4877"] "; " ["Pub. L. 117–58, div. D, title XII, § 41202(a)" -> "/us/pl/117/58/dD/tXII/s41202/a"] ", Nov. 15, 2021, " ["135 Stat. 1132" -> "/us/stat/135/1132"] ".)"
+  note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 106–393" -> "/us/pl/106/393"] ", Oct. 30, 2000, " ["114 Stat. 1607" -> "/us/stat/114/1607"] ", known as the Secure Rural Schools and Community Self-Determination Act of 2000, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 7101 of this title" -> "/us/usc/t16/s7101"] " and Tables."
+    p "The Act of July 22, 1937, referred to in par. (7)(A), is " ["act July 22, 1937, ch. 517" -> "/us/act/1937-07-22/ch517"] ", " ["50 Stat. 522" -> "/us/stat/50/522"] ", known as the Bankhead-Jones Farm Tenant Act, which is classified generally to chapter 33 (§ 1000 et seq.) of Title 7, Agriculture. For complete classification of this Act to the Code, see " ["section 1000 of Title 7" -> "/us/usc/t7/s1000"] " and Tables."
+    p "Act of August 28, 1937, referred to in par. (10), is " ["act Aug. 28, 1937, ch. 876" -> "/us/act/1937-08-28/ch876"] ", " ["50 Stat. 874" -> "/us/stat/50/874"] ". Section 3 of the Act was classified to " ["section 1181c of Title 43" -> "/us/usc/t43/s1181c"] ", Public Lands, prior to repeal by " ["Pub. L. 94–579, title VII, § 702" -> "/us/pl/94/579/tVII/s702"] ", Oct. 21, 1976, " ["90 Stat. 2787" -> "/us/stat/90/2787"] ". Title II of the Act enacted " ["section 2605 of Title 43" -> "/us/usc/t43/s2605"] " (formerly classified to " ["section 1181f of Title 43" -> "/us/usc/t43/s1181f"] "), repealed " ["section 1174 of Title 43" -> "/us/usc/t43/s1174"] ", and enacted provisions set out as a note under " ["section 2601 of Title 43" -> "/us/usc/t43/s2601"] ". For complete classification of this Act to the Code, see Tables."
+    p "Act of May 24, 1939, referred to in par. (10), is " ["act May 24, 1939, ch. 144" -> "/us/act/1939-05-24/ch144"] ", " ["53 Stat. 753" -> "/us/stat/53/753"] ", was formerly classified to sections 1181f–1 to 1181f–4 of Title 43, Public Lands, and provisions set out as a note under " ["section 1181f–1 of Title 43" -> "/us/usc/t43/s1181f–1"] " prior to editorial reclassification, and is now classified generally to subchapter II (§ 2621 et seq.) of chapter 44 of Title 43. For complete classification of this Act to the Code, see Tables."
+    p "Sections 13982 and 13983 of the Omnibus Budget Reconciliation Act of 1993, referred to in par. (14), are sections 13982 and 13983 of " ["Pub. L. 103–66" -> "/us/pl/103/66"] ", which were set out as notes under " ["section 500 of this title" -> "/us/usc/t16/s500"] " and " ["section 1181f of Title 43" -> "/us/usc/t43/s1181f"] ", Public Lands, respectively, prior to repeal by " ["Pub. L. 106–393, title IV, § 404" -> "/us/pl/106/393/tIV/s404"] ", Oct. 30, 2000, " ["114 Stat. 1623" -> "/us/stat/114/1623"] "."
+    hash "c2604de7f6e8bcd77100b4233510700f339889fe01ea77a5d803ec9423f346aa"
+  }
+  note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior " ["section 3 of Pub. L. 106–393" -> "/us/pl/106/393/s3"] " was set out in a note under " ["section 500 of this title" -> "/us/usc/t16/s500"] " prior to repeal by " ["Pub. L. 110–343, div. C, title VI, § 601(a)" -> "/us/pl/110/343/dC/tVI/s601/a"] ", Oct. 3, 2008, " ["122 Stat. 3893" -> "/us/stat/122/3893"] "."
+    hash "62f4b2fd3d22c724e8bf3a34c2c3f7a88b01d876841ca52006cbdf2feb2ce7fe"
+  }
+  note "/us/usc/t16/s7102/note/editorialNotes/pl.117.58/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—Par. (11)(D) to (F). " ["Pub. L. 117–58" -> "/us/pl/117/58"] " added subpars. (D) to (F) and struck out former subpars. (D) and (E) which read as follows:"
+    p "“(D) for fiscal year 2017, the amount that is equal to 95 percent of the full funding amount for fiscal year 2015; and"
+    p "“(E) for fiscal year 2018 and each fiscal year thereafter, the amount that is equal to 95 percent of the full funding amount for the preceding fiscal year.”"
+    p "2018—Par. (11)(C) to (E). " ["Pub. L. 115–141, § 401(a)(1)" -> "/us/pl/115/141/s401/a/1"] ", as amended by " ["Pub. L. 115–334, § 8704(a)(1)(B)" -> "/us/pl/115/334/s8704/a/1/B"] ", substituted “through fiscal year 2015” for “and each fiscal year thereafter” in subpar. (C) and added subpars. (D) and (E)."
+    p "2012—Par. (11)(B), (C). " ["Pub. L. 112–141" -> "/us/pl/112/141"] " substituted “each of fiscal years 2009 through 2011” for “fiscal year 2009 and each fiscal year thereafter” in subpar. (B) and added subpar. (C)."
+    hash "c676413feb7ab952ed8d6924222936b1f67421482221c2e5bd151ae4c249c944"
+  }
+  note "/us/usc/t16/s7102/note/statutoryNotes/pl.115.334/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–334" -> "/us/pl/115/334"] " effective as if enacted as part of the Wildfire Suppression Funding and Forest Management Activities Act, div. O of " ["Pub. L. 115–141" -> "/us/pl/115/141"] ", see " ["section 8704(a)(2) of Pub. L. 115–334" -> "/us/pl/115/334/s8704/a/2"] ", set out as a note under " ["section 901 of Title 2" -> "/us/usc/t2/s901"] ", The Congress."
+    hash "dc676387a0d598ef716dd5b88211662b43a36f6a9e1672a5d94f6ccb56428baf"
+  }
+  note "/us/usc/t16/s7102/note/statutoryNotes/pl.117.58/wage-rate-requirements" editorial {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Wage Rate Requirements"
+    p "For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of " ["Pub. L. 117–58" -> "/us/pl/117/58"] ", including authority of Secretary of Labor, see " ["section 18851 of Title 42" -> "/us/usc/t42/s18851"] ", The Public Health and Welfare."
+    hash "d0d62c12a1272182fc886642c471b42da003a76f7a64021d96595988d00f6a80"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should be preceded by “of”."
+  }
+  footnote 2 "2" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t16/s7102/1" {
+    term "adjusted share"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/2" {
+    term "base share"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/3" {
+    term "county payment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/4" {
+    term "eligible county"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/5" {
+    term "eligibility period"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/6" {
+    term "eligible State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/7" {
+    term "Federal land"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/8" {
+    term "50-percent adjusted share"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/9" {
+    term "50-percent base share"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/10" {
+    term "50-percent payment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/11" {
+    term "full funding amount"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/12" {
+    term "income adjustment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/13" {
+    term "per capita personal income"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/14" {
+    term "safety net payments"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/15" {
+    term "Secretary concerned"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/16" {
+    term "State payment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  definition "/us/usc/t16/s7102/17" {
+    term "25-percent payment"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t16/ch90"
+    basis restated
+    see_note "/us/usc/t16/s7102/note/editorialNotes/pl.106.393/references-in-text"
+  }
+  layers {
+    operative "5cc124386b5fd808f0a58967cfcea3b1c4c1e00b67737237a9cd5bf7f1b7867c"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b34179fd848588228a91b2b9dcedd920042487ea0f3819c55936593ac072ff0e"
+  }
+}

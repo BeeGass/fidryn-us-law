@@ -1,0 +1,85 @@
+edition 2
+module "/us/usc/t38/s2410A" {
+  within "/us/usc/t38/ptII/ch24"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s2410A" section {
+    num "2410A" "§ 2410A."
+    heading "Arlington National Cemetery: other administrative matters"
+    provision "/us/usc/t38/s2410A/a" subsection {
+      num "a" "(a)"
+      heading "One Gravesite.—"
+      provision "/us/usc/t38/s2410A/a/1" paragraph {
+        num "1" "(1)"
+        content "Not more than one gravesite may be provided at Arlington National Cemetery to a veteran or member of the Armed Forces who is eligible for interment or inurnment at such cemetery."
+        hash "8f5e88683786e80c8e2c57195575d9e934877f8e630f32ebb55f2ddfc6588a37"
+      }
+      provision "/us/usc/t38/s2410A/a/2" paragraph {
+        num "2" "(2)"
+        content "The Secretary of the Army may waive the prohibition in paragraph (1) as the Secretary of the Army considers appropriate."
+        hash "4270ab730f9c7fa7c24efca140003acce5364c9bbb13278b38bf35cee7f100f9"
+      }
+      hash "0a941fcedfba146f85d2e95bf3ea6e8fc2f7a05fd855eb0ba3485717670928e5"
+    }
+    provision "/us/usc/t38/s2410A/b" subsection {
+      num "b" "(b)"
+      heading "Prohibition Against Reservation of Gravesites.—"
+      provision "/us/usc/t38/s2410A/b/1" paragraph {
+        num "1" "(1)"
+        content "A gravesite at Arlington National Cemetery may not be reserved for an individual before the death of such individual."
+        hash "2d31fedfa2d44edc74fe3ae02a05ffe04d2b465fff64481240b2c73cd905b9cb"
+      }
+      provision "/us/usc/t38/s2410A/b/2" paragraph {
+        num "2" "(2)"
+        provision "/us/usc/t38/s2410A/b/2/A" subparagraph {
+          num "A" "(A)"
+          content "The President may waive the prohibition in paragraph (1) as the President considers appropriate."
+          hash "a509c0b2d9306664f441691838ac2498a233634240f8571214d57242ab18e9c4"
+        }
+        provision "/us/usc/t38/s2410A/b/2/B" subparagraph {
+          num "B" "(B)"
+          chapeau "Upon waiving the prohibition in paragraph (1), the President shall submit notice of such waiver to—"
+          provision "/us/usc/t38/s2410A/b/2/B/i" clause {
+            num "i" "(i)"
+            content "the Committee on Veterans’ Affairs and the Committee on Armed Services of the Senate; and"
+            hash "1b22fd770797194c2d6b2457e453880acc8799c1ba958ff8b948f59ec6d8e1f1"
+          }
+          provision "/us/usc/t38/s2410A/b/2/B/ii" clause {
+            num "ii" "(ii)"
+            content "the Committee on Veterans’ Affairs and the Committee on Armed Services of the House of Representatives."
+            hash "7afe3452fe85b15f971efe4035d9bdbf2d9116524d3775257ce8a9152b53ef6f"
+          }
+          hash "100badea96e3859ebf2d0fe45042e786696b7f263def5ba9d42eb5367b585538"
+        }
+        hash "f7573c263409d2f3ddd03b9114eea4cc6523fcdad1b14819d52c3293a88776ab"
+      }
+      hash "85494ef5276d5c372613941dcaeae20f25c5dbe5ded3836fe7eab00cbc00320c"
+    }
+    hash "82c82d19668d2f94dcee1d985e88779d9005c91c0135f7495d57ca3bf57e227e"
+  }
+  credit "(Added " ["Pub. L. 112–154, title VI, § 602(a)" -> "/us/pl/112/154/tVI/s602/a"] ", Aug. 6, 2012, " ["126 Stat. 1199" -> "/us/stat/126/1199"] ".)"
+  note "/us/usc/t38/s2410A/note/statutoryNotes/pl.112.154/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 112–154, title VI, § 602(c)" -> "/us/pl/112/154/tVI/s602/c"] ", Aug. 6, 2012, " ["126 Stat. 1200" -> "/us/stat/126/1200"] ", provided that:"
+    quoted "/us/pl/112/154/tVI/s602/c" {
+      level paragraph {
+        num "1" "“(1)"
+        heading "In general.—"
+        content "Except as provided in paragraph (2), " ["section 2410A of title 38" -> "/us/usc/t38/s2410A"] ", United States Code, as added by subsection (a), shall apply with respect to all interments at Arlington National Cemetery after the date of the enactment of this Act [Aug. 6, 2012]."
+      }
+      level paragraph {
+        num "2" "“(2)"
+        heading "Exception.—"
+        content "Subsection (b) of such section, as so added, shall not apply with respect to the interment of an individual for whom a request for a reserved gravesite was approved by the Secretary of the Army before January 1, 1962.”"
+      }
+    }
+    hash "152ddec98a49c671a7d1facb9a63ae42279fea723e53bc9528cd796200065d02"
+  }
+  layers {
+    operative "82c82d19668d2f94dcee1d985e88779d9005c91c0135f7495d57ca3bf57e227e"
+    enacted "5e8c05df679d5e6254f55c514bd23d135e63d4fa10f2d819e899bcfef2fd22e1"
+    editorial "1115030bc7017c2711ad98d329a942aee29a6cc20b80278f0beac5b05eed3a9e"
+  }
+}

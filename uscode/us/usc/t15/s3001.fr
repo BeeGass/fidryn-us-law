@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t15/s3001" {
+  within "/us/usc/t15/ch57"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s3001" section {
+    num "3001" "§ 3001."
+    heading "Congressional findings and policy"
+    provision "/us/usc/t15/s3001/a" subsection {
+      num "a" "(a)"
+      chapeau "The Congress finds that—"
+      provision "/us/usc/t15/s3001/a/1" paragraph {
+        num "1" "(1)"
+        content "the States should have the primary responsibility for determining what forms of gambling may legally take place within their borders;"
+        hash "a970c9f8ce23c77bb8699d9eb2d1d24a89a3a82016fd47c7a6b834d988866109"
+      }
+      provision "/us/usc/t15/s3001/a/2" paragraph {
+        num "2" "(2)"
+        content "the Federal Government should prevent interference by one State with the gambling policies of another, and should act to protect identifiable national interests; and"
+        hash "3f74c03a04f88d2981b93d9e94e52436b30b63504986282b107e3bbb5cc8fb75"
+      }
+      provision "/us/usc/t15/s3001/a/3" paragraph {
+        num "3" "(3)"
+        content "in the limited area of interstate off-track wagering on horseraces, there is a need for Federal action to ensure States will continue to cooperate with one another in the acceptance of legal interstate wagers."
+        hash "4cbef14c78c93392b587254f79c6ea8e0ea1f2ddf185a68101f4a3989582a35a"
+      }
+      hash "f528ae96237432f96a72ce43e66870e201c720f5a8b34b2ba6cda17198935a4f"
+    }
+    provision "/us/usc/t15/s3001/b" subsection {
+      num "b" "(b)"
+      content "It is the policy of the Congress in this chapter to regulate interstate commerce with respect to wagering on horseracing, in order to further the horseracing and legal off-track betting industries in the United States."
+      hash "b776bd0196d991ddda3fa4a298cfa5b85f085c2af537b49d2c6346a5c3d099fb"
+    }
+    hash "58ff25eb2713516bb545e05c751aeb5705701062446c8987e8b5d60412cfa88b"
+  }
+  credit "(" ["Pub. L. 95–515, § 2" -> "/us/pl/95/515/s2"] ", Oct. 25, 1978, " ["92 Stat. 1811" -> "/us/stat/92/1811"] ".)"
+  note "/us/usc/t15/s3001/note/statutoryNotes/pl.95.515/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 95–515, § 9" -> "/us/pl/95/515/s9"] ", Oct. 25, 1978, " ["92 Stat. 1815" -> "/us/stat/92/1815"] ", provided that:"
+    quoted "/us/pl/95/515/s9" {
+      level subsection {
+        num "a" "“(a)"
+        content "The provisions of this Act [this chapter] shall take effect on the date of enactment of this Act [Oct. 25, 1978], and, except as provided in subsection (b) of this section, shall apply to any interstate off-track wager accepted on or after such date of enactment."
+      }
+      level subsection {
+        num "b" "“(b)"
+        level paragraph {
+          num "1" "(1)"
+          content "The provisions of this Act [this chapter] shall not apply to any interstate off-track wager which is accepted pursuant to a contract existing on May 1, 1978."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The provisions of this Act shall not apply to any form of legal non-parimutuel off-track betting existing in a State on May 1, 1978."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "The provisions of subsection (b) of section 5 of this Act [" ["section 3004(b) of this title" -> "/us/usc/t15/s3004/b"] "] shall not apply to any parimutuel off-track betting system existing on May 1, 1978, in a State which does not conduct parimutuel horseracing on the date of enactment of this Act [Oct. 25, 1978].”"
+        }
+      }
+    }
+    hash "f4ce3fe2e5fe0dcdd2060ef22ca650a7f359e8f186bf1155db872d9620e2aeff"
+  }
+  note "/us/usc/t15/s3001/note/statutoryNotes/pl.95.515/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 95–515, § 1" -> "/us/pl/95/515/s1"] ", Oct. 25, 1978, " ["92 Stat. 1811" -> "/us/stat/92/1811"] ", provided that:"
+    quoted "/us/pl/95/515/s1" {
+      p "“This Act [enacting this chapter] may be cited as the ‘Interstate Horseracing Act of 1978’.”"
+    }
+    hash "44e44ad072203173f50259381e6c14e9424c80a9ede12986dcc50a762ae3308f"
+  }
+  layers {
+    operative "58ff25eb2713516bb545e05c751aeb5705701062446c8987e8b5d60412cfa88b"
+    enacted "763c20aa71ac4adb981a39f0276a6d98ab7b14ca2b87f1c2d81058fe218cde12"
+    editorial "260796c942431e37ef3be4a7af9fe5ab3ab65f8d3b8dc882c6f416db9c08718e"
+  }
+}

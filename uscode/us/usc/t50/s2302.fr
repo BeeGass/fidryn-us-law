@@ -1,0 +1,80 @@
+edition 2
+module "/us/usc/t50/s2302" {
+  within "/us/usc/t50/ch40"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s2302" section {
+    num "2302" "§ 2302."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t50/s2302/1" paragraph {
+      num "1" "(1)"
+      chapeau "The term “weapon of mass destruction” means any weapon or device that is intended, or has the capability, to cause death or serious bodily injury to a significant number of people through the release, dissemination, or impact of—"
+      provision "/us/usc/t50/s2302/1/A" subparagraph {
+        num "A" "(A)"
+        content "toxic or poisonous chemicals or their precursors;"
+        hash "bff75acabd3af90566e6ff4aafaf8902fd3d1f808c4e1f69925de079dbdc09a5"
+      }
+      provision "/us/usc/t50/s2302/1/B" subparagraph {
+        num "B" "(B)"
+        content "a disease organism; or"
+        hash "1e1f161fa0a1735e1e76a3becf858d6d3f25bae3be53b710d58fa1521f3da996"
+      }
+      provision "/us/usc/t50/s2302/1/C" subparagraph {
+        num "C" "(C)"
+        content "radiation or radioactivity."
+        hash "360a2033dc35e71edc42b183be019c34fa401b62e57384ce14b387c688dc65a3"
+      }
+      hash "bd75da5836556bce0ccd885d3e222ca4c011fdf909ca72e7c6e62aacd53e4ec3"
+    }
+    provision "/us/usc/t50/s2302/2" paragraph {
+      num "2" "(2)"
+      content "The term “independent states of the former Soviet Union” has the meaning given that term in " ["section 5801 of title 22" -> "/us/usc/t22/s5801"] "."
+      hash "0a36fcffd931d8f94b0d3ed499beb0e026f13d56e7837f3d1115955655dc0659"
+    }
+    provision "/us/usc/t50/s2302/3" paragraph {
+      num "3" "(3)"
+      content "The term “highly enriched uranium” means uranium enriched to 20 percent or more in the isotope U–235."
+      hash "f5b0411003c6d00176cf277b7ebdc2c5c99b24c277889a52476ddb0119726812"
+    }
+    hash "ee3df9cf8ba322c3a960b9dda66e8d8bf494b961582b882dab7f3666c99aedc1"
+  }
+  credit "(" ["Pub. L. 104–201, div. A, title XIV, § 1403" -> "/us/pl/104/201/dA/tXIV/s1403"] ", Sept. 23, 1996, " ["110 Stat. 2717" -> "/us/stat/110/2717"] ".)"
+  note "/us/usc/t50/s2302/note/editorialNotes/pl.104.201/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this title”, meaning title XIV of div. A of " ["Pub. L. 104–201" -> "/us/pl/104/201"] ", Sept. 23, 1996, " ["110 Stat. 2714" -> "/us/stat/110/2714"] ", which is classified principally to this chapter. For complete classification of title XIV to the Code, see Short Title note set out under " ["section 2301 of this title" -> "/us/usc/t50/s2301"] " and Tables."
+    hash "165566f0313f6d0d6fc93b2606d77e3b70d542fbd4462631be27c3f1d7b5cd52"
+  }
+  definition "/us/usc/t50/s2302/1" {
+    term "weapon of mass destruction"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t50/ch40"
+    basis restated
+    see_note "/us/usc/t50/s2302/note/editorialNotes/pl.104.201/references-in-text"
+  }
+  definition "/us/usc/t50/s2302/2" {
+    term "independent states of the former Soviet Union"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t50/ch40"
+    basis restated
+    borrowed_from "/us/usc/t22/s5801"
+    see_note "/us/usc/t50/s2302/note/editorialNotes/pl.104.201/references-in-text"
+  }
+  definition "/us/usc/t50/s2302/3" {
+    term "highly enriched uranium"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t50/ch40"
+    basis restated
+    see_note "/us/usc/t50/s2302/note/editorialNotes/pl.104.201/references-in-text"
+  }
+  layers {
+    operative "ee3df9cf8ba322c3a960b9dda66e8d8bf494b961582b882dab7f3666c99aedc1"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "82ee13303568345dae8871315b14f63f03df60cdd2440570886273ffd90ae439"
+  }
+}

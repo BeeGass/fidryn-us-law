@@ -1,0 +1,49 @@
+edition 2
+module "/us/usc/t15/s7506" {
+  within "/us/usc/t15/ch101"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7506" section {
+    num "7506" "§ 7506."
+    heading "Department of Commerce programs"
+    provision "/us/usc/t15/s7506/a" subsection {
+      num "a" "(a)"
+      heading "NIST programs"
+      chapeau "The Director of the National Institute of Standards and Technology shall—"
+      provision "/us/usc/t15/s7506/a/1" paragraph {
+        num "1" "(1)"
+        content "as part of the Program activities under " ["section 7501(b)(7) of this title" -> "/us/usc/t15/s7501/b/7"] ", establish a program to conduct basic research on issues related to the development and manufacture of nanotechnology, including metrology; reliability and quality assurance; processes control; and manufacturing best practices; and"
+        hash "f2cabc319157142fe973b972d705793be9d89e191bd332d64bc5cd86844ac5e0"
+      }
+      provision "/us/usc/t15/s7506/a/2" paragraph {
+        num "2" "(2)"
+        content "utilize the Manufacturing Extension Partnership program" mark "1" 1 " to the extent possible to ensure that the research conducted under paragraph (1) reaches small- and medium-sized manufacturing companies."
+        hash "0a2c470342892a44f591ca053e767c04c43aa1b703869635e27bbdb28ed9ec32"
+      }
+      hash "4011268b5a5b1a574a4e398030a226e21d0d0451b1e78288355c72414096185e"
+    }
+    provision "/us/usc/t15/s7506/b" subsection {
+      num "b" "(b)"
+      heading "Clearinghouse"
+      content "The Secretary of Commerce or his designee, in consultation with the National Nanotechnology Coordination Office and, to the extent possible, utilizing resources at the National Technical Information Service, shall establish a clearinghouse of information related to commercialization of nanotechnology research, including information relating to activities by regional, State, and local commercial nanotechnology initiatives; transition of research, technologies, and concepts from Federal nanotechnology research and development programs into commercial and military products; best practices by government, universities and private sector laboratories transitioning technology to commercial use; examples of ways to overcome barriers and challenges to technology deployment; and use of manufacturing infrastructure and workforce."
+      hash "d1cc70d2526522c9c144ca00780de2efe0ee73f9cdacff0012c2ae54cf657e61"
+    }
+    hash "b1adfc1ac802be4e06371efa560947596902375dd18b4d91b2ad3738c58b3cae"
+  }
+  credit "(" ["Pub. L. 108–153, § 7" -> "/us/pl/108/153/s7"] ", Dec. 3, 2003, " ["117 Stat. 1930" -> "/us/stat/117/1930"] ".)"
+  note "/us/usc/t15/s7506/note/statutoryNotes/pl.108.447/change-of-name" editorial {
+    group statutoryNotes
+    topic "changeOfName"
+    heading "Change of Name"
+    p "The Manufacturing Extension Partnership Program, referred to in subsec. (a), redesignated the Hollings Manufacturing Partnership Program by a provision of title II of div. B of " ["Pub. L. 108–447" -> "/us/pl/108/447"] ", formerly set out as a note under " ["section 278k of this title" -> "/us/usc/t15/s278k"] ". Program subsequently designated the Hollings Manufacturing Extension Partnership by former " ["section 278k(i) of this title" -> "/us/usc/t15/s278k/i"] ", as added by " ["Pub. L. 111–358" -> "/us/pl/111/358"] ", and by " ["section 278k of this title" -> "/us/usc/t15/s278k"] ", as generally amended by " ["Pub. L. 114–329" -> "/us/pl/114/329"] "."
+    hash "ae0fb30d94d76dff2a02a9efc34396fbe09c14908d04a53ccfc3ebfab39d8a90"
+  }
+  footnote 1 "1" {
+    p "See Change of Name note below."
+  }
+  layers {
+    operative "b1adfc1ac802be4e06371efa560947596902375dd18b4d91b2ad3738c58b3cae"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "5c214a41c46d64f8c33009337ee489719047bfe2aee86c8fbbbde80e0de4734f"
+  }
+}

@@ -1,0 +1,74 @@
+edition 2
+module "/us/usc/t15/s715a" {
+  within "/us/usc/t15/ch15A"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s715a" section {
+    num "715a" "§ 715a."
+    heading "Definitions"
+    chapeau "As used in this chapter—"
+    provision "/us/usc/t15/s715a/1" paragraph {
+      num "1" "(1)"
+      content "The term “contraband oil” means petroleum which, or any constituent part of which, was produced, transported, or withdrawn from storage in excess of the amounts permitted to be produced, transported, or withdrawn from storage under the laws of a State or under any regulation or order prescribed thereunder by any board, commission, officer, or other duly authorized agency of such State, or any of the products of such petroleum, except petroleum or any of its constituent parts, title to which has been acquired by a State pursuant to its laws."
+      hash "aec37b7c989914247bb18bdd116ed91d79a477d91d0f9cce1e56a722f9d2c382"
+    }
+    provision "/us/usc/t15/s715a/2" paragraph {
+      num "2" "(2)"
+      content "The term “products” or “petroleum products” includes any article produced or derived in whole or in part from petroleum or any product thereof by refining, processing, manufacturing, or otherwise."
+      hash "95ab3e29d8dd9ff277dc69fc07504d9b7839a815b21046a835f9d1b1155182cb"
+    }
+    provision "/us/usc/t15/s715a/3" paragraph {
+      num "3" "(3)"
+      content "The term “interstate commerce” means commerce between any point in a State and any point outside thereof, or between points within the same State but through any place outside thereof, or from any place in the United States to a foreign country, but only insofar as such commerce takes place within the United States."
+      hash "b4542a9a38469228e35d516ff24c89d928d28ae732822433f7ceff03393023a7"
+    }
+    provision "/us/usc/t15/s715a/4" paragraph {
+      num "4" "(4)"
+      content "The term “person” includes an individual, partnership, corporation, or joint-stock company,"
+      hash "b5d32fc18122a56850e1ee5eebb5f5270536cfbc8a4ab498b0cd79e94b309962"
+    }
+    hash "0ed7de0fbd293764b379f50dbada2d609bbd3d7bb4de7b91e799311c1a1fc51f"
+  }
+  credit "(" ["Feb. 22, 1935, ch. 18, § 2" -> "/us/act/1935-02-22/ch18/s2"] ", " ["49 Stat. 30" -> "/us/stat/49/30"] "; " ["Pub. L. 89–644" -> "/us/pl/89/644"] ", Oct. 13, 1966, " ["80 Stat. 890" -> "/us/stat/80/890"] ".)"
+  note "/us/usc/t15/s715a/note/editorialNotes/pl.89.644/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1966—" ["Pub. L. 89–644" -> "/us/pl/89/644"] " inserted provisions in par. (1) exempting petroleum or any of its constituent parts, title to which has been acquired by a State pursuant to its laws."
+    hash "5e01ea7d673c773170f06584ddac02146544b04f7c7e7c2d8a6b173d8224c894"
+  }
+  definition "/us/usc/t15/s715a/1" {
+    term "contraband oil"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t15/ch15A"
+    basis restated
+  }
+  definition "/us/usc/t15/s715a/2" {
+    term "products"
+    term "petroleum products"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t15/ch15A"
+    basis restated
+  }
+  definition "/us/usc/t15/s715a/3" {
+    term "interstate commerce"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t15/ch15A"
+    basis restated
+  }
+  definition "/us/usc/t15/s715a/4" {
+    term "person"
+    kind includes
+    words "As used in this chapter"
+    region "/us/usc/t15/ch15A"
+    basis restated
+  }
+  layers {
+    operative "0ed7de0fbd293764b379f50dbada2d609bbd3d7bb4de7b91e799311c1a1fc51f"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9b60068e924d4bf9aa8657419e186e39b4431700661a53fc5e16ca3b1e8d6d48"
+  }
+}

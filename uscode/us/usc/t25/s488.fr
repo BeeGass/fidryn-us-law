@@ -1,0 +1,24 @@
+edition 2
+module "/us/usc/t25/s488" {
+  within "/us/usc/t25/ch14/schV"
+  source "usc25.xml"
+  positive_law false
+  provision "/us/usc/t25/s488" section {
+    num "488" "§ 488."
+    heading "Transferred"
+    status transferred
+    hash "cc3046691aa6f2818847068c35c6bf35412f1c66d830db12c00a55c6bed2307d"
+  }
+  note "/us/usc/t25/s488/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section 488 was editorially reclassified as " ["section 5136 of this title" -> "/us/usc/t25/s5136"] "."
+    hash "5018150979a6a19407aa9603ed07a778a0e603f9a79a40050606291f5dd4468a"
+  }
+  layers {
+    operative "cc3046691aa6f2818847068c35c6bf35412f1c66d830db12c00a55c6bed2307d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2825ef4489a2300986499dcf577646b7e694488ff3cf31ccdc0e61e5d0ec2ffc"
+  }
+}

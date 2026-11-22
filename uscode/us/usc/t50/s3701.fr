@@ -1,0 +1,75 @@
+edition 2
+module "/us/usc/t50/s3701" {
+  within "/us/usc/t50/ch48"
+  source "usc50.xml"
+  positive_law false
+  provision "/us/usc/t50/s3701" section {
+    num "3701" "§ 3701."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t50/s3701/1" paragraph {
+      num "1" "(1)"
+      content "The term “congressional defense committees” has the meaning given that term in " ["section 101(a)(16) of title 10" -> "/us/usc/t10/s101/a/16"] "."
+      hash "9f61732f77172268b3a47646675b02739a1228b508bab59d59d2d4afad4794ce"
+    }
+    provision "/us/usc/t50/s3701/2" paragraph {
+      num "2" "(2)"
+      content "The term “Cooperative Threat Reduction funds” means funds appropriated pursuant to an authorization of appropriations for the Program, or otherwise made available to the Program."
+      hash "50d6df848386d19cc43b5261ab7ef081f7d451a856811463db927d80a828db76"
+    }
+    provision "/us/usc/t50/s3701/3" paragraph {
+      num "3" "(3)"
+      content "The term “Program” means the Cooperative Threat Reduction Program of the Department of Defense established under " ["section 3711 of this title" -> "/us/usc/t50/s3711"] "."
+      hash "7a965bb4371e83b06eec22e401d069bfa34356fc2ed8fb6eb91c8e135714d2bd"
+    }
+    hash "2f583da3fde87c290b3e2189f19db9f688e181223f99a63adfebde0d17bfd5c4"
+  }
+  credit "(" ["Pub. L. 113–291, div. A, title XIII, § 1312" -> "/us/pl/113/291/dA/tXIII/s1312"] ", Dec. 19, 2014, " ["128 Stat. 3595" -> "/us/stat/128/3595"] ".)"
+  note "/us/usc/t50/s3701/note/editorialNotes/pl.113.291/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this subtitle”, meaning subtitle B (§§ 1311–1352) of title XIII of div. A of " ["Pub. L. 113–291" -> "/us/pl/113/291"] ", Dec. 19, 2014, " ["128 Stat. 3595" -> "/us/stat/128/3595"] ", known as the Department of Defense Cooperative Threat Reduction Act, which is classified principally to this chapter. For complete classification of subtitle B to the Code, see Short Title note set out below and Tables."
+    hash "11c1cb8baea46fb38c0469a2a1b8c1a0553a3029188c7a7c14480f8d86b1ce40"
+  }
+  note "/us/usc/t50/s3701/note/statutoryNotes/pl.113.291/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 113–291, div. A, title XIII, § 1311" -> "/us/pl/113/291/dA/tXIII/s1311"] ", Dec. 19, 2014, " ["128 Stat. 3595" -> "/us/stat/128/3595"] ", provided that:"
+    quoted "/us/pl/113/291/dA/tXIII/s1311" {
+      p "“This subtitle [subtitle B (§§ 1311–1352) of title XIII of div. A of " ["Pub. L. 113–291" -> "/us/pl/113/291"] ", enacting this chapter, repealing sections 5902, 5921, 5952, 5953, 5955, 5957, 5959 to 5961, and 5962 to 5965 of Title 22, Foreign Relations and Intercourse, amending provisions set out as notes under sections 2551, 5952, and 5955 of Title 22, and repealing provisions set out as notes under " ["section 2362 of this title" -> "/us/usc/t50/s2362"] " and " ["section 5952 of Title 22" -> "/us/usc/t22/s5952"] "] may be cited as the ‘Department of Defense Cooperative Threat Reduction Act’.”"
+    }
+    hash "13fb6b8217a2cce1171a540061cbda0b9091deaeca011ec79126ee8402252e2e"
+  }
+  definition "/us/usc/t50/s3701/1" {
+    term "congressional defense committees"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t50/ch48"
+    basis restated
+    borrowed_from "/us/usc/t10/s101/a/16"
+    see_note "/us/usc/t50/s3701/note/editorialNotes/pl.113.291/references-in-text"
+  }
+  definition "/us/usc/t50/s3701/2" {
+    term "Cooperative Threat Reduction funds"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t50/ch48"
+    basis restated
+    see_note "/us/usc/t50/s3701/note/editorialNotes/pl.113.291/references-in-text"
+  }
+  definition "/us/usc/t50/s3701/3" {
+    term "Program"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t50/ch48"
+    basis restated
+    see_note "/us/usc/t50/s3701/note/editorialNotes/pl.113.291/references-in-text"
+  }
+  layers {
+    operative "2f583da3fde87c290b3e2189f19db9f688e181223f99a63adfebde0d17bfd5c4"
+    enacted "55fe1547b27085a8e67d07e5d9db0c3bf0a04a27932cfcc77ce821e70d597564"
+    editorial "20083e47c6830346fb1d9a81a6c1e9708df1624f23205ae13192d1b7f0ea2e04"
+  }
+}

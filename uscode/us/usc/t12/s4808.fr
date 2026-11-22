@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t12/s4808" {
+  within "/us/usc/t12/ch48"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s4808" section {
+    num "4808" "§ 4808."
+    heading "Revising regulatory requirements for transfers of all types of assets with recourse"
+    provision "/us/usc/t12/s4808/a" subsection {
+      num "a" "(a)"
+      heading "Review and revision of regulations"
+      provision "/us/usc/t12/s4808/a/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        chapeau "During the 180-day period beginning on September 23, 1994, each appropriate Federal banking agency shall, consistent with the principles of safety and soundness and the public interest—"
+        provision "/us/usc/t12/s4808/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "review the agency’s regulations and written policies relating to transfers of assets with recourse by insured depository institutions; and"
+          hash "5d6b20ad9ea7da738f29d34324ff0ba5037204a18750f3f1bde85353aa64251b"
+        }
+        provision "/us/usc/t12/s4808/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "in consultation with the other Federal banking agencies, promulgate regulations that better reflect the exposure of an insured depository institution to credit risk from transfers of assets with recourse."
+          hash "ddd84b46bff7c9b7058dba5b6b722983d554412d84170024de47500670264763"
+        }
+        hash "04476b3b640d8659aefd9a5d4c0155007fcdd4418cd99b83ead3cda096e26100"
+      }
+      provision "/us/usc/t12/s4808/a/2" paragraph {
+        num "2" "(2)"
+        heading "Regulations required"
+        content "Before the end of the 180-day period beginning on September 23, 1994, each appropriate Federal banking agency shall prescribe the regulations developed pursuant to paragraph (1)(B)."
+        hash "312c29693519fbb7d0c4b9d6b660fffa346b1fa4fb97a92793fb1bf461778c4d"
+      }
+      hash "b84d350d92164875e84b7ffe350eb1d1e986f6aa89da4575f2488477cefe3cfb"
+    }
+    provision "/us/usc/t12/s4808/b" subsection {
+      num "b" "(b)"
+      heading "Regulations required"
+      provision "/us/usc/t12/s4808/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "After the end of the 180-day period beginning on September 23, 1994, the amount of risk-based capital required to be maintained, under regulations prescribed by the appropriate Federal banking agency, by any insured depository institution with respect to assets transferred with recourse by such institution may not exceed the maximum amount of recourse for which such institution is contractually liable under the recourse agreement."
+        hash "19e06992abdfdeaa5064f3828af42665270640dce44497ed9ed5f2476c110312"
+      }
+      provision "/us/usc/t12/s4808/b/2" paragraph {
+        num "2" "(2)"
+        heading "Exception for safety and soundness"
+        content "The appropriate Federal banking agency may require any insured depository institution to maintain risk-based capital in an amount greater than the amount determined under paragraph (1), if the agency determines, by regulation or order, that such higher amount is necessary for safety and soundness reasons."
+        hash "bbb01988b6eb16a9980ae3526f63294d8d59662ced40c884aa57b6f1b05db39e"
+      }
+      hash "465f20103c584b758fd9edd095b0cf41965326f29c1352a2671a8d4c67a95e94"
+    }
+    provision "/us/usc/t12/s4808/c" subsection {
+      num "c" "(c)"
+      heading "Coordination with " ["section 1835(b) of this title" -> "/us/usc/t12/s1835/b"]
+      content "This section shall not be construed as superseding the applicability of " ["section 1835(b) of this title" -> "/us/usc/t12/s1835/b"] "."
+      hash "b2c700542147e431653248e008a6eb162747e99ff75c579cb446c86aec9ce5b7"
+    }
+    provision "/us/usc/t12/s4808/d" subsection {
+      num "d" "(d)"
+      heading "Definitions"
+      content "For purposes of this section, the terms “appropriate Federal banking agency”, “Federal banking agency”, and “insured depository institution” have the same meanings as in " ["section 1813 of this title" -> "/us/usc/t12/s1813"] "."
+      hash "e4dd9f81231dfa93eb4b268f6a6cb39f78301c3e75a4fd78df3e52c7ece15ebe"
+    }
+    hash "0f26ccb20400989b79638eb330878b98fb02c627e0dc192fd1a5990a6c8f2130"
+  }
+  credit "(" ["Pub. L. 103–325, title III, § 350" -> "/us/pl/103/325/tIII/s350"] ", Sept. 23, 1994, " ["108 Stat. 2242" -> "/us/stat/108/2242"] ".)"
+  definition "/us/usc/t12/s4808/d" {
+    term "appropriate Federal banking agency"
+    term "Federal banking agency"
+    term "insured depository institution"
+    kind borrowed
+    words "For purposes of this section"
+    region "/us/usc/t12/s4808"
+    basis restated
+    borrowed_from "/us/usc/t12/s1813"
+  }
+  layers {
+    operative "0f26ccb20400989b79638eb330878b98fb02c627e0dc192fd1a5990a6c8f2130"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "3b862c104237ad8bc42737dcbf80e7e0a3bab35d7eb8355e1172891388921289"
+  }
+}

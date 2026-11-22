@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t15/s3361" {
+  within "/us/usc/t15/ch60/schIII/ptA"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s3361" section {
+    num "3361" "§ 3361."
+    heading "Declaration of emergency"
+    provision "/us/usc/t15/s3361/a" subsection {
+      num "a" "(a)"
+      heading "Presidential declaration"
+      chapeau "The President may declare a natural gas supply emergency (or extend a previously declared emergency) if he finds that—"
+      provision "/us/usc/t15/s3361/a/1" paragraph {
+        num "1" "(1)"
+        content "a severe natural gas shortage, endangering the supply of natural gas for high-priority uses, exists or is imminent in the United States or in any region thereof; and"
+        hash "69ba6f3a3d4b1ae6f5d01acb492327e67f02b32a9756ffc299c5989bebff2e9c"
+      }
+      provision "/us/usc/t15/s3361/a/2" paragraph {
+        num "2" "(2)"
+        content "the exercise of authorities under section 3362 or " ["section 3363 of this title" -> "/us/usc/t15/s3363"] " is reasonably necessary, having exhausted other alternatives to the maximum extent practicable, to assist in meeting natural gas requirements for such high-priority uses."
+        hash "01b7967669d061b9a6d5ee9d0e9e8e7ab4489ff0ac2534f04a4741558c30b6aa"
+      }
+      hash "7abdb5be4bdc2230776a2dcd783dd9820e7a584b7c03084c6a04a84c505e7abe"
+    }
+    provision "/us/usc/t15/s3361/b" subsection {
+      num "b" "(b)"
+      heading "Limitation"
+      provision "/us/usc/t15/s3361/b/1" paragraph {
+        num "1" "(1)"
+        heading "Expiration"
+        chapeau "Any declaration of a natural gas supply emergency (or extension thereof) under subsection (a), shall terminate at the earlier of—"
+        provision "/us/usc/t15/s3361/b/1/A" subparagraph {
+          num "A" "(A)"
+          content "the date on which the President finds that any shortage described in subsection (a) does not exist or is not imminent; or"
+          hash "f9b0d90fcab54f66e5ce6671dd276e0bb0187829897504ea7007a446f971f2a0"
+        }
+        provision "/us/usc/t15/s3361/b/1/B" subparagraph {
+          num "B" "(B)"
+          content "120 days after the date of such declaration of emergency (or extension thereof)."
+          hash "dbd523770e821496709a69b7655b0cd152698418c21d16067381ffac7f936271"
+        }
+        hash "446a8d7ef19bbcbe4801c6ffb58a220acdbc8b0bfdc23b0a72a64556b7d784d0"
+      }
+      provision "/us/usc/t15/s3361/b/2" paragraph {
+        num "2" "(2)"
+        heading "Extensions"
+        content "Nothing in this subsection shall prohibit the President from extending, under subsection (a), any emergency (or extension thereof), previously declared under subsection (a), upon the expiration of such declaration of emergency (or extension thereof) under paragraph (1)(B)."
+        hash "475cac6810415f86606cda69f3086106ab8951419ee0e94c7e494185d35d96bd"
+      }
+      hash "1e348958b3b28013b1a4345093efca2476443c5e14987a14fb2ba48167e1d95e"
+    }
+    hash "cdd7a7fe322ce75b4725af3f28d4322af96b3e2e23263a4cd765b474b4876d6b"
+  }
+  credit "(" ["Pub. L. 95–621, title III, § 301" -> "/us/pl/95/621/tIII/s301"] ", Nov. 9, 1978, " ["92 Stat. 3381" -> "/us/stat/92/3381"] ".)"
+  note "/us/usc/t15/s3361/note/execDoc/nolaw/delegation-of-functions" editorial {
+    group execDoc
+    topic "delegationOfFunctions"
+    heading "Delegation of Functions"
+    p "Functions of President under this subchapter, except for authority to declare, extend, and terminate a national gas supply emergency pursuant to this section, delegated to Secretary of Energy, see section 1–101 of Ex. Ord. No. 12235, Sept. 3, 1980, 45 F.R. 58803, set out as a note under " ["section 3364 of this title" -> "/us/usc/t15/s3364"] "."
+    hash "bb19888170abee010285bb8a01e8c4e66d2eb7a085c300968719a77ba5b4573c"
+  }
+  layers {
+    operative "cdd7a7fe322ce75b4725af3f28d4322af96b3e2e23263a4cd765b474b4876d6b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "a3385af60790313449813e8b3b20799abe5609e4ad7322e1fdc7a1b8f6f56d4b"
+  }
+}

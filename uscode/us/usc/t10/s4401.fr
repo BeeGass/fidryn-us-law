@@ -1,0 +1,568 @@
+edition 2
+module "/us/usc/t10/s4401" {
+  within "/us/usc/t10/stA/ptV/sptF/ch327/schI"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s4401" section {
+    num "4401" "§ 4401."
+    heading "Requirement for modular open system approach in major defense acquisition programs; definitions"
+    provision "/us/usc/t10/s4401/a" subsection {
+      num "a" "(a)"
+      heading "Modular Open System Approach Requirement.—"
+      content "A major defense acquisition program that receives Milestone A or Milestone B approval after January 1, 2019, shall be designed and developed, to the maximum extent practicable, with a modular open system approach to enable incremental development and enhance competition, innovation, and interoperability. Other defense acquisition programs shall also be designed and developed, to the maximum extent practicable, with a modular open system approach to enable incremental development and enhance competition, innovation, and interoperability."
+      hash "b06099f6d94999127a885b66bf11fc3e1e2a6c224bb7d8f59b3a2d0e726130e1"
+    }
+    provision "/us/usc/t10/s4401/b" subsection {
+      num "b" "(b)"
+      heading "Disclosure Required.—"
+      content "Not later than one year after the date of the enactment of this subsection, the Secretary of Defense shall make publicly available any standards for implementation of the modular open system approaches for contracts, unless the service acquisition executive with respect to a specific contract submits to the Secretary a request to not disclose such standards and the Secretary approves such request."
+      hash "ce0c901b499e6476e6e27d1e9ce90b55fb51fa12ebc5f585a05e17c13558ce9b"
+    }
+    provision "/us/usc/t10/s4401/c" subsection {
+      num "c" "(c)"
+      heading "Definitions.—"
+      chapeau "In this chapter:"
+      provision "/us/usc/t10/s4401/c/1" paragraph {
+        num "1" "(1)"
+        chapeau "The term “modular open system approach” means, with respect to a major defense acquisition program, an integrated business and technical strategy that—"
+        provision "/us/usc/t10/s4401/c/1/A" subparagraph {
+          num "A" "(A)"
+          content "employs a modular design that uses modular system interfaces between major systems, major system components and modular systems;"
+          hash "40e1061a2fceb7f4fc53188d5d9c094106b511a889af7770d3e4a9c235795c7d"
+        }
+        provision "/us/usc/t10/s4401/c/1/B" subparagraph {
+          num "B" "(B)"
+          chapeau "is subjected to verification to ensure that relevant modular system interfaces—"
+          provision "/us/usc/t10/s4401/c/1/B/i" clause {
+            num "i" "(i)"
+            content "comply with, if available and suitable, widely supported and consensus-based standards; or"
+            hash "de48c0de0b6f1e77c6c3db7317ee24cb89b658b46a1d1dcd66e7ec201d777294"
+          }
+          provision "/us/usc/t10/s4401/c/1/B/ii" clause {
+            num "ii" "(ii)"
+            chapeau "are delivered pursuant to the requirements established in subsection (a)(2)(B) of section 804 of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, including the delivery of—"
+            provision "/us/usc/t10/s4401/c/1/B/ii/I" subclause {
+              num "I" "(I)"
+              content "software-defined interface syntax and properties, specifically governing how values are validly passed and received between major subsystems and components, in machine-readable format;"
+              hash "5e431111083a72933648c1a84d1c04ae5750228a7aaa483879c437d04ade44e8"
+            }
+            provision "/us/usc/t10/s4401/c/1/B/ii/II" subclause {
+              num "II" "(II)"
+              content "a machine-readable definition of the relationship between the delivered interface and existing common standards or interfaces available in Department interface repositories; and"
+              hash "63ff567f598755e5f2885dd9c6d0a8e614c40749044947936719541557960073"
+            }
+            provision "/us/usc/t10/s4401/c/1/B/ii/III" subclause {
+              num "III" "(III)"
+              content "documentation with functional descriptions of software-defined interfaces, conveying semantic meaning of interface elements, such as the function of a given interface field;"
+              hash "cc8a834111596bbaa5bdf21e83426ba17b3615ec52d3e186b3e3eae838bde50b"
+            }
+            hash "deebc91f40c9aa9cc0c2e9ab100ad0b2935aea79d2488531ac868e7278956a4c"
+          }
+          hash "f73b793db3e865c902877b9a108f332a82a64611083bbaa9e1597cbb1b39107d"
+        }
+        provision "/us/usc/t10/s4401/c/1/C" subparagraph {
+          num "C" "(C)"
+          chapeau "uses a system architecture that allows severable major system components and modular systems at the appropriate level to be incrementally added, removed, or replaced throughout the life cycle of a major system platform to afford opportunities for enhanced competition and innovation while yielding—"
+          provision "/us/usc/t10/s4401/c/1/C/i" clause {
+            num "i" "(i)"
+            content "significant cost savings or avoidance;"
+            hash "c9e80bc23c43e68d514cc7b4ac41f00e7312677e8450fef36d6eb852a6ecf667"
+          }
+          provision "/us/usc/t10/s4401/c/1/C/ii" clause {
+            num "ii" "(ii)"
+            content "schedule reduction;"
+            hash "482da79da4f7f74d166d2ac66de8fe362e7a23a7480cb1f9443ba3f43559a5cd"
+          }
+          provision "/us/usc/t10/s4401/c/1/C/iii" clause {
+            num "iii" "(iii)"
+            content "opportunities for technical upgrades;"
+            hash "4e85142f78ecf9d3c8fd0054f3c56ac78fc6b7822c37b49ce5a48d5983aea3a2"
+          }
+          provision "/us/usc/t10/s4401/c/1/C/iv" clause {
+            num "iv" "(iv)"
+            content "increased interoperability, including system of systems interoperability and mission integration; or"
+            hash "67ae98849572a70f56cbcb0a576a6bb604fc943efa5e8f9b09efa3068bc64590"
+          }
+          provision "/us/usc/t10/s4401/c/1/C/v" clause {
+            num "v" "(v)"
+            content "other benefits during the sustainment phase of a major weapon system; and"
+            hash "a278f1d42babd8f3ef0340607f5464481b1e9ae0a8381fc30900be47c98ba4e9"
+          }
+          hash "7bb7e7e3458968f3d2b5937a82877d326181551c927f8eb0d5b014e411849793"
+        }
+        provision "/us/usc/t10/s4401/c/1/D" subparagraph {
+          num "D" "(D)"
+          content "complies with the technical data rights set forth in sections 3771 through 3775 of this title."
+          hash "fc67b29da0ca9f317547612a2f90d67754d2e5c9703a60c1fc475cebc8940dcc"
+        }
+        hash "61ffa04893dd9710a04021c55d0765262521a5d964525cd3219265136893a422"
+      }
+      provision "/us/usc/t10/s4401/c/2" paragraph {
+        num "2" "(2)"
+        content "The term “major system platform” means the highest level structure of a major weapon system that is not physically mounted or installed onto a higher level structure and on which a major system component can be physically mounted or installed."
+        hash "07e56acf09cb3468a79a271831ce765c24a1b0bfe6dfa2115975c6c7707bcf35"
+      }
+      provision "/us/usc/t10/s4401/c/3" paragraph {
+        num "3" "(3)"
+        chapeau "The term “major system component”—"
+        provision "/us/usc/t10/s4401/c/3/A" subparagraph {
+          num "A" "(A)"
+          content "means a high level subsystem or assembly, including hardware, software, or an integrated assembly of both, that can be mounted or installed on a major system platform through modular system interfaces; and"
+          hash "c8ef96fb2f9c140b4a12d4a67da8e1a71ab001081cee4e969e4b27b287679e70"
+        }
+        provision "/us/usc/t10/s4401/c/3/B" subparagraph {
+          num "B" "(B)"
+          content "includes a subsystem or assembly that is likely to have additional capability requirements, is likely to change because of evolving technology or threat, is needed for interoperability, facilitates incremental deployment of capabilities, or is expected to be replaced by another major system component."
+          hash "dc03ae0eee7404c892f479445fd130a70d4a4196bdbde04831204bcc8a436dc3"
+        }
+        hash "9f2bf2fe26d960ea80d2ca60d67e196cd0caa3b153e90e213f3ba59edfb2cbe3"
+      }
+      provision "/us/usc/t10/s4401/c/4" paragraph {
+        num "4" "(4)"
+        content "The term “modular system interface” means a shared boundary between major systems, major system components, or modular systems, defined by various physical, logical, and functional characteristics, such as electrical, mechanical, fluidic, optical, radio frequency, data, networking, or software elements."
+        hash "ac16db8d666ac4e419a71936c9d0b2b5b9790f7a7a93650bfe6396d674d1696c"
+      }
+      provision "/us/usc/t10/s4401/c/5" paragraph {
+        num "5" "(5)"
+        chapeau "The term “modular system” refers to a weapon system or weapon system component that—"
+        provision "/us/usc/t10/s4401/c/5/A" subparagraph {
+          num "A" "(A)"
+          content "is able to execute without requiring coincident execution of other specific weapon systems or components;"
+          hash "19a2538a2fa43d7755eb8e2c11d38b26930d5ea0bdcbd62e1b871fbe4052e78f"
+        }
+        provision "/us/usc/t10/s4401/c/5/B" subparagraph {
+          num "B" "(B)"
+          content "can communicate across component boundaries and through interfaces; and"
+          hash "eeac0bcb51ff047fcd5324ac2b96972d7b4b702740e1693da467ed649037e4cd"
+        }
+        provision "/us/usc/t10/s4401/c/5/C" subparagraph {
+          num "C" "(C)"
+          content "functions as a module that can be separated, recombined, and connected with other weapon systems or weapon system components in order to achieve various effects, missions, or capabilities."
+          hash "2eb8e28becbdf682a15a829cc265d089d1daf8c36ec15c381dc5dc3024763a75"
+        }
+        hash "6b123e9b2947554d5f33aac5732e44692564e0714c141c765b86e7389edaa63b"
+      }
+      provision "/us/usc/t10/s4401/c/6" paragraph {
+        num "6" "(6)"
+        content "The term “program capability document” means, with respect to a major defense acquisition program, a document that specifies capability requirements for the program, such as a capability development document or a capability production document."
+        hash "bb4149fbeba25b6318b7b071e9ef2fb84825944ec0bea3d36dbfb1585ac5bd11"
+      }
+      provision "/us/usc/t10/s4401/c/7" paragraph {
+        num "7" "(7)"
+        content "The terms “program cost targets” and “fielding target” have the meanings provided in " ["section 4271(a) of this title" -> "/us/usc/t10/s4271/a"] "."
+        hash "86afe0114a05b30e8a9431388c1f0f0d6be3271574513258b559d01f56103fef"
+      }
+      provision "/us/usc/t10/s4401/c/8" paragraph {
+        num "8" "(8)"
+        content "The term “major defense acquisition program” has the meaning provided in " ["section 4201 of this title" -> "/us/usc/t10/s4201"] "."
+        hash "f312759c17eb9457590e227a45746432905319efdd37390a7f96ec787b07760c"
+      }
+      provision "/us/usc/t10/s4401/c/9" paragraph {
+        num "9" "(9)"
+        content "The term “major weapon system” has the meaning provided in " ["section 3455(f) of this title" -> "/us/usc/t10/s3455/f"] "."
+        hash "f199b4faf3c824658ac2e74ebf719d17171133379ed62fff39a85905fe510b3f"
+      }
+      hash "0a0f30233e3768ad2cdadebd85cf70ce7924428ab94021dd6d163f66b9a9fc2c"
+    }
+    hash "464101d68bb1989f0a797ff78f71d1c37bebc41ac04a8dbe7c08caedd2fb51bf"
+  }
+  credit "(Added " ["Pub. L. 114–328, div. A, title VIII, § 805(a)(1)" -> "/us/pl/114/328/dA/tVIII/s805/a/1"] ", Dec. 23, 2016, " ["130 Stat. 2252" -> "/us/stat/130/2252"] ", § 2446a; renumbered § 4401 and amended " ["Pub. L. 116–283, div. A, title VIII, § 804(b)(1)" -> "/us/pl/116/283/dA/tVIII/s804/b/1"] ", title XVIII, § 1851(b)(1), (2), Jan. 1, 2021, " ["134 Stat. 3737" -> "/us/stat/134/3737"] ", 4272; " ["Pub. L. 118–159, div. A, title VIII, § 819" -> "/us/pl/118/159/dA/tVIII/s819"] ", Dec. 23, 2024, " ["138 Stat. 1982" -> "/us/stat/138/1982"] ".)"
+  note "/us/usc/t10/s4401/note/editorialNotes/pl.118.159/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "The date of the enactment of this subsection, referred to in subsec. (b), is the date of enactment of " ["Pub. L. 118–159" -> "/us/pl/118/159"] ", which was approved Dec. 23, 2024."
+    p "Section 804 of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, referred to in subsec. (c)(1)(B)(ii), is " ["section 804 of Pub. L. 116–283" -> "/us/pl/116/283/s804"] ", which is set out as a note below."
+    hash "e9a53e0ac8e30647fac944f80e3d1b758965ffd10ddf9d1045d0f0a87bd69f61"
+  }
+  note "/us/usc/t10/s4401/note/editorialNotes/pl.118.159/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2024—Subsecs. (b), (c). " ["Pub. L. 118–159" -> "/us/pl/118/159"] " added subsec. (b) and redesignated former subsec. (b) as (c)."
+    p "2021—" ["Pub. L. 116–283, § 1851(b)(1)" -> "/us/pl/116/283/s1851/b/1"] ", renumbered " ["section 2446a of this title" -> "/us/usc/t10/s2446a"] " as this section."
+    p "Subsec. (a). " ["Pub. L. 116–283, § 804(b)(1)(A)" -> "/us/pl/116/283/s804/b/1/A"] ", inserted at end “Other defense acquisition programs shall also be designed and developed, to the maximum extent practicable, with a modular open system approach to enable incremental development and enhance competition, innovation, and interoperability.”"
+    p "Subsec. (b)(1)(A). " ["Pub. L. 116–283, § 804(b)(1)(B)(i)(I)" -> "/us/pl/116/283/s804/b/1/B/i/I"] ", substituted “modular system interfaces between major systems, major system components and modular systems;” for “major system interfaces between a major system platform and a major system component, between major system components, or between major system platforms;”."
+    p "Subsec. (b)(1)(B). " ["Pub. L. 116–283, § 804(b)(1)(B)(i)(II)" -> "/us/pl/116/283/s804/b/1/B/i/II"] ", substituted “that relevant modular system interfaces—” for “major system interfaces comply with, if available and suitable, widely supported and consensus-based standards;” and added cls. (i) and (ii)."
+    p "Subsec. (b)(1)(C). " ["Pub. L. 116–283, § 804(b)(1)(B)(i)(III)" -> "/us/pl/116/283/s804/b/1/B/i/III"] ", inserted “and modular systems” after “severable major system components” in introductory provisions."
+    p "Subsec. (b)(1)(D). " ["Pub. L. 116–283, § 1851(b)(2)(A)" -> "/us/pl/116/283/s1851/b/2/A"] ", substituted “sections 3771 through 3775” for “section 2320”."
+    p "Subsec. (b)(3)(A). " ["Pub. L. 116–283, § 804(b)(1)(B)(ii)" -> "/us/pl/116/283/s804/b/1/B/ii"] ", substituted “modular system interfaces” for “well-defined major system interfaces”."
+    p "Subsec. (b)(4). " ["Pub. L. 116–283, § 804(b)(1)(B)(iii)" -> "/us/pl/116/283/s804/b/1/B/iii"] ", amended par. (4) generally. Prior to amendment, par. (4) defined major system interface."
+    p "Subsec. (b)(5), (6). " ["Pub. L. 116–283, § 804(b)(1)(B)(iv)" -> "/us/pl/116/283/s804/b/1/B/iv"] ", (v), added par. (5) and redesignated former pars. (5) and (6) as (6) and (7), respectively."
+    p "Subsec. (b)(7). " ["Pub. L. 116–283, § 1851(b)(2)(B)" -> "/us/pl/116/283/s1851/b/2/B"] ", which directed amendment of par. (6) of subsec. (b) by substituting “section 4271(a)” for “section 2448a(a)”, was executed by making the substitution in par. (7) to reflect the probable intent of Congress and the intervening amendment by " ["section 804(b)(1)(B)(iv) of Pub. L. 116–283" -> "/us/pl/116/283/s804/b/1/B/iv"] " which redesignated par. (6) as (7). See below."
+    p ["Pub. L. 116–283, § 804(b)(1)(B)(iv)" -> "/us/pl/116/283/s804/b/1/B/iv"] ", redesignated par. (6) as (7). Former par. (7) redesignated (8)."
+    p "Subsec. (b)(8). " ["Pub. L. 116–283, § 1851(b)(2)(C)" -> "/us/pl/116/283/s1851/b/2/C"] ", which directed amendment of par. (7) of subsec. (b) by substituting “section 4201” for “section 2430”, was executed by making the substitution in par. (8) to reflect the probable intent of Congress and the intervening amendment by " ["section 804(b)(1)(B)(iv) of Pub. L. 116–283" -> "/us/pl/116/283/s804/b/1/B/iv"] " which redesignated par. (7) as (8). See below."
+    p ["Pub. L. 116–283, § 804(b)(1)(B)(iv)" -> "/us/pl/116/283/s804/b/1/B/iv"] ", redesignated par. (7) as (8). Former par. (8) redesignated (9)."
+    p "Subsec. (b)(9). " ["Pub. L. 116–283, § 1851(b)(2)(D)" -> "/us/pl/116/283/s1851/b/2/D"] ", which directed amendment of par. (8) of subsec. (b) by substituting “section 3455(f)” for “section 2379(f)”, was executed by making the substitution in par. (9) to reflect the probable intent of Congress and the intervening amendment by " ["section 804(b)(1)(B)(iv) of Pub. L. 116–283" -> "/us/pl/116/283/s804/b/1/B/iv"] " which redesignated par. (8) as (9). See below."
+    p ["Pub. L. 116–283, § 804(b)(1)(B)(iv)" -> "/us/pl/116/283/s804/b/1/B/iv"] ", redesignated par. (8) as (9)."
+    hash "e9096d83eddcdca1bf1d2ae965b8f987733fbd3c8461b5733f25e0b759c166b1"
+  }
+  note "/us/usc/t10/s4401/note/statutoryNotes/pl.116.283/effective-date-of-2021-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2021 Amendment"
+    p "Amendment by section 1851(b)(1), (2) of " ["Pub. L. 116–283" -> "/us/pl/116/283"] " effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see " ["section 1801(d) of Pub. L. 116–283" -> "/us/pl/116/283/s1801/d"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "25aafaec164194e80b1502f8827e1970a11c77ae6664552c548af8457f3ecbb9"
+  }
+  note "/us/usc/t10/s4401/note/statutoryNotes/pl.114.328/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 114–328, div. A, title VIII, § 805(a)(4)" -> "/us/pl/114/328/dA/tVIII/s805/a/4"] ", Dec. 23, 2016, " ["130 Stat. 2255" -> "/us/stat/130/2255"] ", provided that:"
+    quoted "/us/pl/114/328/dA/tVIII/s805/a/4" {
+      p "“Subchapter I of chapter 144B of title 10, United States Code [see, now, this subchapter], as added by paragraph (1), shall take effect on January 1, 2017.”"
+    }
+    hash "75bc063b8eaf36e5146b358e1f7f34b3b569313b5c4c651c7cd4bdca85c4cb69"
+  }
+  note "/us/usc/t10/s4401/note/statutoryNotes/pl.116.283/implementation-of-modular-open-systems-approaches" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Implementation of Modular Open Systems Approaches"
+    p ["Pub. L. 116–283, div. A, title VIII, § 804" -> "/us/pl/116/283/dA/tVIII/s804"] ", Jan. 1, 2021, " ["134 Stat. 3735" -> "/us/stat/134/3735"] ", provided that:"
+    quoted "/us/pl/116/283/dA/tVIII/s804" {
+      level subsection {
+        num "a" "“(a)"
+        heading "Requirements for Interface Delivery.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "In general.—"
+          chapeau "Not later than one year after the date of the enactment of this Act [Jan. 1, 2021], the Under Secretary of Defense for Acquisition and Sustainment, in coordination with the Joint All-Domain Command and Control cross-functional team and the Director for Command, Control, Communications, and Computers/Cyber, shall issue regulations and guidance applicable to the military departments, Defense Agencies, Department of Defense Field Activities (as such terms are defined, respectively, in " ["section 101 of title 10" -> "/us/usc/t10/s101"] ", United States Code), and combatant commands, as appropriate, to—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "facilitate the Department of Defense’s access to and utilization of modular system interfaces;"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "fully realize the intent of [former] chapter 144B of title 10, United States Code [see this chapter and sections 4271 and 4272 of this title], by facilitating the implementation of modular open system approaches across major defense acquisition programs (as defined in " ["section 2430 of title 10" -> "/us/usc/t10/s2430"] ", United States Code [now " ["10 U.S.C. 4201" -> "/us/usc/t10/s4201"] "]) and other relevant acquisition programs, including in the acquisition and sustainment of weapon systems, platforms, and components for which no common interface standard has been established, to enable communication between such weapon systems, platforms, and components; and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "advance the efforts of the Department to generate diverse and recomposable kill chains."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Elements.—"
+          chapeau "The regulations and guidance required under paragraph (1) shall include requirements that—"
+          level subparagraph {
+            num "A" "“(A)"
+            chapeau "the program officer for each weapon system characterizes, in the acquisition strategy required under " ["section 2431a of title 10" -> "/us/usc/t10/s2431a"] ", United States Code [now " ["10 U.S.C. 4211" -> "/us/usc/t10/s4211"] "] or in other documentation, the desired modularity of the weapon system for which the program officer is responsible, including—"
+            level clause {
+              num "i" "“(i)"
+              chapeau "identification of—"
+              level subclause {
+                num "I" "“(I)"
+                content "the modular systems that comprise the weapon system;"
+              }
+              level subclause {
+                num "II" "“(II)"
+                content "the information that should be communicated between individual modular systems (such as tracking and targeting data or command and control instructions); and"
+              }
+              level subclause {
+                num "III" "“(III)"
+                content "the desired function of the communication between modular systems (such as fire control functions); and"
+              }
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "a default configuration specifying which modular systems should communicate with other modular systems, including modular systems of other weapon systems;"
+            }
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            chapeau "each relevant Department of Defense contract entered into after the date on which the regulations and guidance required under paragraph (1) are implemented includes requirements for the delivery of modular system interfaces for modular systems deemed relevant in the acquisition strategy or documentation referred to in subparagraph (A), including—"
+            level clause {
+              num "i" "“(i)"
+              content "software-defined interface syntax and properties, specifically governing how values are validly passed and received between major subsystems and components, in machine-readable format;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "a machine-readable definition of the relationship between the delivered interface and existing common standards or interfaces available in the interface repositories established pursuant to subsection (c); and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "documentation with functional descriptions of software-defined interfaces, conveying semantic meaning of interface elements, such as the function of a given interface field;"
+            }
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            chapeau "the relevant program offices, including those responsible for maintaining and upgrading legacy systems—"
+            level clause {
+              num "i" "“(i)"
+              content "that have not characterized the desired modularity of the systems nevertheless meet the requirements of paragraph (2)(A), if the program officers make an effort, to the extent practicable, to update the acquisition strategies required under " ["section 2431a of title 10" -> "/us/usc/t10/s2431a"] ", United States Code [now " ["10 U.S.C. 4211" -> "/us/usc/t10/s4211"] "], or to develop or update other relevant documentation; and"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "that have awarded contracts that do not include the requirements specified in subparagraph (B) of paragraph (2) nevertheless acquire, to the extent practicable, the items specified in clauses (i) through (iii) of such subparagraph, either through contractual updates, separate negotiations or contracts, or program management mechanisms; and"
+            }
+          }
+          level subparagraph {
+            num "D" "“(D)"
+            content "the relevant program officers deliver modular system interfaces and the associated documentation to at least one of the repositories established pursuant to subsection (c)."
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Applicability of regulations and guidance.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "Applicability.—"
+            content "The regulations and guidance required under paragraph (1) shall apply to any program office responsible for the prototyping, acquisition, or sustainment of a new or existing weapon system."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Extension of scope.—"
+            content "Not earlier than 1 year before, and not later than 2 years after the regulations and guidance required under paragraph (1) are issued for weapon systems, the Under Secretary of Defense for Acquisition and Sustainment may extend such regulations and guidance to apply to software-based non-weapon systems, including business systems and cybersecurity systems."
+          }
+        }
+        level paragraph {
+          num "4" "“(4)"
+          heading "Inclusion of components.—"
+          chapeau "For the purposes of paragraph (2)(A), each component that meets the following requirements shall be treated as a modular system:"
+          level subparagraph {
+            num "A" "“(A)"
+            content "A component that is able to execute without requiring coincident execution of other weapon systems or components and can communicate across component boundaries and through interfaces."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "A component that can be separated from and recombined with other weapon systems or components to achieve various effects, missions, or capabilities."
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "A component that is covered by a unique contract line item."
+          }
+        }
+        level paragraph {
+          num "5" "“(5)"
+          heading "Machine-readable definition.—"
+          content "Where appropriate and available, the requirement in paragraph (2)(B)(ii) for a machine-readable definition may be satisfied by using a covered technology."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Extension of Modular Open Systems Approach and Rights in Interface Software.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Requirement for modular open system approach.—"
+          p "[Amended " ["section 4401 of this title" -> "/us/usc/t10/s4401"] ".]"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Rights in technical data.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            p "[Amended former " ["section 2320 of this title" -> "/us/usc/t10/s2320"] ".]"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Regulations.—"
+            content "Not later than 180 days after the date of the enactment of this Act [Jan. 1, 2021], the Secretary of Defense shall update the regulations required by " ["section 2320(a)(1) of title 10" -> "/us/usc/t10/s2320/a/1"] ", United States Code [see " ["10 U.S.C. 3771(a)" -> "/us/usc/t10/s3771/a"] "], to reflect the amendments made by this paragraph."
+          }
+        }
+      }
+      level subsection {
+        num "c" "“(c)"
+        heading "Interface Repositories.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Establishment.—"
+          chapeau "Not later than 90 days after the date of the enactment of this Act [Jan. 1, 2021], the Under Secretary of Defense for Acquisition and Sustainment shall—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "direct the Secretaries concerned and the heads of other appropriate Department of Defense components to establish and maintain repositories for interfaces, syntax and properties, documentation, and communication implementations delivered pursuant to the requirements established under subsection (a)(2)(B);"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "establish and maintain a comprehensive index of interfaces, syntax and properties, documentation, and communication implementations delivered pursuant to the requirements established under subsection (a)(2)(B) and maintained in the repositories required under subparagraph (A); and"
+          }
+          level subparagraph {
+            num "C" "“(C)"
+            content "if practicable, establish and maintain an alternate reference repository of interfaces, syntax and properties, documentation, and communication implementations delivered pursuant to the requirements established under subsection (a)(2)(B)."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Distribution of interfaces.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            content "Consistent with the requirements of " ["section 2320 of title 10" -> "/us/usc/t10/s2320"] ", United States Code [see " ["10 U.S.C. 3771" -> "/us/usc/t10/s3771"] " et seq.], the Under Secretary of Defense for Acquisition and Sustainment shall, in coordination with the Director of the Defense Standardization Program Office, use the index and repositories established pursuant to paragraph (1) to provide access to interfaces and relevant documentation to authorized Federal Government and non-Governmental entities."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Non-government recipient use limits.—"
+            content "A non-Governmental entity that receives access under subparagraph (A) may not further release, disclose, or use such data except as authorized."
+          }
+        }
+      }
+      level subsection {
+        num "d" "“(d)"
+        heading "System of Systems Integration Technology and Experimentation.—"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Demonstration and assessment.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            content "Not later than one year after the date of the enactment of this Act [Jan. 1, 2021], the Director for Command, Control, Communications, and Computers/Cyber and the Chief Information Officer of the Department of Defense, acting through the Joint All-Domain Command and Control cross-functional team, shall conduct demonstrations and complete an assessment of the technologies developed under the System of Systems Integration Technology and Experimentation program of the Defense Advanced Research Projects Agency, including a covered technology, and the applicability of any such technologies to the Joint All-Domain Command and Control architecture."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Coverage.—"
+            chapeau "The demonstrations and assessment required under subparagraph (A) shall include—"
+            level clause {
+              num "i" "“(i)"
+              content "at least three demonstrations of the use of a covered technology to create, under constrained schedules and budgets, novel kill chains involving previously incompatible weapon systems, sensors, and command, control, and communication systems from multiple military services in cooperation with United States Indo-Pacific Command or United States European Command;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "an evaluation as to whether the communications enabled via a covered technology are sufficient for military missions and whether such technology results in any substantial performance loss in communication between systems, major subsystems, and major components;"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "an evaluation as to whether a covered technology obviates the need to develop, impose, and maintain strict adherence to common communication and interface standards for weapon systems;"
+            }
+            level clause {
+              num "iv" "“(iv)"
+              content "the appropriate roles and responsibilities of the Chief Information Officer of the Department of Defense, the Under Secretary of Defense for Acquisition and Sustainment, the heads of the combatant commands, the Secretaries concerned, the Defense Advanced Research Projects Agency, and the defense industrial base in using and maintaining a covered technology to generate diverse and recomposable kill chains as part of the Joint All-Domain Command and Control architecture;"
+            }
+            level clause {
+              num "v" "“(v)"
+              content "for at least one of the demonstrations conducted under clause (i), demonstration of the use of technology developed under the High-Assurance Cyber Military Systems program of the Defense Advanced Research Projects Agency to secure legacy weapon systems and command and control capabilities while facilitating interoperability;"
+            }
+            level clause {
+              num "vi" "“(vi)"
+              content "an evaluation of how the technology referred to in clause (v) and covered technology should be used to improve cybersecurity and interoperability across critical weapon systems and command and control capabilities across the joint forces; and"
+            }
+            level clause {
+              num "vii" "“(vii)"
+              content "coordination with the program manager for the Time Sensitive Targeting Defeat program under the Under Secretary of Defense for Research and Engineering and the Under Secretary of Defense for Intelligence and Security."
+            }
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Chief information officer assessment.—"
+          level subparagraph {
+            num "A" "“(A)"
+            heading "In general.—"
+            content "The Chief Information Officer for the Department of Defense, in coordination with the Principal Cyber Advisor to the Secretary of Defense and the Director of the Cybersecurity Directorate of the National Security Agency, shall assess the technologies developed under the System of Systems Integration Technology and Experimentation program of the Defense Advanced Research Projects Agency, including the covered technology, and applicability of such technology to the business systems and cybersecurity tools of the Department."
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            heading "Coverage.—"
+            chapeau "The assessment required under subparagraph (A) shall include—"
+            level clause {
+              num "i" "“(i)"
+              content "an evaluation as to how the technologies referred to in such subparagraph could be used in conjunction with or instead of existing cybersecurity standards, frameworks, and technologies designed to enable communication between, and coordination of, cybersecurity tools;"
+            }
+            level clause {
+              num "ii" "“(ii)"
+              content "as appropriate, demonstrations by the Chief Information Office of the use of such technologies in enabling communication between, and coordination of, previously incompatible cybersecurity tools; and"
+            }
+            level clause {
+              num "iii" "“(iii)"
+              content "as appropriate, demonstrations of the use of such technologies in enabling communication between previously incompatible business systems."
+            }
+          }
+        }
+        level paragraph {
+          num "3" "“(3)"
+          heading "Sustainment of certain engineering resources and capabilities.—"
+          content "During the period the demonstrations and assessments required under this subsection are conducted, and thereafter to the extent required to execute the activities directed by the Joint All-Domain Command and Control cross-functional team, the Joint All-Domain Command and Control cross-functional team shall sustain the System of Systems Technology Integration Tool Chain for Heterogeneous Electronic Systems engineering resources and capabilities developed by the Defense Advanced Research Projects Agency."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          heading "Transfer of responsibility.—"
+          content "Not earlier than 1 year before, and not later than 2 years after the date of the enactment of this Act, the Secretary of Defense may transfer responsibility for maintaining the engineering resources and capabilities described in paragraph (3) to a different organization within the Department."
+        }
+      }
+      level subsection {
+        num "e" "“(e)"
+        heading "Open Standards.—"
+        content "Nothing in this section shall be construed as requiring, preventing, or interfering with the use or application of any given communication standard or interface. The communication described in subsection (a)(2)(A) may be accomplished by using existing open standards, by the creation and use of new open standards, or through other approaches, provided that such standards meet the requirements of subsection (a)(2)(B)."
+      }
+      level subsection {
+        num "f" "“(f)"
+        heading "Definitions.—"
+        chapeau "In this section:"
+        level paragraph {
+          num "1" "“(1)"
+          content "The term ‘covered technology’ means the domain-specific programming language for interface field transformations and its associated compilation toolchain (commonly known as the ‘System of Systems Technology Integration ToolChain for Heterogeneous Electronic Systems’) developed under the Defense Advanced Research Projects Agency System of Systems Integration Technology and Experimentation program, or any other technology that is functionally equivalent."
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "The term ‘desired modularity’ means the desired degree to which weapon systems, components within a weapon system, and components across weapon systems can function as modules that can communicate across component boundaries and through interfaces and can be separated and recombined to achieve various effects, missions, or capabilities, as determined by the program officer for such weapon system."
+        }
+        level paragraph {
+          num "3" "“(3)"
+          content "The term ‘machine-readable format’ means a format that can be easily processed by a computer without human intervention."
+        }
+        level paragraph {
+          num "4" "“(4)"
+          content "The terms ‘major system’, ‘major system component’, ‘modular open system approach’, ‘modular system’, ‘modular system interface’, and ‘weapon system’ have the meanings given such terms, respectively, in " ["section 2446a of title 10" -> "/us/usc/t10/s2446a"] ", United States Code [now " ["10 U.S.C. 4401" -> "/us/usc/t10/s4401"] "].”"
+        }
+      }
+    }
+    hash "efeb448934a730c37bf33f56d580d3c5ccba5c6c3bdbfea35bb6ef509e29fdc7"
+  }
+  definition "/us/usc/t10/s4401/c/1" {
+    term "modular open system approach"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+  }
+  definition "/us/usc/t10/s4401/c/2" {
+    term "major system platform"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+  }
+  definition "/us/usc/t10/s4401/c/4" {
+    term "modular system interface"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+  }
+  definition "/us/usc/t10/s4401/c/6" {
+    term "program capability document"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+  }
+  definition "/us/usc/t10/s4401/c/7" {
+    term "program cost targets"
+    term "fielding target"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+    borrowed_from "/us/usc/t10/s4271/a"
+  }
+  definition "/us/usc/t10/s4401/c/8" {
+    term "major defense acquisition program"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+    borrowed_from "/us/usc/t10/s4201"
+  }
+  definition "/us/usc/t10/s4401/c/9" {
+    term "major weapon system"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptV/sptF/ch327"
+    basis enacted
+    borrowed_from "/us/usc/t10/s3455/f"
+  }
+  layers {
+    operative "464101d68bb1989f0a797ff78f71d1c37bebc41ac04a8dbe7c08caedd2fb51bf"
+    enacted "f51bdcb5f0afdc90c8e80aaece5c102a3d658375008fd54ea42f04b2c5c14a9e"
+    editorial "e59ea3e5536a2099d7da942e23c8e3b8219d9053e5e1e89156c985bc37199386"
+  }
+}

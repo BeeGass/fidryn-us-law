@@ -1,0 +1,60 @@
+edition 2
+module "/us/usc/t42/s15204" {
+  within "/us/usc/t42/ch145"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s15204" section {
+    num "15204" "§ 15204."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t42/s15204/1" paragraph {
+      num "1" "(1)"
+      heading "Public safety officer"
+      content "The term “public safety officer” means a person serving a public agency, with or without compensation, as a firefighter, law enforcement officer, or emergency services officer, as determined by the Attorney General. For the purposes of this paragraph, the term “law enforcement officer” includes a person who is a corrections or court officer or a civil defense officer."
+      hash "ea2aab11923ad8a200d263217295f58caba51701da2814ee6c73983fe4291f77"
+    }
+    provision "/us/usc/t42/s15204/2" paragraph {
+      num "2" "(2)"
+      heading "State"
+      content "The term “State” means each of the several States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands."
+      hash "dfd08d3f78a43d494f77b65888704da67bb307dc355be58629f1c7ddd934a7b1"
+    }
+    hash "17ee91d22dc43e597ab54b380de783b60e90405a04c26dd009e8724082f34573"
+  }
+  credit "(" ["Pub. L. 107–12, § 5" -> "/us/pl/107/12/s5"] ", May 30, 2001, " ["115 Stat. 22" -> "/us/stat/115/22"] ".)"
+  note "/us/usc/t42/s15204/note/editorialNotes/pl.107.12/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in introductory provisions, was in the original “this Act”, meaning " ["Pub. L. 107–12" -> "/us/pl/107/12"] ", May. 30, 2001, " ["115 Stat. 20" -> "/us/stat/115/20"] ", known as the Public Safety Officer Medal of Valor Act of 2001, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 15201 of this title" -> "/us/usc/t42/s15201"] " and Tables."
+    hash "ecf7175502eb865ca3ef9c7929b79b471e8859edfa8639da3ea119ec19fa95d9"
+  }
+  definition "/us/usc/t42/s15204/1" {
+    term "law enforcement officer"
+    kind includes
+    words "For the purposes of this paragraph"
+    region "/us/usc/t42/s15204/1"
+    basis restated
+  }
+  definition "/us/usc/t42/s15204/1" {
+    term "public safety officer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t42/ch145"
+    basis restated
+    see_note "/us/usc/t42/s15204/note/editorialNotes/pl.107.12/references-in-text"
+  }
+  definition "/us/usc/t42/s15204/2" {
+    term "State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t42/ch145"
+    basis restated
+    see_note "/us/usc/t42/s15204/note/editorialNotes/pl.107.12/references-in-text"
+  }
+  layers {
+    operative "17ee91d22dc43e597ab54b380de783b60e90405a04c26dd009e8724082f34573"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "96ded3609bfc9687c6995fc9c7e740a18b49c16c7d77f1fd4816bf707ea98aeb"
+  }
+}

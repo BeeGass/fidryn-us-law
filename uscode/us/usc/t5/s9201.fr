@@ -1,0 +1,107 @@
+edition 2
+module "/us/usc/t5/s9201" {
+  within "/us/usc/t5/ptIII/sptH/ch92"
+  source "usc05.xml"
+  positive_law true
+  provision "/us/usc/t5/s9201" section {
+    num "9201" "§ 9201."
+    heading "Definitions"
+    chapeau "In this chapter—"
+    provision "/us/usc/t5/s9201/1" paragraph {
+      num "1" "(1)"
+      chapeau "the term “agency” means “Executive agency” as such term is defined in section 105 and includes—"
+      provision "/us/usc/t5/s9201/1/A" subparagraph {
+        num "A" "(A)"
+        content "the United States Postal Service and the Postal Regulatory Commission; and"
+        hash "18094c3445aaa7483807398b9e4e4064c0364f69465577f641ca6049597b133c"
+      }
+      provision "/us/usc/t5/s9201/1/B" subparagraph {
+        num "B" "(B)"
+        content "the Executive Office of the President;"
+        hash "f162dc23e5605e716ce14e8d43ba7ca5f071ba94c9f7802815f71c3f6261baae"
+      }
+      hash "b7f1b49c26cfbf0ced2f430f08ecaddd73bc14e0e4d112c24762fafc84e3edee"
+    }
+    provision "/us/usc/t5/s9201/2" paragraph {
+      num "2" "(2)"
+      content "the term “appointing authority” means an employee in the executive branch of the Government of the United States that has authority to make appointments to positions in the civil service;"
+      hash "473b82cfb778162173d2c77049747821d0edeb85835753cf50ce93de50c38446"
+    }
+    provision "/us/usc/t5/s9201/3" paragraph {
+      num "3" "(3)"
+      content "the term “conditional offer” means an offer of employment in a position in the civil service that is conditioned upon the results of a criminal history inquiry;"
+      hash "dbdd81b06cbb695c548aafe6023b18c268c8603600f55b8b390e8d93cb219c71"
+    }
+    provision "/us/usc/t5/s9201/4" paragraph {
+      num "4" "(4)"
+      chapeau "the term “criminal history record information”—"
+      provision "/us/usc/t5/s9201/4/A" subparagraph {
+        num "A" "(A)"
+        content "except as provided in subparagraphs (B) and (C), has the meaning given the term in section 9101(a);"
+        hash "f70b472fa8834470a09eb49f63d69267b2a30f48cd246c613f2abac6387ee8f8"
+      }
+      provision "/us/usc/t5/s9201/4/B" subparagraph {
+        num "B" "(B)"
+        content "includes any information described in the first sentence of section 9101(a)(2) that has been sealed or expunged pursuant to law; and"
+        hash "bc854de065baa158754ec9ef97e5bad95fa4f7d4f2cddbe7fc9118e84d352147"
+      }
+      provision "/us/usc/t5/s9201/4/C" subparagraph {
+        num "C" "(C)"
+        content "includes information collected by a criminal justice agency, relating to an act or alleged act of juvenile delinquency, that is analogous to criminal history record information (including such information that has been sealed or expunged pursuant to law); and"
+        hash "c64ae380946833ec4a06d3381eec8fd6589ad5d97c3697d688f3eac1622db0ba"
+      }
+      hash "35ea0c17b5abd2d2d4b732ee8aea7b012e15ab6af592bbab528a64b62fe07723"
+    }
+    provision "/us/usc/t5/s9201/5" paragraph {
+      num "5" "(5)"
+      content "the term “suspension” has the meaning given the term in section 7501."
+      hash "23021b5fa5a87d8c578f7b1e971b9f0b24d551a24e0d27d48ce4bea06a93b9b7"
+    }
+    hash "d8bf18468845a9902c5f2a34ee0f8cf13ab7330db2269ce0e7d7d55e96e32430"
+  }
+  credit "(Added " ["Pub. L. 116–92, div. A, title XI, § 1122(a)" -> "/us/pl/116/92/dA/tXI/s1122/a"] ", Dec. 20, 2019, " ["133 Stat. 1605" -> "/us/stat/133/1605"] ".)"
+  note "/us/usc/t5/s9201/note/statutoryNotes/pl.116.92/regulations" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Regulations"
+    p ["Pub. L. 116–92, div. A, title XI, § 1122(b)(1)" -> "/us/pl/116/92/dA/tXI/s1122/b/1"] ", Dec. 20, 2019, " ["133 Stat. 1607" -> "/us/stat/133/1607"] ", provided that:"
+    quoted "/us/pl/116/92/dA/tXI/s1122/b/1" {
+      p "“Not later than 1 year after the date of enactment of this subtitle [subtitle A of title XI of div. A of " ["Pub. L. 116–92" -> "/us/pl/116/92"] ", approved Dec. 20, 2019], the Director of the Office of Personnel Management shall issue such regulations as are necessary to carry out chapter 92 of title 5, United States Code (as added by this subtitle).”"
+    }
+    hash "6a87c3b45b55594438059974100afb1faabbc5091c9a2d456e148adf12a5cea0"
+  }
+  definition "/us/usc/t5/s9201/1" {
+    term "agency"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t5/ptIII/sptH/ch92"
+    basis enacted
+  }
+  definition "/us/usc/t5/s9201/2" {
+    term "appointing authority"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t5/ptIII/sptH/ch92"
+    basis enacted
+  }
+  definition "/us/usc/t5/s9201/3" {
+    term "conditional offer"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t5/ptIII/sptH/ch92"
+    basis enacted
+  }
+  definition "/us/usc/t5/s9201/5" {
+    term "suspension"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t5/ptIII/sptH/ch92"
+    basis enacted
+    borrowed_words "section 7501"
+  }
+  layers {
+    operative "d8bf18468845a9902c5f2a34ee0f8cf13ab7330db2269ce0e7d7d55e96e32430"
+    enacted "989974e08c7bcf430bf1aee5d1b34ee46b08e2168880375a5849a07c53eb58c5"
+    editorial "b170ced2d5dc7b3426f553408ac81e491c153ab0d0c1f6cb51435b2f2122133a"
+  }
+}

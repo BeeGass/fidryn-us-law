@@ -1,0 +1,68 @@
+edition 2
+module "/us/usc/t12/s3043" {
+  within "/us/usc/t12/ch31/schII"
+  source "usc12.xml"
+  positive_law false
+  provision "/us/usc/t12/s3043" section {
+    num "3043" "§ 3043."
+    heading "Advances"
+    provision "/us/usc/t12/s3043/a" subsection {
+      num "a" "(a)"
+      heading "Capital investment advances; criteria"
+      chapeau "The Office may make a capital investment advance to any eligible cooperative, either in conjunction with or without a loan if the Office determines that—"
+      provision "/us/usc/t12/s3043/a/1" paragraph {
+        num "1" "(1)"
+        provision "/us/usc/t12/s3043/a/1/A" subparagraph {
+          num "A" "(A)"
+          content "the applicant’s initial or supplemental capital requirements exceeds its ability to obtain such capital through a loan under " ["section 3018 of this title" -> "/us/usc/t12/s3018"] " or from other sources; or"
+          hash "65af8ae632a657402e5b5e2a5d9f657ba72927d2af7ea7c43845ecaefcc46f08"
+        }
+        provision "/us/usc/t12/s3043/a/1/B" subparagraph {
+          num "B" "(B)"
+          content "the membership of the applicant is, or will consist, substantially of low-income persons, as defined by the Board of Directors, or the applicant proposes to undertake to provide specialized goods, services, or facilities to serve their needs; and"
+          hash "601d1a708d31c25d3609fe5b48cacabeed829b4b4de5bb64294b6f7bd453bbf8"
+        }
+        hash "6bcd671032bf877e3323b0f7eb5ced78aa5585b80f5a1ccc6e5c85856aba5e6c"
+      }
+      provision "/us/usc/t12/s3043/a/2" paragraph {
+        num "2" "(2)"
+        content "the applicant cannot obtain sufficient funds through a loan under " ["section 3018 of this title" -> "/us/usc/t12/s3018"] " or otherwise, and the applicant presents a plan which the Office determines will permit the replacement of a capital investment advance out of member equities within a period not to exceed thirty years."
+        hash "69f16c013ae5609839ff93cd0d20707a41e25f5ebd37d6f1816ff40431e16e0b"
+      }
+      hash "8c303411ae584fd86113a83d2e9037523354a69ca14eb54e6cea6b59085ab628"
+    }
+    provision "/us/usc/t12/s3043/b" subsection {
+      num "b" "(b)"
+      heading "Interest supplement advances; criteria; amount"
+      content "The Office may make advances to pay all or part of the interest payable to the Bank or any other lender by an eligible cooperative applicant which the Office determines cannot pay a market rate of interest because it sells goods or services to, or provides facilities for the use of, persons of low income: Provided, That such advances will not exceed an amount equal to 4 per centum of the principal amount of the indebtedness of such applicant to the Bank or such other lender for any year in which the net income of the cooperative is insufficient to meet scheduled interest payments."
+      hash "2cf31e76c1c54c68aa42cc180d9c6b704a7683c693d7ee28871d0bc5ed709c45"
+    }
+    provision "/us/usc/t12/s3043/c" subsection {
+      num "c" "(c)"
+      heading "Interest rate applicable to advances"
+      content "Capital investment advances made by the Office pursuant to subsection (a) and interest supplement advances made by the Office pursuant to subsection (b) shall bear interest at a rate determined by the Board of Directors of the Bank, and the Board of Directors may authorize an interest rate applicable to such advances lower than the rate applicable to loans by the Bank pursuant to " ["section 3018 of this title" -> "/us/usc/t12/s3018"] "."
+      hash "f16a045c893d4bc357bd1f18352fe1e6244bb43f45f8af58160822cbe651e0dd"
+    }
+    hash "8127698b11e8dc16518d8a5c5ad6c460e321374d61a0cb879cde0ca3385b11a7"
+  }
+  credit "(" ["Pub. L. 95–351, title II, § 203" -> "/us/pl/95/351/tII/s203"] ", Aug. 20, 1978, " ["92 Stat. 512" -> "/us/stat/92/512"] "; " ["Pub. L. 97–35, title III, § 396(g)" -> "/us/pl/97/35/tIII/s396/g"] ", Aug. 13, 1981, " ["95 Stat. 440" -> "/us/stat/95/440"] ".)"
+  note "/us/usc/t12/s3043/note/editorialNotes/pl.97.35/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1981—Subsecs. (a), (b). " ["Pub. L. 97–35" -> "/us/pl/97/35"] " struck out references to the Account wherever appearing."
+    hash "06ca8e65008bc2218bc308f0b83c4e36352435f900571ce2b95570248e454686"
+  }
+  note "/us/usc/t12/s3043/note/statutoryNotes/pl.97.35/effective-date-of-1981-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1981 Amendment"
+    p "Amendment by " ["Pub. L. 97–35" -> "/us/pl/97/35"] " effective on the day after the Final Government Equity Redemption Date (Dec. 31, 1981), see " ["section 396(i) of Pub. L. 97–35" -> "/us/pl/97/35/s396/i"] ", set out as a note under " ["section 3011 of this title" -> "/us/usc/t12/s3011"] "."
+    hash "60b566be28c88b171f4b55a130a1f63fd9e82f7d5ab3f204b196fe57994bc47b"
+  }
+  layers {
+    operative "8127698b11e8dc16518d8a5c5ad6c460e321374d61a0cb879cde0ca3385b11a7"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4bb4665653d2730e17a22915eab9f2ba77763a00f1a7741a95ebc373af23a7b9"
+  }
+}

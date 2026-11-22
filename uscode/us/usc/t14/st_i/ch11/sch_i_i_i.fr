@@ -1,0 +1,58 @@
+edition 2
+module "/us/usc/t14/stI/ch11/schIII" {
+  within "/us/usc/t14/stI/ch11"
+  source "usc14.xml"
+  positive_law true
+  container "/us/usc/t14/stI/ch11/schIII" subchapter {
+    num "III" "SUBCHAPTER III—"
+    heading "PROCUREMENT"
+    member "/us/usc/t14/s1151"
+    member "/us/usc/t14/s1152"
+    member "/us/usc/t14/s1153"
+    member "/us/usc/t14/s1154"
+    member "/us/usc/t14/s1155"
+    member "/us/usc/t14/s1156"
+    member "/us/usc/t14/s1157"
+    member "/us/usc/t14/s1158"
+    hash "71225494c036864f1a23da8e0ec94176e266d01e0d200f416a6509acf072c12c"
+  }
+  note "/us/usc/t14/stI/ch11/schIII/note/editorialNotes/pl.115.282/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–282, title I, § 108(c)(4)" -> "/us/pl/115/282/tI/s108/c/4"] ", Dec. 4, 2018, " ["132 Stat. 4210" -> "/us/stat/132/4210"] ", inserted subchapter III designation and heading."
+    hash "73d6425b6f68e429757fe8783e63d286c5bce50944161946bc9a5130dfafe78f"
+  }
+  note "/us/usc/t14/stI/ch11/schIII/note/statutoryNotes/pl.117.263/prohibition-on-major-acquisition-contracts-with-entities-ass" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Prohibition on Major Acquisition Contracts With Entities Associated With Chinese Communist Party"
+    p ["Pub. L. 117–263, div. K, title CXII, § 11267" -> "/us/pl/117/263/dK/tCXII/s11267"] ", Dec. 23, 2022, " ["136 Stat. 4063" -> "/us/stat/136/4063"] ", provided that:"
+    quoted "/us/pl/117/263/dK/tCXII/s11267" {
+      level subsection {
+        num "a" "“(a)"
+        heading "In General.—"
+        chapeau "The Commandant [of the Coast Guard] may not award any major acquisition contract until the Commandant receives a certification from the party that it has not, during the 10-year period preceding the planned date of award, directly or indirectly held an economic interest in an entity that is—"
+        level paragraph {
+          num "1" "“(1)"
+          content "owned or controlled by the People’s Republic of China; and"
+        }
+        level paragraph {
+          num "2" "“(2)"
+          content "part of the defense industry of the Chinese Communist Party."
+        }
+      }
+      level subsection {
+        num "b" "“(b)"
+        heading "Inapplicability to Taiwan.—"
+        content "Subsection (a) shall not apply with respect to an economic interest in an entity owned or controlled by Taiwan.”"
+      }
+    }
+    hash "fd8e8bd70a20b58decd6344d00114ac6033782f0dfdc68b3ba0e3f6567015ce3"
+  }
+  layers {
+    operative "71225494c036864f1a23da8e0ec94176e266d01e0d200f416a6509acf072c12c"
+    enacted "8bbab2f287e8cc07316f00e2ee8d7364469c12f41e777b00e59645646be7e0c3"
+    editorial "01e4b10253af9c9986eb4bf3041d9493f8ac1a2c20e7b555b5024e11d613b6da"
+  }
+}

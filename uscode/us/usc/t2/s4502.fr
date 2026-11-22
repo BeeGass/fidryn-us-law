@@ -1,0 +1,31 @@
+edition 2
+module "/us/usc/t2/s4502" {
+  within "/us/usc/t2/ch45/schI/ptA"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s4502" section {
+    num "4502" "§ 4502."
+    heading "Appropriation of funds for compensation of Members of Congress and for administrative expenses at levels authorized by law and recommended by the President for Federal employees"
+    content "Effective beginning with fiscal year 1983, and continuing each year thereafter, such sums as hereafter may be necessary for “Compensation of Members” (and administrative expenses related thereto), as authorized by law and at such level recommended by the President for Federal employees for that fiscal year are hereby appropriated from money in the Treasury not otherwise appropriated. Such sums when paid shall be in lieu of any sums accrued in prior years but not paid. For purposes of this subsection, the term “Member” means each Member of the Senate and the House of Representatives, the Resident Commissioner from Puerto Rico, the Delegates from the District of Columbia, Guam, Virgin Islands, and American Samoa, and the Vice President."
+    hash "d262aadb65539e9aa41fcf2292fcc8a57c62b04ff09f306a5a46417cb2825ef8"
+  }
+  credit "(" ["Pub. L. 97–51, § 130(c)" -> "/us/pl/97/51/s130/c"] ", Oct. 1, 1981, " ["95 Stat. 966" -> "/us/stat/95/966"] ".)"
+  note "/us/usc/t2/s4502/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was formerly classified as a note under " ["section 31 of this title" -> "/us/usc/t2/s31"] " prior to editorial reclassification and renumbering as this section."
+    hash "0c488c9299f3129170dda3d90a04ed0fff0edc000756d73eb138f286abc5ef50"
+  }
+  definition "/us/usc/t2/s4502" {
+    term "Member"
+    kind means
+    words "For purposes of this subsection"
+    basis unresolved
+  }
+  layers {
+    operative "d262aadb65539e9aa41fcf2292fcc8a57c62b04ff09f306a5a46417cb2825ef8"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "e5efe500e618dcadbcb256ac0086a4d743c390b49135488aa6bb618ef68ad585"
+  }
+}

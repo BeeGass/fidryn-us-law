@@ -1,0 +1,70 @@
+edition 2
+module "/us/usc/t39/s2001" {
+  within "/us/usc/t39/ptIII/ch20"
+  source "usc39.xml"
+  positive_law true
+  provision "/us/usc/t39/s2001" section {
+    num "2001" "§ 2001."
+    heading "Definitions"
+    chapeau "As used in this chapter—"
+    provision "/us/usc/t39/s2001/1" paragraph {
+      num "1" "(1)"
+      content "“Fund” means the Postal Service Fund established by section 2003 of this chapter;"
+      hash "19f9ebb2cd2fac71ba5ea9450157c6572da8462578e8ce12aaf9e6c5e854f376"
+    }
+    provision "/us/usc/t39/s2001/2" paragraph {
+      num "2" "(2)"
+      heading "Competitive products fund.—"
+      content "The term “Competitive Products Fund” means the Postal Service Competitive Products Fund established by section 2011; and"
+      hash "e9a546186c1ef3d0cb09a41c2d63a04b6df8eb32e59fd06a4ce18dd38506a899"
+    }
+    provision "/us/usc/t39/s2001/3" paragraph {
+      num "3" "(3)"
+      content "“obligations”, when referring to debt instruments issued by the Postal Service, means notes, bonds, debentures, mortgages, and any other evidence of indebtedness."
+      hash "907cc4495e293ad7c345d580bf26d3e9eeef06f069e965fa516a34ed1c0a59e2"
+    }
+    hash "316c86cc6a9e7fb42446fca144f2b499a056f882bf2577ab499aa2bbe875a233"
+  }
+  credit "(" ["Pub. L. 91–375" -> "/us/pl/91/375"] ", Aug. 12, 1970, " ["84 Stat. 738" -> "/us/stat/84/738"] "; " ["Pub. L. 109–435, title IV, § 401(b)(1)" -> "/us/pl/109/435/tIV/s401/b/1"] ", Dec. 20, 2006, " ["120 Stat. 3225" -> "/us/stat/120/3225"] ".)"
+  note "/us/usc/t39/s2001/note/editorialNotes/pl.109.435/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2006—Pars. (2), (3). " ["Pub. L. 109–435" -> "/us/pl/109/435"] " added par. (2) and redesignated former par. (2) as (3)."
+    hash "c2d40a67dcaf10ab2c2c90a1e2a5c4e3a7637da329011658a4b161edea109b1d"
+  }
+  note "/us/usc/t39/s2001/note/statutoryNotes/pl.91.375/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See " ["section 15(a) of Pub. L. 91–375" -> "/us/pl/91/375/s15/a"] ", set out as a note preceding " ["section 101 of this title" -> "/us/usc/t39/s101"] "."
+    hash "d52a0d4226146a1da5ae162cc047aae5dbf039173d175b56a22e74e3bfa49ccd"
+  }
+  definition "/us/usc/t39/s2001/1" {
+    term "Fund"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t39/ptIII/ch20"
+    basis enacted
+  }
+  definition "/us/usc/t39/s2001/2" {
+    term "Competitive Products Fund"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t39/ptIII/ch20"
+    basis enacted
+  }
+  definition "/us/usc/t39/s2001/3" {
+    term "obligations"
+    kind means
+    words "As used in this chapter"
+    condition "when referring to debt instruments issued by the Postal Service"
+    region "/us/usc/t39/ptIII/ch20"
+    basis enacted
+  }
+  layers {
+    operative "316c86cc6a9e7fb42446fca144f2b499a056f882bf2577ab499aa2bbe875a233"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "40b9a8069555723f01f2f85cfdfe8aaf47521c906650c41f9adc51ba04082e13"
+  }
+}

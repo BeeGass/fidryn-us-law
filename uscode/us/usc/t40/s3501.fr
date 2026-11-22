@@ -1,0 +1,83 @@
+edition 2
+module "/us/usc/t40/s3501" {
+  within "/us/usc/t40/stII/ptA/ch35"
+  source "usc40.xml"
+  positive_law true
+  provision "/us/usc/t40/s3501" section {
+    num "3501" "§ 3501."
+    heading "Definitions"
+    chapeau "In this chapter, the following definitions apply:"
+    provision "/us/usc/t40/s3501/1" paragraph {
+      num "1" "(1)"
+      heading "Public agency.—"
+      content "The term “public agency” means a State or a public agency or political subdivision of a State."
+      hash "f1dd4b4f085378926355406d7b3109dfe01393451dcf50c7fa3f28799f4abd64"
+    }
+    provision "/us/usc/t40/s3501/2" paragraph {
+      num "2" "(2)"
+      heading "Public works.—"
+      content "The term “public works” includes any public works other than housing."
+      hash "a98d78cc50ecb7bac5f6ac424019a01fba080ce7b04be71c2e884740553c9b4f"
+    }
+    provision "/us/usc/t40/s3501/3" paragraph {
+      num "3" "(3)"
+      heading "State.—"
+      content "The term “State” means a State of the United States, the District of Columbia, Puerto Rico, Guam, the Virgin Islands, the Northern Mariana Islands, the Federated States of Micronesia, the Marshall Islands, Palau, and any territory or possession of the United States."
+      hash "4afcd236319c5fb24521c932bf5e8223ae1957b01b90c873ce31d414bf763295"
+    }
+    hash "3d5a895cd6235f0d49b6f8696c2d24736be9e706ff686927521531f9159c1a85"
+  }
+  credit "(" ["Pub. L. 107–217" -> "/us/pl/107/217"] ", Aug. 21, 2002, " ["116 Stat. 1167" -> "/us/stat/116/1167"] ".)"
+  note "/us/usc/t40/s3501/note/ungrouped/nolaw/h.da7c8acaa40509e1" editorial {
+    group ungrouped
+    topic "historicalAndRevision"
+    table {
+      head {
+        th span 3 1 "Historical and Revision Notes"
+      }
+      head {
+        th {
+          p "Revised"
+          p "Section"
+        }
+        th "Source (U.S. Code)"
+        th "Source (Statutes at Large)"
+      }
+      body {
+        td "3501"
+        td "40:460."
+        td "Aug. 2, 1954, ch. 649, title VII, § 703, 68 Stat. 641; Pub. L. 90–19, § 10(d), May 25, 1967, 81 Stat. 22; Pub. L. 93–383, title IV, § 401(c), Aug. 22, 1974, 88 Stat. 691."
+      }
+    }
+    p "In this section, the text of 40:460(2) is omitted as unnecessary because the complete name of the Secretary of Housing and Urban Development is used the first time the term appears in a section."
+    p "In clause (1), the words “or ‘public agencies’ ” are omitted as unnecessary because of 1:1."
+    p "In clause (3), the words “Guam, the Virgin Islands” are added to clarify that the provisions of the source law apply to those jurisdictions. The words “the Northern Mariana Islands, the Federated States of Micronesia, the Marshall Islands, Palau” are substituted for “the Trust Territory of the Pacific Islands” because of the termination of the Trust Territory of the Pacific Islands. See 48:1681 note prec."
+    hash "da7c8acaa40509e118a145c2cb98ed41387c271b89acac4f82d8c2ffb85f23f3"
+  }
+  definition "/us/usc/t40/s3501/1" {
+    term "public agency"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t40/stII/ptA/ch35"
+    basis enacted
+  }
+  definition "/us/usc/t40/s3501/2" {
+    term "public works"
+    kind includes
+    words "In this chapter"
+    region "/us/usc/t40/stII/ptA/ch35"
+    basis enacted
+  }
+  definition "/us/usc/t40/s3501/3" {
+    term "State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t40/stII/ptA/ch35"
+    basis enacted
+  }
+  layers {
+    operative "3d5a895cd6235f0d49b6f8696c2d24736be9e706ff686927521531f9159c1a85"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "9d736ca705a7621be5d4d10823907f83c72dff17a7f91eb30142ebddc972afa1"
+  }
+}

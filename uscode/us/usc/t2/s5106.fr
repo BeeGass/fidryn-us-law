@@ -1,0 +1,76 @@
+edition 2
+module "/us/usc/t2/s5106" {
+  within "/us/usc/t2/ch51/schI"
+  source "usc02.xml"
+  positive_law false
+  provision "/us/usc/t2/s5106" section {
+    num "5106" "§ 5106."
+    heading "Allowance for compensation of interns in House leadership offices"
+    provision "/us/usc/t2/s5106/a" subsection {
+      num "a" "(a)"
+      heading "Establishment"
+      content "There is established for the House of Representatives an allowance which shall be available for the compensation of interns who serve in House leadership offices."
+      hash "be2c66ecc16864e3667fb3297799d891c9c15d0f48c35cbb8980f110d719451d"
+    }
+    provision "/us/usc/t2/s5106/b" subsection {
+      num "b" "(b)"
+      heading "Benefit exclusion"
+      content ["Section 5321(b) of this title" -> "/us/usc/t2/s5321/b"] " shall apply with respect to an intern who is compensated under the allowance under this section in the same manner as such section applies with respect to an intern who is compensated under the Members’ Representational Allowance."
+      hash "47a472ece2f89e11c2f8eeeeb30d5ed59781e10d3b3f0b89cf4b58aa681a4383"
+    }
+    provision "/us/usc/t2/s5106/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      chapeau "In this section—"
+      provision "/us/usc/t2/s5106/c/1" paragraph {
+        num "1" "(1)"
+        content "the term “House leadership office” means, with respect to a fiscal year, any office for which the appropriation for salaries and expenses of the office for the fiscal year is provided under the heading “House Leadership Offices” in the Act making appropriations for the Legislative Branch for the fiscal year; and"
+        hash "e028622543e3600cbfde6f845aceac847ce7c9fe55626f2a9ef0d3291c8fb17e"
+      }
+      provision "/us/usc/t2/s5106/c/2" paragraph {
+        num "2" "(2)"
+        content "term “intern”, with respect to a House leadership office, has the meaning given such term with respect to a Member of the House of Representatives in " ["section 5321(c)(2) of this title" -> "/us/usc/t2/s5321/c/2"] "."
+        hash "23fdb4d5cb568179f7a21a131646a3869d054f4f71aaa0aec621dae561ababa7"
+      }
+      hash "5ef3bbddbdfb9e873e63f7b0f98893631bd5dbb56992a97723720d55117e9416"
+    }
+    provision "/us/usc/t2/s5106/d" subsection {
+      num "d" "(d)"
+      heading "Appropriations"
+      content "There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2020 and each succeeding fiscal year."
+      hash "4fe54aa55f73c07e0050d212dfe7d7b57605f0c26c9fed0528f478b2b39b3d82"
+    }
+    provision "/us/usc/t2/s5106/e" subsection {
+      num "e" "(e)"
+      heading "Omitted"
+      hash "21664d615b108c669b3288031fe449859559f627f677b3a44b59fb87885378a7"
+    }
+    provision "/us/usc/t2/s5106/f" subsection {
+      num "f" "(f)"
+      heading "Effective date"
+      content "This section and the amendments made by this section shall apply with respect to fiscal year 2020 and each succeeding fiscal year."
+      hash "42adee5d84b85aacb852a65158fd786dca39ca05f15e25a47ebff2f2ee3438e7"
+    }
+    hash "5890ea7f0ce024ed570cda0fda7f77d13ea3eda316c117957976c808f9d95aea"
+  }
+  credit "(" ["Pub. L. 116–94, div. E, title I, § 113" -> "/us/pl/116/94/dE/tI/s113"] ", Dec. 20, 2019, " ["133 Stat. 2759" -> "/us/stat/133/2759"] ".)"
+  note "/us/usc/t2/s5106/note/editorialNotes/pl.116.94/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section is comprised of " ["section 113 of Pub. L. 116–94" -> "/us/pl/116/94/s113"] ". Subsec. (e) of " ["section 113 of Pub. L. 116–94" -> "/us/pl/116/94/s113"] " amended " ["section 5507 of this title" -> "/us/usc/t2/s5507"] "."
+    hash "d29ffef13d82227f126e15197491ad9c60c996450499fc22bea28679b101ef8c"
+  }
+  definition "/us/usc/t2/s5106/c/1" {
+    term "House leadership office"
+    kind means
+    words "In this section"
+    region "/us/usc/t2/s5106"
+    basis restated
+  }
+  layers {
+    operative "5890ea7f0ce024ed570cda0fda7f77d13ea3eda316c117957976c808f9d95aea"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "2c9b2c3f7061e0ebdf05d2fc7a2fc3fc9acbd15c43f56d749361c96389b25e3d"
+  }
+}

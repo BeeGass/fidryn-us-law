@@ -1,0 +1,63 @@
+edition 2
+module "/us/usc/t15/s9701" {
+  within "/us/usc/t15/ch121"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s9701" section {
+    num "9701" "§ 9701."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t15/s9701/1" paragraph {
+      num "1" "(1)"
+      heading "Administrator"
+      content "The term “Administrator” means the Administrator of the National Oceanic and Atmospheric Administration."
+      hash "a8980b6eb3d3491a7c1c8b30d1b11c71f0ca3086e7f4b07e5b56343b780d2871"
+    }
+    provision "/us/usc/t15/s9701/2" paragraph {
+      num "2" "(2)"
+      heading "State"
+      content "The term “State” means each State of the United States, the District of Columbia, the Commonwealth of Puerto Rico, American Samoa, Guam, the Commonwealth of the Northern Mariana Islands, the Virgin Islands of the United States, and any other territory or possession of the United States."
+      hash "fefd90c1037b71611edb71527796e55f2815d549160fae236b8752ce39afd1e0"
+    }
+    hash "fe3ffd3d8a38b63398667657fb54795ec78cfbb93313c441692c7baba611a321"
+  }
+  credit "(" ["Pub. L. 117–316, § 2" -> "/us/pl/117/316/s2"] ", Dec. 27, 2022, " ["136 Stat. 4406" -> "/us/stat/136/4406"] ".)"
+  note "/us/usc/t15/s9701/note/editorialNotes/pl.117.316/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in text, was in the original “this Act”, meaning " ["Pub. L. 117–316" -> "/us/pl/117/316"] ", Dec. 27, 2022, " ["136 Stat. 4406" -> "/us/stat/136/4406"] ", known as the Flood Level Observation, Operations, and Decision Support Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out below and Tables."
+    hash "4965be8a58735b56e15431a12fec44c222a4591c5347802c374b69ef473c7d0c"
+  }
+  note "/us/usc/t15/s9701/note/statutoryNotes/pl.117.316/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 117–316, § 1(a)" -> "/us/pl/117/316/s1/a"] ", Dec. 27, 2022, " ["136 Stat. 4406" -> "/us/stat/136/4406"] ", provided that:"
+    quoted "/us/pl/117/316/s1/a" {
+      p "“This Act [enacting this chapter and amending sections 8513, 8514, 8515, and 8521 of this title] may be cited as the ‘Flood Level Observation, Operations, and Decision Support Act’ or the ‘FLOODS Act’.”"
+    }
+    hash "563fa38ed8087253e080e52d0348c7be2bfd4573c46db4595fa3c06df5a027a8"
+  }
+  definition "/us/usc/t15/s9701/1" {
+    term "Administrator"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t15/ch121"
+    basis restated
+    see_note "/us/usc/t15/s9701/note/editorialNotes/pl.117.316/references-in-text"
+  }
+  definition "/us/usc/t15/s9701/2" {
+    term "State"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t15/ch121"
+    basis restated
+    see_note "/us/usc/t15/s9701/note/editorialNotes/pl.117.316/references-in-text"
+  }
+  layers {
+    operative "fe3ffd3d8a38b63398667657fb54795ec78cfbb93313c441692c7baba611a321"
+    enacted "df9e8cf8b59dd8c9f2851b050fad334e6e182ae5ad85c16d296782c69c3d4c69"
+    editorial "42d786798269ada0b2ef6dcf90351e530cbf00b1a95f6d661b96457471e8c0f1"
+  }
+}

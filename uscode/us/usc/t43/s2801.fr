@@ -1,0 +1,312 @@
+edition 2
+module "/us/usc/t43/s2801" {
+  within "/us/usc/t43/ch46"
+  source "usc43.xml"
+  positive_law false
+  provision "/us/usc/t43/s2801" section {
+    num "2801" "§ 2801."
+    heading "Definitions"
+    chapeau "In this chapter—"
+    provision "/us/usc/t43/s2801/1" paragraph {
+      num "1" "(1)"
+      content "the term “Advisory Committee” means the National Geospatial Advisory Committee established under " ["section 2803(a) of this title" -> "/us/usc/t43/s2803/a"] ";"
+      hash "ccd6f859f47d80f40bbfc928fb680c36928b80b56d061cd65fbdfba711b5ea42"
+    }
+    provision "/us/usc/t43/s2801/2" paragraph {
+      num "2" "(2)"
+      content "the term “Committee” means the Federal Geographic Data Committee established under " ["section 2802(a) of this title" -> "/us/usc/t43/s2802/a"] ";"
+      hash "2cc66b01c58da004fe09449bef78a8ca74a085d643a964a4fdfe9054441c1150"
+    }
+    provision "/us/usc/t43/s2801/3" paragraph {
+      num "3" "(3)"
+      chapeau "the term “covered agency”—"
+      provision "/us/usc/t43/s2801/3/A" subparagraph {
+        num "A" "(A)"
+        chapeau "means—"
+        provision "/us/usc/t43/s2801/3/A/i" clause {
+          num "i" "(i)"
+          content "an Executive department, as defined in " ["section 101 of title 5" -> "/us/usc/t5/s101"] " that collects, produces, acquires, maintains, distributes, uses, or preserves geospatial data on paper or in electronic form to fulfill the mission of the Executive department, either directly or through a relationship with another organization, including a State, local government, Indian tribe, institution of higher education, business partner or contractor of the Federal Government, and the public;"
+          hash "c3f0d65c6a940cbb7d32b7321aef969aacde4180e8941c15393837d5a6cd71aa"
+        }
+        provision "/us/usc/t43/s2801/3/A/ii" clause {
+          num "ii" "(ii)"
+          content "the National Aeronautics and Space Administration; or"
+          hash "eac66b78acd2b8f393ee4c9f3382716b972b75aa9f5111aef5632b17d218bf72"
+        }
+        provision "/us/usc/t43/s2801/3/A/iii" clause {
+          num "iii" "(iii)"
+          content "the General Services Administration; and"
+          hash "2c7ee54892c31547a3039c96655f70edd51c4115c5f9f0d7fd636dafe666f883"
+        }
+        hash "9f2a0d74ae23064f1bf0f02fe7cf0d8df742c5e4051958f6e99a46fbde5097b5"
+      }
+      provision "/us/usc/t43/s2801/3/B" subparagraph {
+        num "B" "(B)"
+        content "does not include the Department of Defense (including 30 components and agencies performing national missions) or any element of the intelligence community;"
+        hash "c2018d6fe1a6ed6c536a9f2df797e0ebc81edbdc78892134fb09ca10deec8e50"
+      }
+      hash "7ac2ecba08a2e443f5fe3c178071712cdcba1987fc715706503c9beaebccdd7d"
+    }
+    provision "/us/usc/t43/s2801/4" paragraph {
+      num "4" "(4)"
+      content "the term “GeoPlatform” means the GeoPlatform described in " ["section 2807(a) of this title" -> "/us/usc/t43/s2807/a"] ";"
+      hash "b0617348172ef9b36bb6cd1f1d432bd6c24946ebcb1b90ea80d1c111a03afb17"
+    }
+    provision "/us/usc/t43/s2801/5" paragraph {
+      num "5" "(5)"
+      chapeau "the term “geospatial data”—"
+      provision "/us/usc/t43/s2801/5/A" subparagraph {
+        num "A" "(A)"
+        content "means information that is tied to a location on the Earth, including by identifying the geographic location and characteristics of natural or constructed features and boundaries on the Earth, and that is generally represented in vector datasets by points, lines, polygons, or other complex geographic features or phenomena;"
+        hash "a447e3a116ab53bae02a36db504c023764c52c14cb6eee21b690a0a1dd61e7c2"
+      }
+      provision "/us/usc/t43/s2801/5/B" subparagraph {
+        num "B" "(B)"
+        content "may be derived from, among other things, remote sensing, mapping, and surveying technologies;"
+        hash "7340ef3578d5f5bab15acf8a6f16524e460a6d43c52a03d1d75eb3e0c2eb353f"
+      }
+      provision "/us/usc/t43/s2801/5/C" subparagraph {
+        num "C" "(C)"
+        content "includes images and raster datasets, aerial photographs, and other forms of geospatial data or datasets in digitized or non-digitized form; and"
+        hash "f6112f169a96d1a6435a60e42a4c18d7957309652b359898206ae7cac2119e9c"
+      }
+      provision "/us/usc/t43/s2801/5/D" subparagraph {
+        num "D" "(D)"
+        chapeau "does not include—"
+        provision "/us/usc/t43/s2801/5/D/i" clause {
+          num "i" "(i)"
+          content "geospatial data and activities of an Indian tribe not carried out, in whole or in part, using Federal funds, as determined by the tribal government;"
+          hash "332b9611c384b95483b48f743bd28aaf2d1b430298e97d6c7d819269091c262f"
+        }
+        provision "/us/usc/t43/s2801/5/D/ii" clause {
+          num "ii" "(ii)"
+          content "classified national security-related geospatial data and activities of the Department of Defense, unless declassified;"
+          hash "ec6b5f9d635bfa6c432601882c4e280d7179e7003efe30bc9e35c62666de5870"
+        }
+        provision "/us/usc/t43/s2801/5/D/iii" clause {
+          num "iii" "(iii)"
+          content "classified national security-related geospatial data and activities of the Department of Energy, unless declassified;"
+          hash "bd477933969cf609e597f2ed21abe079aabea53810914d389d80e7cbb9b7536a"
+        }
+        provision "/us/usc/t43/s2801/5/D/iv" clause {
+          num "iv" "(iv)"
+          content "geospatial data and activities under chapter 22 of title 10 or " ["section 3045 of title 50" -> "/us/usc/t50/s3045"] ";"
+          hash "c8808bd9321e95957be68196556f2771f019ab0442b95e71ba25d5b0ceed79f0"
+        }
+        provision "/us/usc/t43/s2801/5/D/v" clause {
+          num "v" "(v)"
+          content "intelligence geospatial data and activities, as determined by the Director of National Intelligence; or"
+          hash "d788d7adc973d6014b04b46c99d6649f132f1194921a0880586c07df98a48032"
+        }
+        provision "/us/usc/t43/s2801/5/D/vi" clause {
+          num "vi" "(vi)"
+          content "certain declassified national security-related geospatial data and activities of the intelligence community, as determined by the Secretary of Defense, the Secretary of Energy, or the Director of National Intelligence;"
+          hash "c0e825b0166121a2254ee957b04933478115726f6d40281c1356b22b86438c2f"
+        }
+        hash "4fb9802532e4f6d9589933b3872a1bf6b34fa98fa7a1e9418e5651d1d9a4750f"
+      }
+      hash "42cb997de4eb77c9b36c2ea8708b885f094893e8acba0d1d1d0cf2d550226bde"
+    }
+    provision "/us/usc/t43/s2801/6" paragraph {
+      num "6" "(6)"
+      content "the term “Indian tribe” has the meaning given that term under section 4 of the Indian Self-Determination and Education Assistance Act (" ["25 U.S.C. 450b" -> "/us/usc/t25/s450b"] ");" mark "1" 1
+      hash "c0b12af4006f6db22e0b4c2cf6c52cfdd69e39b287efa0fb23436452509d7ff7"
+    }
+    provision "/us/usc/t43/s2801/7" paragraph {
+      num "7" "(7)"
+      content "the term “institution of higher education” has the meaning given that term under " ["section 1002 of title 20" -> "/us/usc/t20/s1002"] ";"
+      hash "29fe3c4cb4d3d919e1e8d1aadfb96d27ccb5afb5c76e9f6550a117f043d8bb82"
+    }
+    provision "/us/usc/t43/s2801/8" paragraph {
+      num "8" "(8)"
+      content "the term “intelligence community” has the meaning given that term in " ["section 3003 of title 50" -> "/us/usc/t50/s3003"] ";"
+      hash "38ab2221760d615e2f149d9717c66ddd61ae086a504f4dba5a36d7e5a75016df"
+    }
+    provision "/us/usc/t43/s2801/9" paragraph {
+      num "9" "(9)"
+      content "the term “lead covered agency” means a lead covered agency for a National Geospatial Data Asset data theme designated under " ["section 2805(b)(1) of this title" -> "/us/usc/t43/s2805/b/1"] ";"
+      hash "48a80a92d2b4a5a77db2a5c1e20ca35d6f47a1d09dcfcd7633804046adee61e3"
+    }
+    provision "/us/usc/t43/s2801/10" paragraph {
+      num "10" "(10)"
+      content "the term “local government” means any city, county, township, town, borough, parish, village, or other general purpose political subdivision of a State;"
+      hash "2a0b87108fc78baa8bada5aa7b3a9dd79f66b9c55f0dc20f166415df7d1f0645"
+    }
+    provision "/us/usc/t43/s2801/11" paragraph {
+      num "11" "(11)"
+      content "the term “metadata for geospatial data” means information about geospatial data, including the content, source, vintage, accuracy, condition, projection, method of collection, and other characteristics or descriptions of the geospatial data;"
+      hash "c79a91fc609c0c81216003b0746f8955a9e86e026995db5eeb233a0ca5def45c"
+    }
+    provision "/us/usc/t43/s2801/12" paragraph {
+      num "12" "(12)"
+      content "the term “National Geospatial Data Asset data theme” means the National Geospatial Data Asset core geospatial datasets (including electronic records and coordinates) relating to a topic or subject designated under " ["section 2805 of this title" -> "/us/usc/t43/s2805"] ";"
+      hash "5832862c7db46f9c31a87b480abb9ffe1a88bb48d6339c0e5a7c517a4c61ef63"
+    }
+    provision "/us/usc/t43/s2801/13" paragraph {
+      num "13" "(13)"
+      content "the term “National Spatial Data Infrastructure” means the technology, policies, criteria, standards, and employees necessary to promote geospatial data sharing throughout the Federal Government, State, tribal, and local governments, and the private sector (including nonprofit organizations and institutions of higher education); and"
+      hash "e3bf61f1619cecadf345ba72c27b1e3f26097c471ca276ccd100954fb2540c35"
+    }
+    provision "/us/usc/t43/s2801/14" paragraph {
+      num "14" "(14)"
+      content "the term “proven practices” means methods and activities that advance the use of geospatial data for the benefit of society."
+      hash "efd34ef461999b78e97b3bb9b24fa67cc99de73c8e39d46d84c1f4b733250c69"
+    }
+    hash "3af7476ff402f63b9e3faf2f763049bcad3c593b843b4c1b0d75a5a51a3b3e97"
+  }
+  credit "(" ["Pub. L. 115–254, div. B, title VII, § 752" -> "/us/pl/115/254/dB/tVII/s752"] ", Oct. 5, 2018, " ["132 Stat. 3414" -> "/us/stat/132/3414"] ".)"
+  note "/us/usc/t43/s2801/note/editorialNotes/pl.93.638/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 4 of the Indian Self-Determination and Education Assistance Act (" ["25 U.S.C. 450b" -> "/us/usc/t25/s450b"] "), referred to in par. (6), is " ["section 4 of Pub. L. 93–638" -> "/us/pl/93/638/s4"] ", Jan. 4, 1975, " ["88 Stat. 2204" -> "/us/stat/88/2204"] ", which was formerly classified to " ["section 450b of Title 25" -> "/us/usc/t25/s450b"] ", Indians, prior to editorial reclassification as " ["section 5304 of Title 25" -> "/us/usc/t25/s5304"] "."
+    hash "ed2d0eb206a60a189bce1919c269e7d08f7612f649423def2edc2f23fab2ce1c"
+  }
+  note "/us/usc/t43/s2801/note/statutoryNotes/pl.115.254/short-title" enacted {
+    group statutoryNotes
+    topic "shortTitle"
+    heading "Short Title"
+    p ["Pub. L. 115–254, div. B, title VII, § 751(a)" -> "/us/pl/115/254/dB/tVII/s751/a"] ", Oct. 5, 2018, " ["132 Stat. 3413" -> "/us/stat/132/3413"] ", provided that:"
+    quoted "/us/pl/115/254/dB/tVII/s751/a" {
+      p "“This subtitle [subtitle F (§§ 751–759C) of title VII of div. B of " ["Pub. L. 115–254" -> "/us/pl/115/254"] ", enacting this chapter] may be cited as the ‘Geospatial Data Act of 2018’.”"
+    }
+    hash "7ed8b7472581bf6cd5370978d68a33dff071df79ecf8b5feda3bd7ba6626737a"
+  }
+  note "/us/usc/t43/s2801/note/statutoryNotes/pl.115.254/findings" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Findings"
+    p ["Pub. L. 115–254, div. B, title VII, § 751(b)" -> "/us/pl/115/254/dB/tVII/s751/b"] ", Oct. 5, 2018, " ["132 Stat. 3413" -> "/us/stat/132/3413"] ", provided that:"
+    quoted "/us/pl/115/254/dB/tVII/s751/b" {
+      p "“Congress finds that—"
+      level paragraph {
+        num "1" "“(1)"
+        content "open and publicly available data is essential to the successful operation of the GeoPlatform;"
+      }
+      level paragraph {
+        num "2" "“(2)"
+        content "the private sector in the United States, for the purposes of acquiring and producing quality geospatial data and geospatial data services, has been and continues to be invaluable in carrying out the varying missions of Federal departments and agencies, as well as contributing positively to the United States economy; and"
+      }
+      level paragraph {
+        num "3" "“(3)"
+        chapeau "over the last 2 decades, Congress has passed legislation that promotes greater access and use of Government information and data, which has—"
+        level subparagraph {
+          num "A" "“(A)"
+          content "sparked new, innovative start-ups and services;"
+        }
+        level subparagraph {
+          num "B" "“(B)"
+          content "spurred economic growth in many sectors, such as in the geospatial services;"
+        }
+        level subparagraph {
+          num "C" "“(C)"
+          content "advanced scientific research;"
+        }
+        level subparagraph {
+          num "D" "“(D)"
+          content "promoted public access to Federally funded services and data; and"
+        }
+        level subparagraph {
+          num "E" "“(E)"
+          content "improved access to geospatial data for the purposes of promoting public health, weather forecasting, economic development, environmental protection, flood zone research, and other purposes.”"
+        }
+      }
+    }
+    hash "12e39b53eb75e4596516a46cf44d979d5509d3080fc9e4d9e8f186ce690dffa7"
+  }
+  footnote 1 "1" {
+    p "See References in Text note below."
+  }
+  definition "/us/usc/t43/s2801/1" {
+    term "Advisory Committee"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/2" {
+    term "Committee"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/4" {
+    term "GeoPlatform"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/6" {
+    term "Indian tribe"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+    borrowed_from "/us/usc/t25/s450b"
+  }
+  definition "/us/usc/t43/s2801/7" {
+    term "institution of higher education"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+    borrowed_from "/us/usc/t20/s1002"
+  }
+  definition "/us/usc/t43/s2801/8" {
+    term "intelligence community"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+    borrowed_from "/us/usc/t50/s3003"
+  }
+  definition "/us/usc/t43/s2801/9" {
+    term "lead covered agency"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/10" {
+    term "local government"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/11" {
+    term "metadata for geospatial data"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/12" {
+    term "National Geospatial Data Asset data theme"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/13" {
+    term "National Spatial Data Infrastructure"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  definition "/us/usc/t43/s2801/14" {
+    term "proven practices"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t43/ch46"
+    basis restated
+  }
+  layers {
+    operative "3af7476ff402f63b9e3faf2f763049bcad3c593b843b4c1b0d75a5a51a3b3e97"
+    enacted "cb750752981e57aede2b48d86ef86d36ed5a4858a98517decbdcf9ec1b063f45"
+    editorial "5d7362faccdd43fee30a7cae65804f32971fca4081709b3cc5732ed79e3763d2"
+  }
+}

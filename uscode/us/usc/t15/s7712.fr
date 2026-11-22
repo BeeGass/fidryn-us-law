@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t15/s7712" {
+  within "/us/usc/t15/ch103"
+  source "usc15.xml"
+  positive_law false
+  provision "/us/usc/t15/s7712" section {
+    num "7712" "§ 7712."
+    heading "Application to wireless"
+    provision "/us/usc/t15/s7712/a" subsection {
+      num "a" "(a)"
+      heading "Effect on other law"
+      content "Nothing in this chapter shall be interpreted to preclude or override the applicability of " ["section 227 of title 47" -> "/us/usc/t47/s227"] " or the rules prescribed under " ["section 6102 of this title" -> "/us/usc/t15/s6102"] "."
+      hash "221b939ac4519ba28c804b619d64fc5c453261458cc993894e374ffa8e4e6288"
+    }
+    provision "/us/usc/t15/s7712/b" subsection {
+      num "b" "(b)"
+      heading "FCC rulemaking"
+      chapeau "The Federal Communications Commission, in consultation with the Federal Trade Commission, shall promulgate rules within 270 days to protect consumers from unwanted mobile service commercial messages. The Federal Communications Commission, in promulgating the rules, shall, to the extent consistent with subsection (c)—"
+      provision "/us/usc/t15/s7712/b/1" paragraph {
+        num "1" "(1)"
+        content "provide subscribers to commercial mobile services the ability to avoid receiving mobile service commercial messages unless the subscriber has provided express prior authorization to the sender, except as provided in paragraph (3);"
+        hash "473dff316715908f6bde5eb172b908176472a7d873c951302011a55563980166"
+      }
+      provision "/us/usc/t15/s7712/b/2" paragraph {
+        num "2" "(2)"
+        content "allow recipients of mobile service commercial messages to indicate electronically a desire not to receive future mobile service commercial messages from the sender;"
+        hash "8eb917eb265e01f0b158d903bc21bcf06ac797caa8ea79bd56405ecdfa281068"
+      }
+      provision "/us/usc/t15/s7712/b/3" paragraph {
+        num "3" "(3)"
+        chapeau "take into consideration, in determining whether to subject providers of commercial mobile services to paragraph (1), the relationship that exists between providers of such services and their subscribers, but if the Commission determines that such providers should not be subject to paragraph (1), the rules shall require such providers, in addition to complying with the other provisions of this chapter, to allow subscribers to indicate a desire not to receive future mobile service commercial messages from the provider—"
+        provision "/us/usc/t15/s7712/b/3/A" subparagraph {
+          num "A" "(A)"
+          content "at the time of subscribing to such service; and"
+          hash "a58675c1e799620820a87ccb81394e71219598b850952f14d06c13ae3b68c0db"
+        }
+        provision "/us/usc/t15/s7712/b/3/B" subparagraph {
+          num "B" "(B)"
+          content "in any billing mechanism; and"
+          hash "f00a6905c24ddb770406ddac550b03faac16162aaa03ff71a74f1a497fa65b28"
+        }
+        hash "951616530b5637c384f0a579516e7540b5f389dd838da564e1b829e704bf790a"
+      }
+      provision "/us/usc/t15/s7712/b/4" paragraph {
+        num "4" "(4)"
+        content "determine how a sender of mobile service commercial messages may comply with the provisions of this chapter, considering the unique technical aspects, including the functional and character limitations, of devices that receive such messages."
+        hash "52a237aef33285554a2c19b2c456d725cff4dc230f0afb61b79a1a46410f9a8c"
+      }
+      hash "6027f7e9ba567aed950e84dc052142afd0dfa6ee45eced9640795ed49df62bef"
+    }
+    provision "/us/usc/t15/s7712/c" subsection {
+      num "c" "(c)"
+      heading "Other factors considered"
+      content "The Federal Communications Commission shall consider the ability of a sender of a commercial electronic mail message to reasonably determine that the message is a mobile service commercial message."
+      hash "280592e8cf6cba4d72b3298874c7cceeefd62555f4530a342c243d6be6e825c8"
+    }
+    provision "/us/usc/t15/s7712/d" subsection {
+      num "d" "(d)"
+      heading "Mobile service commercial message defined"
+      content "In this section, the term “mobile service commercial message” means a commercial electronic mail message that is transmitted directly to a wireless device that is utilized by a subscriber of commercial mobile service (as such term is defined in " ["section 332(d) of title 47" -> "/us/usc/t47/s332/d"] ") in connection with such service."
+      hash "eee41bf28407e353c563dad592ba67f20347e4397de318a4ce4b6c13654c9609"
+    }
+    hash "3ffe22b1e172ba96c01ac7452d47c8da013ebd709122c11ec8a1a64091d19945"
+  }
+  credit "(" ["Pub. L. 108–187, § 14" -> "/us/pl/108/187/s14"] ", Dec. 16, 2003, " ["117 Stat. 2718" -> "/us/stat/117/2718"] ".)"
+  note "/us/usc/t15/s7712/note/editorialNotes/pl.108.187/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "This chapter, referred to in subsecs. (a) and (b)(3), (4), was in the original “this Act”, meaning " ["Pub. L. 108–187" -> "/us/pl/108/187"] ", Dec. 16, 2003, " ["117 Stat. 2699" -> "/us/stat/117/2699"] ", which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under " ["section 7701 of this title" -> "/us/usc/t15/s7701"] " and Tables."
+    hash "aa34d08ce8d73103c654eeeb42f307ab8309d1ab3064dd860f669d7629e4495b"
+  }
+  note "/us/usc/t15/s7712/note/statutoryNotes/pl.108.187/effective-date" editorial {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p "Section effective Jan. 1, 2004, see " ["section 16 of Pub. L. 108–187" -> "/us/pl/108/187/s16"] ", set out as a note under " ["section 7701 of this title" -> "/us/usc/t15/s7701"] "."
+    hash "c062075e85f5b34f004f8a4c2a07147a6f0ba07c42c8c792e7851930a713bbc1"
+  }
+  definition "/us/usc/t15/s7712/d" {
+    term "mobile service commercial message"
+    kind means
+    words "In this section"
+    region "/us/usc/t15/s7712"
+    basis restated
+  }
+  layers {
+    operative "3ffe22b1e172ba96c01ac7452d47c8da013ebd709122c11ec8a1a64091d19945"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "afde9fed50bbde066cb6e1503a2afaf945075e674480506680a0487a36f95642"
+  }
+}

@@ -1,0 +1,41 @@
+edition 2
+module "/us/usc/t7/s611" {
+  within "/us/usc/t7/ch26/schIII"
+  source "usc07.xml"
+  positive_law false
+  provision "/us/usc/t7/s611" section {
+    num "611" "§ 611."
+    heading "“Basic agricultural commodity” defined; exclusion of commodities"
+    content "As used in this chapter, the term “basic agricultural commodity” means wheat, rye, flax, barley, cotton, field corn, grain sorghums, hogs, cattle, rice, potatoes, tobacco, sugar beets and sugarcane, peanuts, and milk and its products, and any regional or market classification, type, or grade thereof; but the Secretary of Agriculture shall exclude from the operation of the provisions of this chapter, during any period, any such commodity or classification, type, or grade thereof if he finds, upon investigation at any time and after due notice and opportunity for hearing to interested parties, that the conditions of production, marketing, and consumption are such that during such period this chapter can not be effectively administered to the end of effectuating the declared policy with respect to such commodity or classification, type, or grade thereof. As used in this chapter, the term “potatoes” means all varieties of potatoes included in the species Solanum tuberosum."
+    hash "c43a60f86aa513e16ed377d3052a95b896a99040c46d0924956620dad6241677"
+  }
+  credit "(" ["May 12, 1933, ch. 25" -> "/us/act/1933-05-12/ch25"] ", title I, § 11, " ["48 Stat. 38" -> "/us/stat/48/38"] "; " ["Apr. 7, 1934, ch. 103" -> "/us/act/1934-04-07/ch103"] ", §§ 1, 3(b), 4, 5, " ["48 Stat. 528" -> "/us/stat/48/528"] "; " ["May 9, 1934, ch. 263, § 1" -> "/us/act/1934-05-09/ch263/s1"] ", " ["48 Stat. 670" -> "/us/stat/48/670"] "; " ["Aug. 24, 1935, ch. 641, § 61" -> "/us/act/1935-08-24/ch641/s61"] ", " ["49 Stat. 782" -> "/us/stat/49/782"] ".)"
+  note "/us/usc/t7/s611/note/editorialNotes/nolaw/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1935—Act Aug. 24, 1935, inserted “, potatoes” after “rice” and last sentence defining potatoes."
+    p "1934—Act May 9, 1934, inserted “, sugar beets and sugarcane” after “tobacco”."
+    p "Act Apr. 7, 1934, inserted “, cattle” after “hogs”, “, peanuts” after “tobacco”, “, rye, flax, barley” after “wheat”, and “, grain sorghums” after “field corn”."
+    hash "a6d47bde79feb92906c31d815171fbd81bbbca831c56e4a93b9ccbdbb7a521f2"
+  }
+  definition "/us/usc/t7/s611" {
+    term "basic agricultural commodity"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch26"
+    basis restated
+  }
+  definition "/us/usc/t7/s611" {
+    term "potatoes"
+    kind means
+    words "As used in this chapter"
+    region "/us/usc/t7/ch26"
+    basis restated
+  }
+  layers {
+    operative "c43a60f86aa513e16ed377d3052a95b896a99040c46d0924956620dad6241677"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "19b3ef45376979916a706f2d182bc767d7a5030c13caa841c44f0d1e6b709868"
+  }
+}

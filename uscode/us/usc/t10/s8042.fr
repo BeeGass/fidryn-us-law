@@ -1,0 +1,67 @@
+edition 2
+module "/us/usc/t10/s8042" {
+  within "/us/usc/t10/stC/ptI/ch806"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s8042" section {
+    num "8042" "§ 8042."
+    heading "Headquarters, Marine Corps: general duties"
+    provision "/us/usc/t10/s8042/a" subsection {
+      num "a" "(a)"
+      content "The Headquarters, Marine Corps, shall furnish professional assistance to the Secretary, the Under Secretary, and the Assistant Secretaries of the Navy and to the Commandant of the Marine Corps."
+      hash "95d226140a0a8e9b319e5fc1b1897450c9fd54e39025b2757db8b8d6580324a3"
+    }
+    provision "/us/usc/t10/s8042/b" subsection {
+      num "b" "(b)"
+      chapeau "Under the authority, direction, and control of the Secretary of the Navy, the Headquarters, Marine Corps, shall—"
+      provision "/us/usc/t10/s8042/b/1" paragraph {
+        num "1" "(1)"
+        content "subject to subsections (c) and (d) of " ["section 8014 of this title" -> "/us/usc/t10/s8014"] ", prepare for such employment of the Marine Corps, and for such recruiting, organizing, supplying, equipping (including research and development), training, servicing, mobilizing, demobilizing, administering, and maintaining of the Marine Corps, as will assist in the execution of any power, duty, or function of the Secretary or the Commandant;"
+        hash "d968c149d1ea82bb84bd041d2af7e775f508b637b1c191cb241fcf43daff6829"
+      }
+      provision "/us/usc/t10/s8042/b/2" paragraph {
+        num "2" "(2)"
+        content "investigate and report upon the efficiency of the Marine Corps and its preparation to support military operations by combatant commanders;"
+        hash "75a22381202f6e61ce3c41e17015b4cfd7e3134f8395454b5196bb3acb8c90b7"
+      }
+      provision "/us/usc/t10/s8042/b/3" paragraph {
+        num "3" "(3)"
+        content "prepare detailed instructions for the execution of approved plans and supervise the execution of those plans and instructions;"
+        hash "a058347b96c687049c549b0f981805f3b381bcc4f5fe7d77b78c58756a0c9418"
+      }
+      provision "/us/usc/t10/s8042/b/4" paragraph {
+        num "4" "(4)"
+        content "as directed by the Secretary or the Commandant, coordinate the action of organizations of the Marine Corps; and"
+        hash "019b6cc950970ced1ca7a53b89cb1b7d3fa69d542a02b0295acf2b28a8c4d901"
+      }
+      provision "/us/usc/t10/s8042/b/5" paragraph {
+        num "5" "(5)"
+        content "perform such other duties, not otherwise assigned by law, as may be prescribed by the Secretary."
+        hash "ce3460c45ba221bbf5c4b3bbcad25a65c422e5711e4a9db036018cf21af051f4"
+      }
+      hash "4c1f8b686b3dd24209a753a9255cd85951231ab405e41dc2aa5057b592e43d46"
+    }
+    hash "acaad1a56493b518f70e048f93eb412bc18aed7cf72495ee10a7b9622cab7809"
+  }
+  credit "(Added " ["Pub. L. 99–433, title V, § 513(b)" -> "/us/pl/99/433/tV/s513/b"] ", Oct. 1, 1986, " ["100 Stat. 1052" -> "/us/stat/100/1052"] ", § 5042; renumbered § 8042 and amended " ["Pub. L. 115–232, div. A, title VIII" -> "/us/pl/115/232/dA/tVIII"] ", §§ 807(a)(1), 809(a), Aug. 13, 2018, " ["132 Stat. 1834" -> "/us/stat/132/1834"] ", 1840.)"
+  note "/us/usc/t10/s8042/note/editorialNotes/pl.115.232/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2018—" ["Pub. L. 115–232, § 807(a)(1)" -> "/us/pl/115/232/s807/a/1"] ", renumbered " ["section 5042 of this title" -> "/us/usc/t10/s5042"] " as this section."
+    p "Subsec. (b)(1). " ["Pub. L. 115–232, § 809(a)" -> "/us/pl/115/232/s809/a"] ", substituted “section 8014” for “section 5014”."
+    hash "0b1c2d639c5f2896b67061b71b3ff3af74554e626a1f64460a44741ffa071f16"
+  }
+  note "/us/usc/t10/s8042/note/statutoryNotes/pl.115.232/effective-date-of-2018-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2018 Amendment"
+    p "Amendment by " ["Pub. L. 115–232" -> "/us/pl/115/232"] " effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see " ["section 800 of Pub. L. 115–232" -> "/us/pl/115/232/s800"] ", set out as a note preceding " ["section 3001 of this title" -> "/us/usc/t10/s3001"] "."
+    hash "b88b43ccac2d800f6d6ea8f7af7eed0d8a787e4eecd4afdaf168ca57992c760f"
+  }
+  layers {
+    operative "acaad1a56493b518f70e048f93eb412bc18aed7cf72495ee10a7b9622cab7809"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "cdc6a2c73b85a889fe68a3c0eeb69773a4fb830f1b0a83173e56c1436b377e73"
+  }
+}

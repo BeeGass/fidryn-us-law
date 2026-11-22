@@ -1,0 +1,32 @@
+edition 2
+module "/us/usc/t38/s1940" {
+  within "/us/usc/t38/ptII/ch19/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1940" section {
+    num "1940" "§ 1940."
+    heading "Definition"
+    content "For the purposes of this subchapter, the term “insurance” means United States Government life insurance."
+    hash "5d2e35d2968a86b34892c7e7f642947a21609af8e89ab988d71c8ada6638d375"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1158" -> "/us/stat/72/1158"] ", § 740; renumbered § 1940, " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] ".)"
+  note "/us/usc/t38/s1940/note/editorialNotes/pl.102.83/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 740 of this title" -> "/us/usc/t38/s740"] " as this section."
+    hash "e7e8c50367e6e4a74a69ba9d10331e74769da50478bec90c59db42546ce51037"
+  }
+  definition "/us/usc/t38/s1940" {
+    term "insurance"
+    kind means
+    words "For the purposes of this subchapter"
+    region "/us/usc/t38/ptII/ch19/schII"
+    basis enacted
+  }
+  layers {
+    operative "5d2e35d2968a86b34892c7e7f642947a21609af8e89ab988d71c8ada6638d375"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "88a7a3a796ef02408df487ed6d191b58e125c965ea95c8b2b123ac6f60a548d5"
+  }
+}

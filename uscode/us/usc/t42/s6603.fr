@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t42/s6603" {
+  within "/us/usc/t42/ch79/schI"
+  source "usc42.xml"
+  positive_law false
+  provision "/us/usc/t42/s6603" section {
+    num "6603" "§ 6603."
+    heading "Sense of Congress on innovation acceleration research"
+    provision "/us/usc/t42/s6603/a" subsection {
+      num "a" "(a)"
+      heading "Sense of Congress on support and promotion of innovation in the United States"
+      chapeau "It is the sense of Congress that each Federal research agency should strive to support and promote innovation in the United States through high-risk, high-reward basic research projects that—"
+      provision "/us/usc/t42/s6603/a/1" paragraph {
+        num "1" "(1)"
+        content "meet fundamental technological or scientific challenges;"
+        hash "09d55f2caa31d32bfec88af2e7c0c49660808e918bd9fc81f5f8ebeec53d9cc4"
+      }
+      provision "/us/usc/t42/s6603/a/2" paragraph {
+        num "2" "(2)"
+        content "involve multidisciplinary work; and"
+        hash "14bdda4158dfd1de8438cb4d5ee5a41f97c0669d4c58b65e942d40bba7c15c14"
+      }
+      provision "/us/usc/t42/s6603/a/3" paragraph {
+        num "3" "(3)"
+        content "involve a high degree of novelty."
+        hash "6adbc172bd7281dca290ae6fd555ceb85b3623bf49961abe7136a762ee87336a"
+      }
+      hash "5e2521673e45b9b838c125b4033a3440ee31363ed6516166a703fbf6c8bb4b1b"
+    }
+    provision "/us/usc/t42/s6603/b" subsection {
+      num "b" "(b)"
+      heading "Sense of Congress on setting annual funding goals for basic research"
+      content "It is the sense of Congress that each Executive agency that funds research in science, technology, engineering, or mathematics should set a goal of allocating an appropriate percentage of the annual basic research budget of such agency to funding high-risk, high-reward basic research projects described in subsection (a)."
+      hash "9f3c7ebc4f14e4e3aade2c717e1e5a6d2fbd36e77acd20d9504fc9398c4e16cb"
+    }
+    provision "/us/usc/t42/s6603/c" subsection {
+      num "c" "(c)"
+      heading "Definitions"
+      chapeau "In this section:"
+      provision "/us/usc/t42/s6603/c/1" paragraph {
+        num "1" "(1)"
+        heading "Basic research"
+        content "The term “basic research” has the meaning given such term in the Office of Management and Budget Circular No. A–11."
+        hash "c85c702ab63bc6e5ef9d50c466937fa78411d397c5359752102450aae22ee5be"
+      }
+      provision "/us/usc/t42/s6603/c/2" paragraph {
+        num "2" "(2)"
+        heading "Executive agency"
+        content "The term “Executive agency” has the meaning given such term in " ["section 105 of title 5" -> "/us/usc/t5/s105"] "."
+        hash "ee0d7c75c92c3a4e19ae3c76975c0c7c8e1809db4e88a9efe4ec17329391aef1"
+      }
+      hash "8c7f4f596c9ac916ac6d4062984c22608519e7d608cbd78ef57a543da826328a"
+    }
+    hash "e5c5c420200c894843cf17c4219be4454649e2a4d43806118406a10f39eaafa5"
+  }
+  credit "(" ["Pub. L. 110–69, title I, § 1008" -> "/us/pl/110/69/tI/s1008"] ", Aug. 9, 2007, " ["121 Stat. 581" -> "/us/stat/121/581"] "; " ["Pub. L. 114–329, title II, § 204(a)(2)" -> "/us/pl/114/329/tII/s204/a/2"] ", Jan. 6, 2017, " ["130 Stat. 2998" -> "/us/stat/130/2998"] ".)"
+  note "/us/usc/t42/s6603/note/editorialNotes/nolaw/codification" editorial {
+    group editorialNotes
+    topic "codification"
+    heading "Codification"
+    p "Section was enacted as part of the America COMPETES Act, also known as the America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Act, and not as part of the National Science and Technology Policy, Organization, and Priorities Act of 1976 which comprises this chapter."
+    hash "054c9185ae9181dea3ccb884903eca08321fe9b5df11aef486d475b83b2bb045"
+  }
+  note "/us/usc/t42/s6603/note/editorialNotes/pl.114.329/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Subsecs. (c), (d). " ["Pub. L. 114–329" -> "/us/pl/114/329"] " redesignated subsec. (d) as (c) and struck out former subsec. (c) which related to annual reports to Congress."
+    hash "a5192b1b2ce9017a0931a7b00ad04ac47e5b62ff84d5609e2a6e066b43031cf4"
+  }
+  definition "/us/usc/t42/s6603/c/1" {
+    term "basic research"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t42/s6603"
+    basis restated
+    borrowed_words "the Office of Management and Budget Circular No. A–11"
+  }
+  definition "/us/usc/t42/s6603/c/2" {
+    term "Executive agency"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t42/s6603"
+    basis restated
+    borrowed_from "/us/usc/t5/s105"
+  }
+  layers {
+    operative "e5c5c420200c894843cf17c4219be4454649e2a4d43806118406a10f39eaafa5"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "b4acae9c1f94fb0e0bc53442fdf11299d8816b89db6554fe05eee2db9c388e02"
+  }
+}

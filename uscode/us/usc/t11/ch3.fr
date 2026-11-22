@@ -1,0 +1,29 @@
+edition 2
+module "/us/usc/t11/ch3" {
+  within "/us/usc/t11"
+  source "usc11.xml"
+  positive_law true
+  container "/us/usc/t11/ch3" chapter {
+    num "3" "CHAPTER 3—"
+    heading "CASE ADMINISTRATION"
+    member "/us/usc/t11/ch3/schI"
+    member "/us/usc/t11/ch3/schII"
+    member "/us/usc/t11/ch3/schIII"
+    member "/us/usc/t11/ch3/schIV"
+    hash "7c7c69f4f49df68eca1007a503c86351bf1ddc02b6febf2c960e9a17e799cf4b"
+  }
+  note "/us/usc/t11/ch3/note/editorialNotes/pl.111.327/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2010—" ["Pub. L. 111–327, § 2(a)(49)" -> "/us/pl/111/327/s2/a/49"] ", Dec. 22, 2010, " ["124 Stat. 3562" -> "/us/stat/124/3562"] ", inserted “patient care” before “ombudsman” in item 333."
+    p "2005—" ["Pub. L. 109–8, title II, § 232(c)" -> "/us/pl/109/8/tII/s232/c"] ", title IV, § 434(a)(2), title VII, § 719(a)(2), title VIII, § 802(d)(4), title XI, §§ 1102(b), 1104(a)(2), Apr. 20, 2005, " ["119 Stat. 74" -> "/us/stat/119/74"] ", 111, 133, 146, 190, 192, added items 308, 332, 333, and 351, substituted “Special provisions related to the treatment of State and local taxes” for “Special tax provisions” in item 346, and struck out item 304 “Cases ancillary to foreign proceedings”."
+    p "1986—" ["Pub. L. 99–554, title II, § 205(b)" -> "/us/pl/99/554/tII/s205/b"] ", Oct. 27, 1986, " ["100 Stat. 3098" -> "/us/stat/100/3098"] ", added item 307."
+    hash "8f1c77bd30934a2f262c3ecc859091258b10021c2ac6078c15721c10407a2313"
+  }
+  layers {
+    operative "7c7c69f4f49df68eca1007a503c86351bf1ddc02b6febf2c960e9a17e799cf4b"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "d0ef6b9498085808016fe6051f54c1366d39b953d22c20a981a814e1277d77c1"
+  }
+}

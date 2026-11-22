@@ -1,0 +1,61 @@
+edition 2
+module "/us/usc/t26/s7522" {
+  within "/us/usc/t26/stF/ch77"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s7522" section {
+    num "7522" "§ 7522."
+    heading "Content of tax due, deficiency, and other notices"
+    provision "/us/usc/t26/s7522/a" subsection {
+      num "a" "(a)"
+      heading "General rule"
+      content "Any notice to which this section applies shall describe the basis for, and identify the amounts (if any) of, the tax due, interest, additional amounts, additions to the tax, and assessable penalties included in such notice. An inadequate description under the preceding sentence shall not invalidate such notice."
+      hash "a2360d6aadbdb0b74f03310243732bb0097e49675315475320e7155dbc5e1a17"
+    }
+    provision "/us/usc/t26/s7522/b" subsection {
+      num "b" "(b)"
+      heading "Notices to which section applies"
+      chapeau "This section shall apply to—"
+      provision "/us/usc/t26/s7522/b/1" paragraph {
+        num "1" "(1)"
+        content "any tax due notice or deficiency notice described in section 6155, 6212, or 6303,"
+        hash "2a2edd9a360abe8ae21ce874580c69cb2948abf56a03183fe93607bcaceb301f"
+      }
+      provision "/us/usc/t26/s7522/b/2" paragraph {
+        num "2" "(2)"
+        content "any notice generated out of any information return matching program, and"
+        hash "922b55cd5a3d72ecfee65bf59d234c5d3051bea9ef59852b99662916db165baf"
+      }
+      provision "/us/usc/t26/s7522/b/3" paragraph {
+        num "3" "(3)"
+        content "the 1st letter of proposed deficiency which allows the taxpayer an opportunity for administrative review in the Internal Revenue Service Independent Office of Appeals."
+        hash "0c19012f37880cd2d1d46426b5085f0bc69b46822264b052a3dac3c27562bbc3"
+      }
+      hash "5e60c26898c2bcf9d8be3ee6b4fabf921802662e993355244edecb198fac67a3"
+    }
+    hash "05e53541f0f2340fe39c5301947206030b211d9d545533fe585a89e3a9178912"
+  }
+  credit "(Added " ["Pub. L. 100–647, title VI, § 6233(a)" -> "/us/pl/100/647/tVI/s6233/a"] ", Nov. 10, 1988, " ["102 Stat. 3735" -> "/us/stat/102/3735"] ", § 7521; renumbered § 7522, " ["Pub. L. 101–508, title XI, § 11704(a)(30)" -> "/us/pl/101/508/tXI/s11704/a/30"] ", Nov. 5, 1990, " ["104 Stat. 1388–519" -> "/us/stat/104/1388-519"] "; amended " ["Pub. L. 116–25, title I, § 1001(b)(1)(I)" -> "/us/pl/116/25/tI/s1001/b/1/I"] ", July 1, 2019, " ["133 Stat. 985" -> "/us/stat/133/985"] ".)"
+  note "/us/usc/t26/s7522/note/editorialNotes/pl.116.25/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2019—Subsec. (b)(3). " ["Pub. L. 116–25" -> "/us/pl/116/25"] " substituted “Internal Revenue Service Independent Office of Appeals” for “Internal Revenue Service Office of Appeals”."
+    hash "32d358ac9f13179c5b6e21a29e87e61f9d045fbd26e861e361812d4bc873f512"
+  }
+  note "/us/usc/t26/s7522/note/statutoryNotes/pl.100.647/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 100–647, title VI, § 6233(c)" -> "/us/pl/100/647/tVI/s6233/c"] ", Nov. 10, 1988, " ["102 Stat. 3735" -> "/us/stat/102/3735"] ", provided that:"
+    quoted "/us/pl/100/647/tVI/s6233/c" {
+      p "“The amendments made by this section [enacting this section] shall apply to mailings made on or after January 1, 1990.”"
+    }
+    hash "2ecab575288d4fc281d7e11ca46b2884bfd2472bcb1934bf82d79930b09047ec"
+  }
+  layers {
+    operative "05e53541f0f2340fe39c5301947206030b211d9d545533fe585a89e3a9178912"
+    enacted "f5da5da4400226c8487ab37719703792a71e7354b4f92407edf1b504d63b68f2"
+    editorial "bcf3f8cecab5031321b87aff562e012ec8f8d56447fc263d35a9ae1215e2d982"
+  }
+}

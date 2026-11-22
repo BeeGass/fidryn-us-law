@@ -1,0 +1,35 @@
+edition 2
+module "/us/usc/t10/stA/ptI/ch22" {
+  within "/us/usc/t10/stA/ptI"
+  source "usc10.xml"
+  positive_law true
+  container "/us/usc/t10/stA/ptI/ch22" chapter {
+    num "22" "CHAPTER 22—"
+    heading "NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY"
+    member "/us/usc/t10/stA/ptI/ch22/schI"
+    member "/us/usc/t10/stA/ptI/ch22/schII"
+    member "/us/usc/t10/stA/ptI/ch22/schIII"
+    member "/us/usc/t10/stA/ptI/ch22/schIV"
+    hash "9bd01d1cde78b9b4250324b8111f7ac7725370aabfd0e4f60f5898099e82713d"
+  }
+  note "/us/usc/t10/stA/ptI/ch22/note/editorialNotes/nolaw/prior-provisions" editorial {
+    group editorialNotes
+    topic "priorProvisions"
+    heading "Prior Provisions"
+    p "A prior chapter 22 was renumbered chapter 23 of this title."
+    hash "ccab21ba877fcf2935d8692d4f49c90bb2524a17aff4a106aa08a2d8c3ed137c"
+  }
+  note "/us/usc/t10/stA/ptI/ch22/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—" ["Pub. L. 116–283, div. A, title XVI, § 1621(g)(2)" -> "/us/pl/116/283/dA/tXVI/s1621/g/2"] ", Jan. 1, 2021, " ["134 Stat. 4054" -> "/us/stat/134/4054"] ", substituted “Geomatics” for “Geodetic” in item for subchapter II."
+    p "2003—" ["Pub. L. 108–136, div. A, title IX, § 921(d)(1)" -> "/us/pl/108/136/dA/tIX/s921/d/1"] ", Nov. 24, 2003, " ["117 Stat. 1568" -> "/us/stat/117/1568"] ", substituted “NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY” FOR “NATIONAL IMAGERY AND MAPPING AGENCY” in chapter heading."
+    hash "be5431c022049a50e5c1cd3f2fdea1ed36fc70cddb3085766a74cd291a0c30da"
+  }
+  layers {
+    operative "9bd01d1cde78b9b4250324b8111f7ac7725370aabfd0e4f60f5898099e82713d"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "8b4793f088eac4fb2f0a5f364a20839ebc95a470169f8ded59aef72221bb687f"
+  }
+}

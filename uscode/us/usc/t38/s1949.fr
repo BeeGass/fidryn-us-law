@@ -1,0 +1,69 @@
+edition 2
+module "/us/usc/t38/s1949" {
+  within "/us/usc/t38/ptII/ch19/schII"
+  source "usc38.xml"
+  positive_law true
+  provision "/us/usc/t38/s1949" section {
+    num "1949" "§ 1949."
+    heading "Beneficiaries"
+    provision "/us/usc/t38/s1949/a" subsection {
+      num "a" "(a)"
+      heading "Designation.—"
+      content "A person who enrolls in United States Government life insurance may designate a beneficiary of the insurance policy. Subject to regulations, the insured person shall at all times have the right to change the beneficiary or beneficiaries of a United States Government life insurance policy without the consent of such beneficiary or beneficiaries."
+      hash "9cd19ecec42ce5e2d7390438a866c2dd506b9d713dde1ab7a5a5e9874de388b8"
+    }
+    provision "/us/usc/t38/s1949/b" subsection {
+      num "b" "(b)"
+      heading "Determination in Cases of Non-Designation.—"
+      chapeau "If a person enrolled in United States Government life insurance does not designate a beneficiary under subsection (a) before the insured person dies, or if a designated beneficiary predeceases the insured person, the Secretary shall determine the beneficiary in the following order:"
+      provision "/us/usc/t38/s1949/b/1" paragraph {
+        num "1" "(1)"
+        content "The surviving spouse of the insured person."
+        hash "395b203f5d4fcae108e7211399fd004a740f31cf43fbc9183eb37deacf16e636"
+      }
+      provision "/us/usc/t38/s1949/b/2" paragraph {
+        num "2" "(2)"
+        content "The children of the insured person and descendants of deceased children by representation."
+        hash "be669fa27b1efb60c8354c53b644f742da6680125bdd2bed450a14d25c8272b5"
+      }
+      provision "/us/usc/t38/s1949/b/3" paragraph {
+        num "3" "(3)"
+        content "The parents of the insured person or the survivors of the parents."
+        hash "411fec480ff418da51555f5005562a39ae7e1c82f6d169931ba8c9982d24ae07"
+      }
+      provision "/us/usc/t38/s1949/b/4" paragraph {
+        num "4" "(4)"
+        content "The duly appointed executor or administrator of the estate of the insured person."
+        hash "4faf0a4bb17699740921133f9f34d2acc90bdaffaf6b4bf3f76729a11a250fd3"
+      }
+      provision "/us/usc/t38/s1949/b/5" paragraph {
+        num "5" "(5)"
+        content "Other next of kin of the insured person entitled under the laws of domicile of the insured person at the time of the death of the insured person."
+        hash "ed0d7d337c31a428a7aefaa054e50b87e2ed17a5028cda436ba6911c2cee350c"
+      }
+      hash "51436fc045a5f9557e7aaa7fe7892f807379583113d6e1bae3dc5c0fdede56f0"
+    }
+    hash "295af2d9f4b08b36f70519fa974b48e6561ee593d2f68019d1fc9143d48234bb"
+  }
+  credit "(" ["Pub. L. 85–857" -> "/us/pl/85/857"] ", Sept. 2, 1958, " ["72 Stat. 1160" -> "/us/stat/72/1160"] ", § 749; renumbered § 1949, " ["Pub. L. 102–83, § 5(a)" -> "/us/pl/102/83/s5/a"] ", Aug. 6, 1991, " ["105 Stat. 406" -> "/us/stat/105/406"] "; amended " ["Pub. L. 117–313, § 3(b)(1)" -> "/us/pl/117/313/s3/b/1"] ", Dec. 27, 2022, " ["136 Stat. 4400" -> "/us/stat/136/4400"] ".)"
+  note "/us/usc/t38/s1949/note/editorialNotes/pl.117.313/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2022—" ["Pub. L. 117–313" -> "/us/pl/117/313"] " amended section generally. Prior to amendment, text read as follows: “Subject to regulations, the insured shall at all times have the right to change the beneficiary or beneficiaries of a United States Government life insurance policy without the consent of such beneficiary or beneficiaries.”"
+    p "1991—" ["Pub. L. 102–83" -> "/us/pl/102/83"] " renumbered " ["section 749 of this title" -> "/us/usc/t38/s749"] " as this section."
+    hash "66fb4d10866723fc44b02a81dedd99deb127ecc4bb7c54b1ba737a5ee485f5a5"
+  }
+  note "/us/usc/t38/s1949/note/statutoryNotes/pl.117.313/effective-date-of-2022-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 2022 Amendment"
+    p "Amendment by " ["Pub. L. 117–313" -> "/us/pl/117/313"] " applicable with respect to the death of an insured person occurring on or after the date that is two years before Dec. 27, 2022, see " ["section 3(c) of Pub. L. 117–313" -> "/us/pl/117/313/s3/c"] ", set out as a note under " ["section 1917 of this title" -> "/us/usc/t38/s1917"] "."
+    hash "402ce3b186b95feb63c7c00987a016f74d5a6f53a1a26568fe5e311a5614a1c2"
+  }
+  layers {
+    operative "295af2d9f4b08b36f70519fa974b48e6561ee593d2f68019d1fc9143d48234bb"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "4953cd56a89a81bcf90eaeb7f0fc629683327df5d78d74c79188f4de2d4851d2"
+  }
+}

@@ -1,0 +1,92 @@
+edition 2
+module "/us/usc/t10/s9594" {
+  within "/us/usc/t10/stD/ptIV/ch967"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s9594" section {
+    num "9594" "§ 9594."
+    heading "Department of the Air Force Military History Institute: fee for providing historical information to the public"
+    provision "/us/usc/t10/s9594/a" subsection {
+      num "a" "(a)"
+      heading "Authority.—"
+      content "Except as provided in subsection (b), the Secretary of the Air Force may charge a person a fee for providing the person with information from the United States Department of the Air Force Military History Institute that is requested by that person."
+      hash "20f490bbb887203fecb2959d894c8534bd70c48774c8194aa749207e942a2928"
+    }
+    provision "/us/usc/t10/s9594/b" subsection {
+      num "b" "(b)"
+      heading "Exceptions.—"
+      chapeau "A fee may not be charged under this section—"
+      provision "/us/usc/t10/s9594/b/1" paragraph {
+        num "1" "(1)"
+        content "to a person for information that the person requests to carry out a duty as a member of the armed forces or an officer or employee of the United States; or"
+        hash "e212d709b84889e63e4ec371f5cf01e851a86b143fd0acfa3f3966e689a63e04"
+      }
+      provision "/us/usc/t10/s9594/b/2" paragraph {
+        num "2" "(2)"
+        content "for a release of information under " ["section 552 of title 5" -> "/us/usc/t5/s552"] "."
+        hash "8a4609725592bff4947ba034c37fdac8637ad671f80568a6967dcf7bec225ebc"
+      }
+      hash "b01bbf1fc398afd223ce32355cc254b18171a7a3f0b8ffe2b824ef5992be87d6"
+    }
+    provision "/us/usc/t10/s9594/c" subsection {
+      num "c" "(c)"
+      heading "Limitation on Amount.—"
+      content "A fee charged for providing information under this section may not exceed the cost of providing the information."
+      hash "92bcd0121b2dc1757ce489c902f76f96c03a65d03d7626c479dfa1a789bdd1ea"
+    }
+    provision "/us/usc/t10/s9594/d" subsection {
+      num "d" "(d)"
+      heading "Retention of Fees.—"
+      content "Amounts received under subsection (a) for providing information in any fiscal year shall be credited to the appropriation or appropriations charged the costs of providing information to the public from the United States Department of the Air Force Military History Institute during that fiscal year."
+      hash "fd5282cd8c29d061ac438ee233ea161ca841530515f3b4dcc705904616768abe"
+    }
+    provision "/us/usc/t10/s9594/e" subsection {
+      num "e" "(e)"
+      heading "Definitions.—"
+      chapeau "In this section:"
+      provision "/us/usc/t10/s9594/e/1" paragraph {
+        num "1" "(1)"
+        content "The term “United States Department of the Air Force Military History Institute” means the archive for historical records and materials of the Air Force and the Space Force that the Secretary of the Air Force designates as the primary archive for such records and materials."
+        hash "f06ff34f562d47a9981e1e8b7348ea89c50aba54bb08e216c20ba43c8c662704"
+      }
+      provision "/us/usc/t10/s9594/e/2" paragraph {
+        num "2" "(2)"
+        content "The terms “officer of the United States” and “employee of the United States” have the meanings given the terms “officer” and “employee”, respectively, in sections 2104 and 2105, respectively, of title 5."
+        hash "a709b0d29027e40b08edceff8d48ac456f635b4d1244be282d967038b3492a90"
+      }
+      hash "890bbbe767b06a5a2e9855432b11567a6bbc54c6e1daa2aac1e37e3ff9c82ec2"
+    }
+    hash "b01c9c97b204ab393edb94496b1905e11887f411ccc68ca43661f0df2ecffb63"
+  }
+  credit "(Added " ["Pub. L. 106–398, § 1 [[div. A]" -> "/us/pl/106/398/s1/dA"] ", title X, § 1085(c)(1)], Oct. 30, 2000, " ["114 Stat. 1654" -> "/us/stat/114/1654"] ", 1654A–289; amended " ["Pub. L. 116–283, div. A, title IX, § 923(e)(8)(A)" -> "/us/pl/116/283/dA/tIX/s923/e/8/A"] ", (B), Jan. 1, 2021, " ["134 Stat. 3816" -> "/us/stat/134/3816"] ".)"
+  note "/us/usc/t10/s9594/note/editorialNotes/pl.116.283/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2021—" ["Pub. L. 116–283, § 923(e)(8)(B)" -> "/us/pl/116/283/s923/e/8/B"] ", amended section catchline generally. Prior to amendment, catchline read as follows: “Air Force Military History Institute: fee for providing historical information to the public”."
+    p "Subsecs. (a), (d). " ["Pub. L. 116–283, § 923(e)(8)(A)(i)" -> "/us/pl/116/283/s923/e/8/A/i"] ", inserted “Department of the” before “Air Force Military History”."
+    p "Subsec. (e)(1). " ["Pub. L. 116–283, § 923(e)(8)(A)(ii)" -> "/us/pl/116/283/s923/e/8/A/ii"] ", inserted “Department of the” before “Air Force Military History” and “and the Space Force” after “materials of the Air Force”."
+    hash "e77dabba60eb0198ac3d50dee599dd7d862c85ab39c3b937ece81b19e9536f68"
+  }
+  definition "/us/usc/t10/s9594/e/1" {
+    term "United States Department of the Air Force Military History Institute"
+    kind means
+    words "In this section"
+    region "/us/usc/t10/s9594"
+    basis enacted
+  }
+  definition "/us/usc/t10/s9594/e/2" {
+    term "officer of the United States"
+    term "employee of the United States"
+    kind borrowed
+    words "In this section"
+    region "/us/usc/t10/s9594"
+    basis enacted
+    borrowed_words "sections 2104 and 2105, respectively, of title 5"
+  }
+  layers {
+    operative "b01c9c97b204ab393edb94496b1905e11887f411ccc68ca43661f0df2ecffb63"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "bcedb66de34ba659fb11baa1ea07422119fd4e00d98210173befb4b160bcfe53"
+  }
+}

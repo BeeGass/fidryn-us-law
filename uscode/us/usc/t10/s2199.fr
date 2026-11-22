@@ -1,0 +1,78 @@
+edition 2
+module "/us/usc/t10/s2199" {
+  within "/us/usc/t10/stA/ptIII/ch111"
+  source "usc10.xml"
+  positive_law true
+  provision "/us/usc/t10/s2199" section {
+    num "2199" "§ 2199."
+    heading "Definitions"
+    chapeau "In this chapter:"
+    provision "/us/usc/t10/s2199/1" paragraph {
+      num "1" "(1)"
+      content "The term “defense laboratory” means a laboratory operated by the Department of Defense or owned by the Department of Defense and operated by a contractor or a facility of a Defense Agency at which research and development activities are conducted."
+      hash "db07ddbd75858bf204f709ba86207bc8ce96f3d597ce9abd8c72951919ba3a91"
+    }
+    provision "/us/usc/t10/s2199/2" paragraph {
+      num "2" "(2)"
+      content "The term “institution of higher education” has the meaning given such term in section 101 of the Higher Education Act of 1965."
+      hash "328845516b78043de339950c3237187774c71dd8377d1d7e1990847385229609"
+    }
+    provision "/us/usc/t10/s2199/3" paragraph {
+      num "3" "(3)"
+      content "The term “regional center for the transfer of manufacturing technology” means a manufacturing extension center for the transfer of manufacturing technology and best business practices referred to in section 25(b) of the National Institute of Standards and Technology Act (" ["15 U.S.C. 278k" -> "/us/usc/t15/s278k"] ")."
+      hash "de791cfda42d697125b2650c975d1d1930d53a0e75e199d917f2780459c854dd"
+    }
+    hash "7d5a3cdd89ce7e908dfff42548ad3b0e8dd247fac98f48f70b722e3f65697699"
+  }
+  credit "(Added " ["Pub. L. 102–190, div. A, title VIII, § 825(a)(1)" -> "/us/pl/102/190/dA/tVIII/s825/a/1"] ", Dec. 5, 1991, " ["105 Stat. 1441" -> "/us/stat/105/1441"] "; amended " ["Pub. L. 105–244, title I, § 102(a)(2)(B)" -> "/us/pl/105/244/tI/s102/a/2/B"] ", Oct. 7, 1998, " ["112 Stat. 1617" -> "/us/stat/112/1617"] "; " ["Pub. L. 114–329, title V, § 501(e)(1)" -> "/us/pl/114/329/tV/s501/e/1"] ", Jan. 6, 2017, " ["130 Stat. 3032" -> "/us/stat/130/3032"] ".)"
+  note "/us/usc/t10/s2199/note/editorialNotes/nolaw/references-in-text" editorial {
+    group editorialNotes
+    topic "referencesInText"
+    heading "References in Text"
+    p "Section 101 of the Higher Education Act of 1965, referred to in par. (2), is classified to " ["section 1001 of Title 20" -> "/us/usc/t20/s1001"] ", Education."
+    hash "cc50f5e8b78f35db6f69535c5294ae741d9b8f111ddb8d91c3ebf8a7fa9c3796"
+  }
+  note "/us/usc/t10/s2199/note/editorialNotes/pl.114.329/amendments" editorial {
+    group editorialNotes
+    topic "amendments"
+    heading "Amendments"
+    p "2017—Par. (3). " ["Pub. L. 114–329, § 501(e)(1)(B)" -> "/us/pl/114/329/s501/e/1/B"] ", (C), inserted “and best business practices” before “referred” and substituted “section 25(b)” for “section 25(a)”."
+    p ["Pub. L. 114–329, § 501(e)(1)(A)" -> "/us/pl/114/329/s501/e/1/A"] ", which directed substitution of “manufacturing extension center” for “regional center”, was executed by making the substitution after “means a” outside of the defined term, to reflect the probable intent of Congress."
+    p "1998—Par. (2). " ["Pub. L. 105–244" -> "/us/pl/105/244"] " substituted “section 101 of the Higher Education Act of 1965” for “section 1201(a) of the Higher Education Act of 1965 (" ["20 U.S.C. 1141(a)" -> "/us/usc/t20/s1141/a"] ")”."
+    hash "976b69ed8c4bfedb223c49859a73bfa036be75c99df6f494215a0b21510ef66a"
+  }
+  note "/us/usc/t10/s2199/note/statutoryNotes/pl.105.244/effective-date-of-1998-amendment" editorial {
+    group statutoryNotes
+    topic "effectiveDateOfAmendment"
+    heading "Effective Date of 1998 Amendment"
+    p "Amendment by " ["Pub. L. 105–244" -> "/us/pl/105/244"] " effective Oct. 1, 1998, except as otherwise provided in " ["Pub. L. 105–244" -> "/us/pl/105/244"] ", see " ["section 3 of Pub. L. 105–244" -> "/us/pl/105/244/s3"] ", set out as a note under " ["section 1001 of Title 20" -> "/us/usc/t20/s1001"] ", Education."
+    hash "ae84f36a2af14fcd0ccd56f7f8aea6ccca2841b49b2b1695a862c46d3e88f30f"
+  }
+  definition "/us/usc/t10/s2199/1" {
+    term "defense laboratory"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch111"
+    basis enacted
+  }
+  definition "/us/usc/t10/s2199/2" {
+    term "institution of higher education"
+    kind borrowed
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch111"
+    basis enacted
+    borrowed_words "section 101 of the Higher Education Act of 1965"
+  }
+  definition "/us/usc/t10/s2199/3" {
+    term "regional center for the transfer of manufacturing technology"
+    kind means
+    words "In this chapter"
+    region "/us/usc/t10/stA/ptIII/ch111"
+    basis enacted
+  }
+  layers {
+    operative "7d5a3cdd89ce7e908dfff42548ad3b0e8dd247fac98f48f70b722e3f65697699"
+    enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
+    editorial "454ed8a134e2753dc832444388cd24ae4d18054d87092a8930f8d9e73ac5a9b8"
+  }
+}
