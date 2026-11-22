@@ -1,0 +1,84 @@
+edition 2
+module "/us/usc/t26/s139M" {
+  within "/us/usc/t26/stA/ch1/schB/ptIII"
+  source "usc26.xml"
+  positive_law false
+  provision "/us/usc/t26/s139M" section {
+    num "139M" "§ 139M."
+    heading "Compensation for losses or damages resulting from certain wildfires"
+    provision "/us/usc/t26/s139M/a" subsection {
+      num "a" "(a)"
+      heading "In general"
+      content "Gross income shall not include any amount received by an individual as a qualified wildfire relief payment."
+      hash "3c3ce79026f74b1ff2ebdde3fbcfc367072d12b3fdd535a20cc7e25d9b5f16fc"
+    }
+    provision "/us/usc/t26/s139M/b" subsection {
+      num "b" "(b)"
+      heading "Qualified wildfire relief payment"
+      chapeau "For purposes of this section—"
+      provision "/us/usc/t26/s139M/b/1" paragraph {
+        num "1" "(1)"
+        heading "In general"
+        content "The term “qualified wildfire relief payment” means any amount received by or on behalf of an individual as compensation for losses, expenses, or damages (including compensation for additional living expenses, lost wages (other than compensation for lost wages paid by the employer which would have otherwise paid such wages), personal injury, death, or emotional distress) incurred as a result of a qualified wildfire disaster, but only to the extent the losses, expenses, or damages compensated by such payment are not compensated for by insurance or otherwise."
+        hash "8c7b9c1a84e305ee76573d55e2095a6fd8cab95b7d89455012ac43a7d0b60bdc"
+      }
+      provision "/us/usc/t26/s139M/b/2" paragraph {
+        num "2" "(2)"
+        heading "Qualified wildfire disaster"
+        content "The term “qualified wildfire disaster” means any Federally" mark "1" 1 " declared disaster (as defined in section 165(i)(5)(A)) declared after December 31, 2014, and before January 1, 2027, as a result of any forest or range fire."
+        hash "4529f9d547a0138e2e49403ea1227f406166fff8ec853d7eca4c22467c777497"
+      }
+      hash "b68d90bb9262c620f80d516e9c0a7d35574f28831bb80a5953a485874058e99e"
+    }
+    provision "/us/usc/t26/s139M/c" subsection {
+      num "c" "(c)"
+      heading "Denial of double benefit"
+      chapeau "Notwithstanding any other provision of this title—"
+      provision "/us/usc/t26/s139M/c/1" paragraph {
+        num "1" "(1)"
+        content "no deduction or credit shall be allowed (to the individual for whose benefit a qualified wildfire relief payment is made) for, or by reason of, any expenditure to the extent of the amount excluded under this section with respect to such expenditure, and"
+        hash "93648d7366f9d89d315127e52c446ad7329a8e3bb4f4da220e2ee95593eff2e5"
+      }
+      provision "/us/usc/t26/s139M/c/2" paragraph {
+        num "2" "(2)"
+        content "no increase in the basis or adjusted basis of any property shall result from any amount excluded under this section with respect to such property."
+        hash "4e8a6ae4a60705d6cdc3862418cc62c6e1c89bbcc16ca76124df940ca2e09b91"
+      }
+      hash "0d558ff8b0aab6ab075be891be4fbab74758c4426cda04f921150ace04fc42a9"
+    }
+    hash "cc68fbb8af5d4e6004857d7328135c724599cfdcef99b4182a3a5385ffbe93e6"
+  }
+  credit "(Added " ["Pub. L. 119–108, § 3(a)" -> "/us/pl/119/108/s3/a"] ", Sept. 11, 2026, " ["140 Stat. 1020" -> "/us/stat/140/1020"] ".)"
+  note "/us/usc/t26/s139M/note/statutoryNotes/pl.119.108/effective-date" enacted {
+    group statutoryNotes
+    topic "effectiveDate"
+    heading "Effective Date"
+    p ["Pub. L. 119–108, § 3(c)" -> "/us/pl/119/108/s3/c"] ", Sept. 11, 2026, " ["140 Stat. 1021" -> "/us/stat/140/1021"] ", provided that:"
+    quoted "/us/pl/119/108/s3/c" {
+      p "“The amendments made by this section [enacting this section] shall apply to payments received in taxable years beginning after December 31, 2025.”"
+    }
+    hash "bb18519cccfdfeb784ea37eb2eb243fba19b2b52d72c669347df4126eb29ebab"
+  }
+  footnote 1 "1" {
+    p "So in original. Probably should not be capitalized."
+  }
+  definition "/us/usc/t26/s139M/b/1" {
+    term "qualified wildfire relief payment"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s139M"
+    basis restated
+  }
+  definition "/us/usc/t26/s139M/b/2" {
+    term "qualified wildfire disaster"
+    kind means
+    words "For purposes of this section"
+    region "/us/usc/t26/s139M"
+    basis restated
+  }
+  layers {
+    operative "cc68fbb8af5d4e6004857d7328135c724599cfdcef99b4182a3a5385ffbe93e6"
+    enacted "418a853fd986d21185a8c735d74d415d7db1923c8a7d850e10c31c11ba0119e1"
+    editorial "c1c7f79ffb7ea5661b3bd891f73e581a1172842a13198c2ba1e23eac88f05ac0"
+  }
+}
