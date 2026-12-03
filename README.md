@@ -23,6 +23,7 @@ on December 2, 2026 in America/New_York.
 | `encodings/` | Curated workspace with three pending bindings to imported provisions |
 | `review/definitions/` | Original definition samples, machine readings, estimates, and their recorded review status |
 | `review/releases/119-149.json` | Source identity and validation receipt for the current import |
+| [Federal source snapshots](review/sources/README.md) | Verified regulation title files and slip-law archives awaiting module import |
 
 The 119-149 ledger records the following counts from the publisher's
 all-title archive, which contains 58 XML members.
