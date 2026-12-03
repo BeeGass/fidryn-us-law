@@ -1,0 +1,82 @@
+{
+  "release": "119-149",
+  "publication_date": "2026-11-23",
+  "validated_at": "2026-12-03T00:58:26.999023Z",
+  "compiler": {
+    "version": "0.3.1",
+    "commit": "b0611910ad292a9ebf0f710a1803371eb37f4fdd",
+    "binary_sha256": "e2b1c6d10fe3c17dc9f5e39b463bbd830bd87964c828adc67c893d20028184af",
+    "helper_sha256": {
+      "tools/fetch_uscode.py": "a4db207f8aff190dec0648cf7d9f6e468577b9cdea047e34558a8189ef88457a",
+      "tools/replay_uscode.py": "f45f44e1797f5e44a83c59bc2d0f30c3d66f32210c0dd949b36bb1c2f33fd533",
+      "conformance/uslm_text.py": "4b4f55e33031c7c8edaffe37304df247d292a292aeb05aa7974544c7ab019e22",
+      "conformance/uslm_common.py": "163e497462824ca61bce1bde1470fea8fc4d5d9603be274d2b1b63bd906f3c1f",
+      "conformance/usc_profile.py": "379472afd05cb384ec7b6f68d2d107c5aac549454856c479f104cd52dbc94064",
+      "tools/check-law-repository.sh": "49a8944112629c83339cdb331f8ee5b472d175b5015091c35d48445a8366a4f7"
+    }
+  },
+  "archive": {
+    "file": "xml_uscAll@119-149.zip",
+    "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_uscAll@119-149.zip",
+    "retrieved_at": "2026-12-03T00:48:34Z",
+    "bytes": 108721893,
+    "blake3": "1cbb5bd9ec460f3d5912d9527fbd818998ea7739a3f07abae71214f2d2c1a210",
+    "sha256": "7ead045c77299322311192edd8c93d282af0ba1634f9721600d81128e6e7d0b0"
+  },
+  "xml_members": 58,
+  "generated_check": {
+    "modules": 70795,
+    "errors": 0,
+    "warnings": 0
+  },
+  "independent_reading": {
+    "text_records_compared": 1015428,
+    "text_records_equal": true,
+    "tables_of_contents_import": 3303,
+    "tables_of_contents_profile": 3303
+  },
+  "release_commit": "55484a79053a0101863f3d3ff5fe3702bca2a7ba",
+  "commit_message_matches_generated_change_set": true,
+  "workspace_lock_blake3": "5faedb8f3633e11e075184dfead80ba5dda9e025259df29f0077773e15e42445",
+  "review_status": {
+    "curated_bindings": "pending",
+    "definition_sample_human_review": "pending"
+  },
+  "replay_method": {
+    "release_list_extension": [
+      "119-149"
+    ],
+    "steps": [
+      "unchanged",
+      "fetch",
+      "ingest",
+      "check",
+      "complete_import",
+      "readings",
+      "change_set",
+      "write_state",
+      "replace_workspace"
+    ],
+    "commit": "Signed commit preserving the generated change-set message byte for byte"
+  },
+  "law_repository_check": {
+    "passed": true,
+    "workspaces": {
+      "uscode": {
+        "modules": 70795,
+        "errors": 0,
+        "warnings": 0
+      },
+      "encodings": {
+        "modules": 1,
+        "errors": 0,
+        "warnings": 2,
+        "warning_code": "W750 StaleBinding",
+        "bindings": [
+          "chapter_13_debt_limits",
+          "small_business_debtor"
+        ]
+      }
+    }
+  }
+}
