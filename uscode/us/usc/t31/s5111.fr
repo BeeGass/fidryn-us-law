@@ -21,15 +21,20 @@ module "/us/usc/t31/s5111" {
       }
       provision "/us/usc/t31/s5111/a/3" paragraph {
         num "3" "(3)"
-        content "may prepare and distribute numismatic items; and"
-        hash "2b1890b8b929f5e35aff404516e4e270e338ece22c733c801e19c5068e57aa4d"
+        content "may prepare and distribute numismatic items;"
+        hash "01cfee86434dab98ad8c662f5273cfa8df6ec186771b81ef07a8a82c9db625a9"
       }
       provision "/us/usc/t31/s5111/a/4" paragraph {
         num "4" "(4)"
-        content "may mint coins for a foreign country if the minting does not interfere with regular minting operations, and shall prescribe a charge for minting the foreign coins equal to the cost of the minting (including labor, materials, and the use of machinery)."
-        hash "cbb586ad5cc746e845e623c7c16c8c24395ac9fb56c28f26c6f367b12601fee3"
+        content "may mint coins for a foreign country if the minting does not interfere with regular minting operations, and shall prescribe a charge for minting the foreign coins equal to the cost of the minting (including labor, materials, and the use of machinery); and"
+        hash "947298b2fe7a9feb7c21ecc9b63012a20a78d2e8f5f01f452ab9cb0d53a4dbde"
       }
-      hash "5e2696b9abb87ec970d3d0862dabd7f204eeef63b8027a97553d1fce4ba97ab3"
+      provision "/us/usc/t31/s5111/a/5" paragraph {
+        num "5" "(5)"
+        content "may discontinue the minting for circulation of any coin that is described in paragraph (1) (and that is minted for circulation, as of the date of enactment of this paragraph) only in accordance with the procedures described in subsection (e)."
+        hash "31503c2b4c3c9ea2a8d2c2c021a2e8426f7c6e6ee3acb76da7c1220f9fa0d6ea"
+      }
+      hash "693df18a6415bfaab1aa430733f4287331dcfe12131ef7e77d6c94b4fdd3d4f5"
     }
     provision "/us/usc/t31/s5111/b" subsection {
       num "b" "(b)"
@@ -103,9 +108,66 @@ module "/us/usc/t31/s5111" {
       }
       hash "9bcd4563f237c673c69600a66fc6234f2663cccb72a7e3d0c97252bf77b670e2"
     }
-    hash "160b95eb6ef75d5142d08046a63c2e55485bfc06811eae8f0c211e06344ecd03"
+    provision "/us/usc/t31/s5111/e" subsection {
+      num "e" "(e)"
+      heading "Discontinuation.—"
+      provision "/us/usc/t31/s5111/e/1" paragraph {
+        num "1" "(1)"
+        heading "Definition.—"
+        chapeau "In this subsection, the term “covered committees” means—"
+        provision "/us/usc/t31/s5111/e/1/A" subparagraph {
+          num "A" "(A)"
+          content "the Committee on Banking, Housing, and Urban Affairs of the Senate; and"
+          hash "7a5b98592205e0d7e9233f4ec0a925f389a79e84c40adb772529ae32f4bf5cb5"
+        }
+        provision "/us/usc/t31/s5111/e/1/B" subparagraph {
+          num "B" "(B)"
+          content "the Committee on Financial Services of the House of Representatives."
+          hash "8900e50f75c91f54ede24e2fb3987cb0d3ff73eee507cd9d409e2e7a39c0d4a5"
+        }
+        hash "ab2093dcd663c1fbab17bfec069c2cc092d25910175a9ec7be39a625e54f7087"
+      }
+      provision "/us/usc/t31/s5111/e/2" paragraph {
+        num "2" "(2)"
+        heading "Requirements.—"
+        chapeau "The Secretary of the Treasury may not discontinue the minting for circulation of a coin described in subsection (a)(5) unless the Secretary—"
+        provision "/us/usc/t31/s5111/e/2/A" subparagraph {
+          num "A" "(A)"
+          chapeau "not later than 60 days before that discontinuation, and in coordination with the Director of the United States Mint, submits to the covered committees notice regarding that discontinuation, which shall include—"
+          provision "/us/usc/t31/s5111/e/2/A/i" clause {
+            num "i" "(i)"
+            content "a description of the reasoning for that discontinuation, including fiscal and operational considerations; and"
+            hash "174921da3f1c7c0ddbf6add7df456f5081c14fc406800f93bad5062850db0237"
+          }
+          provision "/us/usc/t31/s5111/e/2/A/ii" clause {
+            num "ii" "(ii)"
+            chapeau "a comprehensive plan for phasing out the circulating coin, taking into consideration—"
+            provision "/us/usc/t31/s5111/e/2/A/ii/I" subclause {
+              num "I" "(I)"
+              content "the potential impacts of that discontinuation on consumers and businesses; and"
+              hash "95c90600fba7caa6d8d4b6989c79d028066041ba8733efb9d8f87c25ffd67612"
+            }
+            provision "/us/usc/t31/s5111/e/2/A/ii/II" subclause {
+              num "II" "(II)"
+              content "the potential economic impacts of that discontinuation; and"
+              hash "1e25b50f6fcc2281fdbff8a4ae70a7dce3bddd52609bf139be492a398ff7fcd9"
+            }
+            hash "5cca4a30ef671edbee6127222268273ab26006c4cd58c0928c9c7dc06b6e2af2"
+          }
+          hash "e74d3edf746eca9d2be2e974a8cf22d72a66643caef971178c349469e9489a3f"
+        }
+        provision "/us/usc/t31/s5111/e/2/B" subparagraph {
+          num "B" "(B)"
+          content "not later than 30 days after the date on which the Secretary submits the notice required under subparagraph (A), provides a briefing to the covered committees regarding the plan for implementing that discontinuation."
+          hash "533e645a47186e769cbdf35b3766dcfef0a69abf47e9386b2ce40945d5877446"
+        }
+        hash "3bbecb671f2001549dd3c329317f140a8f18752cda98d5c5de825af54046e864"
+      }
+      hash "4f8aa7ba47d78f40b9dea1051dd0125c2b4cccd404798882beecd5d733fc8c9e"
+    }
+    hash "3bf1d79a0968756fbe5b85a1d1563cbd93d940621e03dcc69e3fcba3c01c2ae9"
   }
-  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 980" -> "/us/stat/96/980"] "; " ["Pub. L. 100–274, § 3" -> "/us/pl/100/274/s3"] ", Mar. 31, 1988, " ["102 Stat. 49" -> "/us/stat/102/49"] "; " ["Pub. L. 102–390, title II, § 222" -> "/us/pl/102/390/tII/s222"] ", Oct. 6, 1992, " ["106 Stat. 1629" -> "/us/stat/106/1629"] ".)"
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 980" -> "/us/stat/96/980"] "; " ["Pub. L. 100–274, § 3" -> "/us/pl/100/274/s3"] ", Mar. 31, 1988, " ["102 Stat. 49" -> "/us/stat/102/49"] "; " ["Pub. L. 102–390, title II, § 222" -> "/us/pl/102/390/tII/s222"] ", Oct. 6, 1992, " ["106 Stat. 1629" -> "/us/stat/106/1629"] "; " ["Pub. L. 119–143, § 6" -> "/us/pl/119/143/s6"] ", Nov. 20, 2026, " ["140 Stat. 1117" -> "/us/stat/140/1117"] ".)"
   note "/us/usc/t31/s5111/note/ungrouped/nolaw/h.b884b87dfc785362" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -195,20 +257,23 @@ module "/us/usc/t31/s5111" {
     p "In subsection (d)(3), the words “and his delegates” are omitted as unnecessary because of the power of the Secretary to delegate under section 321(b) of the revised title. The word “remedies” is substituted for “judicial and other remedies available to the United States” to eliminate unnecessary words. The words “of property subject to forfeiture pursuant to subsection (a) of this section” and “for the enforcement of forfeitures of property subject to forfeiture under any provision of title 26” are omitted as unnecessary because of the restatement."
     hash "b884b87dfc785362d1e20e9ffd1a852b1243d55325c4b56bffedd7e0d0e3c302"
   }
-  note "/us/usc/t31/s5111/note/editorialNotes/pl.99.514/references-in-text" editorial {
+  note "/us/usc/t31/s5111/note/editorialNotes/pl.119.143/references-in-text" editorial {
     group editorialNotes
     topic "referencesInText"
     heading "References in Text"
+    p "The date of enactment of this paragraph, referred to in subsec. (a)(5), is the date of enactment of " ["Pub. L. 119–143" -> "/us/pl/119/143"] ", which was approved Nov. 20, 2026."
     p "The Internal Revenue Code of 1954, referred to in subsec. (d)(3), was redesignated the Internal Revenue Code of 1986 by " ["Pub. L. 99–514, § 2" -> "/us/pl/99/514/s2"] ", Oct. 22, 1986, " ["100 Stat. 2095" -> "/us/stat/100/2095"] ", and is classified generally to Title 26, Internal Revenue Code."
-    hash "b792af112f83f1d43253e1091fe1b9f69edf3b35dfd43890963b4a8da43708d9"
+    hash "40f526c31354dc6a8a863edb9bf335a4c4d2c448f720320758c59be553640ec4"
   }
-  note "/us/usc/t31/s5111/note/editorialNotes/pl.102.390/amendments" editorial {
+  note "/us/usc/t31/s5111/note/editorialNotes/pl.119.143/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(5). " ["Pub. L. 119–143, § 6(1)" -> "/us/pl/119/143/s6/1"] ", added par. (5)."
+    p "Subsec. (e). " ["Pub. L. 119–143, § 6(2)" -> "/us/pl/119/143/s6/2"] ", added subsec. (e)."
     p "1992—Subsec. (b). " ["Pub. L. 102–390" -> "/us/pl/102/390"] " inserted “, including the cost of coin bags and pallets” after “distributing the coins” in fourth sentence."
     p "1988—Subsec. (c). " ["Pub. L. 100–274" -> "/us/pl/100/274"] " inserted heading and amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “The Secretary may make contracts on conditions the Secretary decides are appropriate and in the public interest to acquire equipment, manufacturing facilities, patents, patent rights, technical knowledge and assistance, and materials necessary to produce rapidly an adequate supply of coins referred to in section 5112(a)(1)–(4) of this title.”"
-    hash "f7352effab1d0d9aada2bde4c4062d4c5f6939ca1421aa030dffa612506447bd"
+    hash "6e87d3adcd684b6f66ade8547cbb4332abd6f0ed78af48b4e4c8f4555c9fdf2a"
   }
   note "/us/usc/t31/s5111/note/statutoryNotes/nolaw/termination-of-coinage-profit-fund-and-coinage-metal-fund" editorial {
     group statutoryNotes
@@ -327,9 +392,16 @@ module "/us/usc/t31/s5111" {
   footnote 1 "1" {
     p "See References in Text note below."
   }
+  definition "/us/usc/t31/s5111/e/1" {
+    term "covered committees"
+    kind means
+    words "In this subsection"
+    region "/us/usc/t31/s5111/e"
+    basis enacted
+  }
   layers {
-    operative "160b95eb6ef75d5142d08046a63c2e55485bfc06811eae8f0c211e06344ecd03"
+    operative "3bf1d79a0968756fbe5b85a1d1563cbd93d940621e03dcc69e3fcba3c01c2ae9"
     enacted "a396bac23ba81b30cb34dbf808cf06deeaeb4b87e010b66646faadc6accfc6ff"
-    editorial "b5dcf0bf001b18190e25e3be02693fb227888b167c7ddf983cec7f095ddd5c13"
+    editorial "2bb228908ebb5dd78473051595ab3582fb5399a3d32b47acfd37ed857b4debdc"
   }
 }

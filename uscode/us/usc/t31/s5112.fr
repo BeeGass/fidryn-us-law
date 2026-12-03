@@ -31,13 +31,23 @@ module "/us/usc/t31/s5112" {
       }
       provision "/us/usc/t31/s5112/a/5" paragraph {
         num "5" "(5)"
-        content "a 5-cent coin that is 0.835 inch in diameter and weighs 5 grams."
-        hash "e1ed5991bca9bae7fcd35611edd1f0d1788243ac6c4ec890f63daca481814ab9"
+        chapeau "a 5-cent coin that is 0.835 inch in diameter and weighs—"
+        provision "/us/usc/t31/s5112/a/5/A" subparagraph {
+          num "A" "(A)"
+          content "5 grams, with respect to such coin that is an alloy of copper and nickel; or"
+          hash "dd125d6736cf061a195ca6aab4490a3371ddc7bce2f81c8ff9fad7b0b15757d6"
+        }
+        provision "/us/usc/t31/s5112/a/5/B" subparagraph {
+          num "B" "(B)"
+          content "between 4 and 6 grams, with respect to such coin as described in subsection (c)."
+          hash "2ae1ba73933d651f25696eb9ec0bccb52e21eb0b93865f10555bf6ee88fd527c"
+        }
+        hash "b05d9f72203eef146ed1f9bd400d90b57eb715b91461513a3a87fc5070dc8670"
       }
       provision "/us/usc/t31/s5112/a/6" paragraph {
         num "6" "(6)"
-        content "except as provided under subsection (c) of this section, a one-cent coin that is 0.75 inch in diameter and weighs 3.11 grams."
-        hash "19f1caebf814789293836ebc16e682c50fd6c3df6d90cecac8fd7a2b4c730fa8"
+        content "a one-cent coin that is 0.75 inch in diameter."
+        hash "0443fb83630e689bae673770dc79be472e9b4e475fba392a4efd57ed87e6b23f"
       }
       provision "/us/usc/t31/s5112/a/7" paragraph {
         num "7" "(7)"
@@ -69,17 +79,39 @@ module "/us/usc/t31/s5112" {
         content "A $25 coin of an appropriate size and thickness, as determined by the Secretary, that weighs 1 troy ounce and contains .9995 fine palladium."
         hash "395e85d486fe6831cff88fd3f69927ff401cfc2a2a8556299b54c564ebba88c1"
       }
-      hash "7cfaaf731129e50e8fbe2236ab6718898001179fad5cd090fb923411d18a0553"
+      hash "6fd7df3bbf436bfaa1e2d90e00e2912725a4ae180d1be36ffb841342200e1831"
     }
     provision "/us/usc/t31/s5112/b" subsection {
       num "b" "(b)"
-      content "The half dollar, quarter dollar, and dime coins are clad coins with 3 layers of metal. The 2 identical outer layers are an alloy of 75 percent copper and 25 percent nickel. The inner layer is copper. The outer layers are metallurgically bonded to the inner layer and weigh at least 30 percent of the weight of the coin. The dollar coin shall be golden in color, have a distinctive edge, have tactile and visual features that make the denomination of the coin readily discernible, be minted and fabricated in the United States, and have similar metallic, anti-counterfeiting properties as United States coinage in circulation on the date of enactment of the United States $1 Coin Act of 1997. The 5-cent coin is an alloy of 75 percent copper and 25 percent nickel. In minting 5-cent coins, the Secretary shall use bars that vary not more than 2.5 percent from the percent of nickel required. Except as provided under subsection (c) of this section, the one-cent coin is an alloy of 95 percent copper and 5 percent zinc. In minting gold coins, the Secretary shall use alloys that vary not more than 0.1 percent from the percent of gold required. The specifications for alloys are by weight."
-      hash "6718b71e879c9d57808bebd279787ce827459b873c68987e088797ace3d56805"
+      content "The half dollar, quarter dollar, and dime coins are clad coins with 3 layers of metal. The 2 identical outer layers are an alloy of 75 percent copper and 25 percent nickel. The inner layer is copper. The outer layers are metallurgically bonded to the inner layer and weigh at least 30 percent of the weight of the coin. The dollar coin shall be golden in color, have a distinctive edge, have tactile and visual features that make the denomination of the coin readily discernible, be minted and fabricated in the United States, and have similar metallic, anti-counterfeiting properties as United States coinage in circulation on the date of enactment of the United States $1 Coin Act of 1997. The 5-cent coin is either an alloy of 75 percent copper and 25 percent nickel or a composition described in subsection (c). In minting 5-cent coins, the Secretary shall use bars that vary not more than 2.5 percent from the percent of nickel required with respect to such coins that are an alloy of copper and nickel. The one-cent coin is composed of copper and zinc. In minting gold coins, the Secretary shall use alloys that vary not more than 0.1 percent from the percent of gold required. The specifications for alloys are by weight."
+      hash "19dddbb59a797e0623fbf1ec3d376d0462b86a909e06815818f8138712307e2e"
     }
     provision "/us/usc/t31/s5112/c" subsection {
       num "c" "(c)"
-      content "The Secretary may prescribe the weight and the composition of copper and zinc in the alloy of the one-cent coin that the Secretary decides are appropriate when the Secretary decides that a different weight and alloy of copper and zinc are necessary to ensure an adequate supply of one-cent coins to meet the needs of the United States."
-      hash "2f316058b2d92098d814e9c4d07b6469daecae87f65603c86734251d0adea08d"
+      heading "5-Cent Coin.—"
+      provision "/us/usc/t31/s5112/c/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        content "The 5-cent coin may be a coin with an inner layer of zinc and an outer layer of nickel."
+        hash "7fe98b1b0fa5dde323ddf36cc1e7622adecf887c3a264724c9d03a3e1794195d"
+      }
+      provision "/us/usc/t31/s5112/c/2" paragraph {
+        num "2" "(2)"
+        heading "Composition.—"
+        chapeau "The Secretary may prescribe the composition of zinc and nickel in the 5-cent coin, subject to testing and evaluation that such composition—"
+        provision "/us/usc/t31/s5112/c/2/A" subparagraph {
+          num "A" "(A)"
+          content "reduces the cost incurred to produce such coin; and"
+          hash "e531297564ef5ae5c924bd593cc212eb4fa9cef7777ec5b221248b156e7da59d"
+        }
+        provision "/us/usc/t31/s5112/c/2/B" subparagraph {
+          num "B" "(B)"
+          content "to the greatest extent practicable, has a minimal adverse impact on machines designed to accept coins."
+          hash "a177cfe9373bf7b46248f84ee124ebd55701466bfbecd12bdd2ed8048aa56f83"
+        }
+        hash "091d5140553de26e41517cd70816560896aef12a07c99a0493666e5838c1eee2"
+      }
+      hash "251f1172a2f5ae630a16dad69453c157b2a73f382860a06bd2f86674babc2364"
     }
     provision "/us/usc/t31/s5112/d" subsection {
       num "d" "(d)"
@@ -2556,9 +2588,26 @@ module "/us/usc/t31/s5112" {
       }
       hash "2dcfaffa7b9dd59561ab571c842f6223ce9157dd3b9853f5bb48632f6460a9fc"
     }
-    hash "48a3f4061fb41d6bdb55ce86f841feebf7b81f24acd4a3e888a43ff37268c0a2"
+    provision "/us/usc/t31/s5112/bb" subsection {
+      num "bb" "(bb)"
+      heading "Ceasing Production of One-Cent Coin.—"
+      provision "/us/usc/t31/s5112/bb/1" paragraph {
+        num "1" "(1)"
+        heading "In general.—"
+        content "Notwithstanding any other provision of law, the Secretary shall cease production of one-cent coins for general circulation, but may continue to produce and issue one-cent coins for sale as numismatic items."
+        hash "10c3c8a6a65207cec3ffdab66daccb0ab0aadb26d3eb97183ed1ff35e997fc4e"
+      }
+      provision "/us/usc/t31/s5112/bb/2" paragraph {
+        num "2" "(2)"
+        heading "No effect on legal tender.—"
+        content "Any one-cent coin that is minted and issued on any date before the date of the enactment of this subsection shall remain legal tender for all debts, public charges, taxes, and dues."
+        hash "d590682af7155fbbf2cf3d2718a4b6797f60d77584cde971be25a86dacb2d70b"
+      }
+      hash "e785826599fe7e6d4b76cb28e31772921b73030c01d8e6bd26697e34c474c522"
+    }
+    hash "581881e3690d9ebccf49da80f2f3ae6bc3bfdd35b7a099e698b7a6e978f1389d"
   }
-  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 981" -> "/us/stat/96/981"] "; " ["Pub. L. 97–452, § 1(20)" -> "/us/pl/97/452/s1/20"] ", Jan. 12, 1983, " ["96 Stat. 2477" -> "/us/stat/96/2477"] "; " ["Pub. L. 99–61, title II, § 202" -> "/us/pl/99/61/tII/s202"] ", July 9, 1985, " ["99 Stat. 115" -> "/us/stat/99/115"] "; " ["Pub. L. 99–185, § 2(a)" -> "/us/pl/99/185/s2/a"] ", (b), Dec. 17, 1985, " ["99 Stat. 1177" -> "/us/stat/99/1177"] "; " ["Pub. L. 100–274" -> "/us/pl/100/274"] ", §§ 4(a), 6, Mar. 31, 1988, " ["102 Stat. 50" -> "/us/stat/102/50"] "; " ["Pub. L. 102–390, title II" -> "/us/pl/102/390/tII"] ", §§ 226(a), 227, 228, Oct. 6, 1992, " ["106 Stat. 1630" -> "/us/stat/106/1630"] "; " ["Pub. L. 103–272, § 4(f)(1)(R)" -> "/us/pl/103/272/s4/f/1/R"] ", July 5, 1994, " ["108 Stat. 1362" -> "/us/stat/108/1362"] "; " ["Pub. L. 104–208, div. A, title I, § 101(f) [title V, §§ 523, 524, 529(a)]" -> "/us/pl/104/208/dA/tI/s101/f/tV/s523"] ", Sept. 30, 1996, " ["110 Stat. 3009–314" -> "/us/stat/110/3009-314"] ", 3009–347 to 3009–349; " ["Pub. L. 105–124" -> "/us/pl/105/124"] ", §§ 3, 4(b)–(d), Dec. 1, 1997, " ["111 Stat. 2534" -> "/us/stat/111/2534"] ", 2536; " ["Pub. L. 105–176" -> "/us/pl/105/176"] ", May 29, 1998, " ["112 Stat. 104" -> "/us/stat/112/104"] "; " ["Pub. L. 106–445, § 2(b)" -> "/us/pl/106/445/s2/b"] ", Nov. 6, 2000, " ["114 Stat. 1931" -> "/us/stat/114/1931"] "; " ["Pub. L. 108–15, title I" -> "/us/pl/108/15/tI"] ", §§ 102, 103(d)(1), Apr. 23, 2003, " ["117 Stat. 615" -> "/us/stat/117/615"] ", 619; " ["Pub. L. 109–145, title I" -> "/us/pl/109/145/tI"] ", §§ 102–104, title II, § 201, Dec. 22, 2005, " ["119 Stat. 2665–2669" -> "/us/stat/119/2665-2669"] ", 2672; " ["Pub. L. 110–82" -> "/us/pl/110/82"] ", §§ 2, 3, Sept. 20, 2007, " ["121 Stat. 777" -> "/us/stat/121/777"] ", 779; " ["Pub. L. 110–147" -> "/us/pl/110/147"] ", Dec. 21, 2007, " ["121 Stat. 1817" -> "/us/stat/121/1817"] "; " ["Pub. L. 110–161, div. D, title VI" -> "/us/pl/110/161/dD/tVI"] ", §§ 622–623(b), Dec. 26, 2007, " ["121 Stat. 2016" -> "/us/stat/121/2016"] ", 2018; " ["Pub. L. 110–456, title I, § 102" -> "/us/pl/110/456/tI/s102"] ", title II, § 201, Dec. 23, 2008, " ["122 Stat. 5039" -> "/us/stat/122/5039"] ", 5042; " ["Pub. L. 111–8, div. D, title VI, § 616" -> "/us/pl/111/8/dD/tVI/s616"] ", Mar. 11, 2009, " ["123 Stat. 677" -> "/us/stat/123/677"] "; " ["Pub. L. 111–302" -> "/us/pl/111/302"] ", §§ 4, 5, Dec. 14, 2010, " ["124 Stat. 3273" -> "/us/stat/124/3273"] "; " ["Pub. L. 111–303, § 2" -> "/us/pl/111/303/s2"] ", Dec. 14, 2010, " ["124 Stat. 3275" -> "/us/stat/124/3275"] "; " ["Pub. L. 114–94, div. G, title LXXIII, § 73001(1)" -> "/us/pl/114/94/dG/tLXXIII/s73001/1"] ", Dec. 4, 2015, " ["129 Stat. 1785" -> "/us/stat/129/1785"] "; " ["Pub. L. 115–91, div. A, title VIII, § 885" -> "/us/pl/115/91/dA/tVIII/s885"] ", Dec. 12, 2017, " ["131 Stat. 1505" -> "/us/stat/131/1505"] "; " ["Pub. L. 115–197, § 2" -> "/us/pl/115/197/s2"] ", July 20, 2018, " ["132 Stat. 1515" -> "/us/stat/132/1515"] "; " ["Pub. L. 115–232, div. A, title X, § 1081(e)(1)" -> "/us/pl/115/232/dA/tX/s1081/e/1"] ", Aug. 13, 2018, " ["132 Stat. 1986" -> "/us/stat/132/1986"] "; " ["Pub. L. 116–330" -> "/us/pl/116/330"] ", §§ 2–6, Jan. 13, 2021, " ["134 Stat. 5101–5106" -> "/us/stat/134/5101-5106"] ".)"
+  credit "(" ["Pub. L. 97–258" -> "/us/pl/97/258"] ", Sept. 13, 1982, " ["96 Stat. 981" -> "/us/stat/96/981"] "; " ["Pub. L. 97–452, § 1(20)" -> "/us/pl/97/452/s1/20"] ", Jan. 12, 1983, " ["96 Stat. 2477" -> "/us/stat/96/2477"] "; " ["Pub. L. 99–61, title II, § 202" -> "/us/pl/99/61/tII/s202"] ", July 9, 1985, " ["99 Stat. 115" -> "/us/stat/99/115"] "; " ["Pub. L. 99–185, § 2(a)" -> "/us/pl/99/185/s2/a"] ", (b), Dec. 17, 1985, " ["99 Stat. 1177" -> "/us/stat/99/1177"] "; " ["Pub. L. 100–274" -> "/us/pl/100/274"] ", §§ 4(a), 6, Mar. 31, 1988, " ["102 Stat. 50" -> "/us/stat/102/50"] "; " ["Pub. L. 102–390, title II" -> "/us/pl/102/390/tII"] ", §§ 226(a), 227, 228, Oct. 6, 1992, " ["106 Stat. 1630" -> "/us/stat/106/1630"] "; " ["Pub. L. 103–272, § 4(f)(1)(R)" -> "/us/pl/103/272/s4/f/1/R"] ", July 5, 1994, " ["108 Stat. 1362" -> "/us/stat/108/1362"] "; " ["Pub. L. 104–208, div. A, title I, § 101(f) [title V, §§ 523, 524, 529(a)]" -> "/us/pl/104/208/dA/tI/s101/f/tV/s523"] ", Sept. 30, 1996, " ["110 Stat. 3009–314" -> "/us/stat/110/3009-314"] ", 3009–347 to 3009–349; " ["Pub. L. 105–124" -> "/us/pl/105/124"] ", §§ 3, 4(b)–(d), Dec. 1, 1997, " ["111 Stat. 2534" -> "/us/stat/111/2534"] ", 2536; " ["Pub. L. 105–176" -> "/us/pl/105/176"] ", May 29, 1998, " ["112 Stat. 104" -> "/us/stat/112/104"] "; " ["Pub. L. 106–445, § 2(b)" -> "/us/pl/106/445/s2/b"] ", Nov. 6, 2000, " ["114 Stat. 1931" -> "/us/stat/114/1931"] "; " ["Pub. L. 108–15, title I" -> "/us/pl/108/15/tI"] ", §§ 102, 103(d)(1), Apr. 23, 2003, " ["117 Stat. 615" -> "/us/stat/117/615"] ", 619; " ["Pub. L. 109–145, title I" -> "/us/pl/109/145/tI"] ", §§ 102–104, title II, § 201, Dec. 22, 2005, " ["119 Stat. 2665–2669" -> "/us/stat/119/2665-2669"] ", 2672; " ["Pub. L. 110–82" -> "/us/pl/110/82"] ", §§ 2, 3, Sept. 20, 2007, " ["121 Stat. 777" -> "/us/stat/121/777"] ", 779; " ["Pub. L. 110–147" -> "/us/pl/110/147"] ", Dec. 21, 2007, " ["121 Stat. 1817" -> "/us/stat/121/1817"] "; " ["Pub. L. 110–161, div. D, title VI" -> "/us/pl/110/161/dD/tVI"] ", §§ 622–623(b), Dec. 26, 2007, " ["121 Stat. 2016" -> "/us/stat/121/2016"] ", 2018; " ["Pub. L. 110–456, title I, § 102" -> "/us/pl/110/456/tI/s102"] ", title II, § 201, Dec. 23, 2008, " ["122 Stat. 5039" -> "/us/stat/122/5039"] ", 5042; " ["Pub. L. 111–8, div. D, title VI, § 616" -> "/us/pl/111/8/dD/tVI/s616"] ", Mar. 11, 2009, " ["123 Stat. 677" -> "/us/stat/123/677"] "; " ["Pub. L. 111–302" -> "/us/pl/111/302"] ", §§ 4, 5, Dec. 14, 2010, " ["124 Stat. 3273" -> "/us/stat/124/3273"] "; " ["Pub. L. 111–303, § 2" -> "/us/pl/111/303/s2"] ", Dec. 14, 2010, " ["124 Stat. 3275" -> "/us/stat/124/3275"] "; " ["Pub. L. 114–94, div. G, title LXXIII, § 73001(1)" -> "/us/pl/114/94/dG/tLXXIII/s73001/1"] ", Dec. 4, 2015, " ["129 Stat. 1785" -> "/us/stat/129/1785"] "; " ["Pub. L. 115–91, div. A, title VIII, § 885" -> "/us/pl/115/91/dA/tVIII/s885"] ", Dec. 12, 2017, " ["131 Stat. 1505" -> "/us/stat/131/1505"] "; " ["Pub. L. 115–197, § 2" -> "/us/pl/115/197/s2"] ", July 20, 2018, " ["132 Stat. 1515" -> "/us/stat/132/1515"] "; " ["Pub. L. 115–232, div. A, title X, § 1081(e)(1)" -> "/us/pl/115/232/dA/tX/s1081/e/1"] ", Aug. 13, 2018, " ["132 Stat. 1986" -> "/us/stat/132/1986"] "; " ["Pub. L. 116–330" -> "/us/pl/116/330"] ", §§ 2–6, Jan. 13, 2021, " ["134 Stat. 5101–5106" -> "/us/stat/134/5101-5106"] "; " ["Pub. L. 119–143, § 2" -> "/us/pl/119/143/s2"] ", Nov. 20, 2026, " ["140 Stat. 1114" -> "/us/stat/140/1114"] ".)"
   note "/us/usc/t31/s5112/note/ungrouped/nolaw/h.c34a89542fbd2496" editorial {
     group ungrouped
     topic "historicalAndRevision"
@@ -2685,12 +2734,18 @@ module "/us/usc/t31/s5112" {
     p "Section 3 of the Federal Deposit Insurance Act, referred to in subsec. (t)(1)(C), is classified to " ["section 1813 of Title 12" -> "/us/usc/t12/s1813"] ", Banks and Banking."
     p "The date of the enactment of the America’s Beautiful National Parks Quarter Dollar Coin Act of 2008, referred to in subsec. (t)(3)(A)(ii), is the date of enactment of " ["Pub. L. 110–456" -> "/us/pl/110/456"] ", which was approved Dec. 23, 2008."
     p "This Act, referred to in subsec. (z)(2)(A), probably means " ["Pub. L. 116–330" -> "/us/pl/116/330"] ", Jan. 13, 2021, " ["134 Stat. 5101" -> "/us/stat/134/5101"] ", section 4 of which enacted subsec. (z) of this section. The term “Paralympic” does not appear in " ["Pub. L. 116–330" -> "/us/pl/116/330"] " outside the enacted text of subsec. (z)."
-    hash "37318125244b8d882a1dcde0f919c29a94ce904bacd5237f3961f1d97e370cb3"
+    p "The date of the enactment of this subsection, referred to in subsec. (bb)(2), is the date of enactment of " ["Pub. L. 119–143" -> "/us/pl/119/143"] ", which was approved Nov. 20, 2026."
+    hash "84044bbacee4677663986be8af459bb3e05eb3c7801ffa748f94585c8973c9ca"
   }
-  note "/us/usc/t31/s5112/note/editorialNotes/pl.116.330/amendments" editorial {
+  note "/us/usc/t31/s5112/note/editorialNotes/pl.119.143/amendments" editorial {
     group editorialNotes
     topic "amendments"
     heading "Amendments"
+    p "2026—Subsec. (a)(5). " ["Pub. L. 119–143, § 2(1)(A)" -> "/us/pl/119/143/s2/1/A"] ", substituted “weighs—” and subpars. (A) and (B) for “weighs 5 grams.”"
+    p "Subsec. (a)(6). " ["Pub. L. 119–143, § 2(1)(B)" -> "/us/pl/119/143/s2/1/B"] ", struck out “except as provided under subsection (c) of this section,” before “a one-cent coin” and “and weighs 3.11 grams” before period at end."
+    p "Subsec. (b). " ["Pub. L. 119–143, § 2(2)" -> "/us/pl/119/143/s2/2"] ", in sixth sentence, inserted “either” before “an alloy” and “or a composition described in subsection (c)” before period at end; in seventh sentence, inserted “with respect to such coins that are an alloy of copper and nickel” after “nickel required”; and in eighth sentence, substituted “The one-cent coin is composed of copper and zinc” for “Except as provided under subsection (c) of this section, the one-cent coin is an alloy of 95 percent copper and 5 percent zinc”."
+    p "Subsec. (c). " ["Pub. L. 119–143, § 2(3)" -> "/us/pl/119/143/s2/3"] ", amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “The Secretary may prescribe the weight and the composition of copper and zinc in the alloy of the one-cent coin that the Secretary decides are appropriate when the Secretary decides that a different weight and alloy of copper and zinc are necessary to ensure an adequate supply of one-cent coins to meet the needs of the United States.”"
+    p "Subsec. (bb). " ["Pub. L. 119–143, § 2(4)" -> "/us/pl/119/143/s2/4"] ", added subsec. (bb)."
     p "2021—Subsec. (u). " ["Pub. L. 116–330, § 5" -> "/us/pl/116/330/s5"] ", added subsec. (u) and struck out former subsec. (u) which related to silver bullion investment product, specifying bullion coins that are likenesses of the quarter dollars issued under subsection (t), their availability for sale, and distribution."
     p "Subsec. (x). " ["Pub. L. 116–330, § 2" -> "/us/pl/116/330/s2"] ", added subsec. (x)."
     p "Subsec. (y). " ["Pub. L. 116–330, § 3" -> "/us/pl/116/330/s3"] ", added subsec. (y)."
@@ -2753,7 +2808,7 @@ module "/us/usc/t31/s5112" {
     p "Subsec. (i). " ["Pub. L. 99–185, § 2(b)" -> "/us/pl/99/185/s2/b"] ", added subsec. (i)."
     p "1983—Subsec. (f)(1). " ["Pub. L. 97–452, § 1(20)(A)" -> "/us/pl/97/452/s1/20/A"] ", inserted a comma after “10,000,000)” in introductory text."
     p "Subsec. (f)(1)(C). " ["Pub. L. 97–452, § 1(20)(B)" -> "/us/pl/97/452/s1/20/B"] ", substituted “250th” for “two hundred and fiftieth”."
-    hash "05215b959115c1ef108dc5baf788de5f29ef02299768039ace370c6e17c37c3b"
+    hash "67bf12f365c4ac52cb7a25bbf3874c6cee86954a95b8d5cc8fc3d18dd25f2e84"
   }
   note "/us/usc/t31/s5112/note/statutoryNotes/pl.110.161/effective-date-of-2007-amendment" enacted {
     group statutoryNotes
@@ -2822,6 +2877,217 @@ module "/us/usc/t31/s5112" {
       p "“Nothing in this Act [see Short Title of 1997 Amendment note set out under " ["section 5101 of this title" -> "/us/usc/t31/s5101"] "] or the amendments made by this Act shall be construed to evidence any intention to eliminate or to limit the printing or circulation of United States currency in the $1 denomination.”"
     }
     hash "8d6f0629ad5b93e5940d6d4542b2b2ac65c1ef0870e44acf198c45e867fc54a8"
+  }
+  note "/us/usc/t31/s5112/note/statutoryNotes/pl.119.143/discontinuation-of-penny-minting-requirements-for-rounding-c" enacted {
+    group statutoryNotes
+    topic "miscellaneous"
+    heading "Discontinuation of Penny Minting; Requirements for Rounding Cash Transactions"
+    p ["Pub. L. 119–143" -> "/us/pl/119/143"] ", Nov. 20, 2026, " ["140 Stat. 1114" -> "/us/stat/140/1114"] ", provided that:"
+    quoted "/us/pl/119/143" {
+      level section {
+        num "1" "“SECTION 1."
+        heading "SHORT TITLE."
+        content "“This Act may be cited as the ‘Common Cents Act’."
+      }
+      level section {
+        num "2" "“SEC. 2."
+        heading "SPECIFICATIONS OF 5-CENT COINS AND CEASING PRODUCTION OF ONE-CENT COINS."
+        p "“[Amended this section.]"
+      }
+      level section {
+        num "3" "“SEC. 3."
+        heading "CASH TRANSACTION ROUNDING."
+        level subsection {
+          num "a" "“(a)"
+          heading "In General.—"
+          chapeau "Any person, including a financial institution, selling goods or services in a cash transaction or entering into any other transaction that results in a payment or transfer of cash between the parties to the transaction may, if exact change cannot be provided at that time of such transaction, round the covered amount in the following manner:"
+          level paragraph {
+            num "1" "“(1)"
+            heading "Rounding down.—"
+            content "Except as provided in paragraph (2)(B), in any case in which the covered amount ends with 1 cent, 2 cents, 6 cents, or 7 cents as the final digit, the amount of cents in the sum may be rounded down to the nearest amount divisible by 5 for any person seeking to make payment with cash."
+          }
+          level paragraph {
+            num "2" "“(2)"
+            heading "Rounding up.—"
+            level subparagraph {
+              num "A" "“(A)"
+              heading "In general.—"
+              content "In any case in which the covered amount ends with 3 cents, 4 cents, 8 cents, or 9 cents as the final digit, the amount of cents in the sum may be rounded up to the nearest amount divisible by 5 for any person seeking to make payment with cash."
+            }
+            level subparagraph {
+              num "B" "“(B)"
+              heading "Small transactions.—"
+              content "In any case in which the covered amount totals $0.01 or $0.02, such amount may be rounded up to $.05 for any person seeking to make payment with cash."
+            }
+          }
+        }
+        level subsection {
+          num "b" "“(b)"
+          heading "Additional Authority To Round.—"
+          chapeau "With respect to a person, including a financial institution, conducting a cash transaction with a customer of the person, the amount of cents in the sum of the transaction may be rounded, if such rounding is in favor of the customer, as follows:"
+          level paragraph {
+            num "1" "“(1)"
+            content "Up to the nearest amount divisible by 5, if the person is paying the customer in cash."
+          }
+          level paragraph {
+            num "2" "“(2)"
+            content "Down to the nearest amount divisible by 5, if the customer is paying the person in cash."
+          }
+        }
+        level subsection {
+          num "c" "“(c)"
+          heading "Employer Payments to Employees.—"
+          level paragraph {
+            num "1" "“(1)"
+            heading "In general.—"
+            content "With respect to an employer providing a cash payment to an employee in an amount that is not divisible by 5 cents, if the employer chooses to round the amount of cents in such payment, the employer shall round the amount of cents in such payment up to the nearest amount divisible by 5 cents."
+          }
+          level paragraph {
+            num "2" "“(2)"
+            heading "No rounding requirement.—"
+            content "Nothing in this subsection may be construed to require rounding by an employer described in paragraph (1) who provides a cash payment to an employee in an exact amount."
+          }
+        }
+        level subsection {
+          num "d" "“(d)"
+          heading "Application.—"
+          content "Subsections (a), (b), and (c) shall not apply to any transaction for which payment is made by any demand or negotiable instrument, electronic fund transfer, check, gift card, money order, credit card, or other like instrument or method."
+        }
+        level subsection {
+          num "e" "“(e)"
+          heading "Rule of Construction.—"
+          content "Nothing in this Act may be construed to require any person to round a payment as described in subsections [sic, probably should be “subsection”] (a) or (b)."
+        }
+        level subsection {
+          num "f" "“(f)"
+          heading "Covered Amount Defined.—"
+          chapeau "In this section, the term ‘covered amount’ means—"
+          level paragraph {
+            num "1" "“(1)"
+            content "the total transaction amount, including taxes; or"
+          }
+          level paragraph {
+            num "2" "“(2)"
+            content "in the case of a person selling goods or services in a cash transaction or entering into any other transaction that results in a payment or transfer of cash between the parties to the transaction, the amount of change due to the customer if the customer provides a cash payment that exceeds the total transaction amount, including taxes."
+          }
+        }
+      }
+      level section {
+        num "4" "“SEC. 4."
+        heading "TREATMENT OF FEDERAL, STATE, AND TRIBAL LAW WITH RESPECT TO CASH TRANSACTION ROUNDING."
+        level subsection {
+          num "a" "“(a)"
+          heading "Federal Law.—"
+          content "Any person selling goods or services in a cash transaction, including a financial institution, entering into any other transaction that results in a payment or transfer of cash between the parties to the transaction shall not be in violation of any Federal requirement, law, regulation, or standard based on the adherence to the cash rounding provisions described in section 3."
+        }
+        level subsection {
+          num "b" "“(b)"
+          heading "State and Tribal Law.—"
+          content "Any person selling goods or services in a cash transaction, including a financial institution, entering into any other transaction that results in a payment or transfer of cash between the parties to the transaction shall not be in violation of any requirement, law, regulation, or standard of a State, Tribe, or a political subdivision of a State based on the adherence to the cash rounding provisions described in section 3."
+        }
+        level subsection {
+          num "c" "“(c)"
+          heading "Rule of Construction.—"
+          content "Nothing in this Act or of any order thereunder shall excuse noncompliance with any Federal, State, Tribal, or local law, regulation, ordinance, or requirement establishing a minimum wage, providing for overtime pay requirements, or providing for paid leave."
+        }
+      }
+      level section {
+        num "5" "“SEC. 5."
+        heading "STRATEGIC PLAN AND REPORT ON COIN TERMINAL OPERATIONS AND COIN DISTRIBUTION STABILITY."
+        level subsection {
+          num "a" "“(a)"
+          heading "Strategic Plan and Report.—"
+          chapeau "Not later than 90 days after the date of the enactment of this Act [Nov. 20, 2026], the Board of Governors of the Federal Reserve System shall submit to the covered committees and make publicly available a report that outlines a strategic plan for the acceptance of penny orders and deposits at commercial coin terminals providing services under agreements with the Federal reserve banks nationwide, including—"
+          level paragraph {
+            num "1" "“(1)"
+            content "a description of the Board’s approach to limiting disruptions in penny supply and maintaining the stability of and efficiency of the coin distribution system, to the greatest extent practicable;"
+          }
+          level paragraph {
+            num "2" "“(2)"
+            content "an evaluation of such coin terminals where the Federal reserve banks no longer accept penny deposits or penny orders;"
+          }
+          level paragraph {
+            num "3" "“(3)"
+            content "an assessment of whether processing penny deposits or penny orders at such coin terminals could mitigate any challenges related to ceasing the production of the penny, including challenges related to the implementation of rounding practices;"
+          }
+          level paragraph {
+            num "4" "“(4)"
+            chapeau "an assessment by the Secretary of the Treasury, which the Secretary shall conduct and deliver to the Board not less than 60 days after the date of enactment of this Act—"
+            level subparagraph {
+              num "A" "“(A)"
+              content "on the impact of penny supply and demand disruptions, and rounding practices for check cashing, on low-income communities, older consumers, debanked, unbanked, and underbanked individuals, including feedback from State or local entities; and"
+            }
+            level subparagraph {
+              num "B" "“(B)"
+              content "that includes recommendations to the Congress to address any adverse impacts identified under subparagraph (A); and"
+            }
+          }
+          level paragraph {
+            num "5" "“(5)"
+            content "any additional considerations the Board determines relevant to maintaining penny distribution stability."
+          }
+        }
+        level subsection {
+          num "b" "“(b)"
+          heading "Evaluation.—"
+          level paragraph {
+            num "1" "“(1)"
+            heading "In general.—"
+            chapeau "Not later than 6 months after submission of the report required under subsection (a), the Board of Governors of the Federal Reserve System shall submit to the covered committees and make publicly available a report that evaluates the progress of implementing the strategic plan described in subsection (a), including—"
+            level subparagraph {
+              num "A" "“(A)"
+              content "any material changes to the plan; and"
+            }
+            level subparagraph {
+              num "B" "“(B)"
+              content "any identified or emerging stress in the penny distribution system."
+            }
+          }
+          level paragraph {
+            num "2" "“(2)"
+            heading "Successive reports.—"
+            chapeau "The Board of Governors of the Federal Reserve System shall submit to the covered committees and make publicly available 2 additional reports that evaluate the progress described in paragraph (1) on dates that are not later than—"
+            level subparagraph {
+              num "A" "“(A)"
+              content "18 months after the submission of the report required under subsection (a); and"
+            }
+            level subparagraph {
+              num "B" "“(B)"
+              content "30 months after the submission of the report required under subsection (a)."
+            }
+          }
+        }
+      }
+      level section {
+        num "6" "“SEC. 6."
+        heading "DISCONTINUATION OF CIRCULATION OF COINS."
+        p "“[Amended " ["section 5111 of this title" -> "/us/usc/t31/s5111"] ".]"
+      }
+      level section {
+        num "7" "“SEC. 7."
+        heading "DEFINITIONS."
+        chapeau "“In this Act:"
+        level paragraph {
+          num "1" "“(1)"
+          heading "Covered committees.—"
+          chapeau "The term ‘covered committees’ means—"
+          level subparagraph {
+            num "A" "“(A)"
+            content "the Committee on Financial Services of the House of Representatives; and"
+          }
+          level subparagraph {
+            num "B" "“(B)"
+            content "the Committee on Banking, Housing, and Urban Affairs of the Senate."
+          }
+        }
+        level paragraph {
+          num "2" "“(2)"
+          heading "Financial institution.—"
+          content "The term ‘financial institution’ means any person, other than an individual, the business of which is engaging in financial activities in section 4(k) of the Bank Holding Company Act of 1956 (" ["12 U.S.C. 1843(k)" -> "/us/usc/t12/s1843/k"] ").”"
+        }
+      }
+    }
+    hash "39bc3ffecf434c960cf67ea47f4f6e612333b973dcfc3cd5f2dd24d04f212132"
   }
   note "/us/usc/t31/s5112/note/statutoryNotes/pl.116.330/cost-specification-under-circulating-collectible-coin-redesi" enacted {
     group statutoryNotes
@@ -3905,8 +4171,8 @@ module "/us/usc/t31/s5112" {
     basis enacted
   }
   layers {
-    operative "48a3f4061fb41d6bdb55ce86f841feebf7b81f24acd4a3e888a43ff37268c0a2"
-    enacted "797f1021ec29546c936ef023e34415704033486bd83731648d25069be4265c51"
-    editorial "2590f54e7f1c5baa9ef54b097f744e13be35726e0463bb1738ed065451112e2b"
+    operative "581881e3690d9ebccf49da80f2f3ae6bc3bfdd35b7a099e698b7a6e978f1389d"
+    enacted "97fca7e77cfe061bea6ab3d9f9e7bf7df0a5039d7bf0ec117640bfc7821a8e44"
+    editorial "0f2468be473ef3410749395f15cb5d22bcdb54a02e8134a2a0eded8c23862cbb"
   }
 }
